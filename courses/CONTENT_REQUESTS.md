@@ -3118,3 +3118,21 @@ premium introduction request (CR-300 onward). **Status: planning; the order wait
 #### CR-299 Terragrunt assessments (both courses)
 - Module assessments of 6–8 questions for modules 1–9 and a 20-question final assessment from the lesson objectives and quizzes in `TERRAGRUNT_CURRICULUM.md`; cloud questions per course.
 - Deliver: `assessments/module-<n>.json`, `assessments/final.json` per course · Priority: P2 · Owner: GEN · Status: requested
+
+## Premium course introductions and quiz retrofit (owner 2026-11-28)
+Standards: `docs/COURSE_STANDARD.md` §4a (intros, register `courses/INTRO_VIDEOS.md`) and §8a (quizzes; retrofit adds
+quiz files only, built videos are never modified).
+
+| ID | Course | What | Owner | Requested | Status | Delivered | Notes |
+|---|---|---|---|---|---|---|---|
+| CR-300 | AI for DevOps on AWS | Premium intro, 8–12 min | GEN | 2026-11-28 | direction sample delivered (1:24), with the owner | `samples/intro-aws-direction-sample/` | UPLOAD notes sent: 8–12 min, caption band over footage, real stills on roadmap cards, animated flows |
+| CR-301 | AI for DevOps on Azure | Premium intro, 8–12 min | GEN | 2026-11-28 | requested | — | after CR-300's direction is approved |
+| CR-302 | n8n | Premium intro, 5–8 min | GEN | 2026-11-28 | requested | — | replaces the live intro (same lesson) |
+| CR-303 | Introduction to AI for DevOps | Premium intro, 4–6 min | GEN | 2026-11-28 | requested | — | replaces held CR-014 |
+| CR-304 | VS Code Masterclass | Premium intro, 3–5 min | GEN | 2026-11-28 | requested | — | replaces held CR-017 |
+| CR-305 | Terraform AWS / Azure, Terragrunt | Premium intros | GEN | 2026-11-28 | later | — | once those courses have modules |
+| CR-400 | n8n | quiz.json for 21 lessons + module 1–4, final and 3 scenario assessments | GEN | 2026-11-28 | lesson quizzes **in production** 2026-11-28 (239 + 4 spoken); assessments waiting for the quiz platform upgrade | 21 × quiz.json, `assessments/` (145 questions) | checked: timestamps inside the videos, one explanation per option, spot checks match the captions |
+| CR-401 | AI for DevOps on AWS | quiz retrofit + assessments | GEN | 2026-11-28 | requested | — | |
+| CR-402 | AI for DevOps on Azure | quiz retrofit + assessments | GEN | 2026-11-28 | requested | — | |
+| CR-403 | Introduction to AI for DevOps | quiz retrofit + assessments | GEN | 2026-11-28 | requested | — | |
+| CR-404 | VS Code Masterclass | quiz retrofit + assessments | GEN | 2026-11-28 | requested | — | |
