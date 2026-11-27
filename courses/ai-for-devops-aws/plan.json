@@ -381,6 +381,13 @@
       "title": "LLMOps: run AI applications in production",
       "lessons": [
         {
+          "folder": "26-llmops/01-llmops-01-five-disciplines",
+          "title": "DevOps, MLOps, LLMOps, AIOps and AgentOps: one story, five disciplines",
+          "summary": "One restaurant and one Black Friday incident show where each discipline starts and stops, how they connect, and whose job LLMOps really is.",
+          "preview": false,
+          "short": "Five disciplines"
+        },
+        {
           "folder": "08-ai-production/19-r1-llmops-day-to-day",
           "title": "LLMOps day to day: what you manage once an AI app is live",
           "summary": "What changes from classic ML, and what you manage every day: prompts as production configuration, model versions, evaluation, knowledge freshness, cost, latency and feedback.",
