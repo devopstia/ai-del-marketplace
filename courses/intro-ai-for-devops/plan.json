@@ -154,5 +154,19 @@
     "folderPattern": "(^|/)00-",
     "section": 0,
     "promo": true
-  }
+  },
+  "related": [
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Go from the ideas to real AI systems on AWS"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "Go from the ideas to real AI systems on Azure"
+    },
+    {
+      "course": "n8n-automation",
+      "reason": "Put AI to work in everyday DevOps automation"
+    }
+  ]
 }

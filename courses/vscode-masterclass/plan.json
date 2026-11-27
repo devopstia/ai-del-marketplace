@@ -105,5 +105,19 @@
     "folderPattern": "(^|/)00-",
     "section": 0,
     "promo": true
-  }
+  },
+  "related": [
+    {
+      "course": "intro-ai-for-devops",
+      "reason": "A free introduction to the AI ideas behind coding agents"
+    },
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Use your new workbench to build AI systems on AWS"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "Use your new workbench to build AI systems on Azure"
+    }
+  ]
 }

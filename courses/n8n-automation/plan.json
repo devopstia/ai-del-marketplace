@@ -238,5 +238,15 @@
   },
   "notes": [
     "2026-11-28: prompting in n8n workflows (Project 8, CR-100) planned for module 4, with the Prompt Engineering Toolkit attached; recommends the masterclasses."
+  ],
+  "related": [
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Build the AI systems your workflows call, on AWS"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "Build the AI systems your workflows call, on Azure"
+    }
   ]
 }

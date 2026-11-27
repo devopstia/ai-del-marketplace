@@ -428,5 +428,19 @@
     "folderPattern": "(^|/)00-",
     "section": 0,
     "promo": true
-  }
+  },
+  "related": [
+    {
+      "course": "n8n-automation",
+      "reason": "Automate the alerts, reports and AI reviews around what you build here"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "The same course on Microsoft Azure, for teams on both clouds"
+    },
+    {
+      "course": "vscode-masterclass",
+      "reason": "The free editor, Git and coding-agent skills every lab uses"
+    }
+  ]
 }
