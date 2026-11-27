@@ -16,21 +16,19 @@ in a chat or a context window.
 5. **Before you stop:** update `COURSE_STATUS.md`, the request statuses, `LESSONS_LEARNED.md`; commit; say in your final
    message what is waiting and on whom.
 
-## Now (2026-11-28): Terraform masterclasses and Terragrunt (planning)
-- **AI-Powered Terraform on AWS / on Azure: From Beginner to Advanced**: titles, 95 videos per course and the price
-  ($49.99 → $69.99) are **approved** by the owner. Plan, inventory, curricula and lab code in `courses/terraform/` (start at
-  `TERRAFORM_MASTERCLASS_PLAN.md`). Built on the owner's deck and repo (use them, never replace them). Azure is a full
-  mirror: 37 shared videos + 58 lessons × 2 clouds = 153 videos.
-- **Latest versions everywhere** (owner: "use new Terraform version"): Terraform 1.17.x, aws ~> 6.0, azurerm ~> 5.0,
-  Terragrunt 1.x, `use_lockfile`, HCP Terraform, EKS access entries; a Versions line in every lesson and request. The
-  owner's failing folders: 24 fixed in `code/owner-updated/`, all 45 fixes listed in `CONTENT_INVENTORY.md` › Fixes.
-- **Third course, AI-Powered Terragrunt on AWS / on Azure: Terraform at Scale** (`TERRAGRUNT_CURRICULUM.md`, code
-  `code/terragrunt/`, requests CR-282 … CR-299): two listings recommended (certificates need every lesson), price
-  suggested $39.99 → $49.99.
-- Requests CR-129 … CR-299 are `requested (planning)`; CR-129/130 superseded by the coordinator's premium introduction
-  request (CR-300 onward). **Not sent to GEN**: the recording order waits for the owner's OK (draft message: plan § 11).
-- **Waiting on the owner:** the recording order, the training domain (lesson 11.6), Terragrunt as one or two listings
-  and its price. Budget: estimate, log, destroy; no owner pause; the $100/month alarms remain.
+## Now (2026-11-28): Terraform masterclasses, Terragrunt inside (planning)
+- **AI-Powered Terraform on AWS / on Azure: From Beginner to Advanced**: titles and price ($49.99 → $69.99) approved.
+  **Terragrunt is part of both courses** (owner: "terragrunt should be added into AWS and Azure terraform course"): module
+  16 "Terraform at scale with Terragrunt"; Kubernetes moved to module 17, the capstone to 18 (request ids unchanged).
+  Now 19 modules, **104 videos, ~19 h 17 min per course**; 42 shared + 62 × 2 cloud = 166 videos to record.
+  Plan, inventory, curricula and code in `courses/terraform/` (start at `TERRAFORM_MASTERCLASS_PLAN.md`).
+- **Latest versions everywhere** (Terraform 1.17.x, aws ~> 6.0, azurerm ~> 5.0, Terragrunt 1.x, `use_lockfile`, HCP
+  Terraform, EKS access entries); 24 of the owner's failing folders fixed in `code/owner-updated/`, all 45 fixes in
+  `CONTENT_INVENTORY.md` › Fixes.
+- Requests CR-129 … CR-299: CR-282 … CR-295 = module 16; superseded: CR-129/130 (premium intros, CR-300+), CR-202/203
+  (old 9.4), CR-293, CR-296 … CR-299. **Not sent to GEN**: the recording order waits for the owner's OK (plan § 5, § 11).
+- **Waiting on the owner:** the recording order, the training domain (lesson 11.6). Budget: estimate, log, destroy; no
+  owner pause; the $100/month alarms remain.
 
 ## Earlier (2026-11-28): AI website development
 - Both masterclass plans have a new module "Build and ship websites with AI" (after the cloud's AI applications

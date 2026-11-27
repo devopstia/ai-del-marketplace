@@ -1,4 +1,4 @@
-# Prompt: AI generates a Terragrunt unit from the module catalog (lesson 8.1)
+# Prompt: AI generates a Terragrunt unit from the module catalog (optional, lesson 16.3)
 
 ```
 Role: platform engineer for a Terragrunt 1.x live repository (root.hcl, common.yaml per environment,

@@ -5,10 +5,19 @@ ORIGIN = {"owner": "[owner original]", "owner+improved": "[owner original, updat
 DEPS = {"2.3": "0.2", "3.7": "2.3, 3.5", "8.2": "8.1, 3.7", "8.4": "8.2", "11.1": "10.3", "11.4": "8.8, 11.1", "11.7": "11.2 (13.4 optional)",
         "12.2": "10.3", "13.1": "8.2", "13.2": "13.1", "13.3": "11.7", "14.2": "14.1, CR-077–CR-082 (prompt engineering)", "14.4": "12.2, 8.5",
         "14.5": "14.1", "14.6": "13.1, 14.3", "14.7": "12.2, 12.3, 14.2", "15.2": "15.1", "15.3": "15.2", "15.4": "15.3",
-        "16.1": "11.1", "17.1": "all core modules", "17.2": "10.5, 11.4, 8.2", "17.3": "13.1, 14.6, 12.2, 12.3", "17.4": "17.3"}
+        "16.1": "10.5, 9.3", "16.4": "8.2, 16.2", "16.6": "16.4, 9.2", "16.8": "13.1, 16.6", "16.9": "14.6, 16.8", "16.10": "16.8",
+        "17.1": "11.1", "18.1": "all core modules", "18.2": "10.5, 11.4, 8.2 (16.6 for the Terragrunt option)", "18.3": "13.1, 14.6, 12.2, 12.3 (16.8 for the Terragrunt option)", "18.4": "18.3"}
+# Owner 2026-11-28: Terragrunt is part of the masterclass (module 16), not a separate course.
+DROPPED = {"9.4": "superseded: folded into module 16 (Terraform at scale with Terragrunt)"}
+TGMAP = {"16.1": {"shared": "CR-282"}, "16.2": {"shared": "CR-282"}, "16.3": {"shared": "CR-282"}, "16.4": {"aws": "CR-283", "azure": "CR-284"},
+         "16.5": {"shared": "CR-285"}, "16.6": {"aws": "CR-286", "azure": "CR-287"}, "16.7": {"shared": "CR-288"}, "16.8": {"aws": "CR-289", "azure": "CR-290"},
+         "16.9": {"aws": "CR-294", "azure": "CR-295"}, "16.10": {"aws": "CR-291", "azure": "CR-292"}}
+TG_SUPERSEDED = {"CR-293": "AI-generated units and the read-only MCP lessons (now 14.2/14.5 plus the 16.3 optional prompt and the 16.9 MCP note)",
+                 "CR-296": "the Terragrunt capstone wrap-up (now the masterclass 18.5)", "CR-297": "the Terragrunt capstone on AWS (now the masterclass capstone 18.x with its Terragrunt option)",
+                 "CR-298": "the Terragrunt capstone on Azure (now the masterclass capstone 18.x with its Terragrunt option)", "CR-299": "the Terragrunt assessments (now the masterclass module 16 assessment and final assessment)"}
 VERSIONS = "Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries"
 INTRO_CR = "the premium introduction request (CR-300 onward, written by the coordinator); CR-129/CR-130 are superseded by it"
-NOLAB = {"0.1": "no lab (introduction video)", "0.2": "checklist PDF and the CLI commands for budgets and tag searches (no Terraform)", "17.1": "the capstone requirements and design PDF (no Terraform yet)", "17.5": "no lab (wrap-up; final assessment JSON)"}
+NOLAB = {"0.1": "no lab (introduction video)", "0.2": "checklist PDF and the CLI commands for budgets and tag searches (no Terraform)", "18.1": "the capstone requirements and design PDF (no Terraform yet)", "18.5": "no lab (wrap-up; final assessment JSON)"}
 FUNDAMENTALS = ["1.1", "1.2", "1.3", "2.1", "2.2", "3.1", "3.2", "3.3", "3.4", "3.6", "5.1", "5.2", "5.3"]
 
 def parse(pattern="data*.txt"):
@@ -70,12 +79,12 @@ def code_text(l, cloud):
     r = split_repo(l["repo"])
     slug = re.sub(r"[^a-z0-9]+", "-", l["title"].lower()).strip("-")[:48].rstrip("-")
     if l["scope"] == "shared":
-        own = [x for x in r["mkt"] if not x.startswith("code/azure/")]
+        own = [x for x in r["mkt"] if not x.startswith("code/azure/")] if not l["id"].startswith("16.") else r["mkt"]
         return ", ".join(f"`courses/terraform/code/{x.replace('code/','')}`" for x in own) or f"GEN builds `courses/terraform/code/shared/{slug}/` (cloud-neutral providers: local, random, terraform_data)"
     if cloud == "aws":
-        own = [x for x in r["mkt"] if not x.startswith("code/azure/")]
+        own = [x for x in r["mkt"] if not x.startswith("code/azure/") and "/azure" not in x]
         return ", ".join(f"`courses/terraform/code/{x.replace('code/','')}` (ready, validated)" for x in own) or f"GEN builds `courses/terraform/code/{slug}/`"
-    own = [x for x in r["mkt"] if x.startswith("code/azure/")]
+    own = [x for x in r["mkt"] if x.startswith("code/azure/") or "/azure" in x]
     if own: return ", ".join(f"`courses/terraform/code/{x.replace('code/','')}` (ready, validated)" for x in own)
     shared_files = [x for x in r["mkt"] if not x.startswith("code/terraform-")]
     extra = (" (reuses " + ", ".join(f"`{x}`" for x in shared_files) + ")") if shared_files else ""
@@ -105,6 +114,9 @@ def demo(l, cloud):
     return (base + " " + spec).strip()
 
 def cleanup(l, cloud):
+    if l["id"].startswith("16.") and l["scope"] == "cloud":
+        tag = "Course=terragrunt-aws" if cloud == "aws" else "Course=terragrunt-azure"
+        return f"`terragrunt run --all destroy` in each environment (production first), then a tag search on `{tag}` shows nothing"
     if l["id"] in NOLAB: return "nothing is created" if l["id"] != "0.2" else "keep the budget alert (free); nothing else is created"
     if l["scope"] == "shared": return "`terraform destroy` (local files only); nothing in any cloud"
     if cloud == "aws": return "`terraform destroy`, then check nothing is left (Resource Groups Tag Editor, tag `Course=terraform-aws-masterclass`; the README lists the exact check)"
@@ -128,8 +140,21 @@ def build():
     stats = {"lessons": 0, "shared": 0, "cloud": 0, "mins_course": 0, "mins_shared": 0, "by_origin": {}, "mins_origin": {}}
     prev = None
     for m in mods:
-        for l in m["lessons"]:
+        for l in list(m["lessons"]):
+            if l["id"] in DROPPED:
+                kinds = ["shared"] if l["scope"] == "shared" else ["aws", "azure"]
+                l["cr"] = {k: f"CR-{n+i:03d}" for i, k in enumerate(kinds)}
+                for k in kinds: crs.append((l["cr"][k], k, m, l, prev))
+                n += len(kinds); m["lessons"].remove(l); continue
             stats["lessons"] += 1; stats["mins_course"] += l["mins"]
+            if l["id"] in TGMAP:
+                stats["by_origin"][l["origin"]] = stats["by_origin"].get(l["origin"], 0) + 1
+                stats["mins_origin"][l["origin"]] = stats["mins_origin"].get(l["origin"], 0) + l["mins"]
+                l["cr"] = TGMAP[l["id"]]
+                if l["scope"] == "shared": stats["shared"] += 1; stats["mins_shared"] += l["mins"]
+                else: stats["cloud"] += 1
+                for k, v in l["cr"].items(): crs.append((v, k, m, l, prev))
+                prev = l["id"]; continue
             stats["by_origin"][l["origin"]] = stats["by_origin"].get(l["origin"], 0) + 1
             stats["mins_origin"][l["origin"]] = stats["mins_origin"].get(l["origin"], 0) + l["mins"]
             if l["scope"] == "shared":
@@ -190,16 +215,29 @@ def curriculum(mods, cloud, stats):
             out.append(""); prev = l["id"]
     out.append("## Assessments")
     out.append("- A module assessment (8–10 questions) at the end of each module, from that module's lesson quizzes and objectives.")
-    out.append("- Final assessment: 20 questions across the course, in lesson 17.5. Certificate as for every DEL course.")
+    out.append("- Final assessment: 20 questions across the course, in lesson 18.5. Certificate as for every DEL course.")
     out.append("")
     return "\n".join(out)
 
 def cr_blocks(crs):
     rows, blocks = [], []
+    seen = {}
     for cid, cloud, m, l, prev in crs:
+        if cid in seen:  # several lessons in one request (CR-282)
+            ri, bi = seen[cid]
+            rows[ri] = rows[ri].replace(" | GEN |", f"; {l['id']} {l['title']} | GEN |", 1)
+            blocks[bi] += (f"\n- **Also in this request: lesson {l['id']} {l['title']}** · ~{l['mins']} min · slides {sl(l)} · objectives: " + "; ".join(l["O"]) +
+                           f" · demo: {demo(l, cloud)} · code: {code_text(l, 'aws')} · quiz: {len(quiz(l, 'shared'))} questions in both curricula › {l['id']}")
+            continue
+        if l["id"] in DROPPED:
+            course = {"shared": "Terraform AWS + Azure (shared video)", "aws": "AI-Powered Terraform on AWS", "azure": "AI-Powered Terraform on Azure"}[cloud]
+            rows.append(f"| {cid} | {course} | M{m['n']} · {l['id']} | {l['title']} {ORIGIN[l['origin']]} | GEN | 2026-11-28 | P2 | {DROPPED[l['id']]} | — | — |")
+            blocks.append(f"#### {cid} {l['title']} ({'AWS' if cloud=='aws' else 'Azure' if cloud=='azure' else 'shared'})\n- Status: {DROPPED[l['id']]}: the owner's Terragrunt slides (574–583) are taught in lessons 16.1–16.10 (CR-282 … CR-295).")
+            continue
+        seen[cid] = (len(rows), len(blocks))
         course = {"shared": "Terraform AWS + Azure (shared video)", "aws": "AI-Powered Terraform on AWS", "azure": "AI-Powered Terraform on Azure"}[cloud]
         tag = ORIGIN[l["origin"]]
-        pri = "P1" if l["id"] in FUNDAMENTALS else ("P3" if m["n"] in ("16",) else "P2")
+        pri = "P1" if l["id"] in FUNDAMENTALS else ("P3" if m["n"] in ("17",) else "P2")
         status = "superseded by the premium introduction request (CR-300+, coordinator)" if l["id"] == "0.1" else "requested (planning; order waits for the owner's OK)"
         rows.append(f"| {cid} | {course} | M{m['n']} · {l['id']} | {l['title']} {tag} | GEN | 2026-11-28 | {pri} | {status} | — | — |")
         q = quiz(l, cloud if cloud != "shared" else "shared")
@@ -211,12 +249,17 @@ def cr_blocks(crs):
              f"- Lab ZIP / code: {code_text(l, cloud if cloud!='shared' else 'aws')}; README with requirements, cost, steps, cleanup; `.tfvars.example` only",
              f"- Cloud resources: {resources(l, cloud)} · Cost per run: {cost(l, cloud)} · Cleanup: {cleanup(l, cloud)}",
              f"- Versions: {VERSIONS}" + (" · re-recorded on these versions (no 0.12/1.0 syntax)" if l["origin"] == "owner+improved" else ""),
-             f"- Depends on: {deps(l, prev)} · Length guide: ~{l['mins']} min · Priority: {'P1' if l['id'] in FUNDAMENTALS else ('P3' if m['n']=='16' else 'P2')} · Owner: GEN · Status: " + ("superseded by the premium introduction request (CR-300+, coordinator)" if l["id"] == "0.1" else "requested")]
+             f"- Depends on: {deps(l, prev)} · Length guide: ~{l['mins']} min · Priority: {'P1' if l['id'] in FUNDAMENTALS else ('P3' if m['n']=='17' else 'P2')} · Owner: GEN · Status: " + ("superseded by the premium introduction request (CR-300+, coordinator)" if l["id"] == "0.1" else "requested")]
         if l["N"]: b.append("- Notes: " + " ".join(l["N"]))
         where = {"shared": "both curricula", "aws": "`courses/terraform/TERRAFORM_AWS_CURRICULUM.md`", "azure": "`courses/terraform/TERRAFORM_AZURE_CURRICULUM.md`"}[cloud]
         b.append(f"- Quiz: {len(q)} spoken questions with answers in {where} › {l['id']} (\"Question N of {len(q)} … A: …; B: …; or C: …?\" / \"The answer is X: …\")")
         blocks.append("\n".join(b))
-    return rows, blocks
+    for cid, why in TG_SUPERSEDED.items():
+        rows.append(f"| {cid} | Terraform AWS + Azure (was the Terragrunt course) | — | {why} | GEN | 2026-11-28 | — | superseded: folded into the Terraform masterclass | — | — |")
+        blocks.append(f"#### {cid} (superseded)\n- Status: superseded: folded into the Terraform masterclass (owner 2026-11-28: Terragrunt is part of the Terraform courses). Was: {why}.")
+    order = lambda x: int(x.split("|")[1].strip()[3:])
+    pairs = sorted(zip(rows, blocks), key=lambda rb: order(rb[0]))
+    return [r for r, _ in pairs], [b for _, b in pairs]
 
 if __name__ == "__main__":
     mods, crs, stats = build()

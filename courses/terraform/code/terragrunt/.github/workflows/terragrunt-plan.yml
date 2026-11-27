@@ -1,5 +1,5 @@
 # Plan only the units a pull request changes (Terragrunt 1.x --filter-affected), with GitHub OIDC (no stored AWS keys).
-# The plan output is posted on the pull request; the AI review job (lesson 8.2) adds its comment; a person approves.
+# The plan output is posted on the pull request; the AI review job (lesson 16.9) adds its comment; a person approves.
 name: terragrunt-plan
 on:
   pull_request:

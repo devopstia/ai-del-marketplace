@@ -1,4 +1,4 @@
-# Lab code: AI-Powered Terragrunt (AWS and Azure)
+# Lab code: Terragrunt (module 16 of both Terraform masterclasses)
 
 Built from the owner's `aws-terraform/terragrunt/live` (deck slides 574–583): the `common.yaml` convention
 (assetid, environment, project), one folder per environment, units that include a root file and read each other's
@@ -17,7 +17,7 @@ modules/        aws-network, aws-app, azure-network, azure-app (small, free reso
 aws/            root.hcl · live/{development,staging,production}/{common.yaml,network,app} · units/ · stacks/production
 azure/          the same for Azure
 .github/        terragrunt-plan (OIDC, affected units, PR comment) · terragrunt-apply (per environment, approvals) · terragrunt-drift (nightly)
-ai/             prompt files for lessons 8.1 and 8.2
+ai/             prompt files for lessons 16.3 (optional) and 16.9
 ```
 
 ## Run it

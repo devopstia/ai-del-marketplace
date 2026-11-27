@@ -19,7 +19,7 @@ QA: Which provider argument stops applies to an unexpected account? / allowed_ac
 QZ: Which provider argument selects the Azure subscription? / subscription_id / tenant_only / location / =a
 L 9.3 | One folder per environment | new | shared | 10 | - | -
 O: Lay out modules/ and envs/dev, envs/prod; Give each environment its own backend key; Promote a change from dev to prod
-D: A neutral layout used by the capstone: modules/, envs/dev, envs/prod with their own backend.hcl and tfvars; the same module version promoted.
+D: A neutral layout used by the capstone: modules/, envs/dev, envs/prod with their own backend.hcl and tfvars; the same module version promoted. Module 16 does the same with Terragrunt (one root.hcl, generated backends, dependencies).
 Q: What does each environment folder have? / Its own state and variables / Its own copy of every module's code / Nothing / =a
 Q: How is a change promoted? / Apply in dev, then the same version in prod / Copy the state / Edit prod first / =a
 Q: Why pin module versions per environment? / Prod changes only when you choose / It is faster / It is required / =a

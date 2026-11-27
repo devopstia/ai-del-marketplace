@@ -55,9 +55,9 @@ Q: What groups workspaces in HCP Terraform? / Projects / Folders / Branches / =a
 Q: What replaces stored cloud keys in workspaces? / Dynamic provider credentials (OIDC) / A bigger plan / Sentinel / =a
 QA: What does an AWS dynamic credential assume? / An IAM role trusting HCP Terraform's OIDC / An access key / A root user / =a
 QZ: What does an Azure dynamic credential use? / A federated identity credential / A storage key / A certificate on disk / =a
-L 13.3 | Terraform with Jenkins and Terragrunt pipelines | owner | cloud | 14 | slides 617–622 | aws: terraform-concepts/terraform-with-jenkins, terraform-with-jenkins-and-terragrunt (READMEs; no pipeline code in the repo); azure: new
-O: Write a Jenkinsfile with plan, approval and apply stages; Use the agent's role instead of keys; Run Terragrunt from Jenkins
-DA: A Jenkinsfile on the lesson 11.7 Jenkins: instance profile credentials, plan, input step, apply; a Terragrunt variant.
+L 13.3 | Terraform in Jenkins pipelines | owner | cloud | 12 | slides 617–619 | aws: terraform-concepts/terraform-with-jenkins (README; no pipeline code in the repo); azure: new
+O: Write a Jenkinsfile with plan, approval and apply stages; Use the agent's role instead of keys; Apply the reviewed plan file
+DA: A Jenkinsfile on the lesson 11.7 Jenkins: instance profile credentials, plan saved to a file, input step, apply of that plan (the Terragrunt variant, slides 620–622, is in 16.8).
 DZ: The same on the Azure Jenkins VM with its managed identity (ARM_USE_MSI) and the azurerm backend.
 RA: Jenkins EC2 (from 11.7)
 RZ: Jenkins VM (from 11.7)

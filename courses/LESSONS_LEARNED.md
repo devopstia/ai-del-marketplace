@@ -20,6 +20,9 @@ Read before every upload; add to it after every upload. Newest first.
   ("text file busy") and make later runs fail for reasons that have nothing to do with the code.
 - **A course with two cloud tracks cannot certify one-cloud students** when certificates need every lesson: plan one
   listing per cloud and share the cloud-neutral videos.
+- **Ask early whether a topic is its own course.** The owner folded the planned Terragrunt course into the masterclasses
+  ("part of terraform"): keep request ids stable when restructuring (renumber lessons, not requests; mark the rest
+  superseded) and generate the curricula from data so a move is one edit.
 
 ## 2026-11-28: planning a course from an instructor's deck and repo (Terraform)
 - **A deck can be all pictures.** The Terraform deck has a background picture on every slide, but its text boxes hold

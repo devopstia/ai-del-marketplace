@@ -267,8 +267,8 @@ basics + DevOps prompting (CR-077–CR-082, CR-096, CR-085–CR-088) → 4. LLMO
 | CR-199 | AI-Powered Terraform on AWS | M9 · 9.2 | Several environments and accounts [owner original, updated] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
 | CR-200 | AI-Powered Terraform on Azure | M9 · 9.2 | Several environments and accounts [owner original, updated] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
 | CR-201 | Terraform AWS + Azure (shared video) | M9 · 9.3 | One folder per environment [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-202 | AI-Powered Terraform on AWS | M9 · 9.4 | Terragrunt: keep environments DRY [owner original, updated] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-203 | AI-Powered Terraform on Azure | M9 · 9.4 | Terragrunt: keep environments DRY [owner original, updated] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-202 | AI-Powered Terraform on AWS | M9 · 9.4 | Terragrunt: keep environments DRY [owner original, updated] | GEN | 2026-11-28 | P2 | superseded: folded into module 16 (Terraform at scale with Terragrunt) | — | — |
+| CR-203 | AI-Powered Terraform on Azure | M9 · 9.4 | Terragrunt: keep environments DRY [owner original, updated] | GEN | 2026-11-28 | P2 | superseded: folded into module 16 (Terraform at scale with Terragrunt) | — | — |
 | CR-204 | Terraform AWS + Azure (shared video) | M10 · 10.1 | What modules are and how to call them [owner original] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
 | CR-205 | AI-Powered Terraform on AWS | M10 · 10.2 | Use registry modules [owner original, updated] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
 | CR-206 | AI-Powered Terraform on Azure | M10 · 10.2 | Use registry modules [owner original, updated] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
@@ -300,8 +300,8 @@ basics + DevOps prompting (CR-077–CR-082, CR-096, CR-085–CR-088) → 4. LLMO
 | CR-232 | AI-Powered Terraform on Azure | M13 · 13.1 | GitHub Actions with OIDC: plan on pull request, apply on approval [owner original, updated] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
 | CR-233 | AI-Powered Terraform on AWS | M13 · 13.2 | HCP Terraform: remote runs, variable sets and dynamic credentials [owner original, updated] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
 | CR-234 | AI-Powered Terraform on Azure | M13 · 13.2 | HCP Terraform: remote runs, variable sets and dynamic credentials [owner original, updated] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-235 | AI-Powered Terraform on AWS | M13 · 13.3 | Terraform with Jenkins and Terragrunt pipelines [owner original] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-236 | AI-Powered Terraform on Azure | M13 · 13.3 | Terraform with Jenkins and Terragrunt pipelines [owner original] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-235 | AI-Powered Terraform on AWS | M13 · 13.3 | Terraform in Jenkins pipelines [owner original] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-236 | AI-Powered Terraform on Azure | M13 · 13.3 | Terraform in Jenkins pipelines [owner original] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
 | CR-237 | AI-Powered Terraform on AWS | M13 · 13.4 | Machine images with Packer [owner original] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
 | CR-238 | AI-Powered Terraform on Azure | M13 · 13.4 | Machine images with Packer [owner original] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
 | CR-239 | AI-Powered Terraform on AWS | M13 · 13.5 | Upgrade Terraform and providers safely [owner original, updated] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
@@ -327,44 +327,44 @@ basics + DevOps prompting (CR-077–CR-082, CR-096, CR-085–CR-088) → 4. LLMO
 | CR-259 | AI-Powered Terraform on Azure | M15 · 15.3 | Guardrails as code [new, proposed: AI] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
 | CR-260 | AI-Powered Terraform on AWS | M15 · 15.4 | Agents as code [new, proposed: AI] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
 | CR-261 | AI-Powered Terraform on Azure | M15 · 15.4 | Agents as code [new, proposed: AI] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-262 | AI-Powered Terraform on AWS | M16 · 16.1 | A managed Kubernetes control plane module [owner original] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-263 | AI-Powered Terraform on Azure | M16 · 16.1 | A managed Kubernetes control plane module [owner original] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-264 | AI-Powered Terraform on AWS | M16 · 16.2 | Node groups: simple, blue-green and spot [owner original] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-265 | AI-Powered Terraform on Azure | M16 · 16.2 | Node groups: simple, blue-green and spot [owner original] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-266 | AI-Powered Terraform on AWS | M16 · 16.3 | Serverless and mixed capacity [owner original] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-267 | AI-Powered Terraform on Azure | M16 · 16.3 | Serverless and mixed capacity [owner original] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-268 | AI-Powered Terraform on AWS | M16 · 16.4 | Cluster access: identities and RBAC [owner original, updated] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-269 | AI-Powered Terraform on Azure | M16 · 16.4 | Cluster access: identities and RBAC [owner original, updated] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-270 | AI-Powered Terraform on AWS | M16 · 16.5 | Cluster add-ons with Terraform and Helm [owner original] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-271 | AI-Powered Terraform on Azure | M16 · 16.5 | Cluster add-ons with Terraform and Helm [owner original] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-272 | AI-Powered Terraform on AWS | M17 · 17.1 | Capstone design: environments, state, modules and pipeline [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-273 | AI-Powered Terraform on Azure | M17 · 17.1 | Capstone design: environments, state, modules and pipeline [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-274 | AI-Powered Terraform on AWS | M17 · 17.2 | Build the modules and environments [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-275 | AI-Powered Terraform on Azure | M17 · 17.2 | Build the modules and environments [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-276 | AI-Powered Terraform on AWS | M17 · 17.3 | The pipeline: OIDC, tests, policy, AI review and approval [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-277 | AI-Powered Terraform on Azure | M17 · 17.3 | The pipeline: OIDC, tests, policy, AI review and approval [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-278 | AI-Powered Terraform on AWS | M17 · 17.4 | Operate it: drift, promotion and destroy [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-279 | AI-Powered Terraform on Azure | M17 · 17.4 | Operate it: drift, promotion and destroy [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-280 | AI-Powered Terraform on AWS | M17 · 17.5 | Course wrap-up, final assessment and what to learn next [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-281 | AI-Powered Terraform on Azure | M17 · 17.5 | Course wrap-up, final assessment and what to learn next [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-282 | Terragrunt AWS + Azure (shared videos) | M1 Terragrunt 1.x essentials | 6 videos: 1.1 Why Terragrunt: the repetition problem in big Terraform estates; 1.2 Install Terragrunt 1.x and pin versions; 1.3 Units, root.hcl and include; 1.4 Inputs, locals and the common.yaml convention; 1.5 Generate blocks: providers and versions once; 1.6 The Terragrunt 1.x CLI: run, run --all, find, list and dag graph | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-283 | AI-Powered Terragrunt on AWS: Terraform at Scale | M2 Remote state generation | 2 videos: 2.1 Generate the backend for every unit; 2.2 Bootstrap and migrate state with terragrunt backend | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-284 | AI-Powered Terragrunt on Azure: Terraform at Scale | M2 Remote state generation | 2 videos: 2.1 Generate the backend for every unit; 2.2 Bootstrap and migrate state with terragrunt backend | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-285 | Terragrunt AWS + Azure (shared videos) | M3 Dependencies and orchestration | 3 videos: 3.1 dependency blocks and mock outputs; 3.2 run --all: order, filters, the affected units and parallelism; 3.3 Hooks, errors and retries | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-286 | AI-Powered Terragrunt on AWS: Terraform at Scale | M4 Environments and the multi-account / multi-subscription layout | 3 videos: 4.1 The live tree: environments, regions and units; 4.2 One account or subscription per environment; 4.3 Promote a module version from dev to staging to prod | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-287 | AI-Powered Terragrunt on Azure: Terraform at Scale | M4 Environments and the multi-account / multi-subscription layout | 3 videos: 4.1 The live tree: environments, regions and units; 4.2 One account or subscription per environment; 4.3 Promote a module version from dev to staging to prod | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-288 | Terragrunt AWS + Azure (shared videos) | M5 Catalogs and stacks | 3 videos: 5.1 A module catalog and scaffold; 5.2 Stacks: an environment from one terragrunt.stack.hcl; 5.3 Move a live tree to stacks without destroying anything | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-289 | AI-Powered Terragrunt on AWS: Terraform at Scale | M6 CI/CD with OIDC | 3 videos: 6.1 Plan affected units on every pull request; 6.2 Apply environment by environment with approvals; 6.3 Terragrunt in Jenkins | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-290 | AI-Powered Terragrunt on Azure: Terraform at Scale | M6 CI/CD with OIDC | 3 videos: 6.1 Plan affected units on every pull request; 6.2 Apply environment by environment with approvals; 6.3 Terragrunt in Jenkins | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-291 | AI-Powered Terragrunt on AWS: Terraform at Scale | M7 Drift detection and day-2 operations | 3 videos: 7.1 Nightly drift detection; 7.2 Keep versions current: Terraform, providers and Terragrunt; 7.3 Destroy safely and prove nothing is left | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-292 | AI-Powered Terragrunt on Azure: Terraform at Scale | M7 Drift detection and day-2 operations | 3 videos: 7.1 Nightly drift detection; 7.2 Keep versions current: Terraform, providers and Terragrunt; 7.3 Destroy safely and prove nothing is left | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-293 | Terragrunt AWS + Azure (shared videos) | M8 AI for Terragrunt | 2 videos: 8.1 AI generates units from the catalog; 8.3 A read-only MCP server for your Terragrunt repo | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-294 | AI-Powered Terragrunt on AWS: Terraform at Scale | M8 AI for Terragrunt | 1 video: 8.2 AI review of a Terragrunt pull request | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-295 | AI-Powered Terragrunt on Azure: Terraform at Scale | M8 AI for Terragrunt | 1 video: 8.2 AI review of a Terragrunt pull request | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-296 | Terragrunt AWS + Azure (shared videos) | M9 Capstone: a multi-account platform with Terragrunt | 1 video: 9.5 Wrap-up, final assessment and what to learn next | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-297 | AI-Powered Terragrunt on AWS: Terraform at Scale | M9 Capstone: a multi-account platform with Terragrunt | 4 videos: 9.1 Capstone design and cost; 9.2 Build the environments as stacks; 9.3 The pipeline: affected plans, AI review, approvals and drift; 9.4 Destroy the platform and prove it | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-298 | AI-Powered Terragrunt on Azure: Terraform at Scale | M9 Capstone: a multi-account platform with Terragrunt | 4 videos: 9.1 Capstone design and cost; 9.2 Build the environments as stacks; 9.3 The pipeline: affected plans, AI review, approvals and drift; 9.4 Destroy the platform and prove it | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
-| CR-299 | Terragrunt AWS + Azure | Assessments | Module assessments (modules 1–9) and the final assessment (20 questions) | GEN | 2026-11-28 | P2 | requested (planning) | — | — |
+| CR-262 | AI-Powered Terraform on AWS | M17 · 17.1 | A managed Kubernetes control plane module [owner original] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-263 | AI-Powered Terraform on Azure | M17 · 17.1 | A managed Kubernetes control plane module [owner original] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-264 | AI-Powered Terraform on AWS | M17 · 17.2 | Node groups: simple, blue-green and spot [owner original] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-265 | AI-Powered Terraform on Azure | M17 · 17.2 | Node groups: simple, blue-green and spot [owner original] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-266 | AI-Powered Terraform on AWS | M17 · 17.3 | Serverless and mixed capacity [owner original] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-267 | AI-Powered Terraform on Azure | M17 · 17.3 | Serverless and mixed capacity [owner original] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-268 | AI-Powered Terraform on AWS | M17 · 17.4 | Cluster access: identities and RBAC [owner original, updated] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-269 | AI-Powered Terraform on Azure | M17 · 17.4 | Cluster access: identities and RBAC [owner original, updated] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-270 | AI-Powered Terraform on AWS | M17 · 17.5 | Cluster add-ons with Terraform and Helm [owner original] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-271 | AI-Powered Terraform on Azure | M17 · 17.5 | Cluster add-ons with Terraform and Helm [owner original] | GEN | 2026-11-28 | P3 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-272 | AI-Powered Terraform on AWS | M18 · 18.1 | Capstone design: environments, state, modules and pipeline [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-273 | AI-Powered Terraform on Azure | M18 · 18.1 | Capstone design: environments, state, modules and pipeline [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-274 | AI-Powered Terraform on AWS | M18 · 18.2 | Build the modules and environments [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-275 | AI-Powered Terraform on Azure | M18 · 18.2 | Build the modules and environments [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-276 | AI-Powered Terraform on AWS | M18 · 18.3 | The pipeline: OIDC, tests, policy, AI review and approval [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-277 | AI-Powered Terraform on Azure | M18 · 18.3 | The pipeline: OIDC, tests, policy, AI review and approval [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-278 | AI-Powered Terraform on AWS | M18 · 18.4 | Operate it: drift, promotion and destroy [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-279 | AI-Powered Terraform on Azure | M18 · 18.4 | Operate it: drift, promotion and destroy [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-280 | AI-Powered Terraform on AWS | M18 · 18.5 | Course wrap-up, final assessment and what to learn next [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-281 | AI-Powered Terraform on Azure | M18 · 18.5 | Course wrap-up, final assessment and what to learn next [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-282 | Terraform AWS + Azure (shared video) | M16 · 16.1 | Why Terragrunt, and installing Terragrunt 1.x [owner original, updated]; 16.2 Units, root.hcl, include, inputs and the common.yaml convention; 16.3 Generate blocks and the Terragrunt CLI | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-283 | AI-Powered Terraform on AWS | M16 · 16.4 | Generated remote state with native locking [owner original, updated] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-284 | AI-Powered Terraform on Azure | M16 · 16.4 | Generated remote state with native locking [owner original, updated] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-285 | Terraform AWS + Azure (shared video) | M16 · 16.5 | Dependencies, mock outputs and run --all [owner original, updated] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-286 | AI-Powered Terraform on AWS | M16 · 16.6 | The live layout: environments, accounts and subscriptions [owner original, updated] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-287 | AI-Powered Terraform on Azure | M16 · 16.6 | The live layout: environments, accounts and subscriptions [owner original, updated] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-288 | Terraform AWS + Azure (shared video) | M16 · 16.7 | Catalogs and stacks [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-289 | AI-Powered Terraform on AWS | M16 · 16.8 | Terragrunt in CI: affected units and environment approvals [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-290 | AI-Powered Terraform on Azure | M16 · 16.8 | Terragrunt in CI: affected units and environment approvals [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-291 | AI-Powered Terraform on AWS | M16 · 16.10 | Day-2 with Terragrunt: drift, upgrades and safe destroy [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-292 | AI-Powered Terraform on Azure | M16 · 16.10 | Day-2 with Terragrunt: drift, upgrades and safe destroy [new, proposed] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-293 | Terraform AWS + Azure (was the Terragrunt course) | — | AI-generated units and the read-only MCP lessons (now 14.2/14.5 plus the 16.3 optional prompt and the 16.9 MCP note) | GEN | 2026-11-28 | — | superseded: folded into the Terraform masterclass | — | — |
+| CR-294 | AI-Powered Terraform on AWS | M16 · 16.9 | AI review of a Terragrunt change: the dependent-units blast radius [new, proposed: AI] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-295 | AI-Powered Terraform on Azure | M16 · 16.9 | AI review of a Terragrunt change: the dependent-units blast radius [new, proposed: AI] | GEN | 2026-11-28 | P2 | requested (planning; order waits for the owner's OK) | — | — |
+| CR-296 | Terraform AWS + Azure (was the Terragrunt course) | — | the Terragrunt capstone wrap-up (now the masterclass 18.5) | GEN | 2026-11-28 | — | superseded: folded into the Terraform masterclass | — | — |
+| CR-297 | Terraform AWS + Azure (was the Terragrunt course) | — | the Terragrunt capstone on AWS (now the masterclass capstone 18.x with its Terragrunt option) | GEN | 2026-11-28 | — | superseded: folded into the Terraform masterclass | — | — |
+| CR-298 | Terraform AWS + Azure (was the Terragrunt course) | — | the Terragrunt capstone on Azure (now the masterclass capstone 18.x with its Terragrunt option) | GEN | 2026-11-28 | — | superseded: folded into the Terraform masterclass | — | — |
+| CR-299 | Terraform AWS + Azure (was the Terragrunt course) | — | the Terragrunt assessments (now the masterclass module 16 assessment and final assessment) | GEN | 2026-11-28 | — | superseded: folded into the Terraform masterclass | — | — |
 
 ## Details
 
@@ -1200,6 +1200,8 @@ course, $49.99 at launch → $69.99 once complete; "use new Terraform version": 
 (Terraform 1.17.x, aws ~> 6.0, azurerm ~> 5.0, `use_lockfile`, HCP Terraform naming, EKS access entries); [owner original,
 updated] lessons are re-recorded on them; the owner's repo code comes from `courses/terraform/code/owner-updated/`.
 CR-129/CR-130 (course intros) are superseded by the coordinator's premium introduction request (CR-300 onward).
+Terragrunt is module 16 (CR-282 … CR-295); Kubernetes is now module 17 (CR-262 … CR-271) and the capstone module 18
+(CR-272 … CR-281): request ids unchanged, lesson numbers shifted by one.
 Plan: `courses/terraform/TERRAFORM_MASTERCLASS_PLAN.md` · curricula (full detail and the quiz questions with answers):
 `courses/terraform/TERRAFORM_AWS_CURRICULUM.md`, `TERRAFORM_AZURE_CURRICULUM.md` (same lesson ids) · deck and repo
 inventory: `courses/terraform/CONTENT_INVENTORY.md` · ready lab code: `courses/terraform/code/` (AWS) and `code/azure/`.
@@ -2031,7 +2033,7 @@ waits for the owner's OK; nothing sent to GEN yet.** CR-222/CR-223 (11.6) need t
 - Course / module / position: Terraform AWS + Azure (shared video) · Module 9 Environments and accounts · lesson 9.3, after 9.2 · [new, proposed] · one video for both courses
 - Learning objectives: Lay out modules/ and envs/dev, envs/prod; Give each environment its own backend key; Promote a change from dev to prod
 - Slides: owner's deck: none in the deck (new lesson) (PDF next to the PPTX, course standard) · Owner's repo: — (none in the owner's repo)
-- Live demonstration: A neutral layout used by the capstone: modules/, envs/dev, envs/prod with their own backend.hcl and tfvars; the same module version promoted.
+- Live demonstration: A neutral layout used by the capstone: modules/, envs/dev, envs/prod with their own backend.hcl and tfvars; the same module version promoted. Module 16 does the same with Terragrunt (one root.hcl, generated backends, dependencies).
 - Lab ZIP / code: GEN builds `courses/terraform/code/shared/one-folder-per-environment/` (cloud-neutral providers: local, random, terraform_data); README with requirements, cost, steps, cleanup; `.tfvars.example` only
 - Cloud resources: none (local, random, terraform_data providers) · Cost per run: $0 (cloud-neutral demo, runs locally) · Cleanup: `terraform destroy` (local files only); nothing in any cloud
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
@@ -2039,38 +2041,20 @@ waits for the owner's OK; nothing sent to GEN yet.** CR-222/CR-223 (11.6) need t
 - Quiz: 3 spoken questions with answers in both curricula › 9.3 ("Question N of 3 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-202 Terragrunt: keep environments DRY (AWS)
-- Course / module / position: AI-Powered Terraform on AWS · Module 9 Environments and accounts · lesson 9.4, after 9.3 · [owner original, updated]
-- Learning objectives: Generate backends and providers with Terragrunt; Share inputs across environments; Order stacks with dependencies
-- Slides: owner's deck: slides 574–583, 56–57 (PDF next to the PPTX, course standard) · Owner's repo: `aws-terraform/terragrunt/live (development`, `aws-terraform/staging`, `aws-terraform/production)`
-- Live demonstration: The owner's terragrunt/live layout (VPC, EC2, bastion, EKS control plane) with root.hcl, remote_state with use_lockfile, dependency blocks; terragrunt run --all plan.
-- Lab ZIP / code: GEN builds `courses/terraform/code/terragrunt-keep-environments-dry/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
-- Cloud resources: VPC, EC2 t3.micro (EKS folder skipped) · Cost per run: ~$0.03 · Cleanup: `terraform destroy`, then check nothing is left (Resource Groups Tag Editor, tag `Course=terraform-aws-masterclass`; the README lists the exact check)
-- Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries · re-recorded on these versions (no 0.12/1.0 syntax)
-- Depends on: 9.3 · Length guide: ~14 min · Priority: P2 · Owner: GEN · Status: requested
-- Notes: Outdated: Terragrunt is now 1.x (v1.2.3, 2026-11-25): `run --all` replaces `run-all`, root.hcl replaces a root terragrunt.hcl, find_in_parent_folders("root.hcl"). Check commands at recording.
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 9.4 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Status: superseded: folded into module 16 (Terraform at scale with Terragrunt): the owner's Terragrunt slides (574–583) are taught in lessons 16.1–16.10 (CR-282 … CR-295).
 
 #### CR-203 Terragrunt: keep environments DRY (Azure)
-- Course / module / position: AI-Powered Terraform on Azure · Module 9 Environments and accounts · lesson 9.4, after 9.3 · [owner original, updated]
-- Learning objectives: Generate backends and providers with Terragrunt; Share inputs across environments; Order stacks with dependencies
-- Slides: owner's deck: slides 574–583, 56–57 (PDF next to the PPTX, course standard) · Owner's repo: `azure-terraform/new`
-- Live demonstration: The same layout for Azure: resource group, VNet, VM; remote_state backend azurerm generated per folder.
-- Lab ZIP / code: GEN builds `courses/terraform/code/azure/terragrunt-keep-environments-dry/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
-- Cloud resources: Resource group, VNet, B1s VM · Cost per run: ~$0.03 · Cleanup: `terraform destroy`, then check nothing is left (Azure Resource Graph on tag `Course=terraform-azure-masterclass`, `az group list`; purge soft-deleted Key Vaults/AI accounts)
-- Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries · re-recorded on these versions (no 0.12/1.0 syntax)
-- Depends on: 9.3 · Length guide: ~14 min · Priority: P2 · Owner: GEN · Status: requested
-- Notes: Outdated: Terragrunt is now 1.x (v1.2.3, 2026-11-25): `run --all` replaces `run-all`, root.hcl replaces a root terragrunt.hcl, find_in_parent_folders("root.hcl"). Check commands at recording.
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 9.4 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Status: superseded: folded into module 16 (Terraform at scale with Terragrunt): the owner's Terragrunt slides (574–583) are taught in lessons 16.1–16.10 (CR-282 … CR-295).
 
 #### CR-204 What modules are and how to call them (shared)
-- Course / module / position: Terraform AWS + Azure (shared video) · Module 10 Modules · lesson 10.1, after 9.4 · [owner original] · one video for both courses
+- Course / module / position: Terraform AWS + Azure (shared video) · Module 10 Modules · lesson 10.1, after 9.3 · [owner original] · one video for both courses
 - Learning objectives: Explain root and child modules; Call a module with source and inputs; Read its outputs
 - Slides: owner's deck: slides 509–521, 483–492 (PDF next to the PPTX, course standard) · Owner's repo: `aws-terraform/terraform-concepts/terraform-module`
 - Live demonstration: Slides 511–514 with a local neutral module (a naming module); source types (local, Git with ?ref=, registry).
 - Lab ZIP / code: GEN builds `courses/terraform/code/shared/what-modules-are-and-how-to-call-them/` (cloud-neutral providers: local, random, terraform_data); README with requirements, cost, steps, cleanup; `.tfvars.example` only
 - Cloud resources: none (local, random, terraform_data providers) · Cost per run: $0 (cloud-neutral demo, runs locally) · Cleanup: `terraform destroy` (local files only); nothing in any cloud
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
-- Depends on: 9.4 · Length guide: ~10 min · Priority: P2 · Owner: GEN · Status: requested
+- Depends on: 9.3 · Length guide: ~10 min · Priority: P2 · Owner: GEN · Status: requested
 - Notes: Duplicate: slides 483–492 repeat 509–521.
 - Quiz: 3 spoken questions with answers in both curricula › 10.1 ("Question N of 3 … A: …; B: …; or C: …?" / "The answer is X: …")
 
@@ -2412,27 +2396,27 @@ waits for the owner's OK; nothing sent to GEN yet.** CR-222/CR-223 (11.6) need t
 - Notes: Outdated: "Terraform Cloud" is now HCP Terraform; slides 593 and 597 store AWS keys as variables (use dynamic credentials). Check the free plan's current limits before recording.
 - Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 13.2 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
-#### CR-235 Terraform with Jenkins and Terragrunt pipelines (AWS)
+#### CR-235 Terraform in Jenkins pipelines (AWS)
 - Course / module / position: AI-Powered Terraform on AWS · Module 13 CI/CD and team workflows · lesson 13.3, after 13.2 · [owner original]
-- Learning objectives: Write a Jenkinsfile with plan, approval and apply stages; Use the agent's role instead of keys; Run Terragrunt from Jenkins
-- Slides: owner's deck: slides 617–622 (PDF next to the PPTX, course standard) · Owner's repo: `aws-terraform/no pipeline code in the repo)`, `aws-terraform/terraform-concepts/terraform-with-jenkins`, `aws-terraform/terraform-with-jenkins-and-terragrunt (READMEs`
-- Live demonstration: A Jenkinsfile on the lesson 11.7 Jenkins: instance profile credentials, plan, input step, apply; a Terragrunt variant.
-- Lab ZIP / code: GEN builds `courses/terraform/code/terraform-with-jenkins-and-terragrunt-pipelines/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
+- Learning objectives: Write a Jenkinsfile with plan, approval and apply stages; Use the agent's role instead of keys; Apply the reviewed plan file
+- Slides: owner's deck: slides 617–619 (PDF next to the PPTX, course standard) · Owner's repo: `aws-terraform/no pipeline code in the repo)`, `aws-terraform/terraform-concepts/terraform-with-jenkins (README`
+- Live demonstration: A Jenkinsfile on the lesson 11.7 Jenkins: instance profile credentials, plan saved to a file, input step, apply of that plan (the Terragrunt variant, slides 620–622, is in 16.8).
+- Lab ZIP / code: GEN builds `courses/terraform/code/terraform-in-jenkins-pipelines/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
 - Cloud resources: Jenkins EC2 (from 11.7) · Cost per run: ~$0.10 · Cleanup: `terraform destroy`, then check nothing is left (Resource Groups Tag Editor, tag `Course=terraform-aws-masterclass`; the README lists the exact check)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
-- Depends on: 11.7 · Length guide: ~14 min · Priority: P2 · Owner: GEN · Status: requested
+- Depends on: 11.7 · Length guide: ~12 min · Priority: P2 · Owner: GEN · Status: requested
 - Notes: Gap: the repo's Jenkins folders have no Jenkinsfile; written new.
 - Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 13.3 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
-#### CR-236 Terraform with Jenkins and Terragrunt pipelines (Azure)
+#### CR-236 Terraform in Jenkins pipelines (Azure)
 - Course / module / position: AI-Powered Terraform on Azure · Module 13 CI/CD and team workflows · lesson 13.3, after 13.2 · [owner original]
-- Learning objectives: Write a Jenkinsfile with plan, approval and apply stages; Use the agent's role instead of keys; Run Terragrunt from Jenkins
-- Slides: owner's deck: slides 617–622 (PDF next to the PPTX, course standard) · Owner's repo: `azure-terraform/new`
+- Learning objectives: Write a Jenkinsfile with plan, approval and apply stages; Use the agent's role instead of keys; Apply the reviewed plan file
+- Slides: owner's deck: slides 617–619 (PDF next to the PPTX, course standard) · Owner's repo: `azure-terraform/new`
 - Live demonstration: The same on the Azure Jenkins VM with its managed identity (ARM_USE_MSI) and the azurerm backend.
-- Lab ZIP / code: GEN builds `courses/terraform/code/azure/terraform-with-jenkins-and-terragrunt-pipelines/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
+- Lab ZIP / code: GEN builds `courses/terraform/code/azure/terraform-in-jenkins-pipelines/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
 - Cloud resources: Jenkins VM (from 11.7) · Cost per run: ~$0.15 · Cleanup: `terraform destroy`, then check nothing is left (Azure Resource Graph on tag `Course=terraform-azure-masterclass`, `az group list`; purge soft-deleted Key Vaults/AI accounts)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
-- Depends on: 11.7 · Length guide: ~14 min · Priority: P2 · Owner: GEN · Status: requested
+- Depends on: 11.7 · Length guide: ~12 min · Priority: P2 · Owner: GEN · Status: requested
 - Notes: Gap: the repo's Jenkins folders have no Jenkinsfile; written new.
 - Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 13.3 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
@@ -2718,7 +2702,7 @@ waits for the owner's OK; nothing sent to GEN yet.** CR-222/CR-223 (11.6) need t
 - Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 15.4 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-262 A managed Kubernetes control plane module (AWS)
-- Course / module / position: AI-Powered Terraform on AWS · Module 16 Kubernetes with Terraform · lesson 16.1, after 15.4 · [owner original]
+- Course / module / position: AI-Powered Terraform on AWS · Module 17 Kubernetes with Terraform · lesson 17.1, after 16.10 · [owner original]
 - Learning objectives: Create a cluster in the module 11 network; Configure logging and endpoint access; Connect kubectl
 - Slides: owner's deck: slides 560–561 (PDF next to the PPTX, course standard) · Owner's repo: `aws-terraform/modules/eks-control-plane`, `aws-terraform/base-code/eks-with-vpc`
 - Live demonstration: The owner's eks-control-plane module (slide 561) on the 11.1 VPC, current EKS version, endpoint access, control plane logs; aws eks update-kubeconfig.
@@ -2726,10 +2710,10 @@ waits for the owner's OK; nothing sent to GEN yet.** CR-222/CR-223 (11.6) need t
 - Cloud resources: EKS cluster · Cost per run: ~$0.10/hour control plane + nodes (~$1–2 per two-hour session); estimate, log, destroy right after · Cleanup: `terraform destroy`, then check nothing is left (Resource Groups Tag Editor, tag `Course=terraform-aws-masterclass`; the README lists the exact check)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
 - Depends on: 11.1 · Length guide: ~15 min · Priority: P3 · Owner: GEN · Status: requested
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 16.1 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 17.1 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-263 A managed Kubernetes control plane module (Azure)
-- Course / module / position: AI-Powered Terraform on Azure · Module 16 Kubernetes with Terraform · lesson 16.1, after 15.4 · [owner original]
+- Course / module / position: AI-Powered Terraform on Azure · Module 17 Kubernetes with Terraform · lesson 17.1, after 16.10 · [owner original]
 - Learning objectives: Create a cluster in the module 11 network; Configure logging and endpoint access; Connect kubectl
 - Slides: owner's deck: slides 560–561 (PDF next to the PPTX, course standard) · Owner's repo: `azure-terraform/modules/aks-controle-plane`, `azure-terraform/aks-all-in-one`
 - Live demonstration: The owner's aks-controle-plane module: AKS with Entra ID integration, a system node pool, az aks get-credentials.
@@ -2737,387 +2721,381 @@ waits for the owner's OK; nothing sent to GEN yet.** CR-222/CR-223 (11.6) need t
 - Cloud resources: AKS cluster (free tier control plane) · Cost per run: $0 control plane (Free tier) + nodes (~$0.50–1 per two-hour session); estimate, log, destroy right after · Cleanup: `terraform destroy`, then check nothing is left (Azure Resource Graph on tag `Course=terraform-azure-masterclass`, `az group list`; purge soft-deleted Key Vaults/AI accounts)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
 - Depends on: 11.1 · Length guide: ~15 min · Priority: P3 · Owner: GEN · Status: requested
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 16.1 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 17.1 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-264 Node groups: simple, blue-green and spot (AWS)
-- Course / module / position: AI-Powered Terraform on AWS · Module 16 Kubernetes with Terraform · lesson 16.2, after 16.1 · [owner original]
+- Course / module / position: AI-Powered Terraform on AWS · Module 17 Kubernetes with Terraform · lesson 17.2, after 17.1 · [owner original]
 - Learning objectives: Add node groups in private subnets; Do a blue-green node upgrade with the owner's green/blue variables; Use spot capacity safely
 - Slides: owner's deck: slides 562–563 (PDF next to the PPTX, course standard) · Owner's repo: `aws-terraform/modules/eks-node-group`, `aws-terraform/eks-blue-green-node-group`, `aws-terraform/base-code/eks-blue-green-node`
 - Live demonstration: The owner's node group modules: simple group, blue-green switch with var.green / desired sizes (slides 384, 563), spot instances.
 - Lab ZIP / code: GEN builds `courses/terraform/code/node-groups-simple-blue-green-and-spot/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
 - Cloud resources: EKS managed node groups (t3.medium) · Cost per run: ~$0.10/hour per small node; destroy right after · Cleanup: `terraform destroy`, then check nothing is left (Resource Groups Tag Editor, tag `Course=terraform-aws-masterclass`; the README lists the exact check)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
-- Depends on: 16.1 · Length guide: ~15 min · Priority: P3 · Owner: GEN · Status: requested
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 16.2 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Depends on: 17.1 · Length guide: ~15 min · Priority: P3 · Owner: GEN · Status: requested
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 17.2 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-265 Node groups: simple, blue-green and spot (Azure)
-- Course / module / position: AI-Powered Terraform on Azure · Module 16 Kubernetes with Terraform · lesson 16.2, after 16.1 · [owner original]
+- Course / module / position: AI-Powered Terraform on Azure · Module 17 Kubernetes with Terraform · lesson 17.2, after 17.1 · [owner original]
 - Learning objectives: Add node groups in private subnets; Do a blue-green node upgrade with the owner's green/blue variables; Use spot capacity safely
 - Slides: owner's deck: slides 562–563 (PDF next to the PPTX, course standard) · Owner's repo: `azure-terraform/modules/aks-linux-node-group`, `azure-terraform/aks-linux-spot-node-group`, `azure-terraform/aks-windows-node-group`
 - Live demonstration: The owner's node pool modules: Linux user pool, spot pool with eviction policy, Windows pool explained; blue-green pool swap.
 - Lab ZIP / code: GEN builds `courses/terraform/code/azure/node-groups-simple-blue-green-and-spot/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
 - Cloud resources: AKS node pools (B2s) · Cost per run: ~$0.05/hour per B2s node; destroy right after · Cleanup: `terraform destroy`, then check nothing is left (Azure Resource Graph on tag `Course=terraform-azure-masterclass`, `az group list`; purge soft-deleted Key Vaults/AI accounts)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
-- Depends on: 16.1 · Length guide: ~15 min · Priority: P3 · Owner: GEN · Status: requested
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 16.2 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Depends on: 17.1 · Length guide: ~15 min · Priority: P3 · Owner: GEN · Status: requested
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 17.2 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-266 Serverless and mixed capacity (AWS)
-- Course / module / position: AI-Powered Terraform on AWS · Module 16 Kubernetes with Terraform · lesson 16.3, after 16.2 · [owner original]
+- Course / module / position: AI-Powered Terraform on AWS · Module 17 Kubernetes with Terraform · lesson 17.3, after 17.2 · [owner original]
 - Learning objectives: Run pods without managing nodes; Mix serverless and node capacity; Know the limits
 - Slides: owner's deck: slides 564–565 (PDF next to the PPTX, course standard) · Owner's repo: `aws-terraform/modules/eks-fargate-only`, `aws-terraform/eks-and-fargate`, `aws-terraform/aws-fargate-profile`, `aws-terraform/base-code/eks-mix`
 - Live demonstration: The owner's Fargate-only and EKS-plus-Fargate modules: kube-system on Fargate, a namespace profile, CoreDNS patch.
 - Lab ZIP / code: GEN builds `courses/terraform/code/serverless-and-mixed-capacity/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
-- Cloud resources: EKS Fargate profiles · Cost per run: counted in the cluster session (16.1) · Cleanup: `terraform destroy`, then check nothing is left (Resource Groups Tag Editor, tag `Course=terraform-aws-masterclass`; the README lists the exact check)
+- Cloud resources: EKS Fargate profiles · Cost per run: counted in the cluster session (17.1) · Cleanup: `terraform destroy`, then check nothing is left (Resource Groups Tag Editor, tag `Course=terraform-aws-masterclass`; the README lists the exact check)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
-- Depends on: 16.2 · Length guide: ~12 min · Priority: P3 · Owner: GEN · Status: requested
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 16.3 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Depends on: 17.2 · Length guide: ~12 min · Priority: P3 · Owner: GEN · Status: requested
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 17.3 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-267 Serverless and mixed capacity (Azure)
-- Course / module / position: AI-Powered Terraform on Azure · Module 16 Kubernetes with Terraform · lesson 16.3, after 16.2 · [owner original]
+- Course / module / position: AI-Powered Terraform on Azure · Module 17 Kubernetes with Terraform · lesson 17.3, after 17.2 · [owner original]
 - Learning objectives: Run pods without managing nodes; Mix serverless and node capacity; Know the limits
 - Slides: owner's deck: slides 564–565 (PDF next to the PPTX, course standard) · Owner's repo: `azure-terraform/new`
 - Live demonstration: AKS virtual nodes (ACI) or node auto-provisioning explained and deployed on a test namespace.
 - Lab ZIP / code: GEN builds `courses/terraform/code/azure/serverless-and-mixed-capacity/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
-- Cloud resources: AKS virtual nodes / ACI · Cost per run: counted in the cluster session (16.1) · Cleanup: `terraform destroy`, then check nothing is left (Azure Resource Graph on tag `Course=terraform-azure-masterclass`, `az group list`; purge soft-deleted Key Vaults/AI accounts)
+- Cloud resources: AKS virtual nodes / ACI · Cost per run: counted in the cluster session (17.1) · Cleanup: `terraform destroy`, then check nothing is left (Azure Resource Graph on tag `Course=terraform-azure-masterclass`, `az group list`; purge soft-deleted Key Vaults/AI accounts)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
-- Depends on: 16.2 · Length guide: ~12 min · Priority: P3 · Owner: GEN · Status: requested
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 16.3 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Depends on: 17.2 · Length guide: ~12 min · Priority: P3 · Owner: GEN · Status: requested
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 17.3 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-268 Cluster access: identities and RBAC (AWS)
-- Course / module / position: AI-Powered Terraform on AWS · Module 16 Kubernetes with Terraform · lesson 16.4, after 16.3 · [owner original, updated]
+- Course / module / position: AI-Powered Terraform on AWS · Module 17 Kubernetes with Terraform · lesson 17.4, after 17.3 · [owner original, updated]
 - Learning objectives: Grant users and roles cluster access as code; Map them to Kubernetes RBAC; Remove access cleanly
 - Slides: owner's deck: slides 566, 572–573 (PDF next to the PPTX, course standard) · Owner's repo: `aws-terraform/modules/aws-auth-config`, `aws-terraform/rbac`
 - Live demonstration: EKS access entries and access policies (aws_eks_access_entry) replace the owner's aws-auth ConfigMap module; RBAC roles for IAM users and IAM roles (slides 572–573).
 - Lab ZIP / code: GEN builds `courses/terraform/code/cluster-access-identities-and-rbac/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
-- Cloud resources: EKS access entries · Cost per run: counted in the cluster session (16.1) · Cleanup: `terraform destroy`, then check nothing is left (Resource Groups Tag Editor, tag `Course=terraform-aws-masterclass`; the README lists the exact check)
+- Cloud resources: EKS access entries · Cost per run: counted in the cluster session (17.1) · Cleanup: `terraform destroy`, then check nothing is left (Resource Groups Tag Editor, tag `Course=terraform-aws-masterclass`; the README lists the exact check)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries · re-recorded on these versions (no 0.12/1.0 syntax)
-- Depends on: 16.3 · Length guide: ~12 min · Priority: P3 · Owner: GEN · Status: requested
+- Depends on: 17.3 · Length guide: ~12 min · Priority: P3 · Owner: GEN · Status: requested
 - Notes: Outdated: the aws-auth ConfigMap is deprecated in favour of EKS access entries.
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 16.4 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 17.4 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-269 Cluster access: identities and RBAC (Azure)
-- Course / module / position: AI-Powered Terraform on Azure · Module 16 Kubernetes with Terraform · lesson 16.4, after 16.3 · [owner original, updated]
+- Course / module / position: AI-Powered Terraform on Azure · Module 17 Kubernetes with Terraform · lesson 17.4, after 17.3 · [owner original, updated]
 - Learning objectives: Grant users and roles cluster access as code; Map them to Kubernetes RBAC; Remove access cleanly
 - Slides: owner's deck: slides 566, 572–573 (PDF next to the PPTX, course standard) · Owner's repo: `azure-terraform/modules/aks-auth-config`
 - Live demonstration: The owner's aks-auth-config: Entra ID groups, Azure RBAC for Kubernetes, a namespace-scoped role.
 - Lab ZIP / code: GEN builds `courses/terraform/code/azure/cluster-access-identities-and-rbac/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
-- Cloud resources: AKS role assignments · Cost per run: counted in the cluster session (16.1) · Cleanup: `terraform destroy`, then check nothing is left (Azure Resource Graph on tag `Course=terraform-azure-masterclass`, `az group list`; purge soft-deleted Key Vaults/AI accounts)
+- Cloud resources: AKS role assignments · Cost per run: counted in the cluster session (17.1) · Cleanup: `terraform destroy`, then check nothing is left (Azure Resource Graph on tag `Course=terraform-azure-masterclass`, `az group list`; purge soft-deleted Key Vaults/AI accounts)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries · re-recorded on these versions (no 0.12/1.0 syntax)
-- Depends on: 16.3 · Length guide: ~12 min · Priority: P3 · Owner: GEN · Status: requested
+- Depends on: 17.3 · Length guide: ~12 min · Priority: P3 · Owner: GEN · Status: requested
 - Notes: Outdated: the aws-auth ConfigMap is deprecated in favour of EKS access entries.
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 16.4 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 17.4 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-270 Cluster add-ons with Terraform and Helm (AWS)
-- Course / module / position: AI-Powered Terraform on AWS · Module 16 Kubernetes with Terraform · lesson 16.5, after 16.4 · [owner original]
+- Course / module / position: AI-Powered Terraform on AWS · Module 17 Kubernetes with Terraform · lesson 17.5, after 17.4 · [owner original]
 - Learning objectives: Install add-ons with the Helm provider and IRSA/Pod Identity or workload identity; Create namespaces with loops; Clean up load balancers before destroying the cluster
 - Slides: owner's deck: slides 567–571 (PDF next to the PPTX, course standard) · Owner's repo: `aws-terraform/modules/eks-namespaces`, `aws-terraform/cluster-auto-scaler`, `aws-terraform/aws-load-balancer-controller`, `aws-terraform/aws-ebs-csi-driver`, `aws-terraform/external-dns`, `aws-terraform/metrics-server`, `aws-terraform/argo-cd-*`
 - Live demonstration: The owner's add-on modules: namespaces, cluster autoscaler, AWS Load Balancer Controller, EBS CSI driver, External DNS, Argo CD; Pod Identity as the current alternative to IRSA.
 - Lab ZIP / code: GEN builds `courses/terraform/code/cluster-add-ons-with-terraform-and-helm/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
 - Cloud resources: Add-ons, a load balancer (delete before cluster) · Cost per run: a full EKS lab is about $1–2 for two hours; destroy right after · Cleanup: `terraform destroy`, then check nothing is left (Resource Groups Tag Editor, tag `Course=terraform-aws-masterclass`; the README lists the exact check)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
-- Depends on: 16.4 · Length guide: ~18 min · Priority: P3 · Owner: GEN · Status: requested
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 16.5 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Depends on: 17.4 · Length guide: ~18 min · Priority: P3 · Owner: GEN · Status: requested
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 17.5 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-271 Cluster add-ons with Terraform and Helm (Azure)
-- Course / module / position: AI-Powered Terraform on Azure · Module 16 Kubernetes with Terraform · lesson 16.5, after 16.4 · [owner original]
+- Course / module / position: AI-Powered Terraform on Azure · Module 17 Kubernetes with Terraform · lesson 17.5, after 17.4 · [owner original]
 - Learning objectives: Install add-ons with the Helm provider and IRSA/Pod Identity or workload identity; Create namespaces with loops; Clean up load balancers before destroying the cluster
 - Slides: owner's deck: slides 567–571 (PDF next to the PPTX, course standard) · Owner's repo: `azure-terraform/modules/azure-aks-name-space`, `azure-terraform/nginx-ingress`, `azure-terraform/cert-manager`, `azure-terraform/external-dns`
 - Live demonstration: The owner's AKS modules: namespaces, NGINX ingress, cert-manager, External DNS with workload identity.
 - Lab ZIP / code: GEN builds `courses/terraform/code/azure/cluster-add-ons-with-terraform-and-helm/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
 - Cloud resources: Add-ons, a load balancer and public IP · Cost per run: a full AKS lab is about $0.50–1 for two hours; destroy right after · Cleanup: `terraform destroy`, then check nothing is left (Azure Resource Graph on tag `Course=terraform-azure-masterclass`, `az group list`; purge soft-deleted Key Vaults/AI accounts)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
-- Depends on: 16.4 · Length guide: ~18 min · Priority: P3 · Owner: GEN · Status: requested
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 16.5 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Depends on: 17.4 · Length guide: ~18 min · Priority: P3 · Owner: GEN · Status: requested
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 17.5 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-272 Capstone design: environments, state, modules and pipeline (AWS)
-- Course / module / position: AI-Powered Terraform on AWS · Module 17 Capstone: an enterprise platform · lesson 17.1, after 16.5 · [new, proposed]
+- Course / module / position: AI-Powered Terraform on AWS · Module 18 Capstone: an enterprise platform · lesson 18.1, after 17.5 · [new, proposed]
 - Learning objectives: Read the capstone requirements; Draw the folder, state and pipeline design; Estimate the cost before building
 - Slides: owner's deck: none in the deck (new lesson) (PDF next to the PPTX, course standard) · Owner's repo: — (none in the owner's repo)
-- Live demonstration: dev and prod (two accounts or two prefixes), S3 state with use_lockfile per environment, modules network/app/data, GitHub Actions with OIDC; cost table.
+- Live demonstration: dev and prod (two accounts or two prefixes), S3 state with use_lockfile per environment, modules network/app/data, GitHub Actions with OIDC; cost table. Option: the environments as a Terragrunt live tree or stacks (module 16), the same design with less repeated code.
 - Lab ZIP / code: the capstone requirements and design PDF (no Terraform yet); README with requirements, cost, steps, cleanup; `.tfvars.example` only
 - Cloud resources: none or free resources only · Cost per run: $0 (design) · Cleanup: nothing is created
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
 - Depends on: all core modules · Length guide: ~10 min · Priority: P2 · Owner: GEN · Status: requested
-- Quiz: 3 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 17.1 ("Question N of 3 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Quiz: 3 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 18.1 ("Question N of 3 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-273 Capstone design: environments, state, modules and pipeline (Azure)
-- Course / module / position: AI-Powered Terraform on Azure · Module 17 Capstone: an enterprise platform · lesson 17.1, after 16.5 · [new, proposed]
+- Course / module / position: AI-Powered Terraform on Azure · Module 18 Capstone: an enterprise platform · lesson 18.1, after 17.5 · [new, proposed]
 - Learning objectives: Read the capstone requirements; Draw the folder, state and pipeline design; Estimate the cost before building
 - Slides: owner's deck: none in the deck (new lesson) (PDF next to the PPTX, course standard) · Owner's repo: — (none in the owner's repo)
-- Live demonstration: dev and prod (two subscriptions or resource-group sets), Storage state per environment, the same modules on Azure, workload identity pipeline; cost table.
+- Live demonstration: dev and prod (two subscriptions or resource-group sets), Storage state per environment, the same modules on Azure, workload identity pipeline; cost table. Option: the environments as a Terragrunt live tree or stacks (module 16).
 - Lab ZIP / code: the capstone requirements and design PDF (no Terraform yet); README with requirements, cost, steps, cleanup; `.tfvars.example` only
 - Cloud resources: none or free resources only · Cost per run: $0 · Cleanup: nothing is created
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
 - Depends on: all core modules · Length guide: ~10 min · Priority: P2 · Owner: GEN · Status: requested
-- Quiz: 3 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 17.1 ("Question N of 3 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Quiz: 3 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 18.1 ("Question N of 3 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-274 Build the modules and environments (AWS)
-- Course / module / position: AI-Powered Terraform on AWS · Module 17 Capstone: an enterprise platform · lesson 17.2, after 17.1 · [new, proposed]
+- Course / module / position: AI-Powered Terraform on AWS · Module 18 Capstone: an enterprise platform · lesson 18.2, after 18.1 · [new, proposed]
 - Learning objectives: Assemble the owner's modules into the capstone; Deploy dev; Prove it with tests and a reviewed plan
 - Slides: owner's deck: none in the deck (new lesson) (PDF next to the PPTX, course standard) · Owner's repo: `aws-terraform/modules/vpc-03`, `aws-terraform/sg`, `aws-terraform/ec2`, `aws-terraform/postgres-db`
 - Live demonstration: Network (no NAT, or one for the demo), an ALB in front of a small ASG or ECS Fargate service, RDS PostgreSQL with write-only password; dev applied.
 - Lab ZIP / code: GEN builds `courses/terraform/code/build-the-modules-and-environments/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
 - Cloud resources: VPC, ALB, ASG t3.micro (or ECS Fargate), RDS db.t4g.micro · Cost per run: ~$0.50 per two-hour session (ALB and RDS by the hour); destroy the same day · Cleanup: `terraform destroy`, then check nothing is left (Resource Groups Tag Editor, tag `Course=terraform-aws-masterclass`; the README lists the exact check)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
-- Depends on: 10.5, 11.4, 8.2 · Length guide: ~20 min · Priority: P2 · Owner: GEN · Status: requested
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 17.2 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Depends on: 10.5, 11.4, 8.2 (16.6 for the Terragrunt option) · Length guide: ~20 min · Priority: P2 · Owner: GEN · Status: requested
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 18.2 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-275 Build the modules and environments (Azure)
-- Course / module / position: AI-Powered Terraform on Azure · Module 17 Capstone: an enterprise platform · lesson 17.2, after 17.1 · [new, proposed]
+- Course / module / position: AI-Powered Terraform on Azure · Module 18 Capstone: an enterprise platform · lesson 18.2, after 18.1 · [new, proposed]
 - Learning objectives: Assemble the owner's modules into the capstone; Deploy dev; Prove it with tests and a reviewed plan
 - Slides: owner's deck: none in the deck (new lesson) (PDF next to the PPTX, course standard) · Owner's repo: `azure-terraform/modules/vnet`, `azure-terraform/virtual-machine`, `azure-terraform/azure-mysql`
 - Live demonstration: VNet, Container Apps (consumption) or App Service B1, PostgreSQL Flexible B1ms with write-only password; dev applied.
 - Lab ZIP / code: GEN builds `courses/terraform/code/azure/build-the-modules-and-environments/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
 - Cloud resources: VNet, Container Apps environment, PostgreSQL Flexible B1ms · Cost per run: ~$0.40 per two-hour session; destroy the same day · Cleanup: `terraform destroy`, then check nothing is left (Azure Resource Graph on tag `Course=terraform-azure-masterclass`, `az group list`; purge soft-deleted Key Vaults/AI accounts)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
-- Depends on: 10.5, 11.4, 8.2 · Length guide: ~20 min · Priority: P2 · Owner: GEN · Status: requested
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 17.2 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Depends on: 10.5, 11.4, 8.2 (16.6 for the Terragrunt option) · Length guide: ~20 min · Priority: P2 · Owner: GEN · Status: requested
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 18.2 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-276 The pipeline: OIDC, tests, policy, AI review and approval (AWS)
-- Course / module / position: AI-Powered Terraform on AWS · Module 17 Capstone: an enterprise platform · lesson 17.3, after 17.2 · [new, proposed]
+- Course / module / position: AI-Powered Terraform on AWS · Module 18 Capstone: an enterprise platform · lesson 18.3, after 18.2 · [new, proposed]
 - Learning objectives: Run fmt, TFLint, tests and Checkov in the pipeline; Add the AI review comment; Promote dev to prod through approvals
 - Slides: owner's deck: none in the deck (new lesson) (PDF next to the PPTX, course standard) · Owner's repo: — (none in the owner's repo)
-- Live demonstration: The 13.1 pipeline extended per environment: PR → checks → plan → AI review → merge → dev apply → prod approval → prod apply.
+- Live demonstration: The 13.1 pipeline extended per environment: PR → checks → plan → AI review → merge → dev apply → prod approval → prod apply. With the Terragrunt option: the 16.8 workflow (affected units only).
 - Lab ZIP / code: `courses/terraform/code/terraform-with-github-action` (ready, validated), `courses/terraform/code/ai-terraform-prompts` (ready, validated); README with requirements, cost, steps, cleanup; `.tfvars.example` only
-- Cloud resources: none or free resources only · Cost per run: ~$0.20 (model calls; infra cost counted in 17.2) · Cleanup: `terraform destroy`, then check nothing is left (Resource Groups Tag Editor, tag `Course=terraform-aws-masterclass`; the README lists the exact check)
+- Cloud resources: none or free resources only · Cost per run: ~$0.20 (model calls; infra cost counted in 18.2) · Cleanup: `terraform destroy`, then check nothing is left (Resource Groups Tag Editor, tag `Course=terraform-aws-masterclass`; the README lists the exact check)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
-- Depends on: 13.1, 14.6, 12.2, 12.3 · Length guide: ~18 min · Priority: P2 · Owner: GEN · Status: requested
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 17.3 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Depends on: 13.1, 14.6, 12.2, 12.3 (16.8 for the Terragrunt option) · Length guide: ~18 min · Priority: P2 · Owner: GEN · Status: requested
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 18.3 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-277 The pipeline: OIDC, tests, policy, AI review and approval (Azure)
-- Course / module / position: AI-Powered Terraform on Azure · Module 17 Capstone: an enterprise platform · lesson 17.3, after 17.2 · [new, proposed]
+- Course / module / position: AI-Powered Terraform on Azure · Module 18 Capstone: an enterprise platform · lesson 18.3, after 18.2 · [new, proposed]
 - Learning objectives: Run fmt, TFLint, tests and Checkov in the pipeline; Add the AI review comment; Promote dev to prod through approvals
 - Slides: owner's deck: none in the deck (new lesson) (PDF next to the PPTX, course standard) · Owner's repo: — (none in the owner's repo)
 - Live demonstration: The same on the Azure pipeline with workload identity per environment.
 - Lab ZIP / code: `courses/terraform/code/azure/terraform-with-github-action` (ready, validated); README with requirements, cost, steps, cleanup; `.tfvars.example` only
 - Cloud resources: none or free resources only · Cost per run: ~$0.20 · Cleanup: `terraform destroy`, then check nothing is left (Azure Resource Graph on tag `Course=terraform-azure-masterclass`, `az group list`; purge soft-deleted Key Vaults/AI accounts)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
-- Depends on: 13.1, 14.6, 12.2, 12.3 · Length guide: ~18 min · Priority: P2 · Owner: GEN · Status: requested
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 17.3 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Depends on: 13.1, 14.6, 12.2, 12.3 (16.8 for the Terragrunt option) · Length guide: ~18 min · Priority: P2 · Owner: GEN · Status: requested
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 18.3 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-278 Operate it: drift, promotion and destroy (AWS)
-- Course / module / position: AI-Powered Terraform on AWS · Module 17 Capstone: an enterprise platform · lesson 17.4, after 17.3 · [new, proposed]
+- Course / module / position: AI-Powered Terraform on AWS · Module 18 Capstone: an enterprise platform · lesson 18.4, after 18.3 · [new, proposed]
 - Learning objectives: Detect drift with plan -refresh-only and a scheduled pipeline; Promote a module version to prod; Destroy everything and prove it is gone
 - Slides: owner's deck: none in the deck (new lesson) (PDF next to the PPTX, course standard) · Owner's repo: — (none in the owner's repo)
 - Live demonstration: A console change detected by the nightly drift job; a module tag promoted to prod; destroy prod then dev, state buckets last; a tag search shows nothing left.
 - Lab ZIP / code: GEN builds `courses/terraform/code/operate-it-drift-promotion-and-destroy/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
-- Cloud resources: none or free resources only · Cost per run: counted in 17.2 · Cleanup: `terraform destroy`, then check nothing is left (Resource Groups Tag Editor, tag `Course=terraform-aws-masterclass`; the README lists the exact check)
+- Cloud resources: none or free resources only · Cost per run: counted in 18.2 · Cleanup: `terraform destroy`, then check nothing is left (Resource Groups Tag Editor, tag `Course=terraform-aws-masterclass`; the README lists the exact check)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
-- Depends on: 17.3 · Length guide: ~12 min · Priority: P2 · Owner: GEN · Status: requested
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 17.4 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Depends on: 18.3 · Length guide: ~12 min · Priority: P2 · Owner: GEN · Status: requested
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 18.4 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-279 Operate it: drift, promotion and destroy (Azure)
-- Course / module / position: AI-Powered Terraform on Azure · Module 17 Capstone: an enterprise platform · lesson 17.4, after 17.3 · [new, proposed]
+- Course / module / position: AI-Powered Terraform on Azure · Module 18 Capstone: an enterprise platform · lesson 18.4, after 18.3 · [new, proposed]
 - Learning objectives: Detect drift with plan -refresh-only and a scheduled pipeline; Promote a module version to prod; Destroy everything and prove it is gone
 - Slides: owner's deck: none in the deck (new lesson) (PDF next to the PPTX, course standard) · Owner's repo: — (none in the owner's repo)
 - Live demonstration: The same with a portal change, a module tag promotion, destroy, and a Resource Graph query that shows nothing left.
 - Lab ZIP / code: GEN builds `courses/terraform/code/azure/operate-it-drift-promotion-and-destroy/`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
-- Cloud resources: none or free resources only · Cost per run: counted in 17.2 · Cleanup: `terraform destroy`, then check nothing is left (Azure Resource Graph on tag `Course=terraform-azure-masterclass`, `az group list`; purge soft-deleted Key Vaults/AI accounts)
+- Cloud resources: none or free resources only · Cost per run: counted in 18.2 · Cleanup: `terraform destroy`, then check nothing is left (Azure Resource Graph on tag `Course=terraform-azure-masterclass`, `az group list`; purge soft-deleted Key Vaults/AI accounts)
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
-- Depends on: 17.3 · Length guide: ~12 min · Priority: P2 · Owner: GEN · Status: requested
-- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 17.4 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Depends on: 18.3 · Length guide: ~12 min · Priority: P2 · Owner: GEN · Status: requested
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 18.4 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-280 Course wrap-up, final assessment and what to learn next (AWS)
-- Course / module / position: AI-Powered Terraform on AWS · Module 17 Capstone: an enterprise platform · lesson 17.5, after 17.4 · [new, proposed]
+- Course / module / position: AI-Powered Terraform on AWS · Module 18 Capstone: an enterprise platform · lesson 18.5, after 18.4 · [new, proposed]
 - Learning objectives: Review the skills gained; Take the final assessment; Choose the next course
 - Slides: owner's deck: none in the deck (new lesson) (PDF next to the PPTX, course standard) · Owner's repo: — (none in the owner's repo)
-- Live demonstration: Recap of the AWS path; final assessment (20 questions); next: AI-Powered Terragrunt on AWS (Terraform at scale), the AI for DevOps on AWS masterclass (its AI apps run on the infrastructure built here), n8n automation, and the Azure Terraform masterclass for multi-cloud.
+- Live demonstration: Recap of the AWS path; final assessment (20 questions); next: the AI for DevOps on AWS masterclass (its AI apps run on the infrastructure built here), n8n automation, and the Azure Terraform masterclass for multi-cloud.
 - Lab ZIP / code: no lab (wrap-up; final assessment JSON); README with requirements, cost, steps, cleanup; `.tfvars.example` only
 - Cloud resources: none or free resources only · Cost per run: $0 · Cleanup: nothing is created
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
-- Depends on: 17.4 · Length guide: ~6 min · Priority: P2 · Owner: GEN · Status: requested
-- Quiz: 3 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 17.5 ("Question N of 3 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Depends on: 18.4 · Length guide: ~6 min · Priority: P2 · Owner: GEN · Status: requested
+- Quiz: 3 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 18.5 ("Question N of 3 … A: …; B: …; or C: …?" / "The answer is X: …")
 
 #### CR-281 Course wrap-up, final assessment and what to learn next (Azure)
-- Course / module / position: AI-Powered Terraform on Azure · Module 17 Capstone: an enterprise platform · lesson 17.5, after 17.4 · [new, proposed]
+- Course / module / position: AI-Powered Terraform on Azure · Module 18 Capstone: an enterprise platform · lesson 18.5, after 18.4 · [new, proposed]
 - Learning objectives: Review the skills gained; Take the final assessment; Choose the next course
 - Slides: owner's deck: none in the deck (new lesson) (PDF next to the PPTX, course standard) · Owner's repo: — (none in the owner's repo)
-- Live demonstration: Recap of the Azure path; final assessment; next: AI-Powered Terragrunt on Azure (Terraform at scale), the AI for DevOps on Azure masterclass, n8n automation, and the AWS Terraform masterclass for multi-cloud.
+- Live demonstration: Recap of the Azure path; final assessment; next: the AI for DevOps on Azure masterclass, n8n automation, and the AWS Terraform masterclass for multi-cloud.
 - Lab ZIP / code: no lab (wrap-up; final assessment JSON); README with requirements, cost, steps, cleanup; `.tfvars.example` only
 - Cloud resources: none or free resources only · Cost per run: $0 · Cleanup: nothing is created
 - Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
-- Depends on: 17.4 · Length guide: ~6 min · Priority: P2 · Owner: GEN · Status: requested
-- Quiz: 3 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 17.5 ("Question N of 3 … A: …; B: …; or C: …?" / "The answer is X: …")
+- Depends on: 18.4 · Length guide: ~6 min · Priority: P2 · Owner: GEN · Status: requested
+- Quiz: 3 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 18.5 ("Question N of 3 … A: …; B: …; or C: …?" / "The answer is X: …")
 
-### CR-282 … CR-299 Terragrunt courses: AI-Powered Terragrunt on AWS / on Azure: Terraform at Scale (planned 2026-11-28)
-Owner: "we will also need Terragrunt and terraform course"; a separate third course (two listings, AWS and Azure, for
-self-contained certificates: `courses/terraform/TERRAFORM_MASTERCLASS_PLAN.md` § 12). Curriculum with every video's
-objectives, demo, code, cost, cleanup and quiz: `courses/terraform/TERRAGRUNT_CURRICULUM.md`; code:
-`courses/terraform/code/terragrunt/`. Requests are **module level** (shared videos one request; cloud videos one request per
-course). Foundation: the owner's deck slides 574–583 (+ 56–57, 620–622) and `aws-terraform/terragrunt/live`: use them,
-updated to Terragrunt 1.x. Versions: Terragrunt 1.x (1.2.3), Terraform 1.17.x, aws ~> 6.0 / azurerm ~> 5.0, `use_lockfile`.
-Budget: estimate, log, destroy; no owner pause; the $80/$100 alarms remain. The introduction video is the coordinator's
-premium introduction request (CR-300 onward). **Status: planning; the order waits for the owner's OK; not sent to GEN.**
+### CR-282 … CR-299: Terragrunt, folded into the Terraform masterclasses (owner 2026-11-28)
+"terragrunt should be added into AWS and Azure terraform course instead as it is part of terraform": no separate course.
+CR-282 … CR-295 are module 16 "Terraform at scale with Terragrunt" of both masterclasses (lessons 16.1–16.10; CR-282
+covers the shared 16.1–16.3); CR-293 and CR-296 … CR-299 are superseded ("folded into the Terraform masterclass"); the
+old lesson 9.4 (CR-202/203) is folded into module 16. Details per video: the curricula › 16.x; code: `courses/terraform/code/terragrunt/`.
 
-#### CR-282 Terragrunt module 1: Terragrunt 1.x essentials (shared videos)
-- Course / module / position: Terragrunt AWS + Azure (shared videos) · Module 1 · lessons 1.1, 1.2, 1.3, 1.4, 1.5, 1.6 in this order
-- Versions: Terragrunt 1.x (checked 1.2.3) · Terraform 1.17.x · AWS provider ~> 6.0 / azurerm ~> 5.0 · S3 `use_lockfile` (no DynamoDB) / Azure blob lease
-- Videos (objectives, demo, code, resources, cost, cleanup and the quiz with answers for each: `courses/terraform/TERRAGRUNT_CURRICULUM.md` › the lesson id):
-  - **1.1 Why Terragrunt: the repetition problem in big Terraform estates** [owner original] · ~8 min · slides slides 576–577 · objectives: Name the repetition Terraform leaves in multi-environment code (backends, providers, inputs); Explain units and the live/modules split; Decide when Terragrunt is worth it · demo: The owner's slide 576 explanation with a neutral example: three environment folders of copy-pasted Terraform, then the same with one module, three small terragrunt.hcl files and one root.hcl. · code: GEN builds it in `courses/terraform/code/terragrunt/` (neutral providers) · cost: $0 · quiz: 3 questions
-  - **1.2 Install Terragrunt 1.x and pin versions** [owner original, updated] · ~8 min · slides slides 56–57 · objectives: Install Terragrunt 1.2.x with a checksum check; Pin Terraform and Terragrunt versions per repo; Know the 0.x to 1.x renames · demo: The owner's install steps (slides 56–57) with Terragrunt 1.2.3 and Terraform 1.17.2, checksum verification, mise or tgenv pins, terraform_version_constraint / terragrunt_version_constraint; the renames: run-all → run --all, terragrunt.hcl root → root.hcl, hclfmt → hcl fmt. · code: GEN builds it in `courses/terraform/code/terragrunt/` (neutral providers) · cost: $0 · quiz: 3 questions
-  - **1.3 Units, root.hcl and include** [owner original, updated] · ~10 min · slides slides 580–582 · objectives: Write a unit with terraform.source and inputs; Include a root.hcl with find_in_parent_folders("root.hcl"); Expose the root's locals to a unit · demo: The owner's development/vpc unit (slide 580) rebuilt with local_file and random_pet modules: source with the double slash, include "root" with expose, inputs; terragrunt render to see the final configuration. · code: GEN builds it in `courses/terraform/code/terragrunt/` (neutral providers) · cost: $0 · quiz: 3 questions
-  - **1.4 Inputs, locals and the common.yaml convention** [owner original] · ~9 min · slides slides 578–582 · objectives: Pass inputs that become TF_VAR values; Load the owner's common.yaml with yamldecode; Build names from assetid, environment and project · demo: The owner's common.yaml (assetid 2560, environment, project del) loaded in root.hcl and used for names like 2560-dev-del-*, the same convention as the Terraform masterclass naming lesson. · code: GEN builds it in `courses/terraform/code/terragrunt/` (neutral providers) · cost: $0 · quiz: 3 questions
-  - **1.5 Generate blocks: providers and versions once** [new, proposed] · ~8 min · slides none in the deck (new lesson) · objectives: Generate provider.tf and versions.tf from root.hcl; Use if_exists safely; Keep modules free of provider configuration · demo: A generate "provider" block with a neutral provider, then if_exists = "overwrite_terragrunt" vs "skip"; why modules must not configure providers themselves. · code: GEN builds it in `courses/terraform/code/terragrunt/` (neutral providers) · cost: $0 · quiz: 3 questions
-  - **1.6 The Terragrunt 1.x CLI: run, run --all, find, list and dag graph** [new, proposed] · ~10 min · slides none in the deck (new lesson) · objectives: Run one unit and all units; List and find units and their dependencies; Draw the dependency graph · demo: terragrunt run plan, run --all plan, find, list --dag, dag graph (DOT), --filter and --parallelism on the course's neutral live tree. · code: GEN builds it in `courses/terraform/code/terragrunt/` (neutral providers) · cost: $0 · quiz: 3 questions
-- Lab ZIP per lesson: the code folder, README with cost and cleanup (`terragrunt run --all destroy` + tag search), `.tfvars.example`/`common.yaml` with placeholders only
-- Priority: P2 · Owner: GEN · Status: requested (order waits for the owner's OK)
+#### CR-282 Why Terragrunt, and installing Terragrunt 1.x (shared)
+- Course / module / position: Terraform AWS + Azure (shared video) · Module 16 Terraform at scale with Terragrunt · lesson 16.1, after 15.4 · [owner original, updated] · one video for both courses
+- Learning objectives: Name the repetition Terraform leaves across environments (backends, providers, inputs); Explain units and the live/modules split; Install a pinned Terragrunt 1.x with a checksum check
+- Slides: owner's deck: slides 574–577, 56–57 (PDF next to the PPTX, course standard) · Owner's repo: `aws-terraform/terragrunt/README.md`
+- Live demonstration: The owner's slides 576–577 with a neutral example: three environment folders of copy-pasted Terraform, then one module, three small terragrunt.hcl files and one root.hcl. Install Terragrunt 1.2.3 with checksum verification and pin terraform_version_constraint / terragrunt_version_constraint; the 1.x renames (run-all → run --all, root terragrunt.hcl → root.hcl, hclfmt → hcl fmt).
+- Lab ZIP / code: GEN builds `courses/terraform/code/shared/why-terragrunt-and-installing-terragrunt-1-x/` (cloud-neutral providers: local, random, terraform_data); README with requirements, cost, steps, cleanup; `.tfvars.example` only
+- Cloud resources: none (local, random, terraform_data providers) · Cost per run: $0 (cloud-neutral demo, runs locally) · Cleanup: `terraform destroy` (local files only); nothing in any cloud
+- Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries · re-recorded on these versions (no 0.12/1.0 syntax)
+- Depends on: 10.5, 9.3 · Length guide: ~9 min · Priority: P2 · Owner: GEN · Status: requested
+- Notes: Outdated: the deck links the 0.x compatibility table and run-all; Terragrunt is 1.x (v1.2.3, 2026-11-25).
+- Quiz: 3 spoken questions with answers in both curricula › 16.1 ("Question N of 3 … A: …; B: …; or C: …?" / "The answer is X: …")
+- **Also in this request: lesson 16.2 Units, root.hcl, include, inputs and the common.yaml convention** · ~12 min · slides slides 578–582 · objectives: Write a unit with terraform.source and inputs; Include root.hcl with find_in_parent_folders("root.hcl") and expose its locals; Build names from the owner's common.yaml (assetid, environment, project) · demo: The owner's development/vpc unit (slide 580) rebuilt with neutral modules: source with the double slash, include "root" with expose, inputs that become TF_VAR values, the owner's common.yaml loaded with yamldecode and names like 2560-dev-del-*; terragrunt render to see the final configuration. · code: GEN builds `courses/terraform/code/shared/units-root-hcl-include-inputs-and-the-common-yam/` (cloud-neutral providers: local, random, terraform_data) · quiz: 3 questions in both curricula › 16.2
+- **Also in this request: lesson 16.3 Generate blocks and the Terragrunt CLI** · ~10 min · slides none in the deck (new lesson) · objectives: Generate provider and versions files once from root.hcl; Run one unit or all units; List units and draw the dependency graph · demo: generate "provider" with if_exists = "overwrite_terragrunt"; terragrunt run plan, run --all plan, find, list --dag, dag graph, --filter and --parallelism on a neutral live tree. Optional: the unit-generation prompt (an AI assistant drafts a unit; hcl validate and render check it), building on lesson 14.2. · code: `courses/terraform/code/terragrunt/ai/generate-unit.md` · quiz: 3 questions in both curricula › 16.3
 
-#### CR-283 Terragrunt module 2: Remote state generation (AWS course)
-- Course / module / position: AI-Powered Terragrunt on AWS: Terraform at Scale · Module 2 · lessons 2.1, 2.2 in this order
-- Versions: Terragrunt 1.x (checked 1.2.3) · Terraform 1.17.x · AWS provider ~> 6.0 / azurerm ~> 5.0 · S3 `use_lockfile` (no DynamoDB) / Azure blob lease
-- Videos (objectives, demo, code, resources, cost, cleanup and the quiz with answers for each: `courses/terraform/TERRAGRUNT_CURRICULUM.md` › the lesson id):
-  - **2.1 Generate the backend for every unit** [owner original, updated] · ~12 min · slides slides 578–579 · objectives: Define remote_state once in root.hcl; Give every unit its own state key with path_relative_to_include(); Show locking with two runs · demo: Lesson code: backend "s3" generated with use_lockfile = true and a key per environment and unit (the owner's DynamoDB table removed); two applies at once show the lock. · code: `courses/terraform/code/terragrunt/aws/root.hcl` (ready, validated) · cost: ~$0 · quiz: 4 questions
-  - **2.2 Bootstrap and migrate state with terragrunt backend** [new, proposed] · ~9 min · slides none in the deck (new lesson) · objectives: Bootstrap the state store with terragrunt backend bootstrap; Move a unit's state with backend migrate; Delete state only on purpose · demo: terragrunt backend bootstrap creating a versioned, encrypted bucket; backend migrate when a unit is renamed; why --backend-bootstrap stays off in CI. · code: GEN builds it in `courses/terraform/code/terragrunt/` (aws) · cost: ~$0 · quiz: 4 questions
-- Lab ZIP per lesson: the code folder, README with cost and cleanup (`terragrunt run --all destroy` + tag search), `.tfvars.example`/`common.yaml` with placeholders only
-- Priority: P2 · Owner: GEN · Status: requested (order waits for the owner's OK)
+#### CR-283 Generated remote state with native locking (AWS)
+- Course / module / position: AI-Powered Terraform on AWS · Module 16 Terraform at scale with Terragrunt · lesson 16.4, after 16.3 · [owner original, updated]
+- Learning objectives: Define remote_state once in root.hcl; Give every unit its own key with path_relative_to_include(); Bootstrap or migrate state with terragrunt backend when a unit moves
+- Slides: owner's deck: slides 578–579 (PDF next to the PPTX, course standard) · Owner's repo: `aws-terraform/terragrunt/live/development/{terragrunt.hcl,backend.tf}`
+- Live demonstration: Lesson code: backend "s3" generated with use_lockfile = true and a key per environment and unit (the owner's DynamoDB table removed), on the state bucket from lesson 8.2; terragrunt backend migrate after renaming a unit.
+- Lab ZIP / code: `courses/terraform/code/terragrunt/aws/root.hcl` (ready, validated); README with requirements, cost, steps, cleanup; `.tfvars.example` only
+- Cloud resources: S3 state bucket (from 8.2), SSM parameters · Cost per run: ~$0 · Cleanup: `terragrunt run --all destroy` in each environment (production first), then a tag search on `Course=terragrunt-aws` shows nothing
+- Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries · re-recorded on these versions (no 0.12/1.0 syntax)
+- Depends on: 8.2, 16.2 · Length guide: ~12 min · Priority: P2 · Owner: GEN · Status: requested
+- Notes: Outdated: the owner's root config sets dynamodb_table (deprecated since Terraform 1.11); replaced by use_lockfile = true.
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 16.4 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
-#### CR-284 Terragrunt module 2: Remote state generation (Azure course)
-- Course / module / position: AI-Powered Terragrunt on Azure: Terraform at Scale · Module 2 · lessons 2.1, 2.2 in this order
-- Versions: Terragrunt 1.x (checked 1.2.3) · Terraform 1.17.x · AWS provider ~> 6.0 / azurerm ~> 5.0 · S3 `use_lockfile` (no DynamoDB) / Azure blob lease
-- Videos (objectives, demo, code, resources, cost, cleanup and the quiz with answers for each: `courses/terraform/TERRAGRUNT_CURRICULUM.md` › the lesson id):
-  - **2.1 Generate the backend for every unit** [owner original, updated] · ~12 min · slides slides 578–579 · objectives: Define remote_state once in root.hcl; Give every unit its own state key with path_relative_to_include(); Show locking with two runs · demo: Lesson code: backend "azurerm" generated with use_azuread_auth and a key per environment and unit; blob lease locking. · code: `courses/terraform/code/terragrunt/azure/root.hcl` (ready, validated) · cost: ~$0 · quiz: 4 questions
-  - **2.2 Bootstrap and migrate state with terragrunt backend** [new, proposed] · ~9 min · slides none in the deck (new lesson) · objectives: Bootstrap the state store with terragrunt backend bootstrap; Move a unit's state with backend migrate; Delete state only on purpose · demo: The state storage account created by the masterclass bootstrap; backend migrate after renaming a unit folder. · code: GEN builds it in `courses/terraform/code/terragrunt/` (azure) · cost: ~$0 · quiz: 4 questions
-- Lab ZIP per lesson: the code folder, README with cost and cleanup (`terragrunt run --all destroy` + tag search), `.tfvars.example`/`common.yaml` with placeholders only
-- Priority: P2 · Owner: GEN · Status: requested (order waits for the owner's OK)
+#### CR-284 Generated remote state with native locking (Azure)
+- Course / module / position: AI-Powered Terraform on Azure · Module 16 Terraform at scale with Terragrunt · lesson 16.4, after 16.3 · [owner original, updated]
+- Learning objectives: Define remote_state once in root.hcl; Give every unit its own key with path_relative_to_include(); Bootstrap or migrate state with terragrunt backend when a unit moves
+- Slides: owner's deck: slides 578–579 (PDF next to the PPTX, course standard) · Owner's repo: no Azure exercise in the owner's repo (mirrors `aws-terraform/terragrunt/live/development/{terragrunt.hcl,backend.tf}`)
+- Live demonstration: Lesson code: backend "azurerm" generated with use_azuread_auth and a key per environment and unit (blob lease locking), on the storage account from lesson 8.2; backend migrate after renaming a unit.
+- Lab ZIP / code: `courses/terraform/code/terragrunt/azure/root.hcl` (ready, validated); README with requirements, cost, steps, cleanup; `.tfvars.example` only
+- Cloud resources: Storage account and container (from 8.2) · Cost per run: ~$0 · Cleanup: `terragrunt run --all destroy` in each environment (production first), then a tag search on `Course=terragrunt-azure` shows nothing
+- Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries · re-recorded on these versions (no 0.12/1.0 syntax)
+- Depends on: 8.2, 16.2 · Length guide: ~12 min · Priority: P2 · Owner: GEN · Status: requested
+- Notes: Outdated: the owner's root config sets dynamodb_table (deprecated since Terraform 1.11); replaced by use_lockfile = true.
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 16.4 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
-#### CR-285 Terragrunt module 3: Dependencies and orchestration (shared videos)
-- Course / module / position: Terragrunt AWS + Azure (shared videos) · Module 3 · lessons 3.1, 3.2, 3.3 in this order
-- Versions: Terragrunt 1.x (checked 1.2.3) · Terraform 1.17.x · AWS provider ~> 6.0 / azurerm ~> 5.0 · S3 `use_lockfile` (no DynamoDB) / Azure blob lease
-- Videos (objectives, demo, code, resources, cost, cleanup and the quiz with answers for each: `courses/terraform/TERRAGRUNT_CURRICULUM.md` › the lesson id):
-  - **3.1 dependency blocks and mock outputs** [owner original, updated] · ~10 min · slides slide 583 · objectives: Read another unit's outputs with a dependency block; Plan before the dependency exists with mock outputs; Limit mocks to safe commands · demo: The owner's slide 583 (an RDS security group depending on the VPC) rebuilt with neutral units: dependency "network", outputs, mock_outputs with mock_outputs_allowed_terraform_commands = ["init", "validate", "plan"]. · code: GEN builds it in `courses/terraform/code/terragrunt/` (neutral providers) · cost: $0 · quiz: 3 questions
-  - **3.2 run --all: order, filters, the affected units and parallelism** [new, proposed] · ~10 min · slides none in the deck (new lesson) · objectives: Predict the run order from the DAG; Run only what a change affects with --filter-affected; Destroy in reverse order safely · demo: run --all plan on the neutral tree, the order printed by list --dag, --filter-affected after a commit, run --all destroy in reverse order, --queue-ignore-dag-order and why not to use it. · code: GEN builds it in `courses/terraform/code/terragrunt/` (neutral providers) · cost: $0 · quiz: 3 questions
-  - **3.3 Hooks, errors and retries** [new, proposed] · ~8 min · slides none in the deck (new lesson) · objectives: Run before and after hooks (fmt, tflint, checkov); Retry known transient errors; Ignore nothing silently · demo: before_hook running terraform fmt -check and TFLint, an after_hook posting a message, the errors block with retry rules for a throttling error. · code: GEN builds it in `courses/terraform/code/terragrunt/` (neutral providers) · cost: $0 · quiz: 3 questions
-- Lab ZIP per lesson: the code folder, README with cost and cleanup (`terragrunt run --all destroy` + tag search), `.tfvars.example`/`common.yaml` with placeholders only
-- Priority: P2 · Owner: GEN · Status: requested (order waits for the owner's OK)
+#### CR-285 Dependencies, mock outputs and run --all (shared)
+- Course / module / position: Terraform AWS + Azure (shared video) · Module 16 Terraform at scale with Terragrunt · lesson 16.5, after 16.4 · [owner original, updated] · one video for both courses
+- Learning objectives: Read another unit's outputs with a dependency block; Plan before the dependency exists with mock outputs; Predict the run --all order, run only affected units, and use hooks for checks
+- Slides: owner's deck: slide 583 (PDF next to the PPTX, course standard) · Owner's repo: `aws-terraform/terragrunt/live/development/eks-control-plane/terragrunt.hcl`
+- Live demonstration: The owner's slide 583 (a database security group depending on the VPC) with neutral units: dependency "network", mock_outputs limited to init/validate/plan, run --all plan and destroy order, --filter-affected after a commit, a before_hook running fmt and TFLint, an errors block retrying a throttling error.
+- Lab ZIP / code: GEN builds `courses/terraform/code/shared/dependencies-mock-outputs-and-run-all/` (cloud-neutral providers: local, random, terraform_data); README with requirements, cost, steps, cleanup; `.tfvars.example` only
+- Cloud resources: none (local, random, terraform_data providers) · Cost per run: $0 (cloud-neutral demo, runs locally) · Cleanup: `terraform destroy` (local files only); nothing in any cloud
+- Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries · re-recorded on these versions (no 0.12/1.0 syntax)
+- Depends on: 16.4 · Length guide: ~12 min · Priority: P2 · Owner: GEN · Status: requested
+- Notes: Improve: the owner's example uses dependencies { paths } only; dependency blocks also pass outputs.
+- Quiz: 3 spoken questions with answers in both curricula › 16.5 ("Question N of 3 … A: …; B: …; or C: …?" / "The answer is X: …")
 
-#### CR-286 Terragrunt module 4: Environments and the multi-account / multi-subscription layout (AWS course)
-- Course / module / position: AI-Powered Terragrunt on AWS: Terraform at Scale · Module 4 · lessons 4.1, 4.2, 4.3 in this order
-- Versions: Terragrunt 1.x (checked 1.2.3) · Terraform 1.17.x · AWS provider ~> 6.0 / azurerm ~> 5.0 · S3 `use_lockfile` (no DynamoDB) / Azure blob lease
-- Videos (objectives, demo, code, resources, cost, cleanup and the quiz with answers for each: `courses/terraform/TERRAGRUNT_CURRICULUM.md` › the lesson id):
-  - **4.1 The live tree: environments, regions and units** [owner original, updated] · ~12 min · slides slides 576–582 · objectives: Lay out live/<environment>/<unit>; Keep environment values in common.yaml; Add an environment by copying four small files · demo: Lesson code: development, staging and production, each with common.yaml (assetid, environment, project, region, account_id) and network/app units; terragrunt dag graph. · code: `courses/terraform/code/terragrunt/aws/live` (ready, validated) · cost: $0 · quiz: 4 questions
-  - **4.2 One account or subscription per environment** [new, proposed] · ~12 min · slides slides 447–458 (masterclass) · objectives: Generate a provider that assumes the environment's role or targets its subscription; Guard against the wrong account; Explain why prod is isolated · demo: The generated provider with assume_role per environment and allowed_account_ids; AWS Organizations layout explained; a deliberate wrong account id fails the plan. · code: `courses/terraform/code/terragrunt/aws/root.hcl` (ready, validated) · cost: $0 · quiz: 4 questions
-  - **4.3 Promote a module version from dev to staging to prod** [new, proposed] · ~10 min · slides none in the deck (new lesson) · objectives: Source modules by Git tag; Promote a tag one environment at a time; Roll back by moving back a tag · demo: The network module tagged v1.1.0, used by development, then staging, then production; a bad change rolled back to v1.0.0. · code: GEN builds it in `courses/terraform/code/terragrunt/` (aws) · cost: $0 · quiz: 4 questions
-- Lab ZIP per lesson: the code folder, README with cost and cleanup (`terragrunt run --all destroy` + tag search), `.tfvars.example`/`common.yaml` with placeholders only
-- Priority: P2 · Owner: GEN · Status: requested (order waits for the owner's OK)
+#### CR-286 The live layout: environments, accounts and subscriptions (AWS)
+- Course / module / position: AI-Powered Terraform on AWS · Module 16 Terraform at scale with Terragrunt · lesson 16.6, after 16.5 · [owner original, updated]
+- Learning objectives: Lay out live/<environment>/<unit> with common.yaml per environment; Generate a provider that targets the environment's account or subscription; Promote a module version from development to staging to production
+- Slides: owner's deck: slides 576–582 (PDF next to the PPTX, course standard) · Owner's repo: `aws-terraform/terragrunt/live/{development,staging,production}`
+- Live demonstration: Lesson code: development, staging and production, each with common.yaml (assetid, environment, project, region, account_id, deploy role) and network/app units; the generated provider with assume_role and allowed_account_ids; a wrong account fails the plan; a module tag promoted one environment at a time.
+- Lab ZIP / code: `courses/terraform/code/terragrunt/aws/live` (ready, validated); README with requirements, cost, steps, cleanup; `.tfvars.example` only
+- Cloud resources: VPC, subnets, IGW, security groups, SSM parameters (all free) · Cost per run: $0 · Cleanup: `terragrunt run --all destroy` in each environment (production first), then a tag search on `Course=terragrunt-aws` shows nothing
+- Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries · re-recorded on these versions (no 0.12/1.0 syntax)
+- Depends on: 16.4, 9.2 · Length guide: ~14 min · Priority: P2 · Owner: GEN · Status: requested
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 16.6 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
-#### CR-287 Terragrunt module 4: Environments and the multi-account / multi-subscription layout (Azure course)
-- Course / module / position: AI-Powered Terragrunt on Azure: Terraform at Scale · Module 4 · lessons 4.1, 4.2, 4.3 in this order
-- Versions: Terragrunt 1.x (checked 1.2.3) · Terraform 1.17.x · AWS provider ~> 6.0 / azurerm ~> 5.0 · S3 `use_lockfile` (no DynamoDB) / Azure blob lease
-- Videos (objectives, demo, code, resources, cost, cleanup and the quiz with answers for each: `courses/terraform/TERRAGRUNT_CURRICULUM.md` › the lesson id):
-  - **4.1 The live tree: environments, regions and units** [owner original, updated] · ~12 min · slides slides 576–582 · objectives: Lay out live/<environment>/<unit>; Keep environment values in common.yaml; Add an environment by copying four small files · demo: Lesson code: the same tree with subscription_id, location and the state storage account in each common.yaml. · code: `courses/terraform/code/terragrunt/azure/live` (ready, validated) · cost: $0 · quiz: 4 questions
-  - **4.2 One account or subscription per environment** [new, proposed] · ~12 min · slides slides 447–458 (masterclass) · objectives: Generate a provider that assumes the environment's role or targets its subscription; Guard against the wrong account; Explain why prod is isolated · demo: The generated provider with subscription_id per environment; management groups explained; a wrong subscription fails the guard. · code: `courses/terraform/code/terragrunt/azure/root.hcl` (ready, validated) · cost: $0 · quiz: 4 questions
-  - **4.3 Promote a module version from dev to staging to prod** [new, proposed] · ~10 min · slides none in the deck (new lesson) · objectives: Source modules by Git tag; Promote a tag one environment at a time; Roll back by moving back a tag · demo: The same promotion on the Azure tree. · code: GEN builds it in `courses/terraform/code/terragrunt/` (azure) · cost: $0 · quiz: 4 questions
-- Lab ZIP per lesson: the code folder, README with cost and cleanup (`terragrunt run --all destroy` + tag search), `.tfvars.example`/`common.yaml` with placeholders only
-- Priority: P2 · Owner: GEN · Status: requested (order waits for the owner's OK)
+#### CR-287 The live layout: environments, accounts and subscriptions (Azure)
+- Course / module / position: AI-Powered Terraform on Azure · Module 16 Terraform at scale with Terragrunt · lesson 16.6, after 16.5 · [owner original, updated]
+- Learning objectives: Lay out live/<environment>/<unit> with common.yaml per environment; Generate a provider that targets the environment's account or subscription; Promote a module version from development to staging to production
+- Slides: owner's deck: slides 576–582 (PDF next to the PPTX, course standard) · Owner's repo: no Azure exercise in the owner's repo (mirrors `aws-terraform/terragrunt/live/{development,staging,production}`)
+- Live demonstration: Lesson code: the same tree with subscription_id, location and the state storage account in each common.yaml; the generated provider per subscription; a module tag promoted one environment at a time.
+- Lab ZIP / code: `courses/terraform/code/terragrunt/azure/live` (ready, validated); README with requirements, cost, steps, cleanup; `.tfvars.example` only
+- Cloud resources: Resource groups, VNets, subnets, NSGs (all free) · Cost per run: $0 · Cleanup: `terragrunt run --all destroy` in each environment (production first), then a tag search on `Course=terragrunt-azure` shows nothing
+- Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries · re-recorded on these versions (no 0.12/1.0 syntax)
+- Depends on: 16.4, 9.2 · Length guide: ~14 min · Priority: P2 · Owner: GEN · Status: requested
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 16.6 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
-#### CR-288 Terragrunt module 5: Catalogs and stacks (shared videos)
-- Course / module / position: Terragrunt AWS + Azure (shared videos) · Module 5 · lessons 5.1, 5.2, 5.3 in this order
-- Versions: Terragrunt 1.x (checked 1.2.3) · Terraform 1.17.x · AWS provider ~> 6.0 / azurerm ~> 5.0 · S3 `use_lockfile` (no DynamoDB) / Azure blob lease
-- Videos (objectives, demo, code, resources, cost, cleanup and the quiz with answers for each: `courses/terraform/TERRAGRUNT_CURRICULUM.md` › the lesson id):
-  - **5.1 A module catalog and scaffold** [new, proposed] · ~8 min · slides none in the deck (new lesson) · objectives: Organise modules and unit templates as a catalog; Start a unit with terragrunt scaffold; Browse it with terragrunt catalog · demo: The course modules folder as a catalog, terragrunt scaffold for a new unit, terragrunt catalog to browse, and versioning the catalog repo. · code: GEN builds it in `courses/terraform/code/terragrunt/` (neutral providers) · cost: $0 · quiz: 3 questions
-  - **5.2 Stacks: an environment from one terragrunt.stack.hcl** [new, proposed] · ~12 min · slides none in the deck (new lesson) · objectives: Write unit blocks with source, path and values; Generate and run a stack; Read values inside a unit template · demo: The course's production stack: unit "network" and unit "app" with values, terragrunt stack generate (.terragrunt-stack/), stack run plan, stack output, stack clean. · code: `courses/terraform/code/terragrunt/aws/stacks/production` (ready, validated), `courses/terraform/code/terragrunt/azure/stacks/production` (ready, validated) · cost: $0 · quiz: 3 questions
-  - **5.3 Move a live tree to stacks without destroying anything** [new, proposed] · ~10 min · slides none in the deck (new lesson) · objectives: Keep state keys stable while switching to stacks; Use backend migrate where keys change; Prove the change with a no-op plan · demo: The development tree turned into a stack: compare state keys, migrate where the path changes, and end with plans that show no changes. · code: GEN builds it in `courses/terraform/code/terragrunt/` (neutral providers) · cost: $0 · quiz: 3 questions
-- Lab ZIP per lesson: the code folder, README with cost and cleanup (`terragrunt run --all destroy` + tag search), `.tfvars.example`/`common.yaml` with placeholders only
-- Priority: P2 · Owner: GEN · Status: requested (order waits for the owner's OK)
+#### CR-288 Catalogs and stacks (shared)
+- Course / module / position: Terraform AWS + Azure (shared video) · Module 16 Terraform at scale with Terragrunt · lesson 16.7, after 16.6 · [new, proposed] · one video for both courses
+- Learning objectives: Keep modules and unit templates in a versioned catalog (scaffold, catalog); Build an environment from one terragrunt.stack.hcl; Move a live tree to stacks with no-change plans
+- Slides: owner's deck: none in the deck (new lesson) (PDF next to the PPTX, course standard) · Owner's repo: — (none in the owner's repo)
+- Live demonstration: The course catalog, terragrunt scaffold, then the production stack: unit "network" and unit "app" with values, stack generate (.terragrunt-stack/), stack run plan, stack output; moving development to a stack while keeping state keys stable.
+- Lab ZIP / code: `courses/terraform/code/terragrunt/aws/stacks/production`, `courses/terraform/code/terragrunt/azure/stacks/production`; README with requirements, cost, steps, cleanup; `.tfvars.example` only
+- Cloud resources: none (local, random, terraform_data providers) · Cost per run: $0 (cloud-neutral demo, runs locally) · Cleanup: `terraform destroy` (local files only); nothing in any cloud
+- Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
+- Depends on: 16.6 · Length guide: ~14 min · Priority: P2 · Owner: GEN · Status: requested
+- Quiz: 3 spoken questions with answers in both curricula › 16.7 ("Question N of 3 … A: …; B: …; or C: …?" / "The answer is X: …")
 
-#### CR-289 Terragrunt module 6: CI/CD with OIDC (AWS course)
-- Course / module / position: AI-Powered Terragrunt on AWS: Terraform at Scale · Module 6 · lessons 6.1, 6.2, 6.3 in this order
-- Versions: Terragrunt 1.x (checked 1.2.3) · Terraform 1.17.x · AWS provider ~> 6.0 / azurerm ~> 5.0 · S3 `use_lockfile` (no DynamoDB) / Azure blob lease
-- Videos (objectives, demo, code, resources, cost, cleanup and the quiz with answers for each: `courses/terraform/TERRAGRUNT_CURRICULUM.md` › the lesson id):
-  - **6.1 Plan affected units on every pull request** [new, proposed] · ~14 min · slides slides 614–616 (masterclass) · objectives: Sign in with OIDC from GitHub Actions; Plan only affected units with --filter-affected; Post the plan on the pull request · demo: Lesson code: the plan workflow with configure-aws-credentials (plan role), Terragrunt installed with a checksum, hcl fmt --check, run --all --filter-affected plan, a PR comment. · code: `courses/terraform/code/terragrunt/.github/workflows/terragrunt-plan.yml` (ready, validated) · cost: $0 · quiz: 4 questions
-  - **6.2 Apply environment by environment with approvals** [new, proposed] · ~12 min · slides none in the deck (new lesson) · objectives: Apply after merge one environment at a time; Require a reviewer per environment; Stop on the first failure · demo: Lesson code: the apply workflow with a matrix development → staging → production (max-parallel 1), each a GitHub environment with a required reviewer and its own role. · code: `courses/terraform/code/terragrunt/.github/workflows/terragrunt-apply.yml` (ready, validated) · cost: $0 · quiz: 4 questions
-  - **6.3 Terragrunt in Jenkins** [owner original, updated] · ~10 min · slides slides 620–622 · objectives: Run run --all plan and apply from a Jenkinsfile; Use the agent's role or managed identity; Gate apply with an input step · demo: A Jenkinsfile for the owner's Jenkins (masterclass lesson 11.7): instance profile credentials, plan, input, apply per environment. · code: GEN builds it in `courses/terraform/code/terragrunt/` (aws) · cost: ~$0.10 · quiz: 4 questions
-- Lab ZIP per lesson: the code folder, README with cost and cleanup (`terragrunt run --all destroy` + tag search), `.tfvars.example`/`common.yaml` with placeholders only
-- Priority: P2 · Owner: GEN · Status: requested (order waits for the owner's OK)
+#### CR-289 Terragrunt in CI: affected units and environment approvals (AWS)
+- Course / module / position: AI-Powered Terraform on AWS · Module 16 Terraform at scale with Terragrunt · lesson 16.8, after 16.7 · [new, proposed]
+- Learning objectives: Plan only affected units on a pull request with --filter-affected; Apply environment by environment behind approvals; Run the same from Jenkins
+- Slides: owner's deck: slides 620–622 (PDF next to the PPTX, course standard) · Owner's repo: `aws-terraform/terraform-concepts/terraform-with-jenkins-and-terragrunt (README)`
+- Live demonstration: Lesson code on top of the 13.1 OIDC roles: plan workflow (Terragrunt installed with a checksum, hcl fmt --check, run --all --filter-affected plan, PR comment) and apply workflow (development → staging → production, one at a time, a reviewer per environment); the owner's Jenkins + Terragrunt variant (slides 620–622) as a Jenkinsfile.
+- Lab ZIP / code: `courses/terraform/code/terragrunt/.github/workflows/terragrunt-plan.yml` (ready, validated), `courses/terraform/code/terragrunt/.github/workflows/terragrunt-apply.yml` (ready, validated); README with requirements, cost, steps, cleanup; `.tfvars.example` only
+- Cloud resources: none or free resources only · Cost per run: $0 (Jenkins variant ~$0.10–0.15 if the 11.7 server is running) · Cleanup: `terragrunt run --all destroy` in each environment (production first), then a tag search on `Course=terragrunt-aws` shows nothing
+- Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
+- Depends on: 13.1, 16.6 · Length guide: ~14 min · Priority: P2 · Owner: GEN · Status: requested
+- Notes: Gap: the owner's Jenkins + Terragrunt folder has no Jenkinsfile; written new. OIDC itself is taught in 13.1 and not repeated.
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 16.8 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
-#### CR-290 Terragrunt module 6: CI/CD with OIDC (Azure course)
-- Course / module / position: AI-Powered Terragrunt on Azure: Terraform at Scale · Module 6 · lessons 6.1, 6.2, 6.3 in this order
-- Versions: Terragrunt 1.x (checked 1.2.3) · Terraform 1.17.x · AWS provider ~> 6.0 / azurerm ~> 5.0 · S3 `use_lockfile` (no DynamoDB) / Azure blob lease
-- Videos (objectives, demo, code, resources, cost, cleanup and the quiz with answers for each: `courses/terraform/TERRAGRUNT_CURRICULUM.md` › the lesson id):
-  - **6.1 Plan affected units on every pull request** [new, proposed] · ~14 min · slides slides 614–616 (masterclass) · objectives: Sign in with OIDC from GitHub Actions; Plan only affected units with --filter-affected; Post the plan on the pull request · demo: The Azure variant: azure/login with the plan identity's federated credential, ARM_USE_OIDC, the same affected-units plan. · code: `courses/terraform/code/terragrunt/.github/workflows/terragrunt-plan.yml` (ready, validated) · cost: $0 · quiz: 4 questions
-  - **6.2 Apply environment by environment with approvals** [new, proposed] · ~12 min · slides none in the deck (new lesson) · objectives: Apply after merge one environment at a time; Require a reviewer per environment; Stop on the first failure · demo: The same with one managed identity per environment and its federated credential (environment:<name>). · code: `courses/terraform/code/terragrunt/.github/workflows/terragrunt-apply.yml` (ready, validated) · cost: $0 · quiz: 4 questions
-  - **6.3 Terragrunt in Jenkins** [owner original, updated] · ~10 min · slides slides 620–622 · objectives: Run run --all plan and apply from a Jenkinsfile; Use the agent's role or managed identity; Gate apply with an input step · demo: The same on the Azure Jenkins VM with its managed identity (ARM_USE_MSI). · code: GEN builds it in `courses/terraform/code/terragrunt/` (azure) · cost: ~$0.15 · quiz: 4 questions
-- Lab ZIP per lesson: the code folder, README with cost and cleanup (`terragrunt run --all destroy` + tag search), `.tfvars.example`/`common.yaml` with placeholders only
-- Priority: P2 · Owner: GEN · Status: requested (order waits for the owner's OK)
+#### CR-290 Terragrunt in CI: affected units and environment approvals (Azure)
+- Course / module / position: AI-Powered Terraform on Azure · Module 16 Terraform at scale with Terragrunt · lesson 16.8, after 16.7 · [new, proposed]
+- Learning objectives: Plan only affected units on a pull request with --filter-affected; Apply environment by environment behind approvals; Run the same from Jenkins
+- Slides: owner's deck: slides 620–622 (PDF next to the PPTX, course standard) · Owner's repo: no Azure exercise in the owner's repo (mirrors `aws-terraform/terraform-concepts/terraform-with-jenkins-and-terragrunt (README)`)
+- Live demonstration: The same on the 13.1 managed identities (one per environment, federated credential environment:<name>), ARM_USE_OIDC; the Jenkins variant with the VM's managed identity.
+- Lab ZIP / code: GEN builds `courses/terraform/code/azure/terragrunt-in-ci-affected-units-and-environment/` (reuses `code/terragrunt/.github/workflows/terragrunt-plan.yml`, `code/terragrunt/.github/workflows/terragrunt-apply.yml`); README with requirements, cost, steps, cleanup; `.tfvars.example` only
+- Cloud resources: none or free resources only · Cost per run: $0 (Jenkins variant ~$0.15) · Cleanup: `terragrunt run --all destroy` in each environment (production first), then a tag search on `Course=terragrunt-azure` shows nothing
+- Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
+- Depends on: 13.1, 16.6 · Length guide: ~14 min · Priority: P2 · Owner: GEN · Status: requested
+- Notes: Gap: the owner's Jenkins + Terragrunt folder has no Jenkinsfile; written new. OIDC itself is taught in 13.1 and not repeated.
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 16.8 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
-#### CR-291 Terragrunt module 7: Drift detection and day-2 operations (AWS course)
-- Course / module / position: AI-Powered Terragrunt on AWS: Terraform at Scale · Module 7 · lessons 7.1, 7.2, 7.3 in this order
-- Versions: Terragrunt 1.x (checked 1.2.3) · Terraform 1.17.x · AWS provider ~> 6.0 / azurerm ~> 5.0 · S3 `use_lockfile` (no DynamoDB) / Azure blob lease
-- Videos (objectives, demo, code, resources, cost, cleanup and the quiz with answers for each: `courses/terraform/TERRAGRUNT_CURRICULUM.md` › the lesson id):
-  - **7.1 Nightly drift detection** [new, proposed] · ~12 min · slides none in the deck (new lesson) · objectives: Plan every unit on a schedule with -detailed-exitcode; Open an issue when something drifted; Decide to revert or adopt the change · demo: Lesson code: the nightly workflow; a security group rule added in the console is reported the next morning and reverted by apply. · code: `courses/terraform/code/terragrunt/.github/workflows/terragrunt-drift.yml` (ready, validated) · cost: $0 · quiz: 4 questions
-  - **7.2 Keep versions current: Terraform, providers and Terragrunt** [new, proposed] · ~10 min · slides slides 610–613 (masterclass) · objectives: Upgrade one version step in a branch; Use the provider cache for speed; Read upgrade guides before major versions · demo: A Terragrunt patch upgrade and an AWS provider minor upgrade across all units on a branch, with a no-change plan as the goal; --provider-cache. · code: GEN builds it in `courses/terraform/code/terragrunt/` (aws) · cost: $0 · quiz: 4 questions
-  - **7.3 Destroy safely and prove nothing is left** [new, proposed] · ~8 min · slides none in the deck (new lesson) · objectives: Destroy in reverse order with run --all destroy; Protect production with prevent_destroy; Prove the account is clean by tags · demo: run --all destroy in development, prevent_destroy on production data units, the tag search. · code: GEN builds it in `courses/terraform/code/terragrunt/` (aws) · cost: $0 · quiz: 4 questions
-- Lab ZIP per lesson: the code folder, README with cost and cleanup (`terragrunt run --all destroy` + tag search), `.tfvars.example`/`common.yaml` with placeholders only
-- Priority: P2 · Owner: GEN · Status: requested (order waits for the owner's OK)
+#### CR-291 Day-2 with Terragrunt: drift, upgrades and safe destroy (AWS)
+- Course / module / position: AI-Powered Terraform on AWS · Module 16 Terraform at scale with Terragrunt · lesson 16.10, after 16.9 · [new, proposed]
+- Learning objectives: Detect drift every night across all units; Upgrade Terraform, providers and Terragrunt across units on a branch; Destroy in reverse order and prove nothing is left
+- Slides: owner's deck: none in the deck (new lesson) (PDF next to the PPTX, course standard) · Owner's repo: — (none in the owner's repo)
+- Live demonstration: Lesson code: the nightly drift workflow (-detailed-exitcode, an issue on drift) catching a console change; a provider upgrade across units with no-change plans and the provider cache; run --all destroy, prevent_destroy on production data, the tag search.
+- Lab ZIP / code: `courses/terraform/code/terragrunt/.github/workflows/terragrunt-drift.yml` (ready, validated); README with requirements, cost, steps, cleanup; `.tfvars.example` only
+- Cloud resources: none or free resources only · Cost per run: $0 · Cleanup: `terragrunt run --all destroy` in each environment (production first), then a tag search on `Course=terragrunt-aws` shows nothing
+- Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
+- Depends on: 16.8 · Length guide: ~12 min · Priority: P2 · Owner: GEN · Status: requested
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 16.10 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
-#### CR-292 Terragrunt module 7: Drift detection and day-2 operations (Azure course)
-- Course / module / position: AI-Powered Terragrunt on Azure: Terraform at Scale · Module 7 · lessons 7.1, 7.2, 7.3 in this order
-- Versions: Terragrunt 1.x (checked 1.2.3) · Terraform 1.17.x · AWS provider ~> 6.0 / azurerm ~> 5.0 · S3 `use_lockfile` (no DynamoDB) / Azure blob lease
-- Videos (objectives, demo, code, resources, cost, cleanup and the quiz with answers for each: `courses/terraform/TERRAGRUNT_CURRICULUM.md` › the lesson id):
-  - **7.1 Nightly drift detection** [new, proposed] · ~12 min · slides none in the deck (new lesson) · objectives: Plan every unit on a schedule with -detailed-exitcode; Open an issue when something drifted; Decide to revert or adopt the change · demo: The same with an NSG rule added in the portal. · code: `courses/terraform/code/terragrunt/.github/workflows/terragrunt-drift.yml` (ready, validated) · cost: $0 · quiz: 4 questions
-  - **7.2 Keep versions current: Terraform, providers and Terragrunt** [new, proposed] · ~10 min · slides slides 610–613 (masterclass) · objectives: Upgrade one version step in a branch; Use the provider cache for speed; Read upgrade guides before major versions · demo: The same with azurerm. · code: GEN builds it in `courses/terraform/code/terragrunt/` (azure) · cost: $0 · quiz: 4 questions
-  - **7.3 Destroy safely and prove nothing is left** [new, proposed] · ~8 min · slides none in the deck (new lesson) · objectives: Destroy in reverse order with run --all destroy; Protect production with prevent_destroy; Prove the account is clean by tags · demo: The same with a Resource Graph query on the Course tag. · code: GEN builds it in `courses/terraform/code/terragrunt/` (azure) · cost: $0 · quiz: 4 questions
-- Lab ZIP per lesson: the code folder, README with cost and cleanup (`terragrunt run --all destroy` + tag search), `.tfvars.example`/`common.yaml` with placeholders only
-- Priority: P2 · Owner: GEN · Status: requested (order waits for the owner's OK)
+#### CR-292 Day-2 with Terragrunt: drift, upgrades and safe destroy (Azure)
+- Course / module / position: AI-Powered Terraform on Azure · Module 16 Terraform at scale with Terragrunt · lesson 16.10, after 16.9 · [new, proposed]
+- Learning objectives: Detect drift every night across all units; Upgrade Terraform, providers and Terragrunt across units on a branch; Destroy in reverse order and prove nothing is left
+- Slides: owner's deck: none in the deck (new lesson) (PDF next to the PPTX, course standard) · Owner's repo: — (none in the owner's repo)
+- Live demonstration: The same with a portal change, an azurerm upgrade, run --all destroy and a Resource Graph query.
+- Lab ZIP / code: GEN builds `courses/terraform/code/azure/day-2-with-terragrunt-drift-upgrades-and-safe-de/` (reuses `code/terragrunt/.github/workflows/terragrunt-drift.yml`); README with requirements, cost, steps, cleanup; `.tfvars.example` only
+- Cloud resources: none or free resources only · Cost per run: $0 · Cleanup: `terragrunt run --all destroy` in each environment (production first), then a tag search on `Course=terragrunt-azure` shows nothing
+- Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
+- Depends on: 16.8 · Length guide: ~12 min · Priority: P2 · Owner: GEN · Status: requested
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 16.10 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
-#### CR-293 Terragrunt module 8: AI for Terragrunt (shared videos)
-- Course / module / position: Terragrunt AWS + Azure (shared videos) · Module 8 · lessons 8.1, 8.3 in this order
-- Versions: Terragrunt 1.x (checked 1.2.3) · Terraform 1.17.x · AWS provider ~> 6.0 / azurerm ~> 5.0 · S3 `use_lockfile` (no DynamoDB) / Azure blob lease
-- Videos (objectives, demo, code, resources, cost, cleanup and the quiz with answers for each: `courses/terraform/TERRAGRUNT_CURRICULUM.md` › the lesson id):
-  - **8.1 AI generates units from the catalog** [new, proposed: AI] · ~10 min · slides none in the deck (new lesson) · objectives: Give an AI assistant the repository conventions in a professional prompt; Verify its unit with hcl fmt, hcl validate, render and a plan; Reject output that breaks conventions · demo: The prompt file run live; the first answer adds a provider block (against the rule) and a wrong include; the checks catch both; the fixed unit plans cleanly with mocks. · code: `courses/terraform/code/terragrunt/ai/generate-unit.md` (ready, validated) · cost: $0 · quiz: 3 questions
-  - **8.3 A read-only MCP server for your Terragrunt repo** [new, proposed: AI] · ~10 min · slides none in the deck (new lesson) · objectives: Serve Terragrunt to an AI agent with terragrunt mcp (experiment) in read-only mode; Add the Terraform MCP registry toolset for current docs; Keep apply and exec off · demo: terragrunt mcp with the mcp-command experiment and no --allow flags (apply and destroy are off unless --dangerously-allow-apply), plus the Terraform MCP server's registry toolset; the agent explains the DAG and a unit's inputs; it cannot apply. · code: `courses/terraform/code/terraform-mcp-server` (ready, validated) · cost: $0 · quiz: 3 questions
-- Lab ZIP per lesson: the code folder, README with cost and cleanup (`terragrunt run --all destroy` + tag search), `.tfvars.example`/`common.yaml` with placeholders only
-- Priority: P2 · Owner: GEN · Status: requested (order waits for the owner's OK)
+#### CR-293 (superseded)
+- Status: superseded: folded into the Terraform masterclass (owner 2026-11-28: Terragrunt is part of the Terraform courses). Was: AI-generated units and the read-only MCP lessons (now 14.2/14.5 plus the 16.3 optional prompt and the 16.9 MCP note).
 
-#### CR-294 Terragrunt module 8: AI for Terragrunt (AWS course)
-- Course / module / position: AI-Powered Terragrunt on AWS: Terraform at Scale · Module 8 · lessons 8.2 in this order
-- Versions: Terragrunt 1.x (checked 1.2.3) · Terraform 1.17.x · AWS provider ~> 6.0 / azurerm ~> 5.0 · S3 `use_lockfile` (no DynamoDB) / Azure blob lease
-- Videos (objectives, demo, code, resources, cost, cleanup and the quiz with answers for each: `courses/terraform/TERRAGRUNT_CURRICULUM.md` › the lesson id):
-  - **8.2 AI review of a Terragrunt pull request** [new, proposed: AI] · ~14 min · slides none in the deck (new lesson) · objectives: Feed the AI the affected units, the DAG and the plans; Get risks, blast radius and environment checks as a comment; Keep the human approval as the gate · demo: The plan workflow plus a review job: affected units (find --filter-affected), dag graph and plans summarised by a model with the review prompt; a production change without staging is flagged HIGH RISK. · code: `courses/terraform/code/terragrunt/ai/review-terragrunt-plan.md` (ready, validated), `courses/terraform/code/terragrunt/.github/workflows/terragrunt-plan.yml` (ready, validated) · cost: ~$0.10 (model calls) · quiz: 4 questions
-- Lab ZIP per lesson: the code folder, README with cost and cleanup (`terragrunt run --all destroy` + tag search), `.tfvars.example`/`common.yaml` with placeholders only
-- Priority: P2 · Owner: GEN · Status: requested (order waits for the owner's OK)
+#### CR-294 AI review of a Terragrunt change: the dependent-units blast radius (AWS)
+- Course / module / position: AI-Powered Terraform on AWS · Module 16 Terraform at scale with Terragrunt · lesson 16.9, after 16.8 · [new, proposed: AI]
+- Learning objectives: Give the AI the affected units, the dependency graph and each unit's plan; Get the blast radius across dependent units and an environment-order check; Keep the person's approval as the gate
+- Slides: owner's deck: none in the deck (new lesson) (PDF next to the PPTX, course standard) · Owner's repo: — (none in the owner's repo)
+- Live demonstration: The 14.6 review job extended for Terragrunt: find --filter-affected, dag graph and per-unit plans summarised with the review prompt; a production change without staging first is flagged HIGH RISK; terragrunt mcp (experiment, read-only: no --allow, apply off) lets an agent explain the DAG.
+- Lab ZIP / code: `courses/terraform/code/terragrunt/ai/review-terragrunt-plan.md` (ready, validated); README with requirements, cost, steps, cleanup; `.tfvars.example` only
+- Cloud resources: none or free resources only · Cost per run: ~$0.10 (model calls) · Cleanup: `terragrunt run --all destroy` in each environment (production first), then a tag search on `Course=terragrunt-aws` shows nothing
+- Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
+- Depends on: 14.6, 16.8 · Length guide: ~12 min · Priority: P2 · Owner: GEN · Status: requested
+- Notes: Builds on 14.6 (AI plan review) and 14.5 (MCP); only the Terragrunt-specific part is new. terragrunt mcp is an experiment in 1.2.3: check flags on the day.
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AWS_CURRICULUM.md` › 16.9 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
-#### CR-295 Terragrunt module 8: AI for Terragrunt (Azure course)
-- Course / module / position: AI-Powered Terragrunt on Azure: Terraform at Scale · Module 8 · lessons 8.2 in this order
-- Versions: Terragrunt 1.x (checked 1.2.3) · Terraform 1.17.x · AWS provider ~> 6.0 / azurerm ~> 5.0 · S3 `use_lockfile` (no DynamoDB) / Azure blob lease
-- Videos (objectives, demo, code, resources, cost, cleanup and the quiz with answers for each: `courses/terraform/TERRAGRUNT_CURRICULUM.md` › the lesson id):
-  - **8.2 AI review of a Terragrunt pull request** [new, proposed: AI] · ~14 min · slides none in the deck (new lesson) · objectives: Feed the AI the affected units, the DAG and the plans; Get risks, blast radius and environment checks as a comment; Keep the human approval as the gate · demo: The same on the Azure pipeline. · code: `courses/terraform/code/terragrunt/ai/review-terragrunt-plan.md` (ready, validated), `courses/terraform/code/terragrunt/.github/workflows/terragrunt-plan.yml` (ready, validated) · cost: ~$0.10 · quiz: 4 questions
-- Lab ZIP per lesson: the code folder, README with cost and cleanup (`terragrunt run --all destroy` + tag search), `.tfvars.example`/`common.yaml` with placeholders only
-- Priority: P2 · Owner: GEN · Status: requested (order waits for the owner's OK)
+#### CR-295 AI review of a Terragrunt change: the dependent-units blast radius (Azure)
+- Course / module / position: AI-Powered Terraform on Azure · Module 16 Terraform at scale with Terragrunt · lesson 16.9, after 16.8 · [new, proposed: AI]
+- Learning objectives: Give the AI the affected units, the dependency graph and each unit's plan; Get the blast radius across dependent units and an environment-order check; Keep the person's approval as the gate
+- Slides: owner's deck: none in the deck (new lesson) (PDF next to the PPTX, course standard) · Owner's repo: — (none in the owner's repo)
+- Live demonstration: The same on the Azure pipeline.
+- Lab ZIP / code: GEN builds `courses/terraform/code/azure/ai-review-of-a-terragrunt-change-the-dependent-u/` (reuses `code/terragrunt/ai/review-terragrunt-plan.md`); README with requirements, cost, steps, cleanup; `.tfvars.example` only
+- Cloud resources: none or free resources only · Cost per run: ~$0.10 · Cleanup: `terragrunt run --all destroy` in each environment (production first), then a tag search on `Course=terragrunt-azure` shows nothing
+- Versions: Terraform 1.17.x (checked 1.17.2) · AWS provider ~> 6.0 (6.74.0) · azurerm ~> 5.0 (5.15.0) · Terragrunt 1.x (1.2.3) where used · S3 native locking (`use_lockfile`, no DynamoDB) / Azure blob lease · HCP Terraform naming · EKS access entries
+- Depends on: 14.6, 16.8 · Length guide: ~12 min · Priority: P2 · Owner: GEN · Status: requested
+- Notes: Builds on 14.6 (AI plan review) and 14.5 (MCP); only the Terragrunt-specific part is new. terragrunt mcp is an experiment in 1.2.3: check flags on the day.
+- Quiz: 4 spoken questions with answers in `courses/terraform/TERRAFORM_AZURE_CURRICULUM.md` › 16.9 ("Question N of 4 … A: …; B: …; or C: …?" / "The answer is X: …")
 
-#### CR-296 Terragrunt module 9: Capstone: a multi-account platform with Terragrunt (shared videos)
-- Course / module / position: Terragrunt AWS + Azure (shared videos) · Module 9 · lessons 9.5 in this order
-- Versions: Terragrunt 1.x (checked 1.2.3) · Terraform 1.17.x · AWS provider ~> 6.0 / azurerm ~> 5.0 · S3 `use_lockfile` (no DynamoDB) / Azure blob lease
-- Videos (objectives, demo, code, resources, cost, cleanup and the quiz with answers for each: `courses/terraform/TERRAGRUNT_CURRICULUM.md` › the lesson id):
-  - **9.5 Wrap-up, final assessment and what to learn next** [new, proposed] · ~5 min · slides none in the deck (new lesson) · objectives: Review the skills; Take the final assessment; Choose the next course · demo: Recap, final assessment (20 questions), next: the AI for DevOps masterclass of your cloud, the other cloud's Terragrunt course, n8n automation. · code: no lab (wrap-up; final assessment JSON) · cost: $0 · quiz: 3 questions
-- Lab ZIP per lesson: the code folder, README with cost and cleanup (`terragrunt run --all destroy` + tag search), `.tfvars.example`/`common.yaml` with placeholders only
-- Priority: P2 · Owner: GEN · Status: requested (order waits for the owner's OK)
+#### CR-296 (superseded)
+- Status: superseded: folded into the Terraform masterclass (owner 2026-11-28: Terragrunt is part of the Terraform courses). Was: the Terragrunt capstone wrap-up (now the masterclass 18.5).
 
-#### CR-297 Terragrunt module 9: Capstone: a multi-account platform with Terragrunt (AWS course)
-- Course / module / position: AI-Powered Terragrunt on AWS: Terraform at Scale · Module 9 · lessons 9.1, 9.2, 9.3, 9.4 in this order
-- Versions: Terragrunt 1.x (checked 1.2.3) · Terraform 1.17.x · AWS provider ~> 6.0 / azurerm ~> 5.0 · S3 `use_lockfile` (no DynamoDB) / Azure blob lease
-- Videos (objectives, demo, code, resources, cost, cleanup and the quiz with answers for each: `courses/terraform/TERRAGRUNT_CURRICULUM.md` › the lesson id):
-  - **9.1 Capstone design and cost** [new, proposed] · ~8 min · slides none in the deck (new lesson) · objectives: Read the requirements; Design accounts or subscriptions, state, stacks and the pipeline; Estimate the cost · demo: Three accounts (or one with prefixes), state per account, a stack per environment from the catalog, the OIDC pipeline with AI review and approvals. · code: the capstone requirements and design PDF · cost: $0 (design) · quiz: 3 questions
-  - **9.2 Build the environments as stacks** [new, proposed] · ~16 min · slides none in the deck (new lesson) · objectives: Build development, staging and production stacks from the catalog; Apply development; Read stack outputs · demo: Network, app and a small RDS PostgreSQL (db.t4g.micro, write-only password) unit per stack; development applied. · code: `courses/terraform/code/terragrunt/aws/stacks` (ready, validated) · cost: ~$0.10 per session; destroy the same day · quiz: 4 questions
-  - **9.3 The pipeline: affected plans, AI review, approvals and drift** [new, proposed] · ~14 min · slides none in the deck (new lesson) · objectives: Run the full pipeline on a pull request; Promote through staging to production with approvals; Watch the nightly drift job · demo: A PR changing the app unit: affected-units plan, AI review comment, merge, development → staging → production with approvals; drift found the next morning and reverted. · code: `courses/terraform/code/terragrunt/.github/workflows` (ready, validated) · cost: ~$0.20 (model calls; infra in 9.2) · quiz: 4 questions
-  - **9.4 Destroy the platform and prove it** [new, proposed] · ~8 min · slides none in the deck (new lesson) · objectives: Destroy production, staging, then development; Remove state stores last; Prove nothing is left · demo: stack run destroy per environment, state bucket emptied and deleted, tag search empty. · code: GEN builds it in `courses/terraform/code/terragrunt/` (aws) · cost: $0 · quiz: 4 questions
-- Lab ZIP per lesson: the code folder, README with cost and cleanup (`terragrunt run --all destroy` + tag search), `.tfvars.example`/`common.yaml` with placeholders only
-- Priority: P2 · Owner: GEN · Status: requested (order waits for the owner's OK)
+#### CR-297 (superseded)
+- Status: superseded: folded into the Terraform masterclass (owner 2026-11-28: Terragrunt is part of the Terraform courses). Was: the Terragrunt capstone on AWS (now the masterclass capstone 18.x with its Terragrunt option).
 
-#### CR-298 Terragrunt module 9: Capstone: a multi-account platform with Terragrunt (Azure course)
-- Course / module / position: AI-Powered Terragrunt on Azure: Terraform at Scale · Module 9 · lessons 9.1, 9.2, 9.3, 9.4 in this order
-- Versions: Terragrunt 1.x (checked 1.2.3) · Terraform 1.17.x · AWS provider ~> 6.0 / azurerm ~> 5.0 · S3 `use_lockfile` (no DynamoDB) / Azure blob lease
-- Videos (objectives, demo, code, resources, cost, cleanup and the quiz with answers for each: `courses/terraform/TERRAGRUNT_CURRICULUM.md` › the lesson id):
-  - **9.1 Capstone design and cost** [new, proposed] · ~8 min · slides none in the deck (new lesson) · objectives: Read the requirements; Design accounts or subscriptions, state, stacks and the pipeline; Estimate the cost · demo: Three subscriptions (or one with prefixes), Storage state per subscription, a stack per environment, workload identity per environment. · code: the capstone requirements and design PDF · cost: $0 · quiz: 3 questions
-  - **9.2 Build the environments as stacks** [new, proposed] · ~16 min · slides none in the deck (new lesson) · objectives: Build development, staging and production stacks from the catalog; Apply development; Read stack outputs · demo: Network, app and PostgreSQL Flexible B1ms (write-only password) per stack; development applied. · code: `courses/terraform/code/terragrunt/azure/stacks` (ready, validated) · cost: ~$0.10 per session; destroy the same day · quiz: 4 questions
-  - **9.3 The pipeline: affected plans, AI review, approvals and drift** [new, proposed] · ~14 min · slides none in the deck (new lesson) · objectives: Run the full pipeline on a pull request; Promote through staging to production with approvals; Watch the nightly drift job · demo: The same on Azure. · code: `courses/terraform/code/terragrunt/.github/workflows` (ready, validated) · cost: ~$0.20 · quiz: 4 questions
-  - **9.4 Destroy the platform and prove it** [new, proposed] · ~8 min · slides none in the deck (new lesson) · objectives: Destroy production, staging, then development; Remove state stores last; Prove nothing is left · demo: The same with resource groups and the Resource Graph query. · code: GEN builds it in `courses/terraform/code/terragrunt/` (azure) · cost: $0 · quiz: 4 questions
-- Lab ZIP per lesson: the code folder, README with cost and cleanup (`terragrunt run --all destroy` + tag search), `.tfvars.example`/`common.yaml` with placeholders only
-- Priority: P2 · Owner: GEN · Status: requested (order waits for the owner's OK)
+#### CR-298 (superseded)
+- Status: superseded: folded into the Terraform masterclass (owner 2026-11-28: Terragrunt is part of the Terraform courses). Was: the Terragrunt capstone on Azure (now the masterclass capstone 18.x with its Terragrunt option).
 
-#### CR-299 Terragrunt assessments (both courses)
-- Module assessments of 6–8 questions for modules 1–9 and a 20-question final assessment from the lesson objectives and quizzes in `TERRAGRUNT_CURRICULUM.md`; cloud questions per course.
-- Deliver: `assessments/module-<n>.json`, `assessments/final.json` per course · Priority: P2 · Owner: GEN · Status: requested
+#### CR-299 (superseded)
+- Status: superseded: folded into the Terraform masterclass (owner 2026-11-28: Terragrunt is part of the Terraform courses). Was: the Terragrunt assessments (now the masterclass module 16 assessment and final assessment).
 
 ## Premium course introductions and quiz retrofit (owner 2026-11-28)
 Standards: `docs/COURSE_STANDARD.md` §4a (intros, register `courses/INTRO_VIDEOS.md`) and §8a (quizzes; retrofit adds

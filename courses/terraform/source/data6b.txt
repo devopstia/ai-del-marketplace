@@ -1,0 +1,96 @@
+M 16 | Terraform at scale with Terragrunt | Advanced part (owner 2026-11-28: "terragrunt should be added into AWS and Azure terraform course ... as it is part of terraform"): the owner's Terragrunt lessons on Terragrunt 1.x, after modules, state, environments and CI, before the capstone.
+L 16.1 | Why Terragrunt, and installing Terragrunt 1.x | owner+improved | shared | 9 | slides 574–577, 56–57 | terragrunt/README.md
+O: Name the repetition Terraform leaves across environments (backends, providers, inputs); Explain units and the live/modules split; Install a pinned Terragrunt 1.x with a checksum check
+D: The owner's slides 576–577 with a neutral example: three environment folders of copy-pasted Terraform, then one module, three small terragrunt.hcl files and one root.hcl. Install Terragrunt 1.2.3 with checksum verification and pin terraform_version_constraint / terragrunt_version_constraint; the 1.x renames (run-all → run --all, root terragrunt.hcl → root.hcl, hclfmt → hcl fmt).
+N: Outdated: the deck links the 0.x compatibility table and run-all; Terragrunt is 1.x (v1.2.3, 2026-11-25).
+Q: What is a unit in Terragrunt? / A folder with a terragrunt.hcl that deploys one module instance / A Terraform provider / A state file / =a
+Q: Which command replaced run-all? / terragrunt run --all / terragrunt all / terragrunt run-all-units / =a
+Q: When is Terragrunt not worth it? / A single small stack with one environment / Many environments and accounts / Many teams / =a
+L 16.2 | Units, root.hcl, include, inputs and the common.yaml convention | owner+improved | shared | 12 | slides 578–582 | terragrunt/live/development/{vpc,ec2,bastion-host}/terragrunt.hcl, terragrunt/live/*/common.yaml
+O: Write a unit with terraform.source and inputs; Include root.hcl with find_in_parent_folders("root.hcl") and expose its locals; Build names from the owner's common.yaml (assetid, environment, project)
+D: The owner's development/vpc unit (slide 580) rebuilt with neutral modules: source with the double slash, include "root" with expose, inputs that become TF_VAR values, the owner's common.yaml loaded with yamldecode and names like 2560-dev-del-*; terragrunt render to see the final configuration.
+N: Improve: the owner's units use include { path = find_in_parent_folders() } and a root terragrunt.hcl; 1.x uses a named include and root.hcl.
+Q: How does a unit read a value from root.hcl locals? / include "root" { expose = true } then include.root.locals.x / var.root / It cannot / =a
+Q: How do inputs reach Terraform? / As TF_VAR_ environment variables for the module / As a tfvars file in Git / Through the state / =a
+Q: Which command shows the final configuration with includes resolved? / terragrunt render / terragrunt show / terragrunt print / =a
+L 16.3 | Generate blocks and the Terragrunt CLI | new | shared | 10 | - | marketplace: code/terragrunt/ai/generate-unit.md
+O: Generate provider and versions files once from root.hcl; Run one unit or all units; List units and draw the dependency graph
+D: generate "provider" with if_exists = "overwrite_terragrunt"; terragrunt run plan, run --all plan, find, list --dag, dag graph, --filter and --parallelism on a neutral live tree. Optional: the unit-generation prompt (an AI assistant drafts a unit; hcl validate and render check it), building on lesson 14.2.
+Q: What does a generate block do? / Writes a file into the unit's working directory before Terraform runs / Generates a module / Creates state / =a
+Q: Which command draws the dependency graph? / terragrunt dag graph / terragrunt graph-deps / terraform graph / =a
+Q: Why should modules not configure providers? / The caller decides region, account and credentials / Providers are deprecated / It is faster / =a
+L 16.4 | Generated remote state with native locking | owner+improved | cloud | 12 | slides 578–579 | terragrunt/live/development/{terragrunt.hcl,backend.tf}; marketplace: code/terragrunt/aws/root.hcl, code/terragrunt/azure/root.hcl
+O: Define remote_state once in root.hcl; Give every unit its own key with path_relative_to_include(); Bootstrap or migrate state with terragrunt backend when a unit moves
+DA: Lesson code: backend "s3" generated with use_lockfile = true and a key per environment and unit (the owner's DynamoDB table removed), on the state bucket from lesson 8.2; terragrunt backend migrate after renaming a unit.
+DZ: Lesson code: backend "azurerm" generated with use_azuread_auth and a key per environment and unit (blob lease locking), on the storage account from lesson 8.2; backend migrate after renaming a unit.
+RA: S3 state bucket (from 8.2), SSM parameters
+RZ: Storage account and container (from 8.2)
+CA: ~$0
+CZ: ~$0
+N: Outdated: the owner's root config sets dynamodb_table (deprecated since Terraform 1.11); replaced by use_lockfile = true.
+Q: What gives each unit its own state file? / A key built with path_relative_to_include() / A separate bucket per unit / Workspaces / =a
+Q: What happens to state when you rename a unit folder? / Its key changes, so migrate the state first / Nothing / Terraform renames it / =a
+Q: Where is remote_state defined? / Once, in root.hcl / In every module / In the state / =a
+QA: Which S3 backend setting replaces the DynamoDB lock table? / use_lockfile = true / dynamodb_table / lock_table / =a
+QZ: How does the azurerm backend lock state? / A lease on the state blob / A lock table / A Git tag / =a
+L 16.5 | Dependencies, mock outputs and run --all | owner+improved | shared | 12 | slide 583 | terragrunt/live/development/eks-control-plane/terragrunt.hcl
+O: Read another unit's outputs with a dependency block; Plan before the dependency exists with mock outputs; Predict the run --all order, run only affected units, and use hooks for checks
+D: The owner's slide 583 (a database security group depending on the VPC) with neutral units: dependency "network", mock_outputs limited to init/validate/plan, run --all plan and destroy order, --filter-affected after a commit, a before_hook running fmt and TFLint, an errors block retrying a throttling error.
+N: Improve: the owner's example uses dependencies { paths } only; dependency blocks also pass outputs.
+Q: What do mock outputs allow? / Planning a unit before its dependency is applied / Applying without dependencies / Skipping tests / =a
+Q: In which order does run --all destroy run? / Reverse dependency order / Alphabetical / Random / =a
+Q: What does --filter-affected select? / Units changed between main and HEAD and what depends on them / Every unit / Only failed units / =a
+L 16.6 | The live layout: environments, accounts and subscriptions | owner+improved | cloud | 14 | slides 576–582 | terragrunt/live/{development,staging,production}; marketplace: code/terragrunt/aws/live, code/terragrunt/azure/live
+O: Lay out live/<environment>/<unit> with common.yaml per environment; Generate a provider that targets the environment's account or subscription; Promote a module version from development to staging to production
+DA: Lesson code: development, staging and production, each with common.yaml (assetid, environment, project, region, account_id, deploy role) and network/app units; the generated provider with assume_role and allowed_account_ids; a wrong account fails the plan; a module tag promoted one environment at a time.
+DZ: Lesson code: the same tree with subscription_id, location and the state storage account in each common.yaml; the generated provider per subscription; a module tag promoted one environment at a time.
+RA: VPC, subnets, IGW, security groups, SSM parameters (all free)
+RZ: Resource groups, VNets, subnets, NSGs (all free)
+CA: $0
+CZ: $0
+Q: What changes between environment folders? / Only small value files and inputs / The modules / The Terraform version / =a
+Q: Why one account or subscription per environment? / A dev mistake cannot reach prod / It is cheaper / Terraform requires it / =a
+Q: In which order is a module version promoted? / Development, staging, production / Production first / All at once / =a
+QA: Which provider argument blocks the wrong AWS account? / allowed_account_ids / assume_role / region / =a
+QZ: Which provider argument selects the Azure subscription? / subscription_id / tenant_id only / location / =a
+L 16.7 | Catalogs and stacks | new | shared | 14 | - | marketplace: code/terragrunt/aws/stacks/production, code/terragrunt/azure/stacks/production
+O: Keep modules and unit templates in a versioned catalog (scaffold, catalog); Build an environment from one terragrunt.stack.hcl; Move a live tree to stacks with no-change plans
+D: The course catalog, terragrunt scaffold, then the production stack: unit "network" and unit "app" with values, stack generate (.terragrunt-stack/), stack run plan, stack output; moving development to a stack while keeping state keys stable.
+Q: What does terragrunt stack generate do? / Writes the stack's units into .terragrunt-stack / Applies the stack / Deletes state / =a
+Q: How does a unit template read stack values? / values.<name> / var.<name> / local.<name> / =a
+Q: What must a move to stacks end with? / Plans with no changes / Recreated resources / New accounts / =a
+L 16.8 | Terragrunt in CI: affected units and environment approvals | new | cloud | 14 | slides 620–622 | terraform-concepts/terraform-with-jenkins-and-terragrunt (README); marketplace: code/terragrunt/.github/workflows/terragrunt-plan.yml, code/terragrunt/.github/workflows/terragrunt-apply.yml
+O: Plan only affected units on a pull request with --filter-affected; Apply environment by environment behind approvals; Run the same from Jenkins
+DA: Lesson code on top of the 13.1 OIDC roles: plan workflow (Terragrunt installed with a checksum, hcl fmt --check, run --all --filter-affected plan, PR comment) and apply workflow (development → staging → production, one at a time, a reviewer per environment); the owner's Jenkins + Terragrunt variant (slides 620–622) as a Jenkinsfile.
+DZ: The same on the 13.1 managed identities (one per environment, federated credential environment:<name>), ARM_USE_OIDC; the Jenkins variant with the VM's managed identity.
+CA: $0 (Jenkins variant ~$0.10–0.15 if the 11.7 server is running)
+CZ: $0 (Jenkins variant ~$0.15)
+N: Gap: the owner's Jenkins + Terragrunt folder has no Jenkinsfile; written new. OIDC itself is taught in 13.1 and not repeated.
+Q: Why plan only affected units? / Faster runs and a smaller review / It is required / It hides changes / =a
+Q: Why apply environments one at a time? / Production runs only after staging succeeds and is approved / Speed / Cost / =a
+Q: What must the checkout fetch for --filter-affected? / Enough history to compare with main / Nothing / Tags only / =a
+QA: How does each AWS environment get its own rights? / A role per environment trusted for its OIDC subject / One shared key / The root user / =a
+QZ: How does each Azure environment get its own rights? / A managed identity per environment with its federated credential / One storage key / A password / =a
+L 16.9 | AI review of a Terragrunt change: the dependent-units blast radius | ai | cloud | 12 | - | marketplace: code/terragrunt/ai/review-terragrunt-plan.md
+O: Give the AI the affected units, the dependency graph and each unit's plan; Get the blast radius across dependent units and an environment-order check; Keep the person's approval as the gate
+DA: The 14.6 review job extended for Terragrunt: find --filter-affected, dag graph and per-unit plans summarised with the review prompt; a production change without staging first is flagged HIGH RISK; terragrunt mcp (experiment, read-only: no --allow, apply off) lets an agent explain the DAG.
+DZ: The same on the Azure pipeline.
+CA: ~$0.10 (model calls)
+CZ: ~$0.10
+N: Builds on 14.6 (AI plan review) and 14.5 (MCP); only the Terragrunt-specific part is new. terragrunt mcp is an experiment in 1.2.3: check flags on the day.
+Q: What does the dependency graph add to an AI review? / The blast radius: units that depend on the change / Speed / Credentials / =a
+Q: Can the AI approve the change? / No, it only comments / Yes / Only small changes / =a
+Q: Which Terragrunt MCP flag would allow apply? / --dangerously-allow-apply (left off) / --read-only / --safe / =a
+QA: Where does the model key live? / A GitHub secret / In root.hcl / In common.yaml / =a
+QZ: Where does the model key live in the Azure pipeline? / A GitHub secret (or Key Vault via OIDC) / In root.hcl / In the state / =a
+L 16.10 | Day-2 with Terragrunt: drift, upgrades and safe destroy | new | cloud | 12 | - | marketplace: code/terragrunt/.github/workflows/terragrunt-drift.yml
+O: Detect drift every night across all units; Upgrade Terraform, providers and Terragrunt across units on a branch; Destroy in reverse order and prove nothing is left
+DA: Lesson code: the nightly drift workflow (-detailed-exitcode, an issue on drift) catching a console change; a provider upgrade across units with no-change plans and the provider cache; run --all destroy, prevent_destroy on production data, the tag search.
+DZ: The same with a portal change, an azurerm upgrade, run --all destroy and a Resource Graph query.
+CA: $0
+CZ: $0
+Q: What does exit code 2 from plan -detailed-exitcode mean? / There are changes / Error / No changes / =a
+Q: What is the goal plan after an upgrade? / No changes / Everything replaced / Any plan / =a
+Q: Which units are destroyed first by run --all destroy? / The ones that depend on others / The network / Random / =a
+QA: Which AWS tool proves nothing is left? / Resource Groups Tag Editor / IAM / CloudFront / =a
+QZ: Which Azure tool proves nothing is left? / Azure Resource Graph / Key Vault / Bastion / =a

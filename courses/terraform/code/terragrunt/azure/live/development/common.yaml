@@ -1,5 +1,5 @@
 # The owner's convention (assetid, environment, project) plus this environment's subscription and state storage.
-# One subscription for every environment is fine for the lab; one per environment is the production layout (lesson 4.2).
+# One subscription for every environment is fine for the lab; one per environment is the production layout (lesson 16.6).
 environment: "dev"
 assetid: "2560"
 project: "del"

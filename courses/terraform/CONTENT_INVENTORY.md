@@ -23,7 +23,7 @@ Lessons: `TERRAFORM_AWS_CURRICULUM.md` / `TERRAFORM_AZURE_CURRICULUM.md` (same i
 | 28–32 | Popular IaC tools; Terraform vs CloudFormation | — | improve | Slide 29 calls Terraform open source: BSL 1.1 since 2023; add OpenTofu, Bicep, Pulumi | 1.3, 13.6 |
 | 33–36 | VS Code and plugins | `youtube/vs-code-plugins` | improve | Too many overlapping plugins; recommend the official HashiCorp extension | 2.1 |
 | 37–42 | AWS CLI installation and configuration | `aws-cli-installation` | improve | Slide 42 creates an admin IAM user with access keys; use IAM Identity Center | 2.3 |
-| 43–57 | Terraform installation (Windows, Linux, Mac, Docker, Terragrunt) | `terraform-installation` (README) | improve | Downloads 0.12/0.13; Dockerfile pins 1.0.0 (slide 49); current is **1.17.2** | 2.2, 9.4 |
+| 43–57 | Terraform installation (Windows, Linux, Mac, Docker, Terragrunt) | `terraform-installation` (README) | improve | Downloads 0.12/0.13; Dockerfile pins 1.0.0 (slide 49); current is **1.17.2** | 2.2, 16.1 |
 | 58–69 | Terraform configuration language | — | ready | | 3.1 |
 | 70–79 | Providers and required version | `terraform-providers` (4) | improve | Pins aws `~> 4.0`; current aws **6.74.0**, azurerm **5.15.0** | 3.5 |
 | 80–97 | Basic commands and workflow | `learning-basic-commands` (1), `terraform-commands` (6) | improve | `learning-basic-commands` fails `init` on Terraform ≥ 1.1 (`required_version ~> 1.0.0`) | 3.2, 3.7 |
@@ -64,19 +64,19 @@ Lessons: `TERRAFORM_AWS_CURRICULUM.md` / `TERRAFORM_AZURE_CURRICULUM.md` (same i
 | 526–534 | Remote state data source | `terraform-remote-state-data-source` (6) | ready | | 8.7 |
 | 535–542 | Commands | `terraform-commands` (6) | ready | | 8.6 |
 | 543–559 | Projects and modules (VPC, EC2, bastion, Jenkins, S3 backend, SG, ECR, Secrets Manager, MySQL, Aurora, Postgres, ACM) | `modules/*` (40 modules, 26 with README), `resources/*`, `base-code/*` | improve | Requirement lists are excellent project briefs; update pins, remove hard-coded passwords; Aurora explained, not deployed (cost) | 11.1–11.7 |
-| 560–573 | EKS project modules | `modules/eks-*`, `aws-auth-config`, `rbac`, add-ons; `base-code/eks-*` | improve | `aws-auth` ConfigMap → EKS access entries; IRSA → Pod Identity option; the costliest module (cluster per session, destroyed right after) | 16.1–16.5 |
-| 574–583 | Terragrunt | `terragrunt/live` (dev/staging/prod) | improve | Terragrunt 1.x (`run --all`, `root.hcl`) | 9.4 |
+| 560–573 | EKS project modules | `modules/eks-*`, `aws-auth-config`, `rbac`, add-ons; `base-code/eks-*` | improve | `aws-auth` ConfigMap → EKS access entries; IRSA → Pod Identity option; the costliest module (cluster per session, destroyed right after) | 17.1–17.5 |
+| 574–583 | Terragrunt | `terragrunt/live` (dev/staging/prod) | improve | Terragrunt 1.x (`run --all`, `root.hcl`) | 16.1–16.10 |
 | 584–599 | Terraform Cloud | `terraform-cloud` (11) | improve | Now **HCP Terraform**; AWS keys stored as variables → dynamic provider credentials | 13.2 |
 | 600–609 | HashiCorp Packer | `packer/001…007` (13) | ready | | 13.4 |
 | 610–613 | Terraform upgrade | `terraform-upgrade` (README) | improve | Targets 1.0 and the 0.14 changelog | 13.5 |
 | 614–616 | GitHub Actions and Terraform Cloud | `terraform-with-github-action` (2 workflows) | improve | Static AWS keys in secrets, Terraform 1.0.0, `setup-terraform@v2.0.2` → OIDC | 13.1 |
-| 617–622 | Jenkins; Jenkins and Terragrunt | `terraform-with-jenkins*` (README only) | missing (code) | No Jenkinsfile in the repo | 13.3 |
+| 617–622 | Jenkins; Jenkins and Terragrunt | `terraform-with-jenkins*` (README only) | missing (code) | No Jenkinsfile in the repo | 13.3, 16.8 |
 | 623–624 | Reference documentation | — | ready | | — |
 
 ## Counts
 - **Deck sections:** 56 in slide 3's contents, 55 rows above (split/join, lookup/try and the two Jenkins sections merged). Status: **ready 30 · ready/improve 2 · improve 21 · missing code 1 · duplicate block 1**.
-- **Curriculum (per course):** 95 videos, ~17 h 32 min; 68 come from the owner's deck (48 as taught, 20 updated),
-  16 new, 11 AI. 37 are cloud-neutral and shared by both courses; 58 have an AWS and an Azure version.
+- **Curriculum (per course):** 104 videos, ~19 h 17 min; 72 come from the owner's deck (48 as taught, 24 updated),
+  20 new, 12 AI. 42 are cloud-neutral and shared by both courses; 62 have an AWS and an Azure version (166 videos to record).
 - **Gaps in the deck** (no slides, no code): `moved`/`removed` blocks, `check` blocks and pre/postconditions, ephemeral
   values and write-only arguments, `terraform test`, TFLint, policy as code (Checkov/OPA/Sentinel), OIDC in CI,
   dynamic blocks, OpenTofu, a capstone, the whole AI strand, Terraform for AI infrastructure.
@@ -132,37 +132,35 @@ not used by a lesson as is (the lesson uses another folder or new code), so only
 | `terraform-concepts/terraform-top-level-blocks/terraform-module-block/ec2` | duplicate of the above | same fix | documented (duplicate) |
 | `resources/vpc-02` (11.1) + `modules/vpc-02` | passes `tags` the module does not declare; `aws_eip.vpc = true` removed in aws 5+ | drop the input (module default `common_tags`); `domain = "vpc"`; aws `~> 6.0` | fixed |
 | `resources/vpc-03` | same pattern as vpc-02 | same fix | documented (11.1 uses vpc-02) |
-| `modules/aws-load-balancer-controller`, `aws-ebs-csi-driver`, `cluster-auto-scaler`, `external-dns` (16.5) | Helm provider 3.x: `kubernetes {}` block and `set {}` blocks removed | `kubernetes = {…}`, `set = [{…}, …]`, helm `~> 3.0`, kubernetes `~> 2.38`, aws `~> 6.0` | fixed |
+| `modules/aws-load-balancer-controller`, `aws-ebs-csi-driver`, `cluster-auto-scaler`, `external-dns` (17.5) | Helm provider 3.x: `kubernetes {}` block and `set {}` blocks removed | `kubernetes = {…}`, `set = [{…}, …]`, helm `~> 3.0`, kubernetes `~> 2.38`, aws `~> 6.0` | fixed |
 | `resources/aws-load-balancer-controller`, `aws-ebs-csi-driver`, `cluster-auto-scaler`, `external-dns` | call the four modules above | point at the fixed modules | documented (callers) |
-| Azure `modules/nginx-ingress` (16.5) | Helm 3.x provider syntax | as above, helm `~> 3.0`, azurerm `~> 5.0` | fixed |
-| Azure `modules/aks-all-in-one/terraform` | Helm 3.x syntax, azurerm renames | same fixes as the split modules | documented (16.x uses the split modules) |
-| Azure `modules/aks-controle-plane` (16.1) | azurerm 5: `automatic_channel_upgrade`, `enable_auto_scaling` renamed; `node_provisioning_profile` required; SSH key read from a committed file | `automatic_upgrade_channel`, `auto_scaling_enabled`, `node_provisioning_profile { mode = "Manual" }`, `var.ssh_public_key` (key not copied) | fixed |
-| Azure `modules/aks-linux-node-group`, `aks-linux-spot-node-group`, `aks-windows-node-group` (16.2) | `enable_auto_scaling` renamed | `auto_scaling_enabled`, azurerm `~> 5.0` | fixed |
+| Azure `modules/nginx-ingress` (17.5) | Helm 3.x provider syntax | as above, helm `~> 3.0`, azurerm `~> 5.0` | fixed |
+| Azure `modules/aks-all-in-one/terraform` | Helm 3.x syntax, azurerm renames | same fixes as the split modules | documented (17.x uses the split modules) |
+| Azure `modules/aks-controle-plane` (17.1) | azurerm 5: `automatic_channel_upgrade`, `enable_auto_scaling` renamed; `node_provisioning_profile` required; SSH key read from a committed file | `automatic_upgrade_channel`, `auto_scaling_enabled`, `node_provisioning_profile { mode = "Manual" }`, `var.ssh_public_key` (key not copied) | fixed |
+| Azure `modules/aks-linux-node-group`, `aks-linux-spot-node-group`, `aks-windows-node-group` (17.2) | `enable_auto_scaling` renamed | `auto_scaling_enabled`, azurerm `~> 5.0` | fixed |
 | Azure `modules/acr` (11.3) | references a resource group and AKS cluster not in the module | inputs `resource_group_name`, `location`, `kubelet_object_id`; Basic SKU | fixed |
 | Azure `modules/azure-mysql` | azurerm 5: `service_endpoints` on the subnet and `private_dns_zone_name` on the link changed (`private_dns_zone_id`) | use `private_dns_zone_id`; the Azure lesson 11.4 uses PostgreSQL Flexible instead | documented |
-| `base-code/vpc` | routes reference NAT gateways not defined in the folder | add the `aws_nat_gateway` resources (or drop NAT routes) | documented (16.x builds from modules) |
+| `base-code/vpc` | routes reference NAT gateways not defined in the folder | add the `aws_nat_gateway` resources (or drop NAT routes) | documented (17.x builds from modules) |
 | `base-code/eks-blue-green-node`, `base-code/eks-mix/iam-roles` | fragments that reference a cluster, roles and subnets in other folders | run with the cluster folder, or turn into a module with inputs | documented |
 | `terraform-concepts/youtube/manage-credentials/db` | references Secrets Manager data sources not in the folder | add the data blocks, or `manage_master_user_password = true` (preferred) | documented |
 | `resources/all`, Azure `resources/sc` | point at module folders that are not in the repo | — (cannot be completed from the repo) | documented |
 
 Totals: 45 folders → 24 fixed in lab copies (plus `modules/vpc-02`, which `resources/vpc-02` needs), 21 documented.
 
-## Terragrunt course: deck and repo (2026-11-28)
-| Slides | Section | Owner's repo | Status | Notes | Terragrunt lesson |
+## Terragrunt (module 16 of both masterclasses; owner 2026-11-28: "part of terraform")
+| Slides | Section | Owner's repo | Status | Notes | Lesson |
 |---|---|---|---|---|---|
-| 56–57 | Terragrunt compatibility and installation | — | improve | 0.x links; Terragrunt is 1.2.3 (2026-11-25) | 1.2 |
-| 574–577 | Terragrunt: what and why | `terragrunt/README.md` | ready | | 1.1 |
-| 578–579 | remote_state with generated backend.tf | `terragrunt/live/<env>/terragrunt.hcl`, `backend.tf` | improve | DynamoDB lock table → `use_lockfile`; root file → `root.hcl` | 2.1 |
-| 580–582 | units for VPC, EC2, S3 with include and inputs | `terragrunt/live/development/{vpc,ec2,bastion-host,eks-control-plane}` | improve | `include { path = find_in_parent_folders() }` → `include "root" { path = find_in_parent_folders("root.hcl") }` | 1.3, 1.4, 4.1 |
-| 583 | dependencies between units | `live/development/eks-control-plane` | improve | `dependencies { paths }` → `dependency` blocks with mock outputs | 3.1 |
-| 620–622 | Jenkins and Terragrunt | `terraform-concepts/terraform-with-jenkins-and-terragrunt` (README only) | missing (code) | Jenkinsfile written new | 6.3 |
-| — | (not in the deck) stacks, `--filter-affected`, `backend bootstrap/migrate`, hooks/errors, drift, `terragrunt mcp` | — | missing | new lessons | 2.2, 3.2, 3.3, 5.x, 7.x, 8.x |
+| 56–57, 574–577 | Terragrunt: what, why, install | `terragrunt/README.md` | improve | 0.x links; Terragrunt is 1.2.3 (2026-11-25) | 16.1 |
+| 578–579 | remote_state with generated backend.tf | `terragrunt/live/<env>/terragrunt.hcl`, `backend.tf` | improve | DynamoDB lock table → `use_lockfile`; root file → `root.hcl` | 16.4 |
+| 580–582 | units for VPC, EC2, S3 with include and inputs | `terragrunt/live/development/{vpc,ec2,bastion-host,eks-control-plane}` | improve | `include { path = find_in_parent_folders() }` → `include "root" { path = find_in_parent_folders("root.hcl") }` | 16.2, 16.6 |
+| 583 | dependencies between units | `live/development/eks-control-plane` | improve | `dependencies { paths }` → `dependency` blocks with mock outputs | 16.5 |
+| 620–622 | Jenkins and Terragrunt | `terraform-concepts/terraform-with-jenkins-and-terragrunt` (README only) | missing (code) | Jenkinsfile written new | 16.8 |
+| — | (not in the deck) generate blocks and the 1.x CLI, stacks, `--filter-affected`, `backend migrate`, hooks/errors, drift, AI blast-radius review | — | missing | new lessons | 16.3, 16.5, 16.7–16.10 |
 
 Repo: `aws-terraform/terragrunt/live/{development,staging,production}` with `common.yaml` (assetid 2560, environment,
 project del) and units vpc, ec2, bastion-host, eks-control-plane (development only; staging and production hold only
 their root file). No Azure Terragrunt code. Public variant `devopstia/s4` (`terroform/session04/terragrunt`), same
-pattern. Slides 584–609 (Terraform Cloud, Packer) stay in the masterclass (lessons 13.2, 13.4).
-New code: `code/terragrunt/` (validated with Terragrunt 1.2.3 and Terraform 1.17.2, see its README).
+pattern. Code for module 16: `code/terragrunt/` (validated with Terragrunt 1.2.3 and Terraform 1.17.2, see its README).
 
 ## Current facts used (checked 2026-11-27)
 | Item | Value | Source |
