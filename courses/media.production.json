@@ -1552,6 +1552,157 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure"
       ]
+    },
+    "a427dae1d6ddf632f0d7f74f886079599b97313bbff64d9b5b3cc38b35ea13de": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/686fc245-765b-4ad5-a7c2-85735fe5db8f/how-n8n-and-mattermost-work-together-for-devops-slides.pdf",
+      "name": "how-n8n-and-mattermost-work-together-for-devops-slides.pdf",
+      "at": "2026-11-27T21:02:01.272Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "7e20db712de27e1b1f91c886058c84f031d14f7fb5561e85efef4e6fbe024976": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/fd16b561-f9fa-42fa-9116-bc1adbfab028/deploy-n8n-and-mattermost-with-docker-compose-slides.pdf",
+      "name": "deploy-n8n-and-mattermost-with-docker-compose-slides.pdf",
+      "at": "2026-11-27T21:02:04.850Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "8bc0acfcc3ee801ef79032b393f3c8da21700e7c627a404df9bd5a8a66868016": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/9d664835-471e-480f-908a-e8bbec949d5c/set-up-mattermost-channels-and-incoming-webhooks-slides.pdf",
+      "name": "set-up-mattermost-channels-and-incoming-webhooks-slides.pdf",
+      "at": "2026-11-27T21:02:08.519Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "d7f4b50d87e9c0c3423be0ce459a173e531e89f16f674031ca8f83f8a97ca5e9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/0c4361b2-16a8-49d1-b4eb-cda7ec1feaec/alert-on-kubernetes-problems-without-the-noise-lab.zip",
+      "name": "alert-on-kubernetes-problems-without-the-noise-lab.zip",
+      "at": "2026-11-27T21:02:21.610Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "820522a75adc2a90b4d95c909e7e07114b30f14eaedccc6e8b75aa26ed4f64fb": {
+      "kind": "video",
+      "assetId": "99021c1c-586d-4a01-992e-33a25591c970",
+      "name": "bring-aws-alarms-and-s3-events-into-your-team-chat.mp4",
+      "at": "2026-11-27T21:02:56.452Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "5e76481f4eda05d927d966b0b4040623be7c5d52afb9009e18f3f4cbb7002640": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/eb47b029-e83f-4778-b2b4-b4e0a3e6f35c/bring-aws-alarms-and-s3-events-into-your-team-chat-slides.pdf",
+      "name": "bring-aws-alarms-and-s3-events-into-your-team-chat-slides.pdf",
+      "at": "2026-11-27T21:02:58.089Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "b7b3ceba1a1e6284ff5a5724c9deb0d2a610398be556ea5213389f2dc29a3724": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/57acf53a-286c-438e-a586-f9d3808db052/bring-aws-alarms-and-s3-events-into-your-team-chat-lab.zip",
+      "name": "bring-aws-alarms-and-s3-events-into-your-team-chat-lab.zip",
+      "at": "2026-11-27T21:02:58.390Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "372177ede0bb58092baab9a2ab316c5f3bee35b08bfc355fc97f9585ce812f1d": {
+      "kind": "video",
+      "assetId": "bf9dfa13-2901-4d89-8a4a-aa813793e281",
+      "name": "intelligent-alerting-grouping-suppression-and-urgency-scoring.mp4",
+      "at": "2026-11-27T21:03:34.227Z",
+      "courses": [
+        "n8n-automation",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "a7d75de10dce63b5330670e0b68136144eba5f2744fef0983e8ecc1ccca34e01": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/14b6c787-0ed5-42c5-b31d-02decd30e557/intelligent-alerting-grouping-suppression-and-urgency-scoring-slides.pdf",
+      "name": "intelligent-alerting-grouping-suppression-and-urgency-scoring-slides.pdf",
+      "at": "2026-11-27T21:03:35.825Z",
+      "courses": [
+        "n8n-automation",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "c18722517508fbe833872bc9a18cb14318e0a46cd9fc4782045b91eecc6dc5f7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/24a7986c-0d17-4fa5-8719-e04f4ccd016d/intelligent-alerting-grouping-suppression-and-urgency-scoring-lab.zip",
+      "name": "intelligent-alerting-grouping-suppression-and-urgency-scoring-lab.zip",
+      "at": "2026-11-27T21:03:36.122Z",
+      "courses": [
+        "n8n-automation",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "134bce3adf392c54c83ab1a15bd04e23806285ca519db568bc3592cf3b720821": {
+      "kind": "video",
+      "assetId": "1bca329b-6c6a-4ab9-ad19-520600cd0751",
+      "name": "review-pull-requests-with-ai-a-human-still-decides.mp4",
+      "at": "2026-11-27T21:04:27.962Z",
+      "courses": [
+        "n8n-automation",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "cd958abf4036a7a5c296f6f21d489399efbeb0370489f5aa0510af4d4ac7fb5c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/bd108fea-3574-4303-91fe-f99bfd374ac8/review-pull-requests-with-ai-a-human-still-decides-slides.pdf",
+      "name": "review-pull-requests-with-ai-a-human-still-decides-slides.pdf",
+      "at": "2026-11-27T21:04:29.947Z",
+      "courses": [
+        "n8n-automation",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "c1d1c1a7d616328b358d19cac3e7fc8439278d367dcc9dee5f907b980b663c41": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/e0a06cd5-2565-4584-a11e-ed855054ad6c/review-pull-requests-with-ai-a-human-still-decides-lab.zip",
+      "name": "review-pull-requests-with-ai-a-human-still-decides-lab.zip",
+      "at": "2026-11-27T21:04:30.292Z",
+      "courses": [
+        "n8n-automation",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "9d7ee135d70e4e5416d1b80a58c1b039c95831faffe150545ff61eeeb18af463": {
+      "kind": "video",
+      "assetId": "3fb5a68e-1336-46ff-898c-063996dddba0",
+      "name": "your-next-step-in-ai-powered-devops.mp4",
+      "at": "2026-11-27T21:07:09.819Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "370dcdeee19eee0c17419adaccbeec697027a0579889963ab542aeacbbe78837": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e9cdf994-15c0-44ff-aeda-445d012b9bad/resources/71500db4-57fe-4c6a-920d-276bdcfef5f4/your-next-step-in-ai-powered-devops-slides.pdf",
+      "name": "your-next-step-in-ai-powered-devops-slides.pdf",
+      "at": "2026-11-27T21:07:10.616Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
     }
   }
 }

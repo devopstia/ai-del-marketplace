@@ -115,5 +115,25 @@
   "courseId": "c6d45976-d59a-436c-8a05-8b7802c4551c",
   "articles": {
     "continue-journey": "7cc27470-8478-46a5-92fc-0981cf8883a0"
+  },
+  "captions": {
+    "429cc104-02ab-4bb2-82b5-58f0c7f9098b": "c74794d51fe420b35934c47f9dfc0949f86cb0797d59c40d85d14789a23af8a8",
+    "553ab723-dc48-46a8-93f7-bbfe0f1710e5": "690837098597f9db62819bdea80462ca21cb0a1ef71e1111533f2efbc5494346",
+    "959bb08b-2a8e-4df5-a7cb-1ab78635f342": "73a635327fad4300685e307766ca4bd47b4f3b5b5d1490d8d06974a9bef81f90",
+    "ec5d4ad8-b853-4b9c-8b98-c9006286b066": "677e3318f3e41482ded0fa6f71d3d0ae3e1b0b97f57cb6d556728a5f39d0311a",
+    "de729d8a-495d-4e61-90ea-faa36f323500": "b18daddb231884f43e647240a7c1f14a3aa1a7a0fc61812048be2d5d5fabac0c",
+    "78b46ccb-6516-42f1-ab25-27f90221da9b": "df64e2bc9387671cbd2a6b05040e92d0a5bb967f5c2e806fef59503153818fe3"
+  },
+  "resources": {
+    "22-vscode/01-vsc-01-why-vscode#slides": "473cea0ed934b858e14ddc01eff0fe1140266f9ccf37b28445a9b593b51c1966",
+    "22-vscode/01-vsc-01-why-vscode#labs": "e356e8d46f49e61f57ad753c47e95bc0f823d3dfbfaead2933662ab2babcc723",
+    "22-vscode/02-vsc-02-vscode-words#slides": "85e6bf47e7663fc7ac6c9cba5c91810d8193aedc95a9cf190923624644c97315",
+    "22-vscode/03-vsc-03-interface-tour#slides": "351314018cf0c718acde6b81b30256d57c0d9b2db39586fd535b00f712eaa35c",
+    "22-vscode/03-vsc-03-interface-tour#labs": "e356e8d46f49e61f57ad753c47e95bc0f823d3dfbfaead2933662ab2babcc723",
+    "21-claude-code/01-cc1-claude-md-in-depth#slides": "f0780312ac823a619e1512fc2f14626a5fba9acda6631efbb12a97140dc8f3a1",
+    "21-claude-code/02-cc1-claude-md-live#slides": "d8b5bea27ca3e65f872e51f466d437c89729a30f25d57179ac1ef8551effdbc5",
+    "21-claude-code/02-cc1-claude-md-live#labs": "c0198710f201711eb793dda1d2585246406a6f67cb1e646497709b52e06a8a2c",
+    "21-claude-code/03-cc2-claude-folder-live#slides": "9a4e6435370ddd31548563bfa0dbdc769953ecf91e464f8ecd78f028e6f9308d",
+    "21-claude-code/03-cc2-claude-folder-live#labs": "af3f61053582393e0ff75343bc66275d5732968e4de558582dd97ad0171104cc"
   }
 }

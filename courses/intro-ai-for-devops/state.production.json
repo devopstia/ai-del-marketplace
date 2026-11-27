@@ -29,7 +29,8 @@
     "17-cloud-ai/03-choosing-ai-service": "f5f920ab-b371-403f-96ec-79021fa659e7",
     "08-ai-production/21-r8-managed-or-self-hosted": "f31cd683-126d-4e83-acd2-0c1687dab192",
     "19-ai-cicd/01-ci1-ai-in-cicd": "b5f96786-035e-454a-82af-93d2cd5ddd80",
-    "02-ai-foundations/12-tm12-operating-securing": "28377d0d-eb66-4038-a6fa-7134c7da524a"
+    "02-ai-foundations/12-tm12-operating-securing": "28377d0d-eb66-4038-a6fa-7134c7da524a",
+    "23-intro-ai-devops/99-ai-next-step-recommendation": "5ba7c765-e5ad-4634-a6c4-d48b33894629"
   },
   "quizzes": {
     "05-agents-rag-ideas/19-agent-vs-chatbot": "a4f1ba0b-5904-439b-9ed9-969e86ce8ab0",
@@ -331,10 +332,55 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e9cdf994-15c0-44ff-aeda-445d012b9bad/resources/888bf267-f1d2-4214-b5af-803b4934f625/operating-and-securing-ai-in-production-slides.pdf",
       "name": "operating-and-securing-ai-in-production-slides.pdf",
       "at": "2026-11-27T06:48:50.614Z"
+    },
+    "9d7ee135d70e4e5416d1b80a58c1b039c95831faffe150545ff61eeeb18af463": {
+      "kind": "video",
+      "assetId": "3fb5a68e-1336-46ff-898c-063996dddba0",
+      "name": "your-next-step-in-ai-powered-devops.mp4",
+      "at": "2026-11-27T21:07:09.817Z"
+    },
+    "370dcdeee19eee0c17419adaccbeec697027a0579889963ab542aeacbbe78837": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e9cdf994-15c0-44ff-aeda-445d012b9bad/resources/71500db4-57fe-4c6a-920d-276bdcfef5f4/your-next-step-in-ai-powered-devops-slides.pdf",
+      "name": "your-next-step-in-ai-powered-devops-slides.pdf",
+      "at": "2026-11-27T21:07:10.614Z"
     }
   },
   "courseId": "e9cdf994-15c0-44ff-aeda-445d012b9bad",
   "articles": {
     "next-steps": "67d27007-a2ed-4c3c-8688-98a0313cd53a"
+  },
+  "captions": {
+    "36d700e4-9105-42f9-bd46-33f0dae0ba8f": "6cb583c3eb77a264059c5da8b61f4ee895fcf89e114a237d9ec00e0d99ad5f02",
+    "f5595395-97dc-4d9f-804c-b00b3c1814f5": "83b32b8de87e5b737c8139a61e66cbb08358868ce76a027a3b3ae47203a310c0",
+    "81debf00-70b0-4c3a-85ff-9751d6651681": "c23792b22dd6b99c0e4737b17f1eb9ddf2420eb4d1a17b55eb5a9bdb2312d5bd",
+    "c60a49e4-0e3b-4ac2-a077-7f977fdff860": "08ee8f35b96cd4f4f6201f5f0cbf855a137d3f08a8365b8e4827b12122d7d24f",
+    "0e142a45-fbcc-4314-af21-3e740d0ff84a": "9e13ab188fc42e3f19a1618eeb6ce48dec993842a804ff8f762597a3bc8e090f",
+    "a66a915d-6938-49c1-bafa-ce5156323e4f": "9e8c619b7f4aa7821c9d37bed21ee6ff7266c3e8a63d3a6396a3be7feb798ae3",
+    "8e78cb0d-be51-466d-8fbe-0d399d0f9e97": "fdd16d0aad87ac54ffdd93843bdfa0eb31ddbc1578399d54f1908fdf1d16256e",
+    "ae6a8932-2d22-414c-9a02-302345195b01": "5c856c9d68788020f2c5ed9487e384a76f57a18c16caadcd80478c36c185aa7b",
+    "fd6ea384-6da6-42ae-827f-58b2837e1c04": "19f340f3313312ebb8952d8ae46f0730ab9937f2d8a64f55c45b1e844cc2d104",
+    "37d92889-5ef4-4500-b120-f7db262fcd3d": "8c6bf7418f855db35e0c0dc0b4b9d7d6057a6f73cfcf325eed845aec0d59324d",
+    "cc7bb0a6-7cf1-4f46-bb2a-b0540aa25c3a": "41eb397a395a66bca3c1bfb2715c82be17725b496b4b1b8fe2feffd3623a5ef6",
+    "78d31b73-eee0-414d-8be3-5bce24c7738b": "cc1346cb9d2f6de24c84e94e279a7eb9049b4b7574a7200dba2b46207e2ba6f5",
+    "3fb5a68e-1336-46ff-898c-063996dddba0": "f415692a8e76cc5d5d6342813bb076146c725a5a50de0c4bc0608779a753a4fa"
+  },
+  "resources": {
+    "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
+    "01-before-ai/04-what-is-machine-learning#slides": "ad0f83d3b466eae5ed9a7ec7d9d6844471a08bb4b302fe948df458befc4a91bb",
+    "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
+    "01-before-ai/02-devops-before-ai#slides": "6ae51ba70ddffcc72dc7bdd5835af763619c6198c1d82f9bba47d3f661786078",
+    "01-before-ai/02-devops-before-ai#labs": "d21e23ce71a4aa5c54142f4c264a84d999c1801e9970b5421893e84d748c263e",
+    "04-by-hand-vs-ai/01-devops-with-ai#slides": "85a096562d3f3acb97a0b3d79aea2c4d7901c58e56a9bea9254fedb6f0ca3d34",
+    "04-by-hand-vs-ai/01-devops-with-ai#labs": "48000586ebe3bf1ce32d9a56fe19a1f9023784db4375b0f18b32ba8626d81fc0",
+    "02-ai-foundations/03-tm3-model-words#slides": "0b8759870863ffcd062d9faceafbab2affcf1382f3f1be639ba95a5ef3c27520",
+    "02-ai-foundations/04-tm4-talking-to-a-model#slides": "d0f292fa1aa29c4b0ee9f5b0b4a847a739c3c25cb6bf2f7e0a075b5daf121853",
+    "02-ai-foundations/05-tm5-answer-quality#slides": "dc174e86fd53665693fdbd6af4ac9b297be3ca855aa50f001a57ceddae77624e",
+    "02-ai-foundations/07-tm7-embeddings-vectors#slides": "03d5204823a145071b66cfc47a370bb73792b1d18234d42c804885ef204dc35e",
+    "02-ai-foundations/10-tm10-agent-words#slides": "8d59395c83d17bc058992db030e6d7fcfc62071ffb1f2aae4cd965970af7f2cc",
+    "05-agents-rag-ideas/19-agent-vs-chatbot#slides": "72ab4e70f4d2b15290a1bbc53915a55ac8673f139dc6374a34487edb4aa16c27",
+    "05-agents-rag-ideas/19-agent-vs-chatbot#labs": "def0dad5315f77c3188561ac59eced56d91af0a297c728b4bbb505dbe6324484",
+    "20-mcp/01-m1-what-is-mcp#slides": "9aa8d3dec4d5fc9194f1be7de23d3aa0140c701b78625f23008662caebd73c6a",
+    "23-intro-ai-devops/99-ai-next-step-recommendation#slides": "370dcdeee19eee0c17419adaccbeec697027a0579889963ab542aeacbbe78837"
   }
 }

@@ -25,7 +25,10 @@
     "09-n7-n8n-github-pr-live": "70dbd89e-b11b-41de-8117-dbff3a317a40",
     "19-n19-n8n-ai-agent-live": "2d1b4c2b-881d-45bb-a9d9-0d68466fe700",
     "20-n20-n8n-ai-incident-triage-live": "f4a01e61-b1c8-4ad3-a3ea-fb258fef5836",
-    "22-n22-n8n-ai-cicd-live": "d1ced7bb-da09-4e6c-9408-c86c03db2949"
+    "22-n22-n8n-ai-cicd-live": "d1ced7bb-da09-4e6c-9408-c86c03db2949",
+    "11-n11-n8n-aws-automation-live": "cb09ac10-07b0-41c1-9bd2-c6d3fcf7a6a9",
+    "21-n21-n8n-intelligent-alerting-live": "ae4a3897-d615-4180-8f9b-6ec5c9a96d11",
+    "23-n23-n8n-ai-pr-review-live": "95570408-a3ba-4c24-9d70-535a7a4dc084"
   },
   "quizzes": {
     "04-n4-n8n-tour-first-workflow-live": "2de1a028-b05f-44b6-9db1-97d6401d823e",
@@ -46,7 +49,10 @@
     "09-n7-n8n-github-pr-live": "18fb5700-70de-4266-9917-b2b010e65b17",
     "19-n19-n8n-ai-agent-live": "0d93a6da-9f9d-4343-99bf-1bf3daeed3fa",
     "20-n20-n8n-ai-incident-triage-live": "d877f5ee-6918-4b4b-a363-ab30f6e06af3",
-    "22-n22-n8n-ai-cicd-live": "7702a1e1-5a58-46de-9e1c-35ba61444f52"
+    "22-n22-n8n-ai-cicd-live": "7702a1e1-5a58-46de-9e1c-35ba61444f52",
+    "11-n11-n8n-aws-automation-live": "1878cf7a-501e-4a9f-92d9-0c4cba9e628e",
+    "21-n21-n8n-intelligent-alerting-live": "69fe9d82-cee8-400d-a16f-b5ca8387ed0b",
+    "23-n23-n8n-ai-pr-review-live": "cd9433c6-97c0-404d-a040-f2092f45adf7"
   },
   "files": {
     "02bb67db5e467a0546b68cb9d7a0445074c5a0b0b62fb8ecae27b729476474ce": {
@@ -390,10 +396,158 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/27869ce9-f7ef-4a55-9fac-808c74d931cb/ai-in-cicd-explain-a-failed-pipeline-and-suggest-the-fix-lab.zip",
       "name": "ai-in-cicd-explain-a-failed-pipeline-and-suggest-the-fix-lab.zip",
       "at": "2026-11-27T13:54:03.254Z"
+    },
+    "a427dae1d6ddf632f0d7f74f886079599b97313bbff64d9b5b3cc38b35ea13de": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/686fc245-765b-4ad5-a7c2-85735fe5db8f/how-n8n-and-mattermost-work-together-for-devops-slides.pdf",
+      "name": "how-n8n-and-mattermost-work-together-for-devops-slides.pdf",
+      "at": "2026-11-27T21:02:01.270Z"
+    },
+    "7e20db712de27e1b1f91c886058c84f031d14f7fb5561e85efef4e6fbe024976": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/fd16b561-f9fa-42fa-9116-bc1adbfab028/deploy-n8n-and-mattermost-with-docker-compose-slides.pdf",
+      "name": "deploy-n8n-and-mattermost-with-docker-compose-slides.pdf",
+      "at": "2026-11-27T21:02:04.849Z"
+    },
+    "8bc0acfcc3ee801ef79032b393f3c8da21700e7c627a404df9bd5a8a66868016": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/9d664835-471e-480f-908a-e8bbec949d5c/set-up-mattermost-channels-and-incoming-webhooks-slides.pdf",
+      "name": "set-up-mattermost-channels-and-incoming-webhooks-slides.pdf",
+      "at": "2026-11-27T21:02:08.517Z"
+    },
+    "d7f4b50d87e9c0c3423be0ce459a173e531e89f16f674031ca8f83f8a97ca5e9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/0c4361b2-16a8-49d1-b4eb-cda7ec1feaec/alert-on-kubernetes-problems-without-the-noise-lab.zip",
+      "name": "alert-on-kubernetes-problems-without-the-noise-lab.zip",
+      "at": "2026-11-27T21:02:21.609Z"
+    },
+    "820522a75adc2a90b4d95c909e7e07114b30f14eaedccc6e8b75aa26ed4f64fb": {
+      "kind": "video",
+      "assetId": "99021c1c-586d-4a01-992e-33a25591c970",
+      "name": "bring-aws-alarms-and-s3-events-into-your-team-chat.mp4",
+      "at": "2026-11-27T21:02:56.450Z"
+    },
+    "5e76481f4eda05d927d966b0b4040623be7c5d52afb9009e18f3f4cbb7002640": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/eb47b029-e83f-4778-b2b4-b4e0a3e6f35c/bring-aws-alarms-and-s3-events-into-your-team-chat-slides.pdf",
+      "name": "bring-aws-alarms-and-s3-events-into-your-team-chat-slides.pdf",
+      "at": "2026-11-27T21:02:58.088Z"
+    },
+    "b7b3ceba1a1e6284ff5a5724c9deb0d2a610398be556ea5213389f2dc29a3724": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/57acf53a-286c-438e-a586-f9d3808db052/bring-aws-alarms-and-s3-events-into-your-team-chat-lab.zip",
+      "name": "bring-aws-alarms-and-s3-events-into-your-team-chat-lab.zip",
+      "at": "2026-11-27T21:02:58.389Z"
+    },
+    "372177ede0bb58092baab9a2ab316c5f3bee35b08bfc355fc97f9585ce812f1d": {
+      "kind": "video",
+      "assetId": "bf9dfa13-2901-4d89-8a4a-aa813793e281",
+      "name": "intelligent-alerting-grouping-suppression-and-urgency-scoring.mp4",
+      "at": "2026-11-27T21:03:34.226Z"
+    },
+    "a7d75de10dce63b5330670e0b68136144eba5f2744fef0983e8ecc1ccca34e01": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/14b6c787-0ed5-42c5-b31d-02decd30e557/intelligent-alerting-grouping-suppression-and-urgency-scoring-slides.pdf",
+      "name": "intelligent-alerting-grouping-suppression-and-urgency-scoring-slides.pdf",
+      "at": "2026-11-27T21:03:35.824Z"
+    },
+    "c18722517508fbe833872bc9a18cb14318e0a46cd9fc4782045b91eecc6dc5f7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/24a7986c-0d17-4fa5-8719-e04f4ccd016d/intelligent-alerting-grouping-suppression-and-urgency-scoring-lab.zip",
+      "name": "intelligent-alerting-grouping-suppression-and-urgency-scoring-lab.zip",
+      "at": "2026-11-27T21:03:36.121Z"
+    },
+    "134bce3adf392c54c83ab1a15bd04e23806285ca519db568bc3592cf3b720821": {
+      "kind": "video",
+      "assetId": "1bca329b-6c6a-4ab9-ad19-520600cd0751",
+      "name": "review-pull-requests-with-ai-a-human-still-decides.mp4",
+      "at": "2026-11-27T21:04:27.961Z"
+    },
+    "cd958abf4036a7a5c296f6f21d489399efbeb0370489f5aa0510af4d4ac7fb5c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/bd108fea-3574-4303-91fe-f99bfd374ac8/review-pull-requests-with-ai-a-human-still-decides-slides.pdf",
+      "name": "review-pull-requests-with-ai-a-human-still-decides-slides.pdf",
+      "at": "2026-11-27T21:04:29.945Z"
+    },
+    "c1d1c1a7d616328b358d19cac3e7fc8439278d367dcc9dee5f907b980b663c41": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/e0a06cd5-2565-4584-a11e-ed855054ad6c/review-pull-requests-with-ai-a-human-still-decides-lab.zip",
+      "name": "review-pull-requests-with-ai-a-human-still-decides-lab.zip",
+      "at": "2026-11-27T21:04:30.291Z"
     }
   },
   "courseId": "bd30f93e-293d-42b4-89b8-121f1826531c",
   "articles": {
     "continue-journey": "db3b86ff-26da-4c8f-ac1b-cc20a34dcd48"
+  },
+  "captions": {
+    "651c6071-f86d-4fbe-8b43-0fb552e1ba75": "10ae25e2e669e7eb7dbae993c40c9f924ed1bca39198b7a8607ba79dcff872d2",
+    "45a5b21a-9955-4435-b160-a7fc3c00d6b5": "75414c95ac7ca52894806b7ea325be8314e743e2f5cb1723e4279302d08d61e4",
+    "6910a03d-92ef-4c5c-ad6b-e7a86e97576c": "c7faf3a758dbc31abcc8790761eba5151cfa026b4290afe8844a749a7eae5474",
+    "61c85114-89be-4dc0-b832-bdfbcf45eba4": "4c31b15b510b021783a1e6971ad2e49b828bb1bd3493e34bb1dd35fe34882dde",
+    "15ad6a43-babc-46c5-80ac-5a0037bb7bc5": "5e6db94c9fe9934653b86bd027f7e618b1cb39de8707a6b005bc33b05e3ae731",
+    "cb38a0df-adc6-4e8c-a134-50a0e304b7dc": "c8f0623bffe28a9519fb10d3f5ad383635f5350fdb5eb18466d877d086a36ae8",
+    "52adc848-4155-4f9a-ac9f-dda647fe18b0": "ca167df4bf13b1ca6c3d284d31c36af14268355a561b1ea391cba52e621ae40a",
+    "480c2791-4381-403e-a587-1077caf5aacc": "04da45eca7d1c429889948795edccce8ca5b7cdd922fb5608b072aa269d7aa39",
+    "77919abc-d058-4de7-8f8e-31a4fd7c325e": "c850a6ff8d96ec7122f232e1c319f88c6879b93608a41b643672eb8449d106b5",
+    "0e11742e-faff-42a4-8d85-bc15e678f311": "6fd6d6d3bdf6062c2d6dad7c9fb6d498698a170499a61132e7500f20894309b9",
+    "6269a8bf-1f67-4435-b4d6-a0270b30eb6a": "6121ca0a6a75789e6107b5f2834ef87df50cf60ef70805a5ee09ce8cdbf8ea16",
+    "61ce5ae5-b2ea-484d-b91c-5c3cbb3f199d": "6a6bb2243f4fff4c25c9410d6358fd9d02e06d70712f1f6e6fd8f4c28256d56e",
+    "99021c1c-586d-4a01-992e-33a25591c970": "08c5a78fbb6ed8973ac96521e95f9c854088f2139135f6165148f601217303be",
+    "ec20d6b2-a589-4b6e-aaaa-acc4ae7e82ce": "a0eb7dead17bcb7b3b7fd1629364e2ba054082ea1263348a512439275dd3e16d",
+    "bf9dfa13-2901-4d89-8a4a-aa813793e281": "8308a7c791509e6afe5726860ab7aa6738c57e20b48348e78861a39688310d19",
+    "dbf7ecab-eab3-4d4e-881c-6e2582d55fb3": "e57b304055763fa1556f1c1cd932799d72efbae23e83ce34b192e138a9c9d29d",
+    "d88bd4e1-b819-4bf1-be93-2ddd1501f222": "752c6faded1aab6a3caec8876ba98f82e962d87576bec2037e5558336e6dc3d4",
+    "63b60692-26c0-439c-8aec-6fec653723b0": "64498750969eab5d57efffa0a3dfd740e7b6441f8fba6061bb928a4ed819f55a",
+    "036dd6d3-128a-4d4e-b74e-c493a49ef358": "cf87804a29968b1d2a86436b73ae2d40acdf64ea330c15052e22fa20f6b72191",
+    "83fed391-7516-47e0-a4b2-348b32b304f6": "4ddcc0f654c65b57e41339a60ea1ab11b655c3b6d61aa6ca6ba036800088e645",
+    "2710ec3d-76f3-4160-9023-83fe10a64a5f": "15fbbc9f187bf7b60f51e03847bd6e86987695091bdde29fb9dd2512f24a1c3b",
+    "856f5db9-fb04-437b-8f51-c62fadeeda7f": "0a0ef09a894cc6f63f3ed9af65f7206a4b1153cc6f7158fd85d7df40136ac1b4",
+    "1bca329b-6c6a-4ab9-ad19-520600cd0751": "ab58d66d3748d79ee2bdb6b8e0d6d249326d9e3b6325a89bf0d7b757553cfcd8"
+  },
+  "resources": {
+    "00-n0-n8n-course-intro#slides": "502fe230700201926966a0ef7d67ea94b163602fdd090e8a668817910ceb0065",
+    "01-n1-n8n-mattermost-explained#slides": "a427dae1d6ddf632f0d7f74f886079599b97313bbff64d9b5b3cc38b35ea13de",
+    "01-n1-n8n-mattermost-explained#labs": "b648c562fe50ee561c812d0bc74fd1028d5ce0f6080f4b8cd3285341455efbc1",
+    "02-n2-deploy-n8n-mattermost-live#slides": "7e20db712de27e1b1f91c886058c84f031d14f7fb5561e85efef4e6fbe024976",
+    "02-n2-deploy-n8n-mattermost-live#labs": "34ae5b45c8fedf2226a8c7c5402d9d92ccb32b8bdb3286a618d0ec9037e77817",
+    "03-n3-mattermost-webhook-live#slides": "8bc0acfcc3ee801ef79032b393f3c8da21700e7c627a404df9bd5a8a66868016",
+    "03-n3-mattermost-webhook-live#labs": "70096e2f43423ed0837b5cb235b6bd3e66ecc391026424990c71cab7902bdf77",
+    "04-n4-n8n-tour-first-workflow-live#slides": "7cf988f5b54e3c0776c4b175cf8a44e815c4e48367e41265de13b1d16f3b940b",
+    "04-n4-n8n-tour-first-workflow-live#labs": "ae425722190233a65efd7d22e0d18ab90afaddbe7115b9891b71603f5ab282d9",
+    "18-n18-n8n-cloud-vm-live#slides": "b02c7e0be8b99b75d54d20c7664b482de47108f9e000d6b87e59c86fadb1454e",
+    "18-n18-n8n-cloud-vm-live#labs": "8209bca8b06f82a26d71964b8ad2f5a38cb254b09c6cc1e2d321c36fc499044a",
+    "05-nt1-n8n-words#slides": "8eab41adbc9b2f15a96589de73b086ac14bac637af067e5c275b02818624ff45",
+    "06-n6-n8n-deploy-notifications-live#slides": "0141c8c90c7cca27a5d5b49b369531c5f68ffe75478c1648c00bc2662c5bd0b5",
+    "06-n6-n8n-deploy-notifications-live#labs": "a9c3c7a1fcaf2f7b55a45fe1b0e6b1bda1cb1cbb0ebe4c79d36f21776c74cc1d",
+    "09-n7-n8n-github-pr-live#slides": "efd563bdf1ed74744b5bc1c229db8b32c4edd9e4f107acea7334f516b347bb3a",
+    "09-n7-n8n-github-pr-live#labs": "0db850a849733a859e5e9ffe7a6beeb25c5b1ddbf18c56f1118587e608079f09",
+    "07-n5-n8n-errors-retries-debugging-live#slides": "29a8c45420cb3f8754961bdd8fb262fb21611965dd63699dafdf7b9bba544f68",
+    "07-n5-n8n-errors-retries-debugging-live#labs": "b648c562fe50ee561c812d0bc74fd1028d5ce0f6080f4b8cd3285341455efbc1",
+    "08-nt2-automation-chatops-words#slides": "82b4017083a09181d4f0ae42f48c0f53d3e6f29d2bdfe2a1dd1cfa00c81ed73c",
+    "10-n10-n8n-kubernetes-alerts-live#slides": "e389e905832f0cdd8edbcf1440f3bd6b5fb5225ff074c2103790248fb98a3eff",
+    "10-n10-n8n-kubernetes-alerts-live#labs": "d7f4b50d87e9c0c3423be0ce459a173e531e89f16f674031ca8f83f8a97ca5e9",
+    "11-n11-n8n-aws-automation-live#slides": "5e76481f4eda05d927d966b0b4040623be7c5d52afb9009e18f3f4cbb7002640",
+    "11-n11-n8n-aws-automation-live#labs": "b7b3ceba1a1e6284ff5a5724c9deb0d2a610398be556ea5213389f2dc29a3724",
+    "12-n12-n8n-incident-management-live#slides": "2569f238798f0f3ff705ddd714b051afb19be43e678fd71bec30f5267ce48f44",
+    "12-n12-n8n-incident-management-live#labs": "dfcb00ca81de79264f924d7570f00f10d706c9167f1ed2577c6b66fbbecd45e7",
+    "21-n21-n8n-intelligent-alerting-live#slides": "a7d75de10dce63b5330670e0b68136144eba5f2744fef0983e8ecc1ccca34e01",
+    "21-n21-n8n-intelligent-alerting-live#labs": "c18722517508fbe833872bc9a18cb14318e0a46cd9fc4782045b91eecc6dc5f7",
+    "13-n13-n8n-scheduled-reports-live#slides": "c9fc62573a31bf0342a38f8b500e04eff8a277252880c732eb17b18369c1bd38",
+    "13-n13-n8n-scheduled-reports-live#labs": "1befe11b2f03861b55c73ffd9a9d063c043ecbfd22ffa96598c016716fc17ddb",
+    "15-n15-n8n-advanced-design-live#slides": "d20d8f4d4de051be460fb8679f2e546be8113abd6a4fa9155a67adce8e9749ce",
+    "15-n15-n8n-advanced-design-live#labs": "4d5c82aad62074f14fa7c759f533464a0610610e1e2eb0418641d5c4730c8c19",
+    "16-n16-n8n-production-live#slides": "2dd8568ad1dc21ec53e6e5a85fe8502210912e9b8db46cb5ce75f8cc7bde0dbf",
+    "16-n16-n8n-production-live#labs": "a6261d7ccd9d2ae13595322119271389bf723e0911af22007ca7469790752ea6",
+    "17-n17-n8n-ai-assisted-live#slides": "f93087173c03973251bf2897e501dc27de9e428f5bcd1dd405d5536582a7c5cc",
+    "17-n17-n8n-ai-assisted-live#labs": "5a66b130b58263b67d993d2f3cd4498576725a8edfcb01057eb2ff53069da917",
+    "20-n20-n8n-ai-incident-triage-live#slides": "d8bb9fa954fa6efac454a92c11c26ffd726cfddb5df78f089471ac8cfe801ee8",
+    "20-n20-n8n-ai-incident-triage-live#labs": "0598a5f0914ebdf1b66c988319fcf8722fd9724ac74f27a779b59be2b1978796",
+    "19-n19-n8n-ai-agent-live#slides": "3d2b5db430fee8ca7bc3bb550039a0a28bec42210f8e5e2b33f4567318374d56",
+    "19-n19-n8n-ai-agent-live#labs": "44a04f4abefa12bf95c09fbd82402ad938ba835bec630d9d65e98ff217d5abed",
+    "22-n22-n8n-ai-cicd-live#slides": "7bff994b633391a42b9ed2112a399c1094359d40b835a0bc628b3432510c3a8c",
+    "22-n22-n8n-ai-cicd-live#labs": "6a7587d3a99d721948dcd39a8212e3423f8462257bd94b9696a6fe49ecd46536",
+    "23-n23-n8n-ai-pr-review-live#slides": "cd958abf4036a7a5c296f6f21d489399efbeb0370489f5aa0510af4d4ac7fb5c",
+    "23-n23-n8n-ai-pr-review-live#labs": "c1d1c1a7d616328b358d19cac3e7fc8439278d367dcc9dee5f907b980b663c41"
   }
 }
