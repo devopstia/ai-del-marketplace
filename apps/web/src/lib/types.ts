@@ -144,6 +144,8 @@ export interface CourseDetail extends CourseCard {
   inCart?: boolean;
   isOwner?: boolean;
   hasPromo?: boolean;
+  /** The free-preview lesson that plays the same video as the trailer (the intro): listed once as the course overview. */
+  promoLectureId?: string | null;
   /** Downloadable files across the course; "Downloadable lab files" is shown only when > 0. */
   resourceCount: number;
   /** True when the server already answered for a signed-in visitor (enrolled/inCart are then authoritative). */
@@ -279,10 +281,21 @@ export interface ResourceItem {
 }
 
 export interface QuizQuestion {
+  /** Stable id (author's, or derived from the text by the API). */
+  id?: string;
   q: string;
   options: string[];
   correct?: number;
   why?: string;
+  /** Owner 2026-11-28: why each option is right or wrong, same order as `options`. */
+  explanations?: string[];
+  takeaway?: string;
+  difficulty?: "foundation" | "applied" | "advanced";
+  type?: string;
+  topic?: string;
+  timestamp?: number;
+  code?: string;
+  fixedOrder?: boolean;
 }
 
 export interface Quiz {
