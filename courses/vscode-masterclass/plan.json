@@ -26,7 +26,8 @@
       "Docker for the AI agent labs",
       "No prior VS Code experience needed"
     ],
-    "priceCents": 0
+    "priceCents": 0,
+    "assessmentsDir": "22-vscode/assessments"
   },
   "sections": [
     {

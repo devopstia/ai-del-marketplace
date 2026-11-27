@@ -33,7 +33,8 @@
     "priceCents": 9999,
     "share": {
       "template": "azure"
-    }
+    },
+    "assessmentsDir": "25-ai-devops-azure/assessments"
   },
   "sections": [
     {

@@ -33,7 +33,8 @@
     "priceCents": 9999,
     "share": {
       "template": "aws"
-    }
+    },
+    "assessmentsDir": "24-ai-devops-aws/assessments"
   },
   "sections": [
     {

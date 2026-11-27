@@ -27,7 +27,8 @@
       "Basic familiarity with IT or software work",
       "Optional: Docker on your computer for the two outage labs"
     ],
-    "priceCents": 0
+    "priceCents": 0,
+    "assessmentsDir": "23-intro-ai-devops/assessments"
   },
   "sections": [
     {
