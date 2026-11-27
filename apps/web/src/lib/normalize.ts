@@ -224,6 +224,10 @@ export function toRelatedCourse(x: unknown): RelatedCourse {
     currency: str(o.currency, "usd"),
     reason: str(o.reason),
     owned: o.owned === true,
+    relation: o.relation === "manual" ? "manual" : "auto",
+    label: str(o.label),
+    labelText: str(o.labelText),
+    card: toCourseCard({ ...o, thumbnailUrl: o.thumbnailUrl ?? o.coverUrl }),
   };
 }
 

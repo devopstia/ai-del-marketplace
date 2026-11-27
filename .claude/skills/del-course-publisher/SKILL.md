@@ -94,7 +94,10 @@ Learners see clean download names (`<lesson-title>-slides.pdf`, `<lesson-title>-
    hardware), level, category slug (`GET /api/categories`), cover `"suggested"`, the sharing banner `share` (topic design
    `template` that matches the course: ai, aws, azure, terraform, kubernetes, devops, automation, software-dev,
    cybersecurity or general; an optional shorter `headline` when the title is long; the style stays the platform default
-   unless the owner asks; docs/SOCIAL_SHARING.md, AGENTS rule 35), sections in a learning order, and per
+   unless the owner asks; docs/SOCIAL_SHARING.md, AGENTS rule 35), the related courses `related` (plan top level:
+   `[{ "course": "<plan folder>", "label": "next|other-cloud|warm-up|tools|complements|explore", "reason": "…" }]`, manual
+   recommendations shown first; objectives that name the real technologies so the automatic matching finds the rest;
+   check Super Admin › Course Recommendations › Preview; AGENTS rule 34), sections in a learning order, and per
    lesson a professional title and a ≤ 300-character summary of what the video really does. The description is markdown
    with the sections **What you'll build** (the real projects), **Who this course is for**, **Tools and technologies**,
    **How the course is organised** and **Prerequisites**; every claim must be in a video or lab. **Free previews:
@@ -223,7 +226,8 @@ Follow this exactly; it is what worked.
   "course": { "title": "", "subtitle": "", "description": "markdown", "level": "beginner|intermediate|advanced", "language": "en",
               "categorySlug": "", "cover": "suggested", "share": { "template": "aws", "headline": "" },
               "objectives": [], "requirements": [], "taughtBy": "", "quizzes": "from-captions" },
-  "sections": [ { "title": "", "lessons": [ { "folder": "01-…", "title": "", "summary": "", "preview": false, "role": "lesson" } ] } ] }
+  "sections": [ { "title": "", "lessons": [ { "folder": "01-…", "title": "", "summary": "", "preview": false, "role": "lesson" } ] } ],
+  "related": [ { "course": "ai-for-devops-azure", "label": "other-cloud", "reason": "" } ] }
 ```
 Manifest (from the generation agent, hints only): `courses/manifest.schema.json`; example in `courses/CONTENT_REQUESTS.md` (the request register; `GENERATION_FEEDBACK.md` is history).
 

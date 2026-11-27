@@ -379,6 +379,20 @@ Covers regenerate when the title, topic or template changes. No custom uploads; 
 | GET | `…/courses/:id/share-preview?family&template&headline` | owner / super_admin: image, `no-store` |
 | POST, DELETE | `…/courses/:id/share-upload` | owner / super_admin: custom banner for the course, as the site upload |
 
+### Course recommendations (docs/COURSE_PLATFORM_REFERENCE.md §5b)
+| Method | Path | Notes |
+| --- | --- | --- |
+| GET | `/recommendations?location&courseId\|courseIds=a,b&cart=a,b&sectionId` | public (optional session): `{ items: [course card + { coverUrl, owned, relation: manual\|auto, label, labelText, reason }] }`. `location` = course, cart, confirmation, student, completion, module (the last three need a signed-in learner; `module` needs `sectionId`); `cart` = the guest cart. Empty when switched off or nothing relevant |
+| POST | `/recommendations/events` | public, 60/min: `{ sid?, events[≤20]: { kind: impression\|click\|add_to_cart, location, courseId, sourceCourseId?, relation, label? } }`; the browser id is stored only as an HMAC; ignored in support sessions and agent requests |
+| GET | `/courses/:slug` → `related` | = location `course`; `/me/related-courses` = location `student` |
+| GET, PUT | `/admin/recommendations` | **super_admin**: `{ enabled, automatic, minScore, attributionDays, excluded[], locations: { <loc>: { enabled, max ≤ 6 } } }` (partial, strict); audited |
+| POST | `/admin/recommendations/restore-defaults` | **super_admin**; audited |
+| GET | `/admin/recommendations/courses` | **super_admin**: every non-archived course with its number of manual relations |
+| GET | `/admin/recommendations/preview/:courseId` | **super_admin**: what a visitor sees + every candidate's score, label and reasons |
+| GET | `/admin/recommendations/performance?range&from&to` | **super_admin**: totals (+ previous period), day series, by location, by course, by relation |
+| GET, PUT | `/admin/courses/:id/recommendations` | **super_admin**: the course's manual relations `{ items[≤6]: { courseId (published), label?, reason? } }`, candidates and labels; audited `course.related_set` |
+| GET, PUT | `/instructor/courses/:id/related`, `/agent/courses/:id/related` | owner / agent: the same list, items may carry `label` |
+
 ## Money: split, payout hold, refunds, disputes (owner-approved, docs/PAYMENTS_PROPOSAL.md)
 
 Rules (`apps/api/src/commerce/money.ts`): per line `net = price − allocated Stripe fee` (fee split by price, largest

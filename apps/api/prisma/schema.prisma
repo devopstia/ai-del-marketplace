@@ -1542,9 +1542,60 @@ model CourseRelated {
   position        Int      @default(0)
   /// "Why this course next", shown on the card (200 characters at most).
   reason          String   @default("")
+  /// How it connects (owner 2026-11-28, design "Learning path"): next | other-cloud | warm-up | tools | complements |
+  /// explore; "" = derived from the courses. Shown as the step label on the recommendation card.
+  label           String   @default("")
   createdAt       DateTime @default(now())
 
   @@unique([courseId, relatedCourseId])
   @@index([courseId, position])
   @@map("course_related")
+}
+
+/// Course recommendations analytics (owner 2026-11-28; docs/COURSE_PLATFORM_REFERENCE.md › Recommendations).
+/// Privacy-conscious: the user id when signed in, otherwise a random per-browser id hashed on the server; nothing else.
+model RecommendationEvent {
+  id             String   @id @default(uuid())
+  /// impression | click | add_to_cart
+  kind           String
+  /// course | cart | confirmation | student | completion | module
+  location       String
+  /// The course (or first course) the recommendation was shown for; null where there is none (student dashboard).
+  sourceCourseId String?
+  courseId       String
+  /// manual | auto
+  relation       String   @default("auto")
+  label          String   @default("")
+  userId         String?
+  /// sha256 of the browser's random recommendation id (never the raw value, never an IP).
+  sessionHash    String?
+  createdAt      DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([courseId, kind, createdAt])
+  @@index([userId, courseId, kind, createdAt])
+  @@index([sessionHash, courseId, kind, createdAt])
+  @@map("recommendation_events")
+}
+
+/// One purchased order line credited to a recommendation click (last touch within the attribution window). A separate
+/// record: payments, commissions, receipts and revenue reports never read or change it.
+model RecommendationAttribution {
+  id             String   @id @default(uuid())
+  orderLineId    String   @unique
+  orderId        String
+  courseId       String
+  clickEventId   String
+  location       String
+  sourceCourseId String?
+  relation       String   @default("auto")
+  label          String   @default("")
+  /// Copy of the line's paid price at attribution time (reporting only).
+  amountCents    Int
+  currency       String   @default("usd")
+  createdAt      DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([courseId, createdAt])
+  @@map("recommendation_attributions")
 }

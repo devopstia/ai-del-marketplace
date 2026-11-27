@@ -88,28 +88,76 @@ Student Studio › Learning progress lists them; Super Admin › Certificates re
 (every lesson completable) and check the certificate once per new course.
 Receipts for course purchases: `docs/RECEIPTS.md` (private; `/student/purchases/<order id>`, PDF from `apps/api/src/receipts`).
 
-## 5b. Recommendations ("Continue your learning journey", owner 2026-11-28)
-Each course has an ordered list of **related courses** (table `course_related`: course, related course, position, a
-"why this course next" reason ≤ 200 characters; at most 6). They are not course content: the owner sets them directly
-(no revision review) and every change is audited (`course.related_set`).
-- **Where they appear** (component `apps/web/src/components/RelatedCourses.tsx`, one block per screen, never inside a
-  video, never a pop-up, nothing when the list is empty):
-  - **course page:** "Continue your learning journey", at the bottom, up to 3 cards (cover, title, reason, price or
-    "Free", "View course");
-  - **player:** "Where to go next" in the Overview tab of the course's **final lesson** only
-    (`components/learn/NextCourses.tsx`);
-  - **Student Studio dashboard:** related courses of the courses the student owns, minus owned ones, at most 3 (in
-    place of the DEL program note when there are any).
-  - A course the viewer already owns shows "Continue learning" (to the player), never a price. Only **published**
-    related courses are shown; anonymous viewers never see "owned".
-- **How to set them:** DEL Studio / instructor studio › course › Details › "Related courses" (pick from published
-  courses, or your own); API `GET|PUT /api/instructor/courses/:id/related` (`{items:[{courseId, reason?}]}`, the full
-  ordered list), candidates `GET /api/instructor/courses/:id/related/candidates`; agent API
-  `GET|PUT /api/agent/courses/:id/related`; public `GET /api/courses/:slug` returns `related`; the student panel uses
-  `GET /api/me/related-courses`.
-- **From a course plan:** `"related": [{ "course": "<plan folder>", "reason": "…" }]` at the plan's top level. The
-  publisher resolves each through `courses/<plan folder>/state.<env>.json`; a course not uploaded yet in that
-  environment is skipped and reported, and set on the next run.
+## 5b. Recommendations (owner 2026-11-28; design B "Learning path")
+One engine (`apps/api/src/recommendations/`) decides every recommendation on the platform; one web component
+(`apps/web/src/components/Recommendations.tsx`) shows them. Hybrid: **manual relations first**, then **automatic
+matches**, only published courses, never the current one, nothing irrelevant just to fill space.
+
+**Manual relations** (table `course_related`: course, related course, position, `reason` ≤ 200 characters, `label`; at
+most 6). Not course content: set directly (no revision review), audited (`course.related_set`). Set them in:
+- Super Admin › **Course Recommendations** › Relations (any course; drag or arrows to reorder; label; reason), also linked
+  from Super Admin › Courses › a course › "Recommendations";
+- DEL Studio / instructor studio › course › Details › "Related courses" (own courses);
+- a course plan: `"related": [{ "course": "<plan folder>", "label": "other-cloud", "reason": "…" }]` (publisher;
+  courses not uploaded yet in that environment are skipped and reported);
+- the agent API `GET|PUT /api/agent/courses/:id/related`.
+
+Labels (the step text on each card): `next` "Next step" · `other-cloud` "Also on Azure/AWS" · `warm-up` "(Free) warm-up" ·
+`tools` "Tool skills" · `complements` "Pairs well" · `explore` "Explore this topic further"; empty = worked out
+automatically.
+
+**Automatic matches** (`recommend-score.ts`, pure, unit-tested; no AI service): technologies recognised in title,
+subtitle and objectives (+2 each shared, max 8; clouds kept apart), same category (+3), similar topic words (+0–3), the same
+course on another cloud (+6, label `other-cloud`), a free course leading to a paid one on the same subject (+3, `next`),
+the next level (+2, `next`), a free course at the same or a lower level (+1, `warm-up`), tool courses (`tools`), and
+published career paths (the following step +4 `next`, the previous +2 `warm-up`). Only scores ≥ the minimum (Settings,
+default 5) are shown. New courses are matched as soon as they are published: no code change.
+
+**Rules** (enforced in the API): only published, non-archived courses; never the course being viewed; no duplicates;
+excluded courses never (Settings); an owned course is never offered for sale (course page: last, "Continue learning";
+every other place: left out); courses in the cart (account cart, or the guest cart sent as `cart=`) are left out; real
+current prices and sales from `SalePricingService`; ratings only when reviews exist; the section is hidden when nothing
+is left.
+
+**Places** (heading · max by default; each can be switched off and its maximum changed in Settings):
+| Location | Where | Heading |
+|---|---|---|
+| `course` | bottom of the public course page (server-rendered first, refined in the browser with the guest cart) · 4 | You may also like |
+| `cart` | under the cart · 3 (adding one reloads the cart; never added automatically) | Complement your learning |
+| `confirmation` | purchase confirmation page, once paid · 3 | Continue your learning journey |
+| `student` | Student Studio home side panel, from the student's courses (DEL program note when empty) · 3 | Recommended for you |
+| `completion` | player Overview tab, final lesson only · 3 | What to learn next |
+| `module` | player Overview tab when a finished module's videos come mostly from another published course · 1 | Explore this topic further |
+One block per screen (completion wins over module); never inside the video, never a pop-up, never in checkout steps.
+
+**Caching:** the ranking per course is cached in the API and rebuilt when a fingerprint changes (published courses'
+count and latest `updatedAt`, relations, published career-path steps, settings), so publishing, unpublishing,
+category or price changes and relation edits apply at once. Ownership, cart and prices are applied per request.
+
+**Analytics** (privacy-conscious; Super Admin › Course Recommendations › Performance): `recommendation_events`
+(impression once per page view, click, add-to-cart; location, source course, recommended course, manual/auto, label;
+the user id or an HMAC of a random per-browser id, nothing else; never during support sessions or agent requests;
+`POST /api/recommendations/events` max 20 per call, 60 calls a minute). Purchases: after fulfilment
+`RecommendationsService.attributeOrder` credits each order line to the learner's last recommendation click on that
+course within the window (Settings, default 7 days; same account, or the same browser before signing in) in
+`recommendation_attributions` (unique per order line: never double counted). It only reads the order: payments,
+commissions, receipts and finance reports never use it. Enrolments = enrolments created within the window after a click.
+
+**API:** public `GET /api/recommendations?location=…&courseId=…|courseIds=a,b&cart=…&sectionId=…` (student,
+completion and module need a signed-in learner), `GET /api/courses/:slug` → `related` (= location `course`),
+`GET /api/me/related-courses` (= location `student`). Super Admin: `GET|PUT /api/admin/recommendations`,
+`POST /api/admin/recommendations/restore-defaults`, `GET /api/admin/recommendations/courses`,
+`GET /api/admin/recommendations/preview/:courseId` (what a visitor sees + every candidate's score and reasons),
+`GET /api/admin/recommendations/performance?range=…` (with the previous period), `GET|PUT /api/admin/courses/:id/recommendations`.
+Settings are the `PlatformSetting` `recommendations`; changes are audited (`recommendations.settings_updated|_restored`).
+
+**Tests:** `npx jest src/recommendations src/catalogue/related-courses` (scoring with the live catalogue's texts),
+`test/recommendations.e2e-spec.ts` (rules, owned/cart/guest, cache, settings permissions, module, events rate limit,
+attribution), Playwright `e2e/recommendations.spec.ts`.
+
+**For every new course** (agents and instructors): a category, an honest subtitle and objectives that name its
+technologies (the automatic matching reads them), its manual relations with labels (plan `related`), and a check in
+Super Admin › Course Recommendations › Preview that it recommends and is recommended sensibly.
 
 ## 6. Environments
 Staging https://staging.ai-devopseasylearning.com (no sign-in codes; seed admin from SSM), production

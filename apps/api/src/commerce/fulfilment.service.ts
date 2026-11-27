@@ -9,6 +9,7 @@ import { RefundPolicyService } from './refund-policy.service';
 import { PrismaService } from '../common/prisma.service';
 import { StripeService } from './stripe.service';
 import { assignReceiptNumber } from '../receipts/receipt-number';
+import { RecommendationsService } from '../recommendations/recommendations.service';
 import { ReceiptsService } from '../receipts/receipts.service';
 
 export interface PaymentInfo {
@@ -45,6 +46,8 @@ export class FulfilmentService {
     private readonly refundPolicy: RefundPolicyService,
     /** Optional so unit tests can leave it out; Nest always injects it (receipts/receipts.service.ts). */
     @Optional() private readonly receipts?: ReceiptsService,
+    /** Optional for the same reason: recommendation attribution is reporting only (recommendations.service.ts). */
+    @Optional() private readonly recs?: RecommendationsService,
   ) {}
 
   async fulfil(orderId: string, payment: PaymentInfo): Promise<FulfilResult> {
@@ -112,6 +115,9 @@ export class FulfilmentService {
     }
     if (!result.alreadyFulfilled) await this.settleFee(orderId, payment.via);
     // The masked card (brand + last 4) for the receipt: best effort, also fetched later when a receipt is opened.
+    // Credit purchases to recommendation clicks (owner 2026-11-28). A separate table, best effort: never blocks or
+    // changes the order, payments, commissions or receipts.
+    if (!result.alreadyFulfilled) await this.recs?.attributeOrder(orderId).catch((e) => this.logger.warn(`recommendation attribution for ${orderId}: ${(e as Error).message}`));
     if (!result.alreadyFulfilled) await this.receipts?.capturePaymentMethod(orderId).catch((e) => this.logger.warn(`payment method for ${orderId}: ${(e as Error).message}`));
     const { userId: _u, ...out } = result;
     return out;
