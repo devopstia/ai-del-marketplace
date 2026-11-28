@@ -3,10 +3,7 @@
     "AI foundations for DevOps": "ef8b7ee0-d086-49b6-8139-b3fa48823be3",
     "The AWS AI services": "2de6d4e4-d7b2-4cb8-a05e-87b140cd5b0c",
     "Getting started with Amazon Bedrock": "495f1154-be8a-40e1-8301-9e2be0c83b50",
-    "AI applications on AWS": "0d58bab8-d09f-45ec-bc6c-ba6339631df9",
-    "Retrieval-Augmented Generation on AWS": "c0f925bc-0cc8-486e-bea8-97a6cacd6635",
     "AI agents for DevOps": "b3022c4c-d72d-4c7b-8464-cf4e2953dee0",
-    "AI-powered DevOps automation": "378592a1-878c-4c9f-86e8-9f0ee212c83c",
     "Model Context Protocol (MCP)": "b35d5c61-49db-469d-888a-f8b0939e1f67",
     "The vocabulary of AI models": "3c1a6b16-9b91-46df-b3f3-60d2c54f96eb",
     "AI applications on AWS: a real outage": "18638e2a-1762-49ad-92e9-2e6a906ad86e",
@@ -67,7 +64,9 @@
     "18-automation-n8n/22-n22-n8n-ai-cicd-live": "fb5f7b90-3bdc-4868-a77f-5d7175aa9fce",
     "18-automation-n8n/21-n21-n8n-intelligent-alerting-live": "9c1eacb3-4afc-4cdc-9dd1-0f7386ceae33",
     "18-automation-n8n/23-n23-n8n-ai-pr-review-live": "cbbdaf12-9f7a-4c9b-b821-ec5c10e755c1",
-    "26-llmops/01-llmops-01-five-disciplines": "6b95342c-35e1-4c6c-a739-ddacf278a601"
+    "26-llmops/01-llmops-01-five-disciplines": "6b95342c-35e1-4c6c-a739-ddacf278a601",
+    "24-ai-devops-aws/00-intro-ai-for-devops-aws": "c5938e96-b7cf-42ef-8bfd-2925e678abef",
+    "26-llmops/02-llmops-02-lifecycle": "cea37813-aacc-4177-8047-3e8550bbe092"
   },
   "quizzes": {
     "17-cloud-ai/01-aws-ai-services-map": "b80a8649-5a07-4487-964a-30f43ffb1c08",
@@ -119,7 +118,8 @@
     "26-llmops/01-llmops-01-five-disciplines": "6a92ca6b-8ae8-47e0-8833-acc79c112804",
     "08-ai-production/20-r6-who-builds-who-runs": "cc59692c-cec0-4b59-8503-11f8a8607c74",
     "08-ai-production/21-r8-managed-or-self-hosted": "43f8bd8b-d10c-4340-ba55-a08dc7ca7103",
-    "02-ai-foundations/12-tm12-operating-securing": "81c95050-98d6-4c0c-ae7f-738d9b860eab"
+    "02-ai-foundations/12-tm12-operating-securing": "81c95050-98d6-4c0c-ae7f-738d9b860eab",
+    "26-llmops/02-llmops-02-lifecycle": "6b907442-3165-499e-9963-512388b5eff6"
   },
   "files": {
     "93b5668cfc2fcb517143d14aad42b900527403f3b1b39ff8ef2181574fb0fb92": {
@@ -409,6 +409,36 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/56f745c8-bdaa-42e1-bfc2-e40874d53f1b/devops-mlops-llmops-aiops-and-agentops-one-story-five-disciplines-slides.pdf",
       "name": "devops-mlops-llmops-aiops-and-agentops-one-story-five-disciplines-slides.pdf",
       "at": "2026-11-28T00:06:24.740Z"
+    },
+    "811fefbbadec76d194139411ed0d5ea9a90f8ce806bc781a947647a2d9ec9221": {
+      "kind": "video",
+      "assetId": "04ff89af-6373-4ab4-9c91-1cd17d8c0438",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-aws.mp4",
+      "at": "2026-11-28T01:35:39.289Z"
+    },
+    "03c00dcc6e2b574b1c1c5daf8e7ae337a16622c7d21d52f700be8b7750e5c305": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/47af0927-0524-470b-acb1-ac0fbb8d5947/welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
+      "at": "2026-11-28T01:35:40.260Z"
+    },
+    "0febe0efa86be898a3f10023d716ec3e2c07720b6ce3d78d5d0c90e8ed8bc189": {
+      "kind": "video",
+      "assetId": "0c47d2f6-d923-44f0-8ce5-a87aaacee8ce",
+      "name": "the-llm-application-lifecycle-why-testing-becomes-evaluation.mp4",
+      "at": "2026-11-28T01:36:32.334Z"
+    },
+    "c138a6ab6d7b3be97434bdc1a3c911fcaa73867b267608f81c04c486073bb01d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/2c090bcc-8bea-4887-bd39-753db504536d/the-llm-application-lifecycle-why-testing-becomes-evaluation-slides.pdf",
+      "name": "the-llm-application-lifecycle-why-testing-becomes-evaluation-slides.pdf",
+      "at": "2026-11-28T01:36:33.736Z"
+    },
+    "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/6a97c443-c73d-4c00-8166-7ff9c88fecb5/the-llm-application-lifecycle-why-testing-becomes-evaluation-lab.zip",
+      "name": "the-llm-application-lifecycle-why-testing-becomes-evaluation-lab.zip",
+      "at": "2026-11-28T01:36:34.181Z"
     }
   },
   "courseId": "b2375ce8-a6ef-480f-8ff2-8972362afb6e",
@@ -466,7 +496,9 @@
     "0d5e450d-230d-4b23-a8a8-3072ec49420a": "e2206d7c474ad2f961d5dc9cac2f6f14bfb86a8469482f735800725196775084",
     "082edfed-907f-4b38-911b-13e317c43c56": "19323b5bc6e143ff97b25e2e5c615ceda1648ca347c38587496548b9add5e754",
     "b743ec1c-1315-40a7-9014-1f62e5e05044": "d85eacfccb6cace33547afafe68fcd8fafbefa7d655f651c18eefce0c0387193",
-    "fc67c806-ae75-47d9-ab1a-3027f775f624": "68cde47120941ab29606b8ac1d5717083734700e4c27007bf999354ff89c6e2f"
+    "fc67c806-ae75-47d9-ab1a-3027f775f624": "68cde47120941ab29606b8ac1d5717083734700e4c27007bf999354ff89c6e2f",
+    "04ff89af-6373-4ab4-9c91-1cd17d8c0438": "cfbf19d31cb76286e9a3ae152795ae612ebe772d1517774506c3bf2ba8a8a821",
+    "0c47d2f6-d923-44f0-8ce5-a87aaacee8ce": "07493880322cbf8e0227fe5131b9256763229c40e6ab7db9d385ed72321d0f03"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -539,7 +571,10 @@
     "08-ai-production/20-r6-who-builds-who-runs#slides": "0ee32539219e6814f8124ba2cae784b8ce43e2377377fde3cec9375c8c214c7e",
     "08-ai-production/21-r8-managed-or-self-hosted#slides": "e38d41a6ea21418d2b7a914ac0013be6ce15c1ff65abcb3c3cde45511e670f31",
     "02-ai-foundations/12-tm12-operating-securing#slides": "4f2de30a6b640a739ed1336f69d6fa0610d85e530adc49bbbae4f30d0f3e4993",
-    "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86"
+    "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
+    "24-ai-devops-aws/00-intro-ai-for-devops-aws#slides": "03c00dcc6e2b574b1c1c5daf8e7ae337a16622c7d21d52f700be8b7750e5c305",
+    "26-llmops/02-llmops-02-lifecycle#slides": "c138a6ab6d7b3be97434bdc1a3c911fcaa73867b267608f81c04c486073bb01d",
+    "26-llmops/02-llmops-02-lifecycle#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503"
   },
   "quizFiles": {
     "01-before-ai/01-computers-before-ai": "f8e05c94bc7905cbc0ceaa4d41b1c11941831aa4d9b8eff1d8cba6dfb6ff515f",
@@ -605,7 +640,8 @@
     "assessment:module-11": "5221905152a0036862de86db99dd138dba804b619b60001a6a0959de99e0def5",
     "assessment:module-12": "3cd9c68e3ec5d97ce5dab1eb5d7db5d5c19717f443b37e8efc1f7537296641d7",
     "assessment:module-13": "c1a0f66dfc084af3eb267ae928ef2c238b7b5aaa91467b548bc9eb9f26f3d82d",
-    "assessment:final": "c89bb23969e72a376ff3f28aaa8a7dba3ca5ace5f905a9143ff8be06cdd68c2f"
+    "assessment:final": "c89bb23969e72a376ff3f28aaa8a7dba3ca5ace5f905a9143ff8be06cdd68c2f",
+    "26-llmops/02-llmops-02-lifecycle": "c9873797794e0d9b465d97c141d5e7d018ecdaa2d31a8511b91d1f531644a5f1"
   },
   "assessments": {
     "module-1": "78d3a5f9-6311-4091-a98a-8d6f4ff59b08",

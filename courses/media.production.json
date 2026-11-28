@@ -1724,6 +1724,56 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure"
       ]
+    },
+    "811fefbbadec76d194139411ed0d5ea9a90f8ce806bc781a947647a2d9ec9221": {
+      "kind": "video",
+      "assetId": "04ff89af-6373-4ab4-9c91-1cd17d8c0438",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-aws.mp4",
+      "at": "2026-11-28T01:35:39.291Z",
+      "courses": [
+        "ai-for-devops-aws"
+      ],
+      "status": "ready"
+    },
+    "03c00dcc6e2b574b1c1c5daf8e7ae337a16622c7d21d52f700be8b7750e5c305": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/47af0927-0524-470b-acb1-ac0fbb8d5947/welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
+      "at": "2026-11-28T01:35:40.261Z",
+      "courses": [
+        "ai-for-devops-aws"
+      ]
+    },
+    "0febe0efa86be898a3f10023d716ec3e2c07720b6ce3d78d5d0c90e8ed8bc189": {
+      "kind": "video",
+      "assetId": "0c47d2f6-d923-44f0-8ce5-a87aaacee8ce",
+      "name": "the-llm-application-lifecycle-why-testing-becomes-evaluation.mp4",
+      "at": "2026-11-28T01:36:32.336Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "c138a6ab6d7b3be97434bdc1a3c911fcaa73867b267608f81c04c486073bb01d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/2c090bcc-8bea-4887-bd39-753db504536d/the-llm-application-lifecycle-why-testing-becomes-evaluation-slides.pdf",
+      "name": "the-llm-application-lifecycle-why-testing-becomes-evaluation-slides.pdf",
+      "at": "2026-11-28T01:36:33.738Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/6a97c443-c73d-4c00-8166-7ff9c88fecb5/the-llm-application-lifecycle-why-testing-becomes-evaluation-lab.zip",
+      "name": "the-llm-application-lifecycle-why-testing-becomes-evaluation-lab.zip",
+      "at": "2026-11-28T01:36:34.183Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
     }
   }
 }

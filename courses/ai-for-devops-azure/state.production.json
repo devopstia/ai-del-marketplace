@@ -4,9 +4,7 @@
     "The Azure AI services": "f983fead-633a-4b52-aa5e-32aa8117304c",
     "Getting started with Microsoft Foundry": "f1de5a30-1014-4257-96a6-ad66e77a89b4",
     "AI applications on Azure": "de7d5762-a8d0-44bf-93d5-3e3ca3626259",
-    "Retrieval-Augmented Generation on Azure": "ae590487-dccd-4811-8fd3-a37e35f0efd6",
     "AI agents for DevOps": "58b958de-9028-408b-8de3-95e603bdc849",
-    "AI-powered DevOps automation": "09e74eeb-1a4a-4528-8ee0-510dc4ba4d9c",
     "Model Context Protocol (MCP)": "a6aaf54d-75c3-4ef4-95a3-e1b1eab05c09",
     "The vocabulary of AI models": "2b5d8ac5-8772-4f82-87c3-446f951fefd1",
     "Retrieval-Augmented Generation (RAG)": "ee37bce3-8c87-471b-a655-d829084e8c04",
@@ -66,7 +64,8 @@
     "18-automation-n8n/22-n22-n8n-ai-cicd-live": "2733cf67-9c88-44ac-a258-723f1b215330",
     "18-automation-n8n/21-n21-n8n-intelligent-alerting-live": "c1944827-d23b-4ab5-8e53-10332240f312",
     "18-automation-n8n/23-n23-n8n-ai-pr-review-live": "00255ded-b413-4555-95d5-42abd44c3c1f",
-    "26-llmops/01-llmops-01-five-disciplines": "84e81d67-d0b2-4177-890e-d318fcbbe62b"
+    "26-llmops/01-llmops-01-five-disciplines": "84e81d67-d0b2-4177-890e-d318fcbbe62b",
+    "26-llmops/02-llmops-02-lifecycle": "c8bd2f58-db15-4e27-b954-b28215bcb1df"
   },
   "quizzes": {
     "17-cloud-ai/02-azure-ai-services-map": "df556a89-a441-47d8-8cc1-be2acd69a792",
@@ -118,7 +117,8 @@
     "26-llmops/01-llmops-01-five-disciplines": "aaae9457-6307-4f09-be68-91b62ee68c6d",
     "08-ai-production/20-r6-who-builds-who-runs": "51dec696-be22-4185-ba63-c8720be2ba1b",
     "08-ai-production/21-r8-managed-or-self-hosted": "fbdcc3fa-d777-4494-991a-98544e06f6b4",
-    "02-ai-foundations/12-tm12-operating-securing": "460e5397-dec2-4681-a6a9-45b4a46ea345"
+    "02-ai-foundations/12-tm12-operating-securing": "460e5397-dec2-4681-a6a9-45b4a46ea345",
+    "26-llmops/02-llmops-02-lifecycle": "241fccae-a13f-41aa-85c3-29160bca0b0f"
   },
   "files": {
     "bcf79e95b624063084e39f151e51558bcdbd8affd5d4c72ab5fc69a1430a0adc": {
@@ -255,7 +255,8 @@
     "0d5e450d-230d-4b23-a8a8-3072ec49420a": "e2206d7c474ad2f961d5dc9cac2f6f14bfb86a8469482f735800725196775084",
     "082edfed-907f-4b38-911b-13e317c43c56": "19323b5bc6e143ff97b25e2e5c615ceda1648ca347c38587496548b9add5e754",
     "b743ec1c-1315-40a7-9014-1f62e5e05044": "d85eacfccb6cace33547afafe68fcd8fafbefa7d655f651c18eefce0c0387193",
-    "fc67c806-ae75-47d9-ab1a-3027f775f624": "68cde47120941ab29606b8ac1d5717083734700e4c27007bf999354ff89c6e2f"
+    "fc67c806-ae75-47d9-ab1a-3027f775f624": "68cde47120941ab29606b8ac1d5717083734700e4c27007bf999354ff89c6e2f",
+    "0c47d2f6-d923-44f0-8ce5-a87aaacee8ce": "07493880322cbf8e0227fe5131b9256763229c40e6ab7db9d385ed72321d0f03"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -328,7 +329,9 @@
     "08-ai-production/20-r6-who-builds-who-runs#slides": "0ee32539219e6814f8124ba2cae784b8ce43e2377377fde3cec9375c8c214c7e",
     "08-ai-production/21-r8-managed-or-self-hosted#slides": "e38d41a6ea21418d2b7a914ac0013be6ce15c1ff65abcb3c3cde45511e670f31",
     "02-ai-foundations/12-tm12-operating-securing#slides": "4f2de30a6b640a739ed1336f69d6fa0610d85e530adc49bbbae4f30d0f3e4993",
-    "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86"
+    "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
+    "26-llmops/02-llmops-02-lifecycle#slides": "c138a6ab6d7b3be97434bdc1a3c911fcaa73867b267608f81c04c486073bb01d",
+    "26-llmops/02-llmops-02-lifecycle#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503"
   },
   "quizFiles": {
     "01-before-ai/01-computers-before-ai": "f8e05c94bc7905cbc0ceaa4d41b1c11941831aa4d9b8eff1d8cba6dfb6ff515f",
@@ -394,7 +397,8 @@
     "assessment:module-11": "e4b1e6b086918ba4ffff5848d5cdd592c3c32a05e3d0fb095da725942dea8de5",
     "assessment:module-12": "3d623e724b5859464b4689ee9abe66b0e2c8ede5b287dc8e0b8d5d543803213f",
     "assessment:module-13": "ee6dd22e35adbcfee86ae3fcd0bd6e78c6c250b0cdd006cd1ee33376dcb8ccbc",
-    "assessment:final": "b9c1d43055ee640846a673c1e3344ba7c5f2424dc1062a3f8cb358d8fc4bcfa5"
+    "assessment:final": "b9c1d43055ee640846a673c1e3344ba7c5f2424dc1062a3f8cb358d8fc4bcfa5",
+    "26-llmops/02-llmops-02-lifecycle": "c9873797794e0d9b465d97c141d5e7d018ecdaa2d31a8511b91d1f531644a5f1"
   },
   "assessments": {
     "module-1": "f72b3cef-e11c-45e1-91db-05fc9c99981e",
