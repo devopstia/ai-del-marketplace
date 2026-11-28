@@ -1,0 +1,77 @@
+{
+  "sections": {
+    "Foundations": "377a9702-7921-40b3-ab3e-3494ed010309",
+    "Your environment and the project": "7acc5ccb-7c2b-4c2e-9010-b4345ef2effb",
+    "The CLI agents, each on a real ticket": "ab1f5f08-c89b-498d-82d6-8f18a48efd90",
+    "Instructions, skills, memory and quality": "67eddb6f-a9b3-4ca6-9999-0049090ac803",
+    "Orchestration": "e8154d7b-581a-498e-b75d-a7f496d0c6db",
+    "Safety and automation": "ab1d0021-4af1-45ba-a939-6fab1dd2c893",
+    "Projects": "72c2b95c-1397-43d9-a4db-0e6831f39ee1"
+  },
+  "lessons": {
+    "51-agents-cli/00-acl-intro": "66cf0cb4-f280-4c5f-be93-315fa957d5ed",
+    "51-agents-cli/01-acl-chat-vs-agents": "0b150fc0-73d8-421f-8a5f-e3162e15a913",
+    "51-agents-cli/02-acl-tokens-context": "63fc042a-54d0-4d00-967f-1c6e541ae50a",
+    "51-agents-cli/03-acl-how-agents-work": "17913790-8369-4cc6-95ed-91a3ae958edf",
+    "51-agents-cli/04-acl-local-environment": "1a97819d-caf0-4368-b5d3-1b876e031caf",
+    "51-agents-cli/04b-acl-cli-container": "ecf12013-471b-4b39-bae2-16c00521cffe",
+    "51-agents-cli/05-acl-meet-statusdesk": "7929b1af-2317-4737-b8c7-c4a17364b2ec",
+    "51-agents-cli/06-acl-cloud-vm": "0d50bfab-a3dc-43ce-b0bd-afed0c76910f",
+    "51-agents-cli/07-acl-ssh-vscode-remote": "157c5a54-a28a-4973-a363-f4118998c3ee",
+    "51-agents-cli/08-acl-claude-code": "df092f32-0fd3-483b-8503-2d05b2a4b553",
+    "51-agents-cli/09-acl-codex-cli": "7ead690c-c271-4066-a977-9de92771e0d9",
+    "51-agents-cli/10-acl-gemini-cli": "b82784aa-454e-4845-bb62-72f3a6810b39",
+    "51-agents-cli/11-acl-copilot-cli": "ef57a49a-4994-4fe1-a5c9-57037c9ffc15",
+    "51-agents-cli/12-acl-kiro-cli": "cad2d091-d023-40af-9e01-6727ff30cb37",
+    "51-agents-cli/13-acl-opencode-aider": "043d9bf9-d0b6-403a-9abb-2d6ce8c3835b",
+    "51-agents-cli/14-acl-ollama-local": "9785343a-fc7f-4a17-9770-0e83579a0981",
+    "51-agents-cli/15-acl-choose-the-tool": "020018ec-7644-4c88-ad62-c527f343d309",
+    "51-agents-cli/16-acl-agent-files": "8fa6766d-5816-45a4-8698-715c0df5df0e",
+    "21-claude-code/01-cc1-claude-md-in-depth": "2befa23f-411e-4c04-ad0d-c64c0a5ec16f",
+    "21-claude-code/03-cc2-claude-folder-live": "5954f34d-887c-4859-a382-2634adbbd3ab",
+    "51-agents-cli/17-acl-one-agents-md": "cd4d8505-652a-4c0e-9b2c-7cff9c6c7f2a",
+    "51-agents-cli/18-acl-skills": "0c3cb25f-06e6-4a93-bd02-252e7edcb54a",
+    "51-agents-cli/19-acl-memory-handover": "6e28d76b-dfec-4668-ba47-4307a4735f36",
+    "51-agents-cli/20-acl-quality-gate": "ddc662a4-b539-4525-8df7-d7001bf9234f",
+    "51-agents-cli/21-acl-cost-tracking": "8d3b4986-7c83-459f-bf3d-88c8353cd3e6",
+    "51-agents-cli/22-acl-master-subagents": "1ed28558-d6f3-42a4-8c4d-bc594080f70f",
+    "51-agents-cli/23-acl-delegation": "9fc16c67-60ad-45f9-ba03-c80502364a30",
+    "51-agents-cli/24-acl-worktrees-parallel": "7bd523de-2581-4654-941b-470ad892d9c7",
+    "51-agents-cli/25-acl-cross-tool": "2a0f4b18-506c-49ac-b411-df0e64c3252c",
+    "51-agents-cli/26-acl-failure-recovery": "36fe9ea5-83c1-43ac-922f-252ce03d1d6c",
+    "20-mcp/03-m3-first-mcp-server-live": "2b38f748-2adb-450b-b82d-4610d7f89219",
+    "51-agents-cli/27-acl-mcp-in-clis": "96d43bf2-1b81-465b-929c-0e4796348e87",
+    "51-agents-cli/28-acl-permissions": "a75b875d-bba1-4945-9c92-0d300c920db4",
+    "51-agents-cli/29-acl-secrets-audit": "f13dc7f6-4155-4c63-8c12-94b7337f4bbd",
+    "51-agents-cli/30-acl-prompt-injection": "0e217317-4261-4852-b8f8-ec7ff5a29723",
+    "51-agents-cli/31-acl-agents-in-ci": "9d1605c1-0514-4cda-bf3b-787891b54252",
+    "51-agents-cli/32-acl-project-website": "304385ea-4f50-4e2d-93b2-af1980c59fa7",
+    "51-agents-cli/33-acl-project-devops-team": "a6b84c97-33b6-404f-b5d1-0c36b968d659",
+    "51-agents-cli/34-acl-final-cleanup": "334b8073-a86c-492c-b9e4-d83efd69f4d3"
+  },
+  "quizzes": {
+    "21-claude-code/01-cc1-claude-md-in-depth": "10e17d93-c5a4-45f4-8110-85d307e03824",
+    "21-claude-code/03-cc2-claude-folder-live": "2ac18369-bc52-400d-bd2c-49d02e1933c2",
+    "20-mcp/03-m3-first-mcp-server-live": "b11da101-1d1f-4a22-9bce-8ab5c255d1a1"
+  },
+  "articles": {},
+  "files": {},
+  "courseId": "d11b5bf5-bf70-4a97-8ae6-b6cbebc51fb0",
+  "captions": {
+    "ec5d4ad8-b853-4b9c-8b98-c9006286b066": "677e3318f3e41482ded0fa6f71d3d0ae3e1b0b97f57cb6d556728a5f39d0311a",
+    "78b46ccb-6516-42f1-ab25-27f90221da9b": "df64e2bc9387671cbd2a6b05040e92d0a5bb967f5c2e806fef59503153818fe3",
+    "9af0f2a8-077a-4f49-9c0f-dce318384572": "b88f9b8fa4fef26b696ed34786fc9e7b5d8f07eb33e5af4e61250f6b401522f6"
+  },
+  "resources": {
+    "21-claude-code/01-cc1-claude-md-in-depth#slides": "f0780312ac823a619e1512fc2f14626a5fba9acda6631efbb12a97140dc8f3a1",
+    "21-claude-code/03-cc2-claude-folder-live#slides": "9a4e6435370ddd31548563bfa0dbdc769953ecf91e464f8ecd78f028e6f9308d",
+    "21-claude-code/03-cc2-claude-folder-live#labs": "af3f61053582393e0ff75343bc66275d5732968e4de558582dd97ad0171104cc",
+    "20-mcp/03-m3-first-mcp-server-live#slides": "17589d2bba1a12439e16c6227ecac98896d5120fe589a3f18d3ebc8c45cb580b",
+    "20-mcp/03-m3-first-mcp-server-live#labs": "0214f9a6a215648919db05d6204af38f5e5b6afb51cd0e0640ddea541e542fd2"
+  },
+  "quizFiles": {
+    "21-claude-code/01-cc1-claude-md-in-depth": "0d140b0c8f6bc7ebf6882fa8410f3b98bf4377ee4f525f9eeaf4516d33ddd810",
+    "21-claude-code/03-cc2-claude-folder-live": "51f9dc24d9fc83a32dd44616075ed6ba3d37b8a67deb270d66a88dd8bd022396",
+    "20-mcp/03-m3-first-mcp-server-live": "5a730c17e7d7bd485b73e91c74dd839e0f87e2e4e1f04c7beeff6e8c6d938214"
+  }
+}

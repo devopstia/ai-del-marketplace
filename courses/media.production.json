@@ -691,7 +691,8 @@
       "courses": [
         "vscode-masterclass",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "agents-cli"
       ],
       "status": "ready"
     },
@@ -703,7 +704,8 @@
       "courses": [
         "vscode-masterclass",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "agents-cli"
       ]
     },
     "bbe8ccf0d19672d25d780568daa34ef4f54c0a3ee7166665db475ef58a87caff": {
@@ -748,7 +750,8 @@
       "courses": [
         "vscode-masterclass",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "agents-cli"
       ],
       "status": "ready"
     },
@@ -760,7 +763,8 @@
       "courses": [
         "vscode-masterclass",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "agents-cli"
       ]
     },
     "af3f61053582393e0ff75343bc66275d5732968e4de558582dd97ad0171104cc": {
@@ -771,7 +775,8 @@
       "courses": [
         "vscode-masterclass",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "agents-cli"
       ]
     },
     "93b5668cfc2fcb517143d14aad42b900527403f3b1b39ff8ef2181574fb0fb92": {
@@ -1114,7 +1119,8 @@
       "courses": [
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-aip-c01"
+        "prep-aip-c01",
+        "agents-cli"
       ],
       "status": "ready"
     },
@@ -1126,7 +1132,8 @@
       "courses": [
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-aip-c01"
+        "prep-aip-c01",
+        "agents-cli"
       ]
     },
     "0214f9a6a215648919db05d6204af38f5e5b6afb51cd0e0640ddea541e542fd2": {
@@ -1137,7 +1144,8 @@
       "courses": [
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-aip-c01"
+        "prep-aip-c01",
+        "agents-cli"
       ]
     },
     "2ee328294732e264620a736571c4c10433eb4d445e68a3f5416b326fb23a21a9": {
@@ -2962,6 +2970,43 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/f0302185-5805-4e67-a4df-39a14105336d/how-a-machine-learns-the-child-who-learns-dog-slides.pdf",
       "name": "how-a-machine-learns-the-child-who-learns-dog-slides.pdf",
       "at": "2026-11-28T17:51:31.056Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ]
+    },
+    "2e31a5ef9e535a7dc45888a23c480c52c85843866fa07ce5c3c03b69d8dfdccc": {
+      "kind": "video",
+      "assetId": "746a56e1-4f59-4382-b2f5-a5828b86ca8d",
+      "name": "the-ai-words-youll-hear-in-plain-language.mp4",
+      "at": "2026-11-28T18:12:49.742Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "ready"
+    },
+    "ce93f579ae837cb06d64b4b87f612affab1570b894185af514fdaa9f1a9b166f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/1f970967-f729-4953-8e8c-d0f1e866a9ba/the-ai-words-youll-hear-in-plain-language-slides.pdf",
+      "name": "the-ai-words-youll-hear-in-plain-language-slides.pdf",
+      "at": "2026-11-28T18:12:51.138Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ]
+    },
+    "6896a0b4fa5dd55f656f374ec22bcf92b8f270f3b24165986ce05159a71060f1": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/4de6f8ca-3d63-4cf3-a8c0-525b4fd7ec03/the-ai-words-youll-hear-in-plain-language-ai-words-glossary-pdf-a4.pdf",
+      "name": "the-ai-words-youll-hear-in-plain-language-ai-words-glossary-pdf-a4.pdf",
+      "at": "2026-11-28T18:12:51.562Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ]
+    },
+    "70c6fd9e08faba53037c85457f890b9ba3e4109b7ec0067d43a4a6153effff9d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/5cf62dd3-e8a2-4777-b795-4a246a88299b/the-ai-words-youll-hear-in-plain-language-ai-words-glossary-pdf-letter.pdf",
+      "name": "the-ai-words-youll-hear-in-plain-language-ai-words-glossary-pdf-letter.pdf",
+      "at": "2026-11-28T18:12:51.959Z",
       "courses": [
         "aie-1-first-conversation"
       ]

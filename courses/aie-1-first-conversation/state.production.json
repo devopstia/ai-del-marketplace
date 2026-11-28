@@ -19,7 +19,8 @@
     "32-aie-1-first-conversation/01-ai-in-your-day": "16bfbc86-19a7-4bba-bb5f-780ea67859bd",
     "32-aie-1-first-conversation/04-short-history": "fa27e1aa-2a8c-4470-af80-1f3f8f5232c9",
     "32-aie-1-first-conversation/02-before-ai": "e7aa14b5-2f2e-4e13-aa04-44eaa6593911",
-    "32-aie-1-first-conversation/03-how-a-machine-learns": "a6398cd1-7f23-4011-8c85-90bf4d83b8b3"
+    "32-aie-1-first-conversation/03-how-a-machine-learns": "a6398cd1-7f23-4011-8c85-90bf4d83b8b3",
+    "32-aie-1-first-conversation/05-ai-words": "32fb02e5-1ef7-4b57-b4c8-92f37b3d139f"
   },
   "articles": {},
   "files": {
@@ -70,6 +71,30 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/f0302185-5805-4e67-a4df-39a14105336d/how-a-machine-learns-the-child-who-learns-dog-slides.pdf",
       "name": "how-a-machine-learns-the-child-who-learns-dog-slides.pdf",
       "at": "2026-11-28T17:51:31.052Z"
+    },
+    "2e31a5ef9e535a7dc45888a23c480c52c85843866fa07ce5c3c03b69d8dfdccc": {
+      "kind": "video",
+      "assetId": "746a56e1-4f59-4382-b2f5-a5828b86ca8d",
+      "name": "the-ai-words-youll-hear-in-plain-language.mp4",
+      "at": "2026-11-28T18:12:49.739Z"
+    },
+    "ce93f579ae837cb06d64b4b87f612affab1570b894185af514fdaa9f1a9b166f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/1f970967-f729-4953-8e8c-d0f1e866a9ba/the-ai-words-youll-hear-in-plain-language-slides.pdf",
+      "name": "the-ai-words-youll-hear-in-plain-language-slides.pdf",
+      "at": "2026-11-28T18:12:51.135Z"
+    },
+    "6896a0b4fa5dd55f656f374ec22bcf92b8f270f3b24165986ce05159a71060f1": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/4de6f8ca-3d63-4cf3-a8c0-525b4fd7ec03/the-ai-words-youll-hear-in-plain-language-ai-words-glossary-pdf-a4.pdf",
+      "name": "the-ai-words-youll-hear-in-plain-language-ai-words-glossary-pdf-a4.pdf",
+      "at": "2026-11-28T18:12:51.559Z"
+    },
+    "70c6fd9e08faba53037c85457f890b9ba3e4109b7ec0067d43a4a6153effff9d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/5cf62dd3-e8a2-4777-b795-4a246a88299b/the-ai-words-youll-hear-in-plain-language-ai-words-glossary-pdf-letter.pdf",
+      "name": "the-ai-words-youll-hear-in-plain-language-ai-words-glossary-pdf-letter.pdf",
+      "at": "2026-11-28T18:12:51.955Z"
     }
   },
   "courseId": "7a760ba0-46d8-4049-9d80-47ab715c37d5",
@@ -77,18 +102,23 @@
     "3263f2b4-fab4-4438-8d92-28b830b52e88": "63c6c295457af76bb9cad23ce6e432cc17bf851536097913109cb2196b5b9f70",
     "38a8c258-17a2-4677-ac70-f537b7bb2fbd": "b7df2d5153836cb181aa53fbc22a9f0448d24626244dd13d2e0483ff5c4e7e26",
     "c75bf3f4-cb00-479e-8a4e-242eaa945607": "ec72cf6d132a41c0818e4410f08d982d5e27460ef95529914a2d7f2f2e7d1b94",
-    "6c388110-062b-4965-92ac-a94e17b813d9": "bee2cfdd0c0562adec5d0551e0d83d6a5d497696123aa530284d1e6e7a56b587"
+    "6c388110-062b-4965-92ac-a94e17b813d9": "bee2cfdd0c0562adec5d0551e0d83d6a5d497696123aa530284d1e6e7a56b587",
+    "746a56e1-4f59-4382-b2f5-a5828b86ca8d": "862a4d5e9b7d436359e672bada55e59948f17a908c99a9d87dbd2d73cbdf3af6"
   },
   "resources": {
     "32-aie-1-first-conversation/01-ai-in-your-day#slides": "4d227b924b5c8466b9f17e06fb793931ba0060070f3eee04b2b72a52e20d84d0",
     "32-aie-1-first-conversation/04-short-history#slides": "d25a64ec341c5d22b508bdcdddd847cd1805857686bc7f5074bc78c59c7e8f97",
     "32-aie-1-first-conversation/02-before-ai#slides": "2a51f594b3cd28a39fdc9d3130a645c1819a820e7b2bd4851915d24c69946a22",
-    "32-aie-1-first-conversation/03-how-a-machine-learns#slides": "21c84f4dafd51d455b07fc5a667dbb90119ddd8829d860b56979a52ed0ad3fd9"
+    "32-aie-1-first-conversation/03-how-a-machine-learns#slides": "21c84f4dafd51d455b07fc5a667dbb90119ddd8829d860b56979a52ed0ad3fd9",
+    "32-aie-1-first-conversation/05-ai-words#slides": "ce93f579ae837cb06d64b4b87f612affab1570b894185af514fdaa9f1a9b166f",
+    "32-aie-1-first-conversation/05-ai-words#extra:AI Words Glossary (PDF, A4)": "6896a0b4fa5dd55f656f374ec22bcf92b8f270f3b24165986ce05159a71060f1",
+    "32-aie-1-first-conversation/05-ai-words#extra:AI Words Glossary (PDF, Letter)": "70c6fd9e08faba53037c85457f890b9ba3e4109b7ec0067d43a4a6153effff9d"
   },
   "quizFiles": {
     "32-aie-1-first-conversation/01-ai-in-your-day": "14753ed3b5ebe33a97f311c3d3a684bb4a1163011962c2915c8021bc87982cdf",
     "32-aie-1-first-conversation/04-short-history": "649740bfdcf7b492a3ea2baa0e5279e4426a0f0fd2572697e49eec9f9e2bb4af",
     "32-aie-1-first-conversation/02-before-ai": "d0138e897a7566a407b8d9b88e5166343b181b5e320ae28635804a137631cd4a",
-    "32-aie-1-first-conversation/03-how-a-machine-learns": "ab8f07ee699b21353d394c38c6daa92a35bf40390fee2b7578bf70de7347417a"
+    "32-aie-1-first-conversation/03-how-a-machine-learns": "ab8f07ee699b21353d394c38c6daa92a35bf40390fee2b7578bf70de7347417a",
+    "32-aie-1-first-conversation/05-ai-words": "25488f45f3448a794b48c48eba066fb424fb054dd81c066576c462428fe90b6b"
   }
 }

@@ -1,0 +1,21 @@
+{
+  "sections": {
+    "Your first AI agent": "729a109f-eb78-4b1d-8413-e59d6227865e",
+    "Make it remember, delegate, and build": "f20842ae-ae96-49ce-9a9c-cf7f50318542"
+  },
+  "lessons": {
+    "50-agents-cli-free/00-acf-intro": "4ab79a26-e1fa-4744-841a-b9d28f5b3524",
+    "51-agents-cli/01-acl-chat-vs-agents": "ab713360-43e9-4b22-8da5-3b48d385923c",
+    "50-agents-cli-free/02-acf-understanding-cli-tools": "7c0a5270-0b28-43ea-a6c9-ed145fe722bd",
+    "50-agents-cli-free/03-acf-terminal-git-basics": "92f80d87-aded-4d06-b500-917fed2ed5ce",
+    "50-agents-cli-free/04-acf-first-cli-agent": "4bf2fa77-6d85-4a72-b6c1-4e2275efec1c",
+    "50-agents-cli-free/05-acf-instructions-memory-skills": "169cbd76-16ab-4d4a-a8b7-ed35275fc221",
+    "50-agents-cli-free/06-acf-master-and-sub-agents": "23ba7c04-7bfa-4411-b6d7-c6f286d37592",
+    "50-agents-cli-free/07-acf-website-with-agent": "b9df59f3-0b29-443b-9757-33475ed12940",
+    "50-agents-cli-free/08-acf-next-steps": "429157e6-d543-4cf8-b035-5723844c3796"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "9bc5d226-01e0-40d6-b551-f4a91f34ad49"
+}
