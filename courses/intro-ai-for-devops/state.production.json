@@ -36,7 +36,17 @@
     "05-agents-rag-ideas/19-agent-vs-chatbot": "a4f1ba0b-5904-439b-9ed9-969e86ce8ab0",
     "20-mcp/01-m1-what-is-mcp": "df0f73f8-94b4-4c44-8c09-96cbe75ba4c5",
     "17-cloud-ai/03-choosing-ai-service": "0df2c8ce-0336-493f-9905-2b0a738fdd0e",
-    "19-ai-cicd/01-ci1-ai-in-cicd": "058b6670-6d77-4daf-960f-537980ff2780"
+    "19-ai-cicd/01-ci1-ai-in-cicd": "058b6670-6d77-4daf-960f-537980ff2780",
+    "01-before-ai/01-computers-before-ai": "446573ef-5198-404f-9b20-bb4d66533abf",
+    "01-before-ai/04-what-is-machine-learning": "766ccedb-da70-4e6d-866e-6ae54f2198a2",
+    "02-ai-foundations/01-tm1-big-words": "b8122a7a-0173-4062-b3c2-0ad6d921cab2",
+    "01-before-ai/02-devops-before-ai": "d2cccba7-5b94-4ace-b0ae-05f237e95016",
+    "04-by-hand-vs-ai/01-devops-with-ai": "ca1b1739-983d-41c0-a477-cce278bda250",
+    "02-ai-foundations/03-tm3-model-words": "425fe472-ea8d-4b43-a6dd-559ad2a24e18",
+    "02-ai-foundations/04-tm4-talking-to-a-model": "b0f3fd2e-8c06-4ee6-8ffd-db5ead471ff5",
+    "02-ai-foundations/05-tm5-answer-quality": "331e5b36-1dac-445d-8949-2a0a3a7e1683",
+    "02-ai-foundations/07-tm7-embeddings-vectors": "bca52e96-5901-48c7-bf9c-323797f128af",
+    "02-ai-foundations/10-tm10-agent-words": "9208e754-6701-4cf7-9c08-b76cac0fe77a"
   },
   "files": {
     "3ab7c2c9865971322f3d71ab0cda5c4634d21af29192057e0816026975e9ee5d": {
@@ -382,5 +392,33 @@
     "05-agents-rag-ideas/19-agent-vs-chatbot#labs": "def0dad5315f77c3188561ac59eced56d91af0a297c728b4bbb505dbe6324484",
     "20-mcp/01-m1-what-is-mcp#slides": "9aa8d3dec4d5fc9194f1be7de23d3aa0140c701b78625f23008662caebd73c6a",
     "23-intro-ai-devops/99-ai-next-step-recommendation#slides": "370dcdeee19eee0c17419adaccbeec697027a0579889963ab542aeacbbe78837"
+  },
+  "quizFiles": {
+    "01-before-ai/01-computers-before-ai": "f8e05c94bc7905cbc0ceaa4d41b1c11941831aa4d9b8eff1d8cba6dfb6ff515f",
+    "01-before-ai/04-what-is-machine-learning": "df1305713e58b7b7e8c63790eb91631c4a3af57af5acf22e5ed7ae1a19cce00d",
+    "02-ai-foundations/01-tm1-big-words": "e1152cbc5183bb6a9c4695c8d7cc4a7ef9b0bbc167243dedaa0ab85174fbe65c",
+    "01-before-ai/02-devops-before-ai": "279c57f0df51f6c44a651f1f0d3dd4b9a1c38a84f7aba37478eca9eccc6210e7",
+    "04-by-hand-vs-ai/01-devops-with-ai": "b8561726d25e4171fb524542ff882659b55d7d1eb6119f5bd509f2b3bc3eb37d",
+    "02-ai-foundations/03-tm3-model-words": "897c21f8322a0caae0342b880478ad7bf693318c1b1111cdb2a0632a2746d62a",
+    "02-ai-foundations/04-tm4-talking-to-a-model": "1a9738ce0994b3d5c389ae3376090aff527c81f42ce79cc422279831b17ef6b1",
+    "02-ai-foundations/05-tm5-answer-quality": "2702711e1093157415ec36d61f91c226bca117fa61b89647dca315163a9f34ea",
+    "02-ai-foundations/07-tm7-embeddings-vectors": "d9130d19803834677840b9526434905de1f4945b48c30534fe556670f7336793",
+    "02-ai-foundations/10-tm10-agent-words": "1783ff9859d4c1842cdb45c8d897009b57f385b0303270b0228e430573aef778",
+    "05-agents-rag-ideas/19-agent-vs-chatbot": "4b9a6012747c8f7d38a3b2bf610a66adb98840e68dc3e4cdf52c196866fe3b38",
+    "20-mcp/01-m1-what-is-mcp": "06e7a2344aa01c090946de77b824ea0461c44ef73121854088d999e90619dcce",
+    "assessment:module-1": "d0833afe1e40a0a24a88db8c62a73a4563cd5e5c4e32602edbef82bc37f2c848",
+    "assessment:scenario-first-ai-incident": "4823bd9569e190c7c39825f22e657f4497d578589e8ae1447d71b0b6650ba06c",
+    "assessment:module-2": "a3d7dee77984ee5403513f7e433f42284c47d5fdf2a2c32660437668154495bd",
+    "assessment:module-3": "ddf152f653bd08a371118a1b0d756fe815945b07044e7d369355b4e3c417257c",
+    "assessment:scenario-agent-or-chatbot": "40cbdea71033715d5155a941278f49eb5840b4c5f063cdfc5eefafdcea0c6448",
+    "assessment:final": "32f00ff5546bf2b0e531358d92f81af52c7afbe7982be85523756479a2ee1ce9"
+  },
+  "assessments": {
+    "module-1": "1f5508f0-382c-425b-825f-6c3686c5b824",
+    "scenario-first-ai-incident": "25425ba7-4bce-4726-a361-490789313046",
+    "module-2": "712266e3-b6eb-41a4-a23b-bf1c37e3b112",
+    "module-3": "65c8ed2c-ab18-4a4c-931f-cff0c5bba96c",
+    "scenario-agent-or-chatbot": "daff7884-6a2a-48cb-83ac-371132d7daf5",
+    "final": "e8e05678-10d6-4eaa-a174-112c1eb0473b"
   }
 }

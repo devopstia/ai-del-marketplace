@@ -1703,6 +1703,27 @@
       "courses": [
         "intro-ai-for-devops"
       ]
+    },
+    "ba8da3c4402a34327a09a2f348e2b9f6c57c2f5ae775f1b18ba41baa8c14308e": {
+      "kind": "video",
+      "assetId": "fc67c806-ae75-47d9-ab1a-3027f775f624",
+      "name": "devops-mlops-llmops-aiops-and-agentops-one-story-five-disciplines.mp4",
+      "at": "2026-11-28T00:06:23.601Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/56f745c8-bdaa-42e1-bfc2-e40874d53f1b/devops-mlops-llmops-aiops-and-agentops-one-story-five-disciplines-slides.pdf",
+      "name": "devops-mlops-llmops-aiops-and-agentops-one-story-five-disciplines-slides.pdf",
+      "at": "2026-11-28T00:06:24.743Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
     }
   }
 }
