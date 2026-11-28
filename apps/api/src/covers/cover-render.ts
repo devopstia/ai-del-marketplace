@@ -645,6 +645,10 @@ export function motifSvg(m: Motif, b: Box, p: Palette): string {
       const cloud = `<g transform="translate(73 -82) scale(0.34)"><path d="${cloudPath}" fill="#0d122e" stroke="${a}" stroke-width="12" stroke-linejoin="round"/>${inner}</g>`;
       return `<g transform="translate(${cx} ${cy}) scale(${s})">${panel}${links}${blocks}${cloud}</g>`;
     }
+    // ---- AI for Everyone: friendly everyday objects in the blueprint line style (accent outlines on dark panels, ±100 units) ----
+    case 'aie-computer': case 'aie-chat': case 'aie-shield': case 'aie-talk':
+    case 'aie-work': case 'aie-create': case 'aie-website': case 'aie-shop':
+      return `<g transform="translate(${cx} ${cy}) scale(${u / 266})">${aieSymbol(m, p)}</g>`;
     case 'container': {
       const s = u * 0.15;
       const iso = (x: number, y: number, col: string, op: number) => {
@@ -812,11 +816,33 @@ export function readableAccent(accent: string, ground = PAPER): string {
   return INK;
 }
 
+/** The light-editorial accent block: the standard full-height block, or a variation's shape with a soft pattern (AI for Everyone). */
+function editorialBlock(p: Palette): string {
+  const shape = p.block === 'inset' ? `<rect x="840" y="40" width="400" height="640" rx="40"/>`
+    : p.block === 'arch' ? `<path d="M820,${COVER_H} V230 A230,230 0 0 1 1050,0 H${COVER_W} V${COVER_H} Z"/>`
+    : `<rect x="820" y="0" width="${COVER_W - 820}" height="${COVER_H}"/>`;
+  const fill = (f: string, extra = '') => shape.replace('/>', ` fill="${f}"${extra}/>`);
+  let deco = '';
+  const w = 'stroke="#ffffff" stroke-opacity="0.16"';
+  switch (p.deco) {
+    case 'grid': for (let x = 840; x < COVER_W; x += 40) deco += `<path d="M${x},0V${COVER_H}" ${w} stroke-width="1.5"/>`; for (let y = 20; y < COVER_H; y += 40) deco += `<path d="M820,${y}H${COVER_W}" ${w} stroke-width="1.5"/>`; break;
+    case 'dots': for (let x = 850; x < COVER_W; x += 34) for (let y = 30; y < COVER_H; y += 34) deco += `<circle cx="${x}" cy="${y}" r="3" fill="#ffffff" fill-opacity="0.22"/>`; break;
+    case 'waves': for (let y = 40; y < COVER_H + 40; y += 46) deco += `<path d="M820,${y} q38,-18 76,0 t76,0 t76,0 t76,0 t76,0 t76,0" fill="none" ${w} stroke-width="3"/>`; break;
+    case 'diagonal': for (let x = 500; x < COVER_W + 200; x += 36) deco += `<path d="M${x},${COVER_H} L${x + COVER_H},0" ${w} stroke-width="8"/>`; break;
+    case 'rings': for (let r = 210; r < 560; r += 44) deco += `<circle cx="1050" cy="360" r="${r}" fill="none" ${w} stroke-width="3"/>`; break;
+    case 'lines': for (let y = 24; y < COVER_H; y += 28) deco += `<path d="M820,${y}H${COVER_W}" ${w} stroke-width="4"/>`; break;
+    default: break;
+  }
+  const clip = deco ? `<clipPath id="blockclip">${shape}</clipPath>` : '';
+  return `${clip}${fill(p.a)}${fill(INK, ' fill-opacity="0.18"')}${deco ? `<g clip-path="url(#blockclip)">${deco}</g>` : ''}`;
+}
+
 function lightEditorialSvg(spec: CoverSpec, input: CoverInput): string {
   const p = spec.palette;
   const X = 80;
   const { text, ruleY } = catalogTitleBlock(input.title, X, 690, INK, { max: 74, oneLineMin: 54 });
-  let label = input.topic ? `<text x="${X}" y="120" font-family="${FAMILY}" font-weight="700" font-size="24" fill="${readableAccent(p.a)}">${esc(input.topic)}</text>` : '';
+  const paper = p.paper ?? PAPER;
+  let label = input.topic ? `<text x="${X}" y="120" font-family="${FAMILY}" font-weight="700" font-size="24" fill="${readableAccent(p.a, paper)}">${esc(input.topic)}</text>` : '';
   if (input.free) label += freeTag(input.topic ? X + fonts().label.getAdvanceWidth(input.topic, 24, { kerning: true }) + 18 : X, 92, 38, p.warm ? { fill: p.warm, fg: INK } : FREE_ON_LIGHT);
   const my = COVER_H - M + 4 - 28;
   const mark = `<g transform="translate(${X} ${my}) scale(${56 / 120})" fill="none" stroke-width="10" stroke-linecap="round"><path d="${LOOP}" stroke="url(#delmark)"/></g><text x="${X + 70}" y="${my + 22}" font-family="${FAMILY}" font-weight="700" font-size="24" fill="${INK}" fill-opacity="0.86">DevOps Easy Learning</text>`;
@@ -827,9 +853,8 @@ function lightEditorialSvg(spec: CoverSpec, input: CoverInput): string {
 <defs>
   <linearGradient id="delmark" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6f5fe0"/><stop offset="1" stop-color="#1e9bd7"/></linearGradient>
 </defs>
-<rect width="${COVER_W}" height="${COVER_H}" fill="${PAPER}"/>
-<rect x="820" y="0" width="${COVER_W - 820}" height="${COVER_H}" fill="${p.a}"/>
-<rect x="820" y="0" width="${COVER_W - 820}" height="${COVER_H}" fill="${INK}" fill-opacity="0.18"/>
+<rect width="${COVER_W}" height="${COVER_H}" fill="${paper}"/>
+${editorialBlock(p)}
 <circle cx="1050" cy="360" r="190" fill="${INK}" fill-opacity="0.92"/>
 ${motifSvg(spec.motif, box, symbolPalette)}
 ${label}
@@ -837,6 +862,69 @@ ${text}
 <rect x="${X}" y="${ruleY}" width="90" height="6" rx="3" fill="${p.warm ?? p.a}"/>
 ${mark}
 </svg>`;
+}
+
+
+// ---------- AI for Everyone symbols (owner 2026-11-28: "in the K9s cover style") ----------
+const AIE_CHIPS: Record<string, string[]> = {
+  'aie-computer': ['tab', 'copy', 'paste'], 'aie-chat': ['Ask', 'Follow up', 'New chat'], 'aie-shield': ['Private', 'Check', 'Safe'],
+  'aie-talk': ['Email', 'Letter', 'Plan'], 'aie-work': ['CV', 'Letter', 'Interview'], 'aie-create': ['Image', 'Voice', 'Video'],
+  'aie-website': ['Build', 'Edit', 'Publish'], 'aie-shop': ['Posts', 'Replies', 'Prices'],
+};
+/**
+ * Each course's drawing in the K9s look (±100 units): a bright framed window in the course colour showing the subject,
+ * over a row of chips (like the K9s key caps) naming what the learner will do.
+ */
+function aieSymbol(m: Motif, p: Palette): string {
+  const a = p.a, c = p.b, D = '#0d122e';
+  const bar = (x: number, y: number, w: number, fill = c, op = 0.62) => `<rect x="${x}" y="${y - 4}" width="${w}" height="8" rx="4" fill="${fill}" fill-opacity="${op}"/>`;
+  const frame = (title: string) => `<rect x="-100" y="-98" width="200" height="146" rx="14" fill="${D}" stroke="${a}" stroke-width="6"/><path d="M-100,-72 h200" stroke="${a}" stroke-width="3" stroke-opacity="0.55"/><text x="-84" y="-79" font-family="${FAMILY}" font-weight="800" font-size="15" fill="${a}">${title}</text>${['#ff6b6b', '#ffc145', '#4fd69a'].map((col, i) => `<circle cx="${60 + i * 13}" cy="-85" r="4" fill="${col}"/>`).join('')}`;
+  let body = '';
+  switch (m) {
+    case 'aie-computer': // a browser: address bar, a page, the mouse pointer
+      body = frame('browser') + `<rect x="-86" y="-62" width="172" height="16" rx="8" fill="${c}" fill-opacity="0.2"/><circle cx="-76" cy="-54" r="4" fill="${a}"/>${bar(-66, -54, 70, c, 0.7)}`
+        + `<rect x="-86" y="-36" width="80" height="54" rx="6" fill="${a}" fill-opacity="0.3"/><circle cx="-62" cy="-18" r="9" fill="${a}"/><path d="M-86,10 l24,-18 l16,12 l18,-14 l22,18 v10 h-80z" fill="${a}" fill-opacity="0.6"/>${bar(4, -30, 76)}${bar(4, -14, 60)}${bar(4, 2, 70)}`
+        + `<path d="M48,4 l0,34 l9,-9 l7,15 l7,-3 l-7,-15 l12,0 z" fill="#ffffff" stroke="${a}" stroke-width="3" stroke-linejoin="round"/>`;
+      break;
+    case 'aie-chat': // a chat: your question, the AI's answer, the message box
+      body = frame('chat') + `<rect x="-86" y="-62" width="112" height="28" rx="12" fill="${c}" fill-opacity="0.28"/>${bar(-76, -48, 80, c, 0.85)}`
+        + `<rect x="-26" y="-26" width="112" height="40" rx="12" fill="${a}"/><path d="M-12,-16 C-11,-8 -9,-6 -2,-5 C-9,-4 -11,-2 -12,6 C-13,-2 -15,-4 -22,-5 C-15,-6 -13,-8 -12,-16Z" fill="${D}"/>${bar(4, -12, 66, D, 0.85)}${bar(4, 2, 48, D, 0.85)}`
+        + `<rect x="-86" y="24" width="150" height="16" rx="8" fill="${c}" fill-opacity="0.18"/><circle cx="78" cy="32" r="9" fill="${a}"/>`;
+      break;
+    case 'aie-shield': // a safety check: the shield with a tick, and a warning crossed out
+      body = frame('safety') + `<path d="M-30,-62 L18,-46 V-12 C18,14 -4,30 -30,40 C-56,30 -78,14 -78,-12 V-46 Z" fill="${a}" fill-opacity="0.25" stroke="${a}" stroke-width="5" stroke-linejoin="round"/><path d="M-52,-12 l14,15 l28,-30" fill="none" stroke="${c}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>`
+        + `<rect x="30" y="-58" width="58" height="34" rx="8" fill="${c}" fill-opacity="0.15" stroke="#ff6b6b" stroke-width="3"/><text x="44" y="-35" font-family="${FAMILY}" font-weight="800" font-size="18" fill="#ff6b6b">!</text>${bar(54, -41, 26, '#ff6b6b', 0.8)}<path d="M28,-62 l64,42" stroke="#ff6b6b" stroke-width="4" stroke-linecap="round"/>`
+        + `<rect x="30" y="-10" width="58" height="34" rx="8" fill="${a}" fill-opacity="0.22"/><path d="M40,7 l6,6 l12,-12" fill="none" stroke="${a}" stroke-width="4" stroke-linecap="round"/>${bar(62, 7, 18, c, 0.8)}`;
+      break;
+    case 'aie-talk': // a phone: a quick request and the ticked list it produced
+      body = `<rect x="-58" y="-104" width="116" height="160" rx="20" fill="${D}" stroke="${a}" stroke-width="6"/><rect x="-18" y="-96" width="36" height="6" rx="3" fill="${a}" fill-opacity="0.6"/>`
+        + `<rect x="-6" y="-80" width="54" height="22" rx="10" fill="${a}"/>${bar(4, -69, 34, D, 0.85)}<rect x="-48" y="-50" width="60" height="22" rx="10" fill="${c}" fill-opacity="0.28"/>${bar(-40, -39, 42, c, 0.85)}`
+        + [0, 1, 2].map((i) => `<rect x="-48" y="${-18 + i * 22}" width="13" height="13" rx="3" fill="none" stroke="${a}" stroke-width="3"/><path d="M-45,${-12 + i * 22} l3,3 l6,-7" fill="none" stroke="${a}" stroke-width="3" stroke-linecap="round"/>${bar(-28, -11 + i * 22, [62, 46, 54][i]!)}`).join('');
+      break;
+    case 'aie-work': // a CV card and a briefcase
+      body = frame('cv') + `<rect x="-86" y="-62" width="104" height="100" rx="8" fill="${c}" fill-opacity="0.14" stroke="${c}" stroke-opacity="0.5" stroke-width="2"/><circle cx="-64" cy="-40" r="12" fill="${a}"/>${bar(-46, -44, 54, c, 0.85)}${bar(-46, -30, 40)}${bar(-76, -8, 84)}${bar(-76, 6, 70)}${bar(-76, 20, 78)}`
+        + `<path d="M40,-30 v-10 a8,8 0 0 1 8,-8 h20 a8,8 0 0 1 8,8 v10" fill="none" stroke="${a}" stroke-width="5"/><rect x="28" y="-30" width="60" height="50" rx="9" fill="${a}"/><path d="M28,-6 h60" stroke="${D}" stroke-width="3"/><rect x="52" y="-12" width="12" height="12" rx="3" fill="${D}"/>`;
+      break;
+    case 'aie-create': // an image card, a brush and a voice wave
+      body = frame('create') + `<rect x="-86" y="-62" width="110" height="80" rx="8" fill="${c}" fill-opacity="0.16"/><circle cx="-2" cy="-44" r="10" fill="${a}"/><path d="M-86,18 l32,-40 l22,24 l14,-14 l42,30 z" fill="${a}" fill-opacity="0.75"/>`
+        + `<g transform="rotate(35 58 -12)"><rect x="52" y="-66" width="12" height="62" rx="5" fill="${c}"/><rect x="50" y="-6" width="16" height="10" fill="${c}" fill-opacity="0.6"/><path d="M50,4 h16 c0,14 -4,24 -8,30 c-4,-6 -8,-16 -8,-30z" fill="${a}"/></g>`
+        + [8, 18, 30, 18, 26, 12, 22, 10].map((h, i) => `<rect x="${-86 + i * 14}" y="${32 - h / 2}" width="7" height="${h}" rx="3.5" fill="${a}" fill-opacity="0.8"/>`).join('');
+      break;
+    case 'aie-website': // a web page being built, and a magic wand
+      body = frame('my-site') + `<rect x="-86" y="-62" width="172" height="20" rx="5" fill="${a}"/>${bar(-76, -52, 40, D, 0.8)}<rect x="-86" y="-34" width="70" height="56" rx="6" fill="${c}" fill-opacity="0.22"/><circle cx="-64" cy="-16" r="8" fill="${a}" fill-opacity="0.8"/>${bar(-6, -28, 70)}${bar(-6, -14, 54)}${bar(-6, 0, 64)}<rect x="-6" y="12" width="40" height="14" rx="7" fill="${a}"/>`
+        + `<path d="M44,40 L86,-2" stroke="${c}" stroke-width="9" stroke-linecap="round"/><path d="M80,4 L88,-4" stroke="${a}" stroke-width="9" stroke-linecap="round"/><path d="M92,-30 C93,-22 95,-20 102,-19 C95,-18 93,-16 92,-8 C91,-16 89,-18 82,-19 C89,-20 91,-22 92,-30Z" fill="${a}"/>`;
+      break;
+    default: // 'aie-shop': a small shop with an awning, its window and door
+      body = frame('my-shop') + [0, 1, 2, 3, 4].map((i) => `<path d="M${-86 + i * 34.4},-62 h34.4 v22 a17.2,17.2 0 0 1 -34.4,0 z" fill="${i % 2 ? c : a}" fill-opacity="${i % 2 ? 0.75 : 1}"/>`).join('')
+        + `<rect x="-76" y="-14" width="70" height="40" rx="5" fill="${c}" fill-opacity="0.2" stroke="${c}" stroke-opacity="0.5" stroke-width="2"/>${bar(-66, 6, 50, c, 0.7)}<rect x="18" y="-14" width="44" height="58" rx="5" fill="${a}"/><circle cx="54" cy="16" r="4" fill="${D}"/>`;
+  }
+  // the row of chips under the window, centred (the K9s key caps)
+  const chips = AIE_CHIPS[m] ?? [];
+  const cw = chips.map((t) => t.length * 8.4 + 22);
+  let x = -(cw.reduce((s, w) => s + w, 0) + (chips.length - 1) * 8) / 2;
+  const top = m === 'aie-talk' ? 66 : 62;
+  const row = chips.map((t, i) => { const out = `<rect x="${x}" y="${top}" width="${cw[i]}" height="30" rx="8" fill="${a}" fill-opacity="0.18" stroke="${a}" stroke-width="3"/><text x="${x + cw[i]! / 2}" y="${top + 20.5}" text-anchor="middle" font-family="${FAMILY}" font-weight="800" font-size="14" fill="${c}">${t}</text>`; x += cw[i]! + 8; return out; }).join('');
+  return body + row;
 }
 
 

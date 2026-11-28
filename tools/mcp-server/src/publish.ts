@@ -86,7 +86,7 @@ export interface RoadmapModule { module: string; lessons: string[] }
 export const RELATED_LABELS = ['next', 'other-cloud', 'warm-up', 'tools', 'complements', 'explore'];
 export interface RelatedPlan { course: string; reason?: string; label?: string }
 /** The sharing-banner topic designs (apps/api/src/social/share-templates.ts). */
-export const SHARE_TEMPLATES = ['ai', 'aws', 'azure', 'terraform', 'kubernetes', 'devops', 'automation', 'software-dev', 'cybersecurity', 'general', 'terraform-aws', 'terraform-azure', 'k9s', 'k9s-ember', 'k9s-orange'];
+export const SHARE_TEMPLATES = ['ai', 'aws', 'azure', 'terraform', 'kubernetes', 'devops', 'automation', 'software-dev', 'cybersecurity', 'general', 'terraform-aws', 'terraform-azure', 'k9s', 'k9s-ember', 'k9s-orange', 'aie-0', 'aie-1', 'aie-2', 'aie-3', 'aie-4', 'aie-5', 'aie-6', 'aie-7'];
 export interface SharePlan { template?: string; family?: 'pro' | 'marketplace' | 'enterprise'; headline?: string }
 
 /** What to send to PUT /courses/:id/share so the course matches the plan; null when it already does. */

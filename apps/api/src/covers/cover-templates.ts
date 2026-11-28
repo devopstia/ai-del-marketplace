@@ -30,6 +30,8 @@ export const MOTIFS = [
   // Terraform masterclasses (2026-11-28): a plan diff (+ ~ -) feeding a stack of infrastructure blocks, with a small cloud
   // cue per course (AWS: a cloud with a chip; Azure: a cloud with linked nodes). No HashiCorp, AWS or Microsoft logos.
   'tf-aws', 'tf-azure',
+  // AI for Everyone: one friendly everyday object per course, drawn originally (no screens of code, no logos).
+  'aie-computer', 'aie-chat', 'aie-shield', 'aie-talk', 'aie-work', 'aie-create', 'aie-website', 'aie-shop',
 ] as const;
 export type Motif = (typeof MOTIFS)[number];
 
@@ -47,6 +49,11 @@ export interface Palette {
   warm?: string;
   /** Optional colour of healthy status dots in the K9s symbols (defaults to the main accent). */
   status?: string;
+  /** Light-editorial variations (AI for Everyone, owner 2026-11-28 "visual consistency without visual repetition"): a paper
+   * tint, the accent block's shape and a soft pattern inside it. Templates without them draw the standard editorial cover. */
+  paper?: string;
+  block?: 'full' | 'inset' | 'arch';
+  deco?: 'grid' | 'dots' | 'waves' | 'diagonal' | 'rings' | 'lines';
 }
 
 export const PALETTES = {
@@ -79,6 +86,16 @@ export const PALETTES = {
   // violet small accent makes the two courses a pair, green marks the "+" lines.
   'tf-aws-bold': { bg: ['#0e0c22', '#4a2408'], ink: '#ffffff', a: '#ff9900', b: '#a78bfa', status: '#4fd69a', tone: 'dark' },
   'tf-azure-bold': { bg: ['#08102e', '#0a3478'], ink: '#ffffff', a: '#2f8ff0', b: '#a78bfa', status: '#4fd69a', tone: 'dark' },
+  // AI for Everyone (owner 2026-11-28: "in the K9s cover style"): night blueprint, one colour per course; even courses
+  // glow on the standard ink ground (like K9s A), odd ones are colour-led with a tinted ground (like K9s A2).
+  'aie-0': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#2dd4bf', b: '#99f6e4', tone: 'dark' },
+  'aie-1': { bg: ['#0e0c22', '#3a2c08'], ink: '#ffffff', a: '#ffc93c', b: '#ffe08a', tone: 'dark' },
+  'aie-2': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#4ade80', b: '#bbf7d0', tone: 'dark' },
+  'aie-3': { bg: ['#0e0c22', '#3a1230'], ink: '#ffffff', a: '#ff7eb6', b: '#ffc1dc', tone: 'dark' },
+  'aie-4': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#5cb8ff', b: '#bfe3ff', tone: 'dark' },
+  'aie-5': { bg: ['#0d0c26', '#2a1450'], ink: '#ffffff', a: '#c084fc', b: '#e9d5ff', tone: 'dark' },
+  'aie-6': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#a3e635', b: '#d9f99d', tone: 'dark' },
+  'aie-7': { bg: ['#0e0c22', '#46200c'], ink: '#ffffff', a: '#ff8a5c', b: '#ffc4ab', tone: 'dark' },
   'k9s-ember': { bg: ['#0b1030', '#1d1640'], ink: '#ffffff', a: '#ff7a45', b: '#2fd4a5', status: '#2fd4a5', tone: 'dark' },
 } as const satisfies Record<string, Palette>;
 export type PaletteKey = keyof typeof PALETTES;
@@ -110,9 +127,20 @@ export const BLUEPRINT_TOPICS = {
   k9s: ['kubernetes', 'kubernetes-tools', 'k9s'],
   terraformAws: ['infrastructure-as-code', 'terraform-aws'],
   terraformAzure: ['infrastructure-as-code', 'terraform-azure'],
+  aie: ['ai-for-everyone'],
 } as const;
 
+/** AI for Everyone courses in path order (0 … 7): one original everyday symbol each. */
+export const AIE_COURSES = ['aie-computer', 'aie-chat', 'aie-shield', 'aie-talk', 'aie-work', 'aie-create', 'aie-website', 'aie-shop'] as const;
+/**
+ * AI for Everyone (owner 2026-11-28: "in the K9s cover style", sample = the K9s covers page): `blueprint-aie-<n>` for all
+ * eight courses (course 1 included; the old `editorial-ai` template stays untouched). Night blueprint, palette `aie-<n>`,
+ * the course's framed drawing with its row of chips.
+ */
+export const AIE_TEMPLATES: TemplateDef[] = AIE_COURSES.map((motif, n): TemplateDef => ({ key: `blueprint-aie-${n}`, name: `Night blueprint · AI for Everyone ${n}`, layout: 'night-blueprint', palette: `aie-${n}` as PaletteKey, motif, topics: [...BLUEPRINT_TOPICS.aie], sort: 30 + n }));
+
 export const BUILT_IN_TEMPLATES: TemplateDef[] = [
+  ...AIE_TEMPLATES,
   // ---- The DEL catalog family (night blueprint); sorted first so they are suggested before older templates ----
   { key: 'blueprint-aws', name: 'Night blueprint · AWS', layout: 'night-blueprint', palette: 'aws-orange', motif: 'cloud-chip', topics: [...BLUEPRINT_TOPICS.aws], sort: 1 },
   { key: 'blueprint-azure', name: 'Night blueprint · Azure', layout: 'night-blueprint', palette: 'azure-blue', motif: 'cloud-nodes', topics: [...BLUEPRINT_TOPICS.azure], sort: 2 },
@@ -212,5 +240,6 @@ const GROUPS: Record<Motif, TemplateGroup> = {
   loop: 'devops', pipeline: 'devops', gitbranch: 'devops', graph: 'devops', orbit: 'devops',
   'cloud-chip': 'ai', 'cloud-nodes': 'ai', 'neural-net': 'ai', editor: 'it', 'flow-ai': 'devops',
   'k9s-term': 'it', 'k9s-keys': 'it', 'tf-aws': 'devops', 'tf-azure': 'devops',
+  'aie-computer': 'ai', 'aie-chat': 'ai', 'aie-shield': 'ai', 'aie-talk': 'ai', 'aie-work': 'ai', 'aie-create': 'ai', 'aie-website': 'ai', 'aie-shop': 'ai',
 };
 export const groupOf = (m: Motif): TemplateGroup => GROUPS[m];

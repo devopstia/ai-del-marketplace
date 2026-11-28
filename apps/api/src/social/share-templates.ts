@@ -22,7 +22,8 @@ export const FAMILY_NAMES: Record<Family, string> = {
 };
 
 /** Symbols: cover motifs reused from covers/cover-render.ts plus five drawn for sharing banners in share-render.ts. */
-export const SHARE_SYMBOLS = ['neural-net', 'cloud-chip', 'cloud-nodes', 'editor', 'flow-ai', 'loop', 'tf-blocks', 'k8s-wheel', 'shield-lock', 'brackets', 'spark', 'k9s-term', 'tf-aws', 'tf-azure'] as const;
+export const SHARE_SYMBOLS = ['neural-net', 'cloud-chip', 'cloud-nodes', 'editor', 'flow-ai', 'loop', 'tf-blocks', 'k8s-wheel', 'shield-lock', 'brackets', 'spark', 'k9s-term', 'tf-aws', 'tf-azure',
+  'aie-computer', 'aie-chat', 'aie-shield', 'aie-talk', 'aie-work', 'aie-create', 'aie-website', 'aie-shop'] as const;
 export type ShareSymbol = (typeof SHARE_SYMBOLS)[number];
 
 export interface ShareTemplate {
@@ -51,6 +52,16 @@ export const SHARE_TEMPLATES: ShareTemplate[] = [
   { key: 'terraform', name: 'Terraform', symbol: 'tf-blocks', a: '#8a5cf6', b: '#3db1ec', topics: ['terraform', 'infrastructure-as-code', 'iac'] },
   // The "kubernetes" category (owner 2026-11-28) holds only the K9s Masterclass today, so its default banner is K9s A2;
   // a later Kubernetes course sets course.share or this order moves the generic template back in front.
+  // AI for Everyone (owner 2026-11-28: the standard pattern): one design-3 template per course in its cover's accent and
+  // symbol; the course plans pick theirs (course.share), no category default.
+  { key: 'aie-0', name: 'AI for Everyone', symbol: 'aie-computer', a: '#2dd4bf', b: '#99f6e4', topics: [] },
+  { key: 'aie-1', name: 'AI for Everyone', symbol: 'aie-chat', a: '#ffc93c', b: '#ffe08a', topics: [] },
+  { key: 'aie-2', name: 'AI for Everyone', symbol: 'aie-shield', a: '#4ade80', b: '#bbf7d0', topics: [] },
+  { key: 'aie-3', name: 'AI for Everyone', symbol: 'aie-talk', a: '#ff7eb6', b: '#ffc1dc', topics: [] },
+  { key: 'aie-4', name: 'AI for Everyone', symbol: 'aie-work', a: '#5cb8ff', b: '#bfe3ff', topics: [] },
+  { key: 'aie-5', name: 'AI for Everyone', symbol: 'aie-create', a: '#c084fc', b: '#e9d5ff', topics: [] },
+  { key: 'aie-6', name: 'AI for Everyone', symbol: 'aie-website', a: '#a3e635', b: '#d9f99d', topics: [] },
+  { key: 'aie-7', name: 'AI for Everyone', symbol: 'aie-shop', a: '#ff8a5c', b: '#ffc4ab', topics: [] },
   { key: 'k9s-orange', name: 'K9s', symbol: 'k9s-term', a: '#ff7a45', b: '#2fd4a5', status: '#2fd4a5', badge: '#2fd4a5', topics: ['kubernetes', 'kubernetes-tools', 'k9s'] },
   { key: 'kubernetes', name: 'Kubernetes', symbol: 'k8s-wheel', a: '#3a7bf0', b: '#58c3f2', topics: ['kubernetes', 'containers'] },
   // K9s Masterclass (CR-520): the cover's original terminal-and-key-caps symbol, mint accent (never the K9s dog).
