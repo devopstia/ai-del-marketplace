@@ -54,3 +54,9 @@ export function hash(s: string): number {
 export function plural(n: number, one: string, many = one + "s"): string {
   return `${compact(n)} ${n === 1 ? one : many}`;
 }
+
+/** A card's length: "12 lessons planned" for a Coming soon course (its recorded minutes would mislead), else hours. */
+export function courseLength(c: { comingSoon?: boolean; lessonCount?: number; lectureCount?: number; totalDurationSec: number }): string {
+  if (c.comingSoon) return `${plural(c.lessonCount ?? c.lectureCount ?? 0, "lesson")} planned`;
+  return hours(c.totalDurationSec);
+}

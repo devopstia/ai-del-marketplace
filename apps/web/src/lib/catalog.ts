@@ -70,3 +70,22 @@ export async function getTerms(): Promise<{ instructorSharePercent: number; minC
   const p = obj(o.pricing);
   return { instructorSharePercent: Number(o.instructorSharePercent ?? 80), minCents: Number(p.minCents ?? 499), maxCents: Number(p.maxCents ?? 99999) };
 }
+
+/** Homepage featured places (docs/HOMEPAGE_ROTATION.md): one disjoint queue per place, fresh for every page view. */
+export interface HomeFeatured { ok: boolean; enabled: boolean; intervals: { hero: number; start: number; side: number }; hero: CourseCard[]; start: CourseCard[]; side: CourseCard[][] }
+export async function getHomeFeatured(): Promise<HomeFeatured> {
+  const r = await serverGet("/home/featured");
+  const empty: HomeFeatured = { ok: false, enabled: false, intervals: { hero: 8, start: 10, side: 9 }, hero: [], start: [], side: [] };
+  if (!r.ok) return empty;
+  const o = obj(r.data);
+  const iv = obj(o.intervals);
+  const n = (v: unknown, d: number) => (typeof v === "number" && v >= 4 ? v : d);
+  return {
+    ok: true,
+    enabled: o.enabled === true,
+    intervals: { hero: n(iv.hero, 8), start: n(iv.start, 10), side: n(iv.side, 9) },
+    hero: list(o.hero).map(toCourseCard),
+    start: list(o.start).map(toCourseCard),
+    side: list(o.side).map((pair) => list(pair).map(toCourseCard)).filter((p) => p.length === 2),
+  };
+}

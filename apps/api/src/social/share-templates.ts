@@ -23,7 +23,8 @@ export const FAMILY_NAMES: Record<Family, string> = {
 
 /** Symbols: cover motifs reused from covers/cover-render.ts plus five drawn for sharing banners in share-render.ts. */
 export const SHARE_SYMBOLS = ['neural-net', 'cloud-chip', 'cloud-nodes', 'editor', 'flow-ai', 'loop', 'tf-blocks', 'k8s-wheel', 'shield-lock', 'brackets', 'spark', 'k9s-term', 'tf-aws', 'tf-azure',
-  'aie-computer', 'aie-chat', 'aie-shield', 'aie-talk', 'aie-work', 'aie-create', 'aie-website', 'aie-shop'] as const;
+  'aie-computer', 'aie-chat', 'aie-shield', 'aie-talk', 'aie-work', 'aie-create', 'aie-website', 'aie-shop',
+  'dso-shield', 'dso-pipe-aws', 'dso-pipe-azure'] as const;
 export type ShareSymbol = (typeof SHARE_SYMBOLS)[number];
 
 export interface ShareTemplate {
@@ -62,6 +63,10 @@ export const SHARE_TEMPLATES: ShareTemplate[] = [
   { key: 'aie-5', name: 'AI for Everyone', symbol: 'aie-create', a: '#c084fc', b: '#e9d5ff', topics: [] },
   { key: 'aie-6', name: 'AI for Everyone', symbol: 'aie-website', a: '#a3e635', b: '#d9f99d', topics: [] },
   { key: 'aie-7', name: 'AI for Everyone', symbol: 'aie-shop', a: '#ff8a5c', b: '#ffc4ab', topics: [] },
+  // DevSecOps (owner 2026-11-28): the covers' colours and drawings; the course plans pick theirs (course.share).
+  { key: 'devsecops-foundations', name: 'DevSecOps', symbol: 'dso-shield', a: '#ff5a6e', b: '#ffc2ca', topics: [] },
+  { key: 'devsecops-aws', name: 'DevSecOps on AWS', symbol: 'dso-pipe-aws', a: '#ffa62b', b: '#ffd59a', topics: [] },
+  { key: 'devsecops-azure', name: 'DevSecOps on Azure', symbol: 'dso-pipe-azure', a: '#4aa3ff', b: '#bcdcff', topics: [] },
   { key: 'k9s-orange', name: 'K9s', symbol: 'k9s-term', a: '#ff7a45', b: '#2fd4a5', status: '#2fd4a5', badge: '#2fd4a5', topics: ['kubernetes', 'kubernetes-tools', 'k9s'] },
   { key: 'kubernetes', name: 'Kubernetes', symbol: 'k8s-wheel', a: '#3a7bf0', b: '#58c3f2', topics: ['kubernetes', 'containers'] },
   // K9s Masterclass (CR-520): the cover's original terminal-and-key-caps symbol, mint accent (never the K9s dog).

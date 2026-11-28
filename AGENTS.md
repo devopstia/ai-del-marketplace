@@ -40,7 +40,7 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     design, make sure the current working version is committed, mark it with an annotated tag (`design-approved-<date>`) and a
     `backup/…` branch, record the hash, and do the work on a dedicated `feat/…` branch. Never merge or deploy a redesign without the
     owner's approval. Rollback on request: `git checkout <tag> -- apps/web` (or the affected paths) on the working branch, then
-    rebuild the web container; unrelated work stays. Current baseline: `main` = production release `release-2026-11-28-coming-soon` (commit `dbf7c2c`; rollback target `release-2026-11-28-completion`; light default theme); earlier approved design tags `design-approved-2026-11-24` = `9b0170e`, `release-local-2026-11-24`.
+    rebuild the web container; unrelated work stays. Current baseline: `main` = production release `release-2026-11-28-home-rotation` (commit `3ee795e`; rollback target `release-2026-11-28-aie-covers`; light default theme); earlier approved design tags `design-approved-2026-11-24` = `9b0170e`, `release-local-2026-11-24`.
 14. **Natural, not AI-generated design** (owner, 2026-11-24): clean typography, consistent spacing, proper alignment, professional
     colour; avoid excessive gradients, glows, repetitive cards, oversized headings, needless animation and decoration. Improve the
     existing identity, don't replace it. Preserve the course listing and course detail pages (owner likes them).
@@ -327,9 +327,15 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     every click shown, every word explained); its lessons fail review on any unexplained term, terminal, code, install or
     paid account.
 
+41. **Homepage course rotation** (owner 2026-11-28; docs/HOMEPAGE_ROTATION.md). The hero course card, "Our pick to start
+    with" and the two cards beside it rotate through the whole catalogue (`GET /home/featured`, Super Admin › Homepage
+    rotation): fair, seeded per page view, never the same course in two places, Start here beginner-friendly and
+    published first, Coming soon labelled with its planned price and lesson count. Never feature courses by a sort order
+    alone (ties freeze the page); keep the existing homepage design; respect reduced motion and avoid layout shift.
+
 42. **DevSecOps courses** (owner 2026-11-28; `courses/devsecops/DEVSECOPS_MASTERCLASS_PLAN.md`). Free Security Fundamentals
     (absolute beginners) + AI-Powered DevSecOps on AWS / on Azure (technical beginner → advanced), ~74% shared, built around
-    the deliberately insecure ShopStack app and its security debt scoreboard. **Planning only until the owner approves.**
+    the deliberately insecure ShopStack app and its security debt scoreboard. **Approved by the owner 2026-11-28** (production follows the plan's waves).
     Content is **defensive only**: isolated labs the student owns, synthetic data, no scanning of others' systems, no exploit
     development beyond what's needed to understand and verify a defence. AI drafts and explains; scanners, tests and people
     decide; AI sees only redacted data and agents are read-only with scoped identities. Verify tool versions and licences at

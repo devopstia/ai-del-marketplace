@@ -67,6 +67,8 @@ export interface CourseCard {
   studentCount: number;
   totalDurationSec: number;
   lectureCount?: number;
+  /** Video lessons (recorded or planned); Coming soon cards say "N lessons planned". */
+  lessonCount?: number;
   level: Level;
   category?: { slug: string; name: string } | null;
   publishedAt?: string | null;

@@ -7,8 +7,8 @@ build, test and release without breaking anything. Details live in the linked do
 
 | Environment | URL | Version | Data |
 | --- | --- | --- | --- |
-| Production | https://ai-devopseasylearning.com | tag `release-2026-11-28-coming-soon` (commit `dbf7c2c`: Coming soon courses, K9s/Terraform covers and banners, FREE COURSE tag, email job-id fix; rollback `release-2026-11-28-completion`; 2026-11-28) | live catalogue: 5 published courses (n8n $29.99, AI for DevOps on AWS / Azure $99.99, free Intro to AI for DevOps and VS Code Masterclass); live Stripe payments authorised by the owner |
-| Staging | https://staging.ai-devopseasylearning.com (noindex) | same release (`release-2026-11-28-coming-soon`); **no sign-in or confirmation codes on staging** (owner 2026-11-26, SSM `staging/MFA_REQUIRED=false`; production always asks); Stripe test keys saved by the owner | **cleared 2026-11-26 for real course entry** (owner: "clean up data in stage"; snapshot `pre-staging-cleanup-20261126-2037`): no courses, orders, videos or test accounts; Stripe test mode, demo accounts `student@del.example`, `nadia@instructor.example`, `admin@del.example` (password + authenticator seed in SSM `/del-marketplace/staging/SEED_PASSWORD`, `SEED_MFA_SECRET`) |
+| Production | https://ai-devopseasylearning.com | tag `release-2026-11-28-home-rotation` (commit `3ee795e`: homepage course rotation, AI for Everyone covers, Coming soon courses; rollback `release-2026-11-28-aie-covers`; 2026-11-28) | live catalogue: 5 published courses (n8n $29.99, AI for DevOps on AWS / Azure $99.99, free Intro to AI for DevOps and VS Code Masterclass); live Stripe payments authorised by the owner |
+| Staging | https://staging.ai-devopseasylearning.com (noindex) | same release (`release-2026-11-28-home-rotation`); **no sign-in or confirmation codes on staging** (owner 2026-11-26, SSM `staging/MFA_REQUIRED=false`; production always asks); Stripe test keys saved by the owner | **cleared 2026-11-26 for real course entry** (owner: "clean up data in stage"; snapshot `pre-staging-cleanup-20261126-2037`): no courses, orders, videos or test accounts; Stripe test mode, demo accounts `student@del.example`, `nadia@instructor.example`, `admin@del.example` (password + authenticator seed in SSM `/del-marketplace/staging/SEED_PASSWORD`, `SEED_MFA_SECRET`) |
 | Owner's local | http://127.0.0.1:3000 (api :4000, Mailpit :8025) | `main` | `MFA_REQUIRED=false` on purpose: **never change the owner's `.env` or reseed their stack** |
 | Test stack | http://127.0.0.1:3100 (api :4100, Mailpit :8125) | whatever you build | `COMPOSE_PROJECT_NAME=del-test COMPOSE_FILE=docker-compose.yml:docker-compose.test.yml`, MFA on; run all suites here |
 
@@ -127,3 +127,7 @@ page, roadmap, "Notify me" waitlist (double opt-in, one launch email), Super Adm
 `roadmap`, COMING SOON sharing banners, the FREE COURSE cover tag (RENDER_VERSION r2: every cover is redrawn once) and
 the K9s / Terraform covers and banners. docs/COMING_SOON.md. After release: publish the three plans (terraform-aws,
 terraform-azure, k9s) in session mode; they appear on /courses as Coming soon.
+
+## Homepage course rotation (2026-11-28, branch feat/home-rotation, waiting for the owner's approval)
+Hero card, "Our pick to start with" and the two side cards rotate through the whole catalogue; Super Admin › Homepage
+rotation. docs/HOMEPAGE_ROTATION.md. No migration.

@@ -6,7 +6,7 @@ import { brandOf, brandSelect } from '../common/brand';
 export const cardInclude = {
   instructor: { select: { id: true, name: true, instructorProfile: { select: brandSelect } } },
   category: { select: { slug: true, name: true } },
-  sections: { select: { lectures: { select: { durationSec: true, isPreview: true } } } },
+  sections: { select: { lectures: { select: { durationSec: true, isPreview: true, type: true } } } },
 } satisfies Prisma.CourseInclude;
 
 export type CardRow = Prisma.CourseGetPayload<{ include: typeof cardInclude }>;
@@ -39,6 +39,8 @@ export function toCard(c: CardRow, imageUrl: (k: string | null) => string | null
     studentCount: c.studentCount,
     totalDurationSec: lectures.reduce((n, l) => n + l.durationSec, 0),
     lectureCount: lectures.length,
+    // Video lessons (recorded or, in a Coming soon course, planned): "N lessons planned" on coming-soon cards.
+    lessonCount: lectures.filter((l) => l.type === 'video').length,
     hasPreview: lectures.some((l) => l.isPreview),
     outcome: c.objectives?.[0] ?? null,
     level: c.level,
