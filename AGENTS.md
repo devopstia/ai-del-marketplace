@@ -86,8 +86,9 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     - make new templates from the existing layouts, palettes and designs (or extend them in the renderer) in the DEL font,
       with the topic label and DEL mark; check every new one renders at 1280×720 with a long and a short title, in dark and
       light pages (`npx jest src/covers` in apps/api renders all of them);
-    - keep covers regenerating when the title, topic or template changes; bump `RENDER_VERSION` in `covers.service.ts`
-      after changing the drawing code so existing covers are redrawn.
+    - keep covers regenerating when the title, topic, template or price changes; bump `RENDER_VERSION` in `covers.service.ts`
+      after changing the drawing code so existing covers are redrawn. Free courses carry the FREE COURSE tag on the cover
+      (owner 2026-11-28; catalogue families only), paid courses never.
     - **Two approved catalog families** (owner 2026-11-27). **"Night blueprint" is the default** ("Mix A + C"); **"Light
       editorial"** (Family B: paper ground, accent block with the symbol in an ink circle, templates `editorial-*`,
       text at least 4.5:1) is the alternative offered next in the cover picker. Night blueprint: layout `night-blueprint` (deep ink,
@@ -251,7 +252,8 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     relations first (Super Admin › Course Recommendations, studio Details, plan `related` with `label`), then automatic
     matches from metadata above a minimum score. Every new course gets a category, objectives naming its technologies,
     and its related courses with labels and honest reasons; check the Preview. Recommendations are optional, relevant
-    and unobtrusive: one block per screen, never inside a video, a pop-up or a checkout step, only published courses,
+    and unobtrusive: one block per screen, never inside a video, a pop-up or a checkout step, only published courses (never
+    a Coming soon one, rule 39),
     never offer a course the learner owns ("Continue learning") or has in the cart, real prices and ratings only.
     Attribution is reporting only: never change payment, commission, receipt or revenue logic for it. A paid course
     never holds back lessons it advertises to push another purchase.
@@ -263,7 +265,7 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     subtitle read well in a preview card. Banners are drawn on the server in the owner's families (`pro` = design 3, the
     default; `marketplace` = design 4; `enterprise` = design 1) with original artwork only (no third-party logos), stay under
     300 KB with text inside the safe area, and name only published courses. Nothing about an unpublished course may reach a
-    preview. Change drawing code → bump `SHARE_RENDER_VERSION`. A custom banner upload is allowed for sharing banners only
+    preview; a Coming soon course (rule 39) is public and its banner says COMING SOON with "Notify me", drafts never. Change drawing code → bump `SHARE_RENDER_VERSION`. A custom banner upload is allowed for sharing banners only
     (validated 1200×630, re-encoded without metadata); course covers stay generated (rule 17) and a video frame is never
     used. Share buttons are plain links, no platform scripts or trackers.
 36. **Premium course introductions** (owner 2026-11-28; docs/COURSE_STANDARD.md §4a, register `courses/INTRO_VIDEOS.md`).
@@ -278,6 +280,16 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     each wrong one is wrong), a takeaway and the lesson timestamp. Module assessments 15–30, final 30–60, plus practical
     scenario assessments. Only from the course's own content; GEN writes `quiz.json`, UPLOAD validates against the
     captions and sends weak quizzes back. Expanding a quiz keeps past attempts and progress.
+
+39. **Coming soon courses** (owner 2026-11-28: "Courses that are already planned should be seen at the frontend as coming
+    soon"; docs/COMING_SOON.md). A planned course is created in full in advance (every module and lesson title, from its
+    plan: `course.comingSoon: true`, lessons `planned: true` until recorded) and listed on /courses as "Coming soon ·
+    being recorded"; videos and materials are added into the SAME lessons as they arrive. Status `coming_soon`: every
+    purchase, cart, checkout, enrolment, review, certificate and paid-content path requires `published`, so they are
+    refused by default; never add a buy/enrol path that accepts it. Planned lessons are never playable or previews and
+    exist only in Coming soon courses; launch (publish) is refused until every lesson has its video. "Notify me": one
+    click signed in, double opt-in for guests, hashed tokens, a stop link in every email, ONE launch email per entry.
+    Only a super admin shows, edits or launches it.
 
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).
@@ -295,4 +307,4 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
 `docs/ROADMAP.md` (2026-11-24 roadmap, historical) · `scripts/` (env, smoke, deploy-aws.sh) · `docs/DEPLOYMENT.md` · `docs/EMAIL.md` ·
 `docs/MANUAL_ENROLLMENT.md` · `docs/ROLES_AND_STUDIOS.md` · `docs/ACCESS_AND_REFUNDS.md` · `docs/AUTH.md` · **`docs/HANDOFF.md`** ·
 `docs/FINAL_REVIEW_2026-11-26.md` (latest audit + release) · `docs/AWS_COSTS.md` · `docs/STORAGE.md` · `docs/PAYMENTS.md` ·
-`docs/VIDEO_DELIVERY.md` · `docs/AI_LEARNING.md` · `docs/SEO.md` · `docs/TRUST.md` · `docs/CAREER_PATHS.md` · `docs/SUPPORT_SESSIONS_AND_AGENTS.md` · `docs/COURSE_STANDARD.md` · `docs/COURSE_PLATFORM_REFERENCE.md` · `docs/CERTIFICATES.md` · `docs/RECEIPTS.md` · `docs/SOCIAL_SHARING.md` · `docs/IMPROVEMENTS.md` · `courses/` (HANDOVER, COURSE_STATUS, CONTENT_REQUESTS, QA_CHECKLIST, LESSONS_LEARNED). Local email inbox: http://127.0.0.1:8025.
+`docs/VIDEO_DELIVERY.md` · `docs/AI_LEARNING.md` · `docs/SEO.md` · `docs/TRUST.md` · `docs/CAREER_PATHS.md` · `docs/SUPPORT_SESSIONS_AND_AGENTS.md` · `docs/COURSE_STANDARD.md` · `docs/COURSE_PLATFORM_REFERENCE.md` · `docs/CERTIFICATES.md` · `docs/RECEIPTS.md` · `docs/SOCIAL_SHARING.md` · `docs/COMING_SOON.md` · `docs/IMPROVEMENTS.md` · `courses/` (HANDOVER, COURSE_STATUS, CONTENT_REQUESTS, QA_CHECKLIST, LESSONS_LEARNED). Local email inbox: http://127.0.0.1:8025.

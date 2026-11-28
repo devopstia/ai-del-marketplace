@@ -70,3 +70,8 @@ in a chat or a context window.
 - Dashboard phase 3 (/admin) is being built on `feat/dashboard-admin`; phase 2 (Student) waits.
 - New course folders arrived: intro, GitHub PR, AWS automation (see COURSE_STATUS).
 - **LLMOps (2026-11-28):** curriculum in `COURSE_CATALOG.md` › LLMOps, requests CR-056–076 with the $100/month budget rule; AWS/Azure plans have the renamed LLMOps module and description section (state files carry the section id under the new title); sync to production with a session, then publish.
+
+## Coming soon (owner 2026-11-28, AGENTS rule 39)
+Every planned course is published as **Coming soon** from its plan, labelled, until launch: set `course.comingSoon: true`
+and a top-level `roadmap` (`[{ module, lessons: [titles] }]`), keep `sections` to recorded lessons only, and publish in
+session mode. Never submit or approve a coming-soon course; the owner launches it (Super Admin › Coming soon › Launch now).

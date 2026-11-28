@@ -120,3 +120,10 @@ completion. After release, run "Issue missing certificates" once in Super Admin 
 `docs/EMAIL.md` · `docs/PAYMENTS.md` · `docs/ROLES_AND_STUDIOS.md` · `docs/MANUAL_ENROLLMENT.md` · `docs/ACCESS_AND_REFUNDS.md` ·
 `docs/STORAGE.md` · `docs/PWA.md` · `docs/SUPPORT.md` · `docs/HELP_VIDEOS.md` · `docs/CONTENT_PROTECTION.md` · `docs/AI_LEARNING.md` (video search, course assistant, study notes). Historical:
 `docs/ASSESSMENT.md`, `docs/ROADMAP.md`, `docs/PHASE1.md`, `docs/PAYMENTS_PROPOSAL.md`, `docs/LAUNCH_REPORT.md`.
+
+## Coming soon courses (2026-11-28, branch feat/coming-soon, waiting for the owner's approval)
+Built and tested, not deployed: status `coming_soon` (migration `20261128200000_coming_soon`), the labelled card and
+page, roadmap, "Notify me" waitlist (double opt-in, one launch email), Super Admin control, publisher `comingSoon` /
+`roadmap`, COMING SOON sharing banners, the FREE COURSE cover tag (RENDER_VERSION r2: every cover is redrawn once) and
+the K9s / Terraform covers and banners. docs/COMING_SOON.md. After release: publish the three plans (terraform-aws,
+terraform-azure, k9s) in session mode; they appear on /courses as Coming soon.

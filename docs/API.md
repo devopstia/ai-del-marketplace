@@ -559,3 +559,17 @@ Slugs: `ai-foundations-the-vocabulary-of-ai` (free, 12 lectures) · `before-ai-h
 `by-hand-vs-with-ai-the-3am-outage` · `agents-and-rag-the-ideas` · `building-rag-one-architecture-three-implementations` ·
 `ai-in-production-llmops-roles-and-hosting` · `hands-on-cloud-ai-labs` (9 labs with ZIPs) · `cloud-ai-services-explained-aws-and-azure`;
 Nadia: `n8n-automation-for-devops-teams`, `aiops-monitoring-and-incident-response`.
+
+## Coming soon courses and the launch waitlist (2026-11-28; docs/COMING_SOON.md)
+- `GET /api/courses/:slug/waitlist` → `{ onList }` (signed in; guests get false).
+- `POST /api/courses/:slug/waitlist` `{ email? }` → `{ state: "on_list" | "check_email" }` (guests: double opt-in; 20 per 10 min per IP).
+- `DELETE /api/courses/:slug/waitlist` (signed in) → `{ onList: false }`.
+- `POST /api/waitlist/confirm` / `POST /api/waitlist/stop` `{ token }` → `{ state, course: { slug, title } }`.
+- Super admin: `GET|POST /api/admin/courses/:id/coming-soon` (`{ on, roadmap?, reason? }`), `PUT /api/admin/courses/:id/roadmap`;
+  launch = `POST /api/admin/courses/:id/publish` (one email per confirmed entry).
+- Catalogue: course cards carry `comingSoon`; the course detail carries `status` and `roadmap`. `GET /api/admin/courses`
+  accepts `status=coming_soon` and returns `waitlist` per row.
+- Planned lessons: in a Coming soon course's detail, a video lesson without its video has `planned: true` (and
+  `isPreview: false`); `totals.plannedLectures` counts them. `POST /api/admin/courses/:id/publish` answers
+  `409 lessons_missing_video` while any video lesson has no video.
+- Email dedupe keys may contain any number of ":"; the queue maps them to a valid BullMQ id (`mailJobId`, common/jobs.ts).

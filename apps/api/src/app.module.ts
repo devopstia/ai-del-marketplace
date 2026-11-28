@@ -13,6 +13,7 @@ import { PromotionsModule } from './promotions/promotions.module';
 import { CoversModule } from './covers/covers.module';
 import { SocialModule } from './social/social.module';
 import { RecommendationsModule } from './recommendations/recommendations.module';
+import { ComingSoonModule } from './coming-soon/coming-soon.module';
 import { SupportModule } from './support/support.module';
 import { ProtectionModule } from './protection/protection.module';
 import { HelpModule } from './help/help.module';
@@ -41,6 +42,7 @@ import { CertificatesModule } from './certificates/certificates.module';
     CoversModule,
     SocialModule,
     RecommendationsModule,
+    ComingSoonModule,
     SupportModule,
     ProtectionModule,
     HelpModule,

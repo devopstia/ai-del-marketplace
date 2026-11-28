@@ -184,3 +184,15 @@ releases: `scripts/deploy-aws.sh` (build → staging → verify → RDS snapshot
   takeaway + why the others are wrong) and assessments are not uploaded.
 - **Grading**: by question id with a signed draw (a sampled assessment is graded on exactly what was handed out); retry-missed is
   practice only; best and latest scores from full attempts; instructor insights count misses by question id.
+
+## Coming soon (owner 2026-11-28; docs/COMING_SOON.md, AGENTS rule 39)
+Every planned course is public as **Coming soon · being recorded** from its plan: `course.comingSoon: true` plus a
+top-level `roadmap` `[{ module, lessons: [titles] }]`; `sections` list only recorded lessons (zero is fine). Publish in
+session mode; the publisher switches the course to `coming_soon` once and keeps the roadmap in sync, and never launches it.
+Launch = Super Admin › Courses › the course › Coming soon › Launch now (the waitlist gets one email).
+Covers: free courses carry the FREE COURSE tag (owner 2026-11-28). Categories: `infrastructure-as-code` (Terraform
+covers `editorial-terraform-aws/-azure`, set per course), `kubernetes` (K9s: cover `blueprint-k9s-orange`, banner
+`k9s-orange`, also the default banner of that category while it holds only K9s).
+Planned lessons (owner 2026-11-28): plan lessons `{ folder, title, summary, planned: true }` are created as real lessons
+before their folder exists; the run that finds the video attaches it, with its materials, to the same lesson id. Launch
+needs every lesson's video.

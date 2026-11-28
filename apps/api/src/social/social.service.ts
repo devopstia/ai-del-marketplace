@@ -11,7 +11,8 @@ import { bannerImage, type BannerInput, type EncodedImage, normaliseUpload, SHAR
 import { defaultTemplateFor, type Family, FAMILIES, FAMILY_NAMES, SHARE_TEMPLATES, templateByKey } from './share-templates';
 
 /** Version of the banner drawing code: bump it to redraw every banner after a renderer change. */
-export const SHARE_RENDER_VERSION = 's1';
+/** s2 (2026-11-28): Coming soon banners (COMING SOON badge, Notify me). */
+export const SHARE_RENDER_VERSION = 's2';
 const SETTINGS_KEY = 'social_sharing';
 const SITE_KEY = 'social_site_banner';
 
@@ -22,7 +23,8 @@ const typeOf = (key: string) => (key.endsWith('.png') ? 'image/png' : 'image/jpe
 /** Public path on the web host (apps/web proxies /media/images/* to the API; same files, same cache rules). */
 export const sharePath = (key: string) => `/media/${key}`;
 const hashOf = (v: unknown) => createHash('sha256').update(JSON.stringify(v)).digest('hex').slice(0, 12);
-const isPublic = (c: { status: string; archivedAt: Date | null }) => c.status === 'published' && !c.archivedAt;
+/** Public = published, or Coming soon (owner 2026-11-28: labelled, its banner says COMING SOON). Drafts never. */
+const isPublic = (c: { status: string; archivedAt: Date | null }) => (c.status === 'published' || c.status === 'coming_soon') && !c.archivedAt;
 
 /**
  * Sharing banners and link-preview defaults (owner 2026-11-28, docs/SOCIAL_SHARING.md). Banners are drawn on the server
@@ -194,6 +196,7 @@ export class SocialService implements OnModuleInit, OnModuleDestroy {
       headline: override.headline !== undefined ? override.headline : c.shareHeadline,
       topic: c.category?.name ?? null,
       free: c.priceCents === 0,
+      comingSoon: c.status === 'coming_soon',
       lessons: lectures.length,
       durationSec: lectures.reduce((n, l) => n + l.durationSec, 0),
       others: r.family === 'marketplace' ? await this.otherCards(c.id, c.category?.slug, s.disabledTemplates) : [],
@@ -234,7 +237,7 @@ export class SocialService implements OnModuleInit, OnModuleDestroy {
   async refreshAll() {
     const s = await this.settings();
     await this.ensureSite();
-    const rows = await this.prisma.course.findMany({ where: this.publicWhere, select: { id: true, shareKey: true } });
+    const rows = await this.prisma.course.findMany({ where: { status: { in: ['published', 'coming_soon'] }, archivedAt: null }, select: { id: true, shareKey: true } });
     let n = 0;
     for (const r of rows) {
       const img = await this.ensureCourse(r.id, s);

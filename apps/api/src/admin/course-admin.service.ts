@@ -5,6 +5,7 @@ import type { Actor } from '../common/auth-context';
 import { badRequest, conflict, notFound } from '../common/errors';
 import { PrismaService } from '../common/prisma.service';
 import { CoversService } from '../covers/covers.service';
+import { ComingSoonService } from '../coming-soon/coming-soon.service';
 import { RevisionsService } from '../instructor/revisions.service';
 import { PeopleService } from './people.service';
 import { activeAccessWhere, daysUntilDeletion, deletionDate, DELETION_RETENTION_DAYS, lifecycle } from './course-lifecycle';
@@ -28,6 +29,7 @@ export class CourseAdminService {
     private readonly revisions: RevisionsService,
     private readonly people: PeopleService,
     @Optional() private readonly covers?: CoversService,
+    @Optional() private readonly comingSoon?: ComingSoonService,
   ) {}
 
   private async find(id: string) {
@@ -64,7 +66,7 @@ export class CourseAdminService {
     const changed = Object.keys(data).filter((k) => JSON.stringify((c as Record<string, unknown>)[k]) !== JSON.stringify(data[k]));
     if (!changed.length) return this.state(id);
     await this.prisma.course.update({ where: { id }, data: Object.fromEntries(changed.map((k) => [k, data[k]])) });
-    if (changed.some((k) => k === 'title' || k === 'categoryId' || k === 'coverTemplateId')) await this.covers?.ensureCover(id).catch(() => null);
+    if (changed.some((k) => k === 'title' || k === 'categoryId' || k === 'coverTemplateId' || k === 'priceCents')) await this.covers?.ensureCover(id).catch(() => null);
     await this.audit.log({
       actorId: a.user.id, action: 'course.admin_edited', targetType: 'course', targetId: id, ip: a.ip,
       meta: { fields: changed, before: Object.fromEntries(changed.map((k) => [k, (c as Record<string, unknown>)[k]])), after: Object.fromEntries(changed.map((k) => [k, data[k]])), reason: input.reason?.trim() || null, instructorId: c.instructorId },
@@ -79,8 +81,14 @@ export class CourseAdminService {
     if (c.status === 'published') return this.state(id);
     const lessons = await this.prisma.lecture.count({ where: { section: { courseId: id } } });
     if (!lessons) throw conflict('A course needs at least one lesson before it can be published.', 'course_empty');
+    // A published course never shows an empty lesson (owner 2026-11-28): every video lesson needs its video first
+    // (planned lessons of a Coming soon course get theirs as they are recorded).
+    const missing = await this.prisma.lecture.findMany({ where: { section: { courseId: id }, type: 'video', videoAssetId: null }, select: { title: true }, take: 5 });
+    if (missing.length) throw conflict(`Every lesson needs its video before publishing. Still missing: ${missing.map((m) => `“${m.title}”`).join(', ')}${missing.length === 5 ? ' and more' : ''}.`, 'lessons_missing_video');
     await this.prisma.course.update({ where: { id }, data: { status: 'published', reviewNote: note?.trim() || null, ...(c.publishedAt ? {} : { publishedAt: new Date() }) } });
     await this.audit.log({ actorId: a.user.id, action: 'course.published_by_admin', targetType: 'course', targetId: id, ip: a.ip, meta: { from: c.status, note: note?.trim() || null } });
+    // Launch of a Coming soon course: everyone on its list gets one email (docs/COMING_SOON.md).
+    if (c.status === 'coming_soon') await this.comingSoon?.notifyLaunch(id, a.user.id).catch(() => null);
     return this.state(id);
   }
 

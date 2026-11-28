@@ -14,7 +14,7 @@ import { RANGE_KEYS, type RangeKey } from '../instructor/dashboard';
 const dashboardQuery = z.object({ range: z.enum(RANGE_KEYS as [RangeKey, ...RangeKey[]]).optional(), from: z.coerce.date().optional(), to: z.coerce.date().optional() });
 const paging = { page: z.coerce.number().int().min(1).default(1), pageSize: z.coerce.number().int().min(1).max(100).default(25) };
 const noteSchema = z.object({ note: z.string().trim().max(4000).optional() });
-const coursesQuery = z.object({ status: z.enum(['draft', 'in_review', 'changes_requested', 'published', 'unpublished', 'rejected']).optional(), view: z.enum(['active', 'archived', 'deleting', 'purged', 'all']).optional(), featured: z.coerce.boolean().optional(), q: z.string().max(100).optional(), ...paging });
+const coursesQuery = z.object({ status: z.enum(['draft', 'in_review', 'changes_requested', 'published', 'unpublished', 'rejected', 'coming_soon']).optional(), view: z.enum(['active', 'archived', 'deleting', 'purged', 'all']).optional(), featured: z.coerce.boolean().optional(), q: z.string().max(100).optional(), ...paging });
 const lines = z.array(z.string().trim().min(1).max(300)).max(30);
 const courseEdit = z.object({
   title: z.string().trim().min(3).max(160).optional(), subtitle: z.string().trim().max(300).optional(), description: z.string().max(20000).optional(),
