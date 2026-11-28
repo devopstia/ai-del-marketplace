@@ -431,6 +431,13 @@
           "short": "LLM evaluation"
         },
         {
+          "folder": "26-llmops/08-llmops-08-eval-gate-github-actions",
+          "title": "An evaluation gate in GitHub Actions that blocks a bad prompt",
+          "summary": "Put the evaluation into CI: a pull request with a bad prompt is blocked with the reasons as a comment, the fix passes 4/4, and a person decides to merge; least-privilege workflow permissions.",
+          "preview": false,
+          "short": "Eval gate in CI"
+        },
+        {
           "folder": "08-ai-production/19-r1-llmops-day-to-day",
           "title": "LLMOps day to day: what you manage once an AI app is live",
           "summary": "What changes from classic ML, and what you manage every day: prompts as production configuration, model versions, evaluation, knowledge freshness, cost, latency and feedback.",
