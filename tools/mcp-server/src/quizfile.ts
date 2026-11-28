@@ -12,7 +12,7 @@ import { join } from 'node:path';
 
 export const QUESTION_TYPES = ['concept', 'technical', 'scenario', 'troubleshooting', 'architecture', 'code', 'command', 'security', 'critical-thinking'];
 /** GEN's longer names for the same types (its quiz.json files, 2026-11-28), sent to the API as the short ones. */
-export const TYPE_ALIASES: Record<string, string> = { 'code/config analysis': 'code', 'code analysis': 'code', 'config analysis': 'code', 'real-world scenario': 'scenario', 'scenario-based': 'scenario', 'best practice': 'security', 'critical thinking': 'critical-thinking' };
+export const TYPE_ALIASES: Record<string, string> = { 'code/config analysis': 'code', 'code analysis': 'code', 'config analysis': 'code', 'real-world scenario': 'scenario', 'real-world': 'scenario', 'real world': 'scenario', 'scenario-based': 'scenario', 'best practice': 'security', 'critical thinking': 'critical-thinking' };
 export const DIFFICULTIES = ['foundation', 'applied', 'advanced'];
 export const KINDS = ['lesson', 'module', 'final', 'scenario'];
 export const MAX_QUESTIONS = 60;
