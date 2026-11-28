@@ -46,7 +46,11 @@
       "Your own cloud account for the cloud modules, with a budget alert (set up in the first lesson)"
     ],
     "priceCents": 9999,
-    "comingSoon": true
+    "comingSoon": true,
+    "cover": "blueprint-devsecops-aws",
+    "share": {
+      "template": "devsecops-aws"
+    }
   },
   "sections": [
     {

@@ -41,7 +41,11 @@
       "A phone or computer with internet. Nothing else."
     ],
     "priceCents": 0,
-    "comingSoon": true
+    "comingSoon": true,
+    "cover": "blueprint-devsecops-foundations",
+    "share": {
+      "template": "devsecops-foundations"
+    }
   },
   "sections": [
     {
