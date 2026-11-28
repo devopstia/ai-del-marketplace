@@ -26,9 +26,9 @@
     "level": "beginner",
     "language": "en",
     "categorySlug": "ai-for-everyone",
-    "cover": "editorial-ai",
+    "cover": "blueprint-aie-4",
     "share": {
-      "template": "ai"
+      "template": "aie-4"
     },
     "taughtBy": "Tia",
     "quizzes": "from-captions",
