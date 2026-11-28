@@ -196,3 +196,5 @@ Code on branch `feat/k9s-covers` (with the K9s covers); goes live with the cours
 Every lesson of both courses is a real slot in its plan (`planned: true` until delivered). GEN delivers each lesson into
 the exact folder listed in **`courses/terraform/TERRAFORM_LESSON_FOLDERS.md`** (166 folders: 42 shared in
 `27-terraform-shared/`, 62 AWS in `29-terraform-aws/`, 62 Azure in `30-terraform-azure/`; `28-k9s` is the K9s course).
+
+**Changed 2026-11-28 (owner):** covers switched to **Option B (bold)**: `blueprint-terraform-aws-bold` (orange-led) and `blueprint-terraform-azure-bold` (blue-led); the `terraform-aws` / `terraform-azure` sharing banners are redrawn to match.
