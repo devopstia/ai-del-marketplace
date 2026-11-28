@@ -472,3 +472,11 @@ use Terragrunt for its environments. Masterclasses now 104 videos (~19 h 17 min)
 ## AI operations masterclasses: LLMOps, AgentOps and AIOps on AWS / on Azure (planned, owner 2026-11-28)
 Planning only, awaiting approval. `courses/aiops/AIOPS_MASTERCLASS_PLAN.md`. Proposed $99.99 each; 99 lessons, ~16 h per
 course, ~70% shared; 17 existing lessons reused, 11 from the requested LLMOps strand, 3 shared with DevSecOps.
+
+## Certification preparation (planned 2026-11-28)
+| Course | Slug | Price | Level |
+|---|---|---|---|
+| Prepare for the AWS Certified AI Practitioner (AIF-C01) Exam | `prep-aif-c01` | $29.99 | beginner (technical) |
+| Prepare for the Microsoft Azure AI Fundamentals (AI-901) Exam | `prep-ai-901` | $29.99 | beginner (technical) |
+| Prepare for the AWS Certified Generative AI Developer – Professional (AIP-C01) Exam | `prep-aip-c01` | $49.99 | advanced |
+| Prepare for the Microsoft Azure AI Apps and Agents Developer Associate (AI-103) Exam | `prep-ai-103` | $49.99 | intermediate |

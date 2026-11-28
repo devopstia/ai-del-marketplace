@@ -180,6 +180,27 @@ held to a higher visual and marketing standard than ordinary lessons. Never a st
   page (Preview this course), labelled as the course overview, with the enrol / start-free action next to it, on
   phone, tablet and desktop, fullscreen and captions available.
 
+### 4b. Certification preparation courses (owner 2026-11-28, permanent, every current and future prep course)
+A prep course is mapped to the vendor's **official** objectives, not to our idea of the exam.
+1. **Module 0, before any technical lesson: the official exam, in a real browser.** Dedicated, detailed videos in which the
+   instructor opens the **public** official AWS / Microsoft certification page and exam guide / study guide (no login, real
+   browser, not slides) and walks through: what the certification is and its purpose; who it is for; recommended knowledge and
+   prerequisites; the official objectives and content domains; each domain's weight where published; exam format, duration,
+   question types, scoring and passing score where published; registration and scheduling (Pearson VUE / online proctoring)
+   and the published retake policy; the official study guides and preparation resources (exam guide, Skill Builder / Microsoft
+   Learn paths, official sample questions or practice assessments); and how our curriculum maps to every objective (the
+   objective checklist PDF). Usually four lessons: 0.1 the certification and who it is for, 0.2 objectives, domains and
+   weights on the official guide, 0.3 format, scoring, registration and official resources, 0.4 how this course maps to every
+   objective. Each shows the date the page was captured.
+2. **Every published objective is mapped** (`courses/certifications/OBJECTIVE_MAP_<exam>.md`: objective id → lesson → status) and
+   taught by a lesson; gaps get new lessons before launch. A practice set after each domain and two timed mock exams, all
+   written by us. Never exam dumps or recalled questions.
+3. **Keep it current:** re-check the official pages before recording, at least every 6 months, and whenever the vendor announces
+   a change (new version, retirement, objectives, weights, format, price). On a change, re-record the module-0 videos and update
+   the objective map and the affected lessons (CR template "official exam update").
+4. **Trademark and honesty:** descriptive titles ("Prepare for the AWS Certified AI Practitioner (AIF-C01) exam"), plain-text
+   exam names only, no vendor logos or certification badges, an independence disclaimer on every page, no pass guarantee.
+
 ## 5. Free previews
 - At least **two** free preview videos on the course page: the introduction plus the best practical demonstration
   (chosen for teaching value and presentation quality). Until the intro exists: the overview lesson plus the best demo.

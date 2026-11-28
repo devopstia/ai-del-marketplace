@@ -1,0 +1,1499 @@
+{
+ "AIF-C01": [
+  {
+   "id": "D1",
+   "title": "Fundamentals of AI and ML",
+   "weight": 20,
+   "tasks": [
+    {
+     "id": "1.1",
+     "title": "Explain basic AI concepts and terminologies.",
+     "objectives": [
+      {
+       "id": "1.1.1",
+       "text": "Define basic AI terms (for example, AI, ML, deep learning, neural networks, computer vision, natural language processing [NLP], model, algorithm, training and inferencing, bias, fairness, fit, large language model [LLM], generative AI [GenAI], agentic AI)."
+      },
+      {
+       "id": "1.1.2",
+       "text": "Describe the similarities and differences between AI, ML, GenAI, deep learning, and agentic AI."
+      },
+      {
+       "id": "1.1.3",
+       "text": "Describe various types of inferencing (for example, batch, real-time, asynchronous, serverless)."
+      },
+      {
+       "id": "1.1.4",
+       "text": "Describe the different types of data in AI models (for example, labeled and unlabeled, tabular, time-series, image, text, structured and unstructured)."
+      },
+      {
+       "id": "1.1.5",
+       "text": "Describe different types of AI/ML learning (for example, supervised learning, unsupervised learning, reinforcement learning methods)."
+      }
+     ]
+    },
+    {
+     "id": "1.2",
+     "title": "Identify practical use cases for AI.",
+     "objectives": [
+      {
+       "id": "1.2.1",
+       "text": "Recognize applications where AI/ML can provide value (for example, assist human decision making, solution scalability, automation)."
+      },
+      {
+       "id": "1.2.2",
+       "text": "Determine when AI/ML solutions are not appropriate (for example, cost-benefit analyses, situations when a specific outcome is needed instead of a prediction)."
+      },
+      {
+       "id": "1.2.3",
+       "text": "Select the appropriate AI/ML techniques for specific use cases (for example, regression, classification, clustering)."
+      },
+      {
+       "id": "1.2.4",
+       "text": "Identify examples of real-world AI applications (for example, computer vision, NLP, speech recognition, recommendation systems, fraud detection, forecasting, knowledge bases, agentic AI)."
+      },
+      {
+       "id": "1.2.5",
+       "text": "Explain the capabilities of AWS managed AI/ML services (for example, Amazon SageMaker AI, Amazon Transcribe, Amazon Translate, Amazon Comprehend, Amazon Lex, Amazon Polly)."
+      },
+      {
+       "id": "1.2.6",
+       "text": "Identify when traditional ML models or foundation models (FMs) are appropriate for a specific use case (for example, based on regulatory concerns, explainability requirements, operational constraints)."
+      }
+     ]
+    },
+    {
+     "id": "1.3",
+     "title": "Describe the AI/ML development lifecycle.",
+     "objectives": [
+      {
+       "id": "1.3.1",
+       "text": "Describe and differentiate components of an AI/ML pipeline."
+      },
+      {
+       "id": "1.3.2",
+       "text": "Describe sources of FM models (for example, open source pre-trained models, training custom models)."
+      },
+      {
+       "id": "1.3.3",
+       "text": "Describe methods to use a model in production (for example, managed API service, self-hosted API)."
+      },
+      {
+       "id": "1.3.4",
+       "text": "Identify relevant AWS services and features for each stage of an AI/ML pipeline (for example, Amazon Bedrock, Amazon Quick, Kiro, SageMaker AI)."
+      },
+      {
+       "id": "1.3.5",
+       "text": "Describe fundamental concepts of ML operations (MLOps) (for example, experimentation, repeatable processes, scalable systems, managing technical debt, achieving production readiness, model monitoring, model re-training)."
+      },
+      {
+       "id": "1.3.6",
+       "text": "Describe model performance metrics (for example, accuracy, precision, recall, F1 score) and business metrics (for example, cost per user, development costs, customer feedback, return on investment [ROI]) to evaluate ML models. Javascript is disabled or is unavailable in your browser. To use the Amazon Web Services Documentation, Javascript must be enabled. Please refer to your browser's Help pages for instructions. Document Conventions AWS Certified AI Practitioner (AIF-C01) Content Domain 2: Fundamentals of GenAI Did this page help you? - Yes Thanks for letting us know we're doing a good job! If you've got a moment, please tell us what we did right so we can do more of it. Did this page help you? - No Thanks for letting us know this page needs work. We're sorry we let you down. If you've got a moment, please tell us how we can make the documentation better."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "title": "Fundamentals of GenAI",
+   "weight": 24,
+   "tasks": [
+    {
+     "id": "2.1",
+     "title": "Explain the basic concepts of generative AI (GenAI).",
+     "objectives": [
+      {
+       "id": "2.1.1",
+       "text": "Define foundational GenAI concepts (for example, tokens, chunking, embeddings, vectors, prompt engineering, transformer-based large language models [LLMs], foundation models [FMs], multi-modal models, diffusion models)."
+      },
+      {
+       "id": "2.1.2",
+       "text": "Identify potential use cases for GenAI models (for example, image, video, and audio generation; summarization; AI assistants; translation; code generation; customer service agents; search; recommendation engines)."
+      },
+      {
+       "id": "2.1.3",
+       "text": "Describe the FM lifecycle (for example, data selection, model selection, pre-training, fine-tuning, evaluation, deployment, feedback)."
+      },
+      {
+       "id": "2.1.4",
+       "text": "Describe the token-based pricing model and its effect on cost and performance for inference."
+      },
+      {
+       "id": "2.1.5",
+       "text": "Describe the role of context engineering in FM applications."
+      },
+      {
+       "id": "2.1.6",
+       "text": "Define foundational agentic AI concepts (for example, multi-agent system patterns for complex AI applications, Model Context Protocol [MCP] and its role in connecting agents to external systems, multi-agent communication patterns, memory management, tool usage, and workflow orchestration)."
+      }
+     ]
+    },
+    {
+     "id": "2.2",
+     "title": "Understand the capabilities and limitations of GenAI for solving business problems.",
+     "objectives": [
+      {
+       "id": "2.2.1",
+       "text": "Describe the advantages of GenAI (for example, adaptability, responsiveness, conversational capabilities, ability to generate content)."
+      },
+      {
+       "id": "2.2.2",
+       "text": "Identify disadvantages of GenAI solutions (for example, hallucinations, interpretability, inaccuracy, nondeterminism)."
+      },
+      {
+       "id": "2.2.3",
+       "text": "Identify factors to consider when selecting GenAI models (for example, model types, performance requirements, capabilities, constraints, compliance, cost, latency, model complexity)."
+      },
+      {
+       "id": "2.2.4",
+       "text": "Determine business value and metrics for GenAI applications (for example, cross-domain performance, ROI, efficiency, conversion rate, average revenue per user, accuracy, customer lifetime value)."
+      }
+     ]
+    },
+    {
+     "id": "2.3",
+     "title": "Describe AWS infrastructure and technologies for building GenAI applications.",
+     "objectives": [
+      {
+       "id": "2.3.1",
+       "text": "Identify AWS services and features to develop GenAI applications (for example, Amazon Bedrock, Amazon SageMaker AI, SageMaker JumpStart, Amazon Quick, Kiro, Strands Agents, Amazon Bedrock AgentCore)."
+      },
+      {
+       "id": "2.3.2",
+       "text": "Describe the advantages of using AWS GenAI services to build applications (for example, accessibility, lower barrier to entry, efficiency, cost-effectiveness, speed to market, ability to meet business objectives)."
+      },
+      {
+       "id": "2.3.3",
+       "text": "Describe the benefits of AWS infrastructure for GenAI applications (for example, security, compliance, responsibility, safety)."
+      },
+      {
+       "id": "2.3.4",
+       "text": "Describe cost tradeoffs of AWS GenAI services (for example, responsiveness, availability, redundancy, performance, regional coverage, token-based pricing, provision throughput, custom models). Javascript is disabled or is unavailable in your browser. To use the Amazon Web Services Documentation, Javascript must be enabled. Please refer to your browser's Help pages for instructions. Document Conventions Content Domain 1: Fundamentals of AI and ML Content Domain 3: Applications of Foundation Models Did this page help you? - Yes Thanks for letting us know we're doing a good job! If you've got a moment, please tell us what we did right so we can do more of it. Did this page help you? - No Thanks for letting us know this page needs work. We're sorry we let you down. If you've got a moment, please tell us how we can make the documentation better."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D3",
+   "title": "Applications of Foundation Models",
+   "weight": 28,
+   "tasks": [
+    {
+     "id": "3.1",
+     "title": "Describe design considerations for applications that use foundation models (FMs).",
+     "objectives": [
+      {
+       "id": "3.1.1",
+       "text": "Identify selection criteria to choose FMs (for example, cost, modality, latency, multi-lingual, model size, model complexity, customization, input/output length, prompt caching)."
+      },
+      {
+       "id": "3.1.2",
+       "text": "Describe the effect of inference parameters on model responses (for example, temperature, input/output length)."
+      },
+      {
+       "id": "3.1.3",
+       "text": "Define Retrieval Augmented Generation (RAG) and describe its business applications (for example, Amazon Bedrock Knowledge Bases)."
+      },
+      {
+       "id": "3.1.4",
+       "text": "Identify AWS services that help store embeddings within vector databases (for example, Amazon OpenSearch Service, Amazon Aurora, Amazon Neptune, Amazon RDS for PostgreSQL)."
+      },
+      {
+       "id": "3.1.5",
+       "text": "Explain the cost tradeoffs of various approaches to FM customization (for example, pre-training, fine-tuning, in-context learning, RAG, model distillation)."
+      },
+      {
+       "id": "3.1.6",
+       "text": "Define the role of AI agents and describe AI agents' business applications."
+      }
+     ]
+    },
+    {
+     "id": "3.2",
+     "title": "Choose effective prompt engineering techniques.",
+     "objectives": [
+      {
+       "id": "3.2.1",
+       "text": "Define the concepts and constructs of prompt engineering (for example, context, instruction, negative prompts)."
+      },
+      {
+       "id": "3.2.2",
+       "text": "Define techniques for prompt engineering (for example, chain-of-thought, zero-shot, single-shot, few-shot, prompt templates)."
+      },
+      {
+       "id": "3.2.3",
+       "text": "Identify and describe the benefits and best practices for prompt engineering (for example, response quality improvement, experimentation, guardrails, discovery, specificity and concision, using multiple comments)."
+      },
+      {
+       "id": "3.2.4",
+       "text": "Define potential risks and limitations of prompt engineering (for example, exposure, poisoning, hijacking, jailbreaking)."
+      },
+      {
+       "id": "3.2.5",
+       "text": "Describe prompt versioning and management strategies that use Amazon Bedrock Prompt Management."
+      }
+     ]
+    },
+    {
+     "id": "3.3",
+     "title": "Describe the training and fine-tuning process for FMs.",
+     "objectives": [
+      {
+       "id": "3.3.1",
+       "text": "Describe the key elements of training an FM (for example, pre-training, fine-tuning, continuous pre-training, distillation)."
+      },
+      {
+       "id": "3.3.2",
+       "text": "Define methods for fine-tuning an FM (for example, instruction tuning, adapting models for specific domains, transfer learning, continuous pre-training)."
+      },
+      {
+       "id": "3.3.3",
+       "text": "Describe how to prepare data to fine-tune an FM (for example, data curation, governance, size, labeling, representativeness, reinforcement learning from human feedback [RLHF])."
+      }
+     ]
+    },
+    {
+     "id": "3.4",
+     "title": "Describe methods to evaluate FM performance.",
+     "objectives": [
+      {
+       "id": "3.4.1",
+       "text": "Determine approaches to evaluate FM performance (for example, human-in-the-loop evaluation, benchmark datasets, Amazon Bedrock Model Evaluation)."
+      },
+      {
+       "id": "3.4.2",
+       "text": "Identify relevant metrics to assess FM performance (for example, Recall-Oriented Understudy for Gisting Evaluation [ROUGE], Bilingual Evaluation Understudy [BLEU], BERTScore, LLM-as-a-judge)."
+      },
+      {
+       "id": "3.4.3",
+       "text": "Determine whether an FM effectively meets business objectives (for example, productivity, user engagement, task engineering)."
+      },
+      {
+       "id": "3.4.4",
+       "text": "Identify approaches to evaluate the performance of applications built with FM (for example, RAG, agents, workflows)."
+      },
+      {
+       "id": "3.4.5",
+       "text": "Identify business objective alignment metrics for AI applications (for example, task completion rate, user satisfaction, cost per interaction). Javascript is disabled or is unavailable in your browser. To use the Amazon Web Services Documentation, Javascript must be enabled. Please refer to your browser's Help pages for instructions. Document Conventions Content Domain 2: Fundamentals of GenAI Content Domain 4: Guidelines for Responsible AI Did this page help you? - Yes Thanks for letting us know we're doing a good job! If you've got a moment, please tell us what we did right so we can do more of it. Did this page help you? - No Thanks for letting us know this page needs work. We're sorry we let you down. If you've got a moment, please tell us how we can make the documentation better."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D4",
+   "title": "Guidelines for Responsible AI",
+   "weight": 14,
+   "tasks": [
+    {
+     "id": "4.1",
+     "title": "Explain the development of AI systems that are responsible.",
+     "objectives": [
+      {
+       "id": "4.1.1",
+       "text": "Identify features of responsible AI (for example, bias, fairness, inclusivity, robustness, safety, veracity)."
+      },
+      {
+       "id": "4.1.2",
+       "text": "Explain how to use tools to identify features of responsible AI (for example, Amazon Bedrock Guardrails)."
+      },
+      {
+       "id": "4.1.3",
+       "text": "Define responsible practices to select a model (for example, environmental considerations, sustainability)."
+      },
+      {
+       "id": "4.1.4",
+       "text": "Identify legal risks of working with generative AI (GenAI) (for example, intellectual property infringement claims, biased model outputs, loss of customer trust, end user risk, hallucinations)."
+      },
+      {
+       "id": "4.1.5",
+       "text": "Identify characteristics of datasets (for example, inclusivity, diversity, curated data sources, balanced datasets)."
+      },
+      {
+       "id": "4.1.6",
+       "text": "Describe effects of bias and variance (for example, effects on demographic groups, inaccuracy, overfitting, underfitting)."
+      },
+      {
+       "id": "4.1.7",
+       "text": "Describe tools to detect and monitor bias, trustworthiness, and truthfulness (for example, analyzing label quality, human audits, subgroup analysis)."
+      }
+     ]
+    },
+    {
+     "id": "4.2",
+     "title": "Recognize the importance of transparent and explainable models.",
+     "objectives": [
+      {
+       "id": "4.2.1",
+       "text": "Describe the differences between models that are transparent and explainable and models that are not transparent and explainable."
+      },
+      {
+       "id": "4.2.2",
+       "text": "Describe tools to identify transparent and explainable models (for example, Amazon SageMaker Model Cards, Amazon Bedrock Model Evaluations, open source models, data, licensing)."
+      },
+      {
+       "id": "4.2.3",
+       "text": "Identify tradeoffs between model safety and transparency (for example, measure interpretability and performance)."
+      },
+      {
+       "id": "4.2.4",
+       "text": "Describe principles of human-centered design for explainable AI (for example, user-feedback mechanisms, AI decision transparency). Javascript is disabled or is unavailable in your browser. To use the Amazon Web Services Documentation, Javascript must be enabled. Please refer to your browser's Help pages for instructions. Document Conventions Content Domain 3: Applications of Foundation Models Content Domain 5: Security, Compliance, and Governance for AI Solutions Did this page help you? - Yes Thanks for letting us know we're doing a good job! If you've got a moment, please tell us what we did right so we can do more of it. Did this page help you? - No Thanks for letting us know this page needs work. We're sorry we let you down. If you've got a moment, please tell us how we can make the documentation better."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D5",
+   "title": "Security, Compliance, and Governance for AI Solutions",
+   "weight": 14,
+   "tasks": [
+    {
+     "id": "5.1",
+     "title": "Explain methods to secure AI systems.",
+     "objectives": [
+      {
+       "id": "5.1.1",
+       "text": "Identify AWS services and features to secure AI systems (for example, IAM roles, policies, and permissions; encryption; Amazon Macie; AWS PrivateLink; AWS shared responsibility model; Amazon Bedrock AgentCore Identity; Policy in AgentCore; Amazon Bedrock Guardrails)."
+      },
+      {
+       "id": "5.1.2",
+       "text": "Describe the concept of source citation and documenting data origins (for example, data lineage, data cataloging, Amazon SageMaker Model Cards)."
+      },
+      {
+       "id": "5.1.3",
+       "text": "Describe best practices for secure data engineering (for example, assessing data quality, implementing privacy-enhancing technologies, data access control, data integrity)."
+      },
+      {
+       "id": "5.1.4",
+       "text": "Describe security and privacy considerations for AI systems (for example, application security, threat detection, vulnerability management, infrastructure protection, prompt injection, encryption at rest and in transit, data leakage prevention, output filtering and validation, audit trail and logging requirements for AI interactions, toxicity)."
+      },
+      {
+       "id": "5.1.5",
+       "text": "Describe hallucination detection methods and grounding techniques to improve output accuracy (for example, Retrieval Augmented Generation [RAG] grounding, output validation, confidence scoring)."
+      }
+     ]
+    },
+    {
+     "id": "5.2",
+     "title": "Recognize governance and compliance regulations for AI systems.",
+     "objectives": [
+      {
+       "id": "5.2.1",
+       "text": "Identify AWS services and features to assist with governance and regulation compliance (for example, AWS Config, Amazon Inspector, AWS Artifact, AWS CloudTrail, AWS Trusted Advisor)."
+      },
+      {
+       "id": "5.2.2",
+       "text": "Describe data governance strategies (for example, data lifecycles, logging, residency, monitoring, observation, retention)."
+      },
+      {
+       "id": "5.2.3",
+       "text": "Describe processes to follow governance protocols (for example, policies, review cadence, review strategies, governance frameworks such as the Generative AI Security Scoping Matrix, transparency standards, team training requirements). Javascript is disabled or is unavailable in your browser. To use the Amazon Web Services Documentation, Javascript must be enabled. Please refer to your browser's Help pages for instructions. Document Conventions Content Domain 4: Guidelines for Responsible AI In-Scope AWS Services Did this page help you? - Yes Thanks for letting us know we're doing a good job! If you've got a moment, please tell us what we did right so we can do more of it. Did this page help you? - No Thanks for letting us know this page needs work. We're sorry we let you down. If you've got a moment, please tell us how we can make the documentation better."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "AIP-C01": [
+  {
+   "id": "D1",
+   "title": "Foundation Model Integration, Data Management, and Compliance",
+   "weight": null,
+   "tasks": [
+    {
+     "id": "1.1",
+     "title": "Analyze requirements and design GenAI solutions.",
+     "objectives": [
+      {
+       "id": "1.1.1",
+       "text": "Create comprehensive architectural designs that align with specific business needs and technical constraints (for example, by using appropriate FMs, integration patterns, deployment strategies)."
+      },
+      {
+       "id": "1.1.2",
+       "text": "Develop technical proof-of-concept implementations to validate feasibility, performance characteristics, and business value before proceeding to full-scale deployment (for example, by using Amazon Bedrock)."
+      },
+      {
+       "id": "1.1.3",
+       "text": "Create standardized technical components to ensure consistent implementation across multiple deployment scenarios (for example, by using the AWS Well-Architected Framework, AWS WA Tool Generative AI Lens)."
+      }
+     ]
+    },
+    {
+     "id": "1.2",
+     "title": "Select and configure FMs.",
+     "objectives": [
+      {
+       "id": "1.2.1",
+       "text": "Assess and choose FMs to ensure optimal alignment with specific business use cases and technical requirements (for example, by using performance benchmarks, capability analysis, limitation evaluation)."
+      },
+      {
+       "id": "1.2.2",
+       "text": "Create flexible architecture patterns to enable dynamic model selection and provider switching without requiring code modifications (for example, by using AWS Lambda, Amazon API Gateway, AWS AppConfig)."
+      },
+      {
+       "id": "1.2.3",
+       "text": "Design resilient AI systems to ensure continuous operation during service disruptions (for example, by using AWS Step Functions circuit breaker patterns, Amazon Bedrock Cross-Region Inference for models that have limited regional availability, cross-Region model deployment, graceful degradation strategies)."
+      },
+      {
+       "id": "1.2.4",
+       "text": "Implement FM customization deployment and lifecycle management (for example, by using Amazon SageMaker AI to deploy domain-specific fine-tuned models, parameter-efficient adaptation techniques such as low-rank adaptation [LoRA] and adapters for model deployment, SageMaker Model Registry for versioning and to deploy customized models, automated deployment pipelines to update models, rollback strategies for failed deployments, lifecycle management to retire and replace models)."
+      }
+     ]
+    },
+    {
+     "id": "1.3",
+     "title": "Implement data validation and processing pipelines for FM consumption.",
+     "objectives": [
+      {
+       "id": "1.3.1",
+       "text": "Create comprehensive data validation workflows to ensure data meets quality standards for FM consumption (for example, by using AWS Glue Data Quality, SageMaker Data Wrangler, custom Lambda functions, Amazon CloudWatch metrics)."
+      },
+      {
+       "id": "1.3.2",
+       "text": "Create data processing workflows to handle complex data types including text, image, audio, and tabular data with specialized processing requirements for FM consumption (for example, by using Amazon Bedrock multimodal models, SageMaker Processing, AWS Transcribe, advanced multimodal pipeline architectures)."
+      },
+      {
+       "id": "1.3.3",
+       "text": "Format input data for FM inference according to model-specific requirements (for example, by using JSON formatting for Amazon Bedrock API requests, structured data preparation for SageMaker AI endpoints, conversation formatting for dialog-based applications)."
+      },
+      {
+       "id": "1.3.4",
+       "text": "Enhance input data quality to improve FM response quality and consistency (for example, by using Amazon Bedrock to reformat text, Amazon Comprehend to extract entities, Lambda functions to normalize data)."
+      }
+     ]
+    },
+    {
+     "id": "1.4",
+     "title": "Design and implement vector store solutions.",
+     "objectives": [
+      {
+       "id": "1.4.1",
+       "text": "Create advanced vector database architectures specifically for FM augmentation to enable efficient semantic retrieval beyond traditional search capabilities (for example, by using Amazon Bedrock Knowledge Bases for hierarchical organization, Amazon OpenSearch Service with the Neural plugin for Amazon Bedrock integration for topic-based segmentation, Amazon RDS with Amazon S3 document repositories, Amazon DynamoDB with vector databases for metadata and embeddings)."
+      },
+      {
+       "id": "1.4.2",
+       "text": "Develop comprehensive metadata frameworks to improve search precision and context awareness for FM interactions (for example, by using S3 object metadata for document timestamps, custom attributes for authorship information, tagging systems for domain classification)."
+      },
+      {
+       "id": "1.4.3",
+       "text": "Implement high-performance vector database architectures to optimize semantic search performance at scale for FM retrieval (for example, by using OpenSearch sharding strategies, multi-index approaches for specialized domains, hierarchical indexing techniques)."
+      },
+      {
+       "id": "1.4.4",
+       "text": "Use AWS services to create integration components to connect with resources (for example, document management systems, knowledge bases, internal wikis for comprehensive data integration in GenAI applications)."
+      },
+      {
+       "id": "1.4.5",
+       "text": "Design and deploy data maintenance systems to ensure that vector stores contain current and accurate information for FM augmentation (for example, by using incremental update mechanisms, real-time change detection systems, automated synchronization workflows, scheduled refresh pipelines)."
+      }
+     ]
+    },
+    {
+     "id": "1.5",
+     "title": "Design retrieval mechanisms for FM augmentation.",
+     "objectives": [
+      {
+       "id": "1.5.1",
+       "text": "Develop effective document segmentation approaches to optimize retrieval performance for FM context augmentation (for example, by using Amazon Bedrock chunking capabilities, Lambda functions to implement fixed-size chunking, custom processing for hierarchical chunking based on content structure)."
+      },
+      {
+       "id": "1.5.2",
+       "text": "Select and configure optimal embedding solutions to create efficient vector representations for semantic search (for example, by using Amazon Titan embeddings based on dimensionality and domain fit, by evaluating performance characteristics of Amazon Bedrock embedding models, by using Lambda functions to batch generate embeddings)."
+      },
+      {
+       "id": "1.5.3",
+       "text": "Deploy and configure vector search solutions to enable semantic search capabilities for FM augmentation (for example, by using OpenSearch Service with vector search capabilities, Amazon Aurora with the pgvector extension, Amazon Bedrock Knowledge Bases with managed vector store functionality)."
+      },
+      {
+       "id": "1.5.4",
+       "text": "Create advanced search architectures to improve the relevance and accuracy of retrieved information for FM context (for example, by using OpenSearch for semantic search, hybrid search that combines keywords and vectors, Amazon Bedrock reranker models)."
+      },
+      {
+       "id": "1.5.5",
+       "text": "Develop sophisticated query handling systems to improve the retrieval effectiveness and result quality for FM augmentation (for example, by using Amazon Bedrock for query expansion, Lambda functions for query decomposition, Step Functions for query transformation)."
+      },
+      {
+       "id": "1.5.6",
+       "text": "Create consistent access mechanisms to enable seamless integration with FMs (for example, by using function calling interfaces for vector search, Model Context Protocol [MCP] clients for vector queries, standardized API patterns for retrieval augmentation)."
+      }
+     ]
+    },
+    {
+     "id": "1.6",
+     "title": "Implement prompt engineering strategies and governance for FM interactions.",
+     "objectives": [
+      {
+       "id": "1.6.1",
+       "text": "Create effective model instruction frameworks to control FM behavior and outputs (for example, by using Amazon Bedrock Prompt Management to enforce role definitions, Amazon Bedrock Guardrails to enforce responsible AI guidelines, template configurations to format responses)."
+      },
+      {
+       "id": "1.6.2",
+       "text": "Build interactive AI systems to maintain context and improve user interactions with FMs (for example, by using Step Functions for clarification workflows, Amazon Comprehend for intent recognition, DynamoDB for conversation history storage)."
+      },
+      {
+       "id": "1.6.3",
+       "text": "Implement comprehensive prompt management and governance systems to ensure consistency and oversight of FM operations (for example, by using Amazon Bedrock Prompt Management to create parameterized templates and approval workflows, Amazon S3 to store template repositories, AWS CloudTrail to track usage, Amazon CloudWatch Logs to log access)."
+      },
+      {
+       "id": "1.6.4",
+       "text": "Develop quality assurance systems to ensure prompt effectiveness and reliability for FMs (for example, by using Lambda functions to verify expected output, Step Functions to test edge cases, CloudWatch to test prompt regression)."
+      },
+      {
+       "id": "1.6.5",
+       "text": "Enhance FM performance to refine prompts iteratively and improve response quality beyond basic prompting techniques (for example, by using structured input components, output format specifications, chain-of-thought instruction patterns, feedback loops)."
+      },
+      {
+       "id": "1.6.6",
+       "text": "Design complex prompt systems to handle sophisticated tasks with FMs (for example, by using Amazon Bedrock Prompt Flows for sequential prompt chains, conditional branching based on model responses, reusable prompt components, integrated pre-processing and post-processing steps). Javascript is disabled or is unavailable in your browser. To use the Amazon Web Services Documentation, Javascript must be enabled. Please refer to your browser's Help pages for instructions. Document Conventions AWS Certified Generative AI Developer - Professional (AIP-C01) Content Domain 2: Implementation and Integration Did this page help you? - Yes Thanks for letting us know we're doing a good job! If you've got a moment, please tell us what we did right so we can do more of it. Did this page help you? - No Thanks for letting us know this page needs work. We're sorry we let you down. If you've got a moment, please tell us how we can make the documentation better."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "title": "Implementation and Integration",
+   "weight": null,
+   "tasks": [
+    {
+     "id": "2.1",
+     "title": "Implement agentic AI solutions and tool integrations.",
+     "objectives": [
+      {
+       "id": "2.1.1",
+       "text": "Develop intelligent autonomous systems with appropriate memory and state management capabilities (for example, by using Strands Agents and AWS Agent Squad for multi-agent systems, MCP for agent-tool interactions)."
+      },
+      {
+       "id": "2.1.2",
+       "text": "Create advanced problem-solving systems to give FMs the ability to break down and solve complex problems by following structured reasoning steps (for example, by using Step Functions to implement ReAct patterns and chain-of-thought reasoning approaches)."
+      },
+      {
+       "id": "2.1.3",
+       "text": "Develop safeguarded AI workflows to ensure controlled FM behavior (for example, by using Step Functions to implement stopping conditions, Lambda functions to implement timeout mechanisms, IAM policies to enforce resource boundaries, circuit breakers to mitigate failures)."
+      },
+      {
+       "id": "2.1.4",
+       "text": "Create sophisticated model coordination systems to optimize performance across multiple capabilities (for example, by using specialized FMs to perform complex tasks, custom aggregation logic for model ensembles, model selection frameworks)."
+      },
+      {
+       "id": "2.1.5",
+       "text": "Develop collaborative AI systems to enhance FM capabilities with human expertise (for example, by using Step Functions to orchestrate review and approval processes, API Gateway to implement feedback collection mechanisms, human augmentation patterns)."
+      },
+      {
+       "id": "2.1.6",
+       "text": "Implement intelligent tool integrations to extend FM capabilities and to ensure reliable tool operations (for example, by using the Strands API to implement custom behaviors, standardized function definitions, Lambda functions to implement error handling and parameter validation)."
+      },
+      {
+       "id": "2.1.7",
+       "text": "Develop model extension frameworks to enhance FM capabilities (for example, by using Lambda functions to implement stateless MCP servers that provide lightweight tool access, Amazon ECS to implement MCP servers that provide complex tools, MCP client libraries to ensure consistent access patterns)."
+      }
+     ]
+    },
+    {
+     "id": "2.2",
+     "title": "Implement model deployment strategies.",
+     "objectives": [
+      {
+       "id": "2.2.1",
+       "text": "Deploy FMs based on specific application needs and performance requirements (for example, by using Lambda functions for on-demand invocation, Amazon Bedrock provisioned throughput configurations, SageMaker AI endpoints to implement hybrid solutions)."
+      },
+      {
+       "id": "2.2.2",
+       "text": "Deploy FM solutions by addressing unique challenges of large language models (LLMs) that differ from traditional ML deployments (for example, by implementing container-based deployment patterns that are optimized for memory requirements, GPU utilization, and token processing capacity, by following specialized model loading strategies)."
+      },
+      {
+       "id": "2.2.3",
+       "text": "Develop optimized FM deployment approaches to balance performance and resource requirements for GenAI workloads (for example, by selecting appropriate models, by using smaller pre-trained models for specific tasks, by using API-based model cascading to perform routine queries)."
+      }
+     ]
+    },
+    {
+     "id": "2.3",
+     "title": "Design and implement enterprise integration architectures.",
+     "objectives": [
+      {
+       "id": "2.3.1",
+       "text": "Create enterprise connectivity solutions to seamlessly incorporate FM capabilities into existing enterprise environments (for example, by using API-based integrations with legacy systems, event-driven architectures to implement loose coupling, data synchronization patterns)."
+      },
+      {
+       "id": "2.3.2",
+       "text": "Develop integrated AI capabilities to enhance existing applications with GenAI functionality (for example, by using API Gateway to implement microservice integrations, Lambda functions for webhook handlers, Amazon EventBridge to implement event-driven integrations)."
+      },
+      {
+       "id": "2.3.3",
+       "text": "Create secure access frameworks to ensure appropriate security controls (for example, by using identity federation between FM services and enterprise systems, role-based access control for model and data access, least privilege API access to FMs)."
+      },
+      {
+       "id": "2.3.4",
+       "text": "Develop cross-environment AI solutions to ensure data compliance across jurisdictions while enabling FM access (for example, by using AWS Outposts for on-premises data integration, AWS Wavelength to perform edge deployments, secure routing between cloud and on-premises resources)."
+      },
+      {
+       "id": "2.3.5",
+       "text": "Implement CI/CD pipelines and GenAI gateway architectures to implement secure and compliant consumption patterns in enterprise environments (for example, by using AWS CodePipeline, AWS CodeBuild, automated testing frameworks for continuous deployment and testing of GenAI components with security scans and rollback support, centralized abstraction layers, observability and control mechanisms)."
+      }
+     ]
+    },
+    {
+     "id": "2.4",
+     "title": "Implement FM API integrations.",
+     "objectives": [
+      {
+       "id": "2.4.1",
+       "text": "Create flexible model interaction systems (for example, by using Amazon Bedrock APIs to manage synchronous requests from various compute environments, language-specific AWS SDKs and Amazon SQS for asynchronous processing, API Gateway to provide custom API clients with request validation)."
+      },
+      {
+       "id": "2.4.2",
+       "text": "Develop real-time AI interaction systems to provide immediate feedback from FM (for example, by using Amazon Bedrock streaming APIs for incremental response delivery, WebSockets or server-sent events to generate text in real time, API Gateway to implement chunked transfer encoding)."
+      },
+      {
+       "id": "2.4.3",
+       "text": "Create resilient FM systems to ensure reliable operations (for example, by using the AWS SDK for exponential backoff, API Gateway to manage rate limiting, fallback mechanisms for graceful degradation, AWS X-Ray to provide observability across service boundaries)."
+      },
+      {
+       "id": "2.4.4",
+       "text": "Develop intelligent model routing systems to optimize model selection (for example, by using application code to implement static routing configurations, Step Functions for dynamic content-based routing to specialized FMs, intelligent model routing based on metrics, API Gateway with request transformations for routing logic)."
+      }
+     ]
+    },
+    {
+     "id": "2.5",
+     "title": "Implement application integration patterns and development tools.",
+     "objectives": [
+      {
+       "id": "2.5.1",
+       "text": "Create FM API interfaces to address the specific requirements of GenAI workloads (for example, by using API Gateway to handle streaming responses, token limit management, retry strategies to handle model timeouts)."
+      },
+      {
+       "id": "2.5.2",
+       "text": "Develop accessible AI interfaces to accelerate adoption and integration of FMs (for example, by using AWS Amplify to develop declarative UI components, OpenAPI specifications for API-first development approaches, Amazon Bedrock Prompt Flows for no-code workflow builders)."
+      },
+      {
+       "id": "2.5.3",
+       "text": "Create business system enhancements (for example, by using Lambda functions to implement customer relationship management [CRM] enhancements, Step Functions to orchestrate document processing systems, Amazon Bedrock Data Automation to manage automated data processing workflows)."
+      },
+      {
+       "id": "2.5.4",
+       "text": "Enhance developer productivity to accelerate development workflows for GenAI applications (for example, by using Amazon Q Developer to generate and refactor code, code suggestions for API assistance, AI component testing, performance optimization)."
+      },
+      {
+       "id": "2.5.5",
+       "text": "Develop advanced GenAI applications to implement sophisticated AI capabilities (for example, by using Strands Agents and AWS Agent Squad for AWS native orchestration, Step Functions to orchestrate agent design patterns, Amazon Bedrock to manage prompt chaining patterns)."
+      },
+      {
+       "id": "2.5.6",
+       "text": "Improve troubleshooting efficiency for FM applications (for example, by using CloudWatch Logs Insights to analyze prompts and responses, X-Ray to trace FM API calls, Amazon Q Developer to implement GenAI-specific error pattern recognition). Javascript is disabled or is unavailable in your browser. To use the Amazon Web Services Documentation, Javascript must be enabled. Please refer to your browser's Help pages for instructions. Document Conventions Content Domain 1: Foundation Model Integration, Data Management, and Compliance Content Domain 3: AI Safety, Security, and Governance Did this page help you? - Yes Thanks for letting us know we're doing a good job! If you've got a moment, please tell us what we did right so we can do more of it. Did this page help you? - No Thanks for letting us know this page needs work. We're sorry we let you down. If you've got a moment, please tell us how we can make the documentation better."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D3",
+   "title": "AI Safety, Security, and Governance",
+   "weight": null,
+   "tasks": [
+    {
+     "id": "3.1",
+     "title": "Implement input and output safety controls.",
+     "objectives": [
+      {
+       "id": "3.1.1",
+       "text": "Develop comprehensive content safety systems to protect against harmful user inputs to FMs (for example, by using Amazon Bedrock guardrails to filter content, Step Functions and Lambda functions to implement custom moderation workflows, real-time validation mechanisms)."
+      },
+      {
+       "id": "3.1.2",
+       "text": "Create content safety frameworks to prevent harmful outputs (for example, by using Amazon Bedrock guardrails to filter responses, specialized FM evaluations for content moderation and toxicity detection, text-to-SQL transformations to ensure deterministic results)."
+      },
+      {
+       "id": "3.1.3",
+       "text": "Develop accuracy verification systems to reduce hallucinations in FM responses (for example, by using Amazon Bedrock Knowledge Base to ground responses and perform fact-checking, confidence scoring and semantic similarity search for verification, JSON Schema to enforce structured outputs)."
+      },
+      {
+       "id": "3.1.4",
+       "text": "Create defense-in-depth safety systems to provide comprehensive protection against FM misuse (for example, by using Amazon Comprehend to develop pre-processing filters, Amazon Bedrock to implement model-based guardrails, Lambda functions to perform post-processing validation, API Gateway to implement API response filtering)."
+      },
+      {
+       "id": "3.1.5",
+       "text": "Implement advanced threat detection to protect against adversarial inputs and security vulnerabilities (for example, by using prompt injection and jailbreak detection mechanisms, input sanitization and content filters, safety classifiers, automated adversarial testing workflows)."
+      }
+     ]
+    },
+    {
+     "id": "3.2",
+     "title": "Implement data security and privacy controls.",
+     "objectives": [
+      {
+       "id": "3.2.1",
+       "text": "Develop protected AI environments to ensure comprehensive security for FM deployments (for example, by using VPC endpoints to isolate networks, IAM policies to enforce secure data access patterns, AWS Lake Formation to provide granular data access, CloudWatch to monitor data access)."
+      },
+      {
+       "id": "3.2.2",
+       "text": "Develop privacy-preserving systems to protect sensitive information during FM interactions (for example, by using Amazon Comprehend and Amazon Macie to detect personally identifiable information [PII], Amazon Bedrock native data privacy features, Amazon Bedrock guardrails to filter outputs, Amazon S3 Lifecycle configurations to implement data retention policies)."
+      },
+      {
+       "id": "3.2.3",
+       "text": "Create privacy-focused AI systems to protect user privacy while maintaining FM utility and effectiveness (for example, by using data masking techniques, Amazon Comprehend PII detection, anonymization strategies for sensitive information, Amazon Bedrock guardrails)."
+      }
+     ]
+    },
+    {
+     "id": "3.3",
+     "title": "Implement AI governance and compliance mechanisms.",
+     "objectives": [
+      {
+       "id": "3.3.1",
+       "text": "Develop compliance frameworks to ensure regulatory compliance for FM deployments (for example, by using SageMaker AI to develop programmatic model cards, AWS Glue to automatically track data lineage, metadata tagging for systematic data source attribution, CloudWatch Logs to collect comprehensive decision logs)."
+      },
+      {
+       "id": "3.3.2",
+       "text": "Implement data source tracking to maintain traceability in GenAI applications (for example, by using AWS Glue Data Catalog to register data sources, metadata tagging for source attribution in FM-generated content, CloudTrail for audit logging)."
+      },
+      {
+       "id": "3.3.3",
+       "text": "Create organizational governance systems to ensure consistent oversight of FM implementations (for example, by using comprehensive frameworks that align with organizational policies, regulatory requirements, and responsible AI principles)."
+      },
+      {
+       "id": "3.3.4",
+       "text": "Implement continuous monitoring and advanced governance controls to support safety audits and regulatory readiness (for example, by using automated detection for misuse, drift, and policy violations, bias drift monitoring, automated alerting and remediation workflows, token-level redaction, response logging, AI output policy filters)."
+      }
+     ]
+    },
+    {
+     "id": "3.4",
+     "title": "Implement responsible AI principles.",
+     "objectives": [
+      {
+       "id": "3.4.1",
+       "text": "Develop transparent AI systems in FM outputs (for example, by using reasoning displays to provide user-facing explanations, CloudWatch to collect confidence metrics and quantify uncertainty, evidence presentation for source attribution, Amazon Bedrock agent tracing to provide reasoning traces)."
+      },
+      {
+       "id": "3.4.2",
+       "text": "Apply fairness evaluations to ensure unbiased FM outputs (for example, by using pre-defined fairness metrics in CloudWatch, Amazon Bedrock Prompt Management and Amazon Bedrock Prompt Flows to perform systematic A/B testing, Amazon Bedrock with LLM-as-a-judge solutions to perform automated model evaluations)."
+      },
+      {
+       "id": "3.4.3",
+       "text": "Develop policy-compliant AI systems to ensure adherence to responsible AI practices (for example, by using Amazon Bedrock guardrails based on policy requirements, model cards to document FM limitations, Lambda functions to perform automated compliance checks). Javascript is disabled or is unavailable in your browser. To use the Amazon Web Services Documentation, Javascript must be enabled. Please refer to your browser's Help pages for instructions. Document Conventions Content Domain 2: Implementation and Integration Content Domain 4: Operational Efficiency and Optimization for GenAI Applications Did this page help you? - Yes Thanks for letting us know we're doing a good job! If you've got a moment, please tell us what we did right so we can do more of it. Did this page help you? - No Thanks for letting us know this page needs work. We're sorry we let you down. If you've got a moment, please tell us how we can make the documentation better."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D4",
+   "title": "Operational Efficiency and Optimization for GenAI Applications",
+   "weight": null,
+   "tasks": [
+    {
+     "id": "4.1",
+     "title": "Implement cost optimization and resource efficiency strategies.",
+     "objectives": [
+      {
+       "id": "4.1.1",
+       "text": "Develop token efficiency systems to reduce FM costs while maintaining effectiveness (for example, by using token estimation and tracking, context window optimization, response size controls, prompt compression, context pruning, response limiting)."
+      },
+      {
+       "id": "4.1.2",
+       "text": "Create cost-effective model selection frameworks (for example, by using cost-capability tradeoff evaluation, tiered FM usage based on query complexity, inference cost balancing against response quality, price-to-performance ratio measurement, efficient inference patterns)."
+      },
+      {
+       "id": "4.1.3",
+       "text": "Develop high-performance FM systems to maximize resource utilization and throughput for GenAI workloads (for example, by using batching strategies, capacity planning, utilization monitoring, auto-scaling configurations, provisioned throughput optimization)."
+      },
+      {
+       "id": "4.1.4",
+       "text": "Create intelligent caching systems to reduce costs and improve response times by avoiding unnecessary FM invocations (for example, by using semantic caching, result fingerprinting, edge caching, deterministic request hashing, prompt caching)."
+      }
+     ]
+    },
+    {
+     "id": "4.2",
+     "title": "Optimize application performance.",
+     "objectives": [
+      {
+       "id": "4.2.1",
+       "text": "Create responsive AI systems to address latency-cost tradeoffs and improve the user experience with FMs (for example, by using pre-computation to perform predictable queries, latency-optimized Amazon Bedrock models for time-sensitive applications, parallel requests for complex workflows, response streaming, performance benchmarking)."
+      },
+      {
+       "id": "4.2.2",
+       "text": "Enhance retrieval performance to improve the relevance and speed of retrieved information for FM context augmentation (for example, by using index optimization, query preprocessing, hybrid search implementation with custom scoring)."
+      },
+      {
+       "id": "4.2.3",
+       "text": "Implement FM throughput optimization to address the specific throughput challenges of GenAI workloads (for example, by using token processing optimization, batch inference strategies, concurrent model invocation management)."
+      },
+      {
+       "id": "4.2.4",
+       "text": "Enhance FM performance to achieve optimal results for specific GenAI use cases (for example, by using model-specific parameter configurations, A/B testing to evaluate improvements, appropriate temperature and top-k/top-p selection based on requirements)."
+      },
+      {
+       "id": "4.2.5",
+       "text": "Create efficient resource allocation systems specifically for FM workloads (for example, by using capacity planning for token processing requirements, utilization monitoring for prompt and completion patterns, auto-scaling configurations that are optimized for GenAI traffic patterns)."
+      },
+      {
+       "id": "4.2.6",
+       "text": "Optimize FM system performance for GenAI workflows (for example, by using API call profiling for prompt-completion patterns, vector database query optimization for retrieval augmentation, latency reduction techniques specific to LLM inference, efficient service communication patterns)."
+      }
+     ]
+    },
+    {
+     "id": "4.3",
+     "title": "Implement monitoring systems for GenAI applications.",
+     "objectives": [
+      {
+       "id": "4.3.1",
+       "text": "Create holistic observability systems to provide complete visibility into FM application performance (for example, by using operational metrics, performance tracing, FM interaction tracing, business impact metrics with custom dashboards)."
+      },
+      {
+       "id": "4.3.2",
+       "text": "Implement comprehensive GenAI monitoring systems to proactively identify issues and evaluate key performance indicators specific to FM implementations (for example, by using CloudWatch to track token usage; prompt effectiveness; hallucination rates; and response quality, anomaly detection for token burst patterns and response drift, Amazon Bedrock Model Invocation Logs to perform detailed request and response analysis, performance benchmarks, cost anomaly detection)."
+      },
+      {
+       "id": "4.3.3",
+       "text": "Develop integrated observability solutions to provide actionable insights for FM applications (for example, by using operational metric dashboards, business impact visualizations, compliance monitoring, forensic traceability and audit logging, user interaction tracking, model behavior pattern tracking)."
+      },
+      {
+       "id": "4.3.4",
+       "text": "Create tool performance frameworks to ensure optimal tool operation and utilization for FMs (for example, by using call pattern tracking, performance metric collection, tool calling observability and multi-agent coordination tracking, usage baselines for anomaly detection)."
+      },
+      {
+       "id": "4.3.5",
+       "text": "Create vector store operational management systems to ensure optimal vector store operation and reliability for FM augmentation (for example, by using performance monitoring for vector databases, automated index optimization routines, data quality validation processes)."
+      },
+      {
+       "id": "4.3.6",
+       "text": "Develop FM-specific troubleshooting frameworks to identify unique GenAI failure modes that are not present in traditional ML systems (for example, by using golden datasets to detect hallucinations, output diffing techniques to conduct response consistency analysis, reasoning path tracing to identify logical errors, specialized observability pipelines). Javascript is disabled or is unavailable in your browser. To use the Amazon Web Services Documentation, Javascript must be enabled. Please refer to your browser's Help pages for instructions. Document Conventions Content Domain 3: AI Safety, Security, and Governance Content Domain 5: Testing, Validation, and Troubleshooting Did this page help you? - Yes Thanks for letting us know we're doing a good job! If you've got a moment, please tell us what we did right so we can do more of it. Did this page help you? - No Thanks for letting us know this page needs work. We're sorry we let you down. If you've got a moment, please tell us how we can make the documentation better."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D5",
+   "title": "Testing, Validation, and Troubleshooting",
+   "weight": null,
+   "tasks": [
+    {
+     "id": "5.1",
+     "title": "Implement evaluation systems for GenAI.",
+     "objectives": [
+      {
+       "id": "5.1.1",
+       "text": "Develop comprehensive assessment frameworks to evaluate the quality and effectiveness of FM outputs beyond traditional ML evaluation approaches (for example, by using metrics for relevance, factual accuracy, consistency, and fluency)."
+      },
+      {
+       "id": "5.1.2",
+       "text": "Create systematic model evaluation systems to identify optimal configurations (for example, by using Amazon Bedrock Model Evaluations, A/B testing and canary testing of FMs, multi-model evaluation, cost-performance analysis to measure token efficiency, latency-to-quality ratios, and business outcomes)."
+      },
+      {
+       "id": "5.1.3",
+       "text": "Develop user-centered evaluation mechanisms to continuously improve FM performance based on user experience (for example, by using feedback interfaces, rating systems for model outputs, annotation workflows to assess response quality)."
+      },
+      {
+       "id": "5.1.4",
+       "text": "Create systematic quality assurance processes to maintain consistent performance standards for FMs (for example, by using continuous evaluation workflows, regression testing for model outputs, automated quality gates for deployments)."
+      },
+      {
+       "id": "5.1.5",
+       "text": "Develop comprehensive assessment systems to ensure thorough evaluation from multiple perspectives for FM outputs (for example, by using RAG evaluation, automated quality assessment with LLM-as-a-Judge techniques, human feedback collection interfaces)."
+      },
+      {
+       "id": "5.1.6",
+       "text": "Implement retrieval quality testing to evaluate and optimize information retrieval components for FM augmentation (for example, by using relevance scoring, context matching verification, retrieval latency measurements)."
+      },
+      {
+       "id": "5.1.7",
+       "text": "Develop agent performance frameworks to ensure that agents perform tasks correctly and efficiently (for example, by using task completion rate measurements, tool usage effectiveness evaluations, Amazon Bedrock Agent evaluations, reasoning quality assessment in multi-step workflows)."
+      },
+      {
+       "id": "5.1.8",
+       "text": "Create comprehensive reporting systems to communicate performance metrics and insights effectively to stakeholders for FM implementations (for example, by using visualization tools, automated reporting mechanisms, model comparison visualizations)."
+      },
+      {
+       "id": "5.1.9",
+       "text": "Create deployment validation systems to maintain reliability during FM updates (for example, by using synthetic user workflows, AI-specific output validation for hallucination rates and semantic drift, automated quality checks to ensure response consistency)."
+      }
+     ]
+    },
+    {
+     "id": "5.2",
+     "title": "Troubleshoot GenAI applications.",
+     "objectives": [
+      {
+       "id": "5.2.1",
+       "text": "Resolve content handling issues to ensure that necessary information is processed completely in FM interactions (for example, by using context window overflow diagnostics, dynamic chunking strategies, prompt design optimization, truncation-related error analysis)."
+      },
+      {
+       "id": "5.2.2",
+       "text": "Diagnose and resolve FM integration issues to identify and fix API integration problems specific to GenAI services (for example, by using error logging, request validation, response analysis)."
+      },
+      {
+       "id": "5.2.3",
+       "text": "Troubleshoot prompt engineering problems to improve FM response quality and consistency beyond basic prompt adjustments (for example, by using prompt testing frameworks, version comparison, systematic refinement)."
+      },
+      {
+       "id": "5.2.4",
+       "text": "Troubleshoot retrieval system issues to identify and resolve problems that affect information retrieval effectiveness for FM augmentation (for example, by using model response relevance analysis, embedding quality diagnostics, drift monitoring, vectorization issue resolution, chunking and preprocessing remediation, vector search performance optimization)."
+      },
+      {
+       "id": "5.2.5",
+       "text": "Troubleshoot prompt maintenance issues to continuously improve the performance of FM interactions (for example, by using template testing and CloudWatch Logs to diagnose prompt confusion, X-Ray to implement prompt observability pipelines, schema validation to detect format inconsistencies, systematic prompt refinement workflows). Javascript is disabled or is unavailable in your browser. To use the Amazon Web Services Documentation, Javascript must be enabled. Please refer to your browser's Help pages for instructions. Document Conventions Content Domain 4: Operational Efficiency and Optimization for GenAI Applications Technologies and concepts that might appear on the exam Did this page help you? - Yes Thanks for letting us know we're doing a good job! If you've got a moment, please tell us what we did right so we can do more of it. Did this page help you? - No Thanks for letting us know this page needs work. We're sorry we let you down. If you've got a moment, please tell us how we can make the documentation better."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "AI-901": [
+  {
+   "id": "D1",
+   "title": "Identify AI concepts and capabilities",
+   "weight": "40\u201345%",
+   "tasks": [
+    {
+     "id": "1.1",
+     "title": "Describe principles of responsible AI",
+     "objectives": [
+      {
+       "id": "1.1.1",
+       "text": "Describe considerations for fairness in an AI solution"
+      },
+      {
+       "id": "1.1.2",
+       "text": "Describe considerations for reliability and safety in an AI solution"
+      },
+      {
+       "id": "1.1.3",
+       "text": "Describe considerations for privacy and security in an AI solution"
+      },
+      {
+       "id": "1.1.4",
+       "text": "Describe considerations for inclusiveness in an AI solution"
+      },
+      {
+       "id": "1.1.5",
+       "text": "Describe considerations for transparency in an AI solution"
+      },
+      {
+       "id": "1.1.6",
+       "text": "Describe considerations for accountability in an AI solution"
+      }
+     ]
+    },
+    {
+     "id": "1.2",
+     "title": "Identify AI model components and configurations",
+     "objectives": [
+      {
+       "id": "1.2.1",
+       "text": "Describe how generative AI models work"
+      },
+      {
+       "id": "1.2.2",
+       "text": "Identify an appropriate AI model, based on capabilities"
+      },
+      {
+       "id": "1.2.3",
+       "text": "Identify appropriate model deployment options and configuration parameters"
+      }
+     ]
+    },
+    {
+     "id": "1.3",
+     "title": "Identify AI workloads",
+     "objectives": [
+      {
+       "id": "1.3.1",
+       "text": "Identify scenarios for common AI workloads, including generative and agentic AI, text analysis, speech, computer vision, and information extraction"
+      },
+      {
+       "id": "1.3.2",
+       "text": "Describe common text analysis techniques, including keyword extraction, entity detection, sentiment analysis, and summarization"
+      },
+      {
+       "id": "1.3.3",
+       "text": "Identify features and capabilities of speech recognition and speech synthesis"
+      },
+      {
+       "id": "1.3.4",
+       "text": "Identify features and capabilities of computer vision and image-generation models"
+      },
+      {
+       "id": "1.3.5",
+       "text": "Identify techniques to extract information from text, images, audio, and videos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "title": "Implement AI solutions by using Microsoft Foundry",
+   "weight": "55\u201360%",
+   "tasks": [
+    {
+     "id": "2.1",
+     "title": "Implement generative AI apps and agents by using Foundry",
+     "objectives": [
+      {
+       "id": "2.1.1",
+       "text": "Create effective system and user prompts for generative AI models"
+      },
+      {
+       "id": "2.1.2",
+       "text": "Deploy a model and interact with it in the Foundry portal"
+      },
+      {
+       "id": "2.1.3",
+       "text": "Create a lightweight chat client application by using the Foundry SDK"
+      },
+      {
+       "id": "2.1.4",
+       "text": "Create and test a single-agent solution in the Foundry portal"
+      },
+      {
+       "id": "2.1.5",
+       "text": "Create a lightweight client application for an agent"
+      }
+     ]
+    },
+    {
+     "id": "2.2",
+     "title": "Implement AI solutions for text and speech by using Foundry",
+     "objectives": [
+      {
+       "id": "2.2.1",
+       "text": "Build a lightweight application that includes text analysis"
+      },
+      {
+       "id": "2.2.2",
+       "text": "Respond to spoken prompts by using a deployed multimodal model"
+      },
+      {
+       "id": "2.2.3",
+       "text": "Build a lightweight application by using Azure Speech in Foundry Tools"
+      }
+     ]
+    },
+    {
+     "id": "2.3",
+     "title": "Implement AI solutions with computer vision and image-generation capabilities by using Foundry",
+     "objectives": [
+      {
+       "id": "2.3.1",
+       "text": "Interpret visual input in prompts by using a deployed multimodal model"
+      },
+      {
+       "id": "2.3.2",
+       "text": "Create new visual outputs by using generative models"
+      },
+      {
+       "id": "2.3.3",
+       "text": "Build a lightweight application that includes vision capabilities"
+      }
+     ]
+    },
+    {
+     "id": "2.4",
+     "title": "Implement AI solutions for information extraction by using Foundry",
+     "objectives": [
+      {
+       "id": "2.4.1",
+       "text": "Extract information from documents and forms by using Azure Content Understanding in Foundry Tools"
+      },
+      {
+       "id": "2.4.2",
+       "text": "Extract information from images by using Content Understanding"
+      },
+      {
+       "id": "2.4.3",
+       "text": "Extract information from audio and video by using Content Understanding"
+      },
+      {
+       "id": "2.4.4",
+       "text": "Build a lightweight application with information extraction capabilities by using Content Understanding"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "AI-103": [
+  {
+   "id": "D1",
+   "title": "Plan and manage an Azure AI solution",
+   "weight": "25\u201330%",
+   "tasks": [
+    {
+     "id": "1.1",
+     "title": "Choose the appropriate Foundry services for generative AI and agents",
+     "objectives": [
+      {
+       "id": "1.1.1",
+       "text": "Choose an appropriate model for each task, including large language models (LLMs), small language models, multimodal models, and Foundry Tools"
+      },
+      {
+       "id": "1.1.2",
+       "text": "Choose the appropriate Foundry services for generative tasks, grounding, vector search, agent workflows, or multimodal processing"
+      },
+      {
+       "id": "1.1.3",
+       "text": "Choose an appropriate method for retrieval and indexing"
+      },
+      {
+       "id": "1.1.4",
+       "text": "Choose appropriate memory, tool, and knowledge integration services for agent solutions"
+      }
+     ]
+    },
+    {
+     "id": "1.2",
+     "title": "Set up AI solutions in Foundry",
+     "objectives": [
+      {
+       "id": "1.2.1",
+       "text": "Design Azure infrastructure for AI apps and agent-based solutions"
+      },
+      {
+       "id": "1.2.2",
+       "text": "Choose appropriate deployment options"
+      },
+      {
+       "id": "1.2.3",
+       "text": "Configure model and agent deployments"
+      },
+      {
+       "id": "1.2.4",
+       "text": "Integrate Foundry projects with continuous integration and continuous deployment (CI/CD) pipelines"
+      }
+     ]
+    },
+    {
+     "id": "1.3",
+     "title": "Manage, monitor, and secure AI systems",
+     "objectives": [
+      {
+       "id": "1.3.1",
+       "text": "Manage quotas, scaling, rate limits, and cost footprints for model and agent workloads"
+      },
+      {
+       "id": "1.3.2",
+       "text": "Monitor model performance, drift, safety events, and grounding quality"
+      },
+      {
+       "id": "1.3.3",
+       "text": "Monitor data ingestion quality, search index health, and relevance performance"
+      },
+      {
+       "id": "1.3.4",
+       "text": "Configure security, including managed identity, private networking, keyless credentials, and role policies"
+      }
+     ]
+    },
+    {
+     "id": "1.4",
+     "title": "Implement responsible AI across generative AI and agentic systems",
+     "objectives": [
+      {
+       "id": "1.4.1",
+       "text": "Configure safety filters, guardrails, risk detection, and content moderation"
+      },
+      {
+       "id": "1.4.2",
+       "text": "Apply responsible AI instrumentation, including evaluators, safety evaluations, and explanation tooling"
+      },
+      {
+       "id": "1.4.3",
+       "text": "Implement auditing through trace logging, provenance metadata, and approval workflows"
+      },
+      {
+       "id": "1.4.4",
+       "text": "Govern agent behavior with oversight modes, constraints, and tool-access controls"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D2",
+   "title": "Implement generative AI and agentic solutions",
+   "weight": "30\u201335%",
+   "tasks": [
+    {
+     "id": "2.1",
+     "title": "Build generative applications by using Foundry",
+     "objectives": [
+      {
+       "id": "2.1.1",
+       "text": "Deploy and consume LLMs, small models, code models, and multimodal models"
+      },
+      {
+       "id": "2.1.2",
+       "text": "Implement retrieval-augmented generation (RAG) in an application"
+      },
+      {
+       "id": "2.1.3",
+       "text": "Design workflows, tool-augmented flows, and multistep reasoning pipelines"
+      },
+      {
+       "id": "2.1.4",
+       "text": "Evaluate models and apps, including detecting fabrications, relevance, quality, and safety"
+      },
+      {
+       "id": "2.1.5",
+       "text": "Integrate generative workflows into applications by using Foundry SDKs and connectors"
+      },
+      {
+       "id": "2.1.6",
+       "text": "Configure an application to connect to a Foundry project"
+      }
+     ]
+    },
+    {
+     "id": "2.2",
+     "title": "Build agents by using Foundry",
+     "objectives": [
+      {
+       "id": "2.2.1",
+       "text": "Define agent roles, goals, conversation-tracking approach, and tool schemas"
+      },
+      {
+       "id": "2.2.2",
+       "text": "Build agents that integrate retrieval, function-calling, and conversation memory"
+      },
+      {
+       "id": "2.2.3",
+       "text": "Integrate agent tools, including APIs, knowledge stores, search, content understanding, and custom functions"
+      },
+      {
+       "id": "2.2.4",
+       "text": "Implement orchestrated multi-agent solutions"
+      },
+      {
+       "id": "2.2.5",
+       "text": "Build autonomous or semiautonomous workflows with safeguards and approval flow controls"
+      },
+      {
+       "id": "2.2.6",
+       "text": "Integrate monitoring into deployed agents, evaluate agent behavior, and perform error analysis"
+      }
+     ]
+    },
+    {
+     "id": "2.3",
+     "title": "Optimize and operationalize generative AI systems",
+     "objectives": [
+      {
+       "id": "2.3.1",
+       "text": "Tune generation behavior, such as prompt engineering and adjusting model parameters"
+      },
+      {
+       "id": "2.3.2",
+       "text": "Implement model reflection, chain-of-thought evaluations, and self-critique loops"
+      },
+      {
+       "id": "2.3.3",
+       "text": "Set up observability by implementing tracing, token analytics, safety signals, and latency breakdowns"
+      },
+      {
+       "id": "2.3.4",
+       "text": "Orchestrate multiple models, flows, or hybrid LLM and rules engines"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D3",
+   "title": "Implement computer vision solutions",
+   "weight": "10\u201315%",
+   "tasks": [
+    {
+     "id": "3.1",
+     "title": "Design and implement image- and video-generation solutions",
+     "objectives": [
+      {
+       "id": "3.1.1",
+       "text": "Implement a solution that generates images from text prompts and reference media"
+      },
+      {
+       "id": "3.1.2",
+       "text": "Implement a solution that generates videos from text prompts and reference media"
+      },
+      {
+       "id": "3.1.3",
+       "text": "Configure image-editing workflows, including inpainting, mask\u2011based edits, and prompt\u2011driven modifications"
+      },
+      {
+       "id": "3.1.4",
+       "text": "Implement workflows to edit generated videos"
+      },
+      {
+       "id": "3.1.5",
+       "text": "Select and apply appropriate generation and editing controls provided by the platform"
+      }
+     ]
+    },
+    {
+     "id": "3.2",
+     "title": "Design and implement multimodal understanding workflows",
+     "objectives": [
+      {
+       "id": "3.2.1",
+       "text": "Build a solution that analyzes visual context by using multimodal models"
+      },
+      {
+       "id": "3.2.2",
+       "text": "Configure apps to produce concise or detailed captions for single or multiple images"
+      },
+      {
+       "id": "3.2.3",
+       "text": "Implement a solution that enables question\u2011answering grounded in visual evidence"
+      },
+      {
+       "id": "3.2.4",
+       "text": "Configure generation of alt\u2011text and extended image descriptions aligned to accessibility guidelines"
+      },
+      {
+       "id": "3.2.5",
+       "text": "Implement visual understanding by configuring Azure Content Understanding in Foundry Tools to extract visual characteristics"
+      },
+      {
+       "id": "3.2.6",
+       "text": "Implement video analysis workflows to process and interpret video segments"
+      },
+      {
+       "id": "3.2.7",
+       "text": "Configure single\u2011task and pro\u2011mode Content Understanding pipelines"
+      },
+      {
+       "id": "3.2.8",
+       "text": "Implement solutions that identify objects, components, or regions within images or video"
+      }
+     ]
+    },
+    {
+     "id": "3.3",
+     "title": "Implement responsible AI for multimodal content",
+     "objectives": [
+      {
+       "id": "3.3.1",
+       "text": "Implement filters to classify unsafe or disallowed visual content"
+      },
+      {
+       "id": "3.3.2",
+       "text": "Detect and mitigate indirect prompt injection by using embedded text in images"
+      },
+      {
+       "id": "3.3.3",
+       "text": "Enforce visual policy rules, such as applying watermarks, flagging prohibited symbols, upholding brand usage requirements, and detecting potentially inappropriate content"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D4",
+   "title": "Implement text analysis solutions",
+   "weight": "10\u201315%",
+   "tasks": [
+    {
+     "id": "4.1",
+     "title": "Apply language model text analysis",
+     "objectives": [
+      {
+       "id": "4.1.1",
+       "text": "Implement solutions to extract entities, topics, summaries, and structured JSON outputs by using generative prompting and Foundry Tools"
+      },
+      {
+       "id": "4.1.2",
+       "text": "Configure detection of sentiment, tone, safety issues, and sensitive content"
+      },
+      {
+       "id": "4.1.3",
+       "text": "Build solutions that translate text by using Azure Translator in Foundry Tools or LLM\u2011powered translation flows"
+      },
+      {
+       "id": "4.1.4",
+       "text": "Customize language model outputs for domain tasks, such as compliance summarization and domain extraction"
+      }
+     ]
+    },
+    {
+     "id": "4.2",
+     "title": "Implement speech solutions",
+     "objectives": [
+      {
+       "id": "4.2.1",
+       "text": "Implement workflows to convert speech to text and text to speech for agentic interactions"
+      },
+      {
+       "id": "4.2.2",
+       "text": "Integrate speech as an agent modality, including custom speech models"
+      },
+      {
+       "id": "4.2.3",
+       "text": "Enable multimodal reasoning from audio inputs"
+      },
+      {
+       "id": "4.2.4",
+       "text": "Translate speech into other languages by using language models and Foundry Tools"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "D5",
+   "title": "Implement information extraction solutions",
+   "weight": "10\u201315%",
+   "tasks": [
+    {
+     "id": "5.1",
+     "title": "Build retrieval and grounding pipelines",
+     "objectives": [
+      {
+       "id": "5.1.1",
+       "text": "Ingest and index content, such as documents, images, audio, and video"
+      },
+      {
+       "id": "5.1.2",
+       "text": "Configure semantic search, hybrid search, and vector search for grounding"
+      },
+      {
+       "id": "5.1.3",
+       "text": "Implement enrichment by using custom or built-in skills for text, images, and layout"
+      },
+      {
+       "id": "5.1.4",
+       "text": "Configure RAG ingestion flow, including documents and using optical character recognition (OCR)"
+      },
+      {
+       "id": "5.1.5",
+       "text": "Connect retrieval pipelines directly to workflows and agent tools"
+      }
+     ]
+    },
+    {
+     "id": "5.2",
+     "title": "Extract content from documents",
+     "objectives": [
+      {
+       "id": "5.2.1",
+       "text": "Extract information by using multimodal pipelines that combine OCR, layout analysis, and field extraction"
+      },
+      {
+       "id": "5.2.2",
+       "text": "Produce clean, grounded representations to use with agents and RAG by using Content Understanding"
+      },
+      {
+       "id": "5.2.3",
+       "text": "Implement analyzers for generating structured or markdown outputs for downstream reasoning by using Content Understanding"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

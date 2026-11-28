@@ -130,3 +130,6 @@ Plan: `courses/devsecops/DEVSECOPS_MASTERCLASS_PLAN.md`; requests CR-700–CR-98
 
 ## AI operations masterclasses (owner 2026-11-28)
 Planned: AI-Powered LLMOps, AgentOps and AIOps on AWS / on Azure (99 lessons each, ~16 h). Planning only; plans `courses/aiops-aws|aiops-azure/plan.json` dry-run clean; CR-1000…1097. Nothing recorded or published.
+
+## Certification preparation (owner 2026-11-28)
+Four prep courses planned with every official objective mapped (AIF-C01 69, AI-901 29, AIP-C01 98, AI-103 64): `courses/certifications/PREP_COURSES_PLAN.md`. Module 0 = official-page walkthroughs (§4b). Plans `courses/prep-*/plan.json` (Coming soon, not on the site yet). Waiting: owner approval, category, timed-mock feature.

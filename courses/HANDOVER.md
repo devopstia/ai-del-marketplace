@@ -33,6 +33,11 @@ every lesson, research register, licence/cost matrix, reuse inventory, ShopStack
 `courses/devsecops-*/plan.json` (dry-run clean), requests CR-700–CR-987, AGENTS rule 42. **Nothing is recorded, built or
 created on the site until the owner approves.**
 
+## Certification prep courses (owner 2026-11-28)
+Prep courses follow COURSE_STANDARD §4b / AGENTS rule 44: module 0 walks through the official exam pages in a real browser;
+every official objective is mapped (`courses/certifications/OBJECTIVE_MAP_<exam>.md`) and taught; re-verify every 6 months.
+Plan: `courses/certifications/PREP_COURSES_PLAN.md`; regenerate with `courses/certifications/generator/prep_gen.py`.
+
 ## Course development workflow (owner 2026-11-28, permanent): plan first, Coming soon, fill progressively
 New courses are created in full on the site as **Coming soon** before recording (every module and lesson, cover,
 description), then each delivery fills its existing planned lesson; launch (Published) only when complete and approved.

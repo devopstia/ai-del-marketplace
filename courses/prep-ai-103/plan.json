@@ -1,0 +1,269 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 4999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 4999
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "Prepare for the Microsoft Azure AI Apps and Agents Developer Associate (AI-103) Exam",
+    "subtitle": "Every skill measured, built in Microsoft Foundry: generative apps, agents, vision, text, speech and extraction",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nThis course prepares you for the **Microsoft Azure AI Apps and Agents Developer Associate (AI-103)** exam. It starts where the exam starts: we open the official certification page and exam guide together, then teach **every published exam objective**, domain by domain, with real demonstrations, a practice set after each domain and two timed mock exams written by us.\n\n**Who it's for:** Intermediate: developers and DevOps engineers who build AI apps and agents on Azure and can read Python.\n\n**The exam (official facts, checked 2026-11-28):** Passing score 700 · price and length vary by country (shown on the official page) · associate certifications renew yearly with a free online assessment. Always confirm on the official page before you book.\n\n*Independent course by DevOps Easy Learning. Not affiliated with, sponsored or endorsed by Amazon Web Services or Microsoft. AWS and Microsoft names are used only to identify the exams. No pass guarantee; all practice questions are written by us, never taken from real exams.*",
+    "level": "intermediate",
+    "language": "en",
+    "categorySlug": "cloud-ai",
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Know exactly what the official exam covers, from the official page and exam guide",
+      "Master every published objective, domain by domain",
+      "Practise with domain question sets and two timed mock exams",
+      "Walk into the exam with a checklist and a plan"
+    ],
+    "requirements": [
+      "Intermediate level. A free Azure account with a budget alert for the labs."
+    ],
+    "priceCents": 4999,
+    "comingSoon": true
+  },
+  "related": [],
+  "notes": [
+    "Certification prep (owner 2026-11-28). Objective map: courses/certifications/OBJECTIVE_MAP_AI-103.md. Module 0 = official-page walkthroughs (COURSE_STANDARD §4b). Category: proposal `certification-prep` (owner decision); `cloud-ai` until then."
+  ],
+  "watchGroups": [
+    "49-prep-ai-103"
+  ],
+  "sections": [
+    {
+      "title": "Inside the official exam",
+      "lessons": [
+        {
+          "folder": "49-prep-ai-103/00-p103-cert-and-audience",
+          "title": "The certification and who it is for, on the official certification page",
+          "summary": "Official page: purpose, target candidate, recommended knowledge and prerequisites.",
+          "short": "The certification and who it is for",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "49-prep-ai-103/01-p103-objectives-domains",
+          "title": "Objectives, domains and weights, walked through on the official exam guide",
+          "summary": "Official exam guide / study guide: every domain, weight and objective; in- and out-of-scope.",
+          "short": "Objectives",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "49-prep-ai-103/02-p103-format-registration-resources",
+          "title": "Exam format, scoring, registration and the official preparation resources",
+          "summary": "Format, duration, scoring and passing score, Pearson VUE / online proctoring, retake policy, official study resources.",
+          "short": "Exam format",
+          "planned": true
+        },
+        {
+          "folder": "49-prep-ai-103/03-p103-course-map",
+          "title": "How this course maps to every official objective (your checklist)",
+          "summary": "Objective checklist PDF with the official objective ids.",
+          "short": "How this course maps to every official o",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Plan and manage an Azure AI solution (25–30%)",
+      "lessons": [
+        {
+          "folder": "17-cloud-ai/11-azure-ai-foundry-explained",
+          "title": "Microsoft Foundry explained",
+          "summary": "Covers official objectives 1.1.1, 1.1.2.",
+          "short": "Microsoft Foundry explained"
+        },
+        {
+          "folder": "16-cloud-labs/07-azure-rag-live",
+          "title": "Build a RAG system on Azure with Terraform",
+          "summary": "Covers official objectives 1.1.3, 1.2.1.",
+          "short": "Build a RAG system on Azure with Terrafo"
+        },
+        {
+          "folder": "49-prep-ai-103/04-p103-agent-services-choice",
+          "title": "Choosing memory, tools and knowledge services for agents",
+          "summary": "Covers official objectives 1.1.4.",
+          "short": "Choosing memory",
+          "planned": true
+        },
+        {
+          "folder": "49-prep-ai-103/05-p103-deploy-configure",
+          "title": "Deployment options, model and agent deployments, and CI/CD for Foundry projects",
+          "summary": "Covers official objectives 1.2.2, 1.2.3, 1.2.4.",
+          "short": "Deployment options",
+          "planned": true
+        },
+        {
+          "folder": "49-prep-ai-103/06-p103-manage-monitor",
+          "title": "Quotas, cost, monitoring, drift and search index health",
+          "summary": "Covers official objectives 1.3.1, 1.3.2, 1.3.3.",
+          "short": "Quotas",
+          "planned": true
+        },
+        {
+          "folder": "49-prep-ai-103/07-p103-secure-ai",
+          "title": "Securing AI on Azure: managed identity, private networking, keyless access and roles",
+          "summary": "Covers official objectives 1.3.4.",
+          "short": "Securing AI on Azure",
+          "planned": true
+        },
+        {
+          "folder": "49-prep-ai-103/08-p103-responsible-ai-foundry",
+          "title": "Responsible AI in Foundry: safety filters, evaluators, auditing and agent oversight",
+          "summary": "Covers official objectives 1.4.1, 1.4.2, 1.4.3, 1.4.4.",
+          "short": "Responsible AI in Foundry",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Implement generative AI and agentic solutions (30–35%)",
+      "lessons": [
+        {
+          "folder": "16-cloud-labs/05-foundry-chat-live",
+          "title": "Deploy a full-stack AI chat app on Microsoft Foundry",
+          "summary": "Covers official objectives 2.1.5, 2.1.6.",
+          "short": "Deploy a full-stack AI chat app on Micro"
+        },
+        {
+          "folder": "49-prep-ai-103/09-p103-generative-apps",
+          "title": "Generative apps in Foundry: model types, RAG, workflows and evaluation",
+          "summary": "Covers official objectives 2.1.1, 2.1.2, 2.1.3, 2.1.4, 2.1.5.",
+          "short": "Generative apps in Foundry",
+          "planned": true
+        },
+        {
+          "folder": "49-prep-ai-103/10-p103-build-agents",
+          "title": "Build agents in Foundry: roles, tools, retrieval and memory",
+          "summary": "Covers official objectives 2.2.1, 2.2.2, 2.2.3.",
+          "short": "Build agents in Foundry",
+          "planned": true
+        },
+        {
+          "folder": "49-prep-ai-103/11-p103-multi-agent-safeguards",
+          "title": "Multi-agent solutions, safeguards, approvals and agent monitoring",
+          "summary": "Covers official objectives 2.2.4, 2.2.5, 2.2.6.",
+          "short": "Multi-agent solutions",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/06-llmops-06-prompt-versions",
+          "title": "Prompt versions: pin, compare, promote and roll back",
+          "summary": "Covers official objectives 2.3.1.",
+          "short": "Prompt versions"
+        },
+        {
+          "folder": "49-prep-ai-103/12-p103-optimize-operationalize",
+          "title": "Tuning, reflection loops, tracing and multi-model orchestration",
+          "summary": "Covers official objectives 2.3.1, 2.3.2, 2.3.3, 2.3.4.",
+          "short": "Tuning",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Implement computer vision solutions (10–15%)",
+      "lessons": [
+        {
+          "folder": "49-prep-ai-103/13-p103-image-video-generation",
+          "title": "Image and video generation and editing in Foundry",
+          "summary": "Covers official objectives 3.1.1, 3.1.2, 3.1.3, 3.1.4, 3.1.5.",
+          "short": "Image and video generation and editing i",
+          "planned": true
+        },
+        {
+          "folder": "49-prep-ai-103/14-p103-multimodal-understanding",
+          "title": "Multimodal understanding: captions, alt text and visual question answering",
+          "summary": "Covers official objectives 3.2.1, 3.2.2, 3.2.3, 3.2.4, 3.2.8.",
+          "short": "Multimodal understanding",
+          "planned": true
+        },
+        {
+          "folder": "49-prep-ai-103/15-p103-content-understanding-video",
+          "title": "Content Understanding for images and video",
+          "summary": "Covers official objectives 3.2.5, 3.2.6, 3.2.7.",
+          "short": "Content Understanding for images and vid",
+          "planned": true
+        },
+        {
+          "folder": "49-prep-ai-103/16-p103-responsible-multimodal",
+          "title": "Responsible AI for images: unsafe content, prompt injection in images, visual policies",
+          "summary": "Covers official objectives 3.3.1, 3.3.2, 3.3.3.",
+          "short": "Responsible AI for images",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Implement text analysis solutions (10–15%)",
+      "lessons": [
+        {
+          "folder": "49-prep-ai-103/17-p103-text-analysis",
+          "title": "Text analysis with language models: entities, sentiment, translation and domain outputs",
+          "summary": "Covers official objectives 4.1.1, 4.1.2, 4.1.3, 4.1.4.",
+          "short": "Text analysis with language models",
+          "planned": true
+        },
+        {
+          "folder": "49-prep-ai-103/18-p103-speech",
+          "title": "Speech for agents: speech to text, text to speech, audio reasoning and translation",
+          "summary": "Covers official objectives 4.2.1, 4.2.2, 4.2.3, 4.2.4.",
+          "short": "Speech for agents",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Implement information extraction solutions (10–15%)",
+      "lessons": [
+        {
+          "folder": "49-prep-ai-103/19-p103-retrieval-pipelines",
+          "title": "Retrieval and grounding pipelines: ingestion, OCR, enrichment and search",
+          "summary": "Covers official objectives 5.1.1, 5.1.2, 5.1.3, 5.1.4, 5.1.5.",
+          "short": "Retrieval and grounding pipelines",
+          "planned": true
+        },
+        {
+          "folder": "49-prep-ai-103/20-p103-document-extraction",
+          "title": "Extract content from documents with Content Understanding",
+          "summary": "Covers official objectives 5.2.1, 5.2.2, 5.2.3.",
+          "short": "Extract content from documents with Cont",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Final preparation",
+      "lessons": [
+        {
+          "folder": "49-prep-ai-103/21-p103-readiness-review",
+          "title": "Readiness review: weak areas, last-week plan and exam-day checklist",
+          "summary": "After the two timed mock exams.",
+          "short": "Readiness review",
+          "planned": true
+        }
+      ]
+    }
+  ]
+}

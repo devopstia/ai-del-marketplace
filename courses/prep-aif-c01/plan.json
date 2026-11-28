@@ -1,0 +1,365 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "Prepare for the AWS Certified AI Practitioner (AIF-C01) Exam",
+    "subtitle": "Every official exam objective, taught with real AWS examples, domain practice sets and two timed mock exams",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nThis course prepares you for the **AWS Certified AI Practitioner (AIF-C01)** exam. It starts where the exam starts: we open the official certification page and exam guide together, then teach **every published exam objective**, domain by domain, with real demonstrations, a practice set after each domain and two timed mock exams written by us.\n\n**Who it's for:** Technical beginners: you use AI tools at work and want the AWS AI fundamentals certification. No machine-learning background needed.\n\n**The exam (official facts, checked 2026-11-28):** 90 minutes · 65 questions (50 scored, 15 unscored) · multiple choice and multiple response · scaled score 100–1,000, pass 700 · 100 USD. Always confirm on the official page before you book.\n\n*Independent course by DevOps Easy Learning. Not affiliated with, sponsored or endorsed by Amazon Web Services or Microsoft. AWS and Microsoft names are used only to identify the exams. No pass guarantee; all practice questions are written by us, never taken from real exams.*",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "cloud-ai",
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Know exactly what the official exam covers, from the official page and exam guide",
+      "Master every published objective, domain by domain",
+      "Practise with domain question sets and two timed mock exams",
+      "Walk into the exam with a checklist and a plan"
+    ],
+    "requirements": [
+      "Technical beginners level. A free AWS account with a budget alert for the labs."
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "related": [],
+  "notes": [
+    "Certification prep (owner 2026-11-28). Objective map: courses/certifications/OBJECTIVE_MAP_AIF-C01.md. Module 0 = official-page walkthroughs (COURSE_STANDARD §4b). Category: proposal `certification-prep` (owner decision); `cloud-ai` until then."
+  ],
+  "watchGroups": [
+    "46-prep-aif-c01"
+  ],
+  "sections": [
+    {
+      "title": "Inside the official exam",
+      "lessons": [
+        {
+          "folder": "46-prep-aif-c01/00-paif-cert-and-audience",
+          "title": "The certification and who it is for, on the official certification page",
+          "summary": "Official page: purpose, target candidate, recommended knowledge and prerequisites.",
+          "short": "The certification and who it is for",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "46-prep-aif-c01/01-paif-objectives-domains",
+          "title": "Objectives, domains and weights, walked through on the official exam guide",
+          "summary": "Official exam guide / study guide: every domain, weight and objective; in- and out-of-scope.",
+          "short": "Objectives",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "46-prep-aif-c01/02-paif-format-registration-resources",
+          "title": "Exam format, scoring, registration and the official preparation resources",
+          "summary": "Format, duration, scoring and passing score, Pearson VUE / online proctoring, retake policy, official study resources.",
+          "short": "Exam format",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/03-paif-course-map",
+          "title": "How this course maps to every official objective (your checklist)",
+          "summary": "Objective checklist PDF with the official objective ids.",
+          "short": "How this course maps to every official o",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Domain 1: Fundamentals of AI and ML (20%)",
+      "lessons": [
+        {
+          "folder": "02-ai-foundations/01-tm1-big-words",
+          "title": "AI, machine learning, deep learning and generative AI",
+          "summary": "Covers official objectives 1.1.1, 1.1.2, 1.2.1.",
+          "short": "AI"
+        },
+        {
+          "folder": "01-before-ai/04-what-is-machine-learning",
+          "title": "What machine learning is: a spam filter, step by step",
+          "summary": "Covers official objectives 1.2.1.",
+          "short": "What machine learning is"
+        },
+        {
+          "folder": "46-prep-aif-c01/04-paif-learning-data-inference",
+          "title": "Learning types, data types and inference options",
+          "summary": "Covers official objectives 1.1.3, 1.1.4, 1.1.5.",
+          "short": "Learning types",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/05-paif-ml-techniques-use-cases",
+          "title": "Choosing an ML technique, and when not to use AI",
+          "summary": "Covers official objectives 1.2.2, 1.2.3, 1.2.4, 1.2.6.",
+          "short": "Choosing an ML technique",
+          "planned": true
+        },
+        {
+          "folder": "17-cloud-ai/01-aws-ai-services-map",
+          "title": "The AWS AI services map",
+          "summary": "Covers official objectives 1.2.5.",
+          "short": "The AWS AI services map"
+        },
+        {
+          "folder": "08-ai-production/21-r8-managed-or-self-hosted",
+          "title": "Managed AI or self-hosted: Bedrock, Foundry or Ollama",
+          "summary": "Covers official objectives 1.3.2, 1.3.3.",
+          "short": "Managed AI or self-hosted"
+        },
+        {
+          "folder": "46-prep-aif-c01/06-paif-ml-pipeline-mlops",
+          "title": "The ML pipeline and MLOps on AWS, stage by stage",
+          "summary": "Covers official objectives 1.3.1, 1.3.4, 1.3.5.",
+          "short": "The ML pipeline and MLOps on AWS",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/07-paif-model-metrics",
+          "title": "Model metrics and business metrics: accuracy, precision, recall, F1",
+          "summary": "Covers official objectives 1.3.6.",
+          "short": "Model metrics and business metrics",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Domain 2: Fundamentals of generative AI (24%)",
+      "lessons": [
+        {
+          "folder": "02-ai-foundations/04-tm4-talking-to-a-model",
+          "title": "Prompts, tokens, context windows and temperature",
+          "summary": "Covers official objectives 2.1.1.",
+          "short": "Prompts"
+        },
+        {
+          "folder": "02-ai-foundations/07-tm7-embeddings-vectors",
+          "title": "Embeddings and vectors: matching meaning, not words",
+          "summary": "Covers official objectives 2.1.1.",
+          "short": "Embeddings and vectors"
+        },
+        {
+          "folder": "46-prep-aif-c01/08-paif-genai-concepts",
+          "title": "Transformers, diffusion and multimodal models, and what GenAI is used for",
+          "summary": "Covers official objectives 2.1.1, 2.1.2.",
+          "short": "Transformers",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/09-paif-fm-lifecycle-tokens",
+          "title": "The foundation-model lifecycle, token pricing and context engineering",
+          "summary": "Covers official objectives 2.1.3, 2.1.4, 2.1.5.",
+          "short": "The foundation-model lifecycle",
+          "planned": true
+        },
+        {
+          "folder": "02-ai-foundations/10-tm10-agent-words",
+          "title": "AI agents: tools, the agent loop, memory and guardrails",
+          "summary": "Covers official objectives 2.1.6.",
+          "short": "AI agents"
+        },
+        {
+          "folder": "20-mcp/01-m1-what-is-mcp",
+          "title": "What MCP is and why every platform adopted it",
+          "summary": "Covers official objectives 2.1.6.",
+          "short": "What MCP is and why every platform adopt"
+        },
+        {
+          "folder": "02-ai-foundations/05-tm5-answer-quality",
+          "title": "Hallucinations, grounding and judging AI answers",
+          "summary": "Covers official objectives 2.2.1, 2.2.2.",
+          "short": "Hallucinations"
+        },
+        {
+          "folder": "46-prep-aif-c01/10-paif-genai-business-value",
+          "title": "Business value and success metrics for generative AI",
+          "summary": "Covers official objectives 2.2.3, 2.2.4, 3.4.5.",
+          "short": "Business value and success metrics for g",
+          "planned": true
+        },
+        {
+          "folder": "17-cloud-ai/04-amazon-bedrock-explained",
+          "title": "Amazon Bedrock explained",
+          "summary": "Covers official objectives 2.3.1, 2.3.2.",
+          "short": "Amazon Bedrock explained"
+        },
+        {
+          "folder": "46-prep-aif-c01/11-paif-aws-genai-services-cost",
+          "title": "AWS generative AI services, infrastructure and cost trade-offs",
+          "summary": "Covers official objectives 2.3.1, 2.3.3, 2.3.4.",
+          "short": "AWS generative AI services",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Domain 3: Applications of foundation models (28%)",
+      "lessons": [
+        {
+          "folder": "17-cloud-ai/03-choosing-ai-service",
+          "title": "Choosing the right AI service on AWS or Azure",
+          "summary": "Covers official objectives 3.1.1.",
+          "short": "Choosing the right AI service on AWS or "
+        },
+        {
+          "folder": "46-prep-aif-c01/12-paif-inference-parameters",
+          "title": "Selecting a foundation model and tuning inference parameters",
+          "summary": "Covers official objectives 3.1.1, 3.1.2.",
+          "short": "Selecting a foundation model and tuning ",
+          "planned": true
+        },
+        {
+          "folder": "16-cloud-labs/08-aws-rag-live",
+          "title": "Build a RAG system on AWS with Bedrock Knowledge Bases",
+          "summary": "Covers official objectives 3.1.3.",
+          "short": "Build a RAG system on AWS with Bedrock K"
+        },
+        {
+          "folder": "46-prep-aif-c01/13-paif-aws-vector-stores",
+          "title": "Vector stores on AWS for embeddings",
+          "summary": "Covers official objectives 3.1.4.",
+          "short": "Vector stores on AWS for embeddings",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/14-paif-customization-costs",
+          "title": "Prompting, RAG, fine-tuning or pre-training: what each costs",
+          "summary": "Covers official objectives 3.1.5.",
+          "short": "Prompting",
+          "planned": true
+        },
+        {
+          "folder": "05-agents-rag-ideas/19-agent-vs-chatbot",
+          "title": "AI chatbot versus AI agent, side by side",
+          "summary": "Covers official objectives 3.1.6.",
+          "short": "AI chatbot versus AI agent"
+        },
+        {
+          "folder": "46-prep-aif-c01/15-paif-prompt-techniques",
+          "title": "Prompt engineering for the exam: constructs, techniques and best practices",
+          "summary": "Covers official objectives 3.2.1, 3.2.2, 3.2.3.",
+          "short": "Prompt engineering for the exam",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/16-paif-prompt-risks-management",
+          "title": "Prompt risks and Amazon Bedrock Prompt Management",
+          "summary": "Covers official objectives 3.2.4, 3.2.5.",
+          "short": "Prompt risks and Amazon Bedrock Prompt M",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/17-paif-fine-tuning",
+          "title": "Training and fine-tuning foundation models, and preparing the data",
+          "summary": "Covers official objectives 3.3.1, 3.3.2, 3.3.3.",
+          "short": "Training and fine-tuning foundation mode",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/18-paif-evaluating-fms",
+          "title": "Evaluating foundation models and FM applications: methods and metrics",
+          "summary": "Covers official objectives 3.4.1, 3.4.2, 3.4.3, 3.4.4.",
+          "short": "Evaluating foundation models and FM appl",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Domain 4: Guidelines for responsible AI (14%)",
+      "lessons": [
+        {
+          "folder": "46-prep-aif-c01/19-paif-responsible-ai-features",
+          "title": "Responsible AI features, legal risks and sustainable model choices",
+          "summary": "Covers official objectives 4.1.1, 4.1.3, 4.1.4.",
+          "short": "Responsible AI features",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/20-paif-datasets-bias",
+          "title": "Datasets, bias and variance, overfitting and underfitting",
+          "summary": "Covers official objectives 4.1.5, 4.1.6.",
+          "short": "Datasets",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/21-paif-responsible-ai-tools",
+          "title": "Responsible AI tools on AWS: Guardrails, Clarify, A2I and model cards",
+          "summary": "Covers official objectives 4.1.2, 4.1.7, 4.2.2.",
+          "short": "Responsible AI tools on AWS",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/22-paif-transparency-explainability",
+          "title": "Transparent and explainable models, trade-offs and human-centred design",
+          "summary": "Covers official objectives 4.2.1, 4.2.3, 4.2.4.",
+          "short": "Transparent and explainable models",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Domain 5: Security, compliance and governance for AI (14%)",
+      "lessons": [
+        {
+          "folder": "46-prep-aif-c01/23-paif-securing-ai-on-aws",
+          "title": "Securing AI systems on AWS: IAM, encryption, Macie and PrivateLink",
+          "summary": "Covers official objectives 5.1.1, 5.1.4.",
+          "short": "Securing AI systems on AWS",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/24-paif-data-lineage-privacy",
+          "title": "Data lineage, secure data engineering and grounding",
+          "summary": "Covers official objectives 5.1.2, 5.1.3, 5.1.5.",
+          "short": "Data lineage",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/25-paif-governance-services",
+          "title": "Governance and compliance on AWS: Config, Inspector, Audit Manager, Artifact, CloudTrail",
+          "summary": "Covers official objectives 5.2.1.",
+          "short": "Governance and compliance on AWS",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/26-paif-governance-protocols",
+          "title": "Data governance strategies and governance protocols",
+          "summary": "Covers official objectives 5.2.2, 5.2.3.",
+          "short": "Data governance strategies and governanc",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Final preparation",
+      "lessons": [
+        {
+          "folder": "46-prep-aif-c01/27-paif-readiness-review",
+          "title": "Readiness review: weak domains, last-week plan and exam-day checklist",
+          "summary": "After the two timed mock exams.",
+          "short": "Readiness review",
+          "planned": true
+        }
+      ]
+    }
+  ]
+}

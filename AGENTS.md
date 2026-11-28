@@ -347,6 +347,13 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     recorded lessons and the LLMOps strand (CR-062…074, one recording with the AI for DevOps masterclasses); every lesson
     has a unique `short` so quiz titles never collide. Agents act only with scoped identities, limits and human approval.
 
+44. **Certification preparation courses** (owner 2026-11-28; docs/COURSE_STANDARD.md §4b; `courses/certifications/`).
+    Every prep course opens with module 0: real browser walkthroughs of the PUBLIC official AWS / Microsoft certification page
+    and exam guide (purpose, audience, prerequisites, objectives and domain weights, format, scoring, registration, retakes,
+    official resources, and how our lessons map to each objective), capture date shown. Every published objective is mapped in
+    `OBJECTIVE_MAP_<exam>.md` and taught; re-verify before recording, every 6 months and on vendor announcements (re-record
+    module 0 and update the map). Independence disclaimer, no logos or badges, no pass guarantees, never exam dumps.
+
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).
 - After sign-in/registration use a full navigation (`window.location.assign`), not `router.push`: production Next.js may serve a

@@ -1,0 +1,339 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 4999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 4999
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "Prepare for the AWS Certified Generative AI Developer – Professional (AIP-C01) Exam",
+    "subtitle": "All five domains of the professional GenAI exam, built and tested on Amazon Bedrock, with timed mock exams",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nThis course prepares you for the **AWS Certified Generative AI Developer – Professional (AIP-C01)** exam. It starts where the exam starts: we open the official certification page and exam guide together, then teach **every published exam objective**, domain by domain, with real demonstrations, a practice set after each domain and two timed mock exams written by us.\n\n**Who it's for:** Advanced: builders with production experience on AWS who implement generative AI. AWS recommends 2+ years building applications and 1 year of hands-on GenAI.\n\n**The exam (official facts, checked 2026-11-28):** 180 minutes · 75 questions (65 scored, 10 unscored) · scaled score 100–1,000, pass 750 · 300 USD. Always confirm on the official page before you book.\n\n*Independent course by DevOps Easy Learning. Not affiliated with, sponsored or endorsed by Amazon Web Services or Microsoft. AWS and Microsoft names are used only to identify the exams. No pass guarantee; all practice questions are written by us, never taken from real exams.*",
+    "level": "advanced",
+    "language": "en",
+    "categorySlug": "cloud-ai",
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Know exactly what the official exam covers, from the official page and exam guide",
+      "Master every published objective, domain by domain",
+      "Practise with domain question sets and two timed mock exams",
+      "Walk into the exam with a checklist and a plan"
+    ],
+    "requirements": [
+      "Advanced level. A free AWS account with a budget alert for the labs."
+    ],
+    "priceCents": 4999,
+    "comingSoon": true
+  },
+  "related": [],
+  "notes": [
+    "Certification prep (owner 2026-11-28). Objective map: courses/certifications/OBJECTIVE_MAP_AIP-C01.md. Module 0 = official-page walkthroughs (COURSE_STANDARD §4b). Category: proposal `certification-prep` (owner decision); `cloud-ai` until then."
+  ],
+  "watchGroups": [
+    "48-prep-aip-c01"
+  ],
+  "sections": [
+    {
+      "title": "Inside the official exam",
+      "lessons": [
+        {
+          "folder": "48-prep-aip-c01/00-paip-cert-and-audience",
+          "title": "The certification and who it is for, on the official certification page",
+          "summary": "Official page: purpose, target candidate, recommended knowledge and prerequisites.",
+          "short": "The certification and who it is for",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "48-prep-aip-c01/01-paip-objectives-domains",
+          "title": "Objectives, domains and weights, walked through on the official exam guide",
+          "summary": "Official exam guide / study guide: every domain, weight and objective; in- and out-of-scope.",
+          "short": "Objectives",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "48-prep-aip-c01/02-paip-format-registration-resources",
+          "title": "Exam format, scoring, registration and the official preparation resources",
+          "summary": "Format, duration, scoring and passing score, Pearson VUE / online proctoring, retake policy, official study resources.",
+          "short": "Exam format",
+          "planned": true
+        },
+        {
+          "folder": "48-prep-aip-c01/03-paip-course-map",
+          "title": "How this course maps to every official objective (your checklist)",
+          "summary": "Objective checklist PDF with the official objective ids.",
+          "short": "How this course maps to every official o",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Domain 1: FM integration, data management and compliance (31%)",
+      "lessons": [
+        {
+          "folder": "48-prep-aip-c01/04-paip-genai-architecture",
+          "title": "Designing GenAI solutions: architecture, proof of concept and the Well-Architected GenAI Lens",
+          "summary": "Covers official objectives 1.1.1, 1.1.2, 1.1.3.",
+          "short": "Designing GenAI solutions",
+          "planned": true
+        },
+        {
+          "folder": "48-prep-aip-c01/05-paip-fm-selection-resilience",
+          "title": "Selecting FMs, provider switching and resilient design on Bedrock",
+          "summary": "Covers official objectives 1.2.1, 1.2.2, 1.2.3.",
+          "short": "Selecting FMs",
+          "planned": true
+        },
+        {
+          "folder": "44-aiops-aws/12-aia-cloud-registry-lab",
+          "title": "Register and approve a model in SageMaker Model Registry",
+          "summary": "Covers official objectives 1.2.4.",
+          "short": "Register and approve a model in SageMake",
+          "planned": true
+        },
+        {
+          "folder": "48-prep-aip-c01/06-paip-fm-customization-lifecycle",
+          "title": "Fine-tuned model deployment and lifecycle: LoRA, adapters, registry and rollback",
+          "summary": "Covers official objectives 1.2.4.",
+          "short": "Fine-tuned model deployment and lifecycl",
+          "planned": true
+        },
+        {
+          "folder": "48-prep-aip-c01/07-paip-data-validation-processing",
+          "title": "Data validation and multimodal processing pipelines for FMs",
+          "summary": "Covers official objectives 1.3.1, 1.3.2, 1.3.3, 1.3.4.",
+          "short": "Data validation and multimodal processin",
+          "planned": true
+        },
+        {
+          "folder": "16-cloud-labs/08-aws-rag-live",
+          "title": "Build a RAG system on AWS with Bedrock Knowledge Bases",
+          "summary": "Covers official objectives 1.4.4, 1.5.1, 1.5.2, 1.5.3.",
+          "short": "Build a RAG system on AWS with Bedrock K"
+        },
+        {
+          "folder": "48-prep-aip-c01/08-paip-vector-store-design",
+          "title": "Vector store architectures on AWS: metadata, performance and maintenance",
+          "summary": "Covers official objectives 1.4.1, 1.4.2, 1.4.3, 1.4.5.",
+          "short": "Vector store architectures on AWS",
+          "planned": true
+        },
+        {
+          "folder": "02-ai-foundations/08-tm8-rag-search-answer",
+          "title": "RAG search: keyword, vector, hybrid and reranking",
+          "summary": "Covers official objectives 1.5.4.",
+          "short": "RAG search"
+        },
+        {
+          "folder": "48-prep-aip-c01/09-paip-query-handling",
+          "title": "Query expansion, decomposition and consistent retrieval access (MCP, function calling)",
+          "summary": "Covers official objectives 1.5.5, 1.5.6.",
+          "short": "Query expansion",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/06-llmops-06-prompt-versions",
+          "title": "Prompt versions: pin, compare, promote and roll back",
+          "summary": "Covers official objectives 1.6.3, 1.6.5.",
+          "short": "Prompt versions"
+        },
+        {
+          "folder": "48-prep-aip-c01/10-paip-prompt-governance-bedrock",
+          "title": "Prompt governance on Bedrock: Prompt Management, Prompt Flows and conversation state",
+          "summary": "Covers official objectives 1.6.1, 1.6.2, 1.6.3, 1.6.4, 1.6.6.",
+          "short": "Prompt governance on Bedrock",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Domain 2: Implementation and integration (26%)",
+      "lessons": [
+        {
+          "folder": "48-prep-aip-c01/11-paip-agentic-on-aws",
+          "title": "Agentic AI on AWS: memory, ReAct, Step Functions and Strands Agents",
+          "summary": "Covers official objectives 2.1.1, 2.1.2, 2.1.3.",
+          "short": "Agentic AI on AWS",
+          "planned": true
+        },
+        {
+          "folder": "48-prep-aip-c01/12-paip-multi-agent-human-loop",
+          "title": "Multi-model coordination, human-in-the-loop and tool integrations",
+          "summary": "Covers official objectives 2.1.4, 2.1.5, 2.1.6, 2.1.7.",
+          "short": "Multi-model coordination",
+          "planned": true
+        },
+        {
+          "folder": "20-mcp/03-m3-first-mcp-server-live",
+          "title": "Build your first MCP server and connect real agents",
+          "summary": "Covers official objectives 2.1.6, 2.1.7.",
+          "short": "Build your first MCP server and connect "
+        },
+        {
+          "folder": "48-prep-aip-c01/13-paip-fm-deployment",
+          "title": "Deploying FMs: on-demand, provisioned throughput, SageMaker endpoints and model size",
+          "summary": "Covers official objectives 2.2.1, 2.2.2, 2.2.3.",
+          "short": "Deploying FMs",
+          "planned": true
+        },
+        {
+          "folder": "48-prep-aip-c01/14-paip-enterprise-integration",
+          "title": "Enterprise integration: events, APIs, secure access, data residency and CI/CD",
+          "summary": "Covers official objectives 2.3.1, 2.3.2, 2.3.3, 2.3.4, 2.3.5.",
+          "short": "Enterprise integration",
+          "planned": true
+        },
+        {
+          "folder": "48-prep-aip-c01/15-paip-bedrock-apis-streaming",
+          "title": "Bedrock APIs: synchronous, asynchronous and streaming, with retries and routing",
+          "summary": "Covers official objectives 2.4.1, 2.4.2, 2.4.3, 2.4.4.",
+          "short": "Bedrock APIs",
+          "planned": true
+        },
+        {
+          "folder": "48-prep-aip-c01/16-paip-app-integration-tools",
+          "title": "Application integration patterns and developer tools (API Gateway, Amplify, Amazon Q)",
+          "summary": "Covers official objectives 2.5.1, 2.5.2, 2.5.3, 2.5.4, 2.5.5, 2.5.6.",
+          "short": "Application integration patterns and dev",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Domain 3: AI safety, security and governance (20%)",
+      "lessons": [
+        {
+          "folder": "44-aiops-aws/03-aia-managed-guardrails",
+          "title": "Bedrock Guardrails in front of AssistOps",
+          "summary": "Covers official objectives 3.1.1, 3.1.2.",
+          "short": "Bedrock Guardrails in front of AssistOps",
+          "planned": true
+        },
+        {
+          "folder": "48-prep-aip-c01/17-paip-safety-in-depth",
+          "title": "Hallucination checks, defence in depth and adversarial input protection",
+          "summary": "Covers official objectives 3.1.3, 3.1.4, 3.1.5.",
+          "short": "Hallucination checks",
+          "planned": true
+        },
+        {
+          "folder": "48-prep-aip-c01/18-paip-data-security-privacy",
+          "title": "Protected environments and privacy controls for FMs on AWS",
+          "summary": "Covers official objectives 3.2.1, 3.2.2, 3.2.3.",
+          "short": "Protected environments and privacy contr",
+          "planned": true
+        },
+        {
+          "folder": "48-prep-aip-c01/19-paip-governance-compliance",
+          "title": "Governance and compliance: model cards, lineage, source tracking and continuous monitoring",
+          "summary": "Covers official objectives 3.3.1, 3.3.2, 3.3.3, 3.3.4.",
+          "short": "Governance and compliance",
+          "planned": true
+        },
+        {
+          "folder": "48-prep-aip-c01/20-paip-responsible-ai-practice",
+          "title": "Responsible AI in practice: transparency, fairness evaluations and policy checks",
+          "summary": "Covers official objectives 3.4.1, 3.4.2, 3.4.3.",
+          "short": "Responsible AI in practice",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Domain 4: Operational efficiency and optimization (12%)",
+      "lessons": [
+        {
+          "folder": "26-llmops/15-llmops-15-cost-reliability-litellm",
+          "title": "Control LLM cost and keep it up: caching, rate limits, retries and fallbacks",
+          "summary": "Covers official objectives 4.1.2, 4.1.4.",
+          "short": "Control LLM cost and keep it up",
+          "planned": true
+        },
+        {
+          "folder": "48-prep-aip-c01/21-paip-cost-throughput",
+          "title": "Token efficiency, throughput and resource allocation on Bedrock",
+          "summary": "Covers official objectives 4.1.1, 4.1.3, 4.2.3, 4.2.5.",
+          "short": "Token efficiency",
+          "planned": true
+        },
+        {
+          "folder": "48-prep-aip-c01/22-paip-latency-performance",
+          "title": "Latency, retrieval performance and FM tuning",
+          "summary": "Covers official objectives 4.2.1, 4.2.2, 4.2.4, 4.2.6.",
+          "short": "Latency",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/11-llmops-11-bedrock-cloudwatch",
+          "title": "Monitor Bedrock apps with CloudWatch: invocations, tokens, latency, alarms and cost",
+          "summary": "Covers official objectives 4.3.1, 4.3.2, 4.3.3.",
+          "short": "Monitor Bedrock apps with CloudWatch",
+          "planned": true
+        },
+        {
+          "folder": "48-prep-aip-c01/23-paip-genai-observability",
+          "title": "GenAI observability: tool performance, vector store operations and failure modes",
+          "summary": "Covers official objectives 4.3.4, 4.3.5, 4.3.6.",
+          "short": "GenAI observability",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Domain 5: Testing, validation and troubleshooting (11%)",
+      "lessons": [
+        {
+          "folder": "26-llmops/07-llmops-07-evaluation-promptfoo",
+          "title": "LLM evaluation explained: golden sets, LLM-as-judge and hallucination tests",
+          "summary": "Covers official objectives 5.1.1, 5.1.5.",
+          "short": "LLM evaluation explained",
+          "planned": true
+        },
+        {
+          "folder": "48-prep-aip-c01/24-paip-evaluation-systems",
+          "title": "Evaluation systems on AWS: Bedrock evaluations, user feedback, retrieval and agent evaluation",
+          "summary": "Covers official objectives 5.1.2, 5.1.3, 5.1.4, 5.1.6, 5.1.7, 5.1.8, 5.1.9.",
+          "short": "Evaluation systems on AWS",
+          "planned": true
+        },
+        {
+          "folder": "48-prep-aip-c01/25-paip-troubleshooting-genai",
+          "title": "Troubleshooting GenAI apps: context limits, API errors, prompts and retrieval",
+          "summary": "Covers official objectives 5.2.1, 5.2.2, 5.2.3, 5.2.4, 5.2.5.",
+          "short": "Troubleshooting GenAI apps",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Final preparation",
+      "lessons": [
+        {
+          "folder": "48-prep-aip-c01/26-paip-readiness-review",
+          "title": "Readiness review: weak domains, last-week plan and exam-day checklist",
+          "summary": "After the two timed mock exams.",
+          "short": "Readiness review",
+          "planned": true
+        }
+      ]
+    }
+  ]
+}
