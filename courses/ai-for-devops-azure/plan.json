@@ -388,6 +388,13 @@
           "short": "Five disciplines"
         },
         {
+          "folder": "26-llmops/02-llmops-02-lifecycle",
+          "title": "The LLM application lifecycle: why testing becomes evaluation",
+          "summary": "A traditional app moves in a line, an LLM app in a loop. See the same prompt give three answers, an exact-match test fail, and an evaluation with a threshold ship one prompt and block another.",
+          "preview": false,
+          "short": "LLM lifecycle"
+        },
+        {
           "folder": "08-ai-production/19-r1-llmops-day-to-day",
           "title": "LLMOps day to day: what you manage once an AI app is live",
           "summary": "What changes from classic ML, and what you manage every day: prompts as production configuration, model versions, evaluation, knowledge freshness, cost, latency and feedback.",
