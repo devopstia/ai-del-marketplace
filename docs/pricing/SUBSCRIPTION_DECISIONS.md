@@ -33,3 +33,15 @@
   (architecture: docs/pricing/SUBSCRIPTION_ARCHITECTURE.md; tests: docs/pricing/TEST_PLAN.md).
 - Still open (owner): the two individual price changes (AI for DevOps $99.99 → $79.99; n8n $29.99 → $49.99), the AIP-C01
   prep price ($49.99 vs $69.99), the AWS+Azure pair bundle, the phase-2 instructor pool model, "GoCloud".
+
+
+## Owner decision 2026-11-28: "go with recommendations"
+- AI for DevOps on AWS and on Azure: $99.99 → **$79.99** (about 8.5 recorded hours each; paired, same price).
+- AI-Powered DevOps Automation with n8n: $29.99 → **$49.99** (the owner's earlier plan once the AI lessons were done; existing
+  buyers keep their 12-month access).
+- AI Agents & CLI Masterclass: **$49.99** list with a time-limited **$29.99 launch sale** when it launches (sale feature).
+- AIP-C01 prep stays at the approved **$49.99** (no change recommended).
+- Membership: launch at the threshold (≈8 published paid courses / 60 h), annual first + monthly, design 01.
+- AWS + Azure pair bundle (25% off): approved as an idea, but the platform has no bundle feature yet → future work, not built.
+- Phase-2 instructor pool: share of ALL eligible engagement (recommended model), only when independent instructors exist.
+Live price changes go through each course's reviewed revision (publisher + approve) at the next sign-in.

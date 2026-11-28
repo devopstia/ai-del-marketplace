@@ -33,7 +33,8 @@
     ],
     "taughtBy": "Tia",
     "quizzes": "from-captions",
-    "assessmentsDir": "assessments"
+    "assessmentsDir": "assessments",
+    "priceCents": 4999
   },
   "sections": [
     {
