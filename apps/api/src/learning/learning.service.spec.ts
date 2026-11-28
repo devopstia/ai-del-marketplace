@@ -39,3 +39,45 @@ describe('LearningService access to paid content', () => {
     expect(media.playback).toHaveBeenCalled();
   });
 });
+
+describe('LearningService certificates', () => {
+  const course = { id: 'c1', instructorId: 'teacher' };
+  function build(enrollment: unknown) {
+    const created: unknown[] = [];
+    const prisma: any = {
+      course: { findUnique: jest.fn(async () => course) },
+      certificate: { findUnique: jest.fn(async () => null), create: jest.fn(async ({ data }: any) => { created.push(data); return { id: 'x', ...data }; }) },
+      enrollment: { findUnique: jest.fn(async () => enrollment) },
+      lecture: { findMany: jest.fn(async () => [{ id: 'l1' }, { id: 'l2' }]) },
+      lectureProgress: { count: jest.fn(async () => 2) },
+    };
+    const audit = { log: jest.fn(async () => undefined) };
+    const svc = new LearningService(prisma, {} as any, {} as any, audit as any);
+    (svc as any).sendCompletionEmail = jest.fn(async () => undefined);
+    return { svc, created };
+  }
+  const user = (id: string, roles: any[] = ['student']) => ({ id, email: '', name: '', roles });
+
+  it('issues a certificate to a super admin who enrolled and finished every lesson', async () => {
+    const { svc, created } = build({ revokedAt: null });
+    await expect(svc.certificate(user('boss', ['student', 'admin', 'super_admin']), 'c')).resolves.toMatchObject({ courseId: 'c1' });
+    expect(created).toHaveLength(1);
+  });
+
+  it('never issues one to an admin without an enrolment', async () => {
+    const { svc, created } = build(null);
+    await expect(svc.certificate(user('boss', ['student', 'admin']), 'c')).rejects.toMatchObject({ code: 'not_enrolled' });
+    expect(created).toHaveLength(0);
+  });
+
+  it("never issues one to the course's own instructor", async () => {
+    const { svc, created } = build({ revokedAt: null });
+    await expect(svc.certificate(user('teacher', ['student', 'instructor']), 'c')).rejects.toMatchObject({ code: 'not_enrolled' });
+    expect(created).toHaveLength(0);
+  });
+
+  it('never issues one after a refund', async () => {
+    const { svc } = build({ revokedAt: new Date() });
+    await expect(svc.certificate(user('s1'), 'c')).rejects.toMatchObject({ code: 'not_enrolled' });
+  });
+});
