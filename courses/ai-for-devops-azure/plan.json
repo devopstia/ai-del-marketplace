@@ -409,6 +409,13 @@
           "short": "Project 1b: production-ready"
         },
         {
+          "folder": "26-llmops/06-llmops-06-prompt-versions",
+          "title": "Prompt versions: pin, compare, promote and roll back",
+          "summary": "Treat prompts like code: version them, pin a version per environment, compare two versions on the same test set, promote the better one and roll back with git.",
+          "preview": false,
+          "short": "Prompt versions"
+        },
+        {
           "folder": "08-ai-production/19-r1-llmops-day-to-day",
           "title": "LLMOps day to day: what you manage once an AI app is live",
           "summary": "What changes from classic ML, and what you manage every day: prompts as production configuration, model versions, evaluation, knowledge freshness, cost, latency and feedback.",
