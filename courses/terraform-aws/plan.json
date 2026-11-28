@@ -22,7 +22,7 @@
   "course": {
     "title": "AI-Powered Terraform on AWS: From Beginner to Advanced",
     "subtitle": "Build AWS infrastructure with Terraform 1.17, from your first resource to modules, state, testing, CI/CD and Terragrunt, with AI that drafts and humans who verify.",
-    "description": "Terraform is how most teams build cloud infrastructure today, and AI is changing how that code gets written and reviewed. This course teaches both the way a working DevOps engineer needs them: Terraform from your very first resource to modules, state, testing, CI/CD and Terragrunt on AWS, with AI used as a careful assistant, never as the one who applies.\n\n**This course is being recorded now.** Lessons are added to the curriculum as each one is finished, reviewed and checked with its lab and quiz. The \"Course roadmap\" lesson shows the complete plan and marks what is available today.\n\n## What you'll learn\n- **The Terraform language and workflow** on Terraform 1.17: HCL, init, plan, apply and destroy, providers, the lock file, variables, outputs, functions and loops.\n- **State done properly:** remote state with native locking, imports, moved and removed blocks, and how to recover when state goes wrong.\n- **Modules and environments:** your own reusable modules, the projects from the instructor's Terraform course, and dev and prod kept apart.\n- **Quality and delivery:** terraform test, TFLint, Checkov and policy, then a GitHub Actions pipeline with OIDC and a person approving every apply.\n- **AI-Powered Terraform:** professional prompts for Terraform, AI explaining plans and errors (including when it is wrong), AI-written tests and refactors, and an AI review comment on every pull request.\n- **Terraform for AI infrastructure:** Amazon Bedrock Knowledge Bases on S3 Vectors, Guardrails and AgentCore, as code.\n- **Terragrunt at scale:** a live tree for many environments and accounts, dependencies, stacks and the same pipeline around it.\n- **Kubernetes with Terraform** and an **enterprise capstone** that brings it all together.\n\n## How you learn\n- Every lesson has a video, PDF slides, a lab ZIP with a README, and a quiz.\n- Cloud-neutral lessons run on your own computer at no cost; cloud labs say their cost up front and end with `terraform destroy` and a check that nothing is left.\n- The course is self-contained: you never need the Azure version.\n\n## Who it's for\nDevOps, cloud and platform engineers, developers and system administrators who want to build AWS infrastructure as code, from beginner to advanced. No previous Terraform experience is needed.",
+    "description": "Terraform is how most teams build cloud infrastructure today, and AI is changing how that code gets written and reviewed. This course teaches both the way a working DevOps engineer needs them: Terraform from your very first resource to modules, state, testing, CI/CD and Terragrunt on AWS, with AI used as a careful assistant, never as the one who applies.\n\n**Coming soon: this course is being recorded now.** You can read the full plan below and press \"Notify me\" to get one email when the course opens for enrolment. Until then it can't be bought, and nothing is charged. The first lessons are already finished and can be watched as free previews.\n\n## What you'll learn\n- **The Terraform language and workflow** on Terraform 1.17: HCL, init, plan, apply and destroy, providers, the lock file, variables, outputs, functions and loops.\n- **State done properly:** remote state with native locking, imports, moved and removed blocks, and how to recover when state goes wrong.\n- **Modules and environments:** your own reusable modules, the projects from the instructor's Terraform course, and dev and prod kept apart.\n- **Quality and delivery:** terraform test, TFLint, Checkov and policy, then a GitHub Actions pipeline with OIDC and a person approving every apply.\n- **AI-Powered Terraform:** professional prompts for Terraform, AI explaining plans and errors (including when it is wrong), AI-written tests and refactors, and an AI review comment on every pull request.\n- **Terraform for AI infrastructure:** Amazon Bedrock Knowledge Bases on S3 Vectors, Guardrails and AgentCore, as code.\n- **Terragrunt at scale:** a live tree for many environments and accounts, dependencies, stacks and the same pipeline around it.\n- **Kubernetes with Terraform** and an **enterprise capstone** that brings it all together.\n\n## How you learn\n- Every lesson has a video, PDF slides, a lab ZIP with a README, and a quiz.\n- Cloud-neutral lessons run on your own computer at no cost; cloud labs say their cost up front and end with `terraform destroy` and a check that nothing is left.\n- The course is self-contained: you never need the Azure version.\n\n## Who it's for\nDevOps, cloud and platform engineers, developers and system administrators who want to build AWS infrastructure as code, from beginner to advanced. No previous Terraform experience is needed.",
     "level": "beginner",
     "language": "en",
     "categorySlug": "cloud-ai",
@@ -43,21 +43,10 @@
       "Basic command-line use",
       "No previous Terraform experience needed"
     ],
-    "priceCents": 4999
+    "priceCents": 4999,
+    "comingSoon": true
   },
   "sections": [
-    {
-      "title": "Welcome and safe set-up",
-      "lessons": [
-        {
-          "type": "article",
-          "key": "course-roadmap",
-          "title": "Course roadmap: 19 modules, 104 lessons",
-          "summary": "The complete plan of the course, module by module, with the lessons that are available today marked.",
-          "articleMd": "This page is the full plan of the course: 19 modules and 104 lessons, from your first resource to an enterprise capstone on AWS. The course is being recorded now, and lessons appear in the curriculum as each one is finished, reviewed and checked with its lab and quiz. Lessons marked **available** can be watched today.\n\n## Module 0: Welcome and safe set-up\nBoth courses: what you will build, how the labs work, and an account that cannot surprise you with a bill.\n\n- 0.1 Course introduction: what you will build and how to learn here (~10 min)\n- 0.2 Your training account, safely: budgets, MFA and the cleanup habit (~10 min)\n\n## Module 1: Why Infrastructure as Code\nThe owner's opening: the problems of manual infrastructure and why teams moved to code.\n\n- 1.1 From click-ops to code: how infrastructure used to be managed (~8 min) · **available**\n- 1.2 What IaC is and why it pays off (~7 min) · **available**\n- 1.3 IaC tools compared: Terraform, OpenTofu, CloudFormation, Bicep and Pulumi (~10 min)\n\n## Module 2: Set up your workstation\nEditor, Terraform at the right version, and signed-in cloud tools.\n\n- 2.1 VS Code and the Terraform extensions (~7 min)\n- 2.2 Install Terraform the right way: versions, tfenv and Docker (~12 min)\n- 2.3 Your cloud CLI and credentials (~12 min)\n\n## Module 3: The Terraform language and workflow\nHCL, the core commands, files and providers, with cloud-neutral demos first.\n\n- 3.1 HCL: blocks, arguments and resources (~10 min)\n- 3.2 The core workflow: init, fmt, validate, plan, apply, destroy (~12 min)\n- 3.3 Comments and code style (~5 min)\n- 3.4 Terraform files and project layout (~8 min)\n- 3.5 Providers and version constraints (~10 min)\n- 3.6 The dependency lock file (~6 min)\n- 3.7 Your first resources on the cloud (~12 min)\n\n## Module 4: References, data sources and naming\nConnect resources together, read what already exists, and name things consistently.\n\n- 4.1 Resource references: connect resources together (~12 min)\n- 4.2 Data sources: read what already exists (~12 min)\n- 4.3 Interpolation and the format function (~10 min)\n- 4.4 Tags: merge, default tags and a tagging standard (~8 min)\n\n## Module 5: Variables and outputs\nEvery variable type the owner teaches, with cloud-neutral demos, then applied on your cloud.\n\n- 5.1 Input variables, types and .tfvars files (~10 min)\n- 5.2 Locals: name an expression once (~6 min)\n- 5.3 String, number and bool variables (~8 min)\n- 5.4 Collections: list, set and tuple (~10 min)\n- 5.5 Structures: map, object, any and optional attributes (~12 min)\n- 5.6 Outputs: share results (~6 min)\n- 5.7 Variable validation and sensitive values (~8 min)\n- 5.8 Variables in practice on the cloud (~12 min)\n\n## Module 6: The console and functions\nThe owner's terraform console method: try every function before using it.\n\n- 6.1 terraform console: test expressions safely (~10 min)\n- 6.2 count, length and element (~10 min)\n- 6.3 split and join (~6 min)\n- 6.4 lookup and try: safe access to maps and objects (~8 min)\n- 6.5 contains and conditional expressions (~10 min)\n- 6.6 yamldecode: keep configuration in YAML (~7 min)\n- 6.7 Splat expressions (~6 min)\n\n## Module 7: Meta-arguments and lifecycle\nLoops, ordering, lifecycle rules and conditions, plus bootstrapping servers.\n\n- 7.1 Loops: count, for_each and dynamic blocks (~14 min)\n- 7.2 depends_on: hidden dependencies (~6 min)\n- 7.3 Lifecycle rules: create_before_destroy, prevent_destroy, ignore_changes (~10 min)\n- 7.4 Preconditions, postconditions and check blocks (~10 min)\n- 7.5 Provider aliases: several regions and subscriptions (~8 min)\n- 7.6 Bootstrap servers: user data and cloud-init (~8 min)\n- 7.7 Provisioners and terraform_data: the last resort (~10 min)\n\n## Module 8: State\nThe state file, remote state with locking, imports, refactoring and secrets.\n\n- 8.1 The state file: current vs desired state (~8 min)\n- 8.2 Remote state with locking (~14 min)\n- 8.3 Change and delete resources safely (~10 min)\n- 8.4 Import existing resources (~12 min)\n- 8.5 Refactor without destroying: moved and removed blocks (~10 min)\n- 8.6 State commands: list, show, mv, rm and pull (~8 min)\n- 8.7 Read another stack's outputs: terraform_remote_state (~10 min)\n- 8.8 Keep secrets out of state: ephemeral values and write-only arguments (~10 min)\n\n## Module 9: Environments and accounts\nDev, staging and prod: workspaces, folders, accounts and Terragrunt.\n\n- 9.1 Workspaces (~8 min)\n- 9.2 Several environments and accounts (~12 min)\n- 9.3 One folder per environment (~10 min)\n\n## Module 10: Modules\nUse, write, version and publish modules.\n\n- 10.1 What modules are and how to call them (~10 min)\n- 10.2 Use registry modules (~12 min)\n- 10.3 Write your own network module (~15 min)\n- 10.4 Version, source and publish modules (~10 min)\n- 10.5 Compose modules: network, compute and data (~12 min)\n\n## Module 11: Projects from the owner's deck\nThe owner's module projects, each a real requirement list turned into a tested module.\n\n- 11.1 Project: a production-style network (~15 min)\n- 11.2 Project: virtual machines and a secure jump host (~15 min)\n- 11.3 Project: firewall rules and a container registry with loops (~12 min)\n- 11.4 Project: a database with secrets done right (~15 min)\n- 11.5 Project: a state backend module with replication (~12 min)\n- 11.6 Project: TLS certificates and DNS (~10 min)\n- 11.7 Project: Jenkins on the cloud with an agent (~15 min)\n\n## Module 12: Code quality, testing and policy\nProve the code before anyone applies it: linting, tests and policy as code.\n\n- 12.1 fmt, validate and TFLint before every commit (~10 min)\n- 12.2 Test modules with terraform test (~14 min)\n- 12.3 Policy as code: Checkov, OPA and Sentinel (~12 min)\n\n## Module 13: CI/CD and team workflows\nTerraform in pipelines without stored cloud keys; HCP Terraform, Jenkins, Packer and upgrades.\n\n- 13.1 GitHub Actions with OIDC: plan on pull request, apply on approval (~18 min)\n- 13.2 HCP Terraform: remote runs, variable sets and dynamic credentials (~15 min)\n- 13.3 Terraform in Jenkins pipelines (~12 min)\n- 13.4 Machine images with Packer (~14 min)\n- 13.5 Upgrade Terraform and providers safely (~12 min)\n- 13.6 OpenTofu: what changes and how to try it (~8 min)\n\n## Module 14: AI-Powered Terraform\nAI drafts, Terraform and a person verify: writing, explaining, testing and reviewing infrastructure code with AI.\n\n- 14.1 AI drafts, Terraform verifies: the rules of AI-assisted IaC (~8 min)\n- 14.2 Prompt AI to write HCL: poor vs professional prompts (~14 min)\n- 14.3 AI explains plans and errors (and when it is wrong) (~12 min)\n- 14.4 AI writes tests and refactors modules with moved blocks (~14 min)\n- 14.5 The Terraform MCP server: an agent that reads current docs (~12 min)\n- 14.6 AI review of a pull request's plan in GitHub Actions (~15 min)\n- 14.7 An AI-generated module through the full gate (~12 min)\n\n## Module 15: Terraform for AI infrastructure\nBuild the AI platforms of the AI masterclasses as code: models, RAG, guardrails and agents.\n\n- 15.1 AI platform foundations as code: model access, identities and logging (~12 min)\n- 15.2 A RAG stack as code (~18 min)\n- 15.3 Guardrails as code (~10 min)\n- 15.4 Agents as code (~15 min)\n\n## Module 16: Terraform at scale with Terragrunt\nAdvanced part (owner 2026-11-28: \"terragrunt should be added into AWS and Azure terraform course ... as it is part of terraform\"): the owner's Terragrunt lessons on Terragrunt 1.x, after modules, state, environments and CI, before the capstone.\n\n- 16.1 Why Terragrunt, and installing Terragrunt 1.x (~9 min)\n- 16.2 Units, root.hcl, include, inputs and the common.yaml convention (~12 min)\n- 16.3 Generate blocks and the Terragrunt CLI (~10 min)\n- 16.4 Generated remote state with native locking (~12 min)\n- 16.5 Dependencies, mock outputs and run --all (~12 min)\n- 16.6 The live layout: environments, accounts and subscriptions (~14 min)\n- 16.7 Catalogs and stacks (~14 min)\n- 16.8 Terragrunt in CI: affected units and environment approvals (~14 min)\n- 16.9 AI review of a Terragrunt change: the dependent-units blast radius (~12 min)\n- 16.10 Day-2 with Terragrunt: drift, upgrades and safe destroy (~12 min)\n\n## Module 17: Kubernetes with Terraform\nThe owner's EKS projects and their AKS mirror. The costliest module: record each cluster session in one sitting and destroy it right after.\n\n- 17.1 A managed Kubernetes control plane module (~15 min)\n- 17.2 Node groups: simple, blue-green and spot (~15 min)\n- 17.3 Serverless and mixed capacity (~12 min)\n- 17.4 Cluster access: identities and RBAC (~12 min)\n- 17.5 Cluster add-ons with Terraform and Helm (~18 min)\n\n## Module 18: Capstone: an enterprise platform\nEverything together: two environments, remote state, modules, tests, policy, AI review and a gated pipeline.\n\n- 18.1 Capstone design: environments, state, modules and pipeline (~10 min)\n- 18.2 Build the modules and environments (~20 min)\n- 18.3 The pipeline: OIDC, tests, policy, AI review and approval (~18 min)\n- 18.4 Operate it: drift, promotion and destroy (~12 min)\n- 18.5 Course wrap-up, final assessment and what to learn next (~6 min)\n\nEvery lab ends with `terraform destroy` and a check that nothing is left. AI drafts; fmt, validate, tests, policy, the plan and a person verify. Nothing is ever applied automatically."
-        }
-      ]
-    },
     {
       "title": "Why Infrastructure as Code",
       "lessons": [
@@ -93,9 +82,209 @@
     }
   ],
   "notes": [
-    "Owner 2026-11-28: create as a PRIVATE DRAFT so the owner can review the page; never submit until the owner says so.",
+    "Owner 2026-11-28: public \"Coming soon\" course (labelled, no purchase, notify-me), publisher support for `roadmap` and `course.comingSoon` comes from branch feat/coming-soon. `roadmap` = the full planned modules and lessons; `sections` = recorded, validated lessons only (no placeholders).",
     "Cover editorial-terraform-aws (owner's pick: option C) and share template terraform-aws live on branch feat/k9s-covers, not deployed yet: until then the cover step reports 'no cover template found' and the course keeps the platform default; share is left out of the plan because the publisher only accepts the deployed share templates.",
-    "Category: the planned infrastructure-as-code category does not exist in production yet; cloud-ai is used until the owner creates it.",
-    "Only recorded lessons are listed; the full 19-module plan is the Course roadmap text lesson (no empty placeholder lessons)."
+    "Category: the planned infrastructure-as-code category does not exist in production yet; cloud-ai is used until the owner creates it."
+  ],
+  "roadmap": [
+    {
+      "module": "Module 0: Welcome and safe set-up",
+      "lessons": [
+        "Course introduction: what you will build and how to learn here",
+        "Your training account, safely: budgets, MFA and the cleanup habit"
+      ]
+    },
+    {
+      "module": "Module 1: Why Infrastructure as Code",
+      "lessons": [
+        "From click-ops to code: how infrastructure used to be managed",
+        "What IaC is and why it pays off",
+        "IaC tools compared: Terraform, OpenTofu, CloudFormation, Bicep and Pulumi"
+      ]
+    },
+    {
+      "module": "Module 2: Set up your workstation",
+      "lessons": [
+        "VS Code and the Terraform extensions",
+        "Install Terraform the right way: versions, tfenv and Docker",
+        "Your cloud CLI and credentials"
+      ]
+    },
+    {
+      "module": "Module 3: The Terraform language and workflow",
+      "lessons": [
+        "HCL: blocks, arguments and resources",
+        "The core workflow: init, fmt, validate, plan, apply, destroy",
+        "Comments and code style",
+        "Terraform files and project layout",
+        "Providers and version constraints",
+        "The dependency lock file",
+        "Your first resources on the cloud"
+      ]
+    },
+    {
+      "module": "Module 4: References, data sources and naming",
+      "lessons": [
+        "Resource references: connect resources together",
+        "Data sources: read what already exists",
+        "Interpolation and the format function",
+        "Tags: merge, default tags and a tagging standard"
+      ]
+    },
+    {
+      "module": "Module 5: Variables and outputs",
+      "lessons": [
+        "Input variables, types and .tfvars files",
+        "Locals: name an expression once",
+        "String, number and bool variables",
+        "Collections: list, set and tuple",
+        "Structures: map, object, any and optional attributes",
+        "Outputs: share results",
+        "Variable validation and sensitive values",
+        "Variables in practice on the cloud"
+      ]
+    },
+    {
+      "module": "Module 6: The console and functions",
+      "lessons": [
+        "terraform console: test expressions safely",
+        "count, length and element",
+        "split and join",
+        "lookup and try: safe access to maps and objects",
+        "contains and conditional expressions",
+        "yamldecode: keep configuration in YAML",
+        "Splat expressions"
+      ]
+    },
+    {
+      "module": "Module 7: Meta-arguments and lifecycle",
+      "lessons": [
+        "Loops: count, for_each and dynamic blocks",
+        "depends_on: hidden dependencies",
+        "Lifecycle rules: create_before_destroy, prevent_destroy, ignore_changes",
+        "Preconditions, postconditions and check blocks",
+        "Provider aliases: several regions and subscriptions",
+        "Bootstrap servers: user data and cloud-init",
+        "Provisioners and terraform_data: the last resort"
+      ]
+    },
+    {
+      "module": "Module 8: State",
+      "lessons": [
+        "The state file: current vs desired state",
+        "Remote state with locking",
+        "Change and delete resources safely",
+        "Import existing resources",
+        "Refactor without destroying: moved and removed blocks",
+        "State commands: list, show, mv, rm and pull",
+        "Read another stack's outputs: terraform_remote_state",
+        "Keep secrets out of state: ephemeral values and write-only arguments"
+      ]
+    },
+    {
+      "module": "Module 9: Environments and accounts",
+      "lessons": [
+        "Workspaces",
+        "Several environments and accounts",
+        "One folder per environment"
+      ]
+    },
+    {
+      "module": "Module 10: Modules",
+      "lessons": [
+        "What modules are and how to call them",
+        "Use registry modules",
+        "Write your own network module",
+        "Version, source and publish modules",
+        "Compose modules: network, compute and data"
+      ]
+    },
+    {
+      "module": "Module 11: Projects from the owner's deck",
+      "lessons": [
+        "Project: a production-style network",
+        "Project: virtual machines and a secure jump host",
+        "Project: firewall rules and a container registry with loops",
+        "Project: a database with secrets done right",
+        "Project: a state backend module with replication",
+        "Project: TLS certificates and DNS",
+        "Project: Jenkins on the cloud with an agent"
+      ]
+    },
+    {
+      "module": "Module 12: Code quality, testing and policy",
+      "lessons": [
+        "fmt, validate and TFLint before every commit",
+        "Test modules with terraform test",
+        "Policy as code: Checkov, OPA and Sentinel"
+      ]
+    },
+    {
+      "module": "Module 13: CI/CD and team workflows",
+      "lessons": [
+        "GitHub Actions with OIDC: plan on pull request, apply on approval",
+        "HCP Terraform: remote runs, variable sets and dynamic credentials",
+        "Terraform in Jenkins pipelines",
+        "Machine images with Packer",
+        "Upgrade Terraform and providers safely",
+        "OpenTofu: what changes and how to try it"
+      ]
+    },
+    {
+      "module": "Module 14: AI-Powered Terraform",
+      "lessons": [
+        "AI drafts, Terraform verifies: the rules of AI-assisted IaC",
+        "Prompt AI to write HCL: poor vs professional prompts",
+        "AI explains plans and errors (and when it is wrong)",
+        "AI writes tests and refactors modules with moved blocks",
+        "The Terraform MCP server: an agent that reads current docs",
+        "AI review of a pull request's plan in GitHub Actions",
+        "An AI-generated module through the full gate"
+      ]
+    },
+    {
+      "module": "Module 15: Terraform for AI infrastructure",
+      "lessons": [
+        "AI platform foundations as code: model access, identities and logging",
+        "A RAG stack as code",
+        "Guardrails as code",
+        "Agents as code"
+      ]
+    },
+    {
+      "module": "Module 16: Terraform at scale with Terragrunt",
+      "lessons": [
+        "Why Terragrunt, and installing Terragrunt 1.x",
+        "Units, root.hcl, include, inputs and the common.yaml convention",
+        "Generate blocks and the Terragrunt CLI",
+        "Generated remote state with native locking",
+        "Dependencies, mock outputs and run --all",
+        "The live layout: environments, accounts and subscriptions",
+        "Catalogs and stacks",
+        "Terragrunt in CI: affected units and environment approvals",
+        "AI review of a Terragrunt change: the dependent-units blast radius",
+        "Day-2 with Terragrunt: drift, upgrades and safe destroy"
+      ]
+    },
+    {
+      "module": "Module 17: Kubernetes with Terraform",
+      "lessons": [
+        "A managed Kubernetes control plane module",
+        "Node groups: simple, blue-green and spot",
+        "Serverless and mixed capacity",
+        "Cluster access: identities and RBAC",
+        "Cluster add-ons with Terraform and Helm"
+      ]
+    },
+    {
+      "module": "Module 18: Capstone: an enterprise platform",
+      "lessons": [
+        "Capstone design: environments, state, modules and pipeline",
+        "Build the modules and environments",
+        "The pipeline: OIDC, tests, policy, AI review and approval",
+        "Operate it: drift, promotion and destroy",
+        "Course wrap-up, final assessment and what to learn next"
+      ]
+    }
   ]
 }
