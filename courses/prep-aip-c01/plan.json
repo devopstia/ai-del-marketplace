@@ -25,7 +25,7 @@
     "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nThis course prepares you for the **AWS Certified Generative AI Developer – Professional (AIP-C01)** exam. It starts where the exam starts: we open the official certification page and exam guide together, then teach **every published exam objective**, domain by domain, with real demonstrations, a practice set after each domain and two timed mock exams written by us.\n\n**Who it's for:** Advanced: builders with production experience on AWS who implement generative AI. AWS recommends 2+ years building applications and 1 year of hands-on GenAI.\n\n**The exam (official facts, checked 2026-11-28):** 180 minutes · 75 questions (65 scored, 10 unscored) · scaled score 100–1,000, pass 750 · 300 USD. Always confirm on the official page before you book.\n\n*Independent course by DevOps Easy Learning. Not affiliated with, sponsored or endorsed by Amazon Web Services or Microsoft. AWS and Microsoft names are used only to identify the exams. No pass guarantee; all practice questions are written by us, never taken from real exams.*",
     "level": "advanced",
     "language": "en",
-    "categorySlug": "cloud-ai",
+    "categorySlug": "certification-prep",
     "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
@@ -38,7 +38,12 @@
       "Advanced level. A free AWS account with a budget alert for the labs."
     ],
     "priceCents": 4999,
-    "comingSoon": true
+    "comingSoon": true,
+    "cover": "blueprint-prep-aip-c01",
+    "share": {
+      "template": "prep-aip-c01",
+      "headline": "AWS Certified Generative AI Developer – Professional"
+    }
   },
   "related": [],
   "notes": [

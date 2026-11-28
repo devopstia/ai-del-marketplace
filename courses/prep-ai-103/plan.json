@@ -25,7 +25,7 @@
     "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nThis course prepares you for the **Microsoft Azure AI Apps and Agents Developer Associate (AI-103)** exam. It starts where the exam starts: we open the official certification page and exam guide together, then teach **every published exam objective**, domain by domain, with real demonstrations, a practice set after each domain and two timed mock exams written by us.\n\n**Who it's for:** Intermediate: developers and DevOps engineers who build AI apps and agents on Azure and can read Python.\n\n**The exam (official facts, checked 2026-11-28):** Passing score 700 · price and length vary by country (shown on the official page) · associate certifications renew yearly with a free online assessment. Always confirm on the official page before you book.\n\n*Independent course by DevOps Easy Learning. Not affiliated with, sponsored or endorsed by Amazon Web Services or Microsoft. AWS and Microsoft names are used only to identify the exams. No pass guarantee; all practice questions are written by us, never taken from real exams.*",
     "level": "intermediate",
     "language": "en",
-    "categorySlug": "cloud-ai",
+    "categorySlug": "certification-prep",
     "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
@@ -38,7 +38,12 @@
       "Intermediate level. A free Azure account with a budget alert for the labs."
     ],
     "priceCents": 4999,
-    "comingSoon": true
+    "comingSoon": true,
+    "cover": "blueprint-prep-ai-103",
+    "share": {
+      "template": "prep-ai-103",
+      "headline": "Microsoft Azure AI Apps and Agents Developer Associate"
+    }
   },
   "related": [],
   "notes": [

@@ -236,3 +236,10 @@ Re-check every objective on the official pages before recording, every 6 months,
 - Category: new `certification-prep` or keep `cloud-ai`.
 - Approve the four courses (and prices $29.99 / $29.99 / $49.99 / $49.99).
 - Build the timed-mock feature.
+
+
+## Owner approval (2026-11-28)
+Owner: "all approved": the four prep courses at $29.99 (AIF-C01), $29.99 (AI-901), $49.99 (AIP-C01), $49.99 (AI-103), their
+covers (blueprint-prep-*) and banners (prep-*), and a new category **Certification Prep** (`certification-prep`). Module 0
+browser walkthroughs and four full-length mock exams per course are standard (COURSE_STANDARD §4b, AGENTS rule 44). The
+courses go on the site as Coming soon; production follows the waves.
