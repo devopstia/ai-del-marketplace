@@ -438,6 +438,13 @@
           "short": "Eval gate in CI"
         },
         {
+          "folder": "26-llmops/09-llmops-09-rag-evaluation-ragas",
+          "title": "Evaluate a RAG system with Ragas: retrieval or generation?",
+          "summary": "Score a RAG app per question with Ragas (context recall, faithfulness): TOP_K=1 blocks on retrieval even though the average looks fine, TOP_K=3 passes; diagnose low recall vs low faithfulness and fix the right layer.",
+          "preview": false,
+          "short": "RAG eval with Ragas"
+        },
+        {
           "folder": "08-ai-production/19-r1-llmops-day-to-day",
           "title": "LLMOps day to day: what you manage once an AI app is live",
           "summary": "What changes from classic ML, and what you manage every day: prompts as production configuration, model versions, evaluation, knowledge freshness, cost, latency and feedback.",
