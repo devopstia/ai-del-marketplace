@@ -524,7 +524,7 @@ export class LearningService {
     // An earned certificate is kept for good: new lessons or the end of the access period never take it away.
     const existing = await this.prisma.certificate.findUnique({ where: { userId_courseId: { userId: user.id, courseId: c.id } } });
     if (existing) return existing;
-    if ((await this.access(user, c)) !== 'enrolled') throw forbidden('Only enrolled students earn certificates', 'not_enrolled');
+    if (!(await this.earnsCertificate(user, c))) throw forbidden('Only enrolled students earn certificates', 'not_enrolled');
     const p = await this.progressFor(user.id, c.id);
     if (p.total === 0 || p.completed < p.total) throw conflict(`Complete every lecture first (${p.completed}/${p.total})`, 'not_complete');
     return this.issue(user.id, c.id);
@@ -569,12 +569,23 @@ export class LearningService {
    * Automatic issuance (owner 2026-11-27): the moment an enrolled learner has completed every lesson, the certificate is
    * created (code, date, verification record); nobody has to request or sign it. Returns its code, or null.
    */
+  /**
+   * A certificate is earned by the learner's own active enrolment, whatever other roles they hold: an admin or super
+   * admin who enrolled and finished gets one (access() answers 'admin' first, so it can't be used here). A course's
+   * own instructor never certifies themselves; an admin without an enrolment never gets one.
+   */
+  private async earnsCertificate(user: AuthUser, course: { id: string; instructorId: string }) {
+    if (course.instructorId === user.id) return false;
+    const e = await this.prisma.enrollment.findUnique({ where: { userId_courseId: { userId: user.id, courseId: course.id } } });
+    return hasAccess(e);
+  }
+
   private async issueIfComplete(user: AuthUser, courseId: string, progress: { total: number; completed: number }) {
     if (progress.total === 0 || progress.completed < progress.total) return null;
     const existing = await this.prisma.certificate.findUnique({ where: { userId_courseId: { userId: user.id, courseId } }, select: { code: true } });
     if (existing) return existing.code;
     const c = await this.prisma.course.findUnique({ where: { id: courseId }, select: { id: true, instructorId: true } });
-    if (!c || (await this.access(user, c)) !== 'enrolled') return null;
+    if (!c || !(await this.earnsCertificate(user, c))) return null;
     return (await this.issue(user.id, courseId)).code;
   }
 
