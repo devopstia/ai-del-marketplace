@@ -48,6 +48,8 @@ describe('night-blueprint family (owner 2026-11-27)', () => {
     ['blueprint-ai', 'Introduction to AI for DevOps', 'Artificial Intelligence'],
     ['blueprint-vscode', 'VS Code Masterclass for DevOps and AI', 'Visual Studio Code'],
     ['blueprint-n8n', 'AI-Powered DevOps Automation with n8n', 'n8n · Automation'],
+    ['blueprint-k9s', 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', 'K9s · Kubernetes'],
+    ['blueprint-k9s-keys', 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', 'K9s · Kubernetes'],
   ];
   const out = process.env.COVER_SAMPLES_DIR;
 
@@ -89,6 +91,7 @@ describe('light-editorial family, the approved alternative (owner 2026-11-27)', 
     ['editorial-ai', 'Introduction to AI for DevOps', 'Artificial Intelligence'],
     ['editorial-vscode', 'VS Code Masterclass for DevOps and AI', 'Visual Studio Code'],
     ['editorial-n8n', 'AI-Powered DevOps Automation with n8n', 'n8n · Automation'],
+    ['editorial-k9s', 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', 'K9s · Kubernetes'],
   ];
   const out = process.env.COVER_SAMPLES_DIR;
 
@@ -127,5 +130,28 @@ describe('light-editorial family, the approved alternative (owner 2026-11-27)', 
       expect(keys[0]).toMatch(/^blueprint-/);
       expect(keys[1]).toMatch(/^editorial-/);
     }
+  });
+});
+
+describe('free-course tag (K9s brief 2026-11-28)', () => {
+  const title = 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting';
+  const out = process.env.K9S_OUT;
+  it.each(['blueprint-k9s', 'editorial-k9s', 'blueprint-k9s-keys'])('%s draws FREE COURSE only for free courses, readable at 4.5:1', (key) => {
+    const t = BUILT_IN_TEMPLATES.find((x) => x.key === key)!;
+    const spec = { layout: t.layout, palette: PALETTES[t.palette], motif: t.motif };
+    expect(coverSvg(spec, { title, topic: 'K9s · Kubernetes', free: true })).toContain('FREE COURSE');
+    expect(coverSvg(spec, { title, topic: 'K9s · Kubernetes' })).not.toContain('FREE COURSE');
+    expect(coverSvg(spec, { title, topic: 'K9s · Kubernetes', free: true })).not.toMatch(/<image|href=/);
+    if (out) {
+      writeFileSync(join(out, `${key}-free.png`), coverPng(spec, { title, topic: 'K9s · Kubernetes', free: true }));
+      writeFileSync(join(out, `${key}-free-320.png`), coverPng(spec, { title, topic: 'K9s · Kubernetes', free: true }, 320));
+      writeFileSync(join(out, `${key}.png`), coverPng(spec, { title, topic: 'K9s · Kubernetes' }));
+    }
+  });
+  it('tag colours reach 4.5:1', () => {
+    expect(contrast('#0b1030', '#3fcf92')).toBeGreaterThanOrEqual(4.5);
+    expect(contrast('#ffffff', '#0f7a4f')).toBeGreaterThanOrEqual(4.5);
+    expect(contrast(readableAccent(PALETTES['k9s-mint'].a), '#f7f8fc')).toBeGreaterThanOrEqual(4.5);
+    expect(contrast(PALETTES['k9s-mint'].b, '#0b1030')).toBeGreaterThanOrEqual(4.5);
   });
 });

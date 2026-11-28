@@ -24,6 +24,9 @@ export const MOTIFS = [
   'waves', 'blueprint', 'stripes', 'shapes', 'arcs', 'dotgrid', 'blocks', 'minimal',
   // Technology symbols for the night-blueprint family: ORIGINAL drawings, never third-party logos (owner 2026-11-27).
   'cloud-chip', 'cloud-nodes', 'neural-net', 'editor', 'flow-ai',
+  // K9s Masterclass (2026-11-28): a terminal showing a live resource list over key caps, and a cluster of key caps.
+  // Original drawings: never the K9s dog or the Kubernetes wheel.
+  'k9s-term', 'k9s-keys',
 ] as const;
 export type Motif = (typeof MOTIFS)[number];
 
@@ -60,6 +63,7 @@ export const PALETTES = {
   'ai-violet': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#8b7bff', b: '#3db1ec', tone: 'dark' },
   'code-blue': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#1f9cf0', b: '#5cc0ff', tone: 'dark' },
   'n8n-coral': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#ff6d5a', b: '#ff9f8f', tone: 'dark' },
+  'k9s-mint': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#2fd4a5', b: '#8af0d2', tone: 'dark' },
 } as const satisfies Record<string, Palette>;
 export type PaletteKey = keyof typeof PALETTES;
 
@@ -85,6 +89,7 @@ export const BLUEPRINT_TOPICS = {
   ai: ['ai-fundamentals', 'ai-foundations'],
   vscode: ['developer-tools', 'vscode'],
   n8n: ['automation-n8n'],
+  k9s: ['kubernetes-tools', 'k9s'],
 } as const;
 
 export const BUILT_IN_TEMPLATES: TemplateDef[] = [
@@ -100,6 +105,10 @@ export const BUILT_IN_TEMPLATES: TemplateDef[] = [
   { key: 'editorial-ai', name: 'Light editorial · AI', layout: 'light-editorial', palette: 'ai-violet', motif: 'neural-net', topics: [...BLUEPRINT_TOPICS.ai], sort: 8 },
   { key: 'editorial-vscode', name: 'Light editorial · VS Code', layout: 'light-editorial', palette: 'code-blue', motif: 'editor', topics: [...BLUEPRINT_TOPICS.vscode], sort: 9 },
   { key: 'editorial-n8n', name: 'Light editorial · n8n', layout: 'light-editorial', palette: 'n8n-coral', motif: 'flow-ai', topics: [...BLUEPRINT_TOPICS.n8n], sort: 10 },
+  // K9s (CR-520, options for the owner): A = blueprint-k9s, B = editorial-k9s, C = blueprint-k9s-keys.
+  { key: 'blueprint-k9s', name: 'Night blueprint · K9s', layout: 'night-blueprint', palette: 'k9s-mint', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 11 },
+  { key: 'editorial-k9s', name: 'Light editorial · K9s', layout: 'light-editorial', palette: 'k9s-mint', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 12 },
+  { key: 'blueprint-k9s-keys', name: 'Night blueprint · K9s keys', layout: 'night-blueprint', palette: 'k9s-mint', motif: 'k9s-keys', topics: [...BLUEPRINT_TOPICS.k9s], sort: 13 },
   { key: 'loop-midnight', name: 'Loop', layout: 'statement', palette: 'midnight', motif: 'loop', topics: ['devops', 'ai-for-devops', 'general'] },
   { key: 'pipeline-ocean', name: 'Pipeline', layout: 'band', palette: 'ocean', motif: 'pipeline', topics: ['cicd-gitops', 'devops'] },
   { key: 'neural-aurora', name: 'Neural', layout: 'split', palette: 'aurora', motif: 'neural', topics: ['ai-foundations', 'ai-for-devops', 'mcp-agents'] },
@@ -168,5 +177,6 @@ const GROUPS: Record<Motif, TemplateGroup> = {
   server: 'it', database: 'it', network: 'it', api: 'it', container: 'it', terminal: 'it', hexgrid: 'it', cloud: 'it', shield: 'it',
   loop: 'devops', pipeline: 'devops', gitbranch: 'devops', graph: 'devops', orbit: 'devops',
   'cloud-chip': 'ai', 'cloud-nodes': 'ai', 'neural-net': 'ai', editor: 'it', 'flow-ai': 'devops',
+  'k9s-term': 'it', 'k9s-keys': 'it',
 };
 export const groupOf = (m: Motif): TemplateGroup => GROUPS[m];

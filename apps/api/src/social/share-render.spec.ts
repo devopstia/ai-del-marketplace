@@ -116,3 +116,25 @@ describe('sharing banners', () => {
     await expect(normaliseUpload(Buffer.from('not an image'))).rejects.toThrow(/image/);
   });
 });
+
+describe('K9s Masterclass banner (CR-520)', () => {
+  it('renders the free K9s course banner in pro, under 300 KB, text in the safe area', async () => {
+    const t = SHARE_TEMPLATES.find((x) => x.key === 'k9s')!;
+    expect(defaultTemplateFor('k9s').key).toBe('k9s');
+    const input = courseBannerInput({
+      title: 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting',
+      headline: 'K9s Masterclass',
+      subtitle: 'Master the shortcuts, navigate clusters fast, troubleshoot faster. Five cheat sheets included.',
+      topic: 'K9s · Kubernetes', free: true, lessons: 12, durationSec: 87 * 60, others: [], chips: ['Shortcuts', 'Navigation', 'Troubleshooting', 'Cheat sheets'],
+    }, 'pro', t);
+    const { svg, boxes } = bannerSvg(input);
+    expect(inside(boxes)).toEqual([]);
+    expect(svg).toContain('FREE COURSE');
+    const img = await bannerImage(input);
+    expect(img.buf.length).toBeLessThanOrEqual(MAX_BYTES);
+    if (process.env.K9S_OUT) {
+      writeFileSync(join(process.env.K9S_OUT, `k9s-banner-pro.${img.ext}`), img.buf);
+      for (const fam of ['marketplace', 'enterprise'] as const) { const im = await bannerImage(courseBannerInput({ title: 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', headline: 'K9s Masterclass', subtitle: 'Master the shortcuts, navigate clusters fast, troubleshoot faster. Five cheat sheets included.', topic: 'K9s · Kubernetes', free: true, lessons: 12, durationSec: 87 * 60, others: [], chips: ['Shortcuts', 'Navigation', 'Troubleshooting', 'Cheat sheets'] }, fam, t)); writeFileSync(join(process.env.K9S_OUT, `k9s-banner-${fam}.${im.ext}`), im.buf); }
+    }
+  });
+});

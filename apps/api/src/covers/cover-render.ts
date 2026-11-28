@@ -591,6 +591,41 @@ export function motifSvg(m: Motif, b: Box, p: Palette): string {
       const boxes = ([[-80, 0], [0, -40], [0, 40], [80, 0]] as [number, number][]).map(([x, y]) => `<rect x="${x - 22}" y="${y - 22}" width="44" height="44" rx="12" fill="#11163a" stroke="${a}" stroke-width="5"/>`).join('');
       return `<g transform="translate(${cx} ${cy}) scale(${s})">${boxes}<path d="M-58,0 C-30,0 -30,-40 -22,-40 M-58,0 C-30,0 -30,40 -22,40 M22,-40 C50,-40 50,0 58,0 M22,40 C50,40 50,0 58,0" fill="none" stroke="${c}" stroke-width="5"/><circle cx="0" cy="-40" r="9" fill="${a}"/><circle cx="0" cy="40" r="9" fill="${c}"/><text x="80" y="8" text-anchor="middle" font-family="${FAMILY}" font-weight="800" font-size="20" fill="${a}">AI</text></g>`;
     }
+    case 'k9s-term': {
+      // A terminal window with a live resource list (one row selected, one failing) above four key caps.
+      const s = u / 266;
+      const rows = [[-34, 'ok', 84], [-14, 'sel', 70], [6, 'bad', 92], [26, 'ok', 60]] as const;
+      const list = rows.map(([y, st, w]) => {
+        const sel = st === 'sel' ? `<rect x="-88" y="${y - 8}" width="176" height="17" rx="4" fill="${a}" fill-opacity="0.22"/>` : '';
+        const dot = st === 'bad' ? '#ff6b6b' : a;
+        return `${sel}<circle cx="-76" cy="${y}" r="5" fill="${dot}"/><rect x="-64" y="${y - 4}" width="${w}" height="8" rx="4" fill="${c}" fill-opacity="${st === 'sel' ? 1 : 0.62}"/><rect x="${w - 52}" y="${y - 4}" width="22" height="8" rx="4" fill="${dot}" fill-opacity="0.85"/><rect x="52" y="${y - 4}" width="30" height="8" rx="4" fill="${c}" fill-opacity="0.35"/>`;
+      }).join('');
+      const caps = [':', '/', 'l', 'd'].map((k, i) => {
+        const x = -87 + i * 46;
+        return `<rect x="${x}" y="62" width="36" height="36" rx="8" fill="${a}" fill-opacity="0.18" stroke="${a}" stroke-width="3"/><rect x="${x + 4}" y="65" width="28" height="25" rx="6" fill="#11163a"/><text x="${x + 18}" y="84" text-anchor="middle" font-family="${FAMILY}" font-weight="800" font-size="19" fill="${c}">${k}</text>`;
+      }).join('');
+      return `<g transform="translate(${cx} ${cy}) scale(${s})"><rect x="-100" y="-98" width="200" height="146" rx="14" fill="#0d122e" stroke="${a}" stroke-width="6"/><path d="M-100,-72 h200" stroke="${a}" stroke-width="3" stroke-opacity="0.55"/><text x="-84" y="-79" font-family="${FAMILY}" font-weight="800" font-size="15" fill="${a}">:pods</text><rect x="-34" y="-86" width="2.5" height="10" fill="${a}"/><rect x="30" y="-85" width="54" height="7" rx="3.5" fill="${c}" fill-opacity="0.35"/><rect x="-88" y="-60" width="40" height="6" rx="3" fill="${c}" fill-opacity="0.5"/><rect x="18" y="-60" width="30" height="6" rx="3" fill="${c}" fill-opacity="0.5"/>${list}${caps}</g>`;
+    }
+    case 'k9s-keys': {
+      // A cluster of key caps: the command key in the middle, six everyday keys around it, joined like nodes.
+      const s = u / 266;
+      const keys = ['l', 's', 'd', 'y', 'e', '/'];
+      const cap = (x: number, y: number, k: string, big: boolean) => {
+        const h = big ? 30 : 21;
+        return `<rect x="${x - h}" y="${y - h}" width="${h * 2}" height="${h * 2}" rx="${big ? 13 : 9}" fill="${a}" fill-opacity="${big ? 1 : 0.2}" stroke="${a}" stroke-width="${big ? 0 : 3}"/><rect x="${x - h + 5}" y="${y - h + 4}" width="${h * 2 - 10}" height="${h * 2 - 13}" rx="${big ? 9 : 6}" fill="${big ? '#0d122e' : '#11163a'}"/><text x="${x}" y="${y + (big ? 9 : 6)}" text-anchor="middle" font-family="${FAMILY}" font-weight="800" font-size="${big ? 30 : 20}" fill="${big ? a : c}">${k}</text>`;
+      };
+      let lines = '';
+      let caps = '';
+      keys.forEach((k, i) => {
+        const t = (Math.PI / 3) * i - Math.PI / 2;
+        const x = Math.round(Math.cos(t) * 74);
+        const y = Math.round(Math.sin(t) * 74);
+        const t2 = t + Math.PI / 3;
+        lines += `<line x1="${x}" y1="${y}" x2="${Math.round(Math.cos(t2) * 74)}" y2="${Math.round(Math.sin(t2) * 74)}" stroke="${c}" stroke-width="2.5" stroke-opacity="0.45" stroke-dasharray="5 6"/><line x1="0" y1="0" x2="${x}" y2="${y}" stroke="${a}" stroke-width="3" stroke-opacity="0.6"/>`;
+        caps += cap(x, y, k, false);
+      });
+      return `<g transform="translate(${cx} ${cy}) scale(${s})"><circle r="98" fill="${a}" fill-opacity="0.07" stroke="${a}" stroke-opacity="0.35" stroke-width="2"/>${lines}${caps}${cap(0, 0, ':', true)}</g>`;
+    }
     case 'container': {
       const s = u * 0.15;
       const iso = (x: number, y: number, col: string, op: number) => {
@@ -646,6 +681,20 @@ function layoutFrame(l: Layout, p: Palette): Frame {
 // ---------- the cover ----------
 export interface CoverSpec { layout: Layout; palette: Palette; motif: Motif }
 
+// ---------- the optional free-course tag (K9s brief 2026-11-28: a prominent FREE COURSE designation) ----------
+/** Input of a cover: the title, the topic label and, for free courses, the "FREE COURSE" tag (catalog families only). */
+export interface CoverInput { title: string; topic?: string | null; free?: boolean }
+/** Tag colours, the same greens as the sharing banners' free badge: dark text on mint (night), white on deep green (paper). */
+export const FREE_ON_DARK = { fill: '#3fcf92', fg: '#0b1030' };
+export const FREE_ON_LIGHT = { fill: '#0f7a4f', fg: '#ffffff' };
+function freeTag(x: number, y: number, h: number, look: { fill: string; fg: string }): string {
+  const size = h >= 44 ? 20 : 18;
+  const track = 0.08 * size;
+  const label = 'FREE COURSE';
+  const w = fonts().label.getAdvanceWidth(label, size, { kerning: true }) + track * (label.length - 1) + 36;
+  return `<rect x="${x}" y="${y}" width="${Math.round(w)}" height="${h}" rx="${h / 2}" fill="${look.fill}"/><text x="${x + 18}" y="${Math.round(y + h / 2 + size * 0.36)}" font-family="${FAMILY}" font-weight="800" font-size="${size}" letter-spacing="${track}" fill="${look.fg}">${label}</text>`;
+}
+
 // ---------- the night-blueprint family (owner 2026-11-27: "Mix A + C") ----------
 /** "AI for DevOps on AWS: From Fundamentals to Production" → title + subtitle; titles without ": " stay whole. */
 export function splitTitle(title: string): { main: string; sub: string | null } {
@@ -683,18 +732,21 @@ function catalogTitleBlock(title: string, X: number, W: number, ink: string, opt
   return { text, ruleY };
 }
 
-function nightBlueprintSvg(spec: CoverSpec, input: { title: string; topic?: string | null }): string {
+function nightBlueprintSvg(spec: CoverSpec, input: CoverInput): string {
   const p = spec.palette;
   const X = 80;
   const tf = fonts();
   const { text, ruleY } = catalogTitleBlock(input.title, X, 680, p.ink); // the title column ends well before the symbol
 
   let label = '';
+  let lx = X;
   if (input.topic) {
     const ls = 24;
     const lw = tf.label.getAdvanceWidth(input.topic, ls, { kerning: true }) + 40;
     label = `<rect x="${X}" y="72" width="${lw}" height="44" rx="22" fill="${p.b}" fill-opacity="0.16" stroke="${p.b}" stroke-width="2"/><text x="${X + 20}" y="101" font-family="${FAMILY}" font-weight="700" font-size="${ls}" fill="${p.b}">${esc(input.topic)}</text>`;
+    lx += lw + 12;
   }
+  if (input.free) label += freeTag(lx, 72, 44, FREE_ON_DARK);
   const markText = 'DevOps Easy Learning';
   const my = COVER_H - M + 4 - 28;
   const mark = `<g transform="translate(${X} ${my}) scale(${56 / 120})" fill="none" stroke-width="10" stroke-linecap="round"><path d="${LOOP}" stroke="url(#delmark)"/></g><text x="${X + 70}" y="${my + 22}" font-family="${FAMILY}" font-weight="700" font-size="24" fill="${p.ink}" fill-opacity="0.82">${markText}</text>`;
@@ -741,11 +793,12 @@ export function readableAccent(accent: string, ground = PAPER): string {
   return INK;
 }
 
-function lightEditorialSvg(spec: CoverSpec, input: { title: string; topic?: string | null }): string {
+function lightEditorialSvg(spec: CoverSpec, input: CoverInput): string {
   const p = spec.palette;
   const X = 80;
   const { text, ruleY } = catalogTitleBlock(input.title, X, 690, INK, { max: 74, oneLineMin: 54 });
-  const label = input.topic ? `<text x="${X}" y="120" font-family="${FAMILY}" font-weight="700" font-size="24" fill="${readableAccent(p.a)}">${esc(input.topic)}</text>` : '';
+  let label = input.topic ? `<text x="${X}" y="120" font-family="${FAMILY}" font-weight="700" font-size="24" fill="${readableAccent(p.a)}">${esc(input.topic)}</text>` : '';
+  if (input.free) label += freeTag(input.topic ? X + fonts().label.getAdvanceWidth(input.topic, 24, { kerning: true }) + 18 : X, 92, 38, FREE_ON_LIGHT);
   const my = COVER_H - M + 4 - 28;
   const mark = `<g transform="translate(${X} ${my}) scale(${56 / 120})" fill="none" stroke-width="10" stroke-linecap="round"><path d="${LOOP}" stroke="url(#delmark)"/></g><text x="${X + 70}" y="${my + 22}" font-family="${FAMILY}" font-weight="700" font-size="24" fill="${INK}" fill-opacity="0.86">DevOps Easy Learning</text>`;
   // The symbol sits in a dark ink circle, so motifs keep the dark-ground colours they were drawn for.
@@ -768,7 +821,7 @@ ${mark}
 }
 
 
-export function coverSvg(spec: CoverSpec, input: { title: string; topic?: string | null }): string {
+export function coverSvg(spec: CoverSpec, input: CoverInput): string {
   if (spec.layout === 'night-blueprint') return nightBlueprintSvg(spec, input);
   if (spec.layout === 'light-editorial') return lightEditorialSvg(spec, input);
   const p = spec.palette;
@@ -817,7 +870,7 @@ ${markSvg}
 }
 
 /** PNG of a cover at the given width (default the full 1280×720). */
-export function coverPng(spec: CoverSpec, input: { title: string; topic?: string | null }, width = COVER_W): Buffer {
+export function coverPng(spec: CoverSpec, input: CoverInput, width = COVER_W): Buffer {
   const svg = coverSvg(spec, input);
   const r = new Resvg(svg, {
     fitTo: { mode: 'width', value: width },

@@ -22,7 +22,7 @@ export const FAMILY_NAMES: Record<Family, string> = {
 };
 
 /** Symbols: cover motifs reused from covers/cover-render.ts plus five drawn for sharing banners in share-render.ts. */
-export const SHARE_SYMBOLS = ['neural-net', 'cloud-chip', 'cloud-nodes', 'editor', 'flow-ai', 'loop', 'tf-blocks', 'k8s-wheel', 'shield-lock', 'brackets', 'spark'] as const;
+export const SHARE_SYMBOLS = ['neural-net', 'cloud-chip', 'cloud-nodes', 'editor', 'flow-ai', 'loop', 'tf-blocks', 'k8s-wheel', 'shield-lock', 'brackets', 'spark', 'k9s-term'] as const;
 export type ShareSymbol = (typeof SHARE_SYMBOLS)[number];
 
 export interface ShareTemplate {
@@ -42,6 +42,8 @@ export const SHARE_TEMPLATES: ShareTemplate[] = [
   { key: 'azure', name: 'Azure', symbol: 'cloud-nodes', a: '#2f8ff0', b: '#6fb6ff', topics: ['ai-cloud-azure', 'azure'] },
   { key: 'terraform', name: 'Terraform', symbol: 'tf-blocks', a: '#8a5cf6', b: '#3db1ec', topics: ['terraform', 'infrastructure-as-code', 'iac'] },
   { key: 'kubernetes', name: 'Kubernetes', symbol: 'k8s-wheel', a: '#3a7bf0', b: '#58c3f2', topics: ['kubernetes', 'containers'] },
+  // K9s Masterclass (CR-520): the cover's original terminal-and-key-caps symbol, mint accent (never the K9s dog).
+  { key: 'k9s', name: 'K9s', symbol: 'k9s-term', a: '#14a37a', b: '#2fd4a5', topics: ['kubernetes-tools', 'k9s'] },
   { key: 'automation', name: 'Automation', symbol: 'flow-ai', a: '#ff6d5a', b: '#ff9f8f', topics: ['automation-n8n', 'automation'] },
   { key: 'software-dev', name: 'Software development', symbol: 'brackets', a: '#1f9cf0', b: '#5cc0ff', topics: ['developer-tools', 'vscode', 'programming', 'web-development'] },
   { key: 'cybersecurity', name: 'Security', symbol: 'shield-lock', a: '#14a37a', b: '#3fcf92', topics: ['security', 'devsecops', 'cybersecurity'] },
