@@ -39,3 +39,10 @@ production-readiness scorecard driven from red to green at the capstone.
 2. Category: existing **Cloud AI** or a new **AI Operations** category.
 3. Covers in the approved style (AGENTS rule 17), rendered after approval.
 4. GEN to confirm the 26-llmops/07–19 folder names for the LLMOps strand.
+
+
+## Owner approval (2026-11-28)
+Owner: "this looks good … price: $99.99" (review page https://claude.ai/artifact/2jkR4jty6YPWx7qWH8HcCt). Both courses
+approved as planned at **$99.99** each. Category: `cloud-ai` for now (the owner didn't ask for a new one). Covers: rendered
+in the approved night-blueprint style for the owner to see. Production follows the plan's waves; both courses go on the site
+as Coming soon.
