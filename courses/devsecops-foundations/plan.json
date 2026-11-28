@@ -1,0 +1,166 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "Security Fundamentals for DevSecOps and AI",
+    "subtitle": "What security really means, from passwords and padlocks to how teams build safe software and use AI safely. For complete beginners, free.",
+    "description": "What does \"secure\" really mean? In about 80 minutes, with everyday examples and no technical background needed, you'll learn how passwords, codes on your phone, padlocks in your browser, secret keys, updates and safe AI use protect people and companies, and how teams build software that stays safe.\n\n**Coming soon: this course is being recorded.** You can read the full curriculum below and press \"Notify me\" to get one email when it opens. Until then it can't be bought and nothing is charged.\n\n## What you'll learn\n- What security means: keeping things private, correct and available\n- Threats, weaknesses and risks, and why updates matter\n- Passwords, multi-factor sign-in and why secret keys must never be shared\n- Encryption, hashing and the padlock in your browser\n- Least privilege and Zero Trust, explained with a building\n- How DevSecOps adds safety at every step of building software\n- Using AI to understand security warnings, and what never to paste into it\n\n## Who it's for\nComplete beginners: no IT, coding or cloud experience needed. Everything happens in a web browser. If you later want a career in security engineering, the AI-Powered DevSecOps masterclasses on AWS and Azure are the next step.\n\n## Free, with a certificate\nShort lessons, simple quizzes, a printable glossary and checklist, and a certificate when you finish.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "security",
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain confidentiality, integrity and availability with everyday examples",
+      "Tell threats, vulnerabilities and risks apart",
+      "Use strong sign-in with multi-factor authentication",
+      "Understand encryption, hashing, certificates and the browser padlock",
+      "Keep passwords, keys and tokens secret",
+      "Apply least privilege and a simple security checklist at home and at work",
+      "Use AI to explain security warnings without sharing private data"
+    ],
+    "requirements": [
+      "A phone or computer with internet. Nothing else."
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Start here",
+      "lessons": [
+        {
+          "folder": "39-devsecops-foundations/00-intro-devsecops-foundations",
+          "title": "Welcome: what security is about, and what you'll be able to do",
+          "summary": "See the whole course and why security matters to everyone. Animated tour of the 12 lessons and the free certificate.",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "39-devsecops-foundations/01-dsf-what-security-means",
+          "title": "What security means, with everyday examples",
+          "summary": "Explain security with a house, a bank and a phone. Animated story: locks, keys, alarms and who has which key.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "39-devsecops-foundations/02-dsf-cia",
+          "title": "Keep it private, correct and available",
+          "summary": "Describe confidentiality, integrity and availability with everyday examples. Three short stories: a read message, a changed bank figure, a shop that won't open.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "39-devsecops-foundations/03-dsf-threats-risks",
+          "title": "Threats, weaknesses and risks: what's the difference?",
+          "summary": "Tell a threat, a vulnerability and a risk apart. A rainy day, a broken window and the chance of water damage, then the same idea for a website.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Who you are and what you can open",
+      "lessons": [
+        {
+          "folder": "39-devsecops-foundations/04-dsf-identity-mfa",
+          "title": "Proving who you are: passwords, codes on your phone and MFA",
+          "summary": "Explain authentication, authorization and multi-factor sign-in. Browser demo: switching on two-step sign-in for a free account (synthetic account).",
+          "planned": true
+        },
+        {
+          "folder": "39-devsecops-foundations/05-dsf-encryption-hashing",
+          "title": "Encryption, hashing and encoding: three different things",
+          "summary": "Know which one hides, which one fingerprints and which one only translates. Browser demo with safe sample text: Base64 is not secret; a hash changes with one letter.",
+          "planned": true
+        },
+        {
+          "folder": "39-devsecops-foundations/06-dsf-https-certificates",
+          "title": "The padlock in your browser: HTTPS and certificates",
+          "summary": "Read a website's certificate and know what the padlock does and doesn't promise. Browser demo: open the certificate of a real site, spot an expired test certificate on a training page.",
+          "planned": true
+        },
+        {
+          "folder": "39-devsecops-foundations/07-dsf-secrets-keys",
+          "title": "Passwords, secret keys and tokens: why they must never be shared",
+          "summary": "Explain why secret keys leak and how teams keep them out of messages and files. Story of a key pasted in a chat; a password manager shown with sample entries.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "How teams build safe software",
+      "lessons": [
+        {
+          "folder": "39-devsecops-foundations/08-dsf-least-privilege-zero-trust",
+          "title": "Only the keys you need: least privilege, layers and Zero Trust",
+          "summary": "Explain least privilege, defence in depth and Zero Trust with a building. Animated office building: badges, locked floors and checks at every door.",
+          "planned": true
+        },
+        {
+          "folder": "39-devsecops-foundations/09-dsf-vulnerabilities-updates",
+          "title": "Security updates, CVEs and why 'update now' matters",
+          "summary": "Explain what a CVE is and why updates fix weaknesses. Browser demo: read one public CVE entry in plain words.",
+          "planned": true
+        },
+        {
+          "folder": "39-devsecops-foundations/10-dsf-devsecops-lifecycle",
+          "title": "From idea to app: where DevSecOps adds safety at every step",
+          "summary": "Describe the secure delivery lifecycle without technical setup. Animated assembly line with checks at each station.",
+          "planned": true
+        },
+        {
+          "folder": "39-devsecops-foundations/11-dsf-ai-security-safe-use",
+          "title": "AI for security, and using AI safely",
+          "summary": "Use AI to explain a warning, and know what never to paste into it. Browser demo with ChatGPT (free plan): explain a sample security warning; privacy settings.",
+          "planned": true
+        },
+        {
+          "folder": "39-devsecops-foundations/12-dsf-checklist-next-steps",
+          "title": "Your everyday security checklist, final quiz and next steps",
+          "summary": "Apply a 10-point checklist at home and at work and choose a next course. Walk through the printable checklist; where the DevSecOps masterclasses start.",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "aie-2-safety",
+      "reason": "Using AI safely in everyday life, the gentle companion course"
+    },
+    {
+      "course": "devsecops-aws",
+      "reason": "The next step for a security career, on AWS"
+    },
+    {
+      "course": "devsecops-azure",
+      "reason": "The next step for a security career, on Azure"
+    }
+  ],
+  "notes": [
+    "Owner brief 2026-11-28: PLANNING ONLY; absolute-beginner level (§1a); Coming soon, free. Also an elective after AI for Everyone course 2.",
+    "Category `security` and the cover are owner decisions."
+  ],
+  "watchGroups": [
+    "39-devsecops-foundations"
+  ]
+}

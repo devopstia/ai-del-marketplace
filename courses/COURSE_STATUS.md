@@ -117,3 +117,11 @@ Approved: 8 free courses, 67 lessons (60 new, 7 re-cuts of existing videos), abo
 (`courses/aie-0-computer-basics` … `courses/aie-7-small-business`), dry runs clean; requests CR-600–CR-682 sent to GEN
 (wave 1 = courses 0–3). Pricing: all free; revisit courses 6 and 7 after launch with data. Not on the site yet: the
 `ai-for-everyone` category must be created first.
+
+## DevSecOps (owner 2026-11-28): planning only
+| Course | Level | Price | Lessons | Length | Status |
+|---|---|---|---|---|---|
+| Security Fundamentals for DevSecOps and AI | absolute beginner | Free | 13 | ~1 h 13 min | planned, awaiting approval |
+| AI-Powered DevSecOps on AWS | technical beginner → advanced | $99.99 | 217 (161 shared) | ~34 h | planned, awaiting approval |
+| AI-Powered DevSecOps on Azure | technical beginner → advanced | $99.99 | 217 (161 shared) | ~34 h | planned, awaiting approval |
+Plan: `courses/devsecops/DEVSECOPS_MASTERCLASS_PLAN.md`; requests CR-700–CR-987; not on the site yet.

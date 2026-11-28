@@ -327,6 +327,14 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     every click shown, every word explained); its lessons fail review on any unexplained term, terminal, code, install or
     paid account.
 
+42. **DevSecOps courses** (owner 2026-11-28; `courses/devsecops/DEVSECOPS_MASTERCLASS_PLAN.md`). Free Security Fundamentals
+    (absolute beginners) + AI-Powered DevSecOps on AWS / on Azure (technical beginner → advanced), ~74% shared, built around
+    the deliberately insecure ShopStack app and its security debt scoreboard. **Planning only until the owner approves.**
+    Content is **defensive only**: isolated labs the student owns, synthetic data, no scanning of others' systems, no exploit
+    development beyond what's needed to understand and verify a defence. AI drafts and explains; scanners, tests and people
+    decide; AI sees only redacted data and agents are read-only with scoped identities. Verify tool versions and licences at
+    recording (Vault is BSL, labs use OpenBao; n8n is Sustainable Use; Dependency-Check moved repos).
+
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).
 - After sign-in/registration use a full navigation (`window.location.assign`), not `router.push`: production Next.js may serve a

@@ -22,6 +22,12 @@ in a chat or a context window.
   (Coming soon, every lesson planned). Waves: 1 = courses 0–3, 2 = 6 and 4, 3 = 5 and 7. Level rules: COURSE_STANDARD §1a.
 - Before the first upload: create the category "AI for Everyone" (`ai-for-everyone`) in production.
 
+## Now (2026-11-28): DevSecOps courses (planning only)
+Free Security Fundamentals + AI-Powered DevSecOps on AWS / on Azure: everything in `courses/devsecops/` (plan, curricula with
+every lesson, research register, licence/cost matrix, reuse inventory, ShopStack architecture, folder table), plans
+`courses/devsecops-*/plan.json` (dry-run clean), requests CR-700–CR-987, AGENTS rule 42. **Nothing is recorded, built or
+created on the site until the owner approves.**
+
 ## Course development workflow (owner 2026-11-28, permanent): plan first, Coming soon, fill progressively
 New courses are created in full on the site as **Coming soon** before recording (every module and lesson, cover,
 description), then each delivery fills its existing planned lesson; launch (Published) only when complete and approved.

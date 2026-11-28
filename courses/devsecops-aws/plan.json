@@ -1,0 +1,1584 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 9999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 9999
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "AI-Powered DevSecOps on AWS: From Beginner to Advanced",
+    "subtitle": "Secure a real application from Git to EKS: threat modeling, scanning, secrets, Kubernetes policy, PKI, supply chain and runtime, with AI as a careful reviewer.",
+    "description": "Security is now part of every DevOps engineer's job, and AI is changing how that work is done. In this course you take one deliberately insecure application, ShopStack, and secure it step by step, from the first leaked key in its Git history to a signed, policy-checked, monitored deployment on EKS. Every module ends with a scan that proves the fix, and a security debt scoreboard you drive to zero.\n\n**Coming soon: this course is being planned and recorded.** You can read the full curriculum below and press \"Notify me\" to get one email when it opens. Until then it can't be bought and nothing is charged.\n\n## What you'll learn\n- **Threat modeling and secure coding:** STRIDE with AI drafting and people deciding, the OWASP Top 10 fixed with tests.\n- **The scanner toolbox, used properly:** Gitleaks, SonarQube Community Build, Semgrep, Trivy, Grype, Checkov, OWASP ZAP and Hadolint, and how to prioritise with CVSS, EPSS and KEV.\n- **Secrets done right:** OpenBao, External Secrets Operator, SOPS and Sealed Secrets, and what to do when a secret leaks.\n- **Kubernetes security in depth:** RBAC, Pod Security, NetworkPolicies with Cilium, Kyverno and OPA Gatekeeper, Kubescape, kube-bench and the Trivy Operator.\n- **Certificates and TLS end to end:** PKI, OpenSSL, cert-manager, mutual TLS and expiry monitoring.\n- **Supply chain and delivery:** SBOMs, VEX, Cosign signing, provenance, secure GitHub Actions and Argo CD.\n- **AWS security:** identity, encryption, secrets, certificates, EKS and registry hardening, security monitoring and cost, backup and ransomware resilience.\n- **AI throughout, safely:** AI as reviewer and explainer, always checked by scanners, tests and people; plus how to secure AI applications and agents themselves.\n\n## Who it's for\nDevOps engineers and developers who know Docker, Git, the Linux command line and Kubernetes basics, and have no security experience yet. You don't need the other cloud's course or account. The free Security Fundamentals course is optional preparation.\n\n## How you learn\nReal terminals, VS Code and browsers, labs you run locally for free and then on your own cloud account with budgets and cleanup scripts, downloadable code, slides and cheat sheets, quizzes, module assessments, a capstone and a certificate.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "security",
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Threat-model an application and turn threats into tests and backlog items",
+      "Find and fix vulnerabilities in code, dependencies, containers and infrastructure as code, and prove each fix with a scan",
+      "Manage secrets with OpenBao and External Secrets Operator and respond to a leaked secret",
+      "Harden Kubernetes and EKS with RBAC, Pod Security, network policies, Kyverno and Gatekeeper",
+      "Run PKI and TLS properly: certificates, cert-manager, mTLS and expiry monitoring",
+      "Secure the supply chain and the pipeline with SBOMs, VEX, signing, provenance and approvals",
+      "Secure AWS identity, secrets, certificates, monitoring and backups",
+      "Use AI safely as a security reviewer and secure AI applications and agents"
+    ],
+    "requirements": [
+      "Docker, Git and the Linux command line at a working level",
+      "Kubernetes basics (pods, deployments, services, kubectl)",
+      "Terraform basics help (the course recaps what it uses)",
+      "A computer with 16 GB RAM for the full local lab (8 GB profile available)",
+      "Your own cloud account for the cloud modules, with a budget alert (set up in the first lesson)"
+    ],
+    "priceCents": 9999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Course introduction and your training account",
+      "lessons": [
+        {
+          "folder": "41-devsecops-aws/00-intro-devsecops-aws",
+          "title": "Course introduction: AI-Powered DevSecOps on AWS",
+          "summary": "See the whole curriculum, ShopStack and the capstone. Premium intro (§4a): real footage of every module.",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "41-devsecops-aws/01-dsa-training-account",
+          "title": "Your AWS training account, safely: budgets, MFA and cleanup",
+          "summary": "Set budgets, MFA and the cleanup habit before any lab. Budget alert and tagging policy.",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Welcome and your security lab",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/01-dso-meet-shopstack",
+          "title": "Meet ShopStack: the insecure app you will secure",
+          "summary": "Run the deliberately insecure ShopStack locally and list what is wrong with it. docker compose up; tour web, API, worker, Postgres, Redis; spot a leaked key and a root container.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "40-devsecops-shared/02-dso-lab-setup",
+          "title": "Set up your lab: Docker, VS Code, kind and your AI assistant",
+          "summary": "Install the lab toolchain on Windows (WSL2), macOS or Linux, with a VM alternative. Install and verify every tool; Ollama model or BYO key in .env (never committed).",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/03-dso-scoreboard",
+          "title": "The security debt scoreboard: every scanner, one number",
+          "summary": "Run the scoreboard and read the first findings by category. make score: secrets, code, deps, containers, IaC, Kubernetes; baseline saved.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/04-dso-working-safely",
+          "title": "Working safely: authorized labs, synthetic data and AI with sanitized input",
+          "summary": "Follow the lab's legal and safety rules and the AI redaction habit. What we test and where; the redact script before any AI call.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "DevSecOps fundamentals",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/05-dso-devops-vs-devsecops",
+          "title": "DevOps and DevSecOps: what changes and why",
+          "summary": "Explain DevSecOps as shared responsibility across the pipeline. ShopStack's pipeline drawn with the missing security steps.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/06-dso-secure-sdlc",
+          "title": "The secure SDLC: shift left and shift right",
+          "summary": "Place each security practice in the lifecycle. Animated lifecycle with ShopStack's findings placed on it.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/07-dso-cia-defense-zero-trust",
+          "title": "CIA, defence in depth and Zero Trust in a real system",
+          "summary": "Apply CIA, layered defences and Zero Trust to ShopStack. Map each layer of ShopStack and the controls it lacks.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/08-dso-who-owns-what",
+          "title": "Who owns what: engineers, security and the business",
+          "summary": "Assign security responsibilities realistically. RACI for ShopStack's findings.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/09-dso-ai-teammate",
+          "title": "AI as a security teammate: what it can and can't do",
+          "summary": "Use AI to review a Dockerfile and confirm with a scanner. AI review of ShopStack's Dockerfile, Hadolint confirms two of its five claims.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Threat modeling with AI",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/10-dso-threat-modeling-intro",
+          "title": "Threat modeling: thinking like an attacker, defensively",
+          "summary": "Explain why and when to threat model. Four questions: what are we building, what can go wrong, what do we do, did we do well.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/11-dso-data-flow-diagram",
+          "title": "Draw ShopStack's data flows and trust boundaries",
+          "summary": "Build a DFD with trust boundaries. Threat Dragon diagram of ShopStack.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/12-dso-stride-with-ai",
+          "title": "STRIDE on ShopStack, with AI drafting and humans deciding",
+          "summary": "Produce and review a STRIDE threat list. AI draft vs team review: kept, changed, rejected.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/13-dso-threats-to-backlog",
+          "title": "From threats to backlog: security requirements and abuse cases",
+          "summary": "Turn threats into tickets, requirements and tests. Three threats become user stories with acceptance tests.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Security vocabulary, scoring and frameworks",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/14-dso-cve-cwe-cvss-epss",
+          "title": "CVE, CWE, CVSS, EPSS and KEV: prioritising what matters",
+          "summary": "Prioritise findings using CVSS, EPSS and the KEV list. Rank ten real CVEs from ShopStack's dependencies.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/15-dso-scanner-map",
+          "title": "SAST, DAST, SCA, IaC and secret scanning: which finds what",
+          "summary": "Choose the right scanner for each risk. Map each ShopStack finding to the scanner that catches it.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/16-dso-sbom-vex",
+          "title": "SBOM and VEX: knowing what's inside and what really affects you",
+          "summary": "Explain SBOM formats and how VEX reduces noise. One SBOM, one VEX statement, the scan result before and after.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/17-dso-frameworks",
+          "title": "OWASP, CIS, NIST SSDF, SLSA and OpenSSF: which framework for what",
+          "summary": "Use the right framework for code, systems, process and supply chain. Framework map for ShopStack.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/18-dso-gates-exceptions",
+          "title": "Security gates, exceptions and risk acceptance",
+          "summary": "Design gates and a documented exception process. Exception record with owner and expiry.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AWS security fundamentals",
+      "lessons": [
+        {
+          "folder": "41-devsecops-aws/02-dsa-shared-responsibility",
+          "title": "Shared responsibility on AWS",
+          "summary": "Know what AWS secures and what you secure. Responsibility map for ShopStack on AWS.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/03-dsa-iam-least-privilege",
+          "title": "IAM least privilege and IAM Access Analyzer",
+          "summary": "Write and validate least-privilege policies. Unused permissions removed.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/04-dsa-kms",
+          "title": "KMS keys and encryption",
+          "summary": "Encrypt data with customer-managed keys. Key policy and rotation.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/05-dsa-vpc-security",
+          "title": "VPC security: security groups, NACLs and endpoints",
+          "summary": "Isolate network paths. Private subnets and VPC endpoints.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/06-dsa-cloudtrail-config",
+          "title": "CloudTrail and AWS Config",
+          "summary": "Record and evaluate activity. Config rule flags a public bucket.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/07-dsa-identity-center",
+          "title": "IAM Identity Center and MFA for people",
+          "summary": "Remove long-lived user keys. SSO login with MFA.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Secure coding and the OWASP Top 10",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/19-dso-owasp-top10-tour",
+          "title": "The OWASP Top 10, found in ShopStack",
+          "summary": "Recognise the Top 10 categories in real code. Each category located in ShopStack.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/20-dso-injection",
+          "title": "Injection and input validation: fix it with a test",
+          "summary": "Fix SQL injection with parameterised queries and validation. Failing test, the fix, the test passes, the scanner agrees.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/21-dso-access-control",
+          "title": "Broken access control and IDOR",
+          "summary": "Enforce object-level authorisation. Another user's order blocked, with a test.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/22-dso-auth-sessions",
+          "title": "Authentication, sessions and password storage",
+          "summary": "Store passwords with a modern hash and secure sessions. MD5 replaced by Argon2id; cookie flags set.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/23-dso-misconfiguration-headers",
+          "title": "Security misconfiguration and security headers",
+          "summary": "Harden defaults and add security headers. ZAP baseline before and after.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/24-dso-ai-secure-code-review",
+          "title": "AI-assisted secure code review, proved by tests",
+          "summary": "Use AI review on a pull request and verify each claim. AI comments vs test results vs Semgrep.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Secure source code and Git",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/25-dso-repo-settings",
+          "title": "Repository security settings, rulesets and branch protection",
+          "summary": "Protect the main branch and require reviews and checks. GitHub rulesets on the ShopStack repo.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/26-dso-codeowners",
+          "title": "CODEOWNERS and approvals for sensitive paths",
+          "summary": "Route security-sensitive changes to the right reviewers. CODEOWNERS for infra/ and auth/.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/27-dso-gitleaks",
+          "title": "Find leaked secrets with Gitleaks, in history and before commit",
+          "summary": "Detect secrets in history, pre-commit and CI. The leaked Stripe-style test key found in commit 12.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/28-dso-leak-response",
+          "title": "A secret leaked: revoke, rotate, rewrite history",
+          "summary": "Run the leaked-secret playbook end to end. Revoke the key, rotate, git filter-repo, force-push in the lab repo, verify.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/29-dso-signed-commits",
+          "title": "Signed commits with gitsign and SSH signing",
+          "summary": "Sign commits and require signatures. Verified badge, unsigned commit rejected.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/30-dso-ai-pr-review",
+          "title": "AI-assisted pull request security review",
+          "summary": "Add an AI security review comment to pull requests. AI comment on a risky PR; human decision recorded.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Static analysis with SonarQube and Semgrep",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/31-dso-sast-explained",
+          "title": "SAST explained, and SonarQube editions compared",
+          "summary": "Explain SAST and choose a SonarQube edition honestly. Community Build vs commercial editions table.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/32-dso-sonarqube-local",
+          "title": "Run SonarQube locally and scan ShopStack",
+          "summary": "Deploy SonarQube in Docker and scan the project. First analysis: bugs, smells, security hotspots.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/33-dso-quality-gates-ci",
+          "title": "Quality gates in GitHub Actions",
+          "summary": "Fail a pull request on a quality gate. Gate blocks a PR, the fix passes it.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/34-dso-semgrep",
+          "title": "Semgrep rules, and how it compares with SonarQube",
+          "summary": "Write and run a custom Semgrep rule. Rule catches ShopStack's unsafe pattern.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/35-dso-ai-explain-fix",
+          "title": "AI explains findings and proposes fixes; the rescan decides",
+          "summary": "Use AI to triage SAST findings and verify. Five findings: three real, one false positive, one needs a person.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Dependencies and application security",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/36-dso-dependency-risks",
+          "title": "Third-party risk, typosquatting and dependency confusion",
+          "summary": "Explain how dependencies become attack paths. A typosquatted package name caught by review.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/37-dso-trivy-grype-fs",
+          "title": "Scan dependencies with Trivy and Grype",
+          "summary": "Scan the repo and compare two scanners. Same project, two reports, why they differ.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/38-dso-dependency-check",
+          "title": "OWASP Dependency-Check for Java and .NET projects",
+          "summary": "Run Dependency-Check and read its report. Report on ShopStack's worker.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/39-dso-updates-approvals",
+          "title": "Automated updates with approval workflows",
+          "summary": "Configure Renovate with grouping and approvals. Renovate PRs, tests, a human merges.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/40-dso-zap-dast",
+          "title": "Defensive DAST with OWASP ZAP in an isolated lab",
+          "summary": "Run a ZAP baseline and authenticated scan against your own lab app. ZAP finds missing headers and a reflected input.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/41-dso-prioritise-centralise",
+          "title": "Centralise and prioritise findings with AI",
+          "summary": "Merge results and rank them. AI ranked list checked against EPSS/KEV.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Docker security",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/42-dso-container-attack-surface",
+          "title": "The container attack surface",
+          "summary": "Explain what isolation containers do and don't give. Root in a container vs on the host, shown safely in the lab.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/43-dso-secure-dockerfile",
+          "title": "A secure Dockerfile: multi-stage, non-root, minimal, pinned by digest",
+          "summary": "Rewrite ShopStack's Dockerfile securely. Image size and findings before/after.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/44-dso-hadolint",
+          "title": "Lint Dockerfiles with Hadolint",
+          "summary": "Add Hadolint locally and in CI. Hadolint rules failing then passing.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/45-dso-build-secrets",
+          "title": "Build-time secrets without leaking them into layers",
+          "summary": "Use BuildKit secrets instead of ARG/ENV. docker history shows the old leak, the new build is clean.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/46-dso-runtime-hardening",
+          "title": "Runtime hardening: read-only, capabilities, limits and the Docker socket",
+          "summary": "Run containers with least privilege. compose hardened: read_only, cap_drop, no-new-privileges, limits.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/47-dso-trivy-image",
+          "title": "Scan images with Trivy and fix what matters",
+          "summary": "Scan, fix and rescan images. Base image swap removes most CVEs.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/48-dso-registry-ai-review",
+          "title": "Registry security and AI-assisted configuration review",
+          "summary": "Secure a registry and review compose with AI. AI review of compose, scanner confirms.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Secrets management fundamentals",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/49-dso-what-secrets-are",
+          "title": "Secrets and their lifecycle",
+          "summary": "Classify secrets and their lifecycle. ShopStack's secrets inventory.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/50-dso-env-base64",
+          "title": "Environment variables, files and why Base64 is not encryption",
+          "summary": "Spot weak secret handling. Decode a 'secret' Kubernetes manifest in one command.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/51-dso-central-short-lived",
+          "title": "Central storage, short-lived credentials and rotation",
+          "summary": "Explain central stores, leases and rotation. Static vs dynamic credentials timeline.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/52-dso-redaction-auditing",
+          "title": "Log redaction and auditing",
+          "summary": "Redact secrets from logs before storage and AI. Redaction filter tested on ShopStack logs.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Infrastructure-as-code security",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/53-dso-terraform-state",
+          "title": "Terraform state risks and an encrypted remote backend",
+          "summary": "Protect state with encryption, locking and access control. Secrets visible in local state, then a protected backend.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/54-dso-sensitive-values",
+          "title": "Sensitive variables and outputs",
+          "summary": "Keep secrets out of plans and outputs. sensitive = true and ephemeral values.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/55-dso-checkov-trivy-config",
+          "title": "Scan IaC with Checkov and Trivy config",
+          "summary": "Scan Terraform and fix findings. Open security group and public bucket fixed.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/56-dso-helm-scanning",
+          "title": "Scan Helm charts and Kubernetes manifests",
+          "summary": "Scan rendered charts. Checkov on the ShopStack chart.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/57-dso-iac-gates-ai",
+          "title": "Infrastructure gates and AI-assisted remediation",
+          "summary": "Gate merges on IaC policy. PR blocked, AI fix, gate passes.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Secure Terraform on AWS",
+      "lessons": [
+        {
+          "folder": "41-devsecops-aws/08-dsa-encrypted-state",
+          "title": "Encrypted remote state with locking (S3 + KMS)",
+          "summary": "Protect state in the cloud. State bucket/container with encryption and access control.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/09-dsa-ci-federation",
+          "title": "GitHub Actions OIDC role for Terraform",
+          "summary": "Remove long-lived cloud keys from CI. Plan runs with short-lived credentials.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/10-dsa-secure-network-module",
+          "title": "A secure network module",
+          "summary": "Build a reviewed network module. Module with secure defaults.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/11-dsa-checkov-custom",
+          "title": "Custom Checkov policies for AWS",
+          "summary": "Enforce your own rules. Custom check blocks a risky change.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "OpenBao and Vault",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/58-dso-architecture-licensing",
+          "title": "OpenBao and Vault: architecture and licensing",
+          "summary": "Explain the architecture and the BSL vs MPL difference. Licence comparison and why the labs use OpenBao.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/59-dso-secure-install",
+          "title": "From dev server to a secure lab install",
+          "summary": "Install OpenBao with TLS and unseal. Dev mode dangers, then a proper install.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/60-dso-auth-policies",
+          "title": "Authentication methods and policies",
+          "summary": "Grant least-privilege access. AppRole and a policy that denies everything else.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/61-dso-kv-secrets",
+          "title": "KV secrets, versions and rollback",
+          "summary": "Store and version ShopStack secrets. Roll back a bad secret version.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/62-dso-dynamic-db",
+          "title": "Dynamic database credentials for Postgres",
+          "summary": "Issue short-lived database users. Each API start gets its own expiring user.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/63-dso-audit-rotation-backup",
+          "title": "Audit logs, rotation, backup and recovery",
+          "summary": "Audit access and recover from backup. Audit log read; snapshot restore.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/64-dso-production-architecture",
+          "title": "Production architecture: HA, auto-unseal and Kubernetes auth",
+          "summary": "Plan a production deployment. Reference architecture diagram.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AWS secrets",
+      "lessons": [
+        {
+          "folder": "41-devsecops-aws/12-dsa-sm-vs-ps",
+          "title": "Secrets Manager vs Parameter Store",
+          "summary": "Choose the right store. Decision table with costs.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/13-dsa-kms-resource-policies",
+          "title": "KMS and resource policies for secrets",
+          "summary": "Restrict secret access. Only the API role can read.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/14-dsa-rotation-audit",
+          "title": "Rotation and auditing",
+          "summary": "Rotate and audit secrets. Rotation Lambda; CloudTrail shows reads.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/15-dsa-move-shopstack",
+          "title": "Move ShopStack's secrets into Secrets Manager",
+          "summary": "Migrate secrets. No secret left in env files.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Digital certificates, TLS and PKI",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/65-dso-crypto-foundations",
+          "title": "Cryptography foundations: keys, hashes and signatures",
+          "summary": "Explain symmetric, asymmetric, hashing and signatures. Animated key exchange and signature check.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/66-dso-pki-architecture",
+          "title": "PKI: root and intermediate CAs, chains, CSRs and SANs",
+          "summary": "Read a certificate chain and a CSR. Chain from leaf to root explained.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/67-dso-tls-mtls",
+          "title": "TLS, HTTPS and mutual TLS",
+          "summary": "Explain server authentication and mTLS. Handshake animation; TLS 1.2 vs 1.3.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/68-dso-formats",
+          "title": "Certificate formats: PEM, DER, CRT, PKCS#12",
+          "summary": "Convert formats and protect private keys. Same certificate in four formats.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/69-dso-openssl-inspect",
+          "title": "Inspect and validate certificates with OpenSSL",
+          "summary": "Diagnose expiry, hostname mismatch and missing chains. Three broken synthetic certificates fixed.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/70-dso-public-private-ca",
+          "title": "Public vs private CAs and self-signed certificates",
+          "summary": "Choose the right trust model. Trust boundaries for ShopStack.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/71-dso-acme-cert-manager",
+          "title": "Let's Encrypt, ACME and cert-manager",
+          "summary": "Issue certificates automatically. Issuer, ClusterIssuer and Certificate with the staging ACME server.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/72-dso-ingress-internal-tls",
+          "title": "Ingress TLS, internal TLS and OpenBao PKI",
+          "summary": "Secure ingress and service-to-service traffic. OpenBao PKI issues internal certificates via cert-manager.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/73-dso-lifecycle-monitoring",
+          "title": "Inventory, renewal, revocation and expiry monitoring",
+          "summary": "Track and renew certificates. Expiring certificate alert.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/74-dso-ai-tls-troubleshooting",
+          "title": "AI-assisted TLS troubleshooting and n8n expiry alerts",
+          "summary": "Use AI on sanitized errors and automate alerts. AI diagnosis, openssl proves it; Mattermost alert at 30 days.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AWS certificate management",
+      "lessons": [
+        {
+          "folder": "41-devsecops-aws/16-dsa-acm-dns",
+          "title": "ACM public certificates with Route 53 DNS validation",
+          "summary": "Issue and auto-renew public certificates. Certificate issued via DNS validation.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/17-dsa-alb-cloudfront",
+          "title": "TLS on ALB and HTTPS on CloudFront",
+          "summary": "Terminate TLS securely. TLS policy and HTTPS redirect.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/18-dsa-private-ca",
+          "title": "AWS Private CA vs cert-manager with OpenBao",
+          "summary": "Choose a private CA by cost and need. Cost comparison; demo, then delete.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/19-dsa-eks-ingress-tls",
+          "title": "EKS ingress TLS with ACM",
+          "summary": "Secure EKS ingress. Load Balancer Controller with an ACM certificate.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/20-dsa-inventory-expiry",
+          "title": "Certificate inventory and expiry monitoring",
+          "summary": "Monitor expiries. EventBridge to n8n alert.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Kubernetes hardening",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/75-dso-attack-surface",
+          "title": "The Kubernetes attack surface and the API server",
+          "summary": "Explain the main attack paths defensively. Cluster components and their exposure.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/76-dso-rbac",
+          "title": "Authentication, authorization and RBAC",
+          "summary": "Write least-privilege Roles and bindings. kubectl auth can-i before and after.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/77-dso-service-accounts",
+          "title": "ServiceAccounts and token hygiene",
+          "summary": "Limit and scope workload identities. automountServiceAccountToken off, bound tokens.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/78-dso-pod-security",
+          "title": "Pod Security Standards and Admission",
+          "summary": "Enforce baseline and restricted profiles. Privileged pod rejected.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/79-dso-security-context",
+          "title": "securityContext, non-root, seccomp and AppArmor/SELinux concepts",
+          "summary": "Harden workloads. ShopStack pods run restricted.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/80-dso-namespaces-limits",
+          "title": "Namespaces, quotas and resource limits",
+          "summary": "Isolate and bound workloads. A runaway pod contained.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/81-dso-audit-upgrades",
+          "title": "Audit logging, node and control-plane security, upgrades",
+          "summary": "Plan auditing and upgrades. Audit policy and an upgrade checklist.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Kubernetes network security",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/82-dso-network-policies",
+          "title": "NetworkPolicies and default deny",
+          "summary": "Apply default-deny and allow only needed flows. Connectivity matrix before/after.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/83-dso-namespace-egress",
+          "title": "Namespace isolation and egress control",
+          "summary": "Restrict egress. Worker can't reach the internet.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/84-dso-cilium-hubble",
+          "title": "Cilium policies and Hubble visibility",
+          "summary": "Use L7-aware policies and observe flows. Hubble shows a dropped request.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/85-dso-dns-ingress",
+          "title": "DNS and ingress security",
+          "summary": "Secure ingress and DNS. Ingress hardening checklist.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/86-dso-mtls-mesh",
+          "title": "mTLS and service mesh concepts",
+          "summary": "Explain when a mesh is worth it. mTLS between services, options compared.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "External Secrets Operator and GitOps secrets",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/87-dso-k8s-secrets-reality",
+          "title": "Kubernetes Secrets: Base64, etcd encryption and RBAC",
+          "summary": "Explain what native Secrets protect. Read a Secret with the wrong RBAC, then fixed.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/88-dso-options-compared",
+          "title": "Native, CSI driver, SOPS, Sealed Secrets and ESO compared",
+          "summary": "Choose a secret delivery pattern. Decision table; ESO syncs, CSI mounts.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/89-dso-eso-architecture",
+          "title": "ESO architecture: SecretStore and ClusterSecretStore",
+          "summary": "Install ESO and connect a store. ClusterSecretStore to OpenBao.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/90-dso-externalsecret-openbao",
+          "title": "ExternalSecret with OpenBao: sync, refresh and rotation",
+          "summary": "Sync and rotate secrets. Rotate in OpenBao, pod picks it up.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/91-dso-isolation-rbac",
+          "title": "Namespace isolation and RBAC for ESO",
+          "summary": "Prevent cross-namespace secret access. Team A can't read Team B's store.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/92-dso-eso-troubleshooting",
+          "title": "Troubleshooting ESO",
+          "summary": "Diagnose common sync failures. Three broken ExternalSecrets fixed.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "EKS identity",
+      "lessons": [
+        {
+          "folder": "41-devsecops-aws/21-dsa-access-entries",
+          "title": "EKS access entries and cluster access",
+          "summary": "Control who can reach the cluster. Access entry for the dev team.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/22-dsa-pod-identity-irsa",
+          "title": "EKS Pod Identity vs IRSA",
+          "summary": "Give pods least-privilege AWS access. Pod reads one S3 prefix only.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/23-dsa-eso-secrets-manager",
+          "title": "ESO with Secrets Manager",
+          "summary": "Sync AWS secrets into the cluster. ExternalSecret from Secrets Manager.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/24-dsa-csi-alternative",
+          "title": "The Secrets Store CSI Driver alternative",
+          "summary": "Mount secrets instead of syncing. CSI volume with Secrets Manager.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Kubernetes policy as code: Kyverno and OPA Gatekeeper",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/93-dso-admission-control",
+          "title": "Admission control and the policy lifecycle",
+          "summary": "Explain admission and audit vs enforce. Request flow through admission.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/94-dso-kyverno-first",
+          "title": "Kyverno: install and your first validate policy",
+          "summary": "Enforce a validate policy. Unlabelled deployment rejected.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/95-dso-kyverno-practical",
+          "title": "Kyverno: approved registries, non-root, resources, mutate and generate",
+          "summary": "Apply practical policies. ShopStack passes, a bad manifest fails.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/96-dso-kyverno-verify-reports",
+          "title": "Kyverno: image signature verification and policy reports",
+          "summary": "Verify signatures and read reports. Unsigned image blocked.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/97-dso-gatekeeper-templates",
+          "title": "Gatekeeper: ConstraintTemplates and Rego basics",
+          "summary": "Write a template in Rego. Required labels template.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/98-dso-gatekeeper-constraints",
+          "title": "Gatekeeper: constraints, audit and enforcement",
+          "summary": "Audit then enforce. Audit results, then deny.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/99-dso-exceptions-testing",
+          "title": "Policy exceptions and testing policies",
+          "summary": "Test policies before rollout and grant scoped exceptions. kyverno test and gator verify in CI.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/100-dso-ai-policies",
+          "title": "AI-drafted policies, reviewed and tested",
+          "summary": "Use AI to draft policies safely. AI draft has a gap, the test catches it.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Kubernetes security auditing",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/101-dso-posture-vs-benchmarks",
+          "title": "Posture, benchmarks and vulnerability scanning compared",
+          "summary": "Choose the right audit tool. Three tools, three questions.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/102-dso-kubescape",
+          "title": "Kubescape posture assessment",
+          "summary": "Scan the cluster against frameworks. Score before and after hardening.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/103-dso-kube-bench",
+          "title": "kube-bench and the CIS Kubernetes Benchmark",
+          "summary": "Run CIS checks. Node findings explained.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/104-dso-trivy-operator",
+          "title": "Trivy Operator: continuous vulnerability and config reports",
+          "summary": "Get reports as Kubernetes resources. VulnerabilityReports for ShopStack.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/105-dso-prioritise-ai",
+          "title": "Prioritise remediation with AI summaries, verified",
+          "summary": "Rank and verify fixes. AI summary vs re-scan.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "EKS and ECR hardening",
+      "lessons": [
+        {
+          "folder": "41-devsecops-aws/25-dsa-secure-cluster-terraform",
+          "title": "A secure EKS cluster with Terraform",
+          "summary": "Build a hardened cluster. Private API, logging, minimal node permissions.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/26-dsa-registry-scanning",
+          "title": "ECR scanning, immutability and lifecycle",
+          "summary": "Secure the registry. Immutable tags, scan on push.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/27-dsa-sign-verify",
+          "title": "Image signing and verification on EKS",
+          "summary": "Deploy only signed images. Kyverno verifies Cosign signatures.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/28-dsa-network-isolation",
+          "title": "EKS network isolation",
+          "summary": "Apply network policies in the cloud. Default deny across namespaces.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/29-dsa-workload-baseline",
+          "title": "Workload security baseline from the shared modules",
+          "summary": "Apply PSA and policies in the cloud. ShopStack passes the baseline.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Software supply chain security",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/106-dso-supply-chain-attacks",
+          "title": "How software supply chain attacks work",
+          "summary": "Explain real attack patterns defensively. Timeline of well-known supply chain incidents.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/107-dso-sbom-syft",
+          "title": "Generate SBOMs with Syft: CycloneDX and SPDX",
+          "summary": "Generate SBOMs. SBOM for each ShopStack image.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/108-dso-scan-sbom-vex",
+          "title": "Scan SBOMs and apply VEX",
+          "summary": "Scan from SBOM and suppress with VEX. Not-affected CVE suppressed with a reason.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/109-dso-cosign-keyless",
+          "title": "Sign images with Cosign and Sigstore (keyless)",
+          "summary": "Sign and verify images. cosign sign and verify.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/110-dso-provenance-slsa",
+          "title": "Provenance attestations and SLSA levels",
+          "summary": "Attach and verify provenance. SLSA provenance from the build.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/111-dso-scorecard",
+          "title": "OpenSSF Scorecard for your dependencies and repo",
+          "summary": "Assess project health. Scorecard on ShopStack and two dependencies.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/112-dso-verify-before-deploy",
+          "title": "Verify before deploy, and the AI supply-chain report",
+          "summary": "Block unverified artifacts. Kyverno blocks an unsigned image; AI report.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Secure CI/CD",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/113-dso-pipeline-threats",
+          "title": "The pipeline as a target: threats and runner security",
+          "summary": "Threat-model the pipeline. Poisoned pipeline example, defensively.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/114-dso-actions-least-privilege",
+          "title": "GitHub Actions: permissions, pinned actions and OIDC",
+          "summary": "Lock down workflows. permissions: read-all, SHA pinning, OIDC concept.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/115-dso-security-stages",
+          "title": "The security stages: secrets, SAST, IaC and image scanning",
+          "summary": "Assemble the scan stages. Full pipeline on ShopStack.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/116-dso-sbom-signing-pipeline",
+          "title": "SBOM and signing in the pipeline",
+          "summary": "Produce and sign artifacts in CI. Signed image with SBOM attestation.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/117-dso-gates-approvals",
+          "title": "Gates, exceptions and environment approvals",
+          "summary": "Require approvals for deploy. Prod deploy waits for a reviewer.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/118-dso-jenkins",
+          "title": "Jenkins security considerations",
+          "summary": "Apply the same controls in Jenkins. Jenkins hardening checklist.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/119-dso-ai-review-job",
+          "title": "An AI security review job, with a human in charge",
+          "summary": "Add AI review to the pipeline safely. AI comment, scoped token, human approval.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Secure GitOps",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/120-dso-argocd-security",
+          "title": "Argo CD security: projects, RBAC, repo credentials and cluster limits",
+          "summary": "Lock down Argo CD. AppProject restricts repos, namespaces and kinds.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/121-dso-gitops-secrets",
+          "title": "Secrets in GitOps: SOPS, Sealed Secrets and ESO",
+          "summary": "Choose and apply a GitOps secrets pattern. Same secret three ways.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/122-dso-deploy-policies",
+          "title": "Policy and signature checks at deploy time",
+          "summary": "Block non-compliant syncs. Unsigned image sync fails.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/123-dso-multi-env",
+          "title": "Multi-environment promotion with approvals",
+          "summary": "Promote safely. Dev to prod with PR approval.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/124-dso-audit-drift",
+          "title": "Auditing and drift",
+          "summary": "Detect and explain drift. Manual change reverted.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Secure AWS delivery",
+      "lessons": [
+        {
+          "folder": "41-devsecops-aws/35-dsa-ci-federation-registry",
+          "title": "GitHub Actions to ECR with short-lived credentials and signing",
+          "summary": "Push signed images without keys. Federated login, push, sign.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/36-dsa-argocd-cloud",
+          "title": "Argo CD on EKS with SSO and RBAC",
+          "summary": "Secure GitOps in the cloud. SSO login, project limits.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/37-dsa-promotion-gates",
+          "title": "Promotion with approval gates",
+          "summary": "Gate production. Prod waits for approval.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/38-dsa-pipeline-check",
+          "title": "End-to-end secure delivery check",
+          "summary": "Verify every control. Checklist run on the live pipeline.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Runtime security and monitoring",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/125-dso-runtime-threats",
+          "title": "Runtime threats and detection",
+          "summary": "Explain what runtime tools detect. Detection points on a node.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/126-dso-falco",
+          "title": "Falco rules and alerts",
+          "summary": "Detect suspicious behaviour. Shell in a container raises an alert (lab only).",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/127-dso-tetragon",
+          "title": "Tetragon observability and enforcement",
+          "summary": "Observe and block process events. Tetragon policy kills a forbidden binary.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/128-dso-k8s-audit-events",
+          "title": "Kubernetes audit events",
+          "summary": "Use audit logs for detection. Secret read by a ServiceAccount found.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/129-dso-dashboards-logs",
+          "title": "Security dashboards, alerts and central logs",
+          "summary": "Build a security dashboard. Grafana panels for ShopStack.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/130-dso-ai-incident-summary",
+          "title": "AI incident summaries with human-approved response",
+          "summary": "Summarise and route alerts. AI summary posted, response waits for approval.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AWS security monitoring",
+      "lessons": [
+        {
+          "folder": "41-devsecops-aws/30-dsa-guardduty",
+          "title": "GuardDuty, including EKS protection",
+          "summary": "Detect threats. Sample findings generated safely.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/31-dsa-security-hub",
+          "title": "Security Hub CSPM and standards",
+          "summary": "Aggregate posture. Foundational standard results.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/32-dsa-inspector",
+          "title": "Amazon Inspector for images and workloads",
+          "summary": "Scan workloads. ECR enhanced scanning findings.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/33-dsa-cloudwatch-security",
+          "title": "CloudWatch alarms and logs for security",
+          "summary": "Alert on security events. Root login alarm.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/34-dsa-what-to-enable",
+          "title": "What to enable, when, and what it costs",
+          "summary": "Plan monitoring by budget. Cost table, dated.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Incident response for DevSecOps",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/131-dso-ir-lifecycle",
+          "title": "Incident response: lifecycle and roles",
+          "summary": "Explain preparation, detection, containment, recovery, lessons. ShopStack incident roles.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/132-dso-runbook-leaked-credential",
+          "title": "Runbook: leaked cloud credential, end to end",
+          "summary": "Execute the leaked-credential runbook. Detection to rotation to verification in the lab.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/133-dso-runbook-compromised-container",
+          "title": "Runbook: suspicious container",
+          "summary": "Contain and investigate a pod. Isolate with NetworkPolicy, capture evidence, redeploy.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/134-dso-tabletop-ai",
+          "title": "A tabletop exercise with AI as facilitator",
+          "summary": "Run a tabletop. AI injects events, the team decides.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/135-dso-postmortem",
+          "title": "Blameless postmortem and turning lessons into controls",
+          "summary": "Write a postmortem with actions. Three actions become policies and tests.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Backup, recovery and ransomware resilience",
+      "lessons": [
+        {
+          "folder": "41-devsecops-aws/42-dsa-backup-immutability",
+          "title": "Backups you can trust: immutability and isolation",
+          "summary": "Protect backups from deletion. Vault lock / immutable vault.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/43-dsa-restore-test",
+          "title": "Restore testing, RPO and RTO",
+          "summary": "Prove recovery works. Database restored and checked.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/44-dsa-ransomware-checklist",
+          "title": "Ransomware resilience checklist",
+          "summary": "Apply the resilience basics. Checklist for ShopStack.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Vulnerability management, compliance evidence and cost",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/136-dso-defectdojo-setup",
+          "title": "DefectDojo: products, engagements and tests",
+          "summary": "Set up DefectDojo locally. ShopStack product created.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/137-dso-import-dedupe",
+          "title": "Import scanner reports and deduplicate",
+          "summary": "Import and deduplicate findings. Six scanners, one deduplicated list.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/138-dso-severity-sla-exceptions",
+          "title": "Severity, SLAs, exceptions and risk acceptance",
+          "summary": "Manage remediation and acceptance. Accepted risk with expiry.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/139-dso-dashboards-reporting",
+          "title": "Dashboards and executive reporting",
+          "summary": "Report progress. Burn-down of the security debt scoreboard.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/140-dso-compliance-evidence",
+          "title": "Compliance evidence: mapping controls to NIST SSDF and CIS",
+          "summary": "Produce audit evidence from the pipeline. Evidence pack generated per release.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/141-dso-tooling-cost",
+          "title": "The cost of security tooling: open source, commercial and cloud",
+          "summary": "Budget a security toolchain. Cost matrix for a small team.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/142-dso-ai-analysis",
+          "title": "AI-assisted analysis and reporting",
+          "summary": "Use AI on findings data safely. AI weekly summary checked against the dashboard.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI-powered DevSecOps in depth",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/143-dso-ai-tools-data",
+          "title": "Choosing AI tools for security work: cloud or local, and your data",
+          "summary": "Choose tools by data sensitivity. Same review with a cloud model and Ollama.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/144-dso-security-prompts",
+          "title": "Prompt patterns for security reviews",
+          "summary": "Write reliable security review prompts. Prompt library for code, Docker, Terraform and Kubernetes.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/145-dso-ai-reviews-validated",
+          "title": "AI reviews of code, Dockerfiles, Terraform and Kubernetes, validated by scanners",
+          "summary": "Measure AI accuracy against scanners. Precision and recall on ShopStack findings.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/146-dso-read-only-agent",
+          "title": "A read-only security agent with scoped tools",
+          "summary": "Build an agent that can look but not touch. Agent reads findings and cluster state, proposes, never applies.",
+          "planned": true
+        },
+        {
+          "folder": "16-cloud-labs/09-k8s-doctor-live",
+          "title": "Recap: the Kubernetes doctor read-only agent",
+          "summary": "See a read-only diagnostic agent in action. Reused lesson."
+        },
+        {
+          "folder": "40-devsecops-shared/147-dso-coding-agents-safely",
+          "title": "AI coding agents safely: permissions, rules files and deny lists",
+          "summary": "Constrain coding agents. Claude Code settings deny secrets and production commands.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Amazon Bedrock for defensive security",
+      "lessons": [
+        {
+          "folder": "16-cloud-labs/04-bedrock-chatbot-live",
+          "title": "Recap: Amazon Bedrock with least privilege",
+          "summary": "Recall the least-privilege model access pattern. Reused lesson."
+        },
+        {
+          "folder": "41-devsecops-aws/39-dsa-scoped-identity",
+          "title": "A scoped, read-only identity for AI analysis",
+          "summary": "Grant only what analysis needs. Identity can invoke one model, read one bucket/container.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/40-dsa-analyse-reports",
+          "title": "Analyse sanitized scanner reports",
+          "summary": "Get a useful AI analysis safely. Report summarised, guardrails on.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/41-dsa-validate-cost",
+          "title": "Validate recommendations and control cost",
+          "summary": "Check AI output and spend. Two recommendations rejected by the scanner; token cost shown.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "n8n security automation",
+      "lessons": [
+        {
+          "folder": "18-automation-n8n/23-n23-n8n-ai-pr-review-live",
+          "title": "AI pull request review with n8n",
+          "summary": "Review pull requests with AI and a human decision. Reused lesson."
+        },
+        {
+          "folder": "40-devsecops-shared/148-dso-findings-to-chat",
+          "title": "Scanner findings to Mattermost with an AI summary",
+          "summary": "Route Trivy and Checkov findings. New critical finding posted with summary.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/149-dso-gate-pipeline-alerts",
+          "title": "Quality gate and pipeline failure alerts",
+          "summary": "Alert on gate failures. Failed gate explained in chat.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/150-dso-reports-tickets",
+          "title": "Scheduled security reports and tickets",
+          "summary": "Automate reports and tickets. Monday report and auto-created tickets.",
+          "planned": true
+        },
+        {
+          "folder": "18-automation-n8n/20-n20-n8n-ai-incident-triage-live",
+          "title": "AI incident triage with n8n",
+          "summary": "Triage incidents with AI and approval. Reused lesson."
+        }
+      ]
+    },
+    {
+      "title": "Security for AI applications and agents",
+      "lessons": [
+        {
+          "folder": "02-ai-foundations/12-tm12-operating-securing",
+          "title": "Recap: operating and securing AI in production",
+          "summary": "Recall the operating vocabulary for AI systems. Reused lesson."
+        },
+        {
+          "folder": "40-devsecops-shared/151-dso-owasp-llm",
+          "title": "The OWASP Top 10 for LLM applications",
+          "summary": "Explain the main LLM risks. Each risk on ShopStack's assistant.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/152-dso-prompt-injection-defence",
+          "title": "Prompt injection: defensive controls",
+          "summary": "Apply layered defences. Injected document neutralised, tested.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/153-dso-sensitive-data",
+          "title": "Protecting sensitive data in prompts, logs and RAG",
+          "summary": "Redact and restrict data. PII never reaches the model.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/154-dso-agent-identity",
+          "title": "Agent identities, permissions and human approval",
+          "summary": "Scope agent permissions. Agent can read, needs approval to act.",
+          "planned": true
+        },
+        {
+          "folder": "20-mcp/01-m1-what-is-mcp",
+          "title": "Recap: what MCP is",
+          "summary": "Recall MCP before securing it. Reused lesson."
+        },
+        {
+          "folder": "40-devsecops-shared/155-dso-secure-mcp-rag",
+          "title": "Securing MCP servers and RAG access control",
+          "summary": "Harden MCP and RAG. Per-user document access enforced.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/156-dso-gateway-supply-governance",
+          "title": "LLM gateways, keys, monitoring, model supply chain and governance",
+          "summary": "Govern AI use. Gateway with rate limits and audit.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AWS enterprise capstone",
+      "lessons": [
+        {
+          "folder": "41-devsecops-aws/45-dsa-capstone-plan",
+          "title": "Capstone: architecture and plan",
+          "summary": "Plan the secure delivery of ShopStack. Architecture and threat model reviewed.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/46-dsa-capstone-pipeline",
+          "title": "Capstone: the secure pipeline end to end",
+          "summary": "Build the full pipeline. Every gate green.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/47-dsa-capstone-deploy",
+          "title": "Capstone: deploy to EKS with ESO, policies and TLS",
+          "summary": "Deploy securely. Signed images, synced secrets, TLS verified.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/48-dsa-capstone-runtime-findings",
+          "title": "Capstone: runtime monitoring, DefectDojo and the AI report",
+          "summary": "Operate and report. Findings centralised, AI report reviewed.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/49-dsa-capstone-scoreboard",
+          "title": "Capstone: drive the security debt scoreboard to zero",
+          "summary": "Close or accept every finding. Scoreboard at zero with documented exceptions.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/50-dsa-capstone-cleanup",
+          "title": "Capstone: presentation and full cleanup",
+          "summary": "Present and destroy everything. Cost at zero after cleanup.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Final assessment and next steps",
+      "lessons": [
+        {
+          "folder": "41-devsecops-aws/51-dsa-final-assessment",
+          "title": "Final assessment",
+          "summary": "Prove your knowledge. Final assessment (40–60 questions).",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/52-dsa-config-challenge",
+          "title": "Defensive configuration challenge",
+          "summary": "Fix a broken environment against the clock. Ten planted misconfigurations.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/53-dsa-interview-prep",
+          "title": "DevSecOps interview preparation",
+          "summary": "Explain your capstone in interviews. Practice questions with AI.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/54-dsa-checklist-next",
+          "title": "Your DevSecOps checklist and next courses",
+          "summary": "Plan your next steps. Printable checklist; related courses.",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "devsecops-foundations",
+      "reason": "Optional free preparation in plain language"
+    },
+    {
+      "course": "terraform-aws",
+      "reason": "Terraform on AWS, used by the infrastructure labs"
+    },
+    {
+      "course": "k9s",
+      "reason": "Navigate and troubleshoot the clusters you secure"
+    },
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "AI on AWS in depth, which the AI-security module builds on"
+    },
+    {
+      "course": "n8n-automation",
+      "reason": "The full automation course behind the security notifications"
+    }
+  ],
+  "notes": [
+    "Owner brief 2026-11-28 (/home/tia/work/security-devseops-cps-course.md): PLANNING ONLY. Created as Coming soon only after the owner approves the plan; nothing is recorded or provisioned before that.",
+    "Category `security` does not exist yet (owner decision); cover template not chosen yet (owner picks from rendered options, AGENTS rule 17).",
+    "Shared lessons (40-devsecops-shared) are one recording used by both courses (§8d); progress, quizzes and certificates stay per course."
+  ],
+  "watchGroups": [
+    "40-devsecops-shared",
+    "41-devsecops-aws"
+  ]
+}

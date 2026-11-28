@@ -19,6 +19,9 @@ would duplicate the three above.
 | AI-Powered DevOps Automation with n8n | `n8n-automation` | $29.99 now, $49.99 after the AI lessons | automation-n8n | intermediate |
 | *planned (title and price approved 2026-11-28):* AI-Powered Terraform on AWS: From Beginner to Advanced | `terraform-aws` | $49.99 at launch, $69.99 once complete and reviewed | infrastructure-as-code (new) | beginner → advanced |
 | *planned (title and price approved 2026-11-28):* AI-Powered Terraform on Azure: From Beginner to Advanced | `terraform-azure` | $49.99 at launch, $69.99 once complete and reviewed | infrastructure-as-code (new) | beginner → advanced |
+| *planned (owner brief 2026-11-28, awaiting approval):* Security Fundamentals for DevSecOps and AI | `devsecops-foundations` | Free | security (new, decision) | absolute beginner |
+| *planned:* AI-Powered DevSecOps on AWS: From Beginner to Advanced | `devsecops-aws` | $99.99 | security (new, decision) | technical beginner → advanced |
+| *planned:* AI-Powered DevSecOps on Azure: From Beginner to Advanced | `devsecops-azure` | $99.99 | security (new, decision) | technical beginner → advanced |
 
 **Titles:** the owner's titles are kept. They already lead with AI and DevOps, are under 60 characters, and the two
 cloud courses share one pattern (`AI for DevOps on <cloud>: From Fundamentals to Production`) that reads as a series.
