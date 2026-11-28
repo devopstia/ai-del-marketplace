@@ -49,7 +49,11 @@ coverage 19 · visual 18 · marketing 13 · projects 15 · audio 9 · engagement
 intro in place (same lesson id) at the next sign-in. GEN now derives every count from the plans at build time
 (`course-facts.mjs`, build fails on a mismatch); it already caught "eleven module assessments" in the Azure draft (10).
 
-### Introduction to AI for DevOps: CR-303, `23-intro-ai-devops/00-intro-ai-for-devops`, 4:05: **sent back 2026-11-28 (layout)**
+### Introduction to AI for DevOps: CR-303, `23-intro-ai-devops/00-intro-ai-for-devops`, 4:05: **91/100, approved 2026-11-28** (after a layout fix)
 Content accurate (counts match the plan; "no cloud account" true via BYOK; audience statement fits a technical-beginner
 course). ≈ 88: three text collisions: title/subtitle touching at ~1:00, kicker covered by the floating window at ~1:40 and
 ~2:30. Re-check on redelivery.
+Redelivered with the three collisions fixed (checked frames ~1:00, ~1:40, ~2:30). Scores: coverage 18 · visual 18 · marketing
+14 · projects 14 · audio 9 · engagement 9 · branding 5 · CTA 4 = 91. GEN added a layout check (kicker band reserved,
+windows placed below it, overlap fails the build). Note: the live n8n intro (CR-302) had one kicker-under-window frame too;
+GEN is re-recording it; replace at the next sign-in.
