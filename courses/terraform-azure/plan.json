@@ -44,7 +44,10 @@
       "No previous Terraform experience needed"
     ],
     "priceCents": 4999,
-    "comingSoon": true
+    "comingSoon": true,
+    "share": {
+      "template": "terraform-azure"
+    }
   },
   "sections": [
     {
