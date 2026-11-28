@@ -343,7 +343,7 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
 
 43. **AI operations masterclasses** (owner 2026-11-28; `courses/aiops/AIOPS_MASTERCLASS_PLAN.md`). AI-Powered LLMOps, AgentOps
     and AIOps on AWS / on Azure (paid, technical beginner → advanced, ~70% shared, MLOps essentials as one module), built
-    around the AssistOps system and its production-readiness scorecard. **Planning only until the owner approves.** Reuse
+    around the AssistOps system and its production-readiness scorecard. **Approved by the owner 2026-11-28 at $99.99 each** (production follows the waves). Reuse
     recorded lessons and the LLMOps strand (CR-062…074, one recording with the AI for DevOps masterclasses); every lesson
     has a unique `short` so quiz titles never collide. Agents act only with scoped identities, limits and human approval.
 
