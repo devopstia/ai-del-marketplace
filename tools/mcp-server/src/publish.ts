@@ -158,7 +158,7 @@ export function extraTitle(file: string): string {
   let paper = '';
   const m = base.match(/[-_](a4|letter)$/i);
   if (m) { paper = m[1]!.toLowerCase() === 'a4' ? 'A4' : 'Letter'; base = base.slice(0, -m[0].length); }
-  const words = base.split(/[-_\s]+/).filter(Boolean).map((w) => (/^(k9s|ai|aws|cli|tls|pki|vs|kubectl)$/i.test(w) ? (w.toLowerCase() === 'k9s' ? 'K9s' : w.toLowerCase() === 'kubectl' ? 'kubectl' : w.toLowerCase() === 'vs' ? 'vs' : w.toUpperCase()) : w[0]!.toUpperCase() + w.slice(1)));
+  const words = base.split(/[-_\s]+/).filter(Boolean).map((w, i) => (/^(k9s|ai|aws|cli|tls|pki|vs|kubectl)$/i.test(w) ? (w.toLowerCase() === 'k9s' ? 'K9s' : w.toLowerCase() === 'kubectl' ? 'kubectl' : w.toLowerCase() === 'vs' ? 'vs' : w.toUpperCase()) : (i > 0 && /^(and|or|of|the|for|to|in|on|a|an|with)$/i.test(w) ? w.toLowerCase() : w[0]!.toUpperCase() + w.slice(1))));
   return `${words.join(' ')} (PDF${paper ? `, ${paper}` : ''})`.slice(0, 120);
 }
 /** Quiz row in the curriculum, right after its lesson: short so the list stays scannable (owner review 2026-11-27). */
