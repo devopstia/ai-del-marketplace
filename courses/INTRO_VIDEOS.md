@@ -38,3 +38,9 @@ Reviewed: 24 frames across the video plus section boundaries, full captions (1,1
 | CTA | 5 | 5 | Course name, Enroll now, site address |
 
 Placement: first lesson of the AWS course (role intro, free preview, promo video); publishes at the next sign-in.
+
+### n8n: CR-302, `18-automation-n8n/00-n0-n8n-course-intro`, 5:27: **sent back 2026-11-28 (facts)**
+Quality ≈ 92 (light workflow-canvas identity, real footage, no empty frames, honest AI-drafts message), but two facts were
+wrong: "21 lessons" (spoken ~1:02, roadmap header ~2:10, stats card ~4:15) — the course has 22 lessons after the intro —
+and "19 hands-on labs" — 20 lessons have a lab. Correct as delivered: 251 quiz questions, 4 module assessments, 42-question
+final, 3 scenarios. Re-check on redelivery; numbers must come from the plan and folders at build time.
