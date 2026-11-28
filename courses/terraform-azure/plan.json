@@ -63,6 +63,13 @@
           "short": "What IaC is",
           "summary": "A clear definition, the benefits that pay for it, and three of them proven live: rebuild after a disaster, two identical environments, and a risky change caught in a Git diff.",
           "preview": true
+        },
+        {
+          "folder": "27-terraform-shared/03-tf-iac-tools-compared",
+          "title": "IaC tools compared: Terraform, OpenTofu, CloudFormation, Bicep and Pulumi",
+          "summary": "Single-cloud tools against multi-cloud ones, what changed with Terraform's licence in 2023, where OpenTofu fits, which tool suits which team, and the same bucket written in four of them.",
+          "preview": false,
+          "short": "IaC tools compared"
         }
       ]
     }

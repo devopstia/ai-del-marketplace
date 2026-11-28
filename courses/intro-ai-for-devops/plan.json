@@ -117,6 +117,13 @@
           "title": "What MCP is and why every platform adopted it",
           "summary": "The Model Context Protocol: the problem it solves, its three roles, why GitHub, AWS, Microsoft, Atlassian and Slack adopted it, and how an agent acts as a scoped delegate.",
           "short": "What is MCP"
+        },
+        {
+          "folder": "26-llmops/03-llmops-03-why-llmops",
+          "title": "What LLMOps is, and why your next AI app needs it",
+          "summary": "Nobody changed the code, yet the chatbot got worse: the prompt, the model version, the documents and the token bill are the suspects. Meet the four LLMOps pipelines and watch an evaluation block a vague prompt.",
+          "preview": false,
+          "short": "Why LLMOps"
         }
       ]
     },
