@@ -10,6 +10,7 @@ export const EMAIL_QUEUE = 'email';
 export const PAYMENTS_QUEUE = 'payments';
 
 const NOTES_JOB_ATTEMPTS = 3;
+export const EMAIL_ATTEMPTS = 4;
 
 export interface ProcessVideoJob {
   /** package-hls only: package again although a copy exists (adds qualities); the current copy plays until replaced. */
@@ -26,6 +27,20 @@ export interface EmailJob {
   dedupeKey?: string;
   /** Private storage objects attached to the email (fetched by the worker at send time). */
   attachments?: { key: string; name: string; mime: string }[];
+  /** The worker records the outcome here (sent / failed after the last retry): the completion email's certificate. */
+  track?: { certificateId: string };
+}
+
+/**
+ * The BullMQ job id of an email's dedupe key. BullMQ refuses a custom id containing ":" unless it has exactly two
+ * (bullmq classes/job.js: "Custom Id cannot contain :"), so a key such as `nudge:<step>:<user>:<course>` or
+ * `completed:<id>:resend:<n>` used to fail to queue (logged as "email enqueue failed", the email never sent). The first
+ * part keeps its colon (ids that already worked, e.g. `mail:receipt:<id>`, are unchanged); later colons become "|".
+ */
+export function mailJobId(dedupeKey: string): string {
+  const i = dedupeKey.indexOf(':');
+  if (i < 0) return `mail:${dedupeKey}:-`;
+  return `mail:${dedupeKey.slice(0, i)}:${dedupeKey.slice(i + 1).replace(/:/g, '|')}`;
 }
 
 /** Thin wrapper over BullMQ so services (and tests) don't depend on queue internals. */
@@ -95,12 +110,15 @@ export class JobsService {
     await this.payments.upsertJobScheduler('course-purge', { every: 60 * 60 * 1000 }, { name: 'course-purge', data: {} });
   }
 
-  async sendEmail(job: EmailJob) {
+  /** Queues an email; true when queued (or already queued under the same dedupe key). Never throws. */
+  async sendEmail(job: EmailJob): Promise<boolean> {
     try {
-      await this.email.add('send', job, { attempts: 4, backoff: { type: 'exponential', delay: 30_000 }, removeOnComplete: 5000, removeOnFail: 5000, ...(job.dedupeKey ? { jobId: `mail:${job.dedupeKey}` } : {}) });
+      await this.email.add('send', job, { attempts: EMAIL_ATTEMPTS, backoff: { type: 'exponential', delay: 30_000 }, removeOnComplete: 5000, removeOnFail: 5000, ...(job.dedupeKey ? { jobId: mailJobId(job.dedupeKey) } : {}) });
+      return true;
     } catch (e) {
       // Email is best effort: never fail a business action because the queue is down.
       this.logger.warn(`email enqueue failed: ${(e as Error).message}`);
+      return false;
     }
   }
 }

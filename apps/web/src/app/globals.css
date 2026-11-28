@@ -289,3 +289,14 @@ fieldset { min-width: 0; }
   .stack-table td[data-label=""] { justify-content: flex-end; }
   .stack-table td:empty { display: none; }
 }
+
+/* Course completion celebration (owner 2026-11-28; components/learn/CompletionMoment.tsx). Off with reduced motion. */
+@keyframes trophy-pop { 0% { transform: scale(.3) rotate(-12deg); opacity: 0; } 100% { transform: none; opacity: 1; } }
+@keyframes trophy-shine { 0% { opacity: 0; } 30% { opacity: .9; } 100% { opacity: 0; } }
+@keyframes completion-fill { from { transform: scaleX(.2); } to { transform: none; } }
+.trophy-pop { animation: trophy-pop .9s cubic-bezier(.2, 1.4, .4, 1) both; }
+.trophy-shine { animation: trophy-shine 2.6s ease-in-out .9s 1 both; }
+.completion-fill { transform-origin: left; animation: completion-fill 1.1s ease-out .3s both; }
+@media (prefers-reduced-motion: reduce) {
+  .trophy-pop, .trophy-shine, .completion-fill { animation: none; }
+}

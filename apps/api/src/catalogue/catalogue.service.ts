@@ -5,6 +5,10 @@ import { certificateUrl, linkedInAddUrl } from './certificate-share';
 import { env } from '../config/env';
 import { Injectable } from '@nestjs/common';
 import type { Prisma } from '../generated/prisma/client';
+import { readRoadmap } from '../coming-soon/coming-soon.service';
+
+/** On the public catalogue (owner 2026-11-28): published courses and labelled Coming soon courses. Nothing else. */
+const LISTED = { in: ['published', 'coming_soon'] as ('published' | 'coming_soon')[] };
 import { AuthUser, isAdmin } from '../common/auth-context';
 import { badRequest, notFound } from '../common/errors';
 import { PrismaService } from '../common/prisma.service';
@@ -64,13 +68,13 @@ export class CatalogueService {
   categories() {
     return this.prisma.category.findMany({
       orderBy: [{ sort: 'asc' }, { name: 'asc' }],
-      select: { id: true, slug: true, name: true, icon: true, _count: { select: { courses: { where: { status: 'published' } } } } },
+      select: { id: true, slug: true, name: true, icon: true, _count: { select: { courses: { where: { status: LISTED, archivedAt: null } } } } },
     }).then((rows) => rows.map(({ _count, ...c }) => ({ ...c, courseCount: _count.courses })));
   }
 
   async listCourses(q: CourseQuery) {
     // Each filter is its own clause so facet counts can drop exactly one of them.
-    const base: Prisma.CourseWhereInput = { status: 'published' };
+    const base: Prisma.CourseWhereInput = { status: LISTED };
     if (q.q) Object.assign(base, searchWhere(q.q));
     if (q.instructorId) base.instructorId = q.instructorId;
     // Current prices of every course matching the search (one light query): sales and promotions are worked out at
@@ -186,7 +190,8 @@ export class CatalogueService {
       },
     });
     const canSeeUnpublished = viewer && c && (c.instructorId === viewer.id || isAdmin(viewer));
-    if (!c || (c.status !== 'published' && !canSeeUnpublished)) throw notFound('Course');
+    const listed = c && (c.status === 'published' || c.status === 'coming_soon') && !c.archivedAt;
+    if (!c || (!listed && !canSeeUnpublished)) throw notFound('Course');
 
     let viewerState: { signedIn: boolean; enrolled: boolean; inCart: boolean; isOwner: boolean; access?: { state: string; expiresAt: Date | null; daysLeft: number | null; canRenew: boolean } } = { signedIn: false, enrolled: false, inCart: false, isOwner: false };
     if (viewer) {
@@ -217,6 +222,7 @@ export class CatalogueService {
       quizzes: lectures.filter((l) => l.quiz).length,
       resources: labFiles.length,
       captionedLectures: lectures.filter((l) => l.videoAsset?.captionsKey).length,
+      plannedLectures: c.status === 'coming_soon' ? lectures.filter((l) => l.type === 'video' && !l.videoAssetId).length : 0,
       durationSec: card.totalDurationSec,
     };
     return {
@@ -225,6 +231,8 @@ export class CatalogueService {
       objectives: c.objectives,
       requirements: c.requirements,
       status: c.status,
+      // Coming soon (owner 2026-11-28): the planned modules and lessons, text only; recorded lessons are in `curriculum`.
+      roadmap: c.status === 'coming_soon' ? readRoadmap(c.roadmap) : [],
       updatedAt: c.updatedAt,
       hasPromo: !!c.promoVideoAssetId,
       // The free-preview lesson that plays the same video as the trailer (usually the intro), so the page lists the
@@ -249,7 +257,9 @@ export class CatalogueService {
       curriculum: c.sections.map((s) => ({
         id: s.id,
         title: s.title,
-        lectures: s.lectures.map(({ resources, quiz, videoAsset, videoAssetId: _asset, ...l }) => ({ ...l, resourceCount: resources.length, hasQuiz: !!quiz, hasCaptions: !!videoAsset?.captionsKey })),
+        // Planned lesson (owner 2026-11-28, docs/COMING_SOON.md): in a Coming soon course, a video lesson whose video
+        // hasn't arrived yet. Shown with its title and summary as "Coming soon", never playable.
+        lectures: s.lectures.map(({ resources, quiz, videoAsset, videoAssetId, ...l }) => ({ ...l, resourceCount: resources.length, hasQuiz: !!quiz, hasCaptions: !!videoAsset?.captionsKey, planned: c.status === 'coming_soon' && l.type === 'video' && !videoAssetId, ...(c.status === 'coming_soon' && l.type === 'video' && !videoAssetId ? { isPreview: false } : {}) })),
       })),
       viewer: viewerState,
       // "Continue your learning journey" (owner 2026-11-28): published related courses only; `owned` only for a signed-in viewer.
@@ -260,7 +270,7 @@ export class CatalogueService {
   }
 
   async courseReviews(slug: string, page: number, pageSize: number) {
-    const course = await this.prisma.course.findFirst({ where: { slug, status: 'published' }, select: { id: true, ratingAvg: true, ratingCount: true } });
+    const course = await this.prisma.course.findFirst({ where: { slug, status: LISTED }, select: { id: true, ratingAvg: true, ratingCount: true } });
     if (!course) throw notFound('Course');
     const where = { courseId: course.id, status: 'visible' as const };
     const [rows, total, dist] = await Promise.all([
@@ -312,13 +322,14 @@ export class CatalogueService {
   }
 
   /**
-   * Per instructor, over PUBLISHED courses only: courseCount, studentCount (distinct learners with an active
+   * Per instructor: courseCount over the courses the catalogue lists for them (published and labelled Coming soon, so the
+   * profile's count matches its course list), studentCount (distinct learners with an active
    * enrolment, so a learner in two courses counts once), reviewCount and the review-weighted ratingAvg.
    */
   async instructorStats(ids: string[]) {
     if (!ids.length) return [];
     const [courses, students] = await Promise.all([
-      this.prisma.course.groupBy({ by: ['instructorId'], where: { instructorId: { in: ids }, status: 'published' }, _count: { _all: true } }),
+      this.prisma.course.groupBy({ by: ['instructorId'], where: { instructorId: { in: ids }, status: LISTED, archivedAt: null }, _count: { _all: true } }),
       this.prisma.$queryRaw<{ instructorId: string; n: bigint }[]>`
         SELECT c."instructorId", COUNT(DISTINCT e."userId") AS n
         FROM enrollments e JOIN courses c ON c.id = e."courseId"
@@ -383,13 +394,13 @@ export class CatalogueService {
       where: { id: lectureId },
       include: { videoAsset: true, section: { select: { course: { select: { status: true } } } } },
     });
-    if (!l || !l.isPreview || l.section.course.status !== 'published') throw notFound('Preview');
+    if (!l || !l.isPreview || (l.section.course.status !== 'published' && l.section.course.status !== 'coming_soon')) throw notFound('Preview');
     if (!l.videoAsset) throw badRequest('This preview has no video', 'no_video');
     return this.media.playback(l.videoAsset, viewer?.id ?? null);
   }
 
   async promoPlayback(slug: string, viewer?: AuthUser) {
-    const c = await this.prisma.course.findFirst({ where: { slug, status: 'published' }, select: { promoVideoAssetId: true } });
+    const c = await this.prisma.course.findFirst({ where: { slug, status: LISTED }, select: { promoVideoAssetId: true } });
     if (!c?.promoVideoAssetId) throw notFound('Promo video');
     const asset = await this.prisma.videoAsset.findUnique({ where: { id: c.promoVideoAssetId } });
     if (!asset) throw notFound('Promo video');

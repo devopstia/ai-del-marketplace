@@ -22,7 +22,7 @@ export const FAMILY_NAMES: Record<Family, string> = {
 };
 
 /** Symbols: cover motifs reused from covers/cover-render.ts plus five drawn for sharing banners in share-render.ts. */
-export const SHARE_SYMBOLS = ['neural-net', 'cloud-chip', 'cloud-nodes', 'editor', 'flow-ai', 'loop', 'tf-blocks', 'k8s-wheel', 'shield-lock', 'brackets', 'spark'] as const;
+export const SHARE_SYMBOLS = ['neural-net', 'cloud-chip', 'cloud-nodes', 'editor', 'flow-ai', 'loop', 'tf-blocks', 'k8s-wheel', 'shield-lock', 'brackets', 'spark', 'k9s-term', 'tf-aws', 'tf-azure'] as const;
 export type ShareSymbol = (typeof SHARE_SYMBOLS)[number];
 
 export interface ShareTemplate {
@@ -33,6 +33,14 @@ export interface ShareTemplate {
   /** Main and second accent (#rrggbb). */
   a: string;
   b: string;
+  /** Optional warm accent: the free badge and the symbol's highlights (K9s ember variant). */
+  warm?: string;
+  /** Optional colour of healthy status dots in the symbol (K9s orange-led: mint). */
+  status?: string;
+  /** Optional FREE COURSE badge fill (dark text on it); defaults to `warm`, then the standard greens. */
+  badge?: string;
+  /** `editorial`: design 3 drawn like the light-editorial cover (paper ground, the course colour as a block behind the panels). */
+  look?: 'editorial';
   /** Category slugs this template is the default for (first match wins, in list order). */
   topics: string[];
 }
@@ -41,7 +49,20 @@ export const SHARE_TEMPLATES: ShareTemplate[] = [
   { key: 'aws', name: 'AWS', symbol: 'cloud-chip', a: '#ff9900', b: '#ffb84d', topics: ['ai-cloud-aws', 'aws'] },
   { key: 'azure', name: 'Azure', symbol: 'cloud-nodes', a: '#2f8ff0', b: '#6fb6ff', topics: ['ai-cloud-azure', 'azure'] },
   { key: 'terraform', name: 'Terraform', symbol: 'tf-blocks', a: '#8a5cf6', b: '#3db1ec', topics: ['terraform', 'infrastructure-as-code', 'iac'] },
+  // The "kubernetes" category (owner 2026-11-28) holds only the K9s Masterclass today, so its default banner is K9s A2;
+  // a later Kubernetes course sets course.share or this order moves the generic template back in front.
+  { key: 'k9s-orange', name: 'K9s', symbol: 'k9s-term', a: '#ff7a45', b: '#2fd4a5', status: '#2fd4a5', badge: '#2fd4a5', topics: ['kubernetes', 'kubernetes-tools', 'k9s'] },
   { key: 'kubernetes', name: 'Kubernetes', symbol: 'k8s-wheel', a: '#3a7bf0', b: '#58c3f2', topics: ['kubernetes', 'containers'] },
+  // K9s Masterclass (CR-520): the cover's original terminal-and-key-caps symbol, mint accent (never the K9s dog).
+  // K9s default (owner 2026-11-28 picked cover A2 "orange-led"): orange symbol and accents, mint for healthy rows and the
+  // FREE COURSE badge, as on the cover. The mint versions below stay available per course.
+  // Terraform masterclasses: the owner picked the light editorial covers (2026-11-28), so their banners use the editorial
+  // look with the covers' colours (aws-orange / azure-blue) and plan-and-blocks symbol; chosen per course, no category default.
+  { key: 'terraform-aws', name: 'Terraform on AWS', symbol: 'tf-aws', a: '#ff9900', b: '#ffb84d', look: 'editorial', topics: [] },
+  { key: 'terraform-azure', name: 'Terraform on Azure', symbol: 'tf-azure', a: '#2f8ff0', b: '#6fb6ff', look: 'editorial', topics: [] },
+  { key: 'k9s', name: 'K9s', symbol: 'k9s-term', a: '#14a37a', b: '#2fd4a5', topics: [] },
+  // Owner 2026-11-28 "a little bit of orange": the same mint with an ember accent; chosen per course (no category default).
+  { key: 'k9s-ember', name: 'K9s', symbol: 'k9s-term', a: '#14a37a', b: '#2fd4a5', warm: '#ff7a45', topics: [] },
   { key: 'automation', name: 'Automation', symbol: 'flow-ai', a: '#ff6d5a', b: '#ff9f8f', topics: ['automation-n8n', 'automation'] },
   { key: 'software-dev', name: 'Software development', symbol: 'brackets', a: '#1f9cf0', b: '#5cc0ff', topics: ['developer-tools', 'vscode', 'programming', 'web-development'] },
   { key: 'cybersecurity', name: 'Security', symbol: 'shield-lock', a: '#14a37a', b: '#3fcf92', topics: ['security', 'devsecops', 'cybersecurity'] },

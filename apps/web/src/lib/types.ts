@@ -4,7 +4,7 @@ import type { LessonSizes } from "./data-saver";
 
 export type Role = "student" | "instructor" | "admin" | "super_admin";
 export type Level = "beginner" | "intermediate" | "advanced";
-export type CourseStatus = "draft" | "in_review" | "changes_requested" | "published" | "unpublished" | "rejected";
+export type CourseStatus = "draft" | "in_review" | "changes_requested" | "published" | "unpublished" | "rejected" | "coming_soon";
 
 export interface Me {
   id: string;
@@ -77,6 +77,8 @@ export interface CourseCard {
   /** Regular price; `priceCents` is what a learner pays now (lower while a sale runs). */
   listPriceCents?: number;
   sale?: SaleInfo | null;
+  /** Coming soon (owner 2026-11-28): listed and labelled, nothing to buy or enrol in yet (docs/COMING_SOON.md). */
+  comingSoon?: boolean;
 }
 
 /** A running discount: the instructor's own sale or a marketplace-wide promotion. */
@@ -109,6 +111,10 @@ export interface LectureOutline {
   type: "video" | "article" | "quiz";
   durationSec: number;
   isPreview: boolean;
+  /** Coming soon course: the lesson exists (title, summary) but its video isn't recorded yet. Never playable. */
+  planned?: boolean;
+  /** One line on what the lesson covers. */
+  summary?: string;
   position?: number;
   completed?: boolean;
   positionSec?: number;
@@ -155,6 +161,8 @@ export interface CourseDetail extends CourseCard {
   access?: { state: "active" | "expiring" | "expired"; expiresAt: string | null; daysLeft: number | null; canRenew: boolean } | null;
   /** "Continue your learning journey" (owner 2026-11-28): published related courses, in order. */
   related: RelatedCourse[];
+  /** Coming soon: the planned modules and their lesson titles (text only; recorded lessons are in `sections`). */
+  roadmap: { module: string; lessons: string[] }[];
 }
 
 /** A recommended next course. `owned`: the viewer already has access, so offer "Continue learning", never a price. */
@@ -169,6 +177,12 @@ export interface RelatedCourse {
   currency: string;
   reason: string;
   owned: boolean;
+  /** Course recommendations (owner 2026-11-28): how it connects ("next", "other-cloud", …) and the card's step label. */
+  relation: "manual" | "auto";
+  label: string;
+  labelText: string;
+  /** The full course card (level, length, lessons, rating, instructor, sale). */
+  card: CourseCard;
 }
 
 export interface Review {

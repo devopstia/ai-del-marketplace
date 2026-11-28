@@ -17,6 +17,9 @@ export const cardPriceInput = (c: CardRow) => toPriceInput(c);
 /** Public course card. `priceCents` is what a learner pays now; `listPriceCents` is the regular price. */
 export function toCard(c: CardRow, imageUrl: (k: string | null) => string | null, price?: CurrentPrice) {
   const lectures = c.sections.flatMap((s) => s.lectures);
+  // Coming soon (owner 2026-11-28): nothing can be bought yet, so no sale is shown; the price is the planned one.
+  const comingSoon = c.status === 'coming_soon';
+  if (comingSoon) price = undefined;
   return {
     id: c.id,
     slug: c.slug,
@@ -41,5 +44,6 @@ export function toCard(c: CardRow, imageUrl: (k: string | null) => string | null
     level: c.level,
     language: c.language,
     publishedAt: c.publishedAt,
+    comingSoon,
   };
 }

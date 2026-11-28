@@ -208,6 +208,8 @@ export function studioRoute(method: string, agentPath: string): { method: string
   const m = method.toUpperCase();
   if (p === '/whoami' || /^\/courses\/[^/]+\/(validation|preview)$/.test(p)) return null;
   if (p === '/categories') return { method: m, path: '/categories' };
+  // Super admin actions (Coming soon): the real super admin, never the platform account (act_as only covers /instructor).
+  if (/^\/admin\/courses\/[^/]+\/(coming-soon|roadmap)$/.test(p)) return { method: m, path: agentPath };
   if (/^\/courses\/[^/]+\/covers$/.test(p)) return { method: m, path: `/instructor${p.replace(/covers$/, 'cover')}` };
   const cap = p.match(/^\/videos\/([^/]+)\/captions$/);
   if (cap) return { method: m, path: `/instructor/uploads/video/${cap[1]}/captions` };

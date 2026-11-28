@@ -7,8 +7,8 @@ build, test and release without breaking anything. Details live in the linked do
 
 | Environment | URL | Version | Data |
 | --- | --- | --- | --- |
-| Production | https://ai-devopseasylearning.com | tag `release-2026-11-28-quizzes` (commit `8b04df9cc8f7`, ECR images tagged with the release name; 2026-11-28) | live catalogue: 5 published courses (n8n $29.99, AI for DevOps on AWS / Azure $99.99, free Intro to AI for DevOps and VS Code Masterclass); live Stripe payments authorised by the owner |
-| Staging | https://staging.ai-devopseasylearning.com (noindex) | same release (`release-2026-11-28-quizzes`); **no sign-in or confirmation codes on staging** (owner 2026-11-26, SSM `staging/MFA_REQUIRED=false`; production always asks); Stripe test keys saved by the owner | **cleared 2026-11-26 for real course entry** (owner: "clean up data in stage"; snapshot `pre-staging-cleanup-20261126-2037`): no courses, orders, videos or test accounts; Stripe test mode, demo accounts `student@del.example`, `nadia@instructor.example`, `admin@del.example` (password + authenticator seed in SSM `/del-marketplace/staging/SEED_PASSWORD`, `SEED_MFA_SECRET`) |
+| Production | https://ai-devopseasylearning.com | tag `release-2026-11-28-completion` (commit `df4cade`: course completion celebration, email status/resend, My certificates, certificate recovery; rollback `release-2026-11-28-recommendations`; 2026-11-28) | live catalogue: 5 published courses (n8n $29.99, AI for DevOps on AWS / Azure $99.99, free Intro to AI for DevOps and VS Code Masterclass); live Stripe payments authorised by the owner |
+| Staging | https://staging.ai-devopseasylearning.com (noindex) | same release (`release-2026-11-28-completion`); **no sign-in or confirmation codes on staging** (owner 2026-11-26, SSM `staging/MFA_REQUIRED=false`; production always asks); Stripe test keys saved by the owner | **cleared 2026-11-26 for real course entry** (owner: "clean up data in stage"; snapshot `pre-staging-cleanup-20261126-2037`): no courses, orders, videos or test accounts; Stripe test mode, demo accounts `student@del.example`, `nadia@instructor.example`, `admin@del.example` (password + authenticator seed in SSM `/del-marketplace/staging/SEED_PASSWORD`, `SEED_MFA_SECRET`) |
 | Owner's local | http://127.0.0.1:3000 (api :4000, Mailpit :8025) | `main` | `MFA_REQUIRED=false` on purpose: **never change the owner's `.env` or reseed their stack** |
 | Test stack | http://127.0.0.1:3100 (api :4100, Mailpit :8125) | whatever you build | `COMPOSE_PROJECT_NAME=del-test COMPOSE_FILE=docker-compose.yml:docker-compose.test.yml`, MFA on; run all suites here |
 
@@ -19,6 +19,11 @@ Pre-release snapshot of the last release: `pre-release-8b04df9cc8f7-20261127-214
 
 Git: `main` is current and pushed (`origin` = github.com/devopstia/ai-del-marketplace). `prompts.md` (the owner's prompt
 history) is deliberately untracked. Restore points: tags `checkpoint-*`, `release-*`, branches `backup/*`.
+
+**Built, waiting for the owner's approval (not deployed): course completion** on `feat/course-completion` (celebration
+once, calm panel, completion email with status and resend, My certificates page, Super Admin completion figures and
+"Issue missing certificates"; migration `20261128190000_certificate_completion`, additive). docs/CERTIFICATES.md › Course
+completion. After release, run "Issue missing certificates" once in Super Admin › Certificates.
 
 ## 2. Waiting on the owner (do not do these yourself)
 
@@ -115,3 +120,10 @@ history) is deliberately untracked. Restore points: tags `checkpoint-*`, `releas
 `docs/EMAIL.md` · `docs/PAYMENTS.md` · `docs/ROLES_AND_STUDIOS.md` · `docs/MANUAL_ENROLLMENT.md` · `docs/ACCESS_AND_REFUNDS.md` ·
 `docs/STORAGE.md` · `docs/PWA.md` · `docs/SUPPORT.md` · `docs/HELP_VIDEOS.md` · `docs/CONTENT_PROTECTION.md` · `docs/AI_LEARNING.md` (video search, course assistant, study notes). Historical:
 `docs/ASSESSMENT.md`, `docs/ROADMAP.md`, `docs/PHASE1.md`, `docs/PAYMENTS_PROPOSAL.md`, `docs/LAUNCH_REPORT.md`.
+
+## Coming soon courses (2026-11-28, branch feat/coming-soon, waiting for the owner's approval)
+Built and tested, not deployed: status `coming_soon` (migration `20261128200000_coming_soon`), the labelled card and
+page, roadmap, "Notify me" waitlist (double opt-in, one launch email), Super Admin control, publisher `comingSoon` /
+`roadmap`, COMING SOON sharing banners, the FREE COURSE cover tag (RENDER_VERSION r2: every cover is redrawn once) and
+the K9s / Terraform covers and banners. docs/COMING_SOON.md. After release: publish the three plans (terraform-aws,
+terraform-azure, k9s) in session mode; they appear on /courses as Coming soon.

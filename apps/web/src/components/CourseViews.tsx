@@ -7,6 +7,7 @@ import { RatingInline } from "./Stars";
 import { SaleEnds } from "./SaleEnds";
 import type { SaleInfo } from "@/lib/types";
 import { courseBy } from "@/lib/brand";
+import { ComingSoonBadge, PlannedPrice } from "./ComingSoon";
 
 const NEW_FOR_DAYS = 30;
 export const MIN_STUDENTS_SHOWN = 10;
@@ -14,6 +15,8 @@ const isNew = (publishedAt?: string | null) => !!publishedAt && Date.now() - new
 
 /** Rating once real reviews exist, "New" for 30 days after publishing, and a free-preview mark. */
 export function CourseBadges({ c }: { c: CourseCard }) {
+  // Coming soon (owner 2026-11-28): the label replaces the "New", rating and sale marks (nothing is open yet).
+  if (c.comingSoon) return <ComingSoonBadge />;
   return (
     <>
       {c.sale ? <SaleTag sale={c.sale} /> : null}
@@ -36,6 +39,12 @@ export function Price({ cents, currency, className = "", listCents }: { cents: n
   );
 }
 
+/** A card's price: the planned price for a Coming soon course, otherwise the current price (with any sale). */
+export function CardPrice({ c, className = "" }: { c: CourseCard; className?: string }) {
+  if (c.comingSoon) return <PlannedPrice cents={c.listPriceCents ?? c.priceCents} currency={c.currency} className={className} />;
+  return <Price cents={c.priceCents} listCents={c.listPriceCents} currency={c.currency} className={className} />;
+}
+
 /** "−40%" and when the sale ends; promotion names are shown where there is room. */
 export function SaleTag({ sale, withName = false, className = "" }: { sale: SaleInfo; withName?: boolean; className?: string }) {
   return (
@@ -56,7 +65,7 @@ export function CourseTile({ c, priority = false, coverSeed }: { c: CourseCard; 
       <p className="mt-1 truncate text-sm text-ink-2">{courseBy(c.instructor)}</p>
       <p className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm empty:hidden"><CourseBadges c={c} /></p>
       <div className="mt-2 flex items-baseline gap-3">
-        <Price cents={c.priceCents} listCents={c.listPriceCents} currency={c.currency} className="text-[1.05rem]" />
+        <CardPrice c={c} className="text-[1.05rem]" />
         <span className="text-sm text-ink-2">{hours(c.totalDurationSec)}</span><span className="text-sm text-ink-2">{levelLabel[c.level]}</span>
       </div>
     </Link>
@@ -73,16 +82,16 @@ export function CourseResultRow({ c }: { c: CourseCard }) {
         <h3 className="font-display text-[1.05rem] font-bold leading-snug text-ink group-hover:text-violet sm:text-lg">{c.title}</h3>
         <p className="mt-1 line-clamp-2 hidden text-[0.95rem] text-ink-2 sm:block">{c.subtitle}</p>
         <p className="mt-1 text-sm text-muted">{courseBy(c.instructor)}</p>
-        <div className="mt-1.5"><RatingInline avg={c.ratingAvg} count={c.ratingCount} /></div>
+        <div className="mt-1.5">{c.comingSoon ? <ComingSoonBadge /> : <RatingInline avg={c.ratingAvg} count={c.ratingCount} />}</div>
         <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted">
           <span className="inline-flex items-center gap-1"><Clock className="size-3.5" />{hours(c.totalDurationSec)}</span>
           {c.lectureCount ? <span>{plural(c.lectureCount, "lecture")}</span> : null}
           <span className="inline-flex items-center gap-1"><BarChart3 className="size-3.5" />{levelLabel[c.level]}</span>
           {c.studentCount ? <span className="inline-flex items-center gap-1"><Users className="size-3.5" />{compact(c.studentCount)} students</span> : null}
         </p>
-        <span className="mt-2 block sm:hidden"><Price cents={c.priceCents} listCents={c.listPriceCents} currency={c.currency} className="text-lg" /></span>
+        <span className="mt-2 block sm:hidden"><CardPrice c={c} className="text-lg" /></span>
       </div>
-      <span className="hidden sm:block"><Price cents={c.priceCents} listCents={c.listPriceCents} currency={c.currency} className="text-xl" /></span>
+      <span className="hidden sm:block"><CardPrice c={c} className="text-xl" /></span>
     </Link>
   );
 }
@@ -95,7 +104,7 @@ export function CourseResultCard({ c, coverSeed, priority = false }: { c: Course
       <CourseCover slug={c.slug} title={c.title} category={c.category?.name} thumbnailUrl={c.thumbnailUrl} seed={coverSeed} showTitle={false} priority={priority} className="transition-transform duration-200 group-hover:-translate-y-0.5" />
       <div className="mt-4 flex items-start justify-between gap-4">
         <h3 className="font-display text-lg font-bold leading-snug text-ink group-hover:text-violet">{c.title}</h3>
-        <span className="shrink-0 text-right"><Price cents={c.priceCents} listCents={c.listPriceCents} currency={c.currency} className="text-xl" /></span>
+        <span className="shrink-0 text-right"><CardPrice c={c} className="text-xl" /></span>
       </div>
       {c.subtitle ? <p className="mt-1.5 line-clamp-2 text-[0.95rem] text-ink-2">{c.subtitle}</p> : null}
       {c.outcome ? <p className="mt-2 flex items-start gap-1.5 text-sm text-ink"><Check className="mt-0.5 size-4 shrink-0 text-mint" aria-hidden="true" /><span className="line-clamp-1"><span className="sr-only">You will learn: </span>{c.outcome}</span></p> : null}

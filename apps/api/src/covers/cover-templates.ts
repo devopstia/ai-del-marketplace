@@ -24,6 +24,12 @@ export const MOTIFS = [
   'waves', 'blueprint', 'stripes', 'shapes', 'arcs', 'dotgrid', 'blocks', 'minimal',
   // Technology symbols for the night-blueprint family: ORIGINAL drawings, never third-party logos (owner 2026-11-27).
   'cloud-chip', 'cloud-nodes', 'neural-net', 'editor', 'flow-ai',
+  // K9s Masterclass (2026-11-28): a terminal showing a live resource list over key caps, and a cluster of key caps.
+  // Original drawings: never the K9s dog or the Kubernetes wheel.
+  'k9s-term', 'k9s-keys',
+  // Terraform masterclasses (2026-11-28): a plan diff (+ ~ -) feeding a stack of infrastructure blocks, with a small cloud
+  // cue per course (AWS: a cloud with a chip; Azure: a cloud with linked nodes). No HashiCorp, AWS or Microsoft logos.
+  'tf-aws', 'tf-azure',
 ] as const;
 export type Motif = (typeof MOTIFS)[number];
 
@@ -37,6 +43,10 @@ export interface Palette {
   b: string;
   /** Dark or light ground: decides label and mark colours. */
   tone: 'dark' | 'light';
+  /** Optional warm accent for the small highlights (title rule, circuit ends, free tag, selected row, key outlines). */
+  warm?: string;
+  /** Optional colour of healthy status dots in the K9s symbols (defaults to the main accent). */
+  status?: string;
 }
 
 export const PALETTES = {
@@ -60,6 +70,16 @@ export const PALETTES = {
   'ai-violet': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#8b7bff', b: '#3db1ec', tone: 'dark' },
   'code-blue': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#1f9cf0', b: '#5cc0ff', tone: 'dark' },
   'n8n-coral': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#ff6d5a', b: '#ff9f8f', tone: 'dark' },
+  'k9s-mint': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#2fd4a5', b: '#8af0d2', tone: 'dark' },
+  // Owner 2026-11-28 "another color with a little bit of orange": mint stays dominant, an ember orange on the highlights
+  // (a redder orange than aws-orange #ff9900, so the course never reads as AWS).
+  'k9s-mint-ember': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#2fd4a5', b: '#8af0d2', warm: '#ff7a45', tone: 'dark' },
+  // The bolder version: ember-led glow and symbol, mint as the small accent and the healthy status colour.
+  // Terraform "bold" variants (the orange-led style the owner picked for K9s, adapted): the cloud colour leads, a shared
+  // violet small accent makes the two courses a pair, green marks the "+" lines.
+  'tf-aws-bold': { bg: ['#0e0c22', '#4a2408'], ink: '#ffffff', a: '#ff9900', b: '#a78bfa', status: '#4fd69a', tone: 'dark' },
+  'tf-azure-bold': { bg: ['#08102e', '#0a3478'], ink: '#ffffff', a: '#2f8ff0', b: '#a78bfa', status: '#4fd69a', tone: 'dark' },
+  'k9s-ember': { bg: ['#0b1030', '#1d1640'], ink: '#ffffff', a: '#ff7a45', b: '#2fd4a5', status: '#2fd4a5', tone: 'dark' },
 } as const satisfies Record<string, Palette>;
 export type PaletteKey = keyof typeof PALETTES;
 
@@ -85,6 +105,11 @@ export const BLUEPRINT_TOPICS = {
   ai: ['ai-fundamentals', 'ai-foundations'],
   vscode: ['developer-tools', 'vscode'],
   n8n: ['automation-n8n'],
+  // Categories approved by the owner 2026-11-28: "Kubernetes" (K9s) and "Infrastructure as Code" (both Terraform
+  // courses; their plans set the exact cover, so AWS vs Azure is explicit; AWS is suggested first only as a default).
+  k9s: ['kubernetes', 'kubernetes-tools', 'k9s'],
+  terraformAws: ['infrastructure-as-code', 'terraform-aws'],
+  terraformAzure: ['infrastructure-as-code', 'terraform-azure'],
 } as const;
 
 export const BUILT_IN_TEMPLATES: TemplateDef[] = [
@@ -100,6 +125,24 @@ export const BUILT_IN_TEMPLATES: TemplateDef[] = [
   { key: 'editorial-ai', name: 'Light editorial · AI', layout: 'light-editorial', palette: 'ai-violet', motif: 'neural-net', topics: [...BLUEPRINT_TOPICS.ai], sort: 8 },
   { key: 'editorial-vscode', name: 'Light editorial · VS Code', layout: 'light-editorial', palette: 'code-blue', motif: 'editor', topics: [...BLUEPRINT_TOPICS.vscode], sort: 9 },
   { key: 'editorial-n8n', name: 'Light editorial · n8n', layout: 'light-editorial', palette: 'n8n-coral', motif: 'flow-ai', topics: [...BLUEPRINT_TOPICS.n8n], sort: 10 },
+  // K9s (CR-520). Owner 2026-11-28 picked A2 "orange-led": blueprint-k9s-orange is suggested first, editorial-k9s-ember is
+  // the light alternative; the other options stay available in the picker.
+  { key: 'blueprint-k9s', name: 'Night blueprint · K9s', layout: 'night-blueprint', palette: 'k9s-mint', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 13 },
+  { key: 'editorial-k9s', name: 'Light editorial · K9s', layout: 'light-editorial', palette: 'k9s-mint', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 14 },
+  { key: 'blueprint-k9s-keys', name: 'Night blueprint · K9s keys', layout: 'night-blueprint', palette: 'k9s-mint', motif: 'k9s-keys', topics: [...BLUEPRINT_TOPICS.k9s], sort: 15 },
+  // The same three with a touch of orange (variant 1), and option A orange-led (variant 2).
+  { key: 'blueprint-k9s-ember', name: 'Night blueprint · K9s, ember accent', layout: 'night-blueprint', palette: 'k9s-mint-ember', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 16 },
+  { key: 'editorial-k9s-ember', name: 'Light editorial · K9s, ember accent', layout: 'light-editorial', palette: 'k9s-mint-ember', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 12 },
+  { key: 'blueprint-k9s-keys-ember', name: 'Night blueprint · K9s keys, ember accent', layout: 'night-blueprint', palette: 'k9s-mint-ember', motif: 'k9s-keys', topics: [...BLUEPRINT_TOPICS.k9s], sort: 17 },
+  // Terraform on AWS / on Azure. Owner 2026-11-28 picked option C, light editorial, for both: suggested first; the night
+  // blueprint and bold cloud-led options stay available. Paid courses: never the free tag.
+  { key: 'blueprint-terraform-aws', name: 'Night blueprint · Terraform on AWS', layout: 'night-blueprint', palette: 'aws-orange', motif: 'tf-aws', topics: [...BLUEPRINT_TOPICS.terraformAws], sort: 19 },
+  { key: 'blueprint-terraform-aws-bold', name: 'Night blueprint · Terraform on AWS, orange-led', layout: 'night-blueprint', palette: 'tf-aws-bold', motif: 'tf-aws', topics: [...BLUEPRINT_TOPICS.terraformAws], sort: 20 },
+  { key: 'editorial-terraform-aws', name: 'Light editorial · Terraform on AWS', layout: 'light-editorial', palette: 'aws-orange', motif: 'tf-aws', topics: [...BLUEPRINT_TOPICS.terraformAws], sort: 18 },
+  { key: 'blueprint-terraform-azure', name: 'Night blueprint · Terraform on Azure', layout: 'night-blueprint', palette: 'azure-blue', motif: 'tf-azure', topics: [...BLUEPRINT_TOPICS.terraformAzure], sort: 22 },
+  { key: 'blueprint-terraform-azure-bold', name: 'Night blueprint · Terraform on Azure, blue-led', layout: 'night-blueprint', palette: 'tf-azure-bold', motif: 'tf-azure', topics: [...BLUEPRINT_TOPICS.terraformAzure], sort: 23 },
+  { key: 'editorial-terraform-azure', name: 'Light editorial · Terraform on Azure', layout: 'light-editorial', palette: 'azure-blue', motif: 'tf-azure', topics: [...BLUEPRINT_TOPICS.terraformAzure], sort: 21 },
+  { key: 'blueprint-k9s-orange', name: 'Night blueprint · K9s, orange-led', layout: 'night-blueprint', palette: 'k9s-ember', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 11 },
   { key: 'loop-midnight', name: 'Loop', layout: 'statement', palette: 'midnight', motif: 'loop', topics: ['devops', 'ai-for-devops', 'general'] },
   { key: 'pipeline-ocean', name: 'Pipeline', layout: 'band', palette: 'ocean', motif: 'pipeline', topics: ['cicd-gitops', 'devops'] },
   { key: 'neural-aurora', name: 'Neural', layout: 'split', palette: 'aurora', motif: 'neural', topics: ['ai-foundations', 'ai-for-devops', 'mcp-agents'] },
@@ -168,5 +211,6 @@ const GROUPS: Record<Motif, TemplateGroup> = {
   server: 'it', database: 'it', network: 'it', api: 'it', container: 'it', terminal: 'it', hexgrid: 'it', cloud: 'it', shield: 'it',
   loop: 'devops', pipeline: 'devops', gitbranch: 'devops', graph: 'devops', orbit: 'devops',
   'cloud-chip': 'ai', 'cloud-nodes': 'ai', 'neural-net': 'ai', editor: 'it', 'flow-ai': 'devops',
+  'k9s-term': 'it', 'k9s-keys': 'it', 'tf-aws': 'devops', 'tf-azure': 'devops',
 };
 export const groupOf = (m: Motif): TemplateGroup => GROUPS[m];

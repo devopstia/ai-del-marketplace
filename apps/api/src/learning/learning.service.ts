@@ -18,8 +18,14 @@ import { MediaService } from '../media/media.service';
 import { learningAiEnabled } from '../study/ai-client';
 import { RefundsService } from '../commerce/refunds.service';
 import { refundConsumption } from '../access/consumption';
+import { RecommendationsService } from '../recommendations/recommendations.service';
 
 export type { QuizQuestion } from './quiz-model';
+
+/** What a learner sees of their certificate record (no email bookkeeping). */
+function certView(c: { code: string; issuedAt: Date; revokedAt: Date | null; celebratedAt?: Date | null }) {
+  return { code: c.code, issuedAt: c.issuedAt, celebratedAt: c.celebratedAt ?? null, status: c.revokedAt ? 'revoked' : 'valid' };
+}
 interface PoolQuestion { id: string; q: QuizQuestion; lectureId: string; own: boolean }
 
 export type Access = 'enrolled' | 'owner' | 'admin';
@@ -34,6 +40,7 @@ export class LearningService {
     @Optional() private readonly protection?: ProtectionService,
     @Optional() private readonly refunds?: RefundsService,
     @Optional() private readonly jobs?: JobsService,
+    @Optional() private readonly recs?: RecommendationsService,
   ) {}
 
   /** Who may open the paid content of a course: an active enrolment, the course owner, or an admin. */
@@ -523,18 +530,19 @@ export class LearningService {
     if (!c) throw notFound('Course');
     // An earned certificate is kept for good: new lessons or the end of the access period never take it away.
     const existing = await this.prisma.certificate.findUnique({ where: { userId_courseId: { userId: user.id, courseId: c.id } } });
-    if (existing) return existing;
+    if (existing) return certView(existing);
     if (!(await this.earnsCertificate(user, c))) throw forbidden('Only enrolled students earn certificates', 'not_enrolled');
     const p = await this.progressFor(user.id, c.id);
     if (p.total === 0 || p.completed < p.total) throw conflict(`Complete every lecture first (${p.completed}/${p.total})`, 'not_complete');
-    return this.issue(user.id, c.id);
+    return certView(await this.issue(user.id, c.id));
   }
 
-  private async issue(userId: string, courseId: string) {
+  /** Creates the certificate (one per learner and course, enforced by the unique key) and queues the completion email. */
+  private async issue(userId: string, courseId: string, opts: { issuedAt?: Date; issuedBy?: 'recovered'; actorId?: string } = {}) {
     try {
-      const cert = await this.prisma.certificate.create({ data: { userId, courseId, code: `DEL-${randomToken(9).replace(/[-_]/g, 'X').toUpperCase()}` } });
-      await this.audit.log({ actorId: userId, action: 'certificate.issued', targetType: 'certificate', targetId: cert.id, meta: { courseId, code: cert.code } });
-      await this.sendCompletionEmail(userId, courseId, cert).catch(() => undefined);
+      const cert = await this.prisma.certificate.create({ data: { userId, courseId, code: `DEL-${randomToken(9).replace(/[-_]/g, 'X').toUpperCase()}`, ...(opts.issuedAt ? { issuedAt: opts.issuedAt } : {}), ...(opts.issuedBy ? { issuedBy: opts.issuedBy } : {}) } });
+      await this.audit.log({ actorId: opts.actorId ?? userId, action: opts.issuedBy === 'recovered' ? 'certificate.recovered' : 'certificate.issued', targetType: 'certificate', targetId: cert.id, meta: { courseId, code: cert.code, userId } });
+      await this.sendCompletionEmail(cert).catch(() => undefined);
       return cert;
     } catch (e) {
       // Two requests finishing the course at once: the unique (user, course) keeps one certificate.
@@ -545,41 +553,68 @@ export class LearningService {
   }
 
   /**
-   * The completion moment (owner 2026-11-28): one email when the certificate is issued, with the certificate link,
-   * Add to LinkedIn, and a rating request when the learner hasn't reviewed the course yet. Once per certificate.
+   * The completion email (owner 2026-11-28; docs/CERTIFICATES.md › Completion email): congratulations, completion date,
+   * the certificate (page, PDF, verification link, LinkedIn), 2–3 next courses from the recommendation engine (owned ones
+   * never), the dashboard, and a rating ask when the learner hasn't reviewed. The dedupe key makes it one email per
+   * certificate whatever retries happen; a super admin's resend uses `completed:<id>:resend:<n>`. The worker records
+   * sent / failed on the certificate (emailStatus).
    */
-  private async sendCompletionEmail(userId: string, courseId: string, cert: { id: string; code: string; issuedAt: Date }) {
-    if (!this.jobs) return;
+  private async sendCompletionEmail(cert: { id: string; userId: string; courseId: string; code: string; issuedAt: Date }, dedupeKey = `completed:${cert.id}`) {
+    if (!this.jobs) return false;
+    const { userId, courseId } = cert;
     const [user, course, review] = await Promise.all([
-      this.prisma.user.findUnique({ where: { id: userId }, select: { email: true, name: true, status: true } }),
+      this.prisma.user.findUnique({ where: { id: userId }, select: { id: true, email: true, name: true, status: true, roles: true } }),
       this.prisma.course.findUnique({ where: { id: courseId }, select: { title: true, slug: true } }),
       this.prisma.review.findUnique({ where: { userId_courseId: { userId, courseId } }, select: { id: true } }),
     ]);
-    if (!user || user.status !== 'active' || !course) return;
-    const certUrl = certificateUrl(env().WEB_URL, cert.code);
-    await this.jobs.sendEmail({
+    if (!user || user.status !== 'active' || !course) {
+      await this.prisma.certificate.update({ where: { id: cert.id }, data: { emailStatus: 'skipped', emailError: 'Account not active' } }).catch(() => undefined);
+      return false;
+    }
+    const web = env().WEB_URL.replace(/\/+$/, '');
+    const certUrl = certificateUrl(web, cert.code);
+    const next = this.recs
+      ? await this.recs.recommend({ location: 'completion', sourceIds: [courseId], viewer: { id: user.id, email: user.email, name: user.name, roles: user.roles } as AuthUser }).catch(() => [])
+      : [];
+    const queued = await this.jobs.sendEmail({
       to: user.email,
       template: 'course-completed',
-      dedupeKey: `completed:${cert.id}`,
-      data: { name: user.name, course: course.title, slug: course.slug, code: cert.code, certUrl, linkedInUrl: linkedInAddUrl({ courseTitle: course.title, issuedAt: cert.issuedAt, code: cert.code, certUrl }), reviewed: !!review },
+      dedupeKey,
+      track: { certificateId: cert.id },
+      data: {
+        name: user.name, course: course.title, slug: course.slug, code: cert.code, certUrl,
+        pdfUrl: `${env().API_URL.replace(/\/$/, '')}/api/certificates/${encodeURIComponent(cert.code)}/certificate.pdf`,
+        completedOn: cert.issuedAt.toISOString(),
+        dashboardUrl: `${web}/student`,
+        linkedInUrl: linkedInAddUrl({ courseTitle: course.title, issuedAt: cert.issuedAt, code: cert.code, certUrl }),
+        reviewed: !!review,
+        next: next.filter((r) => !r.owned).slice(0, 3).map((r) => ({ title: r.title, url: `${web}/courses/${r.slug}`, priceCents: r.priceCents, currency: r.currency, reason: r.reason })),
+      },
     });
+    await this.prisma.certificate.update({
+      where: { id: cert.id },
+      data: queued ? { emailStatus: 'queued', emailQueuedAt: new Date(), emailError: null } : { emailStatus: 'failed', emailError: 'The email queue was unavailable' },
+    }).catch(() => undefined);
+    return queued;
+  }
+
+  /**
+   * A certificate is earned by the learner's own active enrolment, whatever other roles they hold: an admin or super
+   * admin who enrolled and finished gets one (access() answers 'admin' first, so it can't be used here; root cause of
+   * the 2026-11-28 "Only enrolled students earn certificates" report). A course's own instructor never certifies
+   * themselves; an admin without an enrolment never gets one; a refunded or expired enrolment earns nothing new (a
+   * certificate already earned is kept for good).
+   */
+  private async earnsCertificate(user: { id: string }, course: { id: string; instructorId: string }) {
+    if (course.instructorId === user.id) return false;
+    const e = await this.prisma.enrollment.findUnique({ where: { userId_courseId: { userId: user.id, courseId: course.id } } });
+    return hasAccess(e);
   }
 
   /**
    * Automatic issuance (owner 2026-11-27): the moment an enrolled learner has completed every lesson, the certificate is
    * created (code, date, verification record); nobody has to request or sign it. Returns its code, or null.
    */
-  /**
-   * A certificate is earned by the learner's own active enrolment, whatever other roles they hold: an admin or super
-   * admin who enrolled and finished gets one (access() answers 'admin' first, so it can't be used here). A course's
-   * own instructor never certifies themselves; an admin without an enrolment never gets one.
-   */
-  private async earnsCertificate(user: AuthUser, course: { id: string; instructorId: string }) {
-    if (course.instructorId === user.id) return false;
-    const e = await this.prisma.enrollment.findUnique({ where: { userId_courseId: { userId: user.id, courseId: course.id } } });
-    return hasAccess(e);
-  }
-
   private async issueIfComplete(user: AuthUser, courseId: string, progress: { total: number; completed: number }) {
     if (progress.total === 0 || progress.completed < progress.total) return null;
     const existing = await this.prisma.certificate.findUnique({ where: { userId_courseId: { userId: user.id, courseId } }, select: { code: true } });
@@ -589,13 +624,114 @@ export class LearningService {
     return (await this.issue(user.id, courseId)).code;
   }
 
+  /** The celebration played (owner 2026-11-28: once, on any device). Only the certificate's owner; idempotent. */
+  async celebrated(user: AuthUser, slug: string) {
+    const c = await this.prisma.course.findUnique({ where: { slug }, select: { id: true } });
+    if (!c) throw notFound('Course');
+    const cert = await this.prisma.certificate.findUnique({ where: { userId_courseId: { userId: user.id, courseId: c.id } }, select: { id: true, celebratedAt: true } });
+    if (!cert) throw notFound('Certificate');
+    if (cert.celebratedAt) return { celebratedAt: cert.celebratedAt };
+    const row = await this.prisma.certificate.update({ where: { id: cert.id }, data: { celebratedAt: new Date() }, select: { celebratedAt: true } });
+    return { celebratedAt: row.celebratedAt };
+  }
+
+  /**
+   * Learners who finished every lesson of a course with an active enrolment but have no certificate (before the
+   * 2026-11-28 eligibility fix, admins who enrolled). The course's own instructor is never a candidate.
+   */
+  async missingCertificates() {
+    const rows = await this.prisma.$queryRaw<{ userId: string; courseId: string; completedAt: Date }[]>`
+      WITH totals AS (
+        SELECT s."courseId", count(l.id)::int AS total FROM lectures l JOIN sections s ON s.id = l."sectionId" GROUP BY s."courseId"
+      ), done AS (
+        SELECT p."userId", s."courseId", count(*)::int AS done, max(p."updatedAt") AS "completedAt"
+        FROM lecture_progress p JOIN lectures l ON l.id = p."lectureId" JOIN sections s ON s.id = l."sectionId"
+        WHERE p.completed GROUP BY p."userId", s."courseId"
+      )
+      SELECT d."userId", d."courseId", d."completedAt" FROM done d
+      JOIN totals t ON t."courseId" = d."courseId" AND t.total > 0 AND d.done >= t.total
+      JOIN courses c ON c.id = d."courseId" AND c."instructorId" <> d."userId"
+      WHERE NOT EXISTS (SELECT 1 FROM certificates x WHERE x."userId" = d."userId" AND x."courseId" = d."courseId")
+      LIMIT 500`;
+    const out: { userId: string; courseId: string; completedAt: Date }[] = [];
+    for (const r of rows) {
+      const e = await this.prisma.enrollment.findUnique({ where: { userId_courseId: { userId: r.userId, courseId: r.courseId } } });
+      if (hasAccess(e)) out.push(r);
+    }
+    return out;
+  }
+
+  /**
+   * Issues the missing certificates (super admin, or `npm run certificates:recover`). Idempotent: the unique key keeps one
+   * certificate per learner and course, so running it twice issues nothing new. The certificate is dated when the learner
+   * finished (their last completed lesson); each gets the completion email once (same dedupe key). Audited per
+   * certificate (certificate.recovered) and per run.
+   */
+  async recoverCertificates(actorId: string | null, dryRun = false) {
+    const missing = await this.missingCertificates();
+    const issued: { code: string; userId: string; courseId: string }[] = [];
+    if (!dryRun) {
+      for (const m of missing) {
+        const cert = await this.issue(m.userId, m.courseId, { issuedAt: m.completedAt, issuedBy: 'recovered', actorId: actorId ?? undefined });
+        issued.push({ code: cert.code, userId: m.userId, courseId: m.courseId });
+      }
+      await this.audit.log({ actorId, action: 'certificate.recovery_run', targetType: 'certificate', targetId: null, meta: { found: missing.length, issued: issued.length } });
+    }
+    return { found: missing.length, issued: issued.length, codes: issued.map((i) => i.code) };
+  }
+
+  /** Super admin: send the completion email again (a new dedupe key per resend; the certificate never changes). */
+  async resendCompletionEmail(actorId: string, code: string) {
+    const cert = await this.prisma.certificate.findUnique({ where: { code } });
+    if (!cert) throw notFound('Certificate');
+    if (cert.revokedAt) throw conflict('This certificate is revoked; restore it before sending the email', 'revoked');
+    const n = cert.emailResends + 1;
+    await this.prisma.certificate.update({ where: { id: cert.id }, data: { emailResends: n } });
+    const queued = await this.sendCompletionEmail(cert, `completed:${cert.id}:resend:${n}`);
+    await this.audit.log({ actorId, action: 'certificate.email_resent', targetType: 'certificate', targetId: cert.id, meta: { code, resend: n, queued } });
+    return { code, queued, resend: n };
+  }
+
+  /** Super Admin › Certificates: the completion workflow at a glance (real records only). */
+  async completionSummary(days = 30) {
+    const since = new Date(Date.now() - days * 86400_000);
+    const [total, recent, revoked, recovered, byStatus, celebrated, missing, failed] = await Promise.all([
+      this.prisma.certificate.count(),
+      this.prisma.certificate.count({ where: { issuedAt: { gte: since } } }),
+      this.prisma.certificate.count({ where: { revokedAt: { not: null } } }),
+      this.prisma.certificate.count({ where: { issuedBy: 'recovered' } }),
+      this.prisma.certificate.groupBy({ by: ['emailStatus'], _count: { _all: true } }),
+      this.prisma.certificate.count({ where: { celebratedAt: { not: null } } }),
+      this.missingCertificates(),
+      this.prisma.certificate.findMany({
+        where: { emailStatus: 'failed' }, orderBy: { issuedAt: 'desc' }, take: 20,
+        select: { code: true, issuedAt: true, emailError: true, user: { select: { name: true } }, course: { select: { title: true } } },
+      }),
+    ]);
+    const email: Record<string, number> = { sent: 0, queued: 0, failed: 0, skipped: 0, unknown: 0 };
+    for (const r of byStatus) email[r.emailStatus ?? 'unknown'] = (email[r.emailStatus ?? 'unknown'] ?? 0) + r._count._all;
+    return { days, certificates: { total, recent, revoked, recovered, celebrated }, email, missing: missing.length, failedEmails: failed };
+  }
+
   async myCertificates(userId: string) {
     const rows = await this.prisma.certificate.findMany({
       where: { userId },
       orderBy: { issuedAt: 'desc' },
-      select: { code: true, issuedAt: true, revokedAt: true, course: { select: { slug: true, title: true } } },
+      select: { code: true, issuedAt: true, revokedAt: true, course: { select: { id: true, slug: true, title: true, coverKey: true } } },
     });
-    return { items: rows.map(({ revokedAt, ...r }) => ({ ...r, status: revokedAt ? 'revoked' : 'valid' })) };
+    const web = env().WEB_URL;
+    // Kept for good: also for courses whose access has ended; revoked ones are listed as revoked (no sharing links).
+    return {
+      items: rows.map(({ revokedAt, course, ...r }) => {
+        const url = certificateUrl(web, r.code);
+        const valid = !revokedAt;
+        return {
+          ...r, status: valid ? 'valid' : 'revoked', url,
+          linkedInUrl: valid ? linkedInAddUrl({ courseTitle: course.title, issuedAt: r.issuedAt, code: r.code, certUrl: url }) : null,
+          course: { slug: course.slug, title: course.title, thumbnailUrl: this.media.imageUrl(course.coverKey) },
+        };
+      }),
+    };
   }
 }
 

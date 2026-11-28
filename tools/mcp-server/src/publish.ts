@@ -19,7 +19,11 @@ import { assessmentFiles, probeSeconds, readQuizFile, sha256Text, type BankSetti
 
 // ---------- plan ----------
 export type LessonRole = 'intro' | 'lesson' | 'vocabulary' | 'project' | 'conclusion';
-export interface LessonPlan { folder: string; title: string; summary?: string; preview?: boolean; role?: LessonRole; /** Short name for its quiz row ("Quiz: <short>"); default: the title up to its first colon. */ short?: string }
+export interface LessonPlan { folder: string; title: string; summary?: string; preview?: boolean; role?: LessonRole; /** Short name for its quiz row ("Quiz: <short>"); default: the title up to its first colon. */ short?: string;
+  /** Coming soon courses only (owner 2026-11-28, docs/COMING_SOON.md): the lesson exists on the site with its title and
+   *  summary before its video is recorded. When the folder gets its video, the next run attaches it to the SAME lesson
+   *  (same id) and it stops being planned. */
+  planned?: boolean }
 /**
  * A text lesson written in the plan (owner 2026-11-27: the free gateway course ends with a "your next step" lesson).
  * Kept in `state.articles[key]`; `{{course:<plan-slug>}}` in `articleMd` becomes that course's public URL.
@@ -62,7 +66,12 @@ export interface CoursePlan {
     share?: SharePlan;
     /** Folder with the course's assessments, relative to `sourceDir` unless absolute (same as the top-level `assessments`). */
     assessmentsDir?: string;
+    /** Coming soon (owner 2026-11-28, docs/COMING_SOON.md): every planned course is listed on /courses as "Coming soon ·
+     *  being recorded" with its `roadmap` until launch. Session mode only (a super admin action). Never launches it. */
+    comingSoon?: boolean;
   };
+  /** The planned modules and lesson titles shown while the course is Coming soon (text only; never creates lessons). */
+  roadmap?: RoadmapModule[];
   sections: SectionPlan[];
   /** Folder with the course's assessments (module-<n>-assessment.json, final-assessment.json, scenario-<name>.json),
    *  relative to `sourceDir` unless absolute (owner 2026-11-28). */
@@ -71,9 +80,13 @@ export interface CoursePlan {
    *  folder name under courses/ (resolved through its state.<env>.json); set directly, no revision review. */
   related?: RelatedPlan[];
 }
-export interface RelatedPlan { course: string; reason?: string }
+export interface RoadmapModule { module: string; lessons: string[] }
+
+/** `label`: how it connects on the recommendation card (owner 2026-11-28): next | other-cloud | warm-up | tools | complements | explore; omit = automatic. */
+export const RELATED_LABELS = ['next', 'other-cloud', 'warm-up', 'tools', 'complements', 'explore'];
+export interface RelatedPlan { course: string; reason?: string; label?: string }
 /** The sharing-banner topic designs (apps/api/src/social/share-templates.ts). */
-export const SHARE_TEMPLATES = ['ai', 'aws', 'azure', 'terraform', 'kubernetes', 'devops', 'automation', 'software-dev', 'cybersecurity', 'general'];
+export const SHARE_TEMPLATES = ['ai', 'aws', 'azure', 'terraform', 'kubernetes', 'devops', 'automation', 'software-dev', 'cybersecurity', 'general', 'terraform-aws', 'terraform-azure', 'k9s', 'k9s-ember', 'k9s-orange'];
 export interface SharePlan { template?: string; family?: 'pro' | 'marketplace' | 'enterprise'; headline?: string }
 
 /** What to send to PUT /courses/:id/share so the course matches the plan; null when it already does. */
@@ -86,12 +99,12 @@ export function shareChange(want: SharePlan, have: { family: string | null; temp
 }
 
 /** Related plan slugs → course ids (from the other plans' state files). Unknown ones are reported, never guessed. */
-export function resolveRelated(related: RelatedPlan[], ids: Record<string, string | undefined>): { items: { courseId: string; reason?: string }[]; missing: string[] } {
-  const items: { courseId: string; reason?: string }[] = [];
+export function resolveRelated(related: RelatedPlan[], ids: Record<string, string | undefined>): { items: { courseId: string; reason?: string; label?: string }[]; missing: string[] } {
+  const items: { courseId: string; reason?: string; label?: string }[] = [];
   const missing: string[] = [];
   for (const r of related) {
     const id = ids[r.course];
-    if (id) items.push({ courseId: id, ...(r.reason ? { reason: r.reason } : {}) });
+    if (id) items.push({ courseId: id, ...(r.reason ? { reason: r.reason } : {}), ...(r.label ? { label: r.label } : {}) });
     else missing.push(r.course);
   }
   return { items, missing };
@@ -277,6 +290,20 @@ export async function assertEnvAllowed(env: Env, configPath: string) {
 export const DEFAULT_INTRO = '^00-';
 export const isIntro = (plan: Pick<CoursePlan, 'intro'>, l: Pick<LessonPlan, 'folder' | 'role'>) => l.role === 'intro' || new RegExp(plan.intro?.folderPattern ?? DEFAULT_INTRO).test(l.folder);
 
+/** The same limits the API applies to a roadmap (coming-soon.service.ts › roadmapSchema). */
+export function roadmapErrors(r: unknown): string[] {
+  if (r === undefined) return [];
+  if (!Array.isArray(r)) return ['roadmap must be a list of { module, lessons }'];
+  const out: string[] = [];
+  if (r.length > 40) out.push(`roadmap has ${r.length} modules (max 40)`);
+  r.forEach((m, i) => {
+    const o = (m ?? {}) as Partial<RoadmapModule>;
+    if (typeof o.module !== 'string' || !o.module.trim() || o.module.length > 200) out.push(`roadmap module ${i + 1}: "module" must be 1–200 characters`);
+    if (!Array.isArray(o.lessons) || o.lessons.length > 80 || o.lessons.some((l) => typeof l !== 'string' || !l.trim() || l.length > 300)) out.push(`roadmap module ${i + 1}: "lessons" must be up to 80 titles of 1–300 characters`);
+  });
+  return out;
+}
+
 export function validatePlan(plan: CoursePlan): { errors: string[]; warnings: string[] } {
   const errors: string[] = [];
   const warnings: string[] = [];
@@ -292,6 +319,10 @@ export function validatePlan(plan: CoursePlan): { errors: string[]; warnings: st
     if (c.share.family && !['pro', 'marketplace', 'enterprise'].includes(c.share.family)) errors.push(`share.family "${c.share.family}" is not pro, marketplace or enterprise`);
     len(c.share.headline, 90, 'share.headline');
   }
+  for (const r of plan.related ?? []) if (r.label && !RELATED_LABELS.includes(r.label)) errors.push(`related "${r.course}": label "${r.label}" is not one of ${RELATED_LABELS.join(', ')}`);
+  errors.push(...roadmapErrors(plan.roadmap));
+  if (!c.comingSoon && plan.sections.some((s) => s.lessons.some((l) => l.planned))) errors.push('planned lessons are only for Coming soon courses (set course.comingSoon: true); a published course never shows an empty lesson');
+  if (c.comingSoon && !plan.roadmap?.length && !plan.sections.some((s) => s.lessons.length)) errors.push('comingSoon needs its lessons (planned or recorded) so the page shows what is coming');
   const folders = new Set<string>();
   const intros: string[] = [];
   const keys = new Set<string>();
@@ -501,13 +532,15 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
   const media = await loadMediaMap(opts.mediaPath ?? join(planDir, '..', `media.${plan.environment}.json`));
   const report: string[] = [];
   const issues: string[] = [];
-  const counts = { lessons: 0, videos: 0, videoSec: 0, slides: 0, labs: 0, captions: 0, quizzes: 0, quizQuestions: 0, uploaded: 0, reused: 0, failed: 0 };
+  const counts = { lessons: 0, planned: 0, videos: 0, videoSec: 0, slides: 0, labs: 0, captions: 0, quizzes: 0, quizQuestions: 0, uploaded: 0, reused: 0, failed: 0 };
   const quizSkips: string[] = [];
 
   // 1. Inventory (no network).
   const inventory = new Map<string, LessonFiles>();
   for (const s of plan.sections) for (const l of s.lessons) {
     const f = await discover(join(plan.sourceDir, l.folder));
+    // A planned lesson without its video yet is expected, not a problem: it is created as a planned lesson.
+    if (l.planned && !f.video) f.problems = f.problems.filter((p) => p !== 'no video' && !p.startsWith('folder not found'));
     inventory.set(l.folder, f);
     f.problems.forEach((p) => issues.push(`${l.folder}: ${p}`));
   }
@@ -517,13 +550,14 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
   const { manifest, problems: mprob } = await readManifest(plan.sourceDir);
   warnings.push(...mprob.map((p) => `manifest unreadable: ${p}`), ...manifestNotes(plan, manifest));
   const planned = new Set(plan.sections.flatMap((s) => s.lessons.map((l) => l.folder)));
+  const plannedFolders = new Set(plan.sections.flatMap((s) => s.lessons.filter((l) => l.planned).map((l) => l.folder)));
   // Catalogue plans pick lessons from shared groups on purpose: only their `watchGroups` are reported as unplanned.
   const nestedPlan = [...planned].some((f) => f.includes('/'));
   const unplanned = (nestedPlan ? (plan.watchGroups?.length ? await lessonFolders({ sourceDir: plan.sourceDir, sections: [], watchGroups: plan.watchGroups }) : []) : await lessonFolders(plan)).filter((f) => !planned.has(f));
   unplanned.forEach((d) => issues.push(`folder not in the plan (not uploaded): ${d}`));
   const articleCount = plan.sections.reduce((n, s) => n + (s.articles?.length ?? 0), 0);
   log(`Inventory: ${planned.size} lessons${articleCount ? ` + ${articleCount} article(s)` : ''} in ${plan.sections.length} sections; ${issues.length} issue(s).`);
-  for (const [k, f] of inventory) log(`  ${k}: video ${f.video ? 'yes' : 'NO'}, captions ${f.captions ? 'yes' : 'no'}, slides ${f.slides ? 'yes' : 'no'}, lab ${f.lab ? 'yes' : 'no'}${f.skipped.length ? `; skipped ${f.skipped.map((x) => x.file.replace(k, '…')).join(', ')}` : ''}`);
+  for (const [k, f] of inventory) log(`  ${k}: video ${f.video ? 'yes' : plannedFolders.has(k) ? 'planned' : 'NO'}, captions ${f.captions ? 'yes' : 'no'}, slides ${f.slides ? 'yes' : 'no'}, lab ${f.lab ? 'yes' : 'no'}${f.skipped.length ? `; skipped ${f.skipped.map((x) => x.file.replace(k, '…')).join(', ')}` : ''}`);
   const quizzes = new Map<string, ParsedQuiz>();
   // A lesson's quiz.json (owner 2026-11-28) wins over the questions read from the captions. The full bank (explanations
   // per option, takeaway, topic, timestamp, assessments) needs the quiz-bank API: switched on with "quizBanks": true in
@@ -650,7 +684,7 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
   } else log(`Using existing course ${courseId}`);
   state.courseId = courseId;
   await saveState();
-  const { cover: _cover, categorySlug: _slug, quizzes: _quizzes, share: _share, assessmentsDir: _assess, ...fields } = plan.course;
+  const { cover: _cover, categorySlug: _slug, quizzes: _quizzes, share: _share, assessmentsDir: _assess, comingSoon: _soon, ...fields } = plan.course;
   issues.push(...warnings);
   await del.call('PATCH', `/courses/${courseId}`, { ...fields, ...(categoryId ? { categoryId } : {}) });
 
@@ -690,10 +724,10 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
       const all = c.sections.flatMap((s) => s.lectures);
       let lec = all.find((l) => l.id === state.lessons[lp.folder]) ?? all.find((l) => l.title === lp.title);
       if (!lec) {
-        const made = await del.call<{ id: string }>('POST', `/courses/${courseId}/sections/${sec.id}/lectures`, { title: lp.title, type: 'video', summary: lp.summary ?? '', isPreview: !!lp.preview });
+        const made = await del.call<{ id: string }>('POST', `/courses/${courseId}/sections/${sec.id}/lectures`, { title: lp.title, type: 'video', summary: lp.summary ?? '', isPreview: !!lp.preview && !!files.video });
         c = await detail();
         lec = c.sections.flatMap((s) => s.lectures).find((l) => l.id === made.id)!;
-        log(`+ lesson ${lp.title}`);
+        log(`+ lesson ${lp.title}${files.video ? '' : ' (planned)'}`);
       }
       state.lessons[lp.folder] = lec.id;
       await saveState();
@@ -701,7 +735,19 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
       const patch: Record<string, unknown> = {};
       if (lec.title !== lp.title) patch.title = lp.title;
       if ((lec.summary ?? '') !== (lp.summary ?? '')) patch.summary = lp.summary ?? '';
-      if (lec.isPreview !== !!lp.preview) patch.isPreview = !!lp.preview;
+      // A planned lesson is never a free preview until its video is attached.
+      const preview = !!lp.preview && (!!files.video || !!lec.videoAssetId);
+      if (lec.isPreview !== preview) patch.isPreview = preview;
+
+      // A planned lesson (no video delivered yet): title, summary and position only; the video, captions, slides, lab
+      // and quiz are attached to this same lesson by the run that finds them in its folder.
+      if (!files.video) {
+        if (Object.keys(patch).length) await del.call('PATCH', `/courses/${courseId}/lectures/${lec.id}`, patch);
+        if (!lp.planned) issues.push(`${lp.folder}: no video (not marked planned)`);
+        else counts.planned++;
+        continue;
+      }
+      if (lp.planned) log(`  ✓ recorded now: ${lp.title} (its video goes into the planned lesson)`);
 
       // Video (checksum de-duplication makes a re-run cheap).
       try {
@@ -918,6 +964,29 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
     } catch (e) {
       if (e instanceof ApiError && e.code === 'session_ended') throw e;
       issues.push(`related courses not set: ${(e as Error).message}`);
+    }
+  }
+
+  // 6c. Coming soon (owner 2026-11-28): a planned course is listed as "Coming soon · being recorded" with its roadmap.
+  // Idempotent: switched on once, the roadmap replaced only when it changed. Never launches (that is the owner's call).
+  if (plan.course.comingSoon) {
+    if (auth !== 'session') issues.push('comingSoon is a super admin action: run with --auth session (not applied)');
+    else {
+      try {
+        const cur = await del.call<{ comingSoon: boolean; roadmap: RoadmapModule[] }>('GET', `/admin/courses/${courseId}/coming-soon`);
+        const roadmap = plan.roadmap ?? [];
+        if (!cur.comingSoon) {
+          const live = await detail();
+          if (live.status === 'published') issues.push('comingSoon: the course is already published (nothing changed)');
+          else { await del.call('POST', `/admin/courses/${courseId}/coming-soon`, { on: true, ...(roadmap.length ? { roadmap } : {}) }); log(`Coming soon: listed with ${roadmap.length} planned modules`); }
+        } else if (roadmap.length && JSON.stringify(cur.roadmap) !== JSON.stringify(roadmap)) {
+          await del.call('PUT', `/admin/courses/${courseId}/roadmap`, { roadmap });
+          log(`Coming soon: roadmap updated (${roadmap.length} modules)`);
+        }
+      } catch (e) {
+        if (e instanceof ApiError && e.code === 'session_ended') throw e;
+        issues.push(`coming soon not set: ${(e as Error).message}`);
+      }
     }
   }
 

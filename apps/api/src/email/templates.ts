@@ -163,15 +163,42 @@ export const TEMPLATES: Record<string, (d: D) => Rendered> = {
     { muted: 'No pressure: your free course stays yours either way.' },
     ...learningFooter(d),
   ], 'Courses that build on what you learned', LEARNING_WHY),
-  'course-completed': (d) => mk(`You finished ${s(d.course)}: your certificate is ready`, [
-    { h1: `Congratulations, ${first(d)}` },
-    { p: `You completed every lesson of **${s(d.course)}**. Your certificate of completion is ready to download, print or share.` },
-    { cta: { href: s(d.certUrl, `${web()}/certificates/${s(d.code)}`), label: 'View your certificate' } },
-    { rows: [['Certificate ID', s(d.code)]] },
-    ...(s(d.linkedInUrl) ? [{ p: 'Show it on your LinkedIn profile in one click:' } as Block, { cta: { href: s(d.linkedInUrl), label: 'Add to LinkedIn' } } as Block] : []),
-    ...(d.reviewed ? [] : [{ p: 'How was the course? A short rating helps other learners choose.' } as Block, { cta: { href: `${web()}/learn/${s(d.slug)}?tab=review`, label: 'Rate the course' } } as Block]),
-    { muted: `Anyone can check your certificate at ${s(d.certUrl, `${web()}/certificates/${s(d.code)}`)}` },
-  ], 'Your certificate is ready'),
+  // Completion email (owner 2026-11-28; docs/CERTIFICATES.md › Completion email). Once per certificate (dedupe key).
+  'course-completed': (d) => {
+    const cert = s(d.certUrl, `${web()}/certificates/${s(d.code)}`);
+    const next = Array.isArray(d.next) ? (d.next as D[]).slice(0, 3).filter((c) => s(c.title) && s(c.url)) : [];
+    const price = (c: D) => (Number(c.priceCents ?? 0) > 0 ? usd(c.priceCents) : 'Free');
+    return mk(`Congratulations! You've completed ${s(d.course)} 🎉`, [
+      { h1: `Congratulations, ${first(d)}!` },
+      { p: `You completed every lesson of **${s(d.course)}**. Your dedication paid off: you have taken another real step forward in your technical skills, and your certificate of completion is ready.` },
+      { rows: [['Course', s(d.course)], ...(when(d.completedOn) ? [['Completed', when(d.completedOn)] as [string, string]] : []), ['Certificate ID', s(d.code)]] },
+      { cta: { href: cert, label: 'View your certificate' } },
+      { links: [...(s(d.pdfUrl) ? [{ href: s(d.pdfUrl), label: 'Download the PDF' }] : []), ...(s(d.linkedInUrl) ? [{ href: s(d.linkedInUrl), label: 'Add to LinkedIn' }] : []), { href: `${s(d.dashboardUrl, `${web()}/student`)}/certificates`, label: 'My certificates' }] },
+      ...(next.length ? [{ p: '**Keep going.** Courses that build on what you just learned:' } as Block, { courses: next.map((c) => ({ href: s(c.url), title: s(c.title), meta: [price(c), s(c.reason)].filter(Boolean).join(' · ') })) } as Block] : []),
+      ...(d.reviewed ? [] : [{ p: 'How was the course? A short rating helps other learners choose.' } as Block, { links: [{ href: `${web()}/learn/${s(d.slug)}?tab=review`, label: 'Rate the course' }] } as Block]),
+      { muted: `Anyone can verify your certificate, without signing in, at ${cert}` },
+      { links: [{ href: s(d.dashboardUrl, `${web()}/student`), label: 'Go to my dashboard' }] },
+    ], `Your certificate for ${s(d.course)} is ready`);
+  },
+  // Coming soon waitlist (owner 2026-11-28; docs/COMING_SOON.md). Every email carries the one-click "stop" link.
+  'waitlist-confirm': (d) => mk(`Confirm: tell me when ${s(d.course)} opens`, [
+    { h1: 'One click to confirm' },
+    { p: `Someone (we hope you) asked to be told when **${s(d.course)}** opens on DevOps Easy Learning. Confirm and we'll send you one email on launch day. Nothing else.` },
+    { cta: { href: s(d.confirmUrl), label: 'Yes, notify me' } },
+    { muted: `Didn't ask for this? Ignore this email: without the click you won't hear from us. The course page: ${web()}/courses/${s(d.slug)}` },
+  ], `Confirm to be told when ${s(d.course)} opens`, 'You receive this because this address was entered on a course page. Nothing is sent unless you confirm.'),
+  'waitlist-joined': (d) => mk(`You're on the list for ${s(d.course)}`, [
+    { h1: "You're on the list" },
+    { p: `We'll send you one email when **${s(d.course)}** opens. Until then, the course page shows what is recorded and the full plan.` },
+    { cta: { href: `${web()}/courses/${s(d.slug)}`, label: 'See the course plan' } },
+    { muted: `Changed your mind? Stop these emails with one click: ${s(d.manageUrl)}` },
+  ], `One email when ${s(d.course)} opens`, 'You receive this because you asked to be told when this course opens.'),
+  'course-launched': (d) => mk(`${s(d.course)} is now open`, [
+    { h1: `${s(d.course)} is open` },
+    { p: `You asked us to tell you when **${s(d.course)}** opened. It's live now${Number(d.priceCents ?? 0) > 0 ? ` at ${usd(d.priceCents)}` : ', and free'}.` },
+    { cta: { href: `${web()}/courses/${s(d.slug)}`, label: Number(d.priceCents ?? 0) > 0 ? 'See the course' : 'Start the free course' } },
+    { muted: `This was the one email you asked for; you won't get more about this course. Stop any further notices: ${s(d.manageUrl)}` },
+  ], `${s(d.course)} has opened`, 'You receive this because you asked to be told when this course opened.'),
   'access-expiring': (d) => mk(`Your access to ${s(d.course)} ends in ${Number(d.daysLeft)} day${Number(d.daysLeft) === 1 ? '' : 's'}`, [
     { h1: 'Your access ends soon' },
     { p: `Hi ${first(d)}, your 12 months of access to **${s(d.course)}** end on **${when(d.expiresAt)}**.` },

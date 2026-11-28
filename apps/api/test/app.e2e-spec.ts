@@ -527,6 +527,8 @@ describe('e2e: buy and learn', () => {
     expect(cand.body.items.map((i: { slug: string }) => i.slug)).toEqual(expect.arrayContaining(['rel-b', 'rel-c', 'rel-own-draft']));
     expect(cand.body.items.map((i: { slug: string }) => i.slug)).not.toContain('rel-hidden');
 
+    // Manual relations only here (automatic matches are covered in recommendations.e2e-spec.ts).
+    await prisma.platformSetting.upsert({ where: { key: 'recommendations' }, create: { key: 'recommendations', value: { automatic: false } }, update: { value: { automatic: false } } });
     // Public page: published targets only, in order; anonymous viewers never "own".
     const anon = await request(app.getHttpServer()).get('/api/courses/rel-a').expect(200);
     expect(anon.body.related.map((r: { slug: string }) => r.slug)).toEqual(['rel-c', 'rel-b']);
@@ -548,6 +550,7 @@ describe('e2e: buy and learn', () => {
     expect((await learner.agent.get('/api/me/related-courses').expect(200)).body.items).toEqual([]);
     await teacher.send('put', `/api/instructor/courses/${a.course.id}/related`, { items: [] }).expect(200);
     expect((await request(app.getHttpServer()).get('/api/courses/rel-a').expect(200)).body.related).toEqual([]);
+    await prisma.platformSetting.delete({ where: { key: 'recommendations' } });
   });
 
   it('student dashboard: continue learning, expiring access, certificates, quizzes, activity, purchases; only the student\'s own data (owner 2026-11-28)', async () => {

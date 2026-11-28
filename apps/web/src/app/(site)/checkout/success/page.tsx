@@ -8,6 +8,7 @@ import { toOrder } from "@/lib/normalize";
 import { moneyExact } from "@/lib/format";
 import type { Order } from "@/lib/types";
 import { useAuth } from "@/components/AuthProvider";
+import { Recommendations } from "@/components/Recommendations";
 
 function Success() {
   const sp = useSearchParams();
@@ -47,7 +48,8 @@ function Success() {
 
   const paid = !id || order?.status === "paid";
   return (
-    <div className="container-x max-w-2xl pt-16 text-center">
+    <div className="container-x max-w-6xl pt-16 text-center">
+      <div className="mx-auto max-w-2xl">
       {paid ? <CheckCircle2 className="mx-auto size-14 text-mint" /> : <Loader2 className="mx-auto size-12 animate-spin text-violet" />}
       <h1 className="mt-5 font-display text-[2.4rem] font-extrabold leading-tight" data-testid="checkout-success">{paid ? "You’re enrolled" : "Confirming your payment"}</h1>
       <p className="mt-3 text-lg text-ink-2">
@@ -74,6 +76,10 @@ function Success() {
         <Link href="/student/courses" className="btn btn-primary">Go to My courses</Link>
         <Link href="/student/purchases" className="btn btn-outline">View receipt</Link>
       </div>
+      </div>
+      {paid && order?.lines.length ? (
+        <div className="mt-16 text-left"><Recommendations location="confirmation" sourceIds={order.lines.map((l) => l.courseId)} className="border-t border-line pt-10" /></div>
+      ) : null}
     </div>
   );
 }

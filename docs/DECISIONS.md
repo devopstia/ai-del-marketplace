@@ -287,3 +287,31 @@ banner, custom 1200×630 uploads re-encoded without metadata (sharing banners on
 Server-rendered OG/X tags with secure_url, size, type and alt on every public page; share buttons are plain links. The
 old `opengraph-image.tsx` placeholder is replaced by `/og/site.jpg` (the current site banner). docs/SOCIAL_SHARING.md,
 AGENTS rule 35.
+
+## 2026-11-28: Course completion, congratulations and certificates (owner brief; approved sample, "build")
+Checkpoint `checkpoint-2026-11-28-completion` (6aa2c9c), branch `backup/pre-completion-2026-11-28`, work on
+`feat/course-completion`. Root cause of the owner's "Only enrolled students earn certificates": eligibility went through
+`access()`, which answers "admin" before the enrolment (fixed in f789107, live with release-2026-11-28-recommendations).
+Decisions: the celebration's "shown" state lives on the certificate (`celebratedAt`), not in the browser, so it plays
+once on any device; the completion email's outcome is stored on the certificate by the email worker (no new email log
+table); a resend uses a new dedupe key so it is never swallowed by the first job's id; missing certificates are issued
+by one idempotent recovery (button + script) dated at the learner's last completed lesson; "pending/failed certificate
+generation" is not a state: the certificate is a record and its files are drawn on request, so only the email can fail.
+The end-of-course recommendation block moves inside the completion moment once the course is complete (one block per
+screen). docs/CERTIFICATES.md › Course completion, AGENTS rule 31.
+
+## 2026-11-28 · Coming soon courses (owner: "Courses that are already planned should be seen at the frontend as coming soon")
+- Checkpoint: tag `checkpoint-2026-11-28-coming-soon` and branch `backup/pre-coming-soon-2026-11-28` at `df4cade`
+  (= release-2026-11-28-completion); work on `feat/coming-soon` (worktree /home/tia/work/del-comingsoon).
+- A new course status `coming_soon` rather than a flag on published courses: every purchase and enrolment path already
+  requires `published`, so a coming-soon course is refused everywhere by default; only the read paths (catalogue, page,
+  search, previews, share banner) were opened. This replaces "never advertise unavailable content" only for courses
+  clearly labelled Coming soon.
+- Waitlist with double opt-in for guests, hashed tokens, one launch email per entry (claimed row by row + dedupe key).
+- FREE COURSE cover tag for free courses (owner said yes); RENDER_VERSION r2.
+- Planned lessons are derived (a video lesson without its video in a Coming soon course) rather than a new column: no
+  migration, nothing to keep in sync, and the publish check ("every video lesson has its video") enforces the rule that a
+  published course never shows an empty lesson.
+- Email job ids: BullMQ refuses custom ids with ":" unless they split into exactly 3 parts, so keys like
+  `nudge:<step>:<user>:<course>`, `receipt-resend:<order>:<ms>` and the certificate resend `completed:<id>:resend:<n>`
+  failed to queue ("email enqueue failed" in the log; the email was never sent). Fixed centrally in `mailJobId`.

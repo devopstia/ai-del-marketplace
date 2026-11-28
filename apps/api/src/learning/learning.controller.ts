@@ -128,4 +128,11 @@ export class LearningController {
   certificate(@Param('slug') slug: string, @CurrentUser() u: AuthUser) {
     return this.svc.certificate(u, slug);
   }
+
+  /** The completion celebration played (shown once on any device; docs/CERTIFICATES.md › Completion moment). */
+  @HttpCode(200)
+  @Post('courses/:slug/certificate/celebrated')
+  celebrated(@Param('slug') slug: string, @CurrentUser() u: AuthUser) {
+    return this.svc.celebrated(u, slug);
+  }
 }

@@ -22,6 +22,7 @@ import { PrismaService } from '../src/common/prisma.service';
 import { seal } from '../src/common/seal';
 import { resetEnvCache } from '../src/config/env';
 import { optOutToken, sendLearningNudges } from '../src/learning/nudges';
+import { RecommendationsService } from '../src/recommendations/recommendations.service';
 
 const API_DIR = join(__dirname, '..');
 const ROOT_ENV = join(API_DIR, '..', '..', '.env');
@@ -53,7 +54,7 @@ describe('e2e: checkout safety net and free-course growth', () => {
   let available = false;
   const PW = 'Long-enough-pw1';
   const MFA = newSecret();
-  const sendEmail = jest.fn();
+  const sendEmail = jest.fn(async (_job: any) => true);
   // Fake Stripe: one session per test, controlled by `session`.
   let session: Record<string, any> = {};
   const stripeClient = {
@@ -86,8 +87,8 @@ describe('e2e: checkout safety net and free-course growth', () => {
   });
   afterAll(async () => { await app?.close(); });
 
-  async function student(email: string) {
-    const user = await prisma.user.create({ data: { email, name: 'Grace Hopper', passwordHash: await argon2.hash(PW, ARGON2_OPTS), roles: ['student'], mfaSecret: seal('mfa', MFA), mfaEnabledAt: new Date() } });
+  async function student(email: string, roles: ('student' | 'instructor' | 'admin' | 'super_admin')[] = ['student']) {
+    const user = await prisma.user.create({ data: { email, name: 'Grace Hopper', passwordHash: await argon2.hash(PW, ARGON2_OPTS), roles, mfaSecret: seal('mfa', MFA), mfaEnabledAt: new Date() } });
     const agent = request.agent(app.getHttpServer());
     const csrf: string = (await agent.get('/api/auth/me')).body.csrf;
     await agent.post('/api/auth/login').set('X-CSRF-Token', csrf).send({ email, password: PW }).expect(200);
@@ -198,5 +199,139 @@ describe('e2e: checkout safety net and free-course growth', () => {
     await s.send('post', `/api/courses/${free.slug}/certificate`).expect((res) => expect([200, 201]).toContain(res.status));
     expect(sendEmail.mock.calls.filter(([j]) => j.template === 'course-completed')).toHaveLength(1);
     void lecture;
+  });
+
+  // ---------- Course completion and certificates (owner 2026-11-28; docs/CERTIFICATES.md) ----------
+  const completed = () => sendEmail.mock.calls.map(([j]) => j).filter((j) => j.template === 'course-completed');
+  async function finish(send: (m: 'post' | 'put', url: string, body?: object) => request.Test, courseId: string) {
+    const lectures = await prisma.lecture.findMany({ where: { section: { courseId } }, orderBy: { position: 'asc' } });
+    let last: any;
+    for (const l of lectures) last = (await send('put', `/api/lectures/${l.id}/progress`, { positionSec: 0, completed: true }).expect(200)).body;
+    return last;
+  }
+
+  it('completion: a super admin who bought and finished a paid course gets the certificate, one email, the celebration once', async () => {
+    if (!available) return;
+    const next = await course(2999, { slug: 'completion-next' });
+    const { course: paid } = await course(4999, { slug: 'completion-paid' });
+    await prisma.courseRelated.create({ data: { courseId: paid.id, relatedCourseId: next.course.id, position: 0, reason: 'The next step' } });
+    app.get(RecommendationsService).invalidate();
+    const boss = await student('boss-learner@growth-e2e.example', ['student', 'admin', 'super_admin']);
+    await prisma.enrollment.create({ data: { userId: boss.user.id, courseId: paid.id, source: 'purchase', accessExpiresAt: new Date(Date.now() + 365 * 86_400_000) } });
+    sendEmail.mockClear();
+    const last = await finish(boss.send, paid.id);
+    // The last lesson issues it (the 2026-11-28 report: "Only enrolled students earn certificates" for an enrolled admin).
+    expect(last.certificateCode).toMatch(/^DEL-/);
+    const cert = (await boss.send('post', `/api/courses/${paid.slug}/certificate`).expect(200)).body;
+    expect(cert).toEqual({ code: last.certificateCode, issuedAt: expect.any(String), celebratedAt: null, status: 'valid' });
+    // Refresh / a second request: same certificate, still one email.
+    await boss.send('post', `/api/courses/${paid.slug}/certificate`).expect(200);
+    expect(await prisma.certificate.count({ where: { userId: boss.user.id, courseId: paid.id } })).toBe(1);
+    expect(completed()).toHaveLength(1);
+    const mail = completed()[0];
+    expect(mail).toMatchObject({ dedupeKey: expect.stringMatching(/^completed:/), track: { certificateId: expect.any(String) } });
+    expect(mail.data).toMatchObject({ code: cert.code, pdfUrl: expect.stringContaining(`/api/certificates/${cert.code}/certificate.pdf`), completedOn: expect.any(String), dashboardUrl: 'http://127.0.0.1:3000/student' });
+    expect(mail.data.next).toEqual(expect.arrayContaining([expect.objectContaining({ title: next.course.title, url: `http://127.0.0.1:3000/courses/${next.course.slug}`, priceCents: 2999 })]));
+    expect((await prisma.certificate.findUnique({ where: { code: cert.code } }))!.emailStatus).toBe('queued');
+
+    // The celebration plays once: recorded on the server, idempotent.
+    const c1 = (await boss.send('post', `/api/courses/${paid.slug}/certificate/celebrated`).expect(200)).body;
+    const c2 = (await boss.send('post', `/api/courses/${paid.slug}/certificate/celebrated`).expect(200)).body;
+    expect(c2.celebratedAt).toBe(c1.celebratedAt);
+    expect((await boss.send('post', `/api/courses/${paid.slug}/certificate`).expect(200)).body.celebratedAt).toBe(c1.celebratedAt);
+
+    // Someone else can't mark it, has no certificate here, and never sees it in their list.
+    const other = await student('other-learner@growth-e2e.example');
+    await other.send('post', `/api/courses/${paid.slug}/certificate/celebrated`).expect(404);
+    expect((await other.send('post', `/api/courses/${paid.slug}/certificate`).expect(403)).body.error.code).toBe('not_enrolled');
+    expect((await other.agent.get('/api/me/certificates').expect(200)).body.items).toEqual([]);
+
+    // My certificates: links for sharing; public verification works signed out.
+    const mine = (await boss.agent.get('/api/me/certificates').expect(200)).body.items;
+    expect(mine[0]).toMatchObject({ code: cert.code, status: 'valid', url: `http://127.0.0.1:3000/certificates/${cert.code}`, linkedInUrl: expect.stringContaining('linkedin.com'), course: { slug: paid.slug, title: paid.title } });
+    await request(app.getHttpServer()).get(`/api/certificates/${cert.code}`).expect(200);
+
+    // Access ends: the certificate stays, no new record, no new email.
+    await prisma.enrollment.update({ where: { userId_courseId: { userId: boss.user.id, courseId: paid.id } }, data: { accessExpiresAt: new Date(Date.now() - 1000) } });
+    expect((await boss.send('post', `/api/courses/${paid.slug}/certificate`).expect(200)).body.code).toBe(cert.code);
+    expect((await boss.agent.get('/api/me/certificates').expect(200)).body.items).toHaveLength(1);
+    expect(completed()).toHaveLength(1);
+  });
+
+  it('completion: a passing quiz as the last lesson issues the certificate; the instructor never certifies themselves', async () => {
+    if (!available) return;
+    const { course: c, lecture } = await course(0);
+    const ql = await prisma.lecture.create({ data: { sectionId: lecture.sectionId, title: 'Quiz', position: 5, type: 'quiz' } });
+    await prisma.quiz.create({ data: { lectureId: ql.id, questions: [{ q: 'Two plus two?', options: ['3', '4', '5'], correct: 1, why: 'Arithmetic.' }] } });
+    const s = await student('quiz-finisher@growth-e2e.example');
+    await prisma.enrollment.create({ data: { userId: s.user.id, courseId: c.id, source: 'free' } });
+    await s.send('put', `/api/lectures/${lecture.id}/progress`, { positionSec: 0, completed: true }).expect(200);
+    const failed = (await s.send('post', `/api/lectures/${ql.id}/quiz`, { answers: [0] }).expect(200)).body;
+    expect(failed.passed).toBe(false);
+    expect(failed.certificateCode).toBeUndefined();
+    const passed = (await s.send('post', `/api/lectures/${ql.id}/quiz`, { answers: [1] }).expect(200)).body;
+    expect(passed.certificateCode).toMatch(/^DEL-/);
+
+    // The course's own instructor: enrolled or not, no certificate.
+    const owner = await prisma.user.findUniqueOrThrow({ where: { id: c.instructorId } });
+    await prisma.user.update({ where: { id: owner.id }, data: { email: 'growth-owner@growth-e2e.example' } });
+    const t = await student('teacher-learner@growth-e2e.example', ['student', 'instructor']);
+    const own = await prisma.course.create({ data: { title: 'Own course', slug: 'own-course-cert', instructorId: t.user.id, status: 'published', priceCents: 0, publishedAt: new Date() } });
+    const sec = await prisma.section.create({ data: { courseId: own.id, title: 'One', position: 0 } });
+    const ol = await prisma.lecture.create({ data: { sectionId: sec.id, title: 'Only', position: 0, type: 'article', articleMd: 'x' } });
+    await prisma.enrollment.create({ data: { userId: t.user.id, courseId: own.id, source: 'free' } });
+    expect((await t.send('put', `/api/lectures/${ol.id}/progress`, { positionSec: 0, completed: true }).expect(200)).body.certificateCode).toBeNull();
+    expect(await prisma.certificate.count({ where: { userId: t.user.id } })).toBe(0);
+  });
+
+  it('completion: super admin sees the workflow, recovers missing certificates once and resends an email', async () => {
+    if (!available) return;
+    const { course: c, lecture } = await course(0);
+    const s = await student('missing-cert@growth-e2e.example');
+    await prisma.enrollment.create({ data: { userId: s.user.id, courseId: c.id, source: 'free' } });
+    // Finished before the fix: progress complete, no certificate.
+    const doneAt = new Date('2026-11-20T09:00:00Z');
+    await prisma.lectureProgress.create({ data: { userId: s.user.id, lectureId: lecture.id, completed: true, updatedAt: doneAt } });
+    await prisma.$executeRaw`UPDATE lecture_progress SET "updatedAt" = ${doneAt} WHERE "userId" = ${s.user.id}`;
+    // A learner whose access ended is not a candidate.
+    const gone = await student('gone-learner@growth-e2e.example');
+    await prisma.enrollment.create({ data: { userId: gone.user.id, courseId: c.id, source: 'free', revokedAt: new Date() } });
+    await prisma.lectureProgress.create({ data: { userId: gone.user.id, lectureId: lecture.id, completed: true } });
+
+    const boss = await student('boss-admin@growth-e2e.example', ['student', 'admin', 'super_admin']);
+    const plainAdmin = await student('plain-admin@growth-e2e.example', ['student', 'admin']);
+    await plainAdmin.agent.get('/api/admin/certificates/summary').expect(403);
+    await plainAdmin.send('post', '/api/admin/certificates/recover', {}).expect(403);
+    await s.agent.get('/api/admin/certificates/summary').expect(403);
+
+    const before = (await boss.agent.get('/api/admin/certificates/summary').expect(200)).body;
+    expect(before.missing).toBeGreaterThanOrEqual(1);
+    expect((await boss.send('post', '/api/admin/certificates/recover', { dryRun: true }).expect(200)).body).toMatchObject({ issued: 0 });
+    expect(await prisma.certificate.count({ where: { userId: s.user.id } })).toBe(0);
+    sendEmail.mockClear();
+    const run = (await boss.send('post', '/api/admin/certificates/recover', {}).expect(200)).body;
+    expect(run.issued).toBeGreaterThanOrEqual(1);
+    const rec = await prisma.certificate.findUniqueOrThrow({ where: { userId_courseId: { userId: s.user.id, courseId: c.id } } });
+    expect(rec.issuedBy).toBe('recovered');
+    expect(rec.issuedAt.toISOString()).toBe(doneAt.toISOString());
+    expect(await prisma.certificate.count({ where: { userId: gone.user.id } })).toBe(0);
+    expect(completed().filter((j) => j.data.code === rec.code)).toHaveLength(1);
+    // Running it again issues nothing new and sends nothing.
+    expect((await boss.send('post', '/api/admin/certificates/recover', {}).expect(200)).body.issued).toBe(0);
+    expect(completed().filter((j) => j.data.code === rec.code)).toHaveLength(1);
+    expect(await prisma.auditLog.count({ where: { action: 'certificate.recovered', targetId: rec.id } })).toBe(1);
+
+    // The worker marked an email failed: the summary lists it; a resend uses a new key, the certificate is unchanged.
+    await prisma.certificate.update({ where: { id: rec.id }, data: { emailStatus: 'failed', emailError: 'SES throttled' } });
+    const sum = (await boss.agent.get('/api/admin/certificates/summary').expect(200)).body;
+    expect(sum.email.failed).toBeGreaterThanOrEqual(1);
+    expect(sum.failedEmails.map((f: any) => f.code)).toContain(rec.code);
+    await plainAdmin.send('post', `/api/admin/certificates/${rec.code}/resend-email`).expect(403);
+    const r1 = (await boss.send('post', `/api/admin/certificates/${rec.code}/resend-email`).expect(200)).body;
+    expect(r1).toMatchObject({ code: rec.code, queued: true, resend: 1 });
+    expect(completed().at(-1)).toMatchObject({ dedupeKey: `completed:${rec.id}:resend:1` });
+    const after = await prisma.certificate.findUniqueOrThrow({ where: { id: rec.id } });
+    expect(after).toMatchObject({ code: rec.code, emailStatus: 'queued', emailResends: 1 });
+    await boss.send('post', '/api/admin/certificates/DEL-NOSUCHCODE/resend-email').expect(404);
   });
 });

@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { toVtt } from './client.js';
-import { publish, arrangeCurriculum, assertEnvAllowed, captionText, discover, fillCourseLinks, forEnv, lessonFolders, manifestNotes, normalizePlan, parseQuiz, pruneTargets, readManifest, resolveRelated, shareChange, slug, validatePlan, type CoursePlan } from './publish.js';
+import { publish, arrangeCurriculum, assertEnvAllowed, captionText, discover, fillCourseLinks, forEnv, lessonFolders, manifestNotes, normalizePlan, parseQuiz, pruneTargets, readManifest, resolveRelated, roadmapErrors, shareChange, slug, validatePlan, SHARE_TEMPLATES, type CoursePlan } from './publish.js';
 
 test('upload rules: one video, PDF not PowerPoint, lab ZIP, captions; secrets and thumbnails skipped', async () => {
   const d = await mkdtemp(join(tmpdir(), 'lesson-'));
@@ -274,6 +274,9 @@ test('related courses: plan slugs resolve through state ids, in order; unknown o
   const r = resolveRelated([{ course: 'ai-for-devops-aws', reason: 'Go deeper on AWS' }, { course: 'not-uploaded' }, { course: 'n8n-automation' }], { 'ai-for-devops-aws': 'id-aws', 'n8n-automation': 'id-n8n' });
   assert.deepEqual(r.items, [{ courseId: 'id-aws', reason: 'Go deeper on AWS' }, { courseId: 'id-n8n' }]);
   assert.deepEqual(r.missing, ['not-uploaded']);
+  // How it connects (owner 2026-11-28): the label travels with the relation; omitted = automatic.
+  const l = resolveRelated([{ course: 'ai-for-devops-azure', label: 'other-cloud' }], { 'ai-for-devops-azure': 'id-az' });
+  assert.deepEqual(l.items, [{ courseId: 'id-az', label: 'other-cloud' }]);
 });
 
 test('sharing banner: only what the plan sets and the course lacks is sent; bad values are plan errors', () => {
@@ -299,4 +302,38 @@ test('quiz.json: full bank mapped to the platform format, bad questions skipped 
   assert.match(r.questions[0]!.why, /Takeaway: One start event\. Why not the others: B: If routes data\. C: HTTP calls a service\./);
   assert.equal(r.skipped.length, 3);
   assert.equal(await quizFromFile(join(dir, 'missing.json')), null);
+});
+
+test('coming soon: the roadmap is checked like the API does, and a coming-soon plan needs something to show', () => {
+  assert.deepEqual(roadmapErrors(undefined), []);
+  assert.deepEqual(roadmapErrors([{ module: 'Module 1', lessons: ['A', 'B'] }]), []);
+  assert.ok(roadmapErrors('x').length);
+  assert.ok(roadmapErrors([{ module: '', lessons: [] }])[0]!.includes('module 1'));
+  assert.ok(roadmapErrors([{ module: 'M', lessons: ['x'.repeat(301)] }]).length);
+  assert.ok(roadmapErrors(Array.from({ length: 41 }, () => ({ module: 'M', lessons: [] }))).length);
+  const empty = basePlan([]) as CoursePlan;
+  empty.course.comingSoon = true;
+  assert.ok(validatePlan(empty).errors.some((e) => e.includes('comingSoon needs its lessons')));
+  empty.roadmap = [{ module: 'Module 1: Get started', lessons: ['Install'] }];
+  assert.deepEqual(validatePlan(empty).errors, []);
+});
+
+test('share templates: the Terraform and K9s banners chosen by the owner are accepted', () => {
+  for (const t of ['terraform-aws', 'terraform-azure', 'k9s-orange']) assert.ok(SHARE_TEMPLATES.includes(t), t);
+});
+
+test('planned lessons: only in Coming soon courses; a missing folder is not a problem for them', async () => {
+  const p = basePlan([{ title: 'Module 1', lessons: [{ folder: '28-k9s/00-intro', title: 'Intro' }] }]) as CoursePlan;
+  (p.sections[0]!.lessons[0] as { planned?: boolean }).planned = true;
+  assert.ok(validatePlan(p).errors.some((e) => e.includes('only for Coming soon')));
+  p.course.comingSoon = true;
+  assert.deepEqual(validatePlan(p).errors, []);
+  const r = await publish(await (async () => {
+    const d = await mkdtemp(join(tmpdir(), 'plan-'));
+    await mkdir(join(d, 'k9s'));
+    await writeFile(join(d, 'k9s', 'plan.json'), JSON.stringify({ ...p, sourceDir: join(d, 'videos') }));
+    return join(d, 'k9s', 'plan.json');
+  })(), { dryRun: true, log: () => {} });
+  assert.ok('dryRun' in r);
+  assert.deepEqual((r as { issues: string[] }).issues.filter((i) => i.includes('folder not found') || i.includes('no video')), []);
 });

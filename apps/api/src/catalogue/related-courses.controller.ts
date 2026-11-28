@@ -2,11 +2,12 @@ import { Controller, Get, Param, Put } from '@nestjs/common';
 import { z } from 'zod';
 import { ActorCtx, CurrentUser, Roles, type Actor, type AuthUser } from '../common/auth-context';
 import { ZBody } from '../common/zod';
+import { REC_LABELS } from '../recommendations/recommend-score';
 import { REASON_MAX, RELATED_MAX, RelatedCoursesService } from './related-courses.service';
 
 /** `PUT …/related` body: the full ordered list (an empty list clears it). Shared with the agent API. */
 export const relatedSchema = z.object({
-  items: z.array(z.object({ courseId: z.string().uuid(), reason: z.string().trim().max(REASON_MAX).optional() }).strict()).max(RELATED_MAX),
+  items: z.array(z.object({ courseId: z.string().uuid(), reason: z.string().trim().max(REASON_MAX).optional(), label: z.enum(['', ...REC_LABELS] as [string, ...string[]]).optional() }).strict()).max(RELATED_MAX),
 }).strict();
 
 /**

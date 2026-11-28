@@ -121,6 +121,7 @@ export function toCourseCard(x: unknown): CourseCard {
     outcome: typeof o.outcome === "string" && o.outcome.trim() ? o.outcome.trim() : null,
     listPriceCents: o.listPriceCents != null ? num(o.listPriceCents) : num(o.priceCents),
     sale: toSale(o.sale),
+    comingSoon: o.comingSoon === true || o.status === "coming_soon",
   };
 }
 
@@ -157,7 +158,9 @@ export function toLecture(x: unknown): LectureOutline {
     title: str(o.title),
     type: (str(o.type, "video") as LectureOutline["type"]),
     durationSec: num(o.durationSec),
-    isPreview: Boolean(o.isPreview),
+    isPreview: Boolean(o.isPreview) && o.planned !== true,
+    planned: o.planned === true,
+    summary: typeof o.summary === "string" ? o.summary : undefined,
     position: o.position != null ? num(o.position) : undefined,
     completed: Boolean(o.completed ?? p.completed),
     positionSec: num(o.positionSec ?? p.positionSec),
@@ -208,6 +211,7 @@ export function toCourseDetail(x: unknown): CourseDetail {
     related: arr(raw.related ?? o.related).map(toRelatedCourse).filter((r) => r.slug),
     status: str(o.status, "published"),
     share: shareImageOf(raw.share ?? o.share),
+    roadmap: arr(o.roadmap).map((m) => { const r = obj(m); return { module: str(r.module), lessons: strs(r.lessons) }; }).filter((m) => m.module),
   };
 }
 
@@ -224,6 +228,10 @@ export function toRelatedCourse(x: unknown): RelatedCourse {
     currency: str(o.currency, "usd"),
     reason: str(o.reason),
     owned: o.owned === true,
+    relation: o.relation === "manual" ? "manual" : "auto",
+    label: str(o.label),
+    labelText: str(o.labelText),
+    card: toCourseCard({ ...o, thumbnailUrl: o.thumbnailUrl ?? o.coverUrl }),
   };
 }
 

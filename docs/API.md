@@ -166,7 +166,7 @@ type Order = { id; status: 'pending'|'paid'|'failed'|'refunded'|'partially_refun
 |---|---|---|
 | GET | `/me/learning` | `{ items: [{ course: { id, slug, title, thumbnailUrl, instructor: { name } }, enrolledAt, progress: { total, completed, percent }, lastLecture: { id, title, positionSec, at } \| null, certificateCode }] }` |
 | GET | `/me/courses/:slug` | Player data: `{ id, slug, title, subtitle, instructor, thumbnailUrl, access: 'enrolled'\|'owner'\|'admin', progress, lastLectureId, certificate, myReview, sections: [{ id, title, lectures: [{ id, title, summary, type, durationSec, isPreview, articleMd?, videoStatus, hasCaptions, sizes: { auto, low, audio } (bytes per data-saver setting) \| null, hasQuiz, resources: [{ id, title, sizeBytes, mime }], progress: { positionSec, completed } }] }] }`. `403 not_enrolled` otherwise. |
-| GET | `/me/certificates` | `{ items: [{ code, issuedAt, course: { slug, title } }] }` |
+| GET | `/me/certificates` | `{ items: [{ code, issuedAt, status: valid\|revoked, url, linkedInUrl \| null, course: { slug, title, thumbnailUrl } }] }`; kept after access ends |
 | POST | `/lectures/:id/playback` | → Playback. Previews are allowed for anyone signed in. |
 | PUT | `/lectures/:id/progress` | `{ positionSec, completed? }` → `{ lectureId, positionSec, completed, courseProgress: { total, completed, percent } }`. Completion is sticky. Send every ~10 s and on pause/end. |
 | GET | `/lectures/:id/resources` | `{ items: [{ id, title, sizeBytes, mime }] }` |
@@ -175,7 +175,11 @@ type Order = { id; status: 'pending'|'paid'|'failed'|'refunded'|'partially_refun
 | POST | `/lectures/:id/quiz` | Either `{ answers: number[] }` (one option index per question, in the quiz's order; the original form) or `{ responses: [{ id, choice }], draw, mode?: 'full' }` (by question id, any order; must answer exactly the drawn questions) or `{ responses, mode: 'retry' }` (a practice round on any of the quiz's questions: graded and explained, **not recorded**, never completes the lesson). → `{ score (0–100), passed (≥70), practice?, bestScore, results: [{ index, id, chosen, correct, isCorrect, why, explanations?, takeaway?, topic?, difficulty?, timestamp?, videoLectureId?, related?: [{ videoLectureId, timestamp }] }], topics: [{ topic, correct, total }], certificateCode? }`. Full attempts are stored by question id (`{ v: 2, mode, items }`); older attempts stay number arrays |
 | PUT / DELETE | `/lectures/:id/quiz/bookmarks/:questionId` | Bookmark a question to review again (only the quiz's own or pooled questions; `404` otherwise). Enrolled students, owner, admins; blocked in support sessions |
 | POST | `/courses/:slug/reviews` | enrolled only: `{ rating 1–5, body }` → review (creates or updates yours) |
-| POST | `/courses/:slug/certificate` | enrolled + 100% complete → `{ id, code, issuedAt, ... }` (idempotent); `409 not_complete` otherwise |
+| POST | `/courses/:slug/certificate` | own active enrolment (any role; never the course's own instructor) + 100% complete → `{ code, issuedAt, celebratedAt, status }` (idempotent: one certificate, one completion email); `403 not_enrolled`, `409 not_complete` otherwise. docs/CERTIFICATES.md › Course completion |
+| POST | `/courses/:slug/certificate/celebrated` | the certificate's owner: the completion celebration was shown → `{ celebratedAt }` (idempotent; plays once on any device); `404` without a certificate |
+| GET | `/admin/certificates/summary?days=30` | super admin: `{ days, certificates: { total, recent, revoked, recovered, celebrated }, email: { sent, queued, failed, skipped, unknown }, missing, failedEmails: [{ code, issuedAt, emailError, user: { name }, course: { title } }] }` |
+| POST | `/admin/certificates/recover` | super admin: `{ dryRun? }` → `{ found, issued, codes }`; issues missing certificates to finished learners with active access (idempotent, audited, one email each) |
+| POST | `/admin/certificates/:code/resend-email` | super admin: queue the completion email again (new dedupe key) → `{ code, queued, resend }`; `409 revoked` |
 
 ## Instructor studio
 
@@ -380,6 +384,20 @@ Covers regenerate when the title, topic or template changes. No custom uploads; 
 | GET | `…/courses/:id/share-preview?family&template&headline` | owner / super_admin: image, `no-store` |
 | POST, DELETE | `…/courses/:id/share-upload` | owner / super_admin: custom banner for the course, as the site upload |
 
+### Course recommendations (docs/COURSE_PLATFORM_REFERENCE.md §5b)
+| Method | Path | Notes |
+| --- | --- | --- |
+| GET | `/recommendations?location&courseId\|courseIds=a,b&cart=a,b&sectionId` | public (optional session): `{ items: [course card + { coverUrl, owned, relation: manual\|auto, label, labelText, reason }] }`. `location` = course, cart, confirmation, student, completion, module (the last three need a signed-in learner; `module` needs `sectionId`); `cart` = the guest cart. Empty when switched off or nothing relevant |
+| POST | `/recommendations/events` | public, 60/min: `{ sid?, events[≤20]: { kind: impression\|click\|add_to_cart, location, courseId, sourceCourseId?, relation, label? } }`; the browser id is stored only as an HMAC; ignored in support sessions and agent requests |
+| GET | `/courses/:slug` → `related` | = location `course`; `/me/related-courses` = location `student` |
+| GET, PUT | `/admin/recommendations` | **super_admin**: `{ enabled, automatic, minScore, attributionDays, excluded[], locations: { <loc>: { enabled, max ≤ 6 } } }` (partial, strict); audited |
+| POST | `/admin/recommendations/restore-defaults` | **super_admin**; audited |
+| GET | `/admin/recommendations/courses` | **super_admin**: every non-archived course with its number of manual relations |
+| GET | `/admin/recommendations/preview/:courseId` | **super_admin**: what a visitor sees + every candidate's score, label and reasons |
+| GET | `/admin/recommendations/performance?range&from&to` | **super_admin**: totals (+ previous period), day series, by location, by course, by relation |
+| GET, PUT | `/admin/courses/:id/recommendations` | **super_admin**: the course's manual relations `{ items[≤6]: { courseId (published), label?, reason? } }`, candidates and labels; audited `course.related_set` |
+| GET, PUT | `/instructor/courses/:id/related`, `/agent/courses/:id/related` | owner / agent: the same list, items may carry `label` |
+
 ## Money: split, payout hold, refunds, disputes (owner-approved, docs/PAYMENTS_PROPOSAL.md)
 
 Rules (`apps/api/src/commerce/money.ts`): per line `net = price − allocated Stripe fee` (fee split by price, largest
@@ -541,3 +559,17 @@ Slugs: `ai-foundations-the-vocabulary-of-ai` (free, 12 lectures) · `before-ai-h
 `by-hand-vs-with-ai-the-3am-outage` · `agents-and-rag-the-ideas` · `building-rag-one-architecture-three-implementations` ·
 `ai-in-production-llmops-roles-and-hosting` · `hands-on-cloud-ai-labs` (9 labs with ZIPs) · `cloud-ai-services-explained-aws-and-azure`;
 Nadia: `n8n-automation-for-devops-teams`, `aiops-monitoring-and-incident-response`.
+
+## Coming soon courses and the launch waitlist (2026-11-28; docs/COMING_SOON.md)
+- `GET /api/courses/:slug/waitlist` → `{ onList }` (signed in; guests get false).
+- `POST /api/courses/:slug/waitlist` `{ email? }` → `{ state: "on_list" | "check_email" }` (guests: double opt-in; 20 per 10 min per IP).
+- `DELETE /api/courses/:slug/waitlist` (signed in) → `{ onList: false }`.
+- `POST /api/waitlist/confirm` / `POST /api/waitlist/stop` `{ token }` → `{ state, course: { slug, title } }`.
+- Super admin: `GET|POST /api/admin/courses/:id/coming-soon` (`{ on, roadmap?, reason? }`), `PUT /api/admin/courses/:id/roadmap`;
+  launch = `POST /api/admin/courses/:id/publish` (one email per confirmed entry).
+- Catalogue: course cards carry `comingSoon`; the course detail carries `status` and `roadmap`. `GET /api/admin/courses`
+  accepts `status=coming_soon` and returns `waitlist` per row.
+- Planned lessons: in a Coming soon course's detail, a video lesson without its video has `planned: true` (and
+  `isPreview: false`); `totals.plannedLectures` counts them. `POST /api/admin/courses/:id/publish` answers
+  `409 lessons_missing_video` while any video lesson has no video.
+- Email dedupe keys may contain any number of ":"; the queue maps them to a valid BullMQ id (`mailJobId`, common/jobs.ts).

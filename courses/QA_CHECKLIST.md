@@ -34,6 +34,9 @@ course's report before saying "done", submitting for review, or closing a conten
 - [ ] 390, 768, 1440 and 1920 px; light and dark; `node scripts/qa-dark.mjs` passes on the course page.
 - [ ] Certificate: finish the course as a test student (staging); the certificate appears by itself; download the PDF
       (one page) and PNG; scan the QR with a phone and see "Valid" (docs/CERTIFICATES.md).
+- [ ] Completion: finishing the last lesson shows the celebration once (trophy, confetti, name, date, 100 %, View my
+      certificate, Download PDF, Share achievement, What's next); a reload shows the calm "Course completed" panel; one
+      completion email; the certificate is in Student Studio › My certificates (docs/CERTIFICATES.md › Course completion).
 - [ ] Nothing broken elsewhere: home, catalogue, cart, checkout page load.
 
 ## Close-out

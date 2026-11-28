@@ -117,14 +117,15 @@ export class AdminService {
         ...page(q.page, q.pageSize),
         include: {
           instructor: { select: { id: true, name: true } },
-          _count: { select: { enrollments: { where: { revokedAt: null } } } },
+          // Coming soon (owner 2026-11-28): confirmed "Notify me" entries still waiting for the launch email.
+          _count: { select: { enrollments: { where: { revokedAt: null } }, waitlist: { where: { confirmedAt: { not: null }, unsubscribedAt: null } } } },
           revisions: { where: { status: { in: ['draft', 'in_review', 'changes_requested'] } }, take: 1, orderBy: { createdAt: 'desc' }, select: { id: true, status: true, submittedAt: true } },
         },
       }),
     ]);
     return paged(
       rows.map((c) => ({
-        id: c.id, slug: c.slug, title: c.title, status: c.status, priceCents: c.priceCents, instructor: c.instructor, students: c._count.enrollments, reviewNote: c.reviewNote, updatedAt: c.updatedAt, publishedAt: c.publishedAt, revision: c.revisions[0] ?? null,
+        id: c.id, slug: c.slug, title: c.title, status: c.status, priceCents: c.priceCents, instructor: c.instructor, students: c._count.enrollments, waitlist: c._count.waitlist, reviewNote: c.reviewNote, updatedAt: c.updatedAt, publishedAt: c.publishedAt, revision: c.revisions[0] ?? null,
         lifecycle: lifecycle(c), featured: !!c.featuredAt, archivedAt: c.archivedAt, archiveReason: c.archiveReason, deleteRequestedAt: c.deleteRequestedAt, deleteAfter: c.deleteAfter, daysLeft: daysUntilDeletion(c), purgedAt: c.purgedAt,
       })),
       total,

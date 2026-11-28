@@ -48,6 +48,11 @@ describe('night-blueprint family (owner 2026-11-27)', () => {
     ['blueprint-ai', 'Introduction to AI for DevOps', 'Artificial Intelligence'],
     ['blueprint-vscode', 'VS Code Masterclass for DevOps and AI', 'Visual Studio Code'],
     ['blueprint-n8n', 'AI-Powered DevOps Automation with n8n', 'n8n · Automation'],
+    ['blueprint-k9s', 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', 'K9s · Kubernetes'],
+    ['blueprint-k9s-keys', 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', 'K9s · Kubernetes'],
+    ['blueprint-k9s-ember', 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', 'K9s · Kubernetes'],
+    ['blueprint-k9s-keys-ember', 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', 'K9s · Kubernetes'],
+    ['blueprint-k9s-orange', 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', 'K9s · Kubernetes'],
   ];
   const out = process.env.COVER_SAMPLES_DIR;
 
@@ -89,6 +94,8 @@ describe('light-editorial family, the approved alternative (owner 2026-11-27)', 
     ['editorial-ai', 'Introduction to AI for DevOps', 'Artificial Intelligence'],
     ['editorial-vscode', 'VS Code Masterclass for DevOps and AI', 'Visual Studio Code'],
     ['editorial-n8n', 'AI-Powered DevOps Automation with n8n', 'n8n · Automation'],
+    ['editorial-k9s', 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', 'K9s · Kubernetes'],
+    ['editorial-k9s-ember', 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', 'K9s · Kubernetes'],
   ];
   const out = process.env.COVER_SAMPLES_DIR;
 
@@ -127,5 +134,84 @@ describe('light-editorial family, the approved alternative (owner 2026-11-27)', 
       expect(keys[0]).toMatch(/^blueprint-/);
       expect(keys[1]).toMatch(/^editorial-/);
     }
+  });
+});
+
+describe('free-course tag (K9s brief 2026-11-28)', () => {
+  const title = 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting';
+  const out = process.env.K9S_OUT;
+  it.each(['blueprint-k9s', 'editorial-k9s', 'blueprint-k9s-keys', 'blueprint-k9s-ember', 'editorial-k9s-ember', 'blueprint-k9s-keys-ember', 'blueprint-k9s-orange'])('%s draws FREE COURSE only for free courses, readable at 4.5:1', (key) => {
+    const t = BUILT_IN_TEMPLATES.find((x) => x.key === key)!;
+    const spec = { layout: t.layout, palette: PALETTES[t.palette], motif: t.motif };
+    expect(coverSvg(spec, { title, topic: 'K9s · Kubernetes', free: true })).toContain('FREE COURSE');
+    expect(coverSvg(spec, { title, topic: 'K9s · Kubernetes' })).not.toContain('FREE COURSE');
+    expect(coverSvg(spec, { title, topic: 'K9s · Kubernetes', free: true })).not.toMatch(/<image|href=/);
+    if (out) {
+      writeFileSync(join(out, `${key}-free.png`), coverPng(spec, { title, topic: 'K9s · Kubernetes', free: true }));
+      writeFileSync(join(out, `${key}-free-320.png`), coverPng(spec, { title, topic: 'K9s · Kubernetes', free: true }, 320));
+      writeFileSync(join(out, `${key}.png`), coverPng(spec, { title, topic: 'K9s · Kubernetes' }));
+    }
+  });
+  it('tag colours reach 4.5:1', () => {
+    expect(contrast('#0b1030', '#3fcf92')).toBeGreaterThanOrEqual(4.5);
+    expect(contrast('#ffffff', '#0f7a4f')).toBeGreaterThanOrEqual(4.5);
+    expect(contrast(readableAccent(PALETTES['k9s-mint'].a), '#f7f8fc')).toBeGreaterThanOrEqual(4.5);
+    expect(contrast(PALETTES['k9s-mint'].b, '#0b1030')).toBeGreaterThanOrEqual(4.5);
+  });
+  it('the ember variants: warm text pairs reach 4.5:1, mint labels stay readable, and the orange is not AWS orange', () => {
+    const warm = PALETTES['k9s-mint-ember'].warm;
+    expect(contrast('#0b1030', warm)).toBeGreaterThanOrEqual(4.5); // FREE COURSE on the night tag
+    expect(contrast('#0f1330', warm)).toBeGreaterThanOrEqual(4.5); // FREE COURSE on the paper tag
+    expect(contrast(PALETTES['k9s-ember'].b, '#0b1030')).toBeGreaterThanOrEqual(4.5); // mint topic label, orange-led
+    expect(contrast(readableAccent(PALETTES['k9s-mint-ember'].a), '#f7f8fc')).toBeGreaterThanOrEqual(4.5);
+    // Hue at least 10 degrees away from aws-orange (#ff9900, 36 degrees), so the course never reads as AWS.
+    const hue = (h: string) => { const [r, g, b] = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255) as [number, number, number]; const mx = Math.max(r, g, b); const d = mx - Math.min(r, g, b); const x = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; return (x * 60 + 360) % 360; };
+    expect(hue(PALETTES['aws-orange'].a) - hue(warm)).toBeGreaterThanOrEqual(10);
+    expect(PALETTES['k9s-ember'].a).toBe(warm);
+  });
+});
+
+describe('K9s default cover (owner 2026-11-28 picked A2)', () => {
+  it('suggests blueprint-k9s-orange first for the K9s categories, editorial-k9s-ember next, and keeps the other options', () => {
+    const sorted = BUILT_IN_TEMPLATES.map((t, i) => ({ t, sort: t.sort ?? (i + 1) * 10 })).sort((a, b) => a.sort - b.sort);
+    for (const slug of BLUEPRINT_TOPICS.k9s) {
+      const keys = sorted.filter(({ t }) => t.topics.includes(slug)).map(({ t }) => t.key);
+      expect(keys.slice(0, 2)).toEqual(['blueprint-k9s-orange', 'editorial-k9s-ember']);
+      for (const k of ['blueprint-k9s', 'editorial-k9s', 'blueprint-k9s-keys', 'blueprint-k9s-ember', 'blueprint-k9s-keys-ember']) expect(keys).toContain(k);
+    }
+  });
+  it('the orange-led FREE COURSE tag stays mint with dark text (4.5:1)', () => {
+    expect(contrast('#141833', '#2fd4a5')).toBeGreaterThanOrEqual(4.5);
+  });
+});
+
+describe('Terraform masterclass covers (options for the owner, 2026-11-28)', () => {
+  const COURSES: [string, string][] = [
+    ['aws', 'AI-Powered Terraform on AWS: From Beginner to Advanced'],
+    ['azure', 'AI-Powered Terraform on Azure: From Beginner to Advanced'],
+  ];
+  const out = process.env.TF_OUT;
+  it.each(COURSES)('%s: three options render at 1280x720, drawn shapes only, never a free tag', (cloud, title) => {
+    for (const key of [`blueprint-terraform-${cloud}`, `blueprint-terraform-${cloud}-bold`, `editorial-terraform-${cloud}`]) {
+      const t = BUILT_IN_TEMPLATES.find((x) => x.key === key)!;
+      expect(t.motif).toBe(`tf-${cloud}`);
+      const spec = { layout: t.layout, palette: PALETTES[t.palette], motif: t.motif };
+      const topic = 'Terraform · ' + (cloud === 'aws' ? 'AWS' : 'Azure');
+      const svg = coverSvg(spec, { title, topic, free: false });
+      expect(svg).not.toMatch(/<image|href=/);
+      expect(svg).not.toContain('FREE COURSE');
+      const png = coverPng(spec, { title, topic });
+      expect(png.readUInt32BE(16)).toBe(1280);
+      if (out) { writeFileSync(join(out, `${key}.png`), png); writeFileSync(join(out, `${key}-320.png`), coverPng(spec, { title, topic }, 320)); }
+    }
+  });
+  it('labels stay readable: the violet accent on the night ground, the cloud colours on paper', () => {
+    for (const k of ['tf-aws-bold', 'tf-azure-bold'] as const) expect(contrast(PALETTES[k].b, PALETTES[k].bg[0])).toBeGreaterThanOrEqual(4.5);
+    for (const k of ['aws-orange', 'azure-blue'] as const) expect(contrast(readableAccent(PALETTES[k].a), '#f7f8fc')).toBeGreaterThanOrEqual(4.5);
+  });
+  it('each Terraform category is suggested the chosen light editorial cover first (owner 2026-11-28), then A and B', () => {
+    const sorted = BUILT_IN_TEMPLATES.map((t, i) => ({ t, sort: t.sort ?? (i + 1) * 10 })).sort((a, b) => a.sort - b.sort);
+    expect(sorted.filter(({ t }) => t.topics.includes('terraform-aws')).map(({ t }) => t.key)).toEqual(['editorial-terraform-aws', 'blueprint-terraform-aws', 'blueprint-terraform-aws-bold']);
+    expect(sorted.filter(({ t }) => t.topics.includes('terraform-azure')).map(({ t }) => t.key)).toEqual(['editorial-terraform-azure', 'blueprint-terraform-azure', 'blueprint-terraform-azure-bold']);
   });
 });

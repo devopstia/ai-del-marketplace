@@ -166,13 +166,14 @@ export function courseLd(c: CourseDetail) {
       category: free ? "Free" : "Paid",
       price: (c.priceCents / 100).toFixed(2),
       priceCurrency: (c.currency || "usd").toUpperCase(),
-      availability: "https://schema.org/InStock",
+      // Coming soon (owner 2026-11-28): announced, not open yet: PreOrder-style availability, never "in stock".
+      availability: c.status === "coming_soon" ? "https://schema.org/PreSale" : "https://schema.org/InStock",
       url,
     }],
     hasCourseInstance: [{
       "@type": "CourseInstance",
       courseMode: "Online",
-      courseWorkload: isoDuration(c.totalDurationSec),
+      ...(c.status === "coming_soon" ? {} : { courseWorkload: isoDuration(c.totalDurationSec) }),
       instructor,
     }],
     // Only real ratings from enrolled learners (reviews are moderated, never invented).

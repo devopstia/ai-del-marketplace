@@ -1,8 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { Award, BookOpen, Download, FileImage } from "lucide-react";
-import { API_URL } from "@/lib/config";
+import { Award, BookOpen } from "lucide-react";
 import { obj } from "@/lib/normalize";
 
 const str = (v: unknown, d = "") => (typeof v === "string" ? v : v == null ? d : String(v));
@@ -61,23 +60,12 @@ export default function LearningProgress() {
         </>
       ) : null}
       {certs.length ? (
-        <section className="mt-10" aria-labelledby="certs-h" data-testid="my-certificates">
-          <h2 id="certs-h" className="font-display text-xl font-bold">Your certificates</h2>
-          <ul className="mt-4 grid gap-3 md:grid-cols-2">
-            {certs.map((c) => (
-              <li key={c.code} className="panel flex flex-col gap-3 p-4">
-                <div className="flex min-w-0 items-start gap-3">
-                  <Award className="mt-0.5 size-5 shrink-0 text-violet" aria-hidden="true" />
-                  <div className="min-w-0"><p className="font-bold">{c.title}</p><p className="text-sm text-muted">Issued {date(c.issuedAt)} · {c.code}{c.status === "revoked" ? " · revoked" : ""}</p></div>
-                </div>
-                <div className="flex flex-wrap gap-2">
-                  <Link href={`/certificates/${c.code}`} className="btn btn-outline btn-sm">View</Link>
-                  <a href={`${API_URL}/certificates/${encodeURIComponent(c.code)}/certificate.pdf`} className="btn btn-ghost btn-sm"><Download className="size-4" />PDF</a>
-                  <a href={`${API_URL}/certificates/${encodeURIComponent(c.code)}/certificate.png`} className="btn btn-ghost btn-sm"><FileImage className="size-4" />PNG</a>
-                </div>
-              </li>
-            ))}
-          </ul>
+        <section className="mt-10 panel flex flex-wrap items-center justify-between gap-3 p-4" aria-labelledby="certs-h" data-testid="progress-certificates">
+          <div className="flex min-w-0 items-center gap-3">
+            <Award className="size-5 shrink-0 text-violet" aria-hidden="true" />
+            <p id="certs-h" className="min-w-0"><b>{certs.length} certificate{certs.length === 1 ? "" : "s"} earned</b><span className="text-ink-2">, latest: {certs[0]!.title}</span></p>
+          </div>
+          <Link href="/student/certificates" className="btn btn-outline btn-sm">My certificates</Link>
         </section>
       ) : null}
     </div>

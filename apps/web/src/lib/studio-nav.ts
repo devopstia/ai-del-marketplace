@@ -2,7 +2,7 @@ import type { LucideIcon } from "lucide-react";
 import { Award,
   Activity, Archive, Bot, BadgeDollarSign, BookOpen, ChartNoAxesColumnIncreasing, ClipboardCheck, Clapperboard, CreditCard, FolderTree, Gauge, GraduationCap,
   Image as ImageIcon, KeyRound, Landmark, LockKeyhole, LayoutDashboard, LifeBuoy, Mail, MessageSquareText, MonitorPlay, Receipt, RotateCcw, Route,
-  ScrollText, Settings, Share2, ShieldCheck, ShieldHalf, Tag, UserPlus, UserRound, Users, Wallet,
+  Compass, ScrollText, Settings, Share2, ShieldCheck, ShieldHalf, Tag, UserPlus, UserRound, Users, Wallet,
 } from "lucide-react";
 import type { Me } from "./types";
 import { canDo, studiosFor } from "./studios";
@@ -21,6 +21,7 @@ export function studentNav(me: Me | null, opts: { careerPaths?: boolean } = {}):
     { label: "Learning", items: [
       { href: "/student/courses", label: "My courses", icon: BookOpen, testId: "nav-my-courses" },
       { href: "/student/progress", label: "Learning progress", icon: ChartNoAxesColumnIncreasing },
+      { href: "/student/certificates", label: "My certificates", icon: Award, testId: "nav-my-certificates" },
       // Only while a career path is published or followed (docs/CAREER_PATHS.md; rule 4: no menu to an empty feature).
       ...(opts.careerPaths ? [{ href: "/student/paths", label: "Career paths", icon: Route, testId: "nav-career-paths" }] : []),
       { href: "/student/reviews", label: "Course reviews", icon: MessageSquareText },
@@ -96,6 +97,7 @@ const adminGroups: { label?: string; items: AdminItem[] }[] = [
     { href: "/admin/categories", label: "Categories", icon: FolderTree, perm: "content.manage" },
     { href: "/admin/covers", label: "Cover templates", icon: ImageIcon, perm: "content.manage" },
     { href: "/admin/social", label: "Social Media & Sharing", icon: Share2, superOnly: true },
+    { href: "/admin/recommendations", label: "Course Recommendations", icon: Compass, superOnly: true },
     { href: "/admin/certificates", label: "Certificates", icon: Award, superOnly: true },
     { href: "/admin/protection", label: "Video protection", icon: ShieldCheck, perm: "content.manage" },
     { href: "/admin/payments", label: "Payments & Stripe", icon: CreditCard, superOnly: true },
