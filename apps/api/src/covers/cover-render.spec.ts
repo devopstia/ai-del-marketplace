@@ -184,3 +184,34 @@ describe('K9s default cover (owner 2026-11-28 picked A2)', () => {
     expect(contrast('#141833', '#2fd4a5')).toBeGreaterThanOrEqual(4.5);
   });
 });
+
+describe('Terraform masterclass covers (options for the owner, 2026-11-28)', () => {
+  const COURSES: [string, string][] = [
+    ['aws', 'AI-Powered Terraform on AWS: From Beginner to Advanced'],
+    ['azure', 'AI-Powered Terraform on Azure: From Beginner to Advanced'],
+  ];
+  const out = process.env.TF_OUT;
+  it.each(COURSES)('%s: three options render at 1280x720, drawn shapes only, never a free tag', (cloud, title) => {
+    for (const key of [`blueprint-terraform-${cloud}`, `blueprint-terraform-${cloud}-bold`, `editorial-terraform-${cloud}`]) {
+      const t = BUILT_IN_TEMPLATES.find((x) => x.key === key)!;
+      expect(t.motif).toBe(`tf-${cloud}`);
+      const spec = { layout: t.layout, palette: PALETTES[t.palette], motif: t.motif };
+      const topic = 'Terraform · ' + (cloud === 'aws' ? 'AWS' : 'Azure');
+      const svg = coverSvg(spec, { title, topic, free: false });
+      expect(svg).not.toMatch(/<image|href=/);
+      expect(svg).not.toContain('FREE COURSE');
+      const png = coverPng(spec, { title, topic });
+      expect(png.readUInt32BE(16)).toBe(1280);
+      if (out) { writeFileSync(join(out, `${key}.png`), png); writeFileSync(join(out, `${key}-320.png`), coverPng(spec, { title, topic }, 320)); }
+    }
+  });
+  it('labels stay readable: the violet accent on the night ground, the cloud colours on paper', () => {
+    for (const k of ['tf-aws-bold', 'tf-azure-bold'] as const) expect(contrast(PALETTES[k].b, PALETTES[k].bg[0])).toBeGreaterThanOrEqual(4.5);
+    for (const k of ['aws-orange', 'azure-blue'] as const) expect(contrast(readableAccent(PALETTES[k].a), '#f7f8fc')).toBeGreaterThanOrEqual(4.5);
+  });
+  it('each course category is suggested its own Terraform covers first', () => {
+    const sorted = BUILT_IN_TEMPLATES.map((t, i) => ({ t, sort: t.sort ?? (i + 1) * 10 })).sort((a, b) => a.sort - b.sort);
+    expect(sorted.filter(({ t }) => t.topics.includes('terraform-aws')).map(({ t }) => t.key)).toEqual(['blueprint-terraform-aws', 'blueprint-terraform-aws-bold', 'editorial-terraform-aws']);
+    expect(sorted.filter(({ t }) => t.topics.includes('terraform-azure')).map(({ t }) => t.key)).toEqual(['blueprint-terraform-azure', 'blueprint-terraform-azure-bold', 'editorial-terraform-azure']);
+  });
+});

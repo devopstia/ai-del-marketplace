@@ -170,3 +170,19 @@ describe('K9s default banner: orange-led, matching cover A2 (owner 2026-11-28)',
     if (process.env.K9S_OUT) writeFileSync(join(process.env.K9S_OUT, `k9s-orange-banner-pro.${img.ext}`), img.buf);
   });
 });
+
+describe('Terraform masterclass banners (2026-11-28)', () => {
+  it.each([
+    ['terraform-aws', 'AI-Powered Terraform on AWS: From Beginner to Advanced', 'Terraform · AWS', 'From your first resource to modules, testing, CI/CD and Terragrunt, with AI throughout.'],
+    ['terraform-azure', 'AI-Powered Terraform on Azure: From Beginner to Advanced', 'Terraform · Azure', 'From your first resource to modules, testing, CI/CD and Terragrunt, with AI throughout.'],
+  ])('%s renders in pro, paid (no FREE COURSE), under 300 KB, text in the safe area', async (key, title, topic, subtitle) => {
+    const t = SHARE_TEMPLATES.find((x) => x.key === key)!;
+    const input = courseBannerInput({ title, headline: title.split(':')[0], subtitle, topic, free: false, lessons: 104, durationSec: 19 * 3600 + 17 * 60, others: [], chips: ['Terraform', 'Terragrunt', 'CI/CD', 'AI'] }, 'pro', t);
+    const { svg, boxes } = bannerSvg(input);
+    expect(inside(boxes)).toEqual([]);
+    expect(svg).not.toContain('FREE COURSE');
+    const img = await bannerImage(input);
+    expect(img.buf.length).toBeLessThanOrEqual(MAX_BYTES);
+    if (process.env.TF_OUT) writeFileSync(join(process.env.TF_OUT, `${key}-banner-pro.${img.ext}`), img.buf);
+  });
+});

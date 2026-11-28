@@ -22,7 +22,7 @@ export const FAMILY_NAMES: Record<Family, string> = {
 };
 
 /** Symbols: cover motifs reused from covers/cover-render.ts plus five drawn for sharing banners in share-render.ts. */
-export const SHARE_SYMBOLS = ['neural-net', 'cloud-chip', 'cloud-nodes', 'editor', 'flow-ai', 'loop', 'tf-blocks', 'k8s-wheel', 'shield-lock', 'brackets', 'spark', 'k9s-term'] as const;
+export const SHARE_SYMBOLS = ['neural-net', 'cloud-chip', 'cloud-nodes', 'editor', 'flow-ai', 'loop', 'tf-blocks', 'k8s-wheel', 'shield-lock', 'brackets', 'spark', 'k9s-term', 'tf-aws', 'tf-azure'] as const;
 export type ShareSymbol = (typeof SHARE_SYMBOLS)[number];
 
 export interface ShareTemplate {
@@ -52,6 +52,10 @@ export const SHARE_TEMPLATES: ShareTemplate[] = [
   // K9s default (owner 2026-11-28 picked cover A2 "orange-led"): orange symbol and accents, mint for healthy rows and the
   // FREE COURSE badge, as on the cover. The mint versions below stay available per course.
   { key: 'k9s-orange', name: 'K9s', symbol: 'k9s-term', a: '#ff7a45', b: '#2fd4a5', status: '#2fd4a5', badge: '#2fd4a5', topics: ['kubernetes-tools', 'k9s'] },
+  // Terraform masterclasses (2026-11-28): the cover's plan-and-blocks symbol, cloud colour leading, violet small accent
+  // shared by both courses; chosen per course in the plan (course.share), no category default.
+  { key: 'terraform-aws', name: 'Terraform on AWS', symbol: 'tf-aws', a: '#ff9900', b: '#a78bfa', status: '#4fd69a', topics: [] },
+  { key: 'terraform-azure', name: 'Terraform on Azure', symbol: 'tf-azure', a: '#2f8ff0', b: '#a78bfa', status: '#4fd69a', topics: [] },
   { key: 'k9s', name: 'K9s', symbol: 'k9s-term', a: '#14a37a', b: '#2fd4a5', topics: [] },
   // Owner 2026-11-28 "a little bit of orange": the same mint with an ember accent; chosen per course (no category default).
   { key: 'k9s-ember', name: 'K9s', symbol: 'k9s-term', a: '#14a37a', b: '#2fd4a5', warm: '#ff7a45', topics: [] },

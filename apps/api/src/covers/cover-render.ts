@@ -628,6 +628,23 @@ export function motifSvg(m: Motif, b: Box, p: Palette): string {
       });
       return `<g transform="translate(${cx} ${cy}) scale(${s})"><circle r="98" fill="${a}" fill-opacity="0.07" stroke="${a}" stroke-opacity="0.35" stroke-width="2"/>${lines}${caps}${cap(0, 0, ':', true)}</g>`;
     }
+    case 'tf-aws':
+    case 'tf-azure': {
+      // A plan panel (+ create, ~ change, - destroy) feeding a stack of three infrastructure blocks, with a cloud cue.
+      const s = u / 266;
+      const ok = p.status ?? '#4fd69a';
+      const marks: [string, string, number][] = [['+', ok, 62], ['+', ok, 44], ['~', '#ffc145', 54], ['-', '#ff6b6b', 36], ['+', ok, 50]];
+      const rows = marks.map(([m, col, w], i) => { const y = -40 + i * 21; return `<text x="-86" y="${y + 6}" font-family="${FAMILY}" font-weight="800" font-size="17" fill="${col}">${m === '-' ? '−' : m}</text><rect x="-68" y="${y - 3}" width="${w}" height="7" rx="3.5" fill="${c}" fill-opacity="${i === 2 ? 0.95 : 0.6}"/>`; }).join('');
+      const panel = `<rect x="-100" y="-72" width="116" height="140" rx="12" fill="#0d122e" stroke="${a}" stroke-width="5"/><text x="-86" y="-52" font-family="${FAMILY}" font-weight="800" font-size="13" fill="${a}">plan</text><rect x="-48" y="-59" width="50" height="6" rx="3" fill="${c}" fill-opacity="0.35"/>${rows}`;
+      const blocks = [0, 1, 2].map((i) => { const y = -46 + i * 40; return `<rect x="44" y="${y}" width="58" height="30" rx="7" fill="${a}" fill-opacity="${1 - i * 0.22}"/><circle cx="57" cy="${y + 15}" r="4.5" fill="#0d122e"/><rect x="66" y="${y + 12}" width="26" height="6" rx="3" fill="#0d122e" fill-opacity="0.55"/>`; }).join('');
+      const links = `<path d="M73,-16 v10 M73,24 v10" stroke="${c}" stroke-width="3" stroke-opacity="0.8"/><path d="M18,-2 h18 m-8,-8 l8,8 l-8,8" fill="none" stroke="${c}" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>`;
+      const cloudPath = 'M-70,30 a40,40 0 0 1 10,-78 a55,55 0 0 1 104,-8 a42,42 0 0 1 26,86 z';
+      const inner = m === 'tf-aws'
+        ? `<rect x="-20" y="-22" width="40" height="40" rx="7" fill="${a}"/><rect x="-10" y="-12" width="20" height="20" rx="3" fill="#0d122e"/>`
+        : `<line x1="-26" y1="0" x2="4" y2="-18" stroke="${a}" stroke-width="7"/><line x1="4" y1="-18" x2="28" y2="8" stroke="${a}" stroke-width="7"/><line x1="-26" y1="0" x2="28" y2="8" stroke="${a}" stroke-width="7" stroke-opacity="0.6"/>${[[-26, 0], [4, -18], [28, 8]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="10" fill="${a}"/>`).join('')}`;
+      const cloud = `<g transform="translate(73 -82) scale(0.34)"><path d="${cloudPath}" fill="#0d122e" stroke="${a}" stroke-width="12" stroke-linejoin="round"/>${inner}</g>`;
+      return `<g transform="translate(${cx} ${cy}) scale(${s})">${panel}${links}${blocks}${cloud}</g>`;
+    }
     case 'container': {
       const s = u * 0.15;
       const iso = (x: number, y: number, col: string, op: number) => {
