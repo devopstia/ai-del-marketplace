@@ -26,6 +26,11 @@
     "level": "beginner",
     "language": "en",
     "categorySlug": "developer-tools",
+    "cover": "blueprint-agents-cli-intro",
+    "share": {
+      "template": "agents-cli-intro",
+      "headline": "Start using AI coding agents"
+    },
     "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [

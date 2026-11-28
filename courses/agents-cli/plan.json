@@ -26,6 +26,11 @@
     "level": "beginner",
     "language": "en",
     "categorySlug": "developer-tools",
+    "cover": "blueprint-agents-cli",
+    "share": {
+      "template": "agents-cli",
+      "headline": "Lead a team of AI agents"
+    },
     "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
