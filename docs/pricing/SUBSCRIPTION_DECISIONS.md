@@ -21,3 +21,15 @@
   are not refunded retroactively (state on the pricing page).
 - Which competitor is "GoCloud"?
 - Pick a pricing-page design from the three mockups.
+
+
+## Owner decision 2026-11-28: pricing page design and timing
+- **Design chosen: 01 · Modern SaaS** (`design/pricing/01-modern-saas.html`; review page https://claude.ai/artifact/3wZnPXJVPAWnX82jzorC2t).
+  Owner: "let plan for Modern SaaS. We will not build it now, only when we have courses published. Please take note future work."
+- **Not built now.** No /pricing page, no membership, no Stripe Billing work until the catalogue has enough PUBLISHED paid
+  courses (planning threshold from the review: about 8 paid courses / 60+ hours live, so All-Access genuinely saves money).
+- **When the threshold is reached:** re-run the price audit (docs/pricing/PRICING_INVENTORY.md) against the live catalogue,
+  present the membership launch plan and the 01 design with real numbers for approval, then build on a feature branch
+  (architecture: docs/pricing/SUBSCRIPTION_ARCHITECTURE.md; tests: docs/pricing/TEST_PLAN.md).
+- Still open (owner): the two individual price changes (AI for DevOps $99.99 → $79.99; n8n $29.99 → $49.99), the AIP-C01
+  prep price ($49.99 vs $69.99), the AWS+Azure pair bundle, the phase-2 instructor pool model, "GoCloud".

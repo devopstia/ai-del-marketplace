@@ -364,7 +364,7 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
 
 47. **Membership and pricing review** (owner 2026-11-28; `docs/pricing/`, start at BRIEF_REVIEW.md). Planning only:
     no price, Stripe, commission or membership change without the owner's explicit approval. Payments are live; every current
-    course is DEL-owned; membership is proposed behind a switch and launched only at the agreed catalogue threshold.
+    course is DEL-owned; membership is proposed behind a switch and launched only at the agreed catalogue threshold. Owner 2026-11-28: future pricing page = design 01 Modern SaaS; build membership and /pricing only once enough paid courses are published (≈8 / 60 h), never before; check this threshold whenever a paid course launches.
 
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).

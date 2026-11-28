@@ -27,7 +27,7 @@ completion. After release, run "Issue missing certificates" once in Super Admin 
 
 ## 2. Waiting on the owner (do not do these yourself)
 
-0a. **Membership and pricing review (2026-11-28, planning only):** docs/pricing/ (BRIEF_REVIEW.md first): owner decides timing, two price changes, instructor-pool model and the pricing-page design.
+0a. **Membership and pricing review (2026-11-28, planning only):** **Future work (owner 2026-11-28): pricing page = design 01 Modern SaaS, built only once enough paid courses are published (≈8 / 60 h); see docs/pricing/SUBSCRIPTION_DECISIONS.md.** docs/pricing/ (BRIEF_REVIEW.md first): owner decides timing, two price changes, instructor-pool model and the pricing-page design.
 
 
 00. **Released 2026-11-26 evening** (owner: "please deploy"): Official DevOps Easy Learning Instructors, simpler checkout,
