@@ -206,3 +206,5 @@ final, modules 2/3/4/11, Foundry scenario; VS Code final, module 3). **Answer-ke
 assessment) pointed at a wrong option in production; it now marks "Try it in the Foundry playground". Product names used
 as the subject stay (every option uses them). Terraform tf-input-variables q1 is with the Terraform agent. UPLOAD
 dry-runs: n8n, AWS, Azure, intro, VS Code import cleanly; re-publish at the owner's next sign-in (attempts are kept).
+
+- 2026-11-28: AI for Everyone quizzes expanded to 5 for the lessons of 5 min or more (CR-600, 601, 602, 603, 610, 615): every option explained, takeaway and timestamp, plain words; checked. aie-0 (published) and aie-1 update at the next upload; past attempts kept.
