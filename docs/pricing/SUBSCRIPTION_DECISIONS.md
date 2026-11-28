@@ -77,3 +77,8 @@ Screenshots of the two-choice page go to the owner before release.
 
 ## Owner approval 2026-11-28: membership receipt
 The DEL All-Access receipt sample (annual $249.99 and monthly $29.99, official "Corporate Professional" receipt with service period, billing interval, next-renewal box and cancellation note; https://claude.ai/artifact/BK932xHyK1yJJqn6JBgv8m) is approved ("This look good"). Built and released with the membership (switch off); course receipts unchanged.
+
+## Owner decision 2026-11-28: immediate-access consent wording (all paid checkouts)
+Second checkbox, its own unticked box, separate from the Terms box, on membership (monthly/annual) and course checkout:
+> **Start my access now.** I understand I can't use the legal 14-day cancellation right once my access begins. DEL's refund policy still applies.
+Owner chose the short version (over "where the law gives me a 14-day right … (for example in the EU or UK)"). Building it means bumping TERMS_VERSION in web and API; the receipt / welcome email should confirm the consent in writing (EU/UK). Legal adviser review recommended. Checkout window design (A/B/C): awaiting the owner's pick.
