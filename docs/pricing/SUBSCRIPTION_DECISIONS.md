@@ -52,3 +52,14 @@ course sections (annual $249.99 headline, ~$20.83/mo secondary, "See pricing" + 
 "Included with All-Access" labels on eligible paid course cards/pages and a short line under the course price; a footer link.
 No pop-ups, no countdowns, nothing on free courses, Coming soon never counted. Mock the homepage with the band (390/1440/1920,
 light/dark) for owner approval before building.
+
+## Owner decision 2026-11-28: pricing on the homepage too (supersedes the "compact band" proposal above)
+Owner: "I would like that on the home page as well and more to read me here ai-devopseasylearning.com/pricing".
+When membership is built (still only at the published-course threshold):
+- **Homepage:** a pricing section in the design-01 Modern SaaS style: the three choices (DEL Free · DEL All-Access, emphasised ·
+  Pay Per Course) with the monthly/annual toggle, the key benefits per choice, and a "See full pricing" link (plus a Pricing
+  link in the header and footer). Placed below "Start here" / the course sections, not in the hero. Same honesty rules: annual
+  price headline, no countdowns, Coming soon never counted, free courses never show membership messages.
+- **/pricing:** the full design-01 page (comparison table, included courses, savings calculator, FAQ, policies).
+- Both read the same backend plan configuration (no prices hard-coded on either). Mock the homepage section and /pricing
+  (390/1440/1920, light/dark) for owner approval before building.
