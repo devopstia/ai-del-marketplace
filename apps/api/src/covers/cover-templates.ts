@@ -86,14 +86,16 @@ export const PALETTES = {
   // violet small accent makes the two courses a pair, green marks the "+" lines.
   'tf-aws-bold': { bg: ['#0e0c22', '#4a2408'], ink: '#ffffff', a: '#ff9900', b: '#a78bfa', status: '#4fd69a', tone: 'dark' },
   'tf-azure-bold': { bg: ['#08102e', '#0a3478'], ink: '#ffffff', a: '#2f8ff0', b: '#a78bfa', status: '#4fd69a', tone: 'dark' },
-  // AI for Everyone (owner 2026-11-28): course 1 keeps the live editorial-ai cover; courses 0 and 2–7 are variations of it.
-  'aie-0': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#1fb5a7', b: '#8ee8de', tone: 'dark', paper: '#f3f8f8', block: 'full', deco: 'grid' },
-  'aie-2': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#38b866', b: '#a7f3c0', tone: 'dark', paper: '#f4f8f4', block: 'inset', deco: 'dots' },
-  'aie-3': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#f0679f', b: '#ffc1dc', tone: 'dark', paper: '#fbf5f8', block: 'arch', deco: 'waves' },
-  'aie-4': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#3b9cf0', b: '#a9dbff', tone: 'dark', paper: '#f3f6fb', block: 'full', deco: 'diagonal' },
-  'aie-5': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#b86ff0', b: '#ecc6ff', tone: 'dark', paper: '#f7f4fb', block: 'inset', deco: 'rings' },
-  'aie-6': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#e0a11b', b: '#f6d98a', tone: 'dark', paper: '#fbf8f0', block: 'arch', deco: 'lines' },
-  'aie-7': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#f2774a', b: '#ffd0b5', tone: 'dark', paper: '#fbf5f1', block: 'full', deco: 'dots' },
+  // AI for Everyone (owner 2026-11-28: "in the K9s cover style"): night blueprint, one colour per course; even courses
+  // glow on the standard ink ground (like K9s A), odd ones are colour-led with a tinted ground (like K9s A2).
+  'aie-0': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#2dd4bf', b: '#99f6e4', tone: 'dark' },
+  'aie-1': { bg: ['#0e0c22', '#3a2c08'], ink: '#ffffff', a: '#ffc93c', b: '#ffe08a', tone: 'dark' },
+  'aie-2': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#4ade80', b: '#bbf7d0', tone: 'dark' },
+  'aie-3': { bg: ['#0e0c22', '#3a1230'], ink: '#ffffff', a: '#ff7eb6', b: '#ffc1dc', tone: 'dark' },
+  'aie-4': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#5cb8ff', b: '#bfe3ff', tone: 'dark' },
+  'aie-5': { bg: ['#0d0c26', '#2a1450'], ink: '#ffffff', a: '#c084fc', b: '#e9d5ff', tone: 'dark' },
+  'aie-6': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#a3e635', b: '#d9f99d', tone: 'dark' },
+  'aie-7': { bg: ['#0e0c22', '#46200c'], ink: '#ffffff', a: '#ff8a5c', b: '#ffc4ab', tone: 'dark' },
   'k9s-ember': { bg: ['#0b1030', '#1d1640'], ink: '#ffffff', a: '#ff7a45', b: '#2fd4a5', status: '#2fd4a5', tone: 'dark' },
 } as const satisfies Record<string, Palette>;
 export type PaletteKey = keyof typeof PALETTES;
@@ -131,13 +133,11 @@ export const BLUEPRINT_TOPICS = {
 /** AI for Everyone courses in path order (0 … 7): one original everyday symbol each. */
 export const AIE_COURSES = ['aie-computer', 'aie-chat', 'aie-shield', 'aie-talk', 'aie-work', 'aie-create', 'aie-website', 'aie-shop'] as const;
 /**
- * AI for Everyone (owner 2026-11-28: "retain one of the existing designs and create seven different variations").
- * Course 1 keeps the live `editorial-ai` cover; `editorial-aie-<n>` (n = 0, 2…7) are light-editorial variations of it:
- * one accent, paper tint, block shape and pattern per course, and the course's own subject symbol.
+ * AI for Everyone (owner 2026-11-28: "in the K9s cover style", sample = the K9s covers page): `blueprint-aie-<n>` for all
+ * eight courses (course 1 included; the old `editorial-ai` template stays untouched). Night blueprint, palette `aie-<n>`,
+ * the course's framed drawing with its row of chips.
  */
-export const AIE_TEMPLATES: TemplateDef[] = AIE_COURSES.flatMap((motif, n): TemplateDef[] => n === 1 ? [] : [
-  { key: `editorial-aie-${n}`, name: `Light editorial · AI for Everyone ${n}`, layout: 'light-editorial', palette: `aie-${n}` as PaletteKey, motif, topics: [...BLUEPRINT_TOPICS.aie], sort: 30 + n },
-]);
+export const AIE_TEMPLATES: TemplateDef[] = AIE_COURSES.map((motif, n): TemplateDef => ({ key: `blueprint-aie-${n}`, name: `Night blueprint · AI for Everyone ${n}`, layout: 'night-blueprint', palette: `aie-${n}` as PaletteKey, motif, topics: [...BLUEPRINT_TOPICS.aie], sort: 30 + n }));
 
 export const BUILT_IN_TEMPLATES: TemplateDef[] = [
   ...AIE_TEMPLATES,

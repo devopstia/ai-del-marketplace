@@ -216,7 +216,7 @@ describe('Terraform masterclass covers (options for the owner, 2026-11-28)', () 
   });
 });
 
-describe('AI for Everyone covers (owner 2026-11-28: course 1 keeps editorial-ai, 0 and 2–7 are editorial variations)', () => {
+describe('AI for Everyone covers (owner 2026-11-28: the K9s cover style)', () => {
   const TITLES = [
     'Computer and Internet Basics for Using AI',
     'AI for Absolute Beginners: What AI Is and Your First Conversation',
@@ -227,37 +227,31 @@ describe('AI for Everyone covers (owner 2026-11-28: course 1 keeps editorial-ai,
     'Build Your First Website with AI, No Coding',
     'AI for Your Small Business',
   ];
+  const CHIPS = [['tab', 'copy', 'paste'], ['Ask', 'Follow up', 'New chat'], ['Private', 'Check', 'Safe'], ['Email', 'Letter', 'Plan'], ['CV', 'Letter', 'Interview'], ['Image', 'Voice', 'Video'], ['Build', 'Edit', 'Publish'], ['Posts', 'Replies', 'Prices']];
   const out = process.env.AIE_OUT;
-  const keyOf = (n: number) => (n === 1 ? 'editorial-ai' : `editorial-aie-${n}`);
-  it('all 8 render in the light-editorial layout with drawn shapes only, the topic label, the free tag and the whole title', () => {
+  it('blueprint-aie-0…7: night blueprint, drawn shapes only, label and free pills, the chips, the whole title', () => {
     TITLES.forEach((title, n) => {
-      const t = BUILT_IN_TEMPLATES.find((x) => x.key === keyOf(n))!;
-      expect(t.layout).toBe('light-editorial');
+      const t = BUILT_IN_TEMPLATES.find((x) => x.key === `blueprint-aie-${n}`)!;
+      expect(t.layout).toBe('night-blueprint');
       const spec = { layout: t.layout, palette: PALETTES[t.palette], motif: t.motif };
       const svg = coverSvg(spec, { title, topic: 'AI for Everyone', free: true });
       expect(svg).not.toMatch(/<image|href=/);
       expect(svg).toContain('FREE COURSE');
+      expect(svg).toContain('AI for Everyone');
+      for (const c of CHIPS[n]!) expect(svg).toContain(`>${c}</text>`);
       expect(svg).not.toContain('…');
       for (const w of title.replace(/[:,]/g, '').split(' ')) expect(svg).toContain(esc(w));
-      if (out) { writeFileSync(join(out, `final-${n}.png`), coverPng(spec, { title, topic: 'AI for Everyone', free: true })); writeFileSync(join(out, `final-${n}-320.png`), coverPng(spec, { title, topic: 'AI for Everyone', free: true }, 320)); }
+      if (out) { writeFileSync(join(out, `k9s-style-${n}.png`), coverPng(spec, { title, topic: 'AI for Everyone', free: true })); writeFileSync(join(out, `k9s-style-${n}-320.png`), coverPng(spec, { title, topic: 'AI for Everyone', free: true }, 320)); }
     });
   });
-  it('course 1 is the live editorial-ai cover, unchanged (no variation fields)', () => {
-    const t = BUILT_IN_TEMPLATES.find((x) => x.key === 'editorial-ai')!;
-    const p = PALETTES[t.palette] as { paper?: string; block?: string; deco?: string };
-    expect([p.paper, p.block, p.deco]).toEqual([undefined, undefined, undefined]);
-  });
-  it('each variation has its own accent, paper, block and pattern combination, and the label reaches 4.5:1 on its paper', () => {
+  it('editorial-ai stays untouched; eight distinct colours; white text and the light pill text reach 4.5:1 on both ground stops', () => {
+    expect(BUILT_IN_TEMPLATES.find((x) => x.key === 'editorial-ai')).toMatchObject({ layout: 'light-editorial', palette: 'ai-violet', motif: 'neural-net' });
     const seen = new Set<string>();
-    for (const n of [0, 2, 3, 4, 5, 6, 7]) {
-      const p = PALETTES[`aie-${n}` as keyof typeof PALETTES] as { a: string; paper: string; block: string; deco: string };
+    for (let n = 0; n < 8; n++) {
+      const p = PALETTES[`aie-${n}` as keyof typeof PALETTES];
       seen.add(p.a);
-      expect(seen.has(PALETTES['ai-violet'].a)).toBe(false);
-      expect(contrast(readableAccent(p.a, p.paper), p.paper)).toBeGreaterThanOrEqual(4.5);
-      expect(contrast('#0f1330', p.paper)).toBeGreaterThanOrEqual(4.5);
-      expect(contrast('#ffffff', '#0f7a4f')).toBeGreaterThanOrEqual(4.5);
+      for (const g of p.bg) { expect(contrast('#ffffff', g)).toBeGreaterThanOrEqual(4.5); expect(contrast(p.b, g)).toBeGreaterThanOrEqual(4.5); expect(contrast(p.b, '#0d122e')).toBeGreaterThanOrEqual(4.5); }
     }
-    expect(seen.size).toBe(7);
-    expect(new Set([0, 2, 3, 4, 5, 6, 7].map((n) => { const p = PALETTES[`aie-${n}` as keyof typeof PALETTES] as { block: string; deco: string }; return `${p.block}/${p.deco}`; })).size).toBe(7);
+    expect(seen.size).toBe(8);
   });
 });

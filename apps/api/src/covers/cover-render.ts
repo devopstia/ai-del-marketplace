@@ -648,7 +648,7 @@ export function motifSvg(m: Motif, b: Box, p: Palette): string {
     // ---- AI for Everyone: friendly everyday objects in the blueprint line style (accent outlines on dark panels, ±100 units) ----
     case 'aie-computer': case 'aie-chat': case 'aie-shield': case 'aie-talk':
     case 'aie-work': case 'aie-create': case 'aie-website': case 'aie-shop':
-      return `<g transform="translate(${cx} ${cy}) scale(${u / 240})">${aieSymbol(m, p)}</g>`;
+      return `<g transform="translate(${cx} ${cy}) scale(${u / 266})">${aieSymbol(m, p)}</g>`;
     case 'container': {
       const s = u * 0.15;
       const iso = (x: number, y: number, col: string, op: number) => {
@@ -865,53 +865,66 @@ ${mark}
 }
 
 
-// ---------- AI for Everyone symbols (owner 2026-11-28; drawn for the standard night-blueprint / light-editorial families) ----------
+// ---------- AI for Everyone symbols (owner 2026-11-28: "in the K9s cover style") ----------
+const AIE_CHIPS: Record<string, string[]> = {
+  'aie-computer': ['tab', 'copy', 'paste'], 'aie-chat': ['Ask', 'Follow up', 'New chat'], 'aie-shield': ['Private', 'Check', 'Safe'],
+  'aie-talk': ['Email', 'Letter', 'Plan'], 'aie-work': ['CV', 'Letter', 'Interview'], 'aie-create': ['Image', 'Voice', 'Video'],
+  'aie-website': ['Build', 'Edit', 'Publish'], 'aie-shop': ['Posts', 'Replies', 'Prices'],
+};
 /**
- * The original everyday object of each course, in ±100 units, in the families' line style: accent outlines (K), dark
- * panels (W), solid accent shapes (a) and light-accent details (b, softened as a tint where it fills an area).
+ * Each course's drawing in the K9s look (±100 units): a bright framed window in the course colour showing the subject,
+ * over a row of chips (like the K9s key caps) naming what the learner will do.
  */
 function aieSymbol(m: Motif, p: Palette): string {
-  const K = p.a, W = '#11163a', a = p.a;
-  const b = `${p.b}" fill-opacity="0.3`;
-  const o = `stroke="${K}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"`;
-  const bars = (x: number, y: number, ws: number[], fill = K, op = 0.8) => ws.map((w, i) => `<rect x="${x}" y="${y + i * 14}" width="${w}" height="7" rx="3.5" fill="${fill}" fill-opacity="${op}"/>`).join('');
+  const a = p.a, c = p.b, D = '#0d122e';
+  const bar = (x: number, y: number, w: number, fill = c, op = 0.62) => `<rect x="${x}" y="${y - 4}" width="${w}" height="8" rx="4" fill="${fill}" fill-opacity="${op}"/>`;
+  const frame = (title: string) => `<rect x="-100" y="-98" width="200" height="146" rx="14" fill="${D}" stroke="${a}" stroke-width="6"/><path d="M-100,-72 h200" stroke="${a}" stroke-width="3" stroke-opacity="0.55"/><text x="-84" y="-79" font-family="${FAMILY}" font-weight="800" font-size="15" fill="${a}">${title}</text>${['#ff6b6b', '#ffc145', '#4fd69a'].map((col, i) => `<circle cx="${60 + i * 13}" cy="-85" r="4" fill="${col}"/>`).join('')}`;
+  let body = '';
   switch (m) {
-    case 'aie-computer': // a laptop showing the world (the internet), with a mouse pointer
-      return `<rect x="-82" y="-74" width="164" height="110" rx="12" fill="${W}" ${o}/><rect x="-68" y="-60" width="136" height="82" rx="6" fill="${b}"/>`
-        + `<circle cx="0" cy="-19" r="30" fill="${W}" stroke="${a}" stroke-width="6"/><ellipse cx="0" cy="-19" rx="13" ry="30" fill="none" stroke="${a}" stroke-width="5"/><path d="M-30,-19 h60 M-26,-34 h52 M-26,-4 h52" stroke="${a}" stroke-width="4"/>`
-        + `<path d="M-100,40 h200 l-12,22 h-176 z" fill="${a}" ${o}/><path d="M38,4 l0,44 l11,-11 l9,19 l9,-4 l-9,-19 l15,0 z" fill="${W}" ${o}/>`;
-    case 'aie-chat': // your first conversation: your question, and the AI's friendly answer
-      return `<path d="M-96,-82 h112 a20,20 0 0 1 20,20 v34 a20,20 0 0 1 -20,20 h-70 l-22,20 v-20 h-20 a20,20 0 0 1 -20,-20 v-34 a20,20 0 0 1 20,-20 z" fill="${W}" ${o}/>${bars(-80, -66, [96, 70, 84], K, 0.75)}`
-        + `<path d="M-24,-2 h104 a20,20 0 0 1 20,20 v44 a20,20 0 0 1 -20,20 h-16 v22 l-24,-22 h-64 a20,20 0 0 1 -20,-20 v-44 a20,20 0 0 1 20,-20 z" fill="${a}" ${o}/>`
-        + `<path d="M8,16 C10,32 14,36 30,38 C14,40 10,44 8,60 C6,44 2,40 -14,38 C2,36 6,32 8,16Z" fill="${W}"/>${bars(40, 26, [42, 30, 38], W, 0.95)}`;
-    case 'aie-shield': // safety: a shield with a tick, and a magnifying glass to check answers
-      return `<path d="M-14,-92 L52,-68 V-14 C52,34 22,62 -14,78 C-50,62 -80,34 -80,-14 V-68 Z" fill="${a}" ${o}/><path d="M-14,-74 L36,-56 V-14 C36,22 14,44 -14,58 Z" fill="${W}" fill-opacity="0.28"/>`
-        + `<path d="M-44,-10 l20,22 l40,-44" fill="none" stroke="${W}" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>`
-        + `<circle cx="58" cy="44" r="28" fill="${W}" ${o}/><circle cx="58" cy="44" r="15" fill="${b}"/><path d="M78,64 l22,22" stroke="${K}" stroke-width="12" stroke-linecap="round"/>`;
-    case 'aie-talk': // everyday requests: a phone with a short chat and a ticked list
-      return `<rect x="-74" y="-98" width="96" height="190" rx="18" fill="${K}"/><rect x="-64" y="-84" width="76" height="160" rx="9" fill="${W}"/>`
-        + `<rect x="-56" y="-72" width="50" height="18" rx="9" fill="${b}"/><rect x="-30" y="-46" width="36" height="18" rx="9" fill="${a}"/>`
-        + [0, 1, 2].map((i) => `<rect x="-56" y="${-14 + i * 24}" width="13" height="13" rx="3" fill="${W}" stroke="${a}" stroke-width="3"/><path d="M-53,${-8 + i * 24} l3,3 l6,-7" fill="none" stroke="${a}" stroke-width="3" stroke-linecap="round"/><rect x="-37" y="${-11 + i * 24}" width="${[40, 30, 36][i]}" height="7" rx="3.5" fill="${K}" fill-opacity="0.7"/>`).join('')
-        + `<path d="M36,-56 h52 a16,16 0 0 1 16,16 v22 a16,16 0 0 1 -16,16 h-26 l-18,16 v-16 h-8 a16,16 0 0 1 -16,-16 v-22 a16,16 0 0 1 16,-16 z" fill="${a}" ${o}/>${[48, 64, 80].map((x) => `<circle cx="${x}" cy="-29" r="5" fill="${W}"/>`).join('')}`;
-    case 'aie-work': // job search and work: a briefcase and a CV
-      return `<g transform="rotate(8 50 -50)"><rect x="10" y="-100" width="80" height="104" rx="8" fill="${W}" ${o}/><circle cx="34" cy="-74" r="12" fill="${b}" stroke="${a}" stroke-width="4"/>${bars(52, -80, [26, 20], K, 0.7)}${bars(22, -50, [56, 48, 54, 40], K, 0.55)}</g>`
-        + `<path d="M-40,-36 v-14 a12,12 0 0 1 12,-12 h36 a12,12 0 0 1 12,12 v14" fill="none" ${o}/><rect x="-94" y="-36" width="148" height="110" rx="16" fill="${a}" ${o}/><path d="M-94,6 h148" ${o}/><rect x="-30" y="-6" width="20" height="24" rx="5" fill="${W}" ${o}/>`;
-    case 'aie-create': // create: a picture, a paintbrush and a music note
-      return `<rect x="-96" y="-78" width="132" height="104" rx="10" fill="${W}" ${o}/><rect x="-84" y="-66" width="108" height="80" rx="4" fill="${b}"/><circle cx="2" cy="-44" r="11" fill="${a}"/><path d="M-84,14 l34,-40 l22,24 l14,-14 l38,30 z" fill="${a}"/>`
-        + `<g transform="rotate(38 40 10)"><rect x="32" y="-60" width="16" height="90" rx="7" fill="${K}"/><rect x="30" y="28" width="20" height="16" fill="#c7c2d9" ${o}/><path d="M30,44 h20 c0,20 -6,34 -10,40 c-4,-6 -10,-20 -10,-40z" fill="${a}" ${o}/></g>`
-        + `<path d="M-70,52 v40 M-70,52 l28,-8 v36" stroke="${K}" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="-78" cy="92" r="11" fill="${a}" ${o}/><circle cx="-50" cy="82" r="11" fill="${a}" ${o}/>`;
-    case 'aie-website': // a website without code: a browser page and a magic wand
-      return `<rect x="-96" y="-82" width="176" height="150" rx="12" fill="${W}" ${o}/><path d="M-96,-56 h176" ${o}/>${['#ff6b6b', '#ffc145', '#4fd69a'].map((c, i) => `<circle cx="${-80 + i * 14}" cy="-69" r="4.5" fill="${c}"/>`).join('')}`
-        + `<rect x="-82" y="-44" width="148" height="30" rx="6" fill="${a}"/><rect x="-82" y="-6" width="64" height="58" rx="6" fill="${b}"/><circle cx="-60" cy="12" r="9" fill="${a}" fill-opacity="0.7"/><path d="M-82,52 l22,-24 l16,14 l26,-22 v32z" fill="${a}" fill-opacity="0.55"/>${bars(-8, -2, [70, 58, 66, 44], K, 0.6)}`
-        + `<path d="M40,96 L92,44" stroke="${K}" stroke-width="12" stroke-linecap="round"/><path d="M86,50 L94,42" stroke="${W}" stroke-width="7" stroke-linecap="round"/><path d="M98,14 C99,24 101,26 110,27 C101,28 99,30 98,40 C97,30 95,28 86,27 C95,26 97,24 98,14Z" fill="${a}"/>`;
-    case 'aie-shop': // a small business: a shop with a striped awning and an OPEN sign
-    default: {
-      const scallops = [0, 1, 2, 3, 4].map((i) => `<path d="M${-95 + i * 38},-20 h38 v12 a19,19 0 0 1 -38,0 z" fill="${i % 2 ? W : a}" ${o}/>`).join('');
-      return `<rect x="-84" y="-20" width="168" height="112" fill="${W}" ${o}/><path d="M-95,-62 h190 l0,42 h-190 z" fill="${b}" ${o}/>${[0, 1, 2, 3, 4].map((i) => `<rect x="${-95 + i * 38}" y="-62" width="38" height="42" fill="${i % 2 ? W : a}" ${o}/>`).join('')}${scallops}`
-        + `<rect x="-66" y="18" width="62" height="46" rx="4" fill="${b}" ${o}/><rect x="16" y="14" width="48" height="78" rx="4" fill="${a}" ${o}/><circle cx="54" cy="56" r="4" fill="${W}"/>`
-        + `<rect x="-40" y="-96" width="80" height="26" rx="6" fill="${K}"/><text x="0" y="-77" text-anchor="middle" font-family="${FAMILY}" font-weight="800" font-size="17" fill="${W}">OPEN</text>`;
-    }
+    case 'aie-computer': // a browser: address bar, a page, the mouse pointer
+      body = frame('browser') + `<rect x="-86" y="-62" width="172" height="16" rx="8" fill="${c}" fill-opacity="0.2"/><circle cx="-76" cy="-54" r="4" fill="${a}"/>${bar(-66, -54, 70, c, 0.7)}`
+        + `<rect x="-86" y="-36" width="80" height="54" rx="6" fill="${a}" fill-opacity="0.3"/><circle cx="-62" cy="-18" r="9" fill="${a}"/><path d="M-86,10 l24,-18 l16,12 l18,-14 l22,18 v10 h-80z" fill="${a}" fill-opacity="0.6"/>${bar(4, -30, 76)}${bar(4, -14, 60)}${bar(4, 2, 70)}`
+        + `<path d="M48,4 l0,34 l9,-9 l7,15 l7,-3 l-7,-15 l12,0 z" fill="#ffffff" stroke="${a}" stroke-width="3" stroke-linejoin="round"/>`;
+      break;
+    case 'aie-chat': // a chat: your question, the AI's answer, the message box
+      body = frame('chat') + `<rect x="-86" y="-62" width="112" height="28" rx="12" fill="${c}" fill-opacity="0.28"/>${bar(-76, -48, 80, c, 0.85)}`
+        + `<rect x="-26" y="-26" width="112" height="40" rx="12" fill="${a}"/><path d="M-12,-16 C-11,-8 -9,-6 -2,-5 C-9,-4 -11,-2 -12,6 C-13,-2 -15,-4 -22,-5 C-15,-6 -13,-8 -12,-16Z" fill="${D}"/>${bar(4, -12, 66, D, 0.85)}${bar(4, 2, 48, D, 0.85)}`
+        + `<rect x="-86" y="24" width="150" height="16" rx="8" fill="${c}" fill-opacity="0.18"/><circle cx="78" cy="32" r="9" fill="${a}"/>`;
+      break;
+    case 'aie-shield': // a safety check: the shield with a tick, and a warning crossed out
+      body = frame('safety') + `<path d="M-30,-62 L18,-46 V-12 C18,14 -4,30 -30,40 C-56,30 -78,14 -78,-12 V-46 Z" fill="${a}" fill-opacity="0.25" stroke="${a}" stroke-width="5" stroke-linejoin="round"/><path d="M-52,-12 l14,15 l28,-30" fill="none" stroke="${c}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>`
+        + `<rect x="30" y="-58" width="58" height="34" rx="8" fill="${c}" fill-opacity="0.15" stroke="#ff6b6b" stroke-width="3"/><text x="44" y="-35" font-family="${FAMILY}" font-weight="800" font-size="18" fill="#ff6b6b">!</text>${bar(54, -41, 26, '#ff6b6b', 0.8)}<path d="M28,-62 l64,42" stroke="#ff6b6b" stroke-width="4" stroke-linecap="round"/>`
+        + `<rect x="30" y="-10" width="58" height="34" rx="8" fill="${a}" fill-opacity="0.22"/><path d="M40,7 l6,6 l12,-12" fill="none" stroke="${a}" stroke-width="4" stroke-linecap="round"/>${bar(62, 7, 18, c, 0.8)}`;
+      break;
+    case 'aie-talk': // a phone: a quick request and the ticked list it produced
+      body = `<rect x="-58" y="-104" width="116" height="160" rx="20" fill="${D}" stroke="${a}" stroke-width="6"/><rect x="-18" y="-96" width="36" height="6" rx="3" fill="${a}" fill-opacity="0.6"/>`
+        + `<rect x="-6" y="-80" width="54" height="22" rx="10" fill="${a}"/>${bar(4, -69, 34, D, 0.85)}<rect x="-48" y="-50" width="60" height="22" rx="10" fill="${c}" fill-opacity="0.28"/>${bar(-40, -39, 42, c, 0.85)}`
+        + [0, 1, 2].map((i) => `<rect x="-48" y="${-18 + i * 22}" width="13" height="13" rx="3" fill="none" stroke="${a}" stroke-width="3"/><path d="M-45,${-12 + i * 22} l3,3 l6,-7" fill="none" stroke="${a}" stroke-width="3" stroke-linecap="round"/>${bar(-28, -11 + i * 22, [62, 46, 54][i]!)}`).join('');
+      break;
+    case 'aie-work': // a CV card and a briefcase
+      body = frame('cv') + `<rect x="-86" y="-62" width="104" height="100" rx="8" fill="${c}" fill-opacity="0.14" stroke="${c}" stroke-opacity="0.5" stroke-width="2"/><circle cx="-64" cy="-40" r="12" fill="${a}"/>${bar(-46, -44, 54, c, 0.85)}${bar(-46, -30, 40)}${bar(-76, -8, 84)}${bar(-76, 6, 70)}${bar(-76, 20, 78)}`
+        + `<path d="M40,-30 v-10 a8,8 0 0 1 8,-8 h20 a8,8 0 0 1 8,8 v10" fill="none" stroke="${a}" stroke-width="5"/><rect x="28" y="-30" width="60" height="50" rx="9" fill="${a}"/><path d="M28,-6 h60" stroke="${D}" stroke-width="3"/><rect x="52" y="-12" width="12" height="12" rx="3" fill="${D}"/>`;
+      break;
+    case 'aie-create': // an image card, a brush and a voice wave
+      body = frame('create') + `<rect x="-86" y="-62" width="110" height="80" rx="8" fill="${c}" fill-opacity="0.16"/><circle cx="-2" cy="-44" r="10" fill="${a}"/><path d="M-86,18 l32,-40 l22,24 l14,-14 l42,30 z" fill="${a}" fill-opacity="0.75"/>`
+        + `<g transform="rotate(35 58 -12)"><rect x="52" y="-66" width="12" height="62" rx="5" fill="${c}"/><rect x="50" y="-6" width="16" height="10" fill="${c}" fill-opacity="0.6"/><path d="M50,4 h16 c0,14 -4,24 -8,30 c-4,-6 -8,-16 -8,-30z" fill="${a}"/></g>`
+        + [8, 18, 30, 18, 26, 12, 22, 10].map((h, i) => `<rect x="${-86 + i * 14}" y="${32 - h / 2}" width="7" height="${h}" rx="3.5" fill="${a}" fill-opacity="0.8"/>`).join('');
+      break;
+    case 'aie-website': // a web page being built, and a magic wand
+      body = frame('my-site') + `<rect x="-86" y="-62" width="172" height="20" rx="5" fill="${a}"/>${bar(-76, -52, 40, D, 0.8)}<rect x="-86" y="-34" width="70" height="56" rx="6" fill="${c}" fill-opacity="0.22"/><circle cx="-64" cy="-16" r="8" fill="${a}" fill-opacity="0.8"/>${bar(-6, -28, 70)}${bar(-6, -14, 54)}${bar(-6, 0, 64)}<rect x="-6" y="12" width="40" height="14" rx="7" fill="${a}"/>`
+        + `<path d="M44,40 L86,-2" stroke="${c}" stroke-width="9" stroke-linecap="round"/><path d="M80,4 L88,-4" stroke="${a}" stroke-width="9" stroke-linecap="round"/><path d="M92,-30 C93,-22 95,-20 102,-19 C95,-18 93,-16 92,-8 C91,-16 89,-18 82,-19 C89,-20 91,-22 92,-30Z" fill="${a}"/>`;
+      break;
+    default: // 'aie-shop': a small shop with an awning, its window and door
+      body = frame('my-shop') + [0, 1, 2, 3, 4].map((i) => `<path d="M${-86 + i * 34.4},-62 h34.4 v22 a17.2,17.2 0 0 1 -34.4,0 z" fill="${i % 2 ? c : a}" fill-opacity="${i % 2 ? 0.75 : 1}"/>`).join('')
+        + `<rect x="-76" y="-14" width="70" height="40" rx="5" fill="${c}" fill-opacity="0.2" stroke="${c}" stroke-opacity="0.5" stroke-width="2"/>${bar(-66, 6, 50, c, 0.7)}<rect x="18" y="-14" width="44" height="58" rx="5" fill="${a}"/><circle cx="54" cy="16" r="4" fill="${D}"/>`;
   }
+  // the row of chips under the window, centred (the K9s key caps)
+  const chips = AIE_CHIPS[m] ?? [];
+  const cw = chips.map((t) => t.length * 8.4 + 22);
+  let x = -(cw.reduce((s, w) => s + w, 0) + (chips.length - 1) * 8) / 2;
+  const top = m === 'aie-talk' ? 66 : 62;
+  const row = chips.map((t, i) => { const out = `<rect x="${x}" y="${top}" width="${cw[i]}" height="30" rx="8" fill="${a}" fill-opacity="0.18" stroke="${a}" stroke-width="3"/><text x="${x + cw[i]! / 2}" y="${top + 20.5}" text-anchor="middle" font-family="${FAMILY}" font-weight="800" font-size="14" fill="${c}">${t}</text>`; x += cw[i]! + 8; return out; }).join('');
+  return body + row;
 }
 
 
