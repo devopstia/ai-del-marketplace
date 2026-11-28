@@ -209,9 +209,9 @@ describe('Terraform masterclass covers (options for the owner, 2026-11-28)', () 
     for (const k of ['tf-aws-bold', 'tf-azure-bold'] as const) expect(contrast(PALETTES[k].b, PALETTES[k].bg[0])).toBeGreaterThanOrEqual(4.5);
     for (const k of ['aws-orange', 'azure-blue'] as const) expect(contrast(readableAccent(PALETTES[k].a), '#f7f8fc')).toBeGreaterThanOrEqual(4.5);
   });
-  it('each course category is suggested its own Terraform covers first', () => {
+  it('each Terraform category is suggested the chosen light editorial cover first (owner 2026-11-28), then A and B', () => {
     const sorted = BUILT_IN_TEMPLATES.map((t, i) => ({ t, sort: t.sort ?? (i + 1) * 10 })).sort((a, b) => a.sort - b.sort);
-    expect(sorted.filter(({ t }) => t.topics.includes('terraform-aws')).map(({ t }) => t.key)).toEqual(['blueprint-terraform-aws', 'blueprint-terraform-aws-bold', 'editorial-terraform-aws']);
-    expect(sorted.filter(({ t }) => t.topics.includes('terraform-azure')).map(({ t }) => t.key)).toEqual(['blueprint-terraform-azure', 'blueprint-terraform-azure-bold', 'editorial-terraform-azure']);
+    expect(sorted.filter(({ t }) => t.topics.includes('terraform-aws')).map(({ t }) => t.key)).toEqual(['editorial-terraform-aws', 'blueprint-terraform-aws', 'blueprint-terraform-aws-bold']);
+    expect(sorted.filter(({ t }) => t.topics.includes('terraform-azure')).map(({ t }) => t.key)).toEqual(['editorial-terraform-azure', 'blueprint-terraform-azure', 'blueprint-terraform-azure-bold']);
   });
 });

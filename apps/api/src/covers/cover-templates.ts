@@ -132,14 +132,14 @@ export const BUILT_IN_TEMPLATES: TemplateDef[] = [
   { key: 'blueprint-k9s-ember', name: 'Night blueprint · K9s, ember accent', layout: 'night-blueprint', palette: 'k9s-mint-ember', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 16 },
   { key: 'editorial-k9s-ember', name: 'Light editorial · K9s, ember accent', layout: 'light-editorial', palette: 'k9s-mint-ember', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 12 },
   { key: 'blueprint-k9s-keys-ember', name: 'Night blueprint · K9s keys, ember accent', layout: 'night-blueprint', palette: 'k9s-mint-ember', motif: 'k9s-keys', topics: [...BLUEPRINT_TOPICS.k9s], sort: 17 },
-  // Terraform on AWS / on Azure (options for the owner, 2026-11-28): standard night blueprint, the bold cloud-led variant,
-  // light editorial. Paid courses: never the free tag.
-  { key: 'blueprint-terraform-aws', name: 'Night blueprint · Terraform on AWS', layout: 'night-blueprint', palette: 'aws-orange', motif: 'tf-aws', topics: [...BLUEPRINT_TOPICS.terraformAws], sort: 18 },
-  { key: 'blueprint-terraform-aws-bold', name: 'Night blueprint · Terraform on AWS, orange-led', layout: 'night-blueprint', palette: 'tf-aws-bold', motif: 'tf-aws', topics: [...BLUEPRINT_TOPICS.terraformAws], sort: 19 },
-  { key: 'editorial-terraform-aws', name: 'Light editorial · Terraform on AWS', layout: 'light-editorial', palette: 'aws-orange', motif: 'tf-aws', topics: [...BLUEPRINT_TOPICS.terraformAws], sort: 20 },
-  { key: 'blueprint-terraform-azure', name: 'Night blueprint · Terraform on Azure', layout: 'night-blueprint', palette: 'azure-blue', motif: 'tf-azure', topics: [...BLUEPRINT_TOPICS.terraformAzure], sort: 21 },
-  { key: 'blueprint-terraform-azure-bold', name: 'Night blueprint · Terraform on Azure, blue-led', layout: 'night-blueprint', palette: 'tf-azure-bold', motif: 'tf-azure', topics: [...BLUEPRINT_TOPICS.terraformAzure], sort: 22 },
-  { key: 'editorial-terraform-azure', name: 'Light editorial · Terraform on Azure', layout: 'light-editorial', palette: 'azure-blue', motif: 'tf-azure', topics: [...BLUEPRINT_TOPICS.terraformAzure], sort: 23 },
+  // Terraform on AWS / on Azure. Owner 2026-11-28 picked option C, light editorial, for both: suggested first; the night
+  // blueprint and bold cloud-led options stay available. Paid courses: never the free tag.
+  { key: 'blueprint-terraform-aws', name: 'Night blueprint · Terraform on AWS', layout: 'night-blueprint', palette: 'aws-orange', motif: 'tf-aws', topics: [...BLUEPRINT_TOPICS.terraformAws], sort: 19 },
+  { key: 'blueprint-terraform-aws-bold', name: 'Night blueprint · Terraform on AWS, orange-led', layout: 'night-blueprint', palette: 'tf-aws-bold', motif: 'tf-aws', topics: [...BLUEPRINT_TOPICS.terraformAws], sort: 20 },
+  { key: 'editorial-terraform-aws', name: 'Light editorial · Terraform on AWS', layout: 'light-editorial', palette: 'aws-orange', motif: 'tf-aws', topics: [...BLUEPRINT_TOPICS.terraformAws], sort: 18 },
+  { key: 'blueprint-terraform-azure', name: 'Night blueprint · Terraform on Azure', layout: 'night-blueprint', palette: 'azure-blue', motif: 'tf-azure', topics: [...BLUEPRINT_TOPICS.terraformAzure], sort: 22 },
+  { key: 'blueprint-terraform-azure-bold', name: 'Night blueprint · Terraform on Azure, blue-led', layout: 'night-blueprint', palette: 'tf-azure-bold', motif: 'tf-azure', topics: [...BLUEPRINT_TOPICS.terraformAzure], sort: 23 },
+  { key: 'editorial-terraform-azure', name: 'Light editorial · Terraform on Azure', layout: 'light-editorial', palette: 'azure-blue', motif: 'tf-azure', topics: [...BLUEPRINT_TOPICS.terraformAzure], sort: 21 },
   { key: 'blueprint-k9s-orange', name: 'Night blueprint · K9s, orange-led', layout: 'night-blueprint', palette: 'k9s-ember', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 11 },
   { key: 'loop-midnight', name: 'Loop', layout: 'statement', palette: 'midnight', motif: 'loop', topics: ['devops', 'ai-for-devops', 'general'] },
   { key: 'pipeline-ocean', name: 'Pipeline', layout: 'band', palette: 'ocean', motif: 'pipeline', topics: ['cicd-gitops', 'devops'] },

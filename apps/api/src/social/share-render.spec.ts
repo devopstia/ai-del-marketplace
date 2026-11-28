@@ -181,6 +181,9 @@ describe('Terraform masterclass banners (2026-11-28)', () => {
     const { svg, boxes } = bannerSvg(input);
     expect(inside(boxes)).toEqual([]);
     expect(svg).not.toContain('FREE COURSE');
+    expect(t.look).toBe('editorial');
+    expect(svg).toContain('fill="#f7f8fc"'); // paper ground, as on the chosen editorial cover
+    expect(svg).toContain(`fill="${t.a}"`); // the course colour block
     const img = await bannerImage(input);
     expect(img.buf.length).toBeLessThanOrEqual(MAX_BYTES);
     if (process.env.TF_OUT) writeFileSync(join(process.env.TF_OUT, `${key}-banner-pro.${img.ext}`), img.buf);

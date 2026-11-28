@@ -311,7 +311,9 @@ function proSvg(ctx: Ctx, i: BannerInput): string {
   }).join('');
   return `<defs><linearGradient id="bg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#eaf4ff"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
 <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${t.a}"/><stop offset="1" stop-color="${t.b}"/></linearGradient></defs>
-<rect width="${SHARE_W}" height="${SHARE_H}" fill="url(#bg)"/>
+${t.look === 'editorial'
+    ? `<rect width="${SHARE_W}" height="${SHARE_H}" fill="#f7f8fc"/><rect x="730" y="0" width="${SHARE_W - 730}" height="${SHARE_H}" fill="${t.a}"/><rect x="730" y="0" width="${SHARE_W - 730}" height="${SHARE_H}" fill="#0f1330" fill-opacity="0.18"/>`
+    : `<rect width="${SHARE_W}" height="${SHARE_H}" fill="url(#bg)"/>`}
 ${panels}
 ${delMark(ctx, 70, 58, '#141833')}
 ${label}${head}
