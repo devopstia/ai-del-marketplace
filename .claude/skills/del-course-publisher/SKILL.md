@@ -246,3 +246,9 @@ troubleshooting questions where the lesson has them, timestamps pointing at the 
 inaccurate: send the specific fixes to GEN, don't edit its questions yourself. Full banks and assessments go out once
 `"quizBanks": true` is set in `courses/publisher.config.json` (after the quiz-bank API release); before that, `quiz.json` is
 folded into today's format.
+
+## K9s Masterclass (owner 2026-11-28)
+A free K9s course, **not** a Kubernetes course (AGENTS rule 38, `courses/k9s/K9S_CURRICULUM.md`). Before publishing any
+K9s lesson or cheat sheet: check every shortcut, command mode alias and config key shown against **K9s v0.51.0** (send a
+lesson back for one wrong key), check the lesson doesn't drift into Kubernetes teaching, and that it uses the lab package
+in `courses/k9s/lab/`. The five cheat sheets/guide are mandatory before the course goes live.
