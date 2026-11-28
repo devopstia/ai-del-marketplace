@@ -192,47 +192,75 @@
       ]
     },
     {
-      "title": "Instructions, skills, memory and quality",
+      "title": "The files that control your agents: instructions, skills, memory and quality",
       "lessons": [
         {
           "folder": "51-agents-cli/16-acl-agent-files",
-          "title": "Agent Markdown files: what each tool reads by itself",
-          "summary": "Know which files are auto-discovered by which tool and which are just your convention. Hands-on: the compatibility matrix, proven by asking each tool.",
-          "short": "Agent Markdown files",
+          "title": "The agent file map: every .md file your agents read",
+          "summary": "Every Markdown file Claude Code, Codex, Gemini CLI, Copilot, Kiro, OpenCode, Cursor and Aider read by themselves, grouped by purpose, proven by asking each tool what it loaded. Printable cheat sheet.",
+          "short": "Agent file map",
           "planned": true
-        },
-        {
-          "folder": "21-claude-code/01-cc1-claude-md-in-depth",
-          "title": "CLAUDE.md in depth (from our Claude Code lessons)",
-          "summary": "Where CLAUDE.md files live, load order, imports, /init. Hands-on: existing lesson 21-claude-code/01.",
-          "short": "CLAUDE.md in depth (from our Claude Code lessons)"
-        },
-        {
-          "folder": "21-claude-code/03-cc2-claude-folder-live",
-          "title": "The .claude folder: settings, permissions and what goes in git",
-          "summary": "Global vs project settings and a deny rule that really blocks. Hands-on: existing lesson 21-claude-code/03.",
-          "short": "The .claude folder"
         },
         {
           "folder": "51-agents-cli/17-acl-one-agents-md",
-          "title": "One AGENTS.md for every tool (and GEMINI.md, copilot-instructions)",
-          "summary": "Write one source of truth and make each tool load it, with precedence and conflicts handled. Hands-on: AGENTS.md + thin per-tool files; each tool proves what it loaded.",
-          "short": "One AGENTS.md for every tool (and GEMINI.md, copilot-instruc",
+          "title": "Always-on instructions in every tool: one AGENTS.md as the source of truth",
+          "summary": "CLAUDE.md and CLAUDE.local.md, AGENTS.md (global, root, nested), GEMINI.md, copilot-instructions.md and CONVENTIONS.md: where each lives, which wins, and one AGENTS.md that every tool loads.",
+          "short": "Always-on instructions",
           "planned": true
         },
         {
+          "folder": "51-agents-cli/17b-acl-path-rules",
+          "title": "Rules for some folders only: scoped instruction files",
+          "short": "Scoped rules",
+          "summary": ".github/instructions/*.instructions.md with applyTo, .cursor/rules/*.mdc and .kiro/steering/*.md: give the agent different rules for the API, the docs and the infrastructure folders, and prove which rule applied.",
+          "planned": true,
+          "preview": false
+        },
+        {
+          "folder": "51-agents-cli/17c-acl-commands-prompts",
+          "title": "Your own commands and prompts in Markdown",
+          "short": "Commands and prompts",
+          "summary": ".claude/commands/*.md, .github/prompts/*.prompt.md, Codex custom prompts and .opencode/command/*.md: turn the team's repeated requests (review, release notes, ticket triage) into reusable commands.",
+          "planned": true,
+          "preview": false
+        },
+        {
+          "folder": "51-agents-cli/17d-acl-agent-definitions",
+          "title": "Sub-agents defined in files",
+          "short": "Sub-agent files",
+          "summary": ".claude/agents/*.md, .gemini/agents/*.md, .github/agents/*.agent.md and .opencode/agent/*.md: define a reviewer and a tester agent with their own instructions and tool limits.",
+          "planned": true,
+          "preview": false
+        },
+        {
           "folder": "51-agents-cli/18-acl-skills",
-          "title": "Reusable skills: build a code-review skill and a Docker skill",
+          "title": "Skills: build a code-review skill and a Docker skill (SKILL.md)",
           "summary": "Create, test and version two skills and reuse them across tasks. Hands-on: skills validated on SD-107 and a PR.",
           "short": "Reusable skills",
           "planned": true
         },
         {
+          "folder": "51-agents-cli/19a-acl-how-agents-remember",
+          "title": "How each agent remembers: instruction, learned and session memory",
+          "short": "How agents remember",
+          "summary": "Claude auto memory (MEMORY.md) and /memory, Gemini /memory add and GEMINI.md, Codex, Copilot and Aider history, Kiro steering: what each saved, where it lives, how to read, correct and clear it, and why a secret must never reach a memory file.",
+          "planned": true,
+          "preview": false
+        },
+        {
           "folder": "51-agents-cli/19-acl-memory-handover",
-          "title": "Memory and handover: a fresh session continues the work",
-          "summary": "Use STATUS.md, HANDOVER.md and decisions so a new session (or another tool) resumes correctly. Hands-on: kill the session mid-ticket; a new one finishes it.",
+          "title": "Memory and handover between sessions and tools",
+          "summary": "STATUS.md, HANDOVER.md and DECISIONS.md: stop a session mid-ticket, a fresh session finishes it, then a different tool continues from the same files.",
           "short": "Memory and handover",
           "planned": true
+        },
+        {
+          "folder": "51-agents-cli/19b-acl-specs",
+          "title": "Specs before code: requirements, design and tasks files",
+          "short": "Specs before code",
+          "summary": "Kiro specs (requirements.md, design.md, tasks.md) and the same spec-first workflow in any tool: write the spec, let the agent build to it, check the result against it.",
+          "planned": true,
+          "preview": false
         },
         {
           "folder": "51-agents-cli/20-acl-quality-gate",
@@ -247,6 +275,18 @@
           "summary": "Track tokens and cost per ticket and set budgets. Hands-on: cost column on the ticket board.",
           "short": "Cost and tokens per ticket",
           "planned": true
+        },
+        {
+          "folder": "21-claude-code/01-cc1-claude-md-in-depth",
+          "title": "Deep dive (Claude Code): CLAUDE.md in depth",
+          "summary": "Where CLAUDE.md files live, load order, imports, /init. Hands-on: existing lesson 21-claude-code/01.",
+          "short": "CLAUDE.md in depth (from our Claude Code lessons)"
+        },
+        {
+          "folder": "21-claude-code/03-cc2-claude-folder-live",
+          "title": "Deep dive (Claude Code): the .claude folder, settings and what goes in git",
+          "summary": "Global vs project settings and a deny rule that really blocks. Hands-on: existing lesson 21-claude-code/03.",
+          "short": "The .claude folder"
         }
       ]
     },

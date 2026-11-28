@@ -127,34 +127,61 @@ Technical beginner → advanced. 39 lessons (3 reused), 9 h 02 min. Checked 2026
 - Reuse: new · Status: planned, awaiting approval
 
 ## Module: Instructions, skills, memory and quality
-### P17 Agent Markdown files: what each tool reads by itself
+### P17 The agent file map: every .md file your agents read
 - Folder: `51-agents-cli/16-acl-agent-files` · 12 min · concept
 - Objective: Know which files are auto-discovered by which tool and which are just your convention
 - Hands-on: the compatibility matrix, proven by asking each tool
 - Tools: all
 - Quiz: 8–12 questions (§8a) · PDF slides · no lab
 - Reuse: new · Status: planned, awaiting approval
-### P18 CLAUDE.md in depth (from our Claude Code lessons)
+### P18 Deep dive (Claude Code): CLAUDE.md in depth (optional, moved to the end of the module)
 - Folder: `21-claude-code/01-cc1-claude-md-in-depth` · 12 min · reuse
 - Objective: Where CLAUDE.md files live, load order, imports, /init
 - Hands-on: existing lesson 21-claude-code/01
 - Tools: Claude Code
 - Quiz: 8–12 questions (§8a) · PDF slides · no lab
 - Reuse: existing video (captions checked) · Status: recorded
-### P19 The .claude folder: settings, permissions and what goes in git
+### P19 Deep dive (Claude Code): the .claude folder (optional, moved to the end of the module)
 - Folder: `21-claude-code/03-cc2-claude-folder-live` · 18 min · reuse
 - Objective: Global vs project settings and a deny rule that really blocks
 - Hands-on: existing lesson 21-claude-code/03
 - Tools: Claude Code
 - Quiz: 8–12 questions (§8a) · PDF slides · no lab
 - Reuse: existing video (captions checked) · Status: recorded
-### P20 One AGENTS.md for every tool (and GEMINI.md, copilot-instructions)
+### P20 Always-on instructions in every tool: one AGENTS.md as the source of truth (CLAUDE.md, CLAUDE.local.md, AGENTS.md global/root/nested, GEMINI.md, copilot-instructions.md, CONVENTIONS.md)
 - Folder: `51-agents-cli/17-acl-one-agents-md` · 15 min · lab
 - Objective: Write one source of truth and make each tool load it, with precedence and conflicts handled
 - Hands-on: AGENTS.md + thin per-tool files; each tool proves what it loaded
 - Tools: Codex, Gemini, Copilot, OpenCode, Claude
 - Quiz: 8–12 questions (§8a) · PDF slides · lab ZIP (StatusDesk at the right commit)
 - Reuse: new · Status: planned, awaiting approval
+### P20b Rules for some folders only: scoped instruction files
+- Folder: `51-agents-cli/17b-acl-path-rules` · 12 min · lab
+- Objective: Give different rules to different folders and prove which one applied
+- Hands-on: `.github/instructions/*.instructions.md` (applyTo), `.cursor/rules/*.mdc`, `.kiro/steering/*.md` on the API, docs and infra folders
+- Tools: Copilot, Cursor, Kiro (+ nested AGENTS.md for Codex/OpenCode)
+- Quiz: 8–12 questions (§8a) · PDF slides · lab ZIP (StatusDesk at the right commit)
+- Reuse: new · Status: planned (owner approved 2026-11-28)
+- Facts: every path and command re-checked on the tool's official docs before recording (TOOL_MATRIX › Agent file map); a tool without the feature is said so, never faked.
+
+### P20c Your own commands and prompts in Markdown
+- Folder: `51-agents-cli/17c-acl-commands-prompts` · 12 min · lab
+- Objective: Turn repeated team requests into reusable commands
+- Hands-on: `.claude/commands/*.md`, `.github/prompts/*.prompt.md`, Codex custom prompts, `.opencode/command/*.md`: review, release notes, ticket triage
+- Tools: Claude Code, Copilot, Codex, OpenCode
+- Quiz: 8–12 questions (§8a) · PDF slides · lab ZIP (StatusDesk at the right commit)
+- Reuse: new · Status: planned (owner approved 2026-11-28)
+- Facts: every path and command re-checked on the tool's official docs before recording (TOOL_MATRIX › Agent file map); a tool without the feature is said so, never faked.
+
+### P20d Sub-agents defined in files
+- Folder: `51-agents-cli/17d-acl-agent-definitions` · 12 min · lab
+- Objective: Define reviewer and tester agents with their own instructions and tool limits
+- Hands-on: `.claude/agents/*.md`, `.gemini/agents/*.md`, `.github/agents/*.agent.md`, `.opencode/agent/*.md`
+- Tools: Claude Code, Gemini CLI, Copilot, OpenCode
+- Quiz: 8–12 questions (§8a) · PDF slides · lab ZIP (StatusDesk at the right commit)
+- Reuse: new · Status: planned (owner approved 2026-11-28)
+- Facts: every path and command re-checked on the tool's official docs before recording (TOOL_MATRIX › Agent file map); a tool without the feature is said so, never faked.
+
 ### P21 Reusable skills: build a code-review skill and a Docker skill
 - Folder: `51-agents-cli/18-acl-skills` · 15 min · lab
 - Objective: Create, test and version two skills and reuse them across tasks
@@ -162,13 +189,31 @@ Technical beginner → advanced. 39 lessons (3 reused), 9 h 02 min. Checked 2026
 - Tools: Claude Code, Codex CLI, Gemini CLI
 - Quiz: 8–12 questions (§8a) · PDF slides · lab ZIP (StatusDesk at the right commit)
 - Reuse: new · Status: planned, awaiting approval
-### P22 Memory and handover: a fresh session continues the work
+### P22 Memory and handover between sessions and tools
 - Folder: `51-agents-cli/19-acl-memory-handover` · 15 min · lab
 - Objective: Use STATUS.md, HANDOVER.md and decisions so a new session (or another tool) resumes correctly
 - Hands-on: kill the session mid-ticket; a new one finishes it
 - Tools: Claude Code → Codex CLI
 - Quiz: 8–12 questions (§8a) · PDF slides · lab ZIP (StatusDesk at the right commit)
 - Reuse: new · Status: planned, awaiting approval
+### P22a How each agent remembers: instruction, learned and session memory
+- Folder: `51-agents-cli/19a-acl-how-agents-remember` · 15 min · lab
+- Objective: Know the four kinds of agent memory, where each tool stores them, and how to read, correct and clear them
+- Hands-on: Claude auto memory (`MEMORY.md`, `/memory`, `#`), Gemini `/memory add` / `GEMINI.md`, Codex `resume`, Copilot `--resume`, Aider `.aider.chat.history.md`, Kiro steering; a planted secret is found and removed from memory
+- Tools: Claude Code, Gemini CLI, Codex, Copilot, Aider, Kiro
+- Quiz: 8–12 questions (§8a) · PDF slides · lab ZIP (StatusDesk at the right commit)
+- Reuse: new · Status: planned (owner approved 2026-11-28)
+- Facts: every path and command re-checked on the tool's official docs before recording (TOOL_MATRIX › Agent file map); a tool without the feature is said so, never faked.
+
+### P22b Specs before code: requirements, design and tasks files
+- Folder: `51-agents-cli/19b-acl-specs` · 12 min · lab
+- Objective: Write a spec first, let the agent build to it, check the result against it
+- Hands-on: Kiro `.kiro/specs/<feature>/requirements.md`, `design.md`, `tasks.md`; the same workflow with plain Markdown in Claude/Codex
+- Tools: Kiro, Claude Code, Codex
+- Quiz: 8–12 questions (§8a) · PDF slides · lab ZIP (StatusDesk at the right commit)
+- Reuse: new · Status: planned (owner approved 2026-11-28)
+- Facts: every path and command re-checked on the tool's official docs before recording (TOOL_MATRIX › Agent file map); a tool without the feature is said so, never faked.
+
 ### P23 Is the agent's work good? Tests, a review checklist and evidence
 - Folder: `51-agents-cli/20-acl-quality-gate` · 12 min · lab
 - Objective: Judge agent output with tests, a checklist and evidence, not impressions
