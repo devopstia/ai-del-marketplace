@@ -62,7 +62,12 @@ export interface CoursePlan {
     share?: SharePlan;
     /** Folder with the course's assessments, relative to `sourceDir` unless absolute (same as the top-level `assessments`). */
     assessmentsDir?: string;
+    /** Coming soon (owner 2026-11-28, docs/COMING_SOON.md): every planned course is listed on /courses as "Coming soon ·
+     *  being recorded" with its `roadmap` until launch. Session mode only (a super admin action). Never launches it. */
+    comingSoon?: boolean;
   };
+  /** The planned modules and lesson titles shown while the course is Coming soon (text only; never creates lessons). */
+  roadmap?: RoadmapModule[];
   sections: SectionPlan[];
   /** Folder with the course's assessments (module-<n>-assessment.json, final-assessment.json, scenario-<name>.json),
    *  relative to `sourceDir` unless absolute (owner 2026-11-28). */
@@ -71,11 +76,13 @@ export interface CoursePlan {
    *  folder name under courses/ (resolved through its state.<env>.json); set directly, no revision review. */
   related?: RelatedPlan[];
 }
+export interface RoadmapModule { module: string; lessons: string[] }
+
 /** `label`: how it connects on the recommendation card (owner 2026-11-28): next | other-cloud | warm-up | tools | complements | explore; omit = automatic. */
 export const RELATED_LABELS = ['next', 'other-cloud', 'warm-up', 'tools', 'complements', 'explore'];
 export interface RelatedPlan { course: string; reason?: string; label?: string }
 /** The sharing-banner topic designs (apps/api/src/social/share-templates.ts). */
-export const SHARE_TEMPLATES = ['ai', 'aws', 'azure', 'terraform', 'kubernetes', 'devops', 'automation', 'software-dev', 'cybersecurity', 'general'];
+export const SHARE_TEMPLATES = ['ai', 'aws', 'azure', 'terraform', 'kubernetes', 'devops', 'automation', 'software-dev', 'cybersecurity', 'general', 'terraform-aws', 'terraform-azure', 'k9s', 'k9s-ember', 'k9s-orange'];
 export interface SharePlan { template?: string; family?: 'pro' | 'marketplace' | 'enterprise'; headline?: string }
 
 /** What to send to PUT /courses/:id/share so the course matches the plan; null when it already does. */
@@ -279,6 +286,20 @@ export async function assertEnvAllowed(env: Env, configPath: string) {
 export const DEFAULT_INTRO = '^00-';
 export const isIntro = (plan: Pick<CoursePlan, 'intro'>, l: Pick<LessonPlan, 'folder' | 'role'>) => l.role === 'intro' || new RegExp(plan.intro?.folderPattern ?? DEFAULT_INTRO).test(l.folder);
 
+/** The same limits the API applies to a roadmap (coming-soon.service.ts › roadmapSchema). */
+export function roadmapErrors(r: unknown): string[] {
+  if (r === undefined) return [];
+  if (!Array.isArray(r)) return ['roadmap must be a list of { module, lessons }'];
+  const out: string[] = [];
+  if (r.length > 40) out.push(`roadmap has ${r.length} modules (max 40)`);
+  r.forEach((m, i) => {
+    const o = (m ?? {}) as Partial<RoadmapModule>;
+    if (typeof o.module !== 'string' || !o.module.trim() || o.module.length > 200) out.push(`roadmap module ${i + 1}: "module" must be 1–200 characters`);
+    if (!Array.isArray(o.lessons) || o.lessons.length > 80 || o.lessons.some((l) => typeof l !== 'string' || !l.trim() || l.length > 300)) out.push(`roadmap module ${i + 1}: "lessons" must be up to 80 titles of 1–300 characters`);
+  });
+  return out;
+}
+
 export function validatePlan(plan: CoursePlan): { errors: string[]; warnings: string[] } {
   const errors: string[] = [];
   const warnings: string[] = [];
@@ -295,6 +316,8 @@ export function validatePlan(plan: CoursePlan): { errors: string[]; warnings: st
     len(c.share.headline, 90, 'share.headline');
   }
   for (const r of plan.related ?? []) if (r.label && !RELATED_LABELS.includes(r.label)) errors.push(`related "${r.course}": label "${r.label}" is not one of ${RELATED_LABELS.join(', ')}`);
+  errors.push(...roadmapErrors(plan.roadmap));
+  if (c.comingSoon && !plan.roadmap?.length && !plan.sections.some((s) => s.lessons.length)) errors.push('comingSoon needs a roadmap (or at least one recorded lesson) so the page shows what is coming');
   const folders = new Set<string>();
   const intros: string[] = [];
   const keys = new Set<string>();
@@ -653,7 +676,7 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
   } else log(`Using existing course ${courseId}`);
   state.courseId = courseId;
   await saveState();
-  const { cover: _cover, categorySlug: _slug, quizzes: _quizzes, share: _share, assessmentsDir: _assess, ...fields } = plan.course;
+  const { cover: _cover, categorySlug: _slug, quizzes: _quizzes, share: _share, assessmentsDir: _assess, comingSoon: _soon, ...fields } = plan.course;
   issues.push(...warnings);
   await del.call('PATCH', `/courses/${courseId}`, { ...fields, ...(categoryId ? { categoryId } : {}) });
 
@@ -921,6 +944,29 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
     } catch (e) {
       if (e instanceof ApiError && e.code === 'session_ended') throw e;
       issues.push(`related courses not set: ${(e as Error).message}`);
+    }
+  }
+
+  // 6c. Coming soon (owner 2026-11-28): a planned course is listed as "Coming soon · being recorded" with its roadmap.
+  // Idempotent: switched on once, the roadmap replaced only when it changed. Never launches (that is the owner's call).
+  if (plan.course.comingSoon) {
+    if (auth !== 'session') issues.push('comingSoon is a super admin action: run with --auth session (not applied)');
+    else {
+      try {
+        const cur = await del.call<{ comingSoon: boolean; roadmap: RoadmapModule[] }>('GET', `/admin/courses/${courseId}/coming-soon`);
+        const roadmap = plan.roadmap ?? [];
+        if (!cur.comingSoon) {
+          const live = await detail();
+          if (live.status === 'published') issues.push('comingSoon: the course is already published (nothing changed)');
+          else { await del.call('POST', `/admin/courses/${courseId}/coming-soon`, { on: true, ...(roadmap.length ? { roadmap } : {}) }); log(`Coming soon: listed with ${roadmap.length} planned modules`); }
+        } else if (roadmap.length && JSON.stringify(cur.roadmap) !== JSON.stringify(roadmap)) {
+          await del.call('PUT', `/admin/courses/${courseId}/roadmap`, { roadmap });
+          log(`Coming soon: roadmap updated (${roadmap.length} modules)`);
+        }
+      } catch (e) {
+        if (e instanceof ApiError && e.code === 'session_ended') throw e;
+        issues.push(`coming soon not set: ${(e as Error).message}`);
+      }
     }
   }
 

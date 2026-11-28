@@ -121,6 +121,7 @@ export function toCourseCard(x: unknown): CourseCard {
     outcome: typeof o.outcome === "string" && o.outcome.trim() ? o.outcome.trim() : null,
     listPriceCents: o.listPriceCents != null ? num(o.listPriceCents) : num(o.priceCents),
     sale: toSale(o.sale),
+    comingSoon: o.comingSoon === true || o.status === "coming_soon",
   };
 }
 
@@ -208,6 +209,7 @@ export function toCourseDetail(x: unknown): CourseDetail {
     related: arr(raw.related ?? o.related).map(toRelatedCourse).filter((r) => r.slug),
     status: str(o.status, "published"),
     share: shareImageOf(raw.share ?? o.share),
+    roadmap: arr(o.roadmap).map((m) => { const r = obj(m); return { module: str(r.module), lessons: strs(r.lessons) }; }).filter((m) => m.module),
   };
 }
 

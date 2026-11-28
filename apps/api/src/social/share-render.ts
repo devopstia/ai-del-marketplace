@@ -32,6 +32,8 @@ export interface BannerInput {
   cta: string;
   topic?: string | null;
   free?: boolean;
+  /** A Coming soon course (owner 2026-11-28): the badge reads COMING SOON instead of FREE COURSE. */
+  comingSoon?: boolean;
   /** pro: the two panels on the right (course: topic + certificate; site: from the settings). */
   panels?: SharePanel[];
   /** marketplace: real published courses; on a course banner the first card is the course itself. */
@@ -271,8 +273,13 @@ function freeBadge(ctx: Ctx, x: number, y: number, dark: boolean, warm?: string)
   return pill(ctx, 'FREE COURSE', x, y, { size: 17, h: 40, pad: 18, fill, fg, weight: 800, track: 0.08 });
 }
 
+/** COMING SOON (owner 2026-11-28): amber with dark ink on night grounds, deep violet with white on paper (≥4.5:1). */
+function soonBadge(ctx: Ctx, x: number, y: number, dark: boolean) {
+  return pill(ctx, 'COMING SOON', x, y, { size: 17, h: 40, pad: 18, fill: dark ? '#f2b53c' : '#4f3fb0', fg: dark ? '#141833' : '#ffffff', weight: 800, track: 0.08 });
+}
+
 /** The topic label and the free badge on one row; returns the svg. */
-function labelRow(ctx: Ctx, x: number, y: number, topic: string | null | undefined, free: boolean | undefined, look: { fill: string; fg: string; stroke: string; fillOpacity?: number; dark: boolean; warm?: string }) {
+function labelRow(ctx: Ctx, x: number, y: number, topic: string | null | undefined, free: boolean | undefined, look: { fill: string; fg: string; stroke: string; fillOpacity?: number; dark: boolean; warm?: string }, soon = false) {
   let out = '';
   let cx = x;
   if (topic) {
@@ -280,7 +287,8 @@ function labelRow(ctx: Ctx, x: number, y: number, topic: string | null | undefin
     out += p.svg;
     cx += p.w + 12;
   }
-  if (free) out += freeBadge(ctx, cx, y, look.dark, look.warm).svg;
+  if (soon) out += soonBadge(ctx, cx, y, look.dark).svg;
+  else if (free) out += freeBadge(ctx, cx, y, look.dark, look.warm).svg;
   return out;
 }
 
@@ -289,7 +297,7 @@ function proSvg(ctx: Ctx, i: BannerInput): string {
   const t = i.template;
   const course = !!i.topic || i.free !== undefined;
   const tintBg = mix(t.a, '#ffffff', 0.86);
-  const label = course ? labelRow(ctx, 70, 128, i.topic, i.free, { fill: tintBg, fg: readableAccent(t.a, tintBg), stroke: mix(t.a, '#ffffff', 0.5), dark: false, warm: t.badge ?? t.warm }) : '';
+  const label = course ? labelRow(ctx, 70, 128, i.topic, i.free, { fill: tintBg, fg: readableAccent(t.a, tintBg), stroke: mix(t.a, '#ffffff', 0.5), dark: false, warm: t.badge ?? t.warm }, i.comingSoon) : '';
   const head = column(ctx, {
     x: 70, w: 650, top: course ? 196 : 176, bottom: 438, headline: i.headline, subline: i.subline,
     ink: '#141833', accentInk: '#4f3fb0', subInk: '#3c4263', max: 70, min: 40, accentScale: course ? 0.7 : 1, subSize: 26,
@@ -361,7 +369,7 @@ function marketplaceSvg(ctx: Ctx, i: BannerInput): string {
     const pos: [number, number, number][] = [[790, 62, 4], [760, 236, -3], [800, 410, 2]];
     cards.forEach((c, n) => { right += card(ctx, c, pos[n]![0], pos[n]![1], pos[n]![2], 330, 150, false); });
   }
-  const label = course ? labelRow(ctx, 70, 128, i.topic, i.free, { fill: lightAccent(t.a, '#2a1f72'), fillOpacity: 0.18, fg: lightAccent(t.b, '#3a2c8f'), stroke: lightAccent(t.a, '#2a1f72'), dark: true }) : '';
+  const label = course ? labelRow(ctx, 70, 128, i.topic, i.free, { fill: lightAccent(t.a, '#2a1f72'), fillOpacity: 0.18, fg: lightAccent(t.b, '#3a2c8f'), stroke: lightAccent(t.a, '#2a1f72'), dark: true }, i.comingSoon) : '';
   const head = column(ctx, {
     x: 70, w: 590, top: course ? 196 : 162, bottom: 432, headline: i.headline, subline: i.subline,
     ink: '#ffffff', accentInk: '#ffd27a', subInk: '#e6e2fd', max: course ? 62 : 60, min: 36, accentScale: course ? 0.68 : 1, subSize: 25, accentLast: true,
@@ -385,7 +393,7 @@ function enterpriseSvg(ctx: Ctx, i: BannerInput): string {
   const line = course ? t.a : '#3db1ec';
   const sym = i.symbol ? symbolSvg(t.symbol, { x: 850, y: 150, w: 290, h: 290 }, t.a, t.b, ground) : '';
   const colW = i.symbol ? 740 : 980;
-  const label = course ? labelRow(ctx, 70, 128, i.topic, i.free, { fill: t.a, fillOpacity: 0.16, fg: lightAccent(t.b, ground), stroke: t.a, dark: true }) : '';
+  const label = course ? labelRow(ctx, 70, 128, i.topic, i.free, { fill: t.a, fillOpacity: 0.16, fg: lightAccent(t.b, ground), stroke: t.a, dark: true }, i.comingSoon) : '';
   const chips = (i.chips ?? []).map((c) => c.trim()).filter(Boolean);
   const hasChips = chips.length > 0;
   const head = column(ctx, {

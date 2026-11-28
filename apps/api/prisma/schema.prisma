@@ -49,6 +49,10 @@ enum CourseStatus {
   published
   unpublished
   rejected
+  /// Public but not open yet (owner 2026-11-28): listed on /courses with a "Coming soon · being recorded" label, the
+  /// planned roadmap and "Notify me"; nothing can be bought, enrolled in, reviewed or certified. Every purchase and
+  /// enrolment path requires `published`, so this status is refused there by default (docs/COMING_SOON.md).
+  coming_soon
 }
 
 enum LectureType {
@@ -155,6 +159,7 @@ model User {
   enrollments        Enrollment[]
   progress           LectureProgress[]
   reviews            Review[]
+  courseWaitlist     CourseWaitlist[]
   certificates       Certificate[]
   pathFollows        CareerPathFollow[]
   notifications      Notification[]
@@ -362,6 +367,15 @@ model Course {
   deleteAfter         DateTime?
   /// Content removed (videos, files, lessons); the course row stays for receipts and certificates.
   purgedAt            DateTime?
+
+  // ---- Coming soon (owner 2026-11-28, docs/COMING_SOON.md) ----
+  /// The planned curriculum shown while the course is being recorded: [{ module, lessons: [title] }]. Never lessons:
+  /// recorded lessons are real lectures in sections; the roadmap is text only. Kept after launch (not shown then).
+  roadmap             Json?
+  /// When the course was first shown as Coming soon, and when its waitlist was told it opened (launch email once).
+  comingSoonAt        DateTime?
+  launchNotifiedAt    DateTime?
+  waitlist            CourseWaitlist[]
 
   @@index([status, publishedAt])
   @@index([instructorId])
@@ -744,6 +758,29 @@ model Review {
   @@unique([userId, courseId])
   @@index([courseId, status])
   @@map("reviews")
+}
+
+/// "Notify me when it launches" for a Coming soon course (owner 2026-11-28). A signed-in learner is confirmed at once;
+/// a guest confirms by email first (double opt-in). One launch email per entry (notifiedAt + the email dedupe key).
+/// Tokens are stored hashed; the unsubscribe link works without signing in.
+model CourseWaitlist {
+  id             String    @id @default(uuid())
+  courseId       String
+  course         Course    @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  userId         String?
+  user           User?     @relation(fields: [userId], references: [id], onDelete: SetNull)
+  /// Lower-cased address the emails go to (the account's email for a signed-in learner).
+  email          String
+  confirmTokenHash String? @unique
+  manageTokenHash  String  @unique
+  confirmedAt    DateTime?
+  unsubscribedAt DateTime?
+  notifiedAt     DateTime?
+  createdAt      DateTime  @default(now())
+
+  @@unique([courseId, email])
+  @@index([courseId, confirmedAt])
+  @@map("course_waitlist")
 }
 
 model Certificate {

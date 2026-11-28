@@ -105,9 +105,11 @@ export const BLUEPRINT_TOPICS = {
   ai: ['ai-fundamentals', 'ai-foundations'],
   vscode: ['developer-tools', 'vscode'],
   n8n: ['automation-n8n'],
-  k9s: ['kubernetes-tools', 'k9s'],
-  terraformAws: ['terraform-aws'],
-  terraformAzure: ['terraform-azure'],
+  // Categories approved by the owner 2026-11-28: "Kubernetes" (K9s) and "Infrastructure as Code" (both Terraform
+  // courses; their plans set the exact cover, so AWS vs Azure is explicit; AWS is suggested first only as a default).
+  k9s: ['kubernetes', 'kubernetes-tools', 'k9s'],
+  terraformAws: ['infrastructure-as-code', 'terraform-aws'],
+  terraformAzure: ['infrastructure-as-code', 'terraform-azure'],
 } as const;
 
 export const BUILT_IN_TEMPLATES: TemplateDef[] = [

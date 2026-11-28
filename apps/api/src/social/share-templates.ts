@@ -49,11 +49,13 @@ export const SHARE_TEMPLATES: ShareTemplate[] = [
   { key: 'aws', name: 'AWS', symbol: 'cloud-chip', a: '#ff9900', b: '#ffb84d', topics: ['ai-cloud-aws', 'aws'] },
   { key: 'azure', name: 'Azure', symbol: 'cloud-nodes', a: '#2f8ff0', b: '#6fb6ff', topics: ['ai-cloud-azure', 'azure'] },
   { key: 'terraform', name: 'Terraform', symbol: 'tf-blocks', a: '#8a5cf6', b: '#3db1ec', topics: ['terraform', 'infrastructure-as-code', 'iac'] },
+  // The "kubernetes" category (owner 2026-11-28) holds only the K9s Masterclass today, so its default banner is K9s A2;
+  // a later Kubernetes course sets course.share or this order moves the generic template back in front.
+  { key: 'k9s-orange', name: 'K9s', symbol: 'k9s-term', a: '#ff7a45', b: '#2fd4a5', status: '#2fd4a5', badge: '#2fd4a5', topics: ['kubernetes', 'kubernetes-tools', 'k9s'] },
   { key: 'kubernetes', name: 'Kubernetes', symbol: 'k8s-wheel', a: '#3a7bf0', b: '#58c3f2', topics: ['kubernetes', 'containers'] },
   // K9s Masterclass (CR-520): the cover's original terminal-and-key-caps symbol, mint accent (never the K9s dog).
   // K9s default (owner 2026-11-28 picked cover A2 "orange-led"): orange symbol and accents, mint for healthy rows and the
   // FREE COURSE badge, as on the cover. The mint versions below stay available per course.
-  { key: 'k9s-orange', name: 'K9s', symbol: 'k9s-term', a: '#ff7a45', b: '#2fd4a5', status: '#2fd4a5', badge: '#2fd4a5', topics: ['kubernetes-tools', 'k9s'] },
   // Terraform masterclasses: the owner picked the light editorial covers (2026-11-28), so their banners use the editorial
   // look with the covers' colours (aws-orange / azure-blue) and plan-and-blocks symbol; chosen per course, no category default.
   { key: 'terraform-aws', name: 'Terraform on AWS', symbol: 'tf-aws', a: '#ff9900', b: '#ffb84d', look: 'editorial', topics: [] },

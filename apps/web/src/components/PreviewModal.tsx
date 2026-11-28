@@ -10,9 +10,15 @@ import { Modal } from "./Modal";
 import { VideoPlayer } from "./VideoPlayer";
 import { usePurchase } from "./PurchaseCard";
 import { usePaymentsMode } from "./TestModeNotice";
+import { NotifyMe } from "./ComingSoon";
+
+/** The action beside the preview player: "Notify me" for a Coming soon course, else the enrol action. */
+function PreviewAction({ course }: { course: CourseDetail }) {
+  return course.comingSoon ? <NotifyMe course={course} compact /> : <EnrolAction course={course} />;
+}
 
 /** The enrol action beside the preview player, through the same purchase path as the purchase card. */
-function PreviewAction({ course }: { course: CourseDetail }) {
+function EnrolAction({ course }: { course: CourseDetail }) {
   const { authLoading, enrolled, inCart, busy, buyNow } = usePurchase(course);
   const payMode = usePaymentsMode();
   const free = course.priceCents === 0;

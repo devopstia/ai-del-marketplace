@@ -16,6 +16,8 @@ export const toAdminCourse = (x: unknown) => {
     daysLeft: o.daysLeft == null ? null : Number(o.daysLeft),
     purgedAt: (o.purgedAt as string | null) ?? null,
     students: Number(o.students ?? 0),
+    /** Coming soon: confirmed "Notify me" entries waiting for the launch email. */
+    waitlist: Number(o.waitlist ?? 0),
   };
 };
 export type AdminCourse = ReturnType<typeof toAdminCourse>;

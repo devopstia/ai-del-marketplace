@@ -97,6 +97,8 @@ export interface CourseFacts {
   headline?: string | null;
   topic: string | null;
   free: boolean;
+  /** Coming soon (owner 2026-11-28): COMING SOON badge, "Notify me" call to action, "being recorded" facts. */
+  comingSoon?: boolean;
   lessons: number;
   durationSec: number;
   /** Real, published courses for the marketplace family's back cards (related first). */
@@ -115,15 +117,16 @@ export function durationLabel(sec: number): string {
 
 /** A course's banner: its family and template, title (or its custom headline), topic, free badge and real facts. */
 export function courseBannerInput(c: CourseFacts, family: Family, t: ShareTemplate): BannerInput {
-  const facts = [c.lessons ? `${c.lessons} ${c.lessons === 1 ? 'lesson' : 'lessons'}` : '', durationLabel(c.durationSec)].filter(Boolean).join(' · ') || 'Online course';
+  const facts = c.comingSoon ? (c.free ? 'Free · being recorded' : 'Being recorded now') : [c.lessons ? `${c.lessons} ${c.lessons === 1 ? 'lesson' : 'lessons'}` : '', durationLabel(c.durationSec)].filter(Boolean).join(' · ') || 'Online course';
   return {
     family,
     template: t,
     headline: (c.headline ?? '').trim() || c.title,
     subline: c.subtitle,
-    cta: c.free ? 'Start free course' : 'View course',
+    cta: c.comingSoon ? 'Notify me' : c.free ? 'Start free course' : 'View course',
     topic: c.topic ?? t.name,
     free: c.free,
+    ...(c.comingSoon ? { comingSoon: true } : {}),
     panels: [
       panelOf(t.key, t.key === 'general' ? (c.topic ?? 'Online course') : t.name, facts),
       { symbol: 'certificate', a: '#4f3fb0', b: '#3db1ec', title: 'Certificate', line: 'Verifiable, when you finish' },

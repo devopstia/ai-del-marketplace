@@ -23,6 +23,9 @@ test('session mode: every agent path the publisher uses maps to a DEL Studio rou
   const cases: [string, string, string | null][] = [
     ['GET', '/whoami', null],
     ['GET', '/categories', '/categories'],
+    ['GET', `/admin/courses/${c}/coming-soon`, `/admin/courses/${c}/coming-soon`],
+    ['POST', `/admin/courses/${c}/coming-soon`, `/admin/courses/${c}/coming-soon`],
+    ['PUT', `/admin/courses/${c}/roadmap`, `/admin/courses/${c}/roadmap`],
     ['GET', '/courses', '/instructor/courses'],
     ['POST', '/courses', '/instructor/courses'],
     ['GET', `/courses/${c}`, `/instructor/courses/${c}`],

@@ -188,4 +188,24 @@ describe('Terraform masterclass banners (2026-11-28)', () => {
     expect(img.buf.length).toBeLessThanOrEqual(MAX_BYTES);
     if (process.env.TF_OUT) writeFileSync(join(process.env.TF_OUT, `${key}-banner-pro.${img.ext}`), img.buf);
   });
+
+  it('Coming soon (owner 2026-11-28): COMING SOON badge, Notify me, "being recorded" facts; every family stays inside the safe area and the size cap', async () => {
+    const t = defaultTemplateFor('kubernetes');
+    expect(t.key).toBe('k9s-orange');
+    for (const free of [true, false]) {
+      const input = courseBannerInput({ ...facts('K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', free), comingSoon: true, lessons: 0, durationSec: 0 }, 'pro', t);
+      expect(input).toMatchObject({ cta: 'Notify me', comingSoon: true });
+      expect(input.panels![0]!.line).toBe(free ? 'Free · being recorded' : 'Being recorded now');
+      for (const family of FAMILIES) {
+        const one = { ...input, family };
+        const { boxes } = bannerSvg(one);
+        expect(inside(boxes)).toEqual([]);
+        const img = await bannerImage(one);
+        expect(img.buf.length).toBeLessThanOrEqual(MAX_BYTES);
+        if (process.env.SOON_OUT) writeFileSync(join(process.env.SOON_OUT, `soon-${free ? 'free' : 'paid'}-${family}.${img.ext}`), img.buf);
+      }
+    }
+    // A published course's banner is unchanged by the new field.
+    expect(courseBannerInput(facts('AI for DevOps on AWS', false), 'pro', SHARE_TEMPLATES[0]!)).not.toHaveProperty('comingSoon');
+  });
 });

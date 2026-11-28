@@ -17,6 +17,7 @@ import { VideoPlayer } from "@/components/VideoPlayer";
 import { useAuth } from "@/components/AuthProvider";
 import { useToast } from "@/components/Toast";
 import { ShareBannerEditor } from "@/components/social/ShareBannerEditor";
+import { ComingSoonAdmin } from "@/components/admin/ComingSoonAdmin";
 
 const toDetail = (x: unknown) => ({
   ...toStudioCourse(x),
@@ -88,7 +89,7 @@ export default function AdminCourse() {
   return (
     <div className="max-w-6xl">
       <PageHead title={c?.title ?? "Course"} sub={c ? `By ${c.instructor?.name ?? "an instructor"} (the owner). ${superAdmin ? "Changes you make here are recorded in the course history under your name." : ""}` : ""}
-        actions={<span className="flex flex-wrap gap-2">{c?.status === "published" && c.slug ? <Link href={`/courses/${c.slug}`} className="btn btn-outline btn-sm" target="_blank"><ExternalLink className="size-4" />Public page</Link> : null}<Link href="/admin/courses" className="btn btn-ghost btn-sm">All courses</Link></span>} />
+        actions={<span className="flex flex-wrap gap-2">{(c?.status === "published" || c?.status === "coming_soon") && c.slug ? <Link href={`/courses/${c.slug}`} className="btn btn-outline btn-sm" target="_blank"><ExternalLink className="size-4" />Public page</Link> : null}<Link href="/admin/courses" className="btn btn-ghost btn-sm">All courses</Link></span>} />
       {detail.error ? <p className="text-rose">{detail.error}</p> : null}
       {!c || !s ? (!detail.error ? <Skeleton className="h-96" /> : null) : (
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_22rem]">
@@ -185,6 +186,8 @@ export default function AdminCourse() {
                     <button type="button" className="btn btn-outline w-full" disabled={!!busy} onClick={() => void run("feature", () => post("feature", { on: !s.featured }), s.featured ? "No longer featured." : "Featured: it now leads the popular courses on the homepage and catalogue.")} data-testid="feature-course">{spin("feature") ?? <Star className="size-4" />}{s.featured ? "Stop featuring" : "Feature this course"}</button>
                     <details className="rounded-tile border border-line p-3"><summary className="cursor-pointer text-sm font-bold">Unpublish</summary><div className="mt-2"><p className="mb-2 text-xs text-ink-2">Enrolled learners keep access. It can’t be bought until it’s published again.</p><AdminDecision courseId={c.id} actions={["unpublish"]} onDone={() => { detail.reload(); state.reload(); }} /></div></details>
                   </div>
+                ) : c.status === "coming_soon" ? (
+                  <p className="mt-2 text-sm text-ink-2" data-testid="publish-via-soon">Listed as Coming soon. Launch it from the Coming soon box below: the people on its list get one email.</p>
                 ) : (
                   <div className="mt-3 space-y-2">
                     <label className="label" htmlFor="pub-note">Note to the instructor (optional)</label>
@@ -195,6 +198,8 @@ export default function AdminCourse() {
                 )}
               </section>
             ) : null}
+
+            {superAdmin && !archived && !purged && c ? <ComingSoonAdmin courseId={c.id} status={c.status} onChanged={() => { detail.reload(); state.reload(); }} /> : null}
 
             {superAdmin && !archived && !purged ? (
               <section className="rounded-panel border border-line bg-surface p-5" aria-labelledby="arch-h">

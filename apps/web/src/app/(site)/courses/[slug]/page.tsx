@@ -21,6 +21,7 @@ import { WatchedBadge } from "@/components/WatchedBadge";
 import { courseBy, taughtBy } from "@/lib/brand";
 import { OfficialBadge } from "@/components/OfficialBadge";
 import { Recommendations } from "@/components/Recommendations";
+import { ComingSoonBadge, ComingSoonCard, Roadmap } from "@/components/ComingSoon";
 
 export const dynamic = "force-dynamic";
 
@@ -29,9 +30,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const c = await getCourse(slug);
   if (!c) return { title: "Course not found", robots: { index: false } };
   const description = plainText(c.subtitle || c.description) || `${c.title}: an online course by ${courseBy(c.instructor)}${c.instructor.taughtBy ? `, designed by ${c.instructor.taughtBy},` : taughtBy(c.instructor) ? `, taught by ${c.instructor.name},` : ""} on DevOps Easy Learning.`;
-  // Only a published course shares its own banner; a draft seen by its instructor or an admin is never indexed and
-  // gets the site banner, so nothing about it reaches a link preview (docs/SOCIAL_SHARING.md).
-  const published = c.status === "published";
+  // Only a public course (published, or labelled Coming soon) shares its own banner; a draft seen by its instructor or
+  // an admin is never indexed and gets the site banner, so nothing about it reaches a link preview (docs/SOCIAL_SHARING.md).
+  const published = c.status === "published" || c.status === "coming_soon";
   return pageMeta({ title: c.title, description, path: `/courses/${c.slug}`, image: published ? c.share : null, type: "article", noindex: !published });
 }
 
@@ -50,13 +51,14 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
     : c.hasPromo ? [{ id: "promo", title: "Course trailer", type: "video" as const, durationSec: 0, isPreview: true }, ...lecturePreviews] : lecturePreviews;
   const maxBar = Math.max(1, ...Object.values(reviews.breakdown));
   const totalB = Object.values(reviews.breakdown).reduce((a, b) => a + b, 0) || 1;
+  const soon = c.status === "coming_soon";
   const crumbs: [string, string][] = [["Courses", "/courses"], ...(c.category ? [[c.category.name, topicPath(c.category.slug)] as [string, string]] : []), [c.title, `/courses/${c.slug}`]];
 
   return (
     <PreviewProvider courseTitle={c.title} slug={c.slug} previews={previews} course={c}>
       <JsonLd data={courseLd(c)} />
       <JsonLd data={breadcrumbLd(crumbs)} />
-      <JsonLd data={faqLd(courseFaqItems(c, policy))} />
+      {soon ? null : <JsonLd data={faqLd(courseFaqItems(c, policy))} />}
       <section className="bg-stage text-white">
         <div className="container-x py-10 md:py-14">
           <div className="lg:max-w-[calc(100%-420px)]">
@@ -72,7 +74,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
                   <span className="font-bold text-[#f2b53c]">{c.ratingAvg.toFixed(1)}</span><Stars value={c.ratingAvg} size={14} />
                   <span className="text-white/70">({c.ratingCount.toLocaleString("en-US")} ratings)</span>
                 </a>
-              ) : <span className="rounded-full bg-white/10 px-2.5 py-0.5 font-bold text-[#9fd9f5]">New course</span>}
+              ) : soon ? <ComingSoonBadge tone="stage" /> : <span className="rounded-full bg-white/10 px-2.5 py-0.5 font-bold text-[#9fd9f5]">New course</span>}
               {c.studentCount ? <span className="inline-flex items-center gap-1.5 text-white/80"><Users className="size-4" />{plural(c.studentCount, "learner")}</span> : null}
             </div>
             {taughtBy(c.instructor) ? (
@@ -84,16 +86,16 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
               {c.updatedAt ? <span className="inline-flex items-center gap-1.5"><RefreshCw className="size-4" />Updated {date(c.updatedAt)}</span> : null}
               <span className="inline-flex items-center gap-1.5"><Globe className="size-4" />{languageLabel(c.language)}</span>
               <span className="inline-flex items-center gap-1.5"><BarChart3 className="size-4" />{levelLabel[c.level]}</span>
-              <span className="inline-flex items-center gap-1.5"><Clock className="size-4" />{hours(c.totalDurationSec)}</span>
+              {soon ? null : <span className="inline-flex items-center gap-1.5"><Clock className="size-4" />{hours(c.totalDurationSec)}</span>}
             </div>
-            {c.status === "published" ? <div className="mt-5"><ShareButtons title={c.title} url={abs(`/courses/${c.slug}`)} tone="stage" /></div> : null}
+            {c.status === "published" || soon ? <div className="mt-5"><ShareButtons title={c.title} url={abs(`/courses/${c.slug}`)} tone="stage" /></div> : null}
           </div>
         </div>
       </section>
 
       <div className="container-x lg:grid lg:grid-cols-[1fr_380px] lg:gap-12">
         <div className="min-w-0 pt-8 lg:pt-10">
-          <div className="mb-10 lg:hidden"><PurchaseCard course={c} firstPreviewId={previews[0]?.id} /></div>
+          <div className="mb-10 lg:hidden">{soon ? <ComingSoonCard course={c} firstPreviewId={previews[0]?.id} /> : <PurchaseCard course={c} firstPreviewId={previews[0]?.id} />}</div>
 
           {c.objectives.length ? (
             <section className="rounded-panel border border-line bg-surface p-6 md:p-7">
@@ -106,10 +108,27 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
             </section>
           ) : null}
 
-          <section className="mt-12">
-            <h2 className="mb-4 font-display text-2xl font-extrabold">Course content</h2>
-            <Curriculum sections={c.sections} />
-          </section>
+          {soon ? (
+            <>
+              {c.roadmap.length ? (
+                <section className="mt-12" aria-labelledby="roadmap-h">
+                  <h2 id="roadmap-h" className="mb-4 font-display text-2xl font-extrabold">The plan</h2>
+                  <Roadmap roadmap={c.roadmap} sections={c.sections} />
+                </section>
+              ) : null}
+              {c.sections.some((s) => s.lectures.length) ? (
+                <section className="mt-12">
+                  <h2 className="mb-4 font-display text-2xl font-extrabold">Recorded so far</h2>
+                  <Curriculum sections={c.sections} />
+                </section>
+              ) : null}
+            </>
+          ) : (
+            <section className="mt-12">
+              <h2 className="mb-4 font-display text-2xl font-extrabold">Course content</h2>
+              <Curriculum sections={c.sections} />
+            </section>
+          )}
 
           {c.requirements.length ? (
             <section className="mt-12">
@@ -154,11 +173,11 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
             )}
           </section>
 
-          <CourseFaq c={c} policy={policy} />
+          {soon ? null : <CourseFaq c={c} policy={policy} />}
 
           <div className="mt-10 max-w-2xl"><ProgramNote placement="course-page" /></div>
 
-          <section id="reviews" className="mt-14 scroll-mt-24">
+          {soon ? null : <section id="reviews" className="mt-14 scroll-mt-24">
             <h2 className="font-display text-2xl font-extrabold">Learner reviews</h2>
             <p className="mt-1 text-sm text-muted">Only learners who enrolled can leave a review.</p>
             {reviews.ratingCount || reviews.items.length ? (
@@ -206,14 +225,14 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
             ) : (
               <p className="mt-6 text-ink-2">No reviews yet. Learners who finish the course can rate it here.</p>
             )}
-          </section>
+          </section>}
 
           {/* Related courses the instructor chose (owner 2026-11-28); nothing is shown when there are none. */}
           <Recommendations location="course" sourceIds={[c.id]} initial={c.related} className="mt-14" />
         </div>
 
-        <aside className="relative hidden lg:block" aria-label="Purchase">
-          <div className="sticky top-24 -mt-[300px] pb-10"><PurchaseCard course={c} firstPreviewId={previews[0]?.id} /></div>
+        <aside className="relative hidden lg:block" aria-label={soon ? "Coming soon" : "Purchase"}>
+          <div className="sticky top-24 -mt-[300px] pb-10">{soon ? <ComingSoonCard course={c} firstPreviewId={previews[0]?.id} /> : <PurchaseCard course={c} firstPreviewId={previews[0]?.id} />}</div>
         </aside>
       </div>
     </PreviewProvider>

@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { toVtt } from './client.js';
-import { publish, arrangeCurriculum, assertEnvAllowed, captionText, discover, fillCourseLinks, forEnv, lessonFolders, manifestNotes, normalizePlan, parseQuiz, pruneTargets, readManifest, resolveRelated, shareChange, slug, validatePlan, type CoursePlan } from './publish.js';
+import { publish, arrangeCurriculum, assertEnvAllowed, captionText, discover, fillCourseLinks, forEnv, lessonFolders, manifestNotes, normalizePlan, parseQuiz, pruneTargets, readManifest, resolveRelated, roadmapErrors, shareChange, slug, validatePlan, SHARE_TEMPLATES, type CoursePlan } from './publish.js';
 
 test('upload rules: one video, PDF not PowerPoint, lab ZIP, captions; secrets and thumbnails skipped', async () => {
   const d = await mkdtemp(join(tmpdir(), 'lesson-'));
@@ -302,4 +302,22 @@ test('quiz.json: full bank mapped to the platform format, bad questions skipped 
   assert.match(r.questions[0]!.why, /Takeaway: One start event\. Why not the others: B: If routes data\. C: HTTP calls a service\./);
   assert.equal(r.skipped.length, 3);
   assert.equal(await quizFromFile(join(dir, 'missing.json')), null);
+});
+
+test('coming soon: the roadmap is checked like the API does, and a coming-soon plan needs something to show', () => {
+  assert.deepEqual(roadmapErrors(undefined), []);
+  assert.deepEqual(roadmapErrors([{ module: 'Module 1', lessons: ['A', 'B'] }]), []);
+  assert.ok(roadmapErrors('x').length);
+  assert.ok(roadmapErrors([{ module: '', lessons: [] }])[0]!.includes('module 1'));
+  assert.ok(roadmapErrors([{ module: 'M', lessons: ['x'.repeat(301)] }]).length);
+  assert.ok(roadmapErrors(Array.from({ length: 41 }, () => ({ module: 'M', lessons: [] }))).length);
+  const empty = basePlan([]) as CoursePlan;
+  empty.course.comingSoon = true;
+  assert.ok(validatePlan(empty).errors.some((e) => e.includes('comingSoon needs a roadmap')));
+  empty.roadmap = [{ module: 'Module 1: Get started', lessons: ['Install'] }];
+  assert.deepEqual(validatePlan(empty).errors, []);
+});
+
+test('share templates: the Terraform and K9s banners chosen by the owner are accepted', () => {
+  for (const t of ['terraform-aws', 'terraform-azure', 'k9s-orange']) assert.ok(SHARE_TEMPLATES.includes(t), t);
 });

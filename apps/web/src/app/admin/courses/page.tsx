@@ -14,7 +14,7 @@ import { Skeleton } from "@/components/Empty";
 import { useAuth } from "@/components/AuthProvider";
 
 const map = (r: unknown) => paged(r, toAdminCourse, "courses");
-const statuses = ["", "published", "in_review", "changes_requested", "draft", "unpublished", "rejected"];
+const statuses = ["", "published", "coming_soon", "in_review", "changes_requested", "draft", "unpublished", "rejected"];
 
 /** Super Admin › Courses: every course on the platform, whoever teaches it (archived ones are in Archived courses). */
 export default function AdminCourses() {
@@ -50,7 +50,7 @@ export default function AdminCourses() {
                 <td className="px-4 py-3">{c.instructor?.name ?? "—"}</td>
                 <td className="px-4 py-3"><StatusBadge status={c.status} /></td>
                 <td className="px-4 py-3 tabular-nums">{money(c.priceCents, c.currency)}</td>
-                <td className="px-4 py-3 tabular-nums">{compact(c.students)}</td>
+                <td className="px-4 py-3 tabular-nums">{c.status === "coming_soon" ? <span title="People waiting for the launch email" data-testid="waitlist-cell">{compact(c.waitlist)} waiting</span> : compact(c.students)}</td>
                 <td className="whitespace-nowrap px-4 py-3 text-ink-2">{date(c.updatedAt)}</td>
                 <td className="px-4 py-3 text-right">
                   {c.status === "in_review" || c.revision?.status === "in_review" ? <Link href="/admin/review" className="link mr-3 text-sm">Review</Link> : null}

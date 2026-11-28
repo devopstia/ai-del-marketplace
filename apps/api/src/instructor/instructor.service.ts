@@ -318,7 +318,7 @@ export class InstructorService {
       return this.courseDetail(a.user.id, courseId);
     }
     await this.prisma.course.update({ where: { id: courseId }, data: input });
-    if (input.title !== undefined || input.categoryId !== undefined) await this.covers?.ensureCover(courseId);
+    if (input.title !== undefined || input.categoryId !== undefined || input.priceCents !== undefined) await this.covers?.ensureCover(courseId);
     if (input.priceCents !== undefined) {
       await this.audit.log({ actorId: a.user.id, action: 'course.price_changed', targetType: 'course', targetId: courseId, ip: a.ip, meta: { priceCents: input.priceCents } });
     }

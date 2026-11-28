@@ -10,7 +10,8 @@ import { coverPng, COVER_W } from './cover-render';
 import { BUILT_IN_TEMPLATES, FALLBACK_TEMPLATE_KEY, groupOf, LAYOUTS, MOTIFS, PALETTES, type Layout, type Motif, type Palette } from './cover-templates';
 
 /** Version of the drawing code: bump it to regenerate every cover after a renderer change. */
-const RENDER_VERSION = 'r1';
+/** r2 (owner 2026-11-28): free courses carry the FREE COURSE tag; every cover is redrawn once. */
+const RENDER_VERSION = 'r2';
 const HEX = /^#[0-9a-f]{6}$/i;
 
 export interface TemplateRow { id: string; key: string; name: string; layout: string; motif: string; palette: unknown; topics: string[]; group: string; active: boolean; sort: number; builtIn: boolean }
@@ -99,7 +100,7 @@ export class CoversService implements OnModuleInit, OnModuleDestroy {
   async ensureCover(courseId: string, opts: { force?: boolean } = {}) {
     const c = await this.prisma.course.findUnique({
       where: { id: courseId },
-      select: { id: true, title: true, coverTemplateId: true, coverKey: true, coverHash: true, category: { select: { slug: true, name: true } }, coverTemplate: true },
+      select: { id: true, title: true, priceCents: true, coverTemplateId: true, coverKey: true, coverHash: true, category: { select: { slug: true, name: true } }, coverTemplate: true },
     });
     if (!c) return null;
     let t = c.coverTemplate;
@@ -108,10 +109,12 @@ export class CoversService implements OnModuleInit, OnModuleDestroy {
       await this.prisma.course.update({ where: { id: c.id }, data: { coverTemplateId: t.id } });
     }
     const topic = c.category?.name ?? null;
-    const hash = `${RENDER_VERSION}:${createHash('sha256').update(JSON.stringify([c.title, topic, t.layout, t.motif, t.palette])).digest('hex').slice(0, 12)}`;
+    // The FREE COURSE tag (owner 2026-11-28) follows the price: a free course shows it, a paid one never does.
+    const free = c.priceCents === 0;
+    const hash = `${RENDER_VERSION}:${createHash('sha256').update(JSON.stringify([c.title, topic, t.layout, t.motif, t.palette, free])).digest('hex').slice(0, 12)}`;
     if (!opts.force && c.coverKey && c.coverHash === hash) return c.coverKey;
     const key = `images/covers/${c.id}-${hash.slice(RENDER_VERSION.length + 1)}.png`;
-    await this.storage.put(key, coverPng(this.spec(t), { title: c.title, topic }, COVER_W), 'image/png');
+    await this.storage.put(key, coverPng(this.spec(t), { title: c.title, topic, free }, COVER_W), 'image/png');
     await this.prisma.course.update({ where: { id: c.id }, data: { coverKey: key, coverHash: hash } });
     return key;
   }

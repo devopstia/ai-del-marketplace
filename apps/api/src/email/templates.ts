@@ -180,6 +180,25 @@ export const TEMPLATES: Record<string, (d: D) => Rendered> = {
       { links: [{ href: s(d.dashboardUrl, `${web()}/student`), label: 'Go to my dashboard' }] },
     ], `Your certificate for ${s(d.course)} is ready`);
   },
+  // Coming soon waitlist (owner 2026-11-28; docs/COMING_SOON.md). Every email carries the one-click "stop" link.
+  'waitlist-confirm': (d) => mk(`Confirm: tell me when ${s(d.course)} opens`, [
+    { h1: 'One click to confirm' },
+    { p: `Someone (we hope you) asked to be told when **${s(d.course)}** opens on DevOps Easy Learning. Confirm and we'll send you one email on launch day. Nothing else.` },
+    { cta: { href: s(d.confirmUrl), label: 'Yes, notify me' } },
+    { muted: `Didn't ask for this? Ignore this email: without the click you won't hear from us. The course page: ${web()}/courses/${s(d.slug)}` },
+  ], `Confirm to be told when ${s(d.course)} opens`, 'You receive this because this address was entered on a course page. Nothing is sent unless you confirm.'),
+  'waitlist-joined': (d) => mk(`You're on the list for ${s(d.course)}`, [
+    { h1: "You're on the list" },
+    { p: `We'll send you one email when **${s(d.course)}** opens. Until then, the course page shows what is recorded and the full plan.` },
+    { cta: { href: `${web()}/courses/${s(d.slug)}`, label: 'See the course plan' } },
+    { muted: `Changed your mind? Stop these emails with one click: ${s(d.manageUrl)}` },
+  ], `One email when ${s(d.course)} opens`, 'You receive this because you asked to be told when this course opens.'),
+  'course-launched': (d) => mk(`${s(d.course)} is now open`, [
+    { h1: `${s(d.course)} is open` },
+    { p: `You asked us to tell you when **${s(d.course)}** opened. It's live now${Number(d.priceCents ?? 0) > 0 ? ` at ${usd(d.priceCents)}` : ', and free'}.` },
+    { cta: { href: `${web()}/courses/${s(d.slug)}`, label: Number(d.priceCents ?? 0) > 0 ? 'See the course' : 'Start the free course' } },
+    { muted: `This was the one email you asked for; you won't get more about this course. Stop any further notices: ${s(d.manageUrl)}` },
+  ], `${s(d.course)} has opened`, 'You receive this because you asked to be told when this course opened.'),
   'access-expiring': (d) => mk(`Your access to ${s(d.course)} ends in ${Number(d.daysLeft)} day${Number(d.daysLeft) === 1 ? '' : 's'}`, [
     { h1: 'Your access ends soon' },
     { p: `Hi ${first(d)}, your 12 months of access to **${s(d.course)}** end on **${when(d.expiresAt)}**.` },
