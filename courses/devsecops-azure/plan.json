@@ -1361,7 +1361,8 @@
         {
           "folder": "16-cloud-labs/09-k8s-doctor-live",
           "title": "Recap: the Kubernetes doctor read-only agent",
-          "summary": "See a read-only diagnostic agent in action. Reused lesson."
+          "summary": "See a read-only diagnostic agent in action. Reused lesson.",
+          "short": "Kubernetes doctor"
         },
         {
           "folder": "40-devsecops-shared/147-dso-coding-agents-safely",
@@ -1377,7 +1378,8 @@
         {
           "folder": "16-cloud-labs/03-azure-foundry-model-live",
           "title": "Recap: Microsoft Foundry with least privilege",
-          "summary": "Recall the least-privilege model access pattern. Reused lesson."
+          "summary": "Recall the least-privilege model access pattern. Reused lesson.",
+          "short": "Microsoft Foundry with least privilege"
         },
         {
           "folder": "42-devsecops-azure/39-dsz-scoped-identity",
@@ -1405,7 +1407,8 @@
         {
           "folder": "18-automation-n8n/23-n23-n8n-ai-pr-review-live",
           "title": "AI pull request review with n8n",
-          "summary": "Review pull requests with AI and a human decision. Reused lesson."
+          "summary": "Review pull requests with AI and a human decision. Reused lesson.",
+          "short": "AI PR review with n8n"
         },
         {
           "folder": "40-devsecops-shared/148-dso-findings-to-chat",
@@ -1428,7 +1431,8 @@
         {
           "folder": "18-automation-n8n/20-n20-n8n-ai-incident-triage-live",
           "title": "AI incident triage with n8n",
-          "summary": "Triage incidents with AI and approval. Reused lesson."
+          "summary": "Triage incidents with AI and approval. Reused lesson.",
+          "short": "AI incident triage with n8n"
         }
       ]
     },
@@ -1438,7 +1442,8 @@
         {
           "folder": "02-ai-foundations/12-tm12-operating-securing",
           "title": "Recap: operating and securing AI in production",
-          "summary": "Recall the operating vocabulary for AI systems. Reused lesson."
+          "summary": "Recall the operating vocabulary for AI systems. Reused lesson.",
+          "short": "Operating and securing AI"
         },
         {
           "folder": "40-devsecops-shared/151-dso-owasp-llm",
@@ -1467,7 +1472,8 @@
         {
           "folder": "20-mcp/01-m1-what-is-mcp",
           "title": "Recap: what MCP is",
-          "summary": "Recall MCP before securing it. Reused lesson."
+          "summary": "Recall MCP before securing it. Reused lesson.",
+          "short": "What MCP is"
         },
         {
           "folder": "40-devsecops-shared/155-dso-secure-mcp-rag",

@@ -820,7 +820,7 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
       if (qz?.questions.length) {
         const title = quizTitle(lp);
         const everything = c.sections.flatMap((s) => s.lectures);
-        let ql = everything.find((l) => l.id === state.quizzes![lp.folder]) ?? everything.find((l) => l.title === title && (l.type ?? 'quiz') === 'quiz');
+        let ql = everything.find((l) => l.id === state.quizzes![lp.folder]) ?? everything.find((l) => l.title === title && (l.type ?? 'quiz') === 'quiz' && !Object.entries(state.quizzes ?? {}).some(([f, id]) => id === l.id && f !== lp.folder));
         try {
           if (!ql) {
             const made = await del.call<{ id: string }>('POST', `/courses/${courseId}/sections/${sec.id}/lectures`, { title, type: 'quiz', summary: `${qz.questions.length} questions ${qz.source === 'file' ? 'on this lesson' : 'from the video'}, with the answers explained.`.slice(0, 300) });
