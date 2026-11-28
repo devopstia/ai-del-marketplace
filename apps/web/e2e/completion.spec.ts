@@ -85,7 +85,8 @@ test.describe.serial("course completion", () => {
     await page.goto("/admin/certificates");
     const box = page.getByTestId("completion-admin");
     await expect(box.getByText("Certificates issued")).toBeVisible();
-    await expect(box.getByText("Missing certificates")).toBeVisible();
+    await expect(box.getByTestId("kpi-strip").getByText("Missing certificates")).toBeVisible();
+    await expect(page.getByTestId("cert-recover")).toBeVisible();
     await expect(box.getByRole("heading", { name: "Completion emails that failed" })).toBeVisible();
     await expect(page.getByTestId("cert-row").first()).toBeVisible();
     await expect(page.getByTestId("cert-resend").first()).toBeVisible();

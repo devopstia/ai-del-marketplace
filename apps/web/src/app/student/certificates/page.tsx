@@ -57,7 +57,7 @@ function CertCard({ c }: { c: MyCert }) {
   const wa = `https://wa.me/?text=${encodeURIComponent(`I completed ${c.course.title} on DevOps Easy Learning: ${c.url}`)}`;
   return (
     <li className="panel grid gap-4 p-4 sm:grid-cols-[minmax(0,13rem)_minmax(0,1fr)] sm:p-5" data-testid="cert-card" data-code={c.code}>
-      <Link href={`/certificates/${encodeURIComponent(c.code)}`} className="block overflow-hidden rounded-lg border border-line bg-white" aria-label={`View the certificate for ${c.course.title}`}>
+      <Link href={`/certificates/${encodeURIComponent(c.code)}`} className="block self-start overflow-hidden rounded-lg border border-line bg-white" aria-label={`View the certificate for ${c.course.title}`}>
         {/* The real certificate drawing (same as the PDF), small. */}
         {/* eslint-disable-next-line @next/next/no-img-element -- API-rendered SVG, no optimisation needed */}
         <img src={`${file}/certificate.svg`} alt="" className={`aspect-[11/8.5] w-full object-cover ${valid ? "" : "opacity-50 grayscale"}`} loading="lazy" />
