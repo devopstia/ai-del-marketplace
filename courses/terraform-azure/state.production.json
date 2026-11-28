@@ -133,7 +133,8 @@
     "27-terraform-shared/04-tf-vs-code-terraform-extensions": "9900d22a-405b-414e-9549-c64e9b653743",
     "27-terraform-shared/05-tf-install-terraform-right-way": "1ec67217-d343-4cfc-9572-f129e74fc107",
     "27-terraform-shared/07-tf-core-workflow": "1eb69cd0-4746-4851-a6b6-b7cce9cc11c3",
-    "27-terraform-shared/09-tf-terraform-files-project-layout": "0d01b379-bfae-4981-afe8-9c2248705dfc"
+    "27-terraform-shared/09-tf-terraform-files-project-layout": "0d01b379-bfae-4981-afe8-9c2248705dfc",
+    "27-terraform-shared/10-tf-dependency-lock-file": "bfbd0193-82d9-45ba-ae2d-211e466b4d6a"
   },
   "articles": {},
   "files": {},
@@ -145,7 +146,8 @@
     "734e97b1-6a93-4e95-b5b4-5c7cf02247b3": "40875507b1b2e37173d87d57b27a99c754962c0d6e481dcef97a0f2cb90b2807",
     "3786d358-5fdf-4ba6-a47f-395126957e6c": "bacc2c743c9766a8d4e0a837a897c5adb51c50b2469a820301daff020345407e",
     "c460f86c-f6f2-428f-a736-330d8e844b16": "154df0a3adca8ccf14207f590fbae7710db8215a01fb596f6e25227c61e4be8a",
-    "1e28859e-97e9-4d6e-be62-cb59845687c0": "e2e0b5984f915019c525af4864fbde433d07b22270b43016192a7cfb4ead3826"
+    "1e28859e-97e9-4d6e-be62-cb59845687c0": "e2e0b5984f915019c525af4864fbde433d07b22270b43016192a7cfb4ead3826",
+    "a39673a5-0646-4d74-b1e6-c1d54d7eeb9a": "28212ad9cf59c3b1af9dc8cc0911958c3490a12af6256528445c2f4399d97201"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
@@ -161,7 +163,9 @@
     "27-terraform-shared/07-tf-core-workflow#slides": "02c1049bc7de432f77ea64c7331d6d4ee175b92be35d3e968b4de492f1144d17",
     "27-terraform-shared/07-tf-core-workflow#labs": "828591b7a1935dc0e1842a0ea2de2fb5a6d6d5331cecb2e2cead165f6f2f1c01",
     "27-terraform-shared/09-tf-terraform-files-project-layout#slides": "96d7c1f09025c9faaf9164dbc4d56d9276c7b81f04599222b54ccbdf57f39eea",
-    "27-terraform-shared/09-tf-terraform-files-project-layout#labs": "327e09ec3ace758424ff418017a16dfc3d6783ef9271b9a112347b7f2644a187"
+    "27-terraform-shared/09-tf-terraform-files-project-layout#labs": "327e09ec3ace758424ff418017a16dfc3d6783ef9271b9a112347b7f2644a187",
+    "27-terraform-shared/10-tf-dependency-lock-file#slides": "9f0732cc4e7ed0be30bef7927cdd736bb0e6fbd6ef03094e07cbf05e9ab264c7",
+    "27-terraform-shared/10-tf-dependency-lock-file#labs": "8d5b292a3805606a7849327bb08dd2d83b8d7f3f5d14a2fb71995fb47bba447e"
   },
   "quizFiles": {
     "27-terraform-shared/01-tf-click-ops-to-code": "8c894d8b9cbd511531bf852959d12e091722034c361e781de09f6226a66c4b71",
@@ -170,6 +174,7 @@
     "27-terraform-shared/04-tf-vs-code-terraform-extensions": "346658b2c41fc183676986f24768b93d1ba45c4b1fc035b412cfeea15aa2cf1e",
     "27-terraform-shared/05-tf-install-terraform-right-way": "7c0f77f69c5c3b40f981f7ce8cb59797de463ea095c50c335d0461d14ee6513c",
     "27-terraform-shared/07-tf-core-workflow": "66c9f27ea28e3ac77451f9b2453170d29c9f51918dbda2f4400875dd4e326391",
-    "27-terraform-shared/09-tf-terraform-files-project-layout": "19a77adfc73c24cda66009796e71619576faf1728425c652e852a413007d6a00"
+    "27-terraform-shared/09-tf-terraform-files-project-layout": "19a77adfc73c24cda66009796e71619576faf1728425c652e852a413007d6a00",
+    "27-terraform-shared/10-tf-dependency-lock-file": "6f3a8c39bafc263a08ed4dda089c96980dd0fa7bc82be49d6bd714e960f478ec"
   }
 }

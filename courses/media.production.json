@@ -432,7 +432,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -444,7 +446,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "4807fd9ca3d52e9a2ab861d6d855db3762ca986fb3591ad2282b64062b950250": {
@@ -457,7 +461,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -471,7 +477,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "2cf31ba3c4218f969f6a46de3f8437c5433290edac14f2dbff0c6d8139932ea8": {
@@ -505,7 +513,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -517,7 +527,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "2f7cf604765fbfd4b17d58001bf1fee20b6aaa2631f308f7dbebc6797dc7856d": {
@@ -553,7 +565,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -567,7 +581,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "533bbf7bb37aaeb6469f38711fa7964a846c0a8b71519d4ef9bcfbbbe85a1467": {
@@ -800,7 +816,8 @@
       "at": "2026-11-27T06:54:57.090Z",
       "courses": [
         "ai-for-devops-aws",
-        "devsecops-aws"
+        "devsecops-aws",
+        "aiops-aws"
       ],
       "status": "ready"
     },
@@ -811,7 +828,8 @@
       "at": "2026-11-27T06:54:58.238Z",
       "courses": [
         "ai-for-devops-aws",
-        "devsecops-aws"
+        "devsecops-aws",
+        "aiops-aws"
       ]
     },
     "871bac1694932b57dcd1a88918ada2d0d79429313926ce34d7af6f8c3c2e12e6": {
@@ -821,7 +839,8 @@
       "at": "2026-11-27T06:54:58.488Z",
       "courses": [
         "ai-for-devops-aws",
-        "devsecops-aws"
+        "devsecops-aws",
+        "aiops-aws"
       ]
     },
     "99cb778d22e858d5badcde698e3e671a4dc76359951fa891d4008d7d2ece3bd0": {
@@ -831,7 +850,9 @@
       "at": "2026-11-27T06:55:16.095Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -842,7 +863,9 @@
       "at": "2026-11-27T06:55:17.271Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "fb88551eaaed70221dce326fadaaf9eac67038a8799a71f26badb7f83e93155e": {
@@ -934,7 +957,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "8a4c7d7b05445c742d256981c602382f74a8ad6968bb3a2892c87a65b2ca3b22": {
@@ -946,7 +971,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -959,7 +986,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "1feba0c631d2dca2fd573a0594a2f82acfe966ac7cee556ec8a285f2a17360da": {
@@ -1074,7 +1103,9 @@
       "at": "2026-11-27T06:59:05.229Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -1085,7 +1116,9 @@
       "at": "2026-11-27T06:59:06.098Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "bbcfb3687adea99fcb52d59f206afa4c85d412483dc048c6a81a8e0811963c78": {
@@ -1095,7 +1128,9 @@
       "at": "2026-11-27T06:59:14.466Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -1106,7 +1141,9 @@
       "at": "2026-11-27T06:59:15.255Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "bcf79e95b624063084e39f151e51558bcdbd8affd5d4c72ab5fc69a1430a0adc": {
@@ -1154,7 +1191,8 @@
       "at": "2026-11-27T07:00:19.362Z",
       "courses": [
         "ai-for-devops-azure",
-        "devsecops-azure"
+        "devsecops-azure",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -1165,7 +1203,8 @@
       "at": "2026-11-27T07:00:21.051Z",
       "courses": [
         "ai-for-devops-azure",
-        "devsecops-azure"
+        "devsecops-azure",
+        "aiops-azure"
       ]
     },
     "4ad00e1b1382faef1e7051c1505ceec44fbd3cca09ae2fa4a86905f4e50677b6": {
@@ -1175,7 +1214,8 @@
       "at": "2026-11-27T07:00:21.364Z",
       "courses": [
         "ai-for-devops-azure",
-        "devsecops-azure"
+        "devsecops-azure",
+        "aiops-azure"
       ]
     },
     "101c069a466532ee3330ae6fddbd3b8d58b1429e40597df2cb571a696be281dd": {
@@ -1515,7 +1555,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -1529,7 +1571,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "0598a5f0914ebdf1b66c988319fcf8722fd9724ac74f27a779b59be2b1978796": {
@@ -1542,7 +1586,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "cc9d42e4cb9c6d8f2be124d70ac37e0203706dcbf5a60cc493a1bacec28f9942": {
@@ -1651,7 +1697,9 @@
       "courses": [
         "n8n-automation",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -1663,7 +1711,9 @@
       "courses": [
         "n8n-automation",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "c18722517508fbe833872bc9a18cb14318e0a46cd9fc4782045b91eecc6dc5f7": {
@@ -1674,7 +1724,9 @@
       "courses": [
         "n8n-automation",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "134bce3adf392c54c83ab1a15bd04e23806285ca519db568bc3592cf3b720821": {
@@ -1743,7 +1795,9 @@
       "at": "2026-11-28T00:06:23.601Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -1754,7 +1808,9 @@
       "at": "2026-11-28T00:06:24.743Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "811fefbbadec76d194139411ed0d5ea9a90f8ce806bc781a947647a2d9ec9221": {
@@ -1783,7 +1839,9 @@
       "at": "2026-11-28T01:36:32.336Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -1794,7 +1852,9 @@
       "at": "2026-11-28T01:36:33.738Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503": {
@@ -1805,7 +1865,9 @@
       "courses": [
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "intro-ai-for-devops"
+        "intro-ai-for-devops",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "d844b93e45179928e7ac34cc65da7810fb5f216e7f3eb76edcc3a79a2ddfe754": {
@@ -2425,7 +2487,9 @@
       "at": "2026-11-28T13:11:01.261Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -2436,7 +2500,9 @@
       "at": "2026-11-28T13:11:02.493Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "3784cf07de46bf38987a4f5a3d9720b4113f31253cadf04a3e8def26797526d9": {
@@ -2446,7 +2512,9 @@
       "at": "2026-11-28T13:11:02.953Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "09b0419f2e2103f75f9fa9243dabf851e6f85bb7deec7f25752c5d9eb8afc438": {
@@ -2456,7 +2524,9 @@
       "at": "2026-11-28T13:11:25.904Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -2467,7 +2537,9 @@
       "at": "2026-11-28T13:11:27.301Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "326fac90a6bcc39a311fa43d4eb0dce45dce5ed56e6dc4525a95d3582257f05c": {
@@ -2477,7 +2549,9 @@
       "at": "2026-11-28T13:11:27.675Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "5bbb2baee951cb554bdc5bc9f3802aa92966b1bd6abe04bf76c1e00e06f3d120": {
@@ -2487,7 +2561,9 @@
       "at": "2026-11-28T13:11:39.960Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -2498,7 +2574,9 @@
       "at": "2026-11-28T13:11:41.178Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "844bdeb552d3cb7b5b8a5aa7ac1bf12e89981249d57093d85b7cd75cfa11ccc2": {
@@ -2508,7 +2586,9 @@
       "at": "2026-11-28T13:11:41.576Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "82e7e3c90802ef10e6aa97c3f2bb83069e44279c77e7f924346a36ef21e35687": {
@@ -2517,7 +2597,9 @@
       "name": "what-llmops-is-and-why-your-next-ai-app-needs-it.mp4",
       "at": "2026-11-28T13:13:17.867Z",
       "courses": [
-        "intro-ai-for-devops"
+        "intro-ai-for-devops",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -2527,7 +2609,59 @@
       "name": "what-llmops-is-and-why-your-next-ai-app-needs-it-slides.pdf",
       "at": "2026-11-28T13:13:19.237Z",
       "courses": [
+        "intro-ai-for-devops",
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "60c412129d69c484da92184e8fe2ad8b2cf973a74bd3659eb882f380e142675c": {
+      "kind": "video",
+      "assetId": "ef29e800-336c-452a-993e-916f10425051",
+      "name": "welcome-what-youll-learn-in-introduction-to-ai-for-devops.mp4",
+      "at": "2026-11-28T14:05:42.125Z",
+      "courses": [
         "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "d5dd423a7ba0e3b5e833fb517bf4605980fcce7414505670a3be202b6b1bbc28": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e9cdf994-15c0-44ff-aeda-445d012b9bad/resources/5d8965c2-60d0-455c-9573-1b58b433ec09/welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
+      "name": "welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
+      "at": "2026-11-28T14:05:43.450Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "fe540c36e84dd3c7356079129ad1f654777f1c4c176caa0e4c9019ecd6266198": {
+      "kind": "video",
+      "assetId": "a39673a5-0646-4d74-b1e6-c1d54d7eeb9a",
+      "name": "the-dependency-lock-file.mp4",
+      "at": "2026-11-28T14:06:25.031Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "9f0732cc4e7ed0be30bef7927cdd736bb0e6fbd6ef03094e07cbf05e9ab264c7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/4c73938f-35f0-4ba3-a0f1-beffdef9cbb8/the-dependency-lock-file-slides.pdf",
+      "name": "the-dependency-lock-file-slides.pdf",
+      "at": "2026-11-28T14:06:27.380Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "8d5b292a3805606a7849327bb08dd2d83b8d7f3f5d14a2fb71995fb47bba447e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/7ac76142-c05b-43f6-84f7-bb21dc65a2d5/the-dependency-lock-file-lab.zip",
+      "name": "the-dependency-lock-file-lab.zip",
+      "at": "2026-11-28T14:06:27.652Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
       ]
     }
   }

@@ -19,7 +19,8 @@
     "05-agents-rag-ideas/19-agent-vs-chatbot": "3a648475-87a4-4858-b29d-087e7d6590c8",
     "20-mcp/01-m1-what-is-mcp": "09200391-e215-456e-87c6-705cd5774e70",
     "23-intro-ai-devops/99-ai-next-step-recommendation": "5ba7c765-e5ad-4634-a6c4-d48b33894629",
-    "26-llmops/03-llmops-03-why-llmops": "3fae337a-c88e-4f84-94d7-353fb432f551"
+    "26-llmops/03-llmops-03-why-llmops": "3fae337a-c88e-4f84-94d7-353fb432f551",
+    "23-intro-ai-devops/00-intro-ai-for-devops": "79891924-7c3f-4b71-8666-66ee582c046d"
   },
   "quizzes": {
     "05-agents-rag-ideas/19-agent-vs-chatbot": "a4f1ba0b-5904-439b-9ed9-969e86ce8ab0",
@@ -354,6 +355,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e9cdf994-15c0-44ff-aeda-445d012b9bad/resources/e0d1b98f-3db5-4c40-9c98-ed49c86d07e9/what-llmops-is-and-why-your-next-ai-app-needs-it-slides.pdf",
       "name": "what-llmops-is-and-why-your-next-ai-app-needs-it-slides.pdf",
       "at": "2026-11-28T13:13:19.235Z"
+    },
+    "60c412129d69c484da92184e8fe2ad8b2cf973a74bd3659eb882f380e142675c": {
+      "kind": "video",
+      "assetId": "ef29e800-336c-452a-993e-916f10425051",
+      "name": "welcome-what-youll-learn-in-introduction-to-ai-for-devops.mp4",
+      "at": "2026-11-28T14:05:42.123Z"
+    },
+    "d5dd423a7ba0e3b5e833fb517bf4605980fcce7414505670a3be202b6b1bbc28": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e9cdf994-15c0-44ff-aeda-445d012b9bad/resources/5d8965c2-60d0-455c-9573-1b58b433ec09/welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
+      "name": "welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
+      "at": "2026-11-28T14:05:43.448Z"
     }
   },
   "courseId": "e9cdf994-15c0-44ff-aeda-445d012b9bad",
@@ -374,7 +387,8 @@
     "cc7bb0a6-7cf1-4f46-bb2a-b0540aa25c3a": "41eb397a395a66bca3c1bfb2715c82be17725b496b4b1b8fe2feffd3623a5ef6",
     "78d31b73-eee0-414d-8be3-5bce24c7738b": "cc1346cb9d2f6de24c84e94e279a7eb9049b4b7574a7200dba2b46207e2ba6f5",
     "3fb5a68e-1336-46ff-898c-063996dddba0": "f415692a8e76cc5d5d6342813bb076146c725a5a50de0c4bc0608779a753a4fa",
-    "1b59df78-8ceb-415c-8777-d2d6768a1d82": "a4774f8708e44a5bbd150bd92c20e7bbbf51276b6cb6cceb02199b0c09ae6558"
+    "1b59df78-8ceb-415c-8777-d2d6768a1d82": "a4774f8708e44a5bbd150bd92c20e7bbbf51276b6cb6cceb02199b0c09ae6558",
+    "ef29e800-336c-452a-993e-916f10425051": "ec7eca79687754b04b0f6916739cadfdfc3507e4b7656f7bab5b7a46fe325918"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -394,7 +408,8 @@
     "20-mcp/01-m1-what-is-mcp#slides": "9aa8d3dec4d5fc9194f1be7de23d3aa0140c701b78625f23008662caebd73c6a",
     "23-intro-ai-devops/99-ai-next-step-recommendation#slides": "370dcdeee19eee0c17419adaccbeec697027a0579889963ab542aeacbbe78837",
     "26-llmops/03-llmops-03-why-llmops#slides": "6b2c6e5b0df9d502da42350b445018e7e41db8b64dcf4d9e2f8a05eea59952ca",
-    "26-llmops/03-llmops-03-why-llmops#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503"
+    "26-llmops/03-llmops-03-why-llmops#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503",
+    "23-intro-ai-devops/00-intro-ai-for-devops#slides": "d5dd423a7ba0e3b5e833fb517bf4605980fcce7414505670a3be202b6b1bbc28"
   },
   "quizFiles": {
     "01-before-ai/01-computers-before-ai": "f8e05c94bc7905cbc0ceaa4d41b1c11941831aa4d9b8eff1d8cba6dfb6ff515f",
