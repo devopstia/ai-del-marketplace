@@ -31,7 +31,7 @@ completion. After release, run "Issue missing certificates" once in Super Admin 
 
 
 00. **Released 2026-11-26 evening** (owner: "please deploy"): Official DevOps Easy Learning Instructors, simpler checkout,
-    no yellow notices (docs/DECISIONS.md). Next for the owner: live payments (Stripe activation, Managed Payments OFF in
+    no yellow notices (docs/DECISIONS.md). (Done since: the owner authorised live payments; GET /api/payments/mode reports {"mode":"live"} on 2026-11-28.) Was next for the owner: live payments (Stripe activation, Managed Payments OFF in
     live mode, Connect, live webhook for the production URL, SES production access, rehearse with test keys on production,
     then Super Admin › Payments & Stripe › Authorise live payments). Open offers: checkout "safety net" (confirm the payment
     with Stripe on the success page), Connected-accounts webhook secret, access length as a Super Admin setting. Staging
