@@ -3103,7 +3103,7 @@ quiz files only, built videos are never modified).
 
 | ID | Course | What | Owner | Requested | Status | Delivered | Notes |
 |---|---|---|---|---|---|---|---|
-| CR-300 | AI for DevOps on AWS | Premium intro, 8–12 min | GEN | 2026-11-28 | direction sample delivered (1:24), with the owner | `samples/intro-aws-direction-sample/` | UPLOAD notes sent: 8–12 min, caption band over footage, real stills on roadmap cards, animated flows |
+| CR-300 | AI for DevOps on AWS | Premium intro, 8–12 min | GEN | 2026-11-28 | **approved 92/100** (2026-11-28) | `24-ai-devops-aws/00-intro-ai-for-devops-aws` (8:13) | score in INTRO_VIDEOS.md; first lesson of the AWS plan (intro, preview, promo); publishes at the next sign-in |
 | CR-301 | AI for DevOps on Azure | Premium intro, 8–12 min | GEN | 2026-11-28 | requested | — | after CR-300's direction is approved |
 | CR-302 | n8n | Premium intro, 5–8 min | GEN | 2026-11-28 | requested | — | replaces the live intro (same lesson) |
 | CR-303 | Introduction to AI for DevOps | Premium intro, 4–6 min | GEN | 2026-11-28 | requested | — | replaces held CR-014 |

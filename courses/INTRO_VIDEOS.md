@@ -10,7 +10,7 @@ Weights: coverage 20 · visual/animation 20 · marketing 15 · projects 15 · na
 | Course | Current intro | Length | Score | Verdict | Main gaps |
 |---|---|---|---|---|---|
 | AI-Powered DevOps Automation with n8n | `18-automation-n8n/00-n0-n8n-course-intro` (live, CR-001) | 3:39 | 58 | replace | Slide-style scenes with a lot of empty space; small screenshots; roadmap is four module titles; no real workflow footage (PR → AI review → Mattermost); no materials shown; no enrol CTA. Target 5–8 min |
-| AI for DevOps on AWS | `24-ai-devops-aws/00-intro-ai-for-devops-aws` (CR-015, held, not published) | 2:26 | 60 | replace | Clean and accurate but static: small app screenshots, a 4-item roadmap, no prompt engineering / LLMOps / websites / n8n project footage, no CTA. Target 8–12 min |
+| AI for DevOps on AWS | `24-ai-devops-aws/00-intro-ai-for-devops-aws` (CR-015, held, not published) | 2:26 | 60 | replaced by CR-300 (92, approved) | Clean and accurate but static: small app screenshots, a 4-item roadmap, no prompt engineering / LLMOps / websites / n8n project footage, no CTA. Target 8–12 min |
 | AI for DevOps on Azure | `25-ai-devops-azure/00-intro-ai-for-devops-azure` (CR-016, held) | 2:22 | 60 | replace | Same as AWS on Foundry. Target 8–12 min |
 | Introduction to AI for DevOps (free) | `23-intro-ai-devops/00-intro-ai-for-devops` (CR-014, held) | 2:05 | 62 | replace | Good hook (83 vs 16 minutes) but short; must show the real demos and the path to the masterclasses. Target 4–6 min |
 | VS Code Masterclass (free) | `22-vscode/00-vsc-00-course-intro` (CR-017, held) | 2:03 | 60 | replace | Static; must show shortcuts, remote development, Git and AI assistants in action. Target 3–5 min |
@@ -22,4 +22,19 @@ The held intros stay out of the plans until their premium version passes; nothin
 CR-300–CR-305 in `courses/CONTENT_REQUESTS.md`.
 
 ## Approved
-(none yet)
+
+### AI for DevOps on AWS: CR-300, `24-ai-devops-aws/00-intro-ai-for-devops-aws`, 8:13: **92/100, approved 2026-11-28**
+Reviewed: 24 frames across the video plus section boundaries, full captions (1,176 words), the CTA frame, loudness/peaks from GEN's validate.
+
+| Criterion | Weight | Score | Notes |
+|---|---|---|---|
+| Coverage | 20 | 19 | All 13 modules from plan.json on an animated road, each with a real clip, LEARN/BUILD/TOOLS; "being added" said honestly for websites, CI/CD labs, LLMOps |
+| Visual / animation | 20 | 17 | 2.5D windows, flows lit on the spoken word and held; v2 fixes visible. Minus: ~0.5 s empty background at section changes, one clip reused for ~20 s in "What you get", engine limited to 30 fps |
+| Marketing | 15 | 13 | 3 a.m. hook, why it matters, six concrete outcomes, no career or income promises |
+| Projects | 15 | 15 | Real footage: Bedrock least privilege, RAG with sources, Kubernetes agent, 83 vs 16 min outage, n8n + Mattermost, MCP, 21-container RAG platform |
+| Narration / audio | 10 | 9 | −14.1 LUFS, −1.9 dBTP, speech match 0.976; music-free (owner's choice) |
+| Engagement | 10 | 9 | Pace keeps moving; materials shown for real (lab ZIP, slides, quiz, destroy) |
+| Branding | 5 | 5 | DEL mark, palette, sample certificate clearly labelled fictional |
+| CTA | 5 | 5 | Course name, Enroll now, site address |
+
+Placement: first lesson of the AWS course (role intro, free preview, promo video); publishes at the next sign-in.
