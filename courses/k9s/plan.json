@@ -131,8 +131,7 @@
         {
           "folder": "28-k9s/10-k9s-10-daily-workflow",
           "title": "A day with K9s, and the same steps in kubectl",
-          "summary": "A realistic on-call routine in K9s, compared step by step with the equivalent kubectl commands.",
-          "planned": true
+          "summary": "A realistic on-call routine in K9s, compared step by step with the equivalent kubectl commands."
         },
         {
           "folder": "28-k9s/11-k9s-11-challenge-and-cleanup",
