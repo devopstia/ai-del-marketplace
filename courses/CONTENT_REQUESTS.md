@@ -3124,7 +3124,7 @@ v0.51.0 on the lab Minikube; key overlays; cheat sheets mandatory. Group folder 
 | ID | Course | Item | Owner | Date | Status | Delivered | Notes |
 |---|---|---|---|---|---|---|---|
 | CR-500 | K9s Masterclass | L1 `00-k9s-00-course-intro`: premium intro, ~4 min (§4a), free-course message, prerequisites | GEN | 2026-11-28 | requested | — | recorded last, once the other lessons exist (real footage from them) |
-| CR-501 | K9s Masterclass | L2 `01-k9s-01-install-and-lab`, ~8 min | GEN | 2026-11-28 | requested | — | uses `courses/k9s/lab/` |
+| CR-501 | K9s Masterclass | L2 `01-k9s-01-install-and-lab`, ~8 min | GEN | 2026-11-28 | validated (2026-11-28) | `28-k9s/01-k9s-01-install-and-lab` (5:03) | 1080p, 36 captions, PDF, lab ZIP = dd21afe contents (identical), quiz 6; v0.51.0 and --context habit; fills the planned lesson at the next sign-in |
 | CR-502 | K9s Masterclass | L3 `02-k9s-02-interface`, ~6 min | GEN | 2026-11-28 | requested | — | |
 | CR-503 | K9s Masterclass | L4 `03-k9s-03-navigation`, ~8 min | GEN | 2026-11-28 | requested | — | |
 | CR-504 | K9s Masterclass | L5 `04-k9s-04-filter-namespaces-contexts`, ~7 min | GEN | 2026-11-28 | requested | — | needs a second context (lab README) |
@@ -3135,11 +3135,11 @@ v0.51.0 on the lab Minikube; key overlays; cheat sheets mandatory. Group folder 
 | CR-509 | K9s Masterclass | L10 `09-k9s-09-config-aliases-plugins`, ~8 min | GEN | 2026-11-28 | requested | — | VS Code for the config files |
 | CR-510 | K9s Masterclass | L11 `10-k9s-10-daily-workflow`, ~7 min | GEN | 2026-11-28 | requested | — | K9s vs kubectl side by side |
 | CR-511 | K9s Masterclass | L12 `11-k9s-11-challenge-and-cleanup`, ~5 min | GEN | 2026-11-28 | requested | — | recommends published courses only |
-| CR-512 | K9s Masterclass | Cheat sheet 1: K9s Essential Shortcuts (PDF) | GEN | 2026-11-28 | requested | — | checked against v0.51.0 by UPLOAD |
-| CR-513 | K9s Masterclass | Cheat sheet 2: K9s Resource Navigation (PDF) | GEN | 2026-11-28 | requested | — | |
-| CR-514 | K9s Masterclass | Cheat sheet 3: K9s Troubleshooting Quick Reference (PDF) | GEN | 2026-11-28 | requested | — | |
-| CR-515 | K9s Masterclass | Cheat sheet 4: K9s vs kubectl (PDF) | GEN | 2026-11-28 | requested | — | |
-| CR-516 | K9s Masterclass | The K9s Reference Guide: all four combined (PDF) | GEN | 2026-11-28 | requested | — | |
+| CR-512 | K9s Masterclass | Cheat sheet 1: K9s Essential Shortcuts (PDF) | GEN | 2026-11-28 | validated (2026-11-28) | `28-k9s/cheatsheets/` (A4 + Letter) | Essential Shortcuts: keys spot-checked against the v0.51.0 source (log 0–6, sort Shift+N/A/S/O, Ctrl+Z/W, d/y/e/Ctrl+D, o, c/n); GEN verified all in the binary help |
+| CR-513 | K9s Masterclass | Cheat sheet 2: K9s Resource Navigation (PDF) | GEN | 2026-11-28 | validated (2026-11-28) | `28-k9s/cheatsheets/` (A4 + Letter) | Resource Navigation: keys spot-checked against the v0.51.0 source (log 0–6, sort Shift+N/A/S/O, Ctrl+Z/W, d/y/e/Ctrl+D, o, c/n); GEN verified all in the binary help |
+| CR-514 | K9s Masterclass | Cheat sheet 3: K9s Troubleshooting Quick Reference (PDF) | GEN | 2026-11-28 | validated (2026-11-28) | `28-k9s/cheatsheets/` (A4 + Letter) | Troubleshooting: keys spot-checked against the v0.51.0 source (log 0–6, sort Shift+N/A/S/O, Ctrl+Z/W, d/y/e/Ctrl+D, o, c/n); GEN verified all in the binary help |
+| CR-515 | K9s Masterclass | Cheat sheet 4: K9s vs kubectl (PDF) | GEN | 2026-11-28 | validated (2026-11-28) | `28-k9s/cheatsheets/` (A4 + Letter) | K9s vs kubectl: keys spot-checked against the v0.51.0 source (log 0–6, sort Shift+N/A/S/O, Ctrl+Z/W, d/y/e/Ctrl+D, o, c/n); GEN verified all in the binary help |
+| CR-516 | K9s Masterclass | The K9s Reference Guide: all four combined (PDF) | GEN | 2026-11-28 | validated (2026-11-28) | `28-k9s/cheatsheets/` (A4 + Letter) | Reference Guide: keys spot-checked against the v0.51.0 source (log 0–6, sort Shift+N/A/S/O, Ctrl+Z/W, d/y/e/Ctrl+D, o, c/n); GEN verified all in the binary help |
 | CR-517 | K9s Masterclass | quiz.json per lesson (§8a counts in the curriculum) | GEN | 2026-11-28 | requested | — | K9s use, not Kubernetes theory |
 | CR-518 | K9s Masterclass | Assessments: modules 1–4 (15 each), final (30), 2 scenarios | GEN | 2026-11-28 | requested | — | `28-k9s/assessments/` |
 | CR-519 | K9s Masterclass | Lab package `courses/k9s/lab/` (manifests, setup/cleanup, scenarios, K9s config examples) | UPLOAD | 2026-11-28 | built and verified (2026-11-28) | `courses/k9s/lab/` (zip: `./make-zip.sh` → `dist/k9s-lab.zip`, 24 KB) | checks and the K9s v0.51.0 facts for videos/cheat sheets in `courses/k9s/lab/VERIFIED.md` (sorting changed; `:dp` is not a command) |
