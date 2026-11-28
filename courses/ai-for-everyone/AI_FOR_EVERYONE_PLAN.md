@@ -198,3 +198,11 @@ The prompt-engineering, website and small-business briefs below were written for
 
 ## Honesty fix for existing courses
 The free "Introduction to AI for DevOps", the VS Code and the n8n intros say "no experience needed". They are technical-beginner courses (terminal, Docker labs): their pages and the premium intros now being recorded say "no AI experience needed; you should be comfortable using a computer" (COURSE_STANDARD §1a).
+
+## Live demonstrations (owner decision 2026-11-28, via GEN)
+- Most live lessons show real answers from the OpenAI API in our own generic "AI assistant" chat screen (not styled as
+  ChatGPT or any product). Narration says the same steps work in ChatGPT, Gemini, Copilot and Claude, and never claims the
+  screen is ChatGPT.
+- Recorded in the real ChatGPT (free plan): the sign-up / first visit and the privacy-settings lessons only. The owner
+  clicks Cloudflare's "Verify you are human" check personally; nothing is bypassed; account details are masked.
+- Course 3, "Which free assistant?": real product screenshots, taken by hand, account details masked.
