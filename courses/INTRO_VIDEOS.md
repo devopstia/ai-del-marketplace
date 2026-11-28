@@ -75,3 +75,5 @@ versions at the next sign-in. CR-301, CR-303 and CR-304 pass the check.
 - 2026-11-28: CR-300 redelivery (8:13): s04, s10–s16 fixed, "Nine live automations" now matches the plan; SENT BACK: the certificate scene (~6:40–6:51) kicker "YOUR CERTIFICATE" is still covered by the certificate image (layout-check missed media/animated elements).
 
 - 2026-11-28: CR-304 VS Code intro (3:11, replaces CR-017 in place, same lesson id): window-map identity distinct from the other intros; counts (3 modules, 6 lessons + intro), assessments (module 3, final, 2 scenarios) and "Remote: explained, hands-on being added" verified against the plan and the live course; layout-check extended to media; no hold >8 s. Score 91/100 (short course, 3-5 min band; -4 no project footage beyond the toolbox health check, -3 roadmap shown as a list, -2 music none). Validated; uploads at the next sign-in.
+
+- 2026-11-28: CR-300 redelivered (8:13, sha256 cedc5c8f…): certificate scene re-recorded inside the safe area, "YOUR CERTIFICATE" fully clear, sample band kept; extended layout-check covers all media. VALIDATED, score 92; uploads at the next production sign-in with CR-304 and CR-064.
