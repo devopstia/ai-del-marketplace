@@ -252,3 +252,8 @@ test('publish: GEN-format assessments close their module before the closing arti
   const order = calls.find((c) => c.startsWith('PUT /courses/c1/curriculum '))!;
   assert.ok(order.includes('"lectureIds":["l1","q1","l2","as1","as2","art"]'), `assessments close the module, the closing article stays last: ${order}`);
 });
+
+test('question types written with hyphens map like the spaced ones', async () => {
+  const { TYPE_ALIASES } = await import('./quizfile.js');
+  assert.equal(TYPE_ALIASES['code analysis'], 'code');
+});

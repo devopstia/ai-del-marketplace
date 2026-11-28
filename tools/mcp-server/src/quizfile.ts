@@ -76,7 +76,14 @@ export function checkQuizFile(raw: unknown, opts: CheckOpts = {}): Checked {
     const ex = q.explanations;
     if (!Array.isArray(ex) || ex.length !== options.length || ex.some((v) => typeof v !== 'string' || !v.trim())) errors.push(`${n}: one explanation per option ("explanations", ${options.length})`);
     if (q.difficulty !== undefined && !DIFFICULTIES.includes(String(q.difficulty))) errors.push(`${n}: difficulty is one of ${DIFFICULTIES.join(', ')}`);
-    if (typeof q.type === 'string' && TYPE_ALIASES[q.type.toLowerCase()]) q.type = TYPE_ALIASES[q.type.toLowerCase()];
+    if (typeof q.type === 'string') {
+      // GEN writes types with spaces or hyphens ("code analysis", "code-analysis"): both mean the same.
+      const t = q.type.trim().toLowerCase();
+      const spaced = t.replace(/[-_]+/g, ' ');
+      const alias = TYPE_ALIASES[t] ?? TYPE_ALIASES[spaced];
+      if (alias) q.type = alias;
+      else if (!QUESTION_TYPES.includes(t) && QUESTION_TYPES.includes(spaced.replace(/ /g, '-'))) q.type = spaced.replace(/ /g, '-');
+    }
     if (q.type !== undefined && !QUESTION_TYPES.includes(String(q.type))) errors.push(`${n}: type is one of ${QUESTION_TYPES.join(', ')}`);
     if (q.id !== undefined && (typeof q.id !== 'string' || !/^[\w-]{1,64}$/.test(q.id))) errors.push(`${n}: id uses letters, digits, - and _ (up to 64)`);
     // Which video the timestamp points into: the lesson's own, or (assessments) the lesson the question names.
