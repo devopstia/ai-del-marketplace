@@ -403,6 +403,13 @@
           "short": "LLM lifecycle"
         },
         {
+          "folder": "26-llmops/04-llmops-04-project1-ollama-app",
+          "title": "Project 1: run an LLM chatbot locally with Ollama, then switch to the cloud by configuration",
+          "summary": "Build a small chatbot with Docker Compose and a local model in Ollama, then point the same image at a cloud model by changing only the .env file.",
+          "preview": false,
+          "short": "Project 1: local LLM app"
+        },
+        {
           "folder": "08-ai-production/19-r1-llmops-day-to-day",
           "title": "LLMOps day to day: what you manage once an AI app is live",
           "summary": "What changes from classic ML, and what you manage every day: prompts as production configuration, model versions, evaluation, knowledge freshness, cost, latency and feedback.",
