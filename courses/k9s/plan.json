@@ -45,7 +45,104 @@
     "priceCents": 0,
     "comingSoon": true
   },
-  "sections": [],
+  "sections": [
+    {
+      "title": "Get started",
+      "lessons": [
+        {
+          "folder": "28-k9s/00-k9s-00-course-intro",
+          "title": "Welcome: K9s in 4 minutes, and why Kubernetes engineers live in it",
+          "summary": "What K9s is, how it speeds up daily Kubernetes work, what the course covers, the prerequisites, and that the course is free.",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "28-k9s/01-k9s-01-install-and-lab",
+          "title": "Install K9s and start the lab",
+          "summary": "Install K9s, start Minikube, deploy every lab resource with one script, connect K9s and check that everything is running.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "28-k9s/02-k9s-02-interface",
+          "title": "The K9s screen: command mode, help, status colours and essential keys",
+          "summary": "The layout of the K9s screen, command mode, the help menu, status colours and the keys you will use every day.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Navigate and manage",
+      "lessons": [
+        {
+          "folder": "28-k9s/03-k9s-03-navigation",
+          "title": "Jump to any resource in a few keys",
+          "summary": "Move between pods, deployments, services, StatefulSets, DaemonSets, ConfigMaps, Secrets, Jobs, CronJobs, nodes, events and storage with K9s commands and aliases.",
+          "planned": true
+        },
+        {
+          "folder": "28-k9s/04-k9s-04-filter-namespaces-contexts",
+          "title": "Search, filter and sort; namespaces and contexts",
+          "summary": "Find resources fast with search, filters and sorting, switch namespaces or view all of them, and change contexts on larger clusters.",
+          "planned": true
+        },
+        {
+          "folder": "28-k9s/05-k9s-05-inspect-and-manage",
+          "title": "Describe, YAML, edit, scale, restart and delete, safely",
+          "summary": "Inspect and change resources from K9s, follow related resources, and the precautions (read-only mode, contexts) that keep production safe.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Debug and monitor",
+      "lessons": [
+        {
+          "folder": "28-k9s/06-k9s-06-logs-shell-portforward",
+          "title": "Logs, shell and port-forward",
+          "summary": "Follow and filter logs, read previous container logs, pick a container, open a shell and port-forward an app, then check it in the browser.",
+          "planned": true
+        },
+        {
+          "folder": "28-k9s/07-k9s-07-troubleshooting",
+          "title": "Troubleshoot Kubernetes with K9s",
+          "summary": "Investigate CrashLoopBackOff, ImagePullBackOff, Pending pods, failing probes, a stuck rollout and a Service with no endpoints, then verify each fix.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "28-k9s/08-k9s-08-monitoring",
+          "title": "CPU and memory in K9s",
+          "summary": "Read CPU and memory for pods and nodes and find the heaviest workloads with the metrics views.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Work like a pro",
+      "lessons": [
+        {
+          "folder": "28-k9s/09-k9s-09-config-aliases-plugins",
+          "title": "Make K9s yours: config, aliases, views, plugins and skins",
+          "summary": "Customise K9s with its configuration file, aliases, custom views, plugins and skins, and use read-only mode where it matters.",
+          "planned": true
+        },
+        {
+          "folder": "28-k9s/10-k9s-10-daily-workflow",
+          "title": "A day with K9s, and the same steps in kubectl",
+          "summary": "A realistic on-call routine in K9s, compared step by step with the equivalent kubectl commands.",
+          "planned": true
+        },
+        {
+          "folder": "28-k9s/11-k9s-11-challenge-and-cleanup",
+          "title": "Final challenge, cheat sheets and cleanup",
+          "summary": "A hands-on navigation and troubleshooting challenge, the five cheat sheets, cleaning up the lab and what to learn next.",
+          "planned": true
+        }
+      ]
+    }
+  ],
   "related": [
     {
       "course": "vscode-masterclass",
@@ -65,46 +162,12 @@
     }
   ],
   "notes": [
-    "Owner 2026-11-28: public \"Coming soon\" course (labelled, no purchase, notify-me), publisher support for `roadmap` and `course.comingSoon` comes from branch feat/coming-soon. `roadmap` = the full planned modules and lessons; `sections` = recorded, validated lessons only (no placeholders).",
+    "Owner 2026-11-28: the course is created in full up front: every planned lesson is a real slot (`planned: true`) filled when GEN delivers its folder (folders: courses/k9s/K9S_CURRICULUM.md › Curriculum). `course.comingSoon: true` until it opens; publisher support for `planned` comes from branch feat/coming-soon.",
     "A K9s course, not a Kubernetes course (AGENTS rule 38, courses/k9s/K9S_CURRICULUM.md).",
     "Cover blueprint-k9s-orange (owner's pick A2) and share template k9s-orange live on branch feat/k9s-covers, not deployed yet: until then the cover step reports 'no cover template found'; share is left out because the publisher only accepts deployed share templates.",
     "Category: no Kubernetes category exists in production; developer-tools is used until the owner creates one."
   ],
   "watchGroups": [
     "28-k9s"
-  ],
-  "roadmap": [
-    {
-      "module": "Module 1: Get started",
-      "lessons": [
-        "K9s in 4 minutes: why Kubernetes engineers live in it",
-        "Install K9s and start the lab: Minikube, one script, connect, verify",
-        "The K9s screen: header, crumbs, command mode, help, status colours, essential keys"
-      ]
-    },
-    {
-      "module": "Module 2: Navigate and manage",
-      "lessons": [
-        "Jump to any resource: pods, deployments, services, StatefulSets, DaemonSets, ConfigMaps, Secrets, Jobs, CronJobs, nodes, events and storage",
-        "Search, filter and sort; namespaces, all namespaces and contexts; large clusters",
-        "Describe, YAML, edit, scale, restart and delete, and the precautions that keep you safe"
-      ]
-    },
-    {
-      "module": "Module 3: Debug and monitor",
-      "lessons": [
-        "Logs, shell and port-forward: follow, filter, previous logs, containers, and a check in the browser",
-        "Troubleshoot with K9s: CrashLoopBackOff, ImagePullBackOff, Pending, failing probes, a stuck rollout, a Service with no endpoints",
-        "CPU and memory in K9s: pods, nodes and the heaviest workloads"
-      ]
-    },
-    {
-      "module": "Module 4: Work like a pro",
-      "lessons": [
-        "Make K9s yours: config, aliases, custom views, plugins, skins and read-only mode",
-        "A day with K9s: the on-call routine, and the same steps in kubectl side by side",
-        "Final challenge, the cheat sheets, cleanup and what to learn next"
-      ]
-    }
   ]
 }

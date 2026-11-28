@@ -48,6 +48,25 @@
   },
   "sections": [
     {
+      "title": "Welcome and safe set-up",
+      "lessons": [
+        {
+          "folder": "30-terraform-azure/00-intro-terraform-azure",
+          "title": "Welcome: what you'll build in AI-Powered Terraform on Azure",
+          "summary": "Describe the path from first resource to the enterprise capstone, explain how lessons, labs, quizzes and the AI strand fit together and plan a study rhythm that includes destroying every lab.",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "30-terraform-azure/01-tfz-training-account-safely",
+          "title": "Your training account, safely: budgets, MFA and the cleanup habit",
+          "summary": "Turn on MFA and avoid long-lived admin keys, create a budget alert below the training budget and find and delete leftover resources.",
+          "planned": true
+        }
+      ]
+    },
+    {
       "title": "Why Infrastructure as Code",
       "lessons": [
         {
@@ -72,6 +91,685 @@
           "short": "IaC tools compared"
         }
       ]
+    },
+    {
+      "title": "Set up your workstation",
+      "lessons": [
+        {
+          "folder": "27-terraform-shared/04-tf-vs-code-terraform-extensions",
+          "title": "VS Code and the Terraform extensions",
+          "summary": "Install the HashiCorp Terraform extension, turn on format-on-save and use completion and hover docs.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/05-tf-install-terraform-right-way",
+          "title": "Install Terraform the right way: versions, tfenv and Docker",
+          "summary": "Install a pinned Terraform version on Windows, macOS or Linux, switch versions with tfenv and run Terraform in Docker.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/02-tfz-cloud-cli-credentials",
+          "title": "Your cloud CLI and credentials",
+          "summary": "Install the cloud CLI, sign in without long-lived admin keys and check which identity Terraform will use.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "The Terraform language and workflow",
+      "lessons": [
+        {
+          "folder": "27-terraform-shared/06-tf-hcl",
+          "title": "HCL: blocks, arguments and resources",
+          "summary": "Read a resource block (type, local name, arguments), tell blocks, arguments and expressions apart and explain what tags/labels are for.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/07-tf-core-workflow",
+          "title": "The core workflow: init, fmt, validate, plan, apply, destroy",
+          "summary": "Run the six core commands in order, read a plan's create/change/destroy summary and destroy safely.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/08-tf-comments-code-style",
+          "title": "Comments and code style",
+          "summary": "Use #, // and /* */ comments, comment out a block safely and keep comments useful.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/09-tf-terraform-files-project-layout",
+          "title": "Terraform files and project layout",
+          "summary": "Split a configuration into main, variables, outputs and versions files, explain terraform.tfvars and the .terraform folder and write a .gitignore for Terraform.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/03-tfz-providers-version-constraints",
+          "title": "Providers and version constraints",
+          "summary": "Declare required_version and required_providers, use ~>, >= and exact constraints and explain the provider's role between Terraform and the API.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/10-tf-dependency-lock-file",
+          "title": "The dependency lock file",
+          "summary": "Explain what .terraform.lock.hcl records, commit it and upgrade providers with init -upgrade.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/04-tfz-first-resources-cloud",
+          "title": "Your first resources on the cloud",
+          "summary": "Create, change and destroy a first real resource, find it in the console and read the plan for a change versus a replacement.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "References, data sources and naming",
+      "lessons": [
+        {
+          "folder": "30-terraform-azure/05-tfz-resource-references",
+          "title": "Resource references: connect resources together",
+          "summary": "Reference another resource's attribute, explain how references create the dependency order and build a small connected stack.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/06-tfz-data-sources",
+          "title": "Data sources: read what already exists",
+          "summary": "Write a data block with filters, use data sources for images, networks and identities and explain when to use a data source instead of a resource.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/11-tf-interpolation-format-function",
+          "title": "Interpolation and the format function",
+          "summary": "Build strings with ${} interpolation, use format() with 1–4 arguments and apply a naming convention.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/07-tfz-tags",
+          "title": "Tags: merge, default tags and a tagging standard",
+          "summary": "Combine common and resource-specific tags with merge(), set organisation-wide tags once and find resources by tag.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Variables and outputs",
+      "lessons": [
+        {
+          "folder": "27-terraform-shared/12-tf-input-variables-types-tfvars-files",
+          "title": "Input variables, types and .tfvars files",
+          "summary": "Declare variables with type, default and description, pass values with -var, -var-file and TF_VAR_ and explain variable precedence.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/13-tf-locals",
+          "title": "Locals: name an expression once",
+          "summary": "Define locals, use them to avoid repetition and choose between a variable and a local.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/14-tf-string-number-bool-variables",
+          "title": "String, number and bool variables",
+          "summary": "Use string, number and bool types, turn a resource on or off with a bool and catch wrong types early.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/15-tf-collections",
+          "title": "Collections: list, set and tuple",
+          "summary": "Use list, set and tuple variables, explain order and duplicates and pick the right collection.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/16-tf-structures",
+          "title": "Structures: map, object, any and optional attributes",
+          "summary": "Use map, object and map(object) types, make object attributes optional with defaults and explain why any should be rare.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/17-tf-outputs",
+          "title": "Outputs: share results",
+          "summary": "Declare outputs, read them with terraform output (-raw, -json) and mark an output sensitive.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/18-tf-variable-validation-sensitive-values",
+          "title": "Variable validation and sensitive values",
+          "summary": "Write validation blocks with clear error messages, validate with regex, contains and length and mark inputs sensitive.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/08-tfz-variables-practice-cloud",
+          "title": "Variables in practice on the cloud",
+          "summary": "Drive a real resource from variables and tfvars per environment, use a map of objects to create differently sized machines and keep secrets out of tfvars in Git.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "The console and functions",
+      "lessons": [
+        {
+          "folder": "27-terraform-shared/19-tf-terraform-console",
+          "title": "terraform console: test expressions safely",
+          "summary": "Open the console with variables loaded, explore maps, lists and nested objects and test an expression before putting it in code.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/20-tf-count-length-element",
+          "title": "count, length and element",
+          "summary": "Create N copies with count and count.index, use length() to size count and use element() to wrap around a list.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/21-tf-split-join",
+          "title": "split and join",
+          "summary": "Turn a string into a list with split, turn a list into a string with join and combine them with other functions.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/22-tf-lookup-try",
+          "title": "lookup and try: safe access to maps and objects",
+          "summary": "Read a map key with a default, use try() to fall back when an attribute is missing and choose between them and optional().",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/23-tf-contains-conditional-expressions",
+          "title": "contains and conditional expressions",
+          "summary": "Test membership with contains(), write condition ? a : b and use conditions to switch settings per environment.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/24-tf-yamldecode",
+          "title": "yamldecode: keep configuration in YAML",
+          "summary": "Load YAML with yamldecode(file(...)), use path.module and validate what you load.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/25-tf-splat-expressions",
+          "title": "Splat expressions",
+          "summary": "Collect one attribute from many resources with [*], use it in outputs and compare with a for expression.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Meta-arguments and lifecycle",
+      "lessons": [
+        {
+          "folder": "30-terraform-azure/09-tfz-loops",
+          "title": "Loops: count, for_each and dynamic blocks",
+          "summary": "Create many resources with count and with for_each, explain why for_each is safer for named items and generate nested blocks with dynamic.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/26-tf-dependson",
+          "title": "depends_on: hidden dependencies",
+          "summary": "Explain implicit vs explicit dependencies, use depends_on only when there is no reference and spot overuse.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/10-tfz-lifecycle-rules",
+          "title": "Lifecycle rules: create_before_destroy, prevent_destroy, ignore_changes",
+          "summary": "Replace without downtime using create_before_destroy, protect critical resources with prevent_destroy and ignore changes made outside Terraform.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/11-tfz-preconditions-postconditions-check-blocks",
+          "title": "Preconditions, postconditions and check blocks",
+          "summary": "Add a precondition that stops a bad plan, add a postcondition that guarantees a result and use a check block for health warnings.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/12-tfz-provider-aliases",
+          "title": "Provider aliases: several regions and subscriptions",
+          "summary": "Configure a second provider with alias, pass a provider to a resource and a module and explain the AWS v6 per-resource region option.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/13-tfz-bootstrap-servers",
+          "title": "Bootstrap servers: user data and cloud-init",
+          "summary": "Pass a script at first boot, use templatefile() for variables and check the boot log.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/14-tfz-provisioners-terraformdata",
+          "title": "Provisioners and terraform_data: the last resort",
+          "summary": "Run local-exec and remote-exec, use terraform_data instead of null_resource and explain why provisioners are a last resort.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "State",
+      "lessons": [
+        {
+          "folder": "27-terraform-shared/27-tf-state-file",
+          "title": "The state file: current vs desired state",
+          "summary": "Explain what state records and why, compare desired, current and recorded state and name the risks of local state.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/15-tfz-remote-state-locking",
+          "title": "Remote state with locking",
+          "summary": "Create a secure state bucket or storage account, configure the backend with partial configuration and show locking and versioning.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/28-tf-change-delete-resources-safely",
+          "title": "Change and delete resources safely",
+          "summary": "Remove a resource by deleting its code, replace one with -replace and explain why editing or deleting the state file is dangerous.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/16-tfz-import-existing-resources",
+          "title": "Import existing resources",
+          "summary": "Import with an import block and review the plan, generate configuration with -generate-config-out and compare with the terraform import command.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/17-tfz-refactor-without-destroying",
+          "title": "Refactor without destroying: moved and removed blocks",
+          "summary": "Rename or restructure resources with moved blocks, stop managing a resource with removed and read \"has moved to\" in a plan.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/29-tf-state-commands",
+          "title": "State commands: list, show, mv, rm and pull",
+          "summary": "Inspect state with list and show, move and remove items safely and back up state before surgery.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/18-tfz-read-another-stacks-outputs",
+          "title": "Read another stack's outputs: terraform_remote_state",
+          "summary": "Expose outputs from a network stack, read them from an app stack and choose between remote state and data sources.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/19-tfz-keep-secrets-out-state",
+          "title": "Keep secrets out of state: ephemeral values and write-only arguments",
+          "summary": "Generate a secret with an ephemeral resource, send it with a write-only argument and rotate it with a version number.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Environments and accounts",
+      "lessons": [
+        {
+          "folder": "27-terraform-shared/30-tf-workspaces",
+          "title": "Workspaces",
+          "summary": "Create and switch workspaces, use terraform.workspace in names and explain when workspaces are not enough.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/20-tfz-several-environments-accounts",
+          "title": "Several environments and accounts",
+          "summary": "Point Terraform at different accounts or subscriptions, assume a role per environment and prevent applying to the wrong one.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/31-tf-one-folder-per-environment",
+          "title": "One folder per environment",
+          "summary": "Lay out modules/ and envs/dev, envs/prod, give each environment its own backend key and promote a change from dev to prod.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Modules",
+      "lessons": [
+        {
+          "folder": "27-terraform-shared/32-tf-modules-are-call-them",
+          "title": "What modules are and how to call them",
+          "summary": "Explain root and child modules, call a module with source and inputs and read its outputs.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/21-tfz-use-registry-modules",
+          "title": "Use registry modules",
+          "summary": "Find a trustworthy module in the registry, pin its version and read its inputs and outputs before use.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/22-tfz-write-own-network-module",
+          "title": "Write your own network module",
+          "summary": "Design a module's inputs and outputs, create subnets across zones with for_each and document the module.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/33-tf-version-source-publish-modules",
+          "title": "Version, source and publish modules",
+          "summary": "Version a module with Git tags, publish to the public registry from GitHub and use a private registry.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/23-tfz-compose-modules",
+          "title": "Compose modules: network, compute and data",
+          "summary": "Wire modules together through outputs, keep each module small and avoid passing whole objects around.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Projects from the owner's deck",
+      "lessons": [
+        {
+          "folder": "30-terraform-azure/24-tfz-project",
+          "title": "Project: a production-style network",
+          "summary": "Build the network module to the owner's requirement list, tag and name it with the convention and test it with terraform test.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/25-tfz-project",
+          "title": "Project: virtual machines and a secure jump host",
+          "summary": "Build a VM module with optional public IP and user data, build a jump host that only your IP can reach and prefer keyless access where the cloud offers it.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/26-tfz-project",
+          "title": "Project: firewall rules and a container registry with loops",
+          "summary": "Generate firewall rules from a map, create several registries with for_each and add lifecycle and scan settings.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/27-tfz-project",
+          "title": "Project: a database with secrets done right",
+          "summary": "Create a managed database in private subnets, generate its password with write-only arguments and store connection details in a secret store.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/28-tfz-project",
+          "title": "Project: a state backend module with replication",
+          "summary": "Package the state backend as a module, add cross-region replication and lock down who can read state.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/29-tfz-project",
+          "title": "Project: TLS certificates and DNS",
+          "summary": "Request a wildcard certificate, validate it with DNS records created by Terraform and wait for validation in the plan.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/30-tfz-project",
+          "title": "Project: Jenkins on the cloud with an agent",
+          "summary": "Launch a Jenkins controller and an agent from modules, reach it safely and tear it down completely.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Code quality, testing and policy",
+      "lessons": [
+        {
+          "folder": "27-terraform-shared/34-tf-fmt-validate-tflint-before-every",
+          "title": "fmt, validate and TFLint before every commit",
+          "summary": "Run fmt, validate and TFLint locally, add them to a pre-commit hook and read and fix lint findings.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/31-tfz-test-modules-terraform-test",
+          "title": "Test modules with terraform test",
+          "summary": "Write .tftest.hcl run blocks with asserts, mock the provider so tests are free and test validation with expect_failures.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/32-tfz-policy-as-code",
+          "title": "Policy as code: Checkov, OPA and Sentinel",
+          "summary": "Scan code with Checkov and read the findings, skip a check only with a written reason and check a plan with OPA and know where Sentinel fits.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "CI/CD and team workflows",
+      "lessons": [
+        {
+          "folder": "30-terraform-azure/33-tfz-github-actions-oidc",
+          "title": "GitHub Actions with OIDC: plan on pull request, apply on approval",
+          "summary": "Trust GitHub's OIDC token in the cloud, plan on pull requests and comment the plan and apply only after merge and a reviewer's approval.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/34-tfz-hcp-terraform",
+          "title": "HCP Terraform: remote runs, variable sets and dynamic credentials",
+          "summary": "Create an organisation, project and workspace, run plans from VCS and use dynamic provider credentials instead of stored keys.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/35-tfz-terraform-jenkins-pipelines",
+          "title": "Terraform in Jenkins pipelines",
+          "summary": "Write a Jenkinsfile with plan, approval and apply stages, use the agent's role instead of keys and apply the reviewed plan file.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/36-tfz-machine-images-packer",
+          "title": "Machine images with Packer",
+          "summary": "Write a Packer HCL template with variables, build an image with provisioners and use the image from Terraform.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/37-tfz-upgrade-terraform-providers-safely",
+          "title": "Upgrade Terraform and providers safely",
+          "summary": "Read upgrade guides and changelogs, upgrade one version step in a branch with a clean plan and handle provider major versions.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/35-tf-opentofu",
+          "title": "OpenTofu: what changes and how to try it",
+          "summary": "Explain the licence history, run a project with tofu and list the features that differ.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI-Powered Terraform",
+      "lessons": [
+        {
+          "folder": "27-terraform-shared/36-tf-ai-drafts-terraform-verifies",
+          "title": "AI drafts, Terraform verifies: the rules of AI-assisted IaC",
+          "summary": "State the rules (AI drafts, fmt, validate, tests, policy, plan and a person verify, never auto-apply), name what never goes into a prompt and explain why AI gets provider details wrong.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/38-tfz-prompt-ai-write-hcl",
+          "title": "Prompt AI to write HCL: poor vs professional prompts",
+          "summary": "Write a professional prompt (role, context, task, constraints, output, checks), compare results of a poor and a professional prompt live and prove the result with fmt, validate, Checkov and plan.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/39-tfz-ai-explains-plans-errors-when",
+          "title": "AI explains plans and errors (and when it is wrong)",
+          "summary": "Ask AI to summarise a plan with risks, troubleshoot an error with AI and confirm against the docs and recognise a confident wrong answer.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/40-tfz-ai-writes-tests-refactors-modules",
+          "title": "AI writes tests and refactors modules with moved blocks",
+          "summary": "Have AI write terraform test cases and keep only those that catch a broken rule, have AI refactor a module into for_each with moved blocks and prove the refactor plans with no destroy.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/37-tf-terraform-mcp-server",
+          "title": "The Terraform MCP server: an agent that reads current docs",
+          "summary": "Connect an AI agent to the Terraform MCP server, let it look up current provider and module docs and keep its permissions read-only.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/41-tfz-ai-review-pull-requests-plan",
+          "title": "AI review of a pull request's plan in GitHub Actions",
+          "summary": "Add an AI review job that comments risks, cost and blast radius, keep secrets out of what the AI sees and keep the human approval as the gate.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/42-tfz-ai-generated-module-through-full-gate",
+          "title": "An AI-generated module through the full gate",
+          "summary": "Run AI output through fmt, TFLint, tests, Checkov and a reviewed plan, fix what fails and decide when to reject AI output.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Terraform for AI infrastructure",
+      "lessons": [
+        {
+          "folder": "30-terraform-azure/43-tfz-ai-platform-foundations-as-code",
+          "title": "AI platform foundations as code: model access, identities and logging",
+          "summary": "Provision the AI platform's identities and least-privilege access, turn on invocation logging and tag and budget AI resources.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/44-tfz-rag-stack-as-code",
+          "title": "A RAG stack as code",
+          "summary": "Build documents storage, embeddings and a vector index as code, connect a knowledge base to it and ask a grounded question and see the cited source.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/45-tfz-guardrails-as-code",
+          "title": "Guardrails as code",
+          "summary": "Define content and PII filters as code, deny topics with examples and test the guardrail before an app uses it.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/46-tfz-agents-as-code",
+          "title": "Agents as code",
+          "summary": "Provision an agent runtime and its identity as code, limit its tools and permissions and estimate and cap its cost.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Terraform at scale with Terragrunt",
+      "lessons": [
+        {
+          "folder": "27-terraform-shared/38-tf-terragrunt-installing-terragrunt-1-x",
+          "title": "Why Terragrunt, and installing Terragrunt 1.x",
+          "summary": "Name the repetition Terraform leaves across environments (backends, providers, inputs), explain units and the live/modules split and install a pinned Terragrunt 1.x with a checksum check.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/39-tf-units-root-hcl-include-inputs-common-yaml",
+          "title": "Units, root.hcl, include, inputs and the common.yaml convention",
+          "summary": "Write a unit with terraform.source and inputs, include root.hcl with find_in_parent_folders(\"root.hcl\") and expose its locals and build names from the owner's common.yaml (assetid, environment, project).",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/40-tf-generate-blocks-terragrunt-cli",
+          "title": "Generate blocks and the Terragrunt CLI",
+          "summary": "Generate provider and versions files once from root.hcl, run one unit or all units and list units and draw the dependency graph.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/47-tfz-generated-remote-state-native-locking",
+          "title": "Generated remote state with native locking",
+          "summary": "Define remote_state once in root.hcl, give every unit its own key with path_relative_to_include() and bootstrap or migrate state with terragrunt backend when a unit moves.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/41-tf-dependencies-mock-outputs-run-all",
+          "title": "Dependencies, mock outputs and run --all",
+          "summary": "Read another unit's outputs with a dependency block, plan before the dependency exists with mock outputs and predict the run --all order, run only affected units, and use hooks for checks.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/48-tfz-live-layout",
+          "title": "The live layout: environments, accounts and subscriptions",
+          "summary": "Lay out live/<environment>/<unit> with common.yaml per environment, generate a provider that targets the environment's account or subscription and promote a module version from development to staging to production.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/42-tf-catalogs-stacks",
+          "title": "Catalogs and stacks",
+          "summary": "Keep modules and unit templates in a versioned catalog (scaffold, catalog), build an environment from one terragrunt.stack.hcl and move a live tree to stacks with no-change plans.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/49-tfz-terragrunt-ci",
+          "title": "Terragrunt in CI: affected units and environment approvals",
+          "summary": "Plan only affected units on a pull request with --filter-affected, apply environment by environment behind approvals and run the same from Jenkins.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/50-tfz-ai-review-terragrunt-change",
+          "title": "AI review of a Terragrunt change: the dependent-units blast radius",
+          "summary": "Give the AI the affected units, the dependency graph and each unit's plan, get the blast radius across dependent units and an environment-order check and keep the person's approval as the gate.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/51-tfz-day-2-terragrunt",
+          "title": "Day-2 with Terragrunt: drift, upgrades and safe destroy",
+          "summary": "Detect drift every night across all units, upgrade Terraform, providers and Terragrunt across units on a branch and destroy in reverse order and prove nothing is left.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Kubernetes with Terraform",
+      "lessons": [
+        {
+          "folder": "30-terraform-azure/52-tfz-managed-kubernetes-control-plane-module",
+          "title": "A managed Kubernetes control plane module",
+          "summary": "Create a cluster in the module 11 network, configure logging and endpoint access and connect kubectl.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/53-tfz-node-groups",
+          "title": "Node groups: simple, blue-green and spot",
+          "summary": "Add node groups in private subnets, do a blue-green node upgrade with the owner's green/blue variables and use spot capacity safely.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/54-tfz-serverless-mixed-capacity",
+          "title": "Serverless and mixed capacity",
+          "summary": "Run pods without managing nodes, mix serverless and node capacity and know the limits.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/55-tfz-cluster-access",
+          "title": "Cluster access: identities and RBAC",
+          "summary": "Grant users and roles cluster access as code, map them to Kubernetes RBAC and remove access cleanly.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/56-tfz-cluster-add-ons-terraform-helm",
+          "title": "Cluster add-ons with Terraform and Helm",
+          "summary": "Install add-ons with the Helm provider and IRSA/Pod Identity or workload identity, create namespaces with loops and clean up load balancers before destroying the cluster.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Capstone: an enterprise platform",
+      "lessons": [
+        {
+          "folder": "30-terraform-azure/57-tfz-capstone-design",
+          "title": "Capstone design: environments, state, modules and pipeline",
+          "summary": "Read the capstone requirements, draw the folder, state and pipeline design and estimate the cost before building.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/58-tfz-build-modules-environments",
+          "title": "Build the modules and environments",
+          "summary": "Assemble the owner's modules into the capstone, deploy dev and prove it with tests and a reviewed plan.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/59-tfz-pipeline",
+          "title": "The pipeline: OIDC, tests, policy, AI review and approval",
+          "summary": "Run fmt, TFLint, tests and Checkov in the pipeline, add the AI review comment and promote dev to prod through approvals.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/60-tfz-operate",
+          "title": "Operate it: drift, promotion and destroy",
+          "summary": "Detect drift with plan -refresh-only and a scheduled pipeline, promote a module version to prod and destroy everything and prove it is gone.",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/61-tfz-course-wrap-up-final-assessment-learn",
+          "title": "Course wrap-up, final assessment and what to learn next",
+          "summary": "Review the skills gained, take the final assessment and choose the next course.",
+          "planned": true
+        }
+      ]
     }
   ],
   "related": [
@@ -89,209 +787,8 @@
     }
   ],
   "notes": [
-    "Owner 2026-11-28: public \"Coming soon\" course (labelled, no purchase, notify-me), publisher support for `roadmap` and `course.comingSoon` comes from branch feat/coming-soon. `roadmap` = the full planned modules and lessons; `sections` = recorded, validated lessons only (no placeholders).",
+    "Owner 2026-11-28: the course is created in full up front: every planned lesson is a real slot (`planned: true`) filled when GEN delivers its folder (folders: courses/terraform/TERRAFORM_LESSON_FOLDERS.md). `course.comingSoon: true` until it opens; publisher support for `planned` comes from branch feat/coming-soon.",
     "Cover editorial-terraform-azure (owner's pick: option C) and share template terraform-azure live on branch feat/k9s-covers, not deployed yet: until then the cover step reports 'no cover template found' and the course keeps the platform default; share is left out of the plan because the publisher only accepts the deployed share templates.",
     "Category: the planned infrastructure-as-code category does not exist in production yet; cloud-ai is used until the owner creates it."
-  ],
-  "roadmap": [
-    {
-      "module": "Module 0: Welcome and safe set-up",
-      "lessons": [
-        "Course introduction: what you will build and how to learn here",
-        "Your training account, safely: budgets, MFA and the cleanup habit"
-      ]
-    },
-    {
-      "module": "Module 1: Why Infrastructure as Code",
-      "lessons": [
-        "From click-ops to code: how infrastructure used to be managed",
-        "What IaC is and why it pays off",
-        "IaC tools compared: Terraform, OpenTofu, CloudFormation, Bicep and Pulumi"
-      ]
-    },
-    {
-      "module": "Module 2: Set up your workstation",
-      "lessons": [
-        "VS Code and the Terraform extensions",
-        "Install Terraform the right way: versions, tfenv and Docker",
-        "Your cloud CLI and credentials"
-      ]
-    },
-    {
-      "module": "Module 3: The Terraform language and workflow",
-      "lessons": [
-        "HCL: blocks, arguments and resources",
-        "The core workflow: init, fmt, validate, plan, apply, destroy",
-        "Comments and code style",
-        "Terraform files and project layout",
-        "Providers and version constraints",
-        "The dependency lock file",
-        "Your first resources on the cloud"
-      ]
-    },
-    {
-      "module": "Module 4: References, data sources and naming",
-      "lessons": [
-        "Resource references: connect resources together",
-        "Data sources: read what already exists",
-        "Interpolation and the format function",
-        "Tags: merge, default tags and a tagging standard"
-      ]
-    },
-    {
-      "module": "Module 5: Variables and outputs",
-      "lessons": [
-        "Input variables, types and .tfvars files",
-        "Locals: name an expression once",
-        "String, number and bool variables",
-        "Collections: list, set and tuple",
-        "Structures: map, object, any and optional attributes",
-        "Outputs: share results",
-        "Variable validation and sensitive values",
-        "Variables in practice on the cloud"
-      ]
-    },
-    {
-      "module": "Module 6: The console and functions",
-      "lessons": [
-        "terraform console: test expressions safely",
-        "count, length and element",
-        "split and join",
-        "lookup and try: safe access to maps and objects",
-        "contains and conditional expressions",
-        "yamldecode: keep configuration in YAML",
-        "Splat expressions"
-      ]
-    },
-    {
-      "module": "Module 7: Meta-arguments and lifecycle",
-      "lessons": [
-        "Loops: count, for_each and dynamic blocks",
-        "depends_on: hidden dependencies",
-        "Lifecycle rules: create_before_destroy, prevent_destroy, ignore_changes",
-        "Preconditions, postconditions and check blocks",
-        "Provider aliases: several regions and subscriptions",
-        "Bootstrap servers: user data and cloud-init",
-        "Provisioners and terraform_data: the last resort"
-      ]
-    },
-    {
-      "module": "Module 8: State",
-      "lessons": [
-        "The state file: current vs desired state",
-        "Remote state with locking",
-        "Change and delete resources safely",
-        "Import existing resources",
-        "Refactor without destroying: moved and removed blocks",
-        "State commands: list, show, mv, rm and pull",
-        "Read another stack's outputs: terraform_remote_state",
-        "Keep secrets out of state: ephemeral values and write-only arguments"
-      ]
-    },
-    {
-      "module": "Module 9: Environments and accounts",
-      "lessons": [
-        "Workspaces",
-        "Several environments and accounts",
-        "One folder per environment"
-      ]
-    },
-    {
-      "module": "Module 10: Modules",
-      "lessons": [
-        "What modules are and how to call them",
-        "Use registry modules",
-        "Write your own network module",
-        "Version, source and publish modules",
-        "Compose modules: network, compute and data"
-      ]
-    },
-    {
-      "module": "Module 11: Projects from the owner's deck",
-      "lessons": [
-        "Project: a production-style network",
-        "Project: virtual machines and a secure jump host",
-        "Project: firewall rules and a container registry with loops",
-        "Project: a database with secrets done right",
-        "Project: a state backend module with replication",
-        "Project: TLS certificates and DNS",
-        "Project: Jenkins on the cloud with an agent"
-      ]
-    },
-    {
-      "module": "Module 12: Code quality, testing and policy",
-      "lessons": [
-        "fmt, validate and TFLint before every commit",
-        "Test modules with terraform test",
-        "Policy as code: Checkov, OPA and Sentinel"
-      ]
-    },
-    {
-      "module": "Module 13: CI/CD and team workflows",
-      "lessons": [
-        "GitHub Actions with OIDC: plan on pull request, apply on approval",
-        "HCP Terraform: remote runs, variable sets and dynamic credentials",
-        "Terraform in Jenkins pipelines",
-        "Machine images with Packer",
-        "Upgrade Terraform and providers safely",
-        "OpenTofu: what changes and how to try it"
-      ]
-    },
-    {
-      "module": "Module 14: AI-Powered Terraform",
-      "lessons": [
-        "AI drafts, Terraform verifies: the rules of AI-assisted IaC",
-        "Prompt AI to write HCL: poor vs professional prompts",
-        "AI explains plans and errors (and when it is wrong)",
-        "AI writes tests and refactors modules with moved blocks",
-        "The Terraform MCP server: an agent that reads current docs",
-        "AI review of a pull request's plan in GitHub Actions",
-        "An AI-generated module through the full gate"
-      ]
-    },
-    {
-      "module": "Module 15: Terraform for AI infrastructure",
-      "lessons": [
-        "AI platform foundations as code: model access, identities and logging",
-        "A RAG stack as code",
-        "Guardrails as code",
-        "Agents as code"
-      ]
-    },
-    {
-      "module": "Module 16: Terraform at scale with Terragrunt",
-      "lessons": [
-        "Why Terragrunt, and installing Terragrunt 1.x",
-        "Units, root.hcl, include, inputs and the common.yaml convention",
-        "Generate blocks and the Terragrunt CLI",
-        "Generated remote state with native locking",
-        "Dependencies, mock outputs and run --all",
-        "The live layout: environments, accounts and subscriptions",
-        "Catalogs and stacks",
-        "Terragrunt in CI: affected units and environment approvals",
-        "AI review of a Terragrunt change: the dependent-units blast radius",
-        "Day-2 with Terragrunt: drift, upgrades and safe destroy"
-      ]
-    },
-    {
-      "module": "Module 17: Kubernetes with Terraform",
-      "lessons": [
-        "A managed Kubernetes control plane module",
-        "Node groups: simple, blue-green and spot",
-        "Serverless and mixed capacity",
-        "Cluster access: identities and RBAC",
-        "Cluster add-ons with Terraform and Helm"
-      ]
-    },
-    {
-      "module": "Module 18: Capstone: an enterprise platform",
-      "lessons": [
-        "Capstone design: environments, state, modules and pipeline",
-        "Build the modules and environments",
-        "The pipeline: OIDC, tests, policy, AI review and approval",
-        "Operate it: drift, promotion and destroy",
-        "Course wrap-up, final assessment and what to learn next"
-      ]
-    }
   ]
 }

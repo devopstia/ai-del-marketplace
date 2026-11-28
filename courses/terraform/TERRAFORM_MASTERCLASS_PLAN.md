@@ -191,3 +191,8 @@ Owner's pick: **Option C · Light editorial** for both courses: templates `edito
 `editorial-terraform-azure` (paper ground, course accent block, original plan → infrastructure-blocks symbol, no
 HashiCorp/AWS/Microsoft logos). Sharing banners `terraform-aws` / `terraform-azure` (design 3) restyled to match.
 Code on branch `feat/k9s-covers` (with the K9s covers); goes live with the course creation.
+
+## Lesson delivery folders (owner 2026-11-28: courses created in full up front)
+Every lesson of both courses is a real slot in its plan (`planned: true` until delivered). GEN delivers each lesson into
+the exact folder listed in **`courses/terraform/TERRAFORM_LESSON_FOLDERS.md`** (166 folders: 42 shared in
+`27-terraform-shared/`, 62 AWS in `29-terraform-aws/`, 62 Azure in `30-terraform-azure/`; `28-k9s` is the K9s course).
