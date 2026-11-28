@@ -353,6 +353,41 @@
       "title": "Final preparation",
       "lessons": [
         {
+          "folder": "46-prep-aif-c01/mock-exams/mock-1",
+          "title": "Mock exam 1: 65 questions, 90 minutes, timed",
+          "summary": "Full-length timed mock, a distinct question set (D1 13, D2 16, D3 18, D4 9, D5 9); pass mark 700 on a 100-1000 scale (estimate).",
+          "short": "Mock exam 1",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/mock-exams/mock-2",
+          "title": "Mock exam 2: 65 questions, 90 minutes, timed",
+          "summary": "Full-length timed mock, a distinct question set (D1 13, D2 16, D3 18, D4 9, D5 9); pass mark 700 on a 100-1000 scale (estimate).",
+          "short": "Mock exam 2",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/mock-exams/mock-3",
+          "title": "Mock exam 3: 65 questions, 90 minutes, timed",
+          "summary": "Full-length timed mock, a distinct question set (D1 13, D2 16, D3 18, D4 9, D5 9); pass mark 700 on a 100-1000 scale (estimate).",
+          "short": "Mock exam 3",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/mock-exams/mock-4",
+          "title": "Mock exam 4: 65 questions, 90 minutes, timed",
+          "summary": "Full-length timed mock, a distinct question set (D1 13, D2 16, D3 18, D4 9, D5 9); pass mark 700 on a 100-1000 scale (estimate).",
+          "short": "Mock exam 4",
+          "planned": true
+        },
+        {
+          "folder": "46-prep-aif-c01/mock-exams/random-practice",
+          "title": "Random practice exam from the question pool",
+          "summary": "Draws a fresh 65-question exam with the same domain mix from the 100-question practice pool.",
+          "short": "Random practice exam from the question p",
+          "planned": true
+        },
+        {
           "folder": "46-prep-aif-c01/27-paif-readiness-review",
           "title": "Readiness review: weak domains, last-week plan and exam-day checklist",
           "summary": "After the two timed mock exams.",

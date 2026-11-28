@@ -200,6 +200,15 @@ A prep course is mapped to the vendor's **official** objectives, not to our idea
    the objective map and the affected lessons (CR template "official exam update").
 4. **Trademark and honesty:** descriptive titles ("Prepare for the AWS Certified AI Practitioner (AIF-C01) exam"), plain-text
    exam names only, no vendor logos or certification badges, an independence disclaimer on every page, no pass guarantee.
+5. **Mock exams at the end of every prep course** (owner 2026-11-28): at least three to five different full-length mocks
+   (plan 4) besides lesson quizzes and domain practice sets. Original questions only, each tagged with its official domain and
+   objective id; question count, duration, difficulty and domain mix match the officially published structure (where the vendor
+   publishes only a range, use the midpoint and state the source; never invent). Exam mode: timer, flag for review, no answers
+   until submitted, randomised question and option order, review of incorrect answers, retake. Types: single answer, multiple
+   response, scenario (ordering/matching/labs when the platform supports them). Every option explained plus a takeaway. Results:
+   per-domain breakdown against the passing score, scaled score labelled as an estimate, lessons to revisit per weak objective.
+   No question in two mocks; a separate pool feeds a random practice exam. GEN writes; UPLOAD validates against the objective
+   map. Format: `courses/certifications/mock-exam.schema.json`, files `<group>/mock-exams/mock-<n>.json` and `pool.json`.
 
 ## 5. Free previews
 - At least **two** free preview videos on the course page: the introduction plus the best practical demonstration

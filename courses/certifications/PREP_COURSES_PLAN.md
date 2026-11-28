@@ -10,8 +10,9 @@ Objectives extracted from the official pages on 2026-11-28 (see OBJECTIVE_MAP_<e
 - Official: https://aws.amazon.com/certification/certified-ai-practitioner/ · guide: https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/ai-practitioner-01.html
 - Exam facts (2026-11-28): 90 minutes · 65 questions (50 scored, 15 unscored) · multiple choice and multiple response · scaled score 100–1,000, pass 700 · 100 USD.
 - 69 objectives: 16 covered, 24 partly, 12 planned, 17 gaps before this course; after it, all 69 are taught.
-- 41 video lessons: 28 new, 13 reused (13 recorded, 0 from approved plans).
-- Assessments (CR): a practice set per domain and two **timed** mock exams (our own questions), objective checklist PDF.
+- 46 video lessons: 28 new, 13 reused (13 recorded, 0 from approved plans).
+- **Mock exams:** 4 distinct full-length timed mocks of 65 questions / 90 min, domain mix {1: 13, 2: 16, 3: 18, 4: 9, 5: 9} (by official weight), pass mark 700 on 100-1000 (estimated scaled score), plus a 100-question practice pool for a random 5th exam. Bank: 260 + 100 = 360 original questions. Source: Official exam guide: 65 questions (50 scored + 15 unscored), 90 minutes, scaled 100–1,000, pass 700; domain weights from the guide.
+- Also: a practice set after each domain (module assessment) and an objective checklist PDF.
 
 | # | Section | Lesson | Folder | Objectives | Source |
 |---|---|---|---|---|---|
@@ -55,7 +56,12 @@ Objectives extracted from the official pages on 2026-11-28 (see OBJECTIVE_MAP_<e
 | 37 | Domain 5: Security, compliance and governance for AI (14%) | Data lineage, secure data engineering and grounding | `46-prep-aif-c01/24-paif-data-lineage-privacy` | 5.1.2, 5.1.3, 5.1.5 | new |
 | 38 | Domain 5: Security, compliance and governance for AI (14%) | Governance and compliance on AWS: Config, Inspector, Audit Manager, Artifact, CloudTrail | `46-prep-aif-c01/25-paif-governance-services` | 5.2.1 | new |
 | 39 | Domain 5: Security, compliance and governance for AI (14%) | Data governance strategies and governance protocols | `46-prep-aif-c01/26-paif-governance-protocols` | 5.2.2, 5.2.3 | new |
-| 40 | Final preparation | Readiness review: weak domains, last-week plan and exam-day checklist | `46-prep-aif-c01/27-paif-readiness-review` | — | new |
+| 40 | Final preparation | Mock exam 1: 65 questions, 90 minutes, timed | `46-prep-aif-c01/mock-exams/mock-1` | — | reuse (planned) |
+| 41 | Final preparation | Mock exam 2: 65 questions, 90 minutes, timed | `46-prep-aif-c01/mock-exams/mock-2` | — | reuse (planned) |
+| 42 | Final preparation | Mock exam 3: 65 questions, 90 minutes, timed | `46-prep-aif-c01/mock-exams/mock-3` | — | reuse (planned) |
+| 43 | Final preparation | Mock exam 4: 65 questions, 90 minutes, timed | `46-prep-aif-c01/mock-exams/mock-4` | — | reuse (planned) |
+| 44 | Final preparation | Random practice exam from the question pool | `46-prep-aif-c01/mock-exams/random-practice` | — | reuse (planned) |
+| 45 | Final preparation | Readiness review: weak domains, last-week plan and exam-day checklist | `46-prep-aif-c01/27-paif-readiness-review` | — | new |
 
 ## Prepare for the Microsoft Azure AI Fundamentals (AI-901) Exam
 
@@ -63,8 +69,9 @@ Objectives extracted from the official pages on 2026-11-28 (see OBJECTIVE_MAP_<e
 - Official: https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-fundamentals/ · guide: https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-901
 - Exam facts (2026-11-28): Passing score 700 · price and length vary by country (shown on the official page) · fundamentals certifications do not expire.
 - 29 objectives: 5 covered, 2 partly, 2 planned, 20 gaps before this course; after it, all 29 are taught.
-- 21 video lessons: 16 new, 5 reused (5 recorded, 0 from approved plans).
-- Assessments (CR): a practice set per domain and two **timed** mock exams (our own questions), objective checklist PDF.
+- 26 video lessons: 16 new, 5 reused (5 recorded, 0 from approved plans).
+- **Mock exams:** 4 distinct full-length timed mocks of 50 questions / 45 min, domain mix {1: 21, 2: 29} (by official weight), pass mark 700 on 1-1000 (estimated scaled score), plus a 80-question practice pool for a random 5th exam. Bank: 200 + 80 = 280 original questions. Source: Microsoft: passing score 700 (exam page); Fundamentals exams 45 minutes and "typically 40–60 questions" (exam duration page) → 50 questions (midpoint); domain weights = midpoints of the published ranges (40–45 %, 55–60 %).
+- Also: a practice set after each domain (module assessment) and an objective checklist PDF.
 
 | # | Section | Lesson | Folder | Objectives | Source |
 |---|---|---|---|---|---|
@@ -88,7 +95,12 @@ Objectives extracted from the official pages on 2026-11-28 (see OBJECTIVE_MAP_<e
 | 17 | Implement AI solutions by using Microsoft Foundry (55–60%) | Vision in Foundry: images in prompts, generating images, a vision app | `47-prep-ai-901/12-p901-vision` | 2.3.1, 2.3.2, 2.3.3 | new |
 | 18 | Implement AI solutions by using Microsoft Foundry (55–60%) | Azure Content Understanding: documents, forms, images, audio and video | `47-prep-ai-901/13-p901-content-understanding` | 2.4.1, 2.4.2, 2.4.3 | new |
 | 19 | Implement AI solutions by using Microsoft Foundry (55–60%) | A lightweight information extraction app | `47-prep-ai-901/14-p901-extraction-app` | 2.4.4 | new |
-| 20 | Final preparation | Readiness review: weak areas, last-week plan and exam-day checklist | `47-prep-ai-901/15-p901-readiness-review` | — | new |
+| 20 | Final preparation | Mock exam 1: 50 questions, 45 minutes, timed | `47-prep-ai-901/mock-exams/mock-1` | — | reuse (planned) |
+| 21 | Final preparation | Mock exam 2: 50 questions, 45 minutes, timed | `47-prep-ai-901/mock-exams/mock-2` | — | reuse (planned) |
+| 22 | Final preparation | Mock exam 3: 50 questions, 45 minutes, timed | `47-prep-ai-901/mock-exams/mock-3` | — | reuse (planned) |
+| 23 | Final preparation | Mock exam 4: 50 questions, 45 minutes, timed | `47-prep-ai-901/mock-exams/mock-4` | — | reuse (planned) |
+| 24 | Final preparation | Random practice exam from the question pool | `47-prep-ai-901/mock-exams/random-practice` | — | reuse (planned) |
+| 25 | Final preparation | Readiness review: weak areas, last-week plan and exam-day checklist | `47-prep-ai-901/15-p901-readiness-review` | — | new |
 
 ## Prepare for the AWS Certified Generative AI Developer – Professional (AIP-C01) Exam
 
@@ -96,8 +108,9 @@ Objectives extracted from the official pages on 2026-11-28 (see OBJECTIVE_MAP_<e
 - Official: https://aws.amazon.com/certification/certified-generative-ai-developer-professional/ · guide: https://docs.aws.amazon.com/aws-certification/latest/ai-professional-01/ai-professional-01.html
 - Exam facts (2026-11-28): 180 minutes · 75 questions (65 scored, 10 unscored) · scaled score 100–1,000, pass 750 · 300 USD.
 - 98 objectives: 11 covered, 23 partly, 47 planned, 17 gaps before this course; after it, all 98 are taught.
-- 36 video lessons: 27 new, 9 reused (4 recorded, 5 from approved plans).
-- Assessments (CR): a practice set per domain and two **timed** mock exams (our own questions), objective checklist PDF.
+- 41 video lessons: 27 new, 9 reused (4 recorded, 5 from approved plans).
+- **Mock exams:** 4 distinct full-length timed mocks of 75 questions / 180 min, domain mix {1: 23, 2: 20, 3: 15, 4: 9, 5: 8} (by official weight), pass mark 750 on 100-1000 (estimated scaled score), plus a 100-question practice pool for a random 5th exam. Bank: 300 + 100 = 400 original questions. Source: Official exam guide: 75 questions (65 scored + 10 unscored), 180 minutes, scaled 100–1,000, pass 750; domain weights from the guide.
+- Also: a practice set after each domain (module assessment) and an objective checklist PDF.
 
 | # | Section | Lesson | Folder | Objectives | Source |
 |---|---|---|---|---|---|
@@ -136,7 +149,12 @@ Objectives extracted from the official pages on 2026-11-28 (see OBJECTIVE_MAP_<e
 | 32 | Domain 5: Testing, validation and troubleshooting (11%) | LLM evaluation explained: golden sets, LLM-as-judge and hallucination tests | `26-llmops/07-llmops-07-evaluation-promptfoo` | 5.1.1, 5.1.5 | reuse (planned) |
 | 33 | Domain 5: Testing, validation and troubleshooting (11%) | Evaluation systems on AWS: Bedrock evaluations, user feedback, retrieval and agent evaluation | `48-prep-aip-c01/24-paip-evaluation-systems` | 5.1.2, 5.1.3, 5.1.4, 5.1.6, 5.1.7, 5.1.8, 5.1.9 | new |
 | 34 | Domain 5: Testing, validation and troubleshooting (11%) | Troubleshooting GenAI apps: context limits, API errors, prompts and retrieval | `48-prep-aip-c01/25-paip-troubleshooting-genai` | 5.2.1, 5.2.2, 5.2.3, 5.2.4, 5.2.5 | new |
-| 35 | Final preparation | Readiness review: weak domains, last-week plan and exam-day checklist | `48-prep-aip-c01/26-paip-readiness-review` | — | new |
+| 35 | Final preparation | Mock exam 1: 75 questions, 180 minutes, timed | `48-prep-aip-c01/mock-exams/mock-1` | — | reuse (planned) |
+| 36 | Final preparation | Mock exam 2: 75 questions, 180 minutes, timed | `48-prep-aip-c01/mock-exams/mock-2` | — | reuse (planned) |
+| 37 | Final preparation | Mock exam 3: 75 questions, 180 minutes, timed | `48-prep-aip-c01/mock-exams/mock-3` | — | reuse (planned) |
+| 38 | Final preparation | Mock exam 4: 75 questions, 180 minutes, timed | `48-prep-aip-c01/mock-exams/mock-4` | — | reuse (planned) |
+| 39 | Final preparation | Random practice exam from the question pool | `48-prep-aip-c01/mock-exams/random-practice` | — | reuse (planned) |
+| 40 | Final preparation | Readiness review: weak domains, last-week plan and exam-day checklist | `48-prep-aip-c01/26-paip-readiness-review` | — | new |
 
 ## Prepare for the Microsoft Azure AI Apps and Agents Developer Associate (AI-103) Exam
 
@@ -144,8 +162,9 @@ Objectives extracted from the official pages on 2026-11-28 (see OBJECTIVE_MAP_<e
 - Official: https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-apps-and-agents-developer-associate/ · guide: https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ai-103
 - Exam facts (2026-11-28): Passing score 700 · price and length vary by country (shown on the official page) · associate certifications renew yearly with a free online assessment.
 - 64 objectives: 8 covered, 7 partly, 19 planned, 30 gaps before this course; after it, all 64 are taught.
-- 26 video lessons: 22 new, 4 reused (4 recorded, 0 from approved plans).
-- Assessments (CR): a practice set per domain and two **timed** mock exams (our own questions), objective checklist PDF.
+- 31 video lessons: 22 new, 4 reused (4 recorded, 0 from approved plans).
+- **Mock exams:** 4 distinct full-length timed mocks of 50 questions / 120 min, domain mix {1: 14, 2: 17, 3: 7, 4: 6, 5: 6} (by official weight), pass mark 700 on 1-1000 (estimated scaled score), plus a 80-question practice pool for a random 5th exam. Bank: 200 + 80 = 280 original questions. Source: Microsoft: 120 minutes (exam page), passing score 700 (study guide), "typically 40–60 questions" (exam duration page) → 50 questions (midpoint); domain weights = midpoints of the published ranges, normalised.
+- Also: a practice set after each domain (module assessment) and an objective checklist PDF.
 
 | # | Section | Lesson | Folder | Objectives | Source |
 |---|---|---|---|---|---|
@@ -174,7 +193,33 @@ Objectives extracted from the official pages on 2026-11-28 (see OBJECTIVE_MAP_<e
 | 22 | Implement text analysis solutions (10–15%) | Speech for agents: speech to text, text to speech, audio reasoning and translation | `49-prep-ai-103/18-p103-speech` | 4.2.1, 4.2.2, 4.2.3, 4.2.4 | new |
 | 23 | Implement information extraction solutions (10–15%) | Retrieval and grounding pipelines: ingestion, OCR, enrichment and search | `49-prep-ai-103/19-p103-retrieval-pipelines` | 5.1.1, 5.1.2, 5.1.3, 5.1.4, 5.1.5 | new |
 | 24 | Implement information extraction solutions (10–15%) | Extract content from documents with Content Understanding | `49-prep-ai-103/20-p103-document-extraction` | 5.2.1, 5.2.2, 5.2.3 | new |
-| 25 | Final preparation | Readiness review: weak areas, last-week plan and exam-day checklist | `49-prep-ai-103/21-p103-readiness-review` | — | new |
+| 25 | Final preparation | Mock exam 1: 50 questions, 120 minutes, timed | `49-prep-ai-103/mock-exams/mock-1` | — | reuse (planned) |
+| 26 | Final preparation | Mock exam 2: 50 questions, 120 minutes, timed | `49-prep-ai-103/mock-exams/mock-2` | — | reuse (planned) |
+| 27 | Final preparation | Mock exam 3: 50 questions, 120 minutes, timed | `49-prep-ai-103/mock-exams/mock-3` | — | reuse (planned) |
+| 28 | Final preparation | Mock exam 4: 50 questions, 120 minutes, timed | `49-prep-ai-103/mock-exams/mock-4` | — | reuse (planned) |
+| 29 | Final preparation | Random practice exam from the question pool | `49-prep-ai-103/mock-exams/random-practice` | — | reuse (planned) |
+| 30 | Final preparation | Readiness review: weak areas, last-week plan and exam-day checklist | `49-prep-ai-103/21-p103-readiness-review` | — | new |
+
+## Mock exams: rules (owner 2026-11-28)
+- At the end of every prep course, 4 different full-length mocks (at least 3–5), plus lesson quizzes and domain practice sets.
+- Original questions only, each tagged with its official domain and objective id (from OBJECTIVE_MAP_<exam>.md); never exam content or recalled questions.
+- Count, duration, difficulty and domain mix match the official structure (above, with sources). Microsoft publishes question counts only as "typically 40–60": we use 50 and say so.
+- Exam mode: timer, flag for review, no answers until submitted; randomised question and option order; review incorrect answers; retake.
+- Types: single answer, multiple response, scenario-based. Ordering / matching / interactive labs: future (when the platform supports them).
+- Every option explained (why right / why wrong) and a takeaway.
+- Results: per-domain breakdown against the passing score, scaled score shown as an **estimate**, and the lessons to revisit per weak objective (from the objective map).
+- Each mock is a distinct set: no question appears in two mocks; the pool feeds the random 5th exam only.
+- Who: GEN writes the banks; UPLOAD validates every question against the objective map (domain, objective id, distribution, no overlaps, explanations) before publishing.
+
+### Mock exam JSON (read by the platform exam mode)
+```json
+{"kind": "mock-exam", "exam": "AIF-C01", "title": "Mock exam 1", "durationMin": 90, "passingScore": 700, "scale": "100-1000",
+ "domainMix": {"D1": 13, "D2": 16, "D3": 18, "D4": 9, "D5": 9}, "randomizeQuestions": true, "randomizeOptions": true,
+ "questions": [{"id": "aif-m1-q001", "domain": "D1", "objective": "1.2.3", "type": "single",
+   "scenario": null, "q": "…", "options": ["…", "…", "…", "…"], "correct": 1,
+   "why": "…", "explanations": ["why A is wrong", "why B is right", "…", "…"], "takeaway": "…", "difficulty": "medium"}]}
+```
+`type` is `single` (correct = index), `multiple` (correct = array of indices) or `scenario` (a `scenario` text shared by one or more questions). Schema: `courses/certifications/mock-exam.schema.json`.
 
 ## Timed mock exams (platform feature)
 Assessments have no time limit today. The mocks need a per-assessment time limit (start time stored server-side, auto-submit at the end, remaining time shown, accessible extra-time setting). Small feature; build before the first prep course launches.

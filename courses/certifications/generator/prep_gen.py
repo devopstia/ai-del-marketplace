@@ -3,7 +3,7 @@ Run from the repo root: python3 courses/certifications/generator/prep_gen.py <in
 """
 import json, sys, html, re, os
 sys.path.insert(0, os.path.dirname(__file__))
-from prep_data import F, MAP, COURSES, M0
+from prep_data import F, MAP, COURSES, M0, MOCK, MS_DURATION_SRC
 
 ROOT = os.getcwd()
 HERE = os.path.dirname(__file__)
@@ -44,9 +44,30 @@ def refs(r):
 def recorded(folder):
     return INV.get(folder, {}).get('recorded', False)
 
+def split(exam):
+    m = MOCK[exam]; w = m['weights']; t = sum(w.values()); n = m['questions']
+    raw = {d: n * v / t for d, v in w.items()}; base = {d: int(x) for d, x in raw.items()}
+    for d in sorted(raw, key=lambda d: raw[d] - base[d], reverse=True)[:n - sum(base.values())]:
+        base[d] += 1
+    return base
+
+def mock_rows(exam):
+    c = COURSES[exam]; m = MOCK[exam]; sp = split(exam)
+    mix = ', '.join(f'D{d} {q}' for d, q in sp.items())
+    rows = [dict(section='Final preparation', kind='mock', folder=f"{c['group']}/mock-exams/mock-{i}",
+                 title=f"Mock exam {i}: {m['questions']} questions, {m['duration']} minutes, timed", objs=[],
+                 note=f"Full-length timed mock, a distinct question set ({mix}); pass mark {m['passing']} on a {m['scale']} scale (estimate)", recorded=False)
+            for i in range(1, 5)]
+    rows.append(dict(section='Final preparation', kind='mock', folder=f"{c['group']}/mock-exams/random-practice",
+                     title='Random practice exam from the question pool', objs=[],
+                     note=f"Draws a fresh {m['questions']}-question exam with the same domain mix from the {m['pool']}-question practice pool", recorded=False))
+    return rows
+
 def lesson_rows(exam):
     c = COURSES[exam]; rows = []; n = 0
     for sec, lessons in c['sections']:
+        if sec == 'Final preparation':
+            rows += mock_rows(exam)
         for kind, ref, title, objs, note in lessons:
             if kind == 'new':
                 folder = f"{c['group']}/{n:02d}-{c['code']}-{ref}"; n += 1
@@ -120,6 +141,9 @@ def plan(exam):
         while short.lower() in shorts:
             short = f'{base} ({k})'; k += 1
         shorts.add(short.lower())
+        if r['kind'] == 'mock':
+            les = {'folder': r['folder'], 'title': r['title'], 'summary': r['note'] + '.', 'short': short, 'planned': True}
+            cur['lessons'].append(les); continue
         les = {'folder': r['folder'], 'title': r['title'],
                'summary': (f"Covers official objectives {', '.join(r['objs'])}." if r['objs'] else (r['note'][:1].upper() + r['note'][1:] + '.' if r['note'] else 'Exam preparation.')),
                'short': short}
@@ -171,16 +195,41 @@ for exam, c in COURSES.items():
           f"- Official: {c['official']} · guide: {c['guide']}", f"- Exam facts ({CHECKED}): {c['facts']}.",
           f"- {n} objectives: {tot['C']} covered, {tot['P']} partly, {tot['L']} planned, {tot['G']} gaps before this course; after it, all {n} are taught.",
           f"- {len(rows)} video lessons: {len(new)} new, {len(reuse)} reused ({sum(1 for r in reuse if r['recorded'])} recorded, {sum(1 for r in reuse if not r['recorded'])} from approved plans).",
-          '- Assessments (CR): a practice set per domain and two **timed** mock exams (our own questions), objective checklist PDF.', '',
+          f"- **Mock exams:** 4 distinct full-length timed mocks of {MOCK[exam]['questions']} questions / {MOCK[exam]['duration']} min, domain mix {split(exam)} "
+          f"(by official weight), pass mark {MOCK[exam]['passing']} on {MOCK[exam]['scale']} (estimated scaled score), plus a {MOCK[exam]['pool']}-question practice pool for a random 5th exam. "
+          f"Bank: {4*MOCK[exam]['questions']} + {MOCK[exam]['pool']} = {4*MOCK[exam]['questions']+MOCK[exam]['pool']} original questions. Source: {MOCK[exam]['src']}",
+          '- Also: a practice set after each domain (module assessment) and an objective checklist PDF.', '',
           '| # | Section | Lesson | Folder | Objectives | Source |', '|---|---|---|---|---|---|']
     for i, r in enumerate(rows):
         src = 'new' if r['kind'] == 'new' else ('reuse (recorded)' if r['recorded'] else 'reuse (planned)')
         P.append(f"| {i} | {r['section']} | {r['title']} | `{r['folder']}` | {', '.join(r['objs']) or '—'} | {src} |")
         if r['kind'] == 'new':
             crs.append(f"| CR-{cr} | {c['title'].replace('Prepare for the ', 'Prep: ').replace(' Exam', '')} | {r['title']} | `{r['folder']}` | objectives {', '.join(r['objs']) or 'module 0 (official pages)'} | GEN | {CHECKED} | requested |"); cr += 1
-    crs.append(f"| CR-{cr} | {c['title'].replace('Prepare for the ', 'Prep: ').replace(' Exam', '')} | Domain practice sets + 2 timed mock exams + objective checklist PDF | `{c['group']}/assessments/` | all objectives | GEN | {CHECKED} | requested |"); cr += 1
+    m = MOCK[exam]; nm = c['title'].replace('Prepare for the ', 'Prep: ').replace(' Exam', '')
+    crs.append(f"| CR-{cr} | {nm} | Domain practice sets (one per domain) + objective checklist PDF | `{c['group']}/assessments/` | all objectives | GEN | {CHECKED} | requested |"); cr += 1
+    for i in range(1, 5):
+        crs.append(f"| CR-{cr} | {nm} | Mock exam {i}: {m['questions']} original questions, {m['duration']} min, domain mix {split(exam)} | `{c['group']}/mock-exams/mock-{i}.json` | every question tagged domain + objective id; distinct from the other mocks | GEN writes, UPLOAD validates | {CHECKED} | requested |"); cr += 1
+    crs.append(f"| CR-{cr} | {nm} | Practice pool: {m['pool']} more original questions for the random 5th exam | `{c['group']}/mock-exams/pool.json` | all domains, no overlap with mocks 1–4 | GEN writes, UPLOAD validates | {CHECKED} | requested |"); cr += 1
     P.append('')
-P += ['## Timed mock exams (platform feature)', 'Assessments have no time limit today. The mocks need a per-assessment time limit (start time stored server-side, auto-submit at the end, '
+P += ['## Mock exams: rules (owner 2026-11-28)',
+      '- At the end of every prep course, 4 different full-length mocks (at least 3–5), plus lesson quizzes and domain practice sets.',
+      '- Original questions only, each tagged with its official domain and objective id (from OBJECTIVE_MAP_<exam>.md); never exam content or recalled questions.',
+      '- Count, duration, difficulty and domain mix match the official structure (above, with sources). Microsoft publishes question counts only as "typically 40–60": we use 50 and say so.',
+      '- Exam mode: timer, flag for review, no answers until submitted; randomised question and option order; review incorrect answers; retake.',
+      '- Types: single answer, multiple response, scenario-based. Ordering / matching / interactive labs: future (when the platform supports them).',
+      '- Every option explained (why right / why wrong) and a takeaway.',
+      '- Results: per-domain breakdown against the passing score, scaled score shown as an **estimate**, and the lessons to revisit per weak objective (from the objective map).',
+      '- Each mock is a distinct set: no question appears in two mocks; the pool feeds the random 5th exam only.',
+      '- Who: GEN writes the banks; UPLOAD validates every question against the objective map (domain, objective id, distribution, no overlaps, explanations) before publishing.',
+      '',
+      '### Mock exam JSON (read by the platform exam mode)', '```json',
+      '{"kind": "mock-exam", "exam": "AIF-C01", "title": "Mock exam 1", "durationMin": 90, "passingScore": 700, "scale": "100-1000",',
+      ' "domainMix": {"D1": 13, "D2": 16, "D3": 18, "D4": 9, "D5": 9}, "randomizeQuestions": true, "randomizeOptions": true,',
+      ' "questions": [{"id": "aif-m1-q001", "domain": "D1", "objective": "1.2.3", "type": "single",',
+      '   "scenario": null, "q": "…", "options": ["…", "…", "…", "…"], "correct": 1,',
+      '   "why": "…", "explanations": ["why A is wrong", "why B is right", "…", "…"], "takeaway": "…", "difficulty": "medium"}]}', '```',
+      '`type` is `single` (correct = index), `multiple` (correct = array of indices) or `scenario` (a `scenario` text shared by one or more questions). Schema: `courses/certifications/mock-exam.schema.json`.', '',
+      '## Timed mock exams (platform feature)', 'Assessments have no time limit today. The mocks need a per-assessment time limit (start time stored server-side, auto-submit at the end, '
       'remaining time shown, accessible extra-time setting). Small feature; build before the first prep course launches.', '',
       '## Waves', '1. AIF-C01 and AI-901 (most reuse, beginner demand).', '2. AIP-C01 (shares planned LLMOps / AI Ops lessons; record those first).', '3. AI-103 (most new vision, text, speech and extraction lessons).', '',
       '## Keeping it current', 'Re-check every objective on the official pages before recording, every 6 months, and whenever AWS or Microsoft announce a change '
@@ -204,7 +253,7 @@ for exam, c in COURSES.items():
     secs = {}
     for r in rows: secs.setdefault(r['section'], []).append(r)
     cur = ''.join(f"<details><summary>{e(s)} <span class='mut'>· {len(rs)} lessons</span></summary><ol>" + ''.join(
-        f"<li>{e(r['title'])} <span class='tag {'tn' if r['kind']=='new' else ('tr' if r['recorded'] else 'tp')}'>{'new' if r['kind']=='new' else ('reused' if r['recorded'] else 'planned')}</span>"
+        f"<li>{e(r['title'])} <span class='tag {'tn' if r['kind'] in ('new','mock') else ('tr' if r['recorded'] else 'tp')}'>{'mock exam' if r['kind']=='mock' else ('new' if r['kind']=='new' else ('reused' if r['recorded'] else 'planned'))}</span>"
         f"{' <span class=mut>· ' + e(', '.join(r['objs'])) + '</span>' if r['objs'] else ''}</li>" for r in rs) + '</ol></details>' for s, rs in secs.items())
     new = sum(1 for r in rows if r['kind'] == 'new')
     cards.append(f"""<section class="exam"><h2>{e(c['title'])}</h2>
@@ -213,6 +262,7 @@ for exam, c in COURSES.items():
 <p class="legend"><b>{n}</b> official objectives today: <span class="k sC"></span>{tot['C']} covered by recorded lessons · <span class="k sP"></span>{tot['P']} partly · <span class="k sL"></span>{tot['L']} in approved planned lessons · <span class="k sG"></span>{tot['G']} gaps. The prep course teaches all {n}.</p>
 <div class="scroll"><table><thead><tr><th>Domain</th><th>Weight</th><th>Covered</th><th>Partly</th><th>Planned</th><th>Gap</th></tr></thead><tbody>{doms}</tbody></table></div>
 <details><summary>The {tot['G']} gaps and the new lessons that close them</summary><ul class="gaps">{gaps or '<li>None</li>'}</ul></details>
+<h3>Mock exams at the end</h3><p class="mut">4 distinct full-length timed mocks · {MOCK[exam]['questions']} questions · {MOCK[exam]['duration']} min · domain mix {e(', '.join(f'D{d} {q}' for d, q in split(exam).items()))} · pass {MOCK[exam]['passing']} on {MOCK[exam]['scale']} (estimate) · + a random 5th from a {MOCK[exam]['pool']}-question pool · bank {4*MOCK[exam]['questions']+MOCK[exam]['pool']} original questions.<br>Source: {e(MOCK[exam]['src'])}</p>
 <h3>Curriculum</h3>{cur}
 <p class="src">Official pages: {' · '.join(f'<a href="{e(u)}">{e(u.split("//")[1][:60])}</a>' for u in SOURCES[exam])} (checked {CHECKED})</p></section>""")
 page = f"""<title>Certification Prep Plan</title>
@@ -243,9 +293,19 @@ details{{margin-top:8px}}summary{{cursor:pointer;font-weight:700}}ol,ul{{margin:
 <div><b>0.4 How this course maps to every objective</b><br><span class="mut">The objective checklist PDF with the official ids</span></div></div></div>
 {''.join(cards)}
 <div class="box"><h2>Decisions for you</h2><ul><li>Approve the four courses at $29.99 / $29.99 / $49.99 / $49.99 (they go on the site as Coming soon).</li>
-<li>Category: a new "Certification prep" category, or keep them in Cloud AI.</li><li>Build the timed mock-exam feature (assessments have no time limit today).</li></ul>
+<li>Category: a new "Certification prep" category, or keep them in Cloud AI.</li><li>The exam mode (timer, flag for review, per-domain results, recommended lessons) is being built for these mocks.</li></ul>
 <p class="mut">Every course page carries: independent course, not affiliated with or endorsed by AWS or Microsoft; no logos or badges; no pass guarantee; all practice questions written by us.</p></div></div>"""
 open(HTML_OUT, 'w').write(page)
+json.dump({'$schema': 'https://json-schema.org/draft/2020-12/schema', 'title': 'DEL mock exam', 'type': 'object',
+ 'required': ['kind', 'durationMin', 'passingScore', 'scale', 'questions'],
+ 'properties': {'kind': {'const': 'mock-exam'}, 'exam': {'type': 'string'}, 'title': {'type': 'string'}, 'durationMin': {'type': 'integer', 'minimum': 1},
+  'passingScore': {'type': 'integer'}, 'scale': {'type': 'string'}, 'domainMix': {'type': 'object'}, 'randomizeQuestions': {'type': 'boolean'}, 'randomizeOptions': {'type': 'boolean'},
+  'questions': {'type': 'array', 'minItems': 1, 'items': {'type': 'object', 'required': ['id', 'domain', 'objective', 'type', 'q', 'options', 'correct', 'why', 'explanations', 'takeaway', 'difficulty'],
+   'properties': {'id': {'type': 'string'}, 'domain': {'type': 'string'}, 'objective': {'type': 'string'}, 'type': {'enum': ['single', 'multiple', 'scenario']},
+    'scenario': {'type': ['string', 'null']}, 'q': {'type': 'string'}, 'options': {'type': 'array', 'minItems': 2, 'items': {'type': 'string'}},
+    'correct': {'oneOf': [{'type': 'integer'}, {'type': 'array', 'items': {'type': 'integer'}, 'minItems': 2}]},
+    'why': {'type': 'string'}, 'explanations': {'type': 'array', 'items': {'type': 'string'}}, 'takeaway': {'type': 'string'},
+    'difficulty': {'enum': ['easy', 'medium', 'hard']}}}}}}, open('courses/certifications/mock-exam.schema.json', 'w'), indent=1)
 for exam in OBJ:
     per, tot = stats(exam); rows = lesson_rows(exam)
     print(exam, sum(tot.values()), tot, 'lessons', len(rows), 'new', sum(1 for r in rows if r['kind'] == 'new'))

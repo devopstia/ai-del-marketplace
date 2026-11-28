@@ -353,6 +353,8 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     official resources, and how our lessons map to each objective), capture date shown. Every published objective is mapped in
     `OBJECTIVE_MAP_<exam>.md` and taught; re-verify before recording, every 6 months and on vendor announcements (re-record
     module 0 and update the map). Independence disclaimer, no logos or badges, no pass guarantees, never exam dumps.
+    Every prep course ends with 4 distinct full-length timed mock exams matching the official count, duration and domain
+    weights (original, objective-tagged questions; per-domain results with an estimated scaled score; §4b item 5).
 
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).

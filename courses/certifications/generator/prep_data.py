@@ -358,3 +358,16 @@ COURSES = {
     ('new', 'readiness-review', 'Readiness review: weak areas, last-week plan and exam-day checklist', [], 'after the two timed mock exams')]),
   ]),
 }
+
+# Mock exams (owner 2026-11-28): 4 distinct full-length mocks per course + a practice pool for a 5th random exam.
+MS_DURATION_SRC = 'https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience'
+MOCK = {
+ 'AIF-C01': dict(questions=65, duration=90, passing=700, scale='100-1000', weights={1: 20, 2: 24, 3: 28, 4: 14, 5: 14},
+                 src='Official exam guide: 65 questions (50 scored + 15 unscored), 90 minutes, scaled 100–1,000, pass 700; domain weights from the guide.', pool=100),
+ 'AIP-C01': dict(questions=75, duration=180, passing=750, scale='100-1000', weights={1: 31, 2: 26, 3: 20, 4: 12, 5: 11},
+                 src='Official exam guide: 75 questions (65 scored + 10 unscored), 180 minutes, scaled 100–1,000, pass 750; domain weights from the guide.', pool=100),
+ 'AI-901': dict(questions=50, duration=45, passing=700, scale='1-1000', weights={1: 42.5, 2: 57.5},
+                src='Microsoft: passing score 700 (exam page); Fundamentals exams 45 minutes and "typically 40–60 questions" (exam duration page) → 50 questions (midpoint); domain weights = midpoints of the published ranges (40–45 %, 55–60 %).', pool=80),
+ 'AI-103': dict(questions=50, duration=120, passing=700, scale='1-1000', weights={1: 27.5, 2: 32.5, 3: 12.5, 4: 12.5, 5: 12.5},
+                src='Microsoft: 120 minutes (exam page), passing score 700 (study guide), "typically 40–60 questions" (exam duration page) → 50 questions (midpoint); domain weights = midpoints of the published ranges, normalised.', pool=80),
+}

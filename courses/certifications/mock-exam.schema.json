@@ -1,0 +1,129 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "DEL mock exam",
+ "type": "object",
+ "required": [
+  "kind",
+  "durationMin",
+  "passingScore",
+  "scale",
+  "questions"
+ ],
+ "properties": {
+  "kind": {
+   "const": "mock-exam"
+  },
+  "exam": {
+   "type": "string"
+  },
+  "title": {
+   "type": "string"
+  },
+  "durationMin": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "passingScore": {
+   "type": "integer"
+  },
+  "scale": {
+   "type": "string"
+  },
+  "domainMix": {
+   "type": "object"
+  },
+  "randomizeQuestions": {
+   "type": "boolean"
+  },
+  "randomizeOptions": {
+   "type": "boolean"
+  },
+  "questions": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "domain",
+     "objective",
+     "type",
+     "q",
+     "options",
+     "correct",
+     "why",
+     "explanations",
+     "takeaway",
+     "difficulty"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "domain": {
+      "type": "string"
+     },
+     "objective": {
+      "type": "string"
+     },
+     "type": {
+      "enum": [
+       "single",
+       "multiple",
+       "scenario"
+      ]
+     },
+     "scenario": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "q": {
+      "type": "string"
+     },
+     "options": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+       "type": "string"
+      }
+     },
+     "correct": {
+      "oneOf": [
+       {
+        "type": "integer"
+       },
+       {
+        "type": "array",
+        "items": {
+         "type": "integer"
+        },
+        "minItems": 2
+       }
+      ]
+     },
+     "why": {
+      "type": "string"
+     },
+     "explanations": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "takeaway": {
+      "type": "string"
+     },
+     "difficulty": {
+      "enum": [
+       "easy",
+       "medium",
+       "hard"
+      ]
+     }
+    }
+   }
+  }
+ }
+}
