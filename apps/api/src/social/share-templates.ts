@@ -35,6 +35,10 @@ export interface ShareTemplate {
   b: string;
   /** Optional warm accent: the free badge and the symbol's highlights (K9s ember variant). */
   warm?: string;
+  /** Optional colour of healthy status dots in the symbol (K9s orange-led: mint). */
+  status?: string;
+  /** Optional FREE COURSE badge fill (dark text on it); defaults to `warm`, then the standard greens. */
+  badge?: string;
   /** Category slugs this template is the default for (first match wins, in list order). */
   topics: string[];
 }
@@ -45,7 +49,10 @@ export const SHARE_TEMPLATES: ShareTemplate[] = [
   { key: 'terraform', name: 'Terraform', symbol: 'tf-blocks', a: '#8a5cf6', b: '#3db1ec', topics: ['terraform', 'infrastructure-as-code', 'iac'] },
   { key: 'kubernetes', name: 'Kubernetes', symbol: 'k8s-wheel', a: '#3a7bf0', b: '#58c3f2', topics: ['kubernetes', 'containers'] },
   // K9s Masterclass (CR-520): the cover's original terminal-and-key-caps symbol, mint accent (never the K9s dog).
-  { key: 'k9s', name: 'K9s', symbol: 'k9s-term', a: '#14a37a', b: '#2fd4a5', topics: ['kubernetes-tools', 'k9s'] },
+  // K9s default (owner 2026-11-28 picked cover A2 "orange-led"): orange symbol and accents, mint for healthy rows and the
+  // FREE COURSE badge, as on the cover. The mint versions below stay available per course.
+  { key: 'k9s-orange', name: 'K9s', symbol: 'k9s-term', a: '#ff7a45', b: '#2fd4a5', status: '#2fd4a5', badge: '#2fd4a5', topics: ['kubernetes-tools', 'k9s'] },
+  { key: 'k9s', name: 'K9s', symbol: 'k9s-term', a: '#14a37a', b: '#2fd4a5', topics: [] },
   // Owner 2026-11-28 "a little bit of orange": the same mint with an ember accent; chosen per course (no category default).
   { key: 'k9s-ember', name: 'K9s', symbol: 'k9s-term', a: '#14a37a', b: '#2fd4a5', warm: '#ff7a45', topics: [] },
   { key: 'automation', name: 'Automation', symbol: 'flow-ai', a: '#ff6d5a', b: '#ff9f8f', topics: ['automation-n8n', 'automation'] },

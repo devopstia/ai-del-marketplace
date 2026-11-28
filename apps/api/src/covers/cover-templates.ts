@@ -114,15 +114,16 @@ export const BUILT_IN_TEMPLATES: TemplateDef[] = [
   { key: 'editorial-ai', name: 'Light editorial · AI', layout: 'light-editorial', palette: 'ai-violet', motif: 'neural-net', topics: [...BLUEPRINT_TOPICS.ai], sort: 8 },
   { key: 'editorial-vscode', name: 'Light editorial · VS Code', layout: 'light-editorial', palette: 'code-blue', motif: 'editor', topics: [...BLUEPRINT_TOPICS.vscode], sort: 9 },
   { key: 'editorial-n8n', name: 'Light editorial · n8n', layout: 'light-editorial', palette: 'n8n-coral', motif: 'flow-ai', topics: [...BLUEPRINT_TOPICS.n8n], sort: 10 },
-  // K9s (CR-520, options for the owner): A = blueprint-k9s, B = editorial-k9s, C = blueprint-k9s-keys.
-  { key: 'blueprint-k9s', name: 'Night blueprint · K9s', layout: 'night-blueprint', palette: 'k9s-mint', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 11 },
-  { key: 'editorial-k9s', name: 'Light editorial · K9s', layout: 'light-editorial', palette: 'k9s-mint', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 12 },
-  { key: 'blueprint-k9s-keys', name: 'Night blueprint · K9s keys', layout: 'night-blueprint', palette: 'k9s-mint', motif: 'k9s-keys', topics: [...BLUEPRINT_TOPICS.k9s], sort: 13 },
+  // K9s (CR-520). Owner 2026-11-28 picked A2 "orange-led": blueprint-k9s-orange is suggested first, editorial-k9s-ember is
+  // the light alternative; the other options stay available in the picker.
+  { key: 'blueprint-k9s', name: 'Night blueprint · K9s', layout: 'night-blueprint', palette: 'k9s-mint', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 13 },
+  { key: 'editorial-k9s', name: 'Light editorial · K9s', layout: 'light-editorial', palette: 'k9s-mint', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 14 },
+  { key: 'blueprint-k9s-keys', name: 'Night blueprint · K9s keys', layout: 'night-blueprint', palette: 'k9s-mint', motif: 'k9s-keys', topics: [...BLUEPRINT_TOPICS.k9s], sort: 15 },
   // The same three with a touch of orange (variant 1), and option A orange-led (variant 2).
-  { key: 'blueprint-k9s-ember', name: 'Night blueprint · K9s, ember accent', layout: 'night-blueprint', palette: 'k9s-mint-ember', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 14 },
-  { key: 'editorial-k9s-ember', name: 'Light editorial · K9s, ember accent', layout: 'light-editorial', palette: 'k9s-mint-ember', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 15 },
-  { key: 'blueprint-k9s-keys-ember', name: 'Night blueprint · K9s keys, ember accent', layout: 'night-blueprint', palette: 'k9s-mint-ember', motif: 'k9s-keys', topics: [...BLUEPRINT_TOPICS.k9s], sort: 16 },
-  { key: 'blueprint-k9s-orange', name: 'Night blueprint · K9s, orange-led', layout: 'night-blueprint', palette: 'k9s-ember', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 17 },
+  { key: 'blueprint-k9s-ember', name: 'Night blueprint · K9s, ember accent', layout: 'night-blueprint', palette: 'k9s-mint-ember', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 16 },
+  { key: 'editorial-k9s-ember', name: 'Light editorial · K9s, ember accent', layout: 'light-editorial', palette: 'k9s-mint-ember', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 12 },
+  { key: 'blueprint-k9s-keys-ember', name: 'Night blueprint · K9s keys, ember accent', layout: 'night-blueprint', palette: 'k9s-mint-ember', motif: 'k9s-keys', topics: [...BLUEPRINT_TOPICS.k9s], sort: 17 },
+  { key: 'blueprint-k9s-orange', name: 'Night blueprint · K9s, orange-led', layout: 'night-blueprint', palette: 'k9s-ember', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 11 },
   { key: 'loop-midnight', name: 'Loop', layout: 'statement', palette: 'midnight', motif: 'loop', topics: ['devops', 'ai-for-devops', 'general'] },
   { key: 'pipeline-ocean', name: 'Pipeline', layout: 'band', palette: 'ocean', motif: 'pipeline', topics: ['cicd-gitops', 'devops'] },
   { key: 'neural-aurora', name: 'Neural', layout: 'split', palette: 'aurora', motif: 'neural', topics: ['ai-foundations', 'ai-for-devops', 'mcp-agents'] },

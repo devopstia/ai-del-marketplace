@@ -170,3 +170,17 @@ describe('free-course tag (K9s brief 2026-11-28)', () => {
     expect(PALETTES['k9s-ember'].a).toBe(warm);
   });
 });
+
+describe('K9s default cover (owner 2026-11-28 picked A2)', () => {
+  it('suggests blueprint-k9s-orange first for the K9s categories, editorial-k9s-ember next, and keeps the other options', () => {
+    const sorted = BUILT_IN_TEMPLATES.map((t, i) => ({ t, sort: t.sort ?? (i + 1) * 10 })).sort((a, b) => a.sort - b.sort);
+    for (const slug of BLUEPRINT_TOPICS.k9s) {
+      const keys = sorted.filter(({ t }) => t.topics.includes(slug)).map(({ t }) => t.key);
+      expect(keys.slice(0, 2)).toEqual(['blueprint-k9s-orange', 'editorial-k9s-ember']);
+      for (const k of ['blueprint-k9s', 'editorial-k9s', 'blueprint-k9s-keys', 'blueprint-k9s-ember', 'blueprint-k9s-keys-ember']) expect(keys).toContain(k);
+    }
+  });
+  it('the orange-led FREE COURSE tag stays mint with dark text (4.5:1)', () => {
+    expect(contrast('#141833', '#2fd4a5')).toBeGreaterThanOrEqual(4.5);
+  });
+});

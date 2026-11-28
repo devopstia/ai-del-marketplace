@@ -21,7 +21,7 @@ const FAMILY = 'Schibsted Grotesk';
 const SITE_HOST = 'ai-devopseasylearning.com';
 
 export interface ShareCard { title: string; line: string; accent: string; free?: boolean }
-export interface SharePanel { symbol: ShareSymbol | 'certificate'; a: string; b: string; title: string; line: string; warm?: string }
+export interface SharePanel { symbol: ShareSymbol | 'certificate'; a: string; b: string; title: string; line: string; warm?: string; status?: string }
 
 export interface BannerInput {
   family: Family;
@@ -220,13 +220,13 @@ function column(ctx: Ctx, c: ColumnSpec): string {
 }
 
 // ---------- symbols (original drawings in ±100 units, as the cover motifs) ----------
-function symbolSvg(sym: ShareSymbol | 'certificate', box: Box, a: string, b: string, ground: string, warm?: string): string {
+function symbolSvg(sym: ShareSymbol | 'certificate', box: Box, a: string, b: string, ground: string, warm?: string, status?: string): string {
   const cx = box.x + box.w / 2;
   const cy = box.y + box.h / 2;
   const u = Math.min(box.w, box.h);
   const s = u / 266;
   const g = (inner: string, scale = s) => `<g transform="translate(${r(cx)} ${r(cy)}) scale(${r(scale * 1000) / 1000})">${inner}</g>`;
-  const palette: Palette = { bg: [ground, ground], ink: '#ffffff', a, b, tone: 'dark', warm };
+  const palette: Palette = { bg: [ground, ground], ink: '#ffffff', a, b, tone: 'dark', warm, status };
   switch (sym) {
     case 'tf-blocks': {
       // a configuration file, an arrow, and the three infrastructure blocks it creates
@@ -289,7 +289,7 @@ function proSvg(ctx: Ctx, i: BannerInput): string {
   const t = i.template;
   const course = !!i.topic || i.free !== undefined;
   const tintBg = mix(t.a, '#ffffff', 0.86);
-  const label = course ? labelRow(ctx, 70, 128, i.topic, i.free, { fill: tintBg, fg: readableAccent(t.a, tintBg), stroke: mix(t.a, '#ffffff', 0.5), dark: false, warm: t.warm }) : '';
+  const label = course ? labelRow(ctx, 70, 128, i.topic, i.free, { fill: tintBg, fg: readableAccent(t.a, tintBg), stroke: mix(t.a, '#ffffff', 0.5), dark: false, warm: t.badge ?? t.warm }) : '';
   const head = column(ctx, {
     x: 70, w: 650, top: course ? 196 : 176, bottom: 438, headline: i.headline, subline: i.subline,
     ink: '#141833', accentInk: '#4f3fb0', subInk: '#3c4263', max: 70, min: 40, accentScale: course ? 0.7 : 1, subSize: 26,
@@ -307,7 +307,7 @@ function proSvg(ctx: Ctx, i: BannerInput): string {
     name.lines.forEach((s, k) => { svg += text(ctx, s, 900, y0 + k * name.size * 1.1, name.size, 800, '#14213d', { what: 'panel title' }); });
     y0 += (name.lines.length - 1) * name.size * 1.1 + 14 + capOf(L) * 18;
     line.forEach((s, k) => { svg += text(ctx, s, 900, y0 + k * 24, 18, 600, '#4c5573', { what: 'panel line' }); });
-    return `<rect x="760" y="${y}" width="370" height="170" rx="22" fill="#ffffff" stroke="${mix(p.a, '#ffffff', 0.58)}" stroke-width="3"/>${symbolSvg(p.symbol, { x: 774, y: y + 22, w: 116, h: 126 }, p.a, p.b, '#ffffff', p.warm)}${svg}`;
+    return `<rect x="760" y="${y}" width="370" height="170" rx="22" fill="#ffffff" stroke="${mix(p.a, '#ffffff', 0.58)}" stroke-width="3"/>${symbolSvg(p.symbol, { x: 774, y: y + 22, w: 116, h: 126 }, p.a, p.b, '#ffffff', p.warm, p.status)}${svg}`;
   }).join('');
   return `<defs><linearGradient id="bg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#eaf4ff"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
 <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${t.a}"/><stop offset="1" stop-color="${t.b}"/></linearGradient></defs>
