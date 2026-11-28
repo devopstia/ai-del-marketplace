@@ -229,7 +229,7 @@
     },
     "production": {
       "apiUrl": "https://ai-devopseasylearning.com/api",
-      "priceCents": 2999
+      "priceCents": 4999
     }
   },
   "intro": {
