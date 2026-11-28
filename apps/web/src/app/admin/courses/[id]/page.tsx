@@ -159,6 +159,16 @@ export default function AdminCourse() {
               </section>
             ) : null}
             {superAdmin && !purged && c ? <ShareBannerEditor base={`/admin/courses/${c.id}`} title={c.title} /> : null}
+            {superAdmin && !purged && c ? (
+              <section className="rounded-panel border border-line bg-surface p-5 sm:p-6" aria-labelledby="recs-h" data-testid="course-recs-link">
+                <h2 id="recs-h" className="font-display text-lg font-bold">Recommendations</h2>
+                <p className="mt-1 text-sm text-ink-2">Which courses this course leads to (&ldquo;You may also like&rdquo; and the other places), in order and with their labels.</p>
+                <div className="mt-3 flex flex-wrap gap-2">
+                  <Link href={`/admin/recommendations?tab=relations&course=${c.id}`} className="btn btn-outline btn-sm">Manage recommendations</Link>
+                  <Link href={`/admin/recommendations?tab=preview&course=${c.id}`} className="btn btn-ghost btn-sm">Preview</Link>
+                </div>
+              </section>
+            ) : null}
           </div>
 
           <aside className="space-y-4">

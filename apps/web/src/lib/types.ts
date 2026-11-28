@@ -169,6 +169,12 @@ export interface RelatedCourse {
   currency: string;
   reason: string;
   owned: boolean;
+  /** Course recommendations (owner 2026-11-28): how it connects ("next", "other-cloud", …) and the card's step label. */
+  relation: "manual" | "auto";
+  label: string;
+  labelText: string;
+  /** The full course card (level, length, lessons, rating, instructor, sale). */
+  card: CourseCard;
 }
 
 export interface Review {

@@ -20,7 +20,7 @@ import { ReviewForm } from "@/components/ReviewForm";
 import { WatchedBadge } from "@/components/WatchedBadge";
 import { courseBy, taughtBy } from "@/lib/brand";
 import { OfficialBadge } from "@/components/OfficialBadge";
-import { RelatedCourses } from "@/components/RelatedCourses";
+import { Recommendations } from "@/components/Recommendations";
 
 export const dynamic = "force-dynamic";
 
@@ -209,7 +209,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
           </section>
 
           {/* Related courses the instructor chose (owner 2026-11-28); nothing is shown when there are none. */}
-          <RelatedCourses items={c.related} className="mt-14" intro="Courses that build on what you learn here." />
+          <Recommendations location="course" sourceIds={[c.id]} initial={c.related} className="mt-14" />
         </div>
 
         <aside className="relative hidden lg:block" aria-label="Purchase">

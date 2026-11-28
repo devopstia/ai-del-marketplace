@@ -71,7 +71,9 @@ export interface CoursePlan {
    *  folder name under courses/ (resolved through its state.<env>.json); set directly, no revision review. */
   related?: RelatedPlan[];
 }
-export interface RelatedPlan { course: string; reason?: string }
+/** `label`: how it connects on the recommendation card (owner 2026-11-28): next | other-cloud | warm-up | tools | complements | explore; omit = automatic. */
+export const RELATED_LABELS = ['next', 'other-cloud', 'warm-up', 'tools', 'complements', 'explore'];
+export interface RelatedPlan { course: string; reason?: string; label?: string }
 /** The sharing-banner topic designs (apps/api/src/social/share-templates.ts). */
 export const SHARE_TEMPLATES = ['ai', 'aws', 'azure', 'terraform', 'kubernetes', 'devops', 'automation', 'software-dev', 'cybersecurity', 'general'];
 export interface SharePlan { template?: string; family?: 'pro' | 'marketplace' | 'enterprise'; headline?: string }
@@ -86,12 +88,12 @@ export function shareChange(want: SharePlan, have: { family: string | null; temp
 }
 
 /** Related plan slugs → course ids (from the other plans' state files). Unknown ones are reported, never guessed. */
-export function resolveRelated(related: RelatedPlan[], ids: Record<string, string | undefined>): { items: { courseId: string; reason?: string }[]; missing: string[] } {
-  const items: { courseId: string; reason?: string }[] = [];
+export function resolveRelated(related: RelatedPlan[], ids: Record<string, string | undefined>): { items: { courseId: string; reason?: string; label?: string }[]; missing: string[] } {
+  const items: { courseId: string; reason?: string; label?: string }[] = [];
   const missing: string[] = [];
   for (const r of related) {
     const id = ids[r.course];
-    if (id) items.push({ courseId: id, ...(r.reason ? { reason: r.reason } : {}) });
+    if (id) items.push({ courseId: id, ...(r.reason ? { reason: r.reason } : {}), ...(r.label ? { label: r.label } : {}) });
     else missing.push(r.course);
   }
   return { items, missing };
@@ -292,6 +294,7 @@ export function validatePlan(plan: CoursePlan): { errors: string[]; warnings: st
     if (c.share.family && !['pro', 'marketplace', 'enterprise'].includes(c.share.family)) errors.push(`share.family "${c.share.family}" is not pro, marketplace or enterprise`);
     len(c.share.headline, 90, 'share.headline');
   }
+  for (const r of plan.related ?? []) if (r.label && !RELATED_LABELS.includes(r.label)) errors.push(`related "${r.course}": label "${r.label}" is not one of ${RELATED_LABELS.join(', ')}`);
   const folders = new Set<string>();
   const intros: string[] = [];
   const keys = new Set<string>();

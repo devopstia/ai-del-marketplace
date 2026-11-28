@@ -4,16 +4,16 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { Award, BookOpen, CalendarClock, Download, FileText, MessageSquareText, PlayCircle, Receipt } from "lucide-react";
 import { api, errMsg } from "@/lib/api";
 import { API_URL } from "@/lib/config";
-import { list, obj, toLearningItem, toRelatedCourse } from "@/lib/normalize";
+import { list, obj, toLearningItem } from "@/lib/normalize";
 import { date, moneyExact } from "@/lib/format";
-import type { LearningItem, RelatedCourse } from "@/lib/types";
+import type { LearningItem } from "@/lib/types";
 import { useAuth } from "@/components/AuthProvider";
 import { CourseCover } from "@/components/CourseCover";
 import { LoopMeter } from "@/components/LoopMeter";
 import { PageHead } from "@/components/shell/AppShell";
 import { resumeHref, useNow } from "@/components/student/MyCourses";
 import { ProgramNote } from "@/components/promo/FullProgram";
-import { RelatedCourses } from "@/components/RelatedCourses";
+import { Recommendations } from "@/components/Recommendations";
 import { KpiStrip } from "@/components/dashboard/KpiStrip";
 import { Panel } from "@/components/dashboard/Panel";
 import { TimeChart } from "@/components/dashboard/TimeChart";
@@ -60,14 +60,11 @@ export default function StudentDashboard() {
   const [d, setD] = useState<Dash | null>(null);
   const [err, setErr] = useState<string | null>(null);
   const [toReview, setToReview] = useState<{ slug: string; title: string }[]>([]);
-  // "Continue your learning journey" (owner 2026-11-28): related courses of the courses you own, never ones you own.
-  const [related, setRelated] = useState<RelatedCourse[]>([]);
   const load = useCallback(() => {
     api("/me/dashboard").then((r) => setD(toDash(r))).catch((e) => setErr(errMsg(e)));
   }, []);
   useEffect(() => {
     load();
-    api("/me/related-courses").then((r) => setRelated(list(r, "items").map(toRelatedCourse).filter((x) => !x.owned))).catch(() => {});
     api("/me/reviews").then((r) => setToReview((obj(r).toReview as { slug: string; title: string }[]) ?? [])).catch(() => {});
   }, [load]);
 
@@ -211,7 +208,7 @@ export default function StudentDashboard() {
                 ) : <EmptyNote>Quizzes after lessons show your score here.</EmptyNote>}
               </Panel>
                 {/* One recommendation block at a time: your next courses when there are any, else DEL's full program. */}
-                {related.length ? <RelatedCourses items={related} variant="compact" /> : <ProgramNote placement="student-dashboard" />}
+                <Recommendations location="student" variant="compact" fallback={<ProgramNote placement="student-dashboard" />} />
               </div>
             </div>
           ) : null}

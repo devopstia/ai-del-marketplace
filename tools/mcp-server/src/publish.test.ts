@@ -274,6 +274,9 @@ test('related courses: plan slugs resolve through state ids, in order; unknown o
   const r = resolveRelated([{ course: 'ai-for-devops-aws', reason: 'Go deeper on AWS' }, { course: 'not-uploaded' }, { course: 'n8n-automation' }], { 'ai-for-devops-aws': 'id-aws', 'n8n-automation': 'id-n8n' });
   assert.deepEqual(r.items, [{ courseId: 'id-aws', reason: 'Go deeper on AWS' }, { courseId: 'id-n8n' }]);
   assert.deepEqual(r.missing, ['not-uploaded']);
+  // How it connects (owner 2026-11-28): the label travels with the relation; omitted = automatic.
+  const l = resolveRelated([{ course: 'ai-for-devops-azure', label: 'other-cloud' }], { 'ai-for-devops-azure': 'id-az' });
+  assert.deepEqual(l.items, [{ courseId: 'id-az', label: 'other-cloud' }]);
 });
 
 test('sharing banner: only what the plan sets and the course lacks is sent; bad values are plan errors', () => {

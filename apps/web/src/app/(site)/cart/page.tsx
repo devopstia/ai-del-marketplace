@@ -16,6 +16,7 @@ import { useAuth } from "@/components/AuthProvider";
 import { useToast } from "@/components/Toast";
 import { PaymentsClosed, TestModeNotice, usePaymentsMode } from "@/components/TestModeNotice";
 import { courseBy } from "@/lib/brand";
+import { Recommendations } from "@/components/Recommendations";
 
 function CanceledNotice() {
   const canceled = useSearchParams().get("canceled");
@@ -28,6 +29,8 @@ export default function CartPage() {
   const toast = useToast();
   const [cart, setCart] = useState<Cart | null>(null);
   const [err, setErr] = useState<string | null>(null);
+  // Adding a recommended course reloads the cart list (owner 2026-11-28: never added automatically).
+  const [reload, setReload] = useState(0);
 
   // Signed in: the account's cart. Guest: the course ids kept in this browser, priced by the API.
   useEffect(() => {
@@ -43,7 +46,7 @@ export default function CartPage() {
       for (const id of (o.unavailableIds as string[]) ?? []) removeGuest(id);
       setCart({ items, totalCents: Number(o.totalCents ?? 0), currency: String(o.currency ?? "usd") });
     }).catch((e) => setErr(errMsg(e)));
-  }, [me, loading]);
+  }, [me, loading, reload]);
 
   async function remove(courseId: string) {
     try {
@@ -111,6 +114,7 @@ export default function CartPage() {
           </aside>
         </div>
       ) : null}
+      {cart && cart.items.length ? <Recommendations location="cart" sourceIds={cart.items.map((i) => i.courseId)} className="mt-14 border-t border-line pt-10" onAdded={() => setReload((n) => n + 1)} /> : null}
     </div>
   );
 }

@@ -18,7 +18,7 @@ import { NotesPanel } from "./NotesPanel";
 import { VideoSearchPanel } from "./VideoSearchPanel";
 import { AskPanel } from "./AskPanel";
 import { StudyNotesPanel } from "./StudyNotesPanel";
-import { NextCourses } from "./NextCourses";
+import { ModuleCourse, NextCourses } from "./NextCourses";
 import { ReviewPanel, toReviewInfo, type ReviewInfo } from "./ReviewPanel";
 import { CompletionMoment } from "./CompletionMoment";
 import { RatingInline } from "@/components/Stars";
@@ -434,7 +434,9 @@ export function LearnPlayer({ slug, lectureId: initialLecture }: { slug: string;
                   {lecture?.hasResources ? <p className="mt-4 text-sm text-ink-2">This lesson has lab files: open <button type="button" className="link" onClick={() => setTab("resources")}>Lab files</button> to download them.</p> : null}
                   <p className="mt-6 hidden text-sm text-muted sm:block">Keyboard: Space or K to play and pause, J and L to skip 10 seconds, F for full screen, C for captions.</p>
                   {/* The course's final lesson: related courses, if the course has any (owner 2026-11-28). */}
-                  {!next && lecture ? <NextCourses slug={slug} /> : null}
+                  {!next && lecture ? <NextCourses courseId={course.id} /> : null}
+                  {/* A finished module that comes from another full course: that course, once (owner 2026-11-28). */}
+                  {next && lecture && sectionOf && sectionOf.lectures.every((l) => l.completed) ? <ModuleCourse courseId={course.id} sectionId={sectionOf.id} /> : null}
                 </div>
               ) : null}
               {activeTab === "content" ? <div className="-mx-4 border-t border-line lg:hidden">{outline}</div> : null}
