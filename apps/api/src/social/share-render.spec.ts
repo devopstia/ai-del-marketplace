@@ -233,7 +233,7 @@ describe('DevSecOps banners (owner 2026-11-28)', () => {
     ['devsecops-azure', 'AI-Powered DevSecOps on Azure: From Beginner to Advanced', false],
   ] as const)('%s renders in design 3, under 300 KB, text in the safe area, free badge only when free', async (key, title, free) => {
     const t = SHARE_TEMPLATES.find((x) => x.key === key)!;
-    const input = courseBannerInput({ title, headline: title.split(':')[0], subtitle: free ? 'Protect, detect and respond: security basics for DevOps and AI work.' : 'Secure pipelines, scanning, signing and policy as code, with AI that helps and humans who decide.', topic: 'DevSecOps', free, lessons: 0, durationSec: 0, others: [], chips: [] }, 'pro', t);
+    const input = courseBannerInput({ title, headline: title.split(':')[0], subtitle: free ? 'Protect, detect and respond, for DevOps and AI.' : 'Secure pipelines, scanning, signing and policy as code, with AI that helps and humans who decide.', topic: 'DevSecOps', free, lessons: 0, durationSec: 0, others: [], chips: [] }, 'pro', t);
     const { svg, boxes } = bannerSvg(input);
     expect(inside(boxes)).toEqual([]);
     if (free) expect(svg).toContain('FREE COURSE'); else expect(svg).not.toContain('FREE COURSE');
