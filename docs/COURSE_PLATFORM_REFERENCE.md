@@ -196,3 +196,10 @@ covers `editorial-terraform-aws/-azure`, set per course), `kubernetes` (K9s: cov
 Planned lessons (owner 2026-11-28): plan lessons `{ folder, title, summary, planned: true }` are created as real lessons
 before their folder exists; the run that finds the video attaches it, with its materials, to the same lesson id. Launch
 needs every lesson's video.
+
+
+## Cover design playbook (owner 2026-11-28)
+The approved look for new courses and series is the K9s / AI for Everyone night-blueprint style (AGENTS rule 17, "How to
+design covers"). Templates to copy from: `blueprint-k9s-orange` (colour-led), `blueprint-k9s` (glow), `blueprint-aie-0…7`
+(a series of eight, each with its own palette `aie-<n>`, subject drawing and chips). Light editorial (`editorial-terraform-*`)
+is the alternative. A series never shares one cover. Show the owner a rendered HTML grid of the whole series before release.

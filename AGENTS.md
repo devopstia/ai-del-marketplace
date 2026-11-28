@@ -99,6 +99,22 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
       VS Code, n8n…) unless the owner confirms permission. New technology: add a palette, a motif drawn in ±100 units
       and a `blueprint-<tech>` plus an `editorial-<tech>` template with its category slugs (docs/COURSE_PLATFORM_REFERENCE.md › Covers).
 
+    - **How to design covers for new courses or series (owner 2026-11-28, learned the hard way; follow it first time).**
+      The owner's reference is the K9s cover (`blueprint-k9s-orange`, `blueprint-k9s`) and the AI for Everyone set
+      (`blueprint-aie-0…7`, sample https://claude.ai/artifact/3BRHpHnauCzHJ9noje4xjm). Start from the **night-blueprint
+      pattern**: deep ink ground; a glow in the course's own colour (alternate a soft glow and a colour-led ground across a
+      series); fading blueprint grid; circuit lines with end dots; top-left pills (topic label + FREE COURSE when free); a
+      large white title with the subtitle under it ("X: Y" split); short accent rule; DEL mark bottom-left; on the right a
+      **bright framed drawing of the course's subject** in its colour (like the K9s terminal window) with a row of small
+      chips/key caps naming what the learner does. Every course in a series gets **its own colour and its own subject
+      drawing**: never identical covers (the owner rejected eight courses sharing one cover). Original drawings only, no
+      third-party logos, text ≥ 4.5:1. The light editorial family stays the approved alternative (the owner chose it for
+      the Terraform courses), offered next to the blueprint version.
+      **Rejected, don't propose again:** warm illustrated "daylight", "colour card" and "sky path" families, path/step
+      badges on covers, and light-editorial colour variations as the main look for a series.
+      **Process:** render real covers with the cover code (not mock-ups), show the owner one HTML review page with the
+      whole series as a catalogue grid plus each cover large, recommend one, and release only after the owner's OK.
+
 18. **Installable app (PWA)** (owner, 2026-11-25): the site must stay installable on phones and computers (docs/PWA.md).
     The service worker only shows the offline page and must never cache pages, API responses or videos. New pages work in
     the installed app: no reliance on browser chrome, fixed elements respect `env(safe-area-inset-*)`, phone inputs stay
