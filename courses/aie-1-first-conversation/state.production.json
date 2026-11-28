@@ -16,7 +16,8 @@
     "32-aie-1-first-conversation/09-assistant-or-agent": "e37f8876-4b50-4dc7-bf60-1ec26651e0c3"
   },
   "quizzes": {
-    "32-aie-1-first-conversation/01-ai-in-your-day": "16bfbc86-19a7-4bba-bb5f-780ea67859bd"
+    "32-aie-1-first-conversation/01-ai-in-your-day": "16bfbc86-19a7-4bba-bb5f-780ea67859bd",
+    "32-aie-1-first-conversation/04-short-history": "fa27e1aa-2a8c-4470-af80-1f3f8f5232c9"
   },
   "articles": {},
   "files": {
@@ -31,16 +32,31 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/4097d2fd-2a51-4e37-b3a1-5f72601cda0b/ai-is-already-in-your-day-phone-maps-spam-filters-recommendations-slides.pdf",
       "name": "ai-is-already-in-your-day-phone-maps-spam-filters-recommendations-slides.pdf",
       "at": "2026-11-28T13:09:00.673Z"
+    },
+    "171340720d47c6d4aa56429a8e6e438ab725455a5637f356b9e5e33328aa3620": {
+      "kind": "video",
+      "assetId": "38a8c258-17a2-4677-ac70-f537b7bb2fbd",
+      "name": "from-rules-to-chat-assistants-a-short-history.mp4",
+      "at": "2026-11-28T15:57:05.372Z"
+    },
+    "d25a64ec341c5d22b508bdcdddd847cd1805857686bc7f5074bc78c59c7e8f97": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/166afcde-a22a-4c10-a0ea-35ff02ce1164/from-rules-to-chat-assistants-a-short-history-slides.pdf",
+      "name": "from-rules-to-chat-assistants-a-short-history-slides.pdf",
+      "at": "2026-11-28T15:57:06.443Z"
     }
   },
   "courseId": "7a760ba0-46d8-4049-9d80-47ab715c37d5",
   "captions": {
-    "3263f2b4-fab4-4438-8d92-28b830b52e88": "63c6c295457af76bb9cad23ce6e432cc17bf851536097913109cb2196b5b9f70"
+    "3263f2b4-fab4-4438-8d92-28b830b52e88": "63c6c295457af76bb9cad23ce6e432cc17bf851536097913109cb2196b5b9f70",
+    "38a8c258-17a2-4677-ac70-f537b7bb2fbd": "b7df2d5153836cb181aa53fbc22a9f0448d24626244dd13d2e0483ff5c4e7e26"
   },
   "resources": {
-    "32-aie-1-first-conversation/01-ai-in-your-day#slides": "4d227b924b5c8466b9f17e06fb793931ba0060070f3eee04b2b72a52e20d84d0"
+    "32-aie-1-first-conversation/01-ai-in-your-day#slides": "4d227b924b5c8466b9f17e06fb793931ba0060070f3eee04b2b72a52e20d84d0",
+    "32-aie-1-first-conversation/04-short-history#slides": "d25a64ec341c5d22b508bdcdddd847cd1805857686bc7f5074bc78c59c7e8f97"
   },
   "quizFiles": {
-    "32-aie-1-first-conversation/01-ai-in-your-day": "14753ed3b5ebe33a97f311c3d3a684bb4a1163011962c2915c8021bc87982cdf"
+    "32-aie-1-first-conversation/01-ai-in-your-day": "14753ed3b5ebe33a97f311c3d3a684bb4a1163011962c2915c8021bc87982cdf",
+    "32-aie-1-first-conversation/04-short-history": "649740bfdcf7b492a3ea2baa0e5279e4426a0f0fd2572697e49eec9f9e2bb4af"
   }
 }

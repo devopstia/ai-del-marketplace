@@ -26,7 +26,8 @@
     "28-k9s/04-k9s-04-filter-namespaces-contexts": "33cf9d30-1a3b-4aeb-b4f5-23fc18749990",
     "28-k9s/05-k9s-05-inspect-and-manage": "9a26b796-2c6a-4990-b4a0-e7307448f534",
     "28-k9s/06-k9s-06-logs-shell-portforward": "63bd1694-548f-4124-8a45-9a9cfa21fe20",
-    "28-k9s/07-k9s-07-troubleshooting": "4e0ea5d2-6b67-4013-84cd-86e9092d18e1"
+    "28-k9s/07-k9s-07-troubleshooting": "4e0ea5d2-6b67-4013-84cd-86e9092d18e1",
+    "28-k9s/08-k9s-08-monitoring": "a07a4659-f73c-4b03-afff-7482da1e7674"
   },
   "articles": {},
   "files": {
@@ -161,6 +162,30 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/0bc384be-21ae-4e32-a5f5-cc1eac7035ce/troubleshoot-kubernetes-with-k9s-k9s-troubleshooting-pdf-letter.pdf",
       "name": "troubleshoot-kubernetes-with-k9s-k9s-troubleshooting-pdf-letter.pdf",
       "at": "2026-11-28T13:05:55.442Z"
+    },
+    "6758a0138659b07b9bfb951079ce18a5a63814cc3d8fd4945964c67fe679c942": {
+      "kind": "video",
+      "assetId": "867a953b-6038-4139-a404-9d8fc962da46",
+      "name": "search-filter-and-sort-namespaces-and-contexts.mp4",
+      "at": "2026-11-28T15:55:59.731Z"
+    },
+    "9226be6fc8a6a26128cd92361d96ff013d8cdd06706a539d4281c7620cbf1f97": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/20329b74-f96c-4ce3-948d-1bc318d95659/search-filter-and-sort-namespaces-and-contexts-slides.pdf",
+      "name": "search-filter-and-sort-namespaces-and-contexts-slides.pdf",
+      "at": "2026-11-28T15:56:01.391Z"
+    },
+    "4d1aed8ce72ef1b88df4f7a4acbd15c88741f2e4da3562a1a3bc8428e69ce5fd": {
+      "kind": "video",
+      "assetId": "1cad4a6a-1479-48b1-8d9f-3567189b4b0a",
+      "name": "cpu-and-memory-in-k9s.mp4",
+      "at": "2026-11-28T15:56:17.177Z"
+    },
+    "193b97603ffb68d0417945709a86f3914e3e8e4191aafd8458c2d6ef14fbf057": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/a0a0c212-3936-491b-807c-04683721e446/cpu-and-memory-in-k9s-slides.pdf",
+      "name": "cpu-and-memory-in-k9s-slides.pdf",
+      "at": "2026-11-28T15:56:18.517Z"
     }
   },
   "courseId": "31dfccb2-606b-492c-8e7a-81b197b3826e",
@@ -171,7 +196,9 @@
     "09b75122-9f8d-4d64-b443-19fba8e0371d": "d08bdf845427b68ad9dd95aa4253721fb5b303559a89062e48e57d7d8a5820e0",
     "a88352d0-f80e-46e6-9404-aeb3d57e3a70": "ffe3cd7428986c3d3bbd3aca73d5267560f52a712ae0764e5d56ae1b98e384ae",
     "1734361d-3105-4a93-b4d3-5a18fafaf76f": "274122238152ffe853937b55f68ca7b083be20a908b565d79ed5868e57ea3382",
-    "d0d7f58c-2f02-40d4-bc9d-963bd1f48e64": "ed22ca7d03ed0705b15ff4998c754c5730a22244faf674c572454de5f729d3d1"
+    "d0d7f58c-2f02-40d4-bc9d-963bd1f48e64": "ed22ca7d03ed0705b15ff4998c754c5730a22244faf674c572454de5f729d3d1",
+    "867a953b-6038-4139-a404-9d8fc962da46": "d08bdf845427b68ad9dd95aa4253721fb5b303559a89062e48e57d7d8a5820e0",
+    "1cad4a6a-1479-48b1-8d9f-3567189b4b0a": "cca4a66d1c5ff5060dab1ef1db36d9e3fd3f8af0aade3935c5bd8e5d6b9685be"
   },
   "resources": {
     "28-k9s/01-k9s-01-install-and-lab#slides": "e78d47dd983771eb1444b16ff6a9d63313aab9cc380c4dfd76413609a975d909",
@@ -184,7 +211,7 @@
     "28-k9s/03-k9s-03-navigation#labs": "708136d049bff669ad284a0fa1b4ae467c6bdc97049f6178e00cd963d5c6dd7c",
     "28-k9s/03-k9s-03-navigation#extra:K9s Resource Navigation (PDF, A4)": "5785ae9462a1261122e424aabf2f5906d82810c35b5ea04d8b941051085d4a43",
     "28-k9s/03-k9s-03-navigation#extra:K9s Resource Navigation (PDF, Letter)": "be2103939ccf8223f5e79a66e95ebbb4ac62a2b6b4d4bbf0e8864b1c602101b4",
-    "28-k9s/04-k9s-04-filter-namespaces-contexts#slides": "409c73696b1df5f9eacb02054b3187526327eb82c81579dfa8331241f1f90e0a",
+    "28-k9s/04-k9s-04-filter-namespaces-contexts#slides": "9226be6fc8a6a26128cd92361d96ff013d8cdd06706a539d4281c7620cbf1f97",
     "28-k9s/04-k9s-04-filter-namespaces-contexts#labs": "708136d049bff669ad284a0fa1b4ae467c6bdc97049f6178e00cd963d5c6dd7c",
     "28-k9s/05-k9s-05-inspect-and-manage#slides": "22c9e3a4495163edc9cb8dee60b60d43453c8b671e90a44dbd4659356ac5dc72",
     "28-k9s/05-k9s-05-inspect-and-manage#labs": "708136d049bff669ad284a0fa1b4ae467c6bdc97049f6178e00cd963d5c6dd7c",
@@ -193,7 +220,9 @@
     "28-k9s/07-k9s-07-troubleshooting#slides": "e6269bdeac84de15abe35566d5a6f97a2b6d0be9f13a963f8e6dcd0dab82eb59",
     "28-k9s/07-k9s-07-troubleshooting#labs": "708136d049bff669ad284a0fa1b4ae467c6bdc97049f6178e00cd963d5c6dd7c",
     "28-k9s/07-k9s-07-troubleshooting#extra:K9s Troubleshooting (PDF, A4)": "da20c9780291a5f07602a60725de2613a29392c82fb66100bae087a79754066b",
-    "28-k9s/07-k9s-07-troubleshooting#extra:K9s Troubleshooting (PDF, Letter)": "9fa36949966ee186dc39547ff6d7b2c8f2c46168694853159b42b2eade2e89a9"
+    "28-k9s/07-k9s-07-troubleshooting#extra:K9s Troubleshooting (PDF, Letter)": "9fa36949966ee186dc39547ff6d7b2c8f2c46168694853159b42b2eade2e89a9",
+    "28-k9s/08-k9s-08-monitoring#slides": "193b97603ffb68d0417945709a86f3914e3e8e4191aafd8458c2d6ef14fbf057",
+    "28-k9s/08-k9s-08-monitoring#labs": "708136d049bff669ad284a0fa1b4ae467c6bdc97049f6178e00cd963d5c6dd7c"
   },
   "quizFiles": {
     "28-k9s/01-k9s-01-install-and-lab": "eb69502feaa3a84f8dfd13043bbf2747c00b37fe8d09a8ac88ab6a9a5853dbe2",
@@ -202,6 +231,7 @@
     "28-k9s/04-k9s-04-filter-namespaces-contexts": "f43a10f3901629fc8d5a21e438483715c1e0704aebdfdad9c9f79dc2da5963e5",
     "28-k9s/05-k9s-05-inspect-and-manage": "ffcf3bb0ee766b027bef3a41020f26bf30c53c244b199640406f0441fb58b42e",
     "28-k9s/06-k9s-06-logs-shell-portforward": "67a96a5735debaa9cf34c652ea5dc2dcef70f713e37993fed216f463f508c2a9",
-    "28-k9s/07-k9s-07-troubleshooting": "14e0271c6cf5ffd8eb859391e42a53e423af8d4484f95762e42feea5237b9ec5"
+    "28-k9s/07-k9s-07-troubleshooting": "14e0271c6cf5ffd8eb859391e42a53e423af8d4484f95762e42feea5237b9ec5",
+    "28-k9s/08-k9s-08-monitoring": "941996dccad0f2466b5b1ff656023a117497e555cc232400549b8daa549c27e5"
   }
 }

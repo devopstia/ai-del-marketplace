@@ -1,0 +1,108 @@
+{
+  "sections": {
+    "Inside the official exam": "f78dcd36-5658-4d6c-8c04-e393d72f51c6",
+    "Domain 1: FM integration, data management and compliance (31%)": "b6b6b93e-e603-4b39-8df1-ad25bf8bbdc5",
+    "Domain 2: Implementation and integration (26%)": "46e7cbde-3c51-40bf-a131-153e839f8e5c",
+    "Domain 3: AI safety, security and governance (20%)": "c2fe485d-8d39-425a-a9d7-adf04c780fdd",
+    "Domain 4: Operational efficiency and optimization (12%)": "3b2e4f4d-b8c4-484e-aafe-077c5a574fb1",
+    "Domain 5: Testing, validation and troubleshooting (11%)": "adb62c7e-cad4-4b10-a101-e9f4adb5adb5",
+    "Final preparation": "7f7093fa-c9ea-447e-9c01-f7591bfce0ef"
+  },
+  "lessons": {
+    "48-prep-aip-c01/00-paip-cert-and-audience": "1734f777-61b7-497a-8d19-be419a1021d7",
+    "48-prep-aip-c01/01-paip-objectives-domains": "2ff0eb26-5324-4c32-b23c-75b8e6ee83e5",
+    "48-prep-aip-c01/02-paip-format-registration-resources": "0d51a402-691e-4a94-a2a9-2abf04ab1085",
+    "48-prep-aip-c01/03-paip-course-map": "0eb4bd04-78d8-4be0-af75-5f20b05fbc45",
+    "48-prep-aip-c01/04-paip-genai-architecture": "0f7c9c83-85cd-4a1e-8020-bb54b8941b88",
+    "48-prep-aip-c01/05-paip-fm-selection-resilience": "e93db641-9134-4643-866b-948eb112ea73",
+    "44-aiops-aws/12-aia-cloud-registry-lab": "25f49b95-43ad-4c73-adeb-3f3ec5922426",
+    "48-prep-aip-c01/06-paip-fm-customization-lifecycle": "ca330e7e-450c-47ce-90be-376e8d6d0f80",
+    "48-prep-aip-c01/07-paip-data-validation-processing": "283c1f37-203d-44fe-9b47-7e9c4e1bb01e",
+    "16-cloud-labs/08-aws-rag-live": "7e6e2bd0-f8cf-4b62-a72d-ecd1a12325b4",
+    "48-prep-aip-c01/08-paip-vector-store-design": "ef4e3b31-8a28-4bc4-9384-2ab1e6fbfcb3",
+    "02-ai-foundations/08-tm8-rag-search-answer": "c325d7da-1774-479c-a153-362c3e111b7b",
+    "48-prep-aip-c01/09-paip-query-handling": "019b1da0-d1fc-4397-afef-fba768cda011",
+    "26-llmops/06-llmops-06-prompt-versions": "bf9a684b-1ab0-4c70-ab02-05c6132de073",
+    "48-prep-aip-c01/10-paip-prompt-governance-bedrock": "c276c5cf-bff5-4968-986f-be9c24d81658",
+    "48-prep-aip-c01/11-paip-agentic-on-aws": "b2d9519f-3f43-41cc-bbef-e7da5bc85b57",
+    "48-prep-aip-c01/12-paip-multi-agent-human-loop": "681a1aa3-bdd9-4859-b600-908c086ed991",
+    "20-mcp/03-m3-first-mcp-server-live": "66a6830c-44c6-42b8-a81c-c9e9a2c2c5a3",
+    "48-prep-aip-c01/13-paip-fm-deployment": "d0cdf663-cea9-42e6-9a47-46d0f28e1fa2",
+    "48-prep-aip-c01/14-paip-enterprise-integration": "5d8fab9d-ea1a-4c64-bde2-cb6d58ca01df",
+    "48-prep-aip-c01/15-paip-bedrock-apis-streaming": "1f7d6944-96c5-40ac-8e4e-87e3a8605336",
+    "48-prep-aip-c01/16-paip-app-integration-tools": "d4ebe1cf-46f9-405f-964e-c0fa9f98d7b4",
+    "44-aiops-aws/03-aia-managed-guardrails": "c1f808b0-fd3b-41aa-9e4c-6e1d86d21cab",
+    "48-prep-aip-c01/17-paip-safety-in-depth": "e620256d-a80a-4ba8-a0d4-7bd146fc3f64",
+    "48-prep-aip-c01/18-paip-data-security-privacy": "0f4434fa-c6cf-4c52-8bcb-22e2773bd15a",
+    "48-prep-aip-c01/19-paip-governance-compliance": "f661a565-f08d-4c51-98be-4b6aa116f1d5",
+    "48-prep-aip-c01/20-paip-responsible-ai-practice": "56c1b17a-e867-449a-874b-db30206b55a9",
+    "26-llmops/15-llmops-15-cost-reliability-litellm": "e01f0003-0af3-462e-a212-8dc5c0e28399",
+    "48-prep-aip-c01/21-paip-cost-throughput": "9ce7c247-1789-45bf-805a-26f3caa866ba",
+    "48-prep-aip-c01/22-paip-latency-performance": "1fa3e4c6-69ab-4cf9-ac2b-5035517d3ffe",
+    "26-llmops/11-llmops-11-bedrock-cloudwatch": "98c21a2c-7e17-4fec-9049-4531d22810ef",
+    "48-prep-aip-c01/23-paip-genai-observability": "e75d0ae7-8839-435a-b5f6-4253c836acde",
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "97b71509-98f5-442a-9c0a-6e9839664f7c",
+    "48-prep-aip-c01/24-paip-evaluation-systems": "0272317e-ef21-483f-b0fe-a9af8ad50828",
+    "48-prep-aip-c01/25-paip-troubleshooting-genai": "5b3cd935-0a8b-4ba8-9bfd-10f84982d31c",
+    "48-prep-aip-c01/mock-exams/mock-1": "a1ffd603-0c11-485f-82a8-1d117629ee87",
+    "48-prep-aip-c01/mock-exams/mock-2": "a3331612-9e7d-4985-9691-80048d9f3a76",
+    "48-prep-aip-c01/mock-exams/mock-3": "2e8ce175-66bd-4bfd-895f-c7fca7b21543",
+    "48-prep-aip-c01/mock-exams/mock-4": "ba44a1ce-1ef6-4115-a828-61929171c18a",
+    "48-prep-aip-c01/mock-exams/random-practice": "b3227ac3-d58f-4c03-ba4f-8978f62f1cfe",
+    "48-prep-aip-c01/26-paip-readiness-review": "ea75dce7-9fd1-4347-8257-5d1c5ecd6f76"
+  },
+  "quizzes": {
+    "16-cloud-labs/08-aws-rag-live": "418d003a-e899-4e23-8800-f179b70a175e",
+    "02-ai-foundations/08-tm8-rag-search-answer": "2bc0f609-d499-4a4b-8a22-2a374689cd81",
+    "26-llmops/06-llmops-06-prompt-versions": "4c8f43a1-2295-4ed0-902f-c6f194ff5cd7",
+    "20-mcp/03-m3-first-mcp-server-live": "1b41cb24-f5dc-483f-80da-f708614b19d5",
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "6e9629c7-6cf7-4542-90b3-bafd2bb43d0e"
+  },
+  "articles": {},
+  "files": {
+    "7f776458e662fa95ec1d372c1304c605a9ec40765430b7cf9a4dfea62d88f555": {
+      "kind": "video",
+      "assetId": "f9729cff-7398-4a28-9eab-722f8b424d33",
+      "name": "llm-evaluation-explained-golden-sets-llm-as-judge-and-hallucination-tests.mp4",
+      "at": "2026-11-28T15:52:50.714Z"
+    },
+    "725846fae60b8a436c7842a62acb15b7e731af4c9071d82a037fcef385b80eac": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e7574db9-fc1c-4103-94bd-4f4d3163fa82/resources/75e6dc7d-fca2-4982-8bf6-e60355b2684c/llm-evaluation-explained-golden-sets-llm-as-judge-and-hallucination-tests-slides.pdf",
+      "name": "llm-evaluation-explained-golden-sets-llm-as-judge-and-hallucination-tests-slides.pdf",
+      "at": "2026-11-28T15:52:52.420Z"
+    },
+    "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e7574db9-fc1c-4103-94bd-4f4d3163fa82/resources/69dc9d96-52fa-4ee8-8749-88c75ffcba65/llm-evaluation-explained-golden-sets-llm-as-judge-and-hallucination-tests-lab.zip",
+      "name": "llm-evaluation-explained-golden-sets-llm-as-judge-and-hallucination-tests-lab.zip",
+      "at": "2026-11-28T15:52:52.675Z"
+    }
+  },
+  "courseId": "e7574db9-fc1c-4103-94bd-4f4d3163fa82",
+  "captions": {
+    "55e1844e-cba4-4a3a-814b-3c833ad4b64a": "a18ab9b0cd551de311887009c54f26ba5cc4774264d007aed28701996bb486bd",
+    "a1cece0d-3b69-4e18-b755-d8bc44ecdb36": "71c817c5c5cab6badd5a11c5ef99f30144770bca13ff0051ab1e53b95fd50b00",
+    "989e6720-9d13-4500-9977-196d5a261d16": "11778561b8e4ffa75d4096fbcad9c600eb824e493ecbb3d5b2e1470a34b78480",
+    "9af0f2a8-077a-4f49-9c0f-dce318384572": "b88f9b8fa4fef26b696ed34786fc9e7b5d8f07eb33e5af4e61250f6b401522f6",
+    "f9729cff-7398-4a28-9eab-722f8b424d33": "957cbd4bbc91641a839d20da11d75d0ce14ab32a4bffd07f7f15ce1c8faed92d"
+  },
+  "resources": {
+    "16-cloud-labs/08-aws-rag-live#slides": "98dd564750a33d83b824ad49e75993b394f22a85e936d1144464d957ffcfd0e2",
+    "16-cloud-labs/08-aws-rag-live#labs": "893f735ddd951a5a6a78395633b2ee3d9cb340019d6daefb16d8de87cd632733",
+    "02-ai-foundations/08-tm8-rag-search-answer#slides": "c0060c665d6ff40d1ed610d0edf87332006336001a3f22cd2c84e75a4e88623d",
+    "26-llmops/06-llmops-06-prompt-versions#slides": "ea977d59ddea23b0aa245dd5b064aa64064df5f25252cac06249ffdf21a82bce",
+    "26-llmops/06-llmops-06-prompt-versions#labs": "844bdeb552d3cb7b5b8a5aa7ac1bf12e89981249d57093d85b7cd75cfa11ccc2",
+    "20-mcp/03-m3-first-mcp-server-live#slides": "17589d2bba1a12439e16c6227ecac98896d5120fe589a3f18d3ebc8c45cb580b",
+    "20-mcp/03-m3-first-mcp-server-live#labs": "0214f9a6a215648919db05d6204af38f5e5b6afb51cd0e0640ddea541e542fd2",
+    "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "725846fae60b8a436c7842a62acb15b7e731af4c9071d82a037fcef385b80eac",
+    "26-llmops/07-llmops-07-evaluation-promptfoo#labs": "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986"
+  },
+  "quizFiles": {
+    "16-cloud-labs/08-aws-rag-live": "6116bbd8b53029ac64654c0c16d84d8fc77df0807c77352cfc0a4b2cd69a318d",
+    "02-ai-foundations/08-tm8-rag-search-answer": "9a698c1a6a154d1033a4bb07bba4d2dce991c203b1087913ee52d112fcdd8802",
+    "26-llmops/06-llmops-06-prompt-versions": "a08ffd42b6079f4c1da06bfe8de8d3ecdc94cc84042612c39e2d30eecbce082e",
+    "20-mcp/03-m3-first-mcp-server-live": "5a730c17e7d7bd485b73e91c74dd839e0f87e2e4e1f04c7beeff6e8c6d938214",
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "71d3e6ec13e3e1e7861faa09cd6bfe2f98e4db96e5b2b5ee47e95ba3a519a0e0"
+  }
+}

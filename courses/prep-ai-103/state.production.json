@@ -1,0 +1,74 @@
+{
+  "sections": {
+    "Inside the official exam": "a785612c-d9ce-446a-8e0a-2a15240ceda2",
+    "Plan and manage an Azure AI solution (25–30%)": "8b946962-cc7f-447e-a47e-e41f9f5a49d7",
+    "Implement generative AI and agentic solutions (30–35%)": "b88a1761-c346-448f-8973-800933ae1deb",
+    "Implement computer vision solutions (10–15%)": "7f7bdb65-cfc8-4426-95eb-e45ac769c507",
+    "Implement text analysis solutions (10–15%)": "9aced227-5cf8-4b08-948c-fdd1193d6289",
+    "Implement information extraction solutions (10–15%)": "ba3acbeb-eb9d-406f-a94f-0cfda0d89bf9",
+    "Final preparation": "03c4ba5a-9c4a-4650-90c7-01160d805d58"
+  },
+  "lessons": {
+    "49-prep-ai-103/00-p103-cert-and-audience": "4a6a8961-7b92-46f0-bb6e-1c59de725504",
+    "49-prep-ai-103/01-p103-objectives-domains": "253799ad-f362-44a9-94d2-afa2dd3ff0ae",
+    "49-prep-ai-103/02-p103-format-registration-resources": "71cd00e7-b87a-4156-b3d9-3e9b78e5b205",
+    "49-prep-ai-103/03-p103-course-map": "d37be5e1-4f00-4cf9-9806-e6e7feb6afe3",
+    "17-cloud-ai/11-azure-ai-foundry-explained": "a1f8bb55-b393-49ae-8be9-0f189086ef6f",
+    "16-cloud-labs/07-azure-rag-live": "47ac2cd0-e595-4957-87a7-8316862dfc2f",
+    "49-prep-ai-103/04-p103-agent-services-choice": "dafb5fbd-54e2-4334-bca8-d9946c01379b",
+    "49-prep-ai-103/05-p103-deploy-configure": "6444c6da-d258-4b19-844c-93aef3f71701",
+    "49-prep-ai-103/06-p103-manage-monitor": "5c15a68c-1565-4ce2-84f8-f558ede27dd6",
+    "49-prep-ai-103/07-p103-secure-ai": "1f92e688-5a87-4638-b8b6-4f447b5a3a5f",
+    "49-prep-ai-103/08-p103-responsible-ai-foundry": "3dd767d4-c449-4b7a-83fc-3b7b03c1976b",
+    "16-cloud-labs/05-foundry-chat-live": "bb285476-845a-4185-b794-b54aa13e52ff",
+    "49-prep-ai-103/09-p103-generative-apps": "aa3b67e8-b6f0-4915-9a93-8a781a473abc",
+    "49-prep-ai-103/10-p103-build-agents": "6e1e7d77-834b-47b5-8ca0-3b4e5bf88765",
+    "49-prep-ai-103/11-p103-multi-agent-safeguards": "a4d112dc-89f5-4421-9b54-6d5a6966eb64",
+    "26-llmops/06-llmops-06-prompt-versions": "ae08cf1d-4cfe-4976-b90f-b3fb038fc238",
+    "49-prep-ai-103/12-p103-optimize-operationalize": "f3839441-5eb2-4a37-81dd-4da4ac94c073",
+    "49-prep-ai-103/13-p103-image-video-generation": "03ef6cca-dda7-49dd-b046-35cbd74a773e",
+    "49-prep-ai-103/14-p103-multimodal-understanding": "9ed3319b-496d-481e-9767-d6f5ded48c00",
+    "49-prep-ai-103/15-p103-content-understanding-video": "b935c15d-e447-4f48-b189-825fcb8d0ce9",
+    "49-prep-ai-103/16-p103-responsible-multimodal": "3c80fa50-26f1-402a-a520-e99cf5a296de",
+    "49-prep-ai-103/17-p103-text-analysis": "b8d7c433-a17a-4ece-8b56-8ad547ebeece",
+    "49-prep-ai-103/18-p103-speech": "181efd20-fe3b-4984-8ae7-e67ae6a74bd4",
+    "49-prep-ai-103/19-p103-retrieval-pipelines": "f1f3b968-9dd3-45ab-b6c9-584335f0e37f",
+    "49-prep-ai-103/20-p103-document-extraction": "aad42e87-4bc9-4512-95f8-35f147036333",
+    "49-prep-ai-103/mock-exams/mock-1": "923f8279-9aa3-4bb3-af45-e5d844c3e587",
+    "49-prep-ai-103/mock-exams/mock-2": "e276dd37-04b7-49c7-9f8e-23c1be0b5a17",
+    "49-prep-ai-103/mock-exams/mock-3": "5b2f685a-ccb3-4b84-b641-f7a464d55ebe",
+    "49-prep-ai-103/mock-exams/mock-4": "3381cd4f-61a8-4585-a623-cc47ef79b273",
+    "49-prep-ai-103/mock-exams/random-practice": "9406d458-16b6-40e1-8630-9902bb1a682d",
+    "49-prep-ai-103/21-p103-readiness-review": "71329210-693e-4356-ae0a-82520ead1fff"
+  },
+  "quizzes": {
+    "17-cloud-ai/11-azure-ai-foundry-explained": "ce51574c-c299-4378-ab3d-97a75ffc7dfe",
+    "16-cloud-labs/07-azure-rag-live": "a6cf59d8-92e7-4b44-9452-11ba56c2979d",
+    "16-cloud-labs/05-foundry-chat-live": "903d41a7-d9e7-453a-a680-318edbf523e4",
+    "26-llmops/06-llmops-06-prompt-versions": "b6ad9824-ced3-4ae9-aba4-96fb586e5012"
+  },
+  "articles": {},
+  "files": {},
+  "courseId": "5c2cbfde-a1bb-4a6f-a2ef-60118c6db386",
+  "captions": {
+    "201d58d6-eba3-4193-9555-c6a57b3735a2": "7db179812d15d1fefb877f560709c3037a693203b1007b6f8c0f7fdd5aaa1650",
+    "a2d201e6-f8b2-49cb-9d50-45c46154e334": "4452ff61efeeb7fe4bdae049951dcafe6410b727a46652fe5a3b526e49ec0d85",
+    "e0eb3be8-bb4e-449d-b438-42aa15cb812e": "76c86d10eb8af049d895c39915f4809c66d374549f98bb83fd0cf4d474c72e1d",
+    "989e6720-9d13-4500-9977-196d5a261d16": "11778561b8e4ffa75d4096fbcad9c600eb824e493ecbb3d5b2e1470a34b78480"
+  },
+  "resources": {
+    "17-cloud-ai/11-azure-ai-foundry-explained#slides": "732c6e79512625ff2abd2d150e997e3229e9dd7859e9e40db98cdd4a9f591f22",
+    "16-cloud-labs/07-azure-rag-live#slides": "fa8d073a5322ba06d24527ddb666d7c7b503a4ac793bba828b102fd3aeb4e233",
+    "16-cloud-labs/07-azure-rag-live#labs": "a699139ff1fe0f40e21cbb1e2d22afaccbdd5cdd05735f01d83932b756506373",
+    "16-cloud-labs/05-foundry-chat-live#slides": "cf927f1a0f50acb4ef430097b99707d0cbff03411c884c4316e830cfb2d06cfa",
+    "16-cloud-labs/05-foundry-chat-live#labs": "9628138f274fd2f2661e7e76639068d5f9768fa931e6d0d69cfa2d83af6263e3",
+    "26-llmops/06-llmops-06-prompt-versions#slides": "ea977d59ddea23b0aa245dd5b064aa64064df5f25252cac06249ffdf21a82bce",
+    "26-llmops/06-llmops-06-prompt-versions#labs": "844bdeb552d3cb7b5b8a5aa7ac1bf12e89981249d57093d85b7cd75cfa11ccc2"
+  },
+  "quizFiles": {
+    "17-cloud-ai/11-azure-ai-foundry-explained": "1698bac340ce00ab4f1597e84813b1f084debe0ed55ea6ce4b97e5c5096920bd",
+    "16-cloud-labs/07-azure-rag-live": "18a60c93b0d7f707911c935c786277a3aef1feabf1c3f0df34adeb4590004c5b",
+    "16-cloud-labs/05-foundry-chat-live": "f8c024d432777a1c99fe281f84ddb54cc41326cb4dd2f1655165e83dc5288be7",
+    "26-llmops/06-llmops-06-prompt-versions": "a08ffd42b6079f4c1da06bfe8de8d3ecdc94cc84042612c39e2d30eecbce082e"
+  }
+}

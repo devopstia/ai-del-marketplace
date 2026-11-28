@@ -54,7 +54,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aif-c01"
       ],
       "status": "ready"
     },
@@ -66,7 +67,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aif-c01"
       ]
     },
     "97e1d01fb12b68d3fdcfd9ae0ff3def04c44fed9fe1e4ea90597730c8b11a176": {
@@ -77,7 +79,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aif-c01",
+        "prep-ai-901"
       ],
       "status": "ready"
     },
@@ -89,7 +93,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aif-c01",
+        "prep-ai-901"
       ]
     },
     "c91ce9dae9816d8544d027689fcdba540cdc6ea5697f596be92994233b1bf496": {
@@ -191,7 +197,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-ai-901"
       ],
       "status": "ready"
     },
@@ -203,7 +210,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-ai-901"
       ]
     },
     "c00d39d1271d8c1fd4cd11343411ebb3a641c95f4380c13cf23204e3b1844604": {
@@ -214,7 +222,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aif-c01",
+        "prep-ai-901"
       ],
       "status": "ready"
     },
@@ -226,7 +236,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aif-c01",
+        "prep-ai-901"
       ]
     },
     "f02a2341cf282519535d498c57ef25db59a813d9190092e29bd59d251f982576": {
@@ -237,7 +249,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aif-c01"
       ],
       "status": "ready"
     },
@@ -249,7 +262,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aif-c01"
       ]
     },
     "c398f47c5db0028390b50992899d503b421b39d683bc63ac5dd1f12399f2bd0a": {
@@ -283,7 +297,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aif-c01"
       ],
       "status": "ready"
     },
@@ -295,7 +310,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aif-c01"
       ]
     },
     "5f971a924c8a90ec1e1cc964f3fe150f9c1f3ebfe51a534b27751e575ee460dc": {
@@ -306,7 +322,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aip-c01"
       ],
       "status": "ready"
     },
@@ -318,7 +335,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aip-c01"
       ]
     },
     "85dc5915e8247c17ef5c9c58da0ba786e79fb40e5c995e2409689e0d53977741": {
@@ -375,7 +393,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aif-c01"
       ],
       "status": "ready"
     },
@@ -387,7 +406,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aif-c01"
       ]
     },
     "740fcd8ea8ed17cb5e95c18d6d7d3994aef9a78a61f2fb73e8179fbb1d5d4e95": {
@@ -398,7 +418,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aif-c01"
       ],
       "status": "ready"
     },
@@ -410,7 +431,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aif-c01"
       ]
     },
     "def0dad5315f77c3188561ac59eced56d91af0a297c728b4bbb505dbe6324484": {
@@ -421,7 +443,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aif-c01"
       ]
     },
     "13c3dbda452f880091b7eceaca33d686bfef2a9f53c923836b60b8daa42b5607": {
@@ -463,7 +486,8 @@
         "devsecops-aws",
         "devsecops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "prep-aif-c01"
       ],
       "status": "ready"
     },
@@ -479,7 +503,8 @@
         "devsecops-aws",
         "devsecops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "prep-aif-c01"
       ]
     },
     "2cf31ba3c4218f969f6a46de3f8437c5433290edac14f2dbff0c6d8139932ea8": {
@@ -490,7 +515,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aif-c01",
+        "prep-ai-901"
       ],
       "status": "ready"
     },
@@ -502,7 +529,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aif-c01",
+        "prep-ai-901"
       ]
     },
     "0bce3cd22cf820bbc83f34de60541b94a1e3d63a28b3cbe7e86d76393d00d91e": {
@@ -515,7 +544,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "prep-aif-c01"
       ],
       "status": "ready"
     },
@@ -529,7 +559,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "prep-aif-c01"
       ]
     },
     "2f7cf604765fbfd4b17d58001bf1fee20b6aaa2631f308f7dbebc6797dc7856d": {
@@ -749,7 +780,8 @@
       "name": "the-aws-ai-services-map.mp4",
       "at": "2026-11-27T06:53:28.943Z",
       "courses": [
-        "ai-for-devops-aws"
+        "ai-for-devops-aws",
+        "prep-aif-c01"
       ],
       "status": "ready"
     },
@@ -759,7 +791,8 @@
       "name": "the-aws-ai-services-map-slides.pdf",
       "at": "2026-11-27T06:53:29.985Z",
       "courses": [
-        "ai-for-devops-aws"
+        "ai-for-devops-aws",
+        "prep-aif-c01"
       ]
     },
     "fdc7804478e1ed6ab2fde66e33c34cbd8f5d85073e150f3c2ff27eb334f8dabe": {
@@ -768,7 +801,8 @@
       "name": "amazon-bedrock-explained.mp4",
       "at": "2026-11-27T06:53:52.430Z",
       "courses": [
-        "ai-for-devops-aws"
+        "ai-for-devops-aws",
+        "prep-aif-c01"
       ],
       "status": "ready"
     },
@@ -778,7 +812,8 @@
       "name": "amazon-bedrock-explained-slides.pdf",
       "at": "2026-11-27T06:53:54.330Z",
       "courses": [
-        "ai-for-devops-aws"
+        "ai-for-devops-aws",
+        "prep-aif-c01"
       ]
     },
     "da4ebfdd6b9f1905edfa2b7f968f1a36f3af10cec90ab65cb1ea806003bb0c51": {
@@ -905,7 +940,9 @@
       "name": "build-a-rag-system-on-aws-with-bedrock-knowledge-bases.mp4",
       "at": "2026-11-27T06:56:07.594Z",
       "courses": [
-        "ai-for-devops-aws"
+        "ai-for-devops-aws",
+        "prep-aif-c01",
+        "prep-aip-c01"
       ],
       "status": "ready"
     },
@@ -915,7 +952,9 @@
       "name": "build-a-rag-system-on-aws-with-bedrock-knowledge-bases-slides.pdf",
       "at": "2026-11-27T06:56:09.845Z",
       "courses": [
-        "ai-for-devops-aws"
+        "ai-for-devops-aws",
+        "prep-aif-c01",
+        "prep-aip-c01"
       ]
     },
     "893f735ddd951a5a6a78395633b2ee3d9cb340019d6daefb16d8de87cd632733": {
@@ -924,7 +963,9 @@
       "name": "build-a-rag-system-on-aws-with-bedrock-knowledge-bases-lab.zip",
       "at": "2026-11-27T06:56:10.286Z",
       "courses": [
-        "ai-for-devops-aws"
+        "ai-for-devops-aws",
+        "prep-aif-c01",
+        "prep-aip-c01"
       ]
     },
     "65eb51b6f3c114927c6f4c68e389bcf11e33f0ef4d28d7124d47eaf039d13349": {
@@ -1072,7 +1113,8 @@
       "at": "2026-11-27T06:58:54.366Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aip-c01"
       ],
       "status": "ready"
     },
@@ -1083,7 +1125,8 @@
       "at": "2026-11-27T06:58:56.077Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aip-c01"
       ]
     },
     "0214f9a6a215648919db05d6204af38f5e5b6afb51cd0e0640ddea541e542fd2": {
@@ -1093,7 +1136,8 @@
       "at": "2026-11-27T06:58:56.338Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-aip-c01"
       ]
     },
     "2ee328294732e264620a736571c4c10433eb4d445e68a3f5416b326fb23a21a9": {
@@ -1171,7 +1215,8 @@
       "name": "microsoft-foundry-explained.mp4",
       "at": "2026-11-27T06:59:46.848Z",
       "courses": [
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-ai-103"
       ],
       "status": "ready"
     },
@@ -1181,7 +1226,8 @@
       "name": "microsoft-foundry-explained-slides.pdf",
       "at": "2026-11-27T06:59:47.671Z",
       "courses": [
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-ai-103"
       ]
     },
     "ec933e97731251ab86c0158fcd7382888faafba6c88fa4d78926a8df329791e5": {
@@ -1192,7 +1238,8 @@
       "courses": [
         "ai-for-devops-azure",
         "devsecops-azure",
-        "aiops-azure"
+        "aiops-azure",
+        "prep-ai-901"
       ],
       "status": "ready"
     },
@@ -1204,7 +1251,8 @@
       "courses": [
         "ai-for-devops-azure",
         "devsecops-azure",
-        "aiops-azure"
+        "aiops-azure",
+        "prep-ai-901"
       ]
     },
     "4ad00e1b1382faef1e7051c1505ceec44fbd3cca09ae2fa4a86905f4e50677b6": {
@@ -1215,7 +1263,8 @@
       "courses": [
         "ai-for-devops-azure",
         "devsecops-azure",
-        "aiops-azure"
+        "aiops-azure",
+        "prep-ai-901"
       ]
     },
     "101c069a466532ee3330ae6fddbd3b8d58b1429e40597df2cb571a696be281dd": {
@@ -1224,7 +1273,8 @@
       "name": "deploy-a-full-stack-ai-chat-app-on-microsoft-foundry.mp4",
       "at": "2026-11-27T07:00:39.977Z",
       "courses": [
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-ai-103"
       ],
       "status": "ready"
     },
@@ -1234,7 +1284,8 @@
       "name": "deploy-a-full-stack-ai-chat-app-on-microsoft-foundry-slides.pdf",
       "at": "2026-11-27T07:00:41.277Z",
       "courses": [
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-ai-103"
       ]
     },
     "9628138f274fd2f2661e7e76639068d5f9768fa931e6d0d69cfa2d83af6263e3": {
@@ -1243,7 +1294,8 @@
       "name": "deploy-a-full-stack-ai-chat-app-on-microsoft-foundry-lab.zip",
       "at": "2026-11-27T07:00:41.549Z",
       "courses": [
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-ai-103"
       ]
     },
     "46b5f8f832fba8c26259684db53feca7cb7437597d91c15de2b524abcf73ea0e": {
@@ -1252,7 +1304,8 @@
       "name": "build-a-rag-system-on-azure-with-terraform.mp4",
       "at": "2026-11-27T07:01:17.326Z",
       "courses": [
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-ai-103"
       ],
       "status": "ready"
     },
@@ -1262,7 +1315,8 @@
       "name": "build-a-rag-system-on-azure-with-terraform-slides.pdf",
       "at": "2026-11-27T07:01:19.300Z",
       "courses": [
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-ai-103"
       ]
     },
     "a699139ff1fe0f40e21cbb1e2d22afaccbdd5cdd05735f01d83932b756506373": {
@@ -1271,7 +1325,8 @@
       "name": "build-a-rag-system-on-azure-with-terraform-lab.zip",
       "at": "2026-11-27T07:01:19.637Z",
       "courses": [
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-ai-103"
       ]
     },
     "dac37cd4e911e7bbdfe2685c45684c7860469b4cf2894dc3886c870ad7ca582e": {
@@ -2563,7 +2618,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "prep-aip-c01",
+        "prep-ai-103"
       ],
       "status": "ready"
     },
@@ -2576,7 +2633,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "prep-aip-c01",
+        "prep-ai-103"
       ]
     },
     "844bdeb552d3cb7b5b8a5aa7ac1bf12e89981249d57093d85b7cd75cfa11ccc2": {
@@ -2588,7 +2647,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "prep-aip-c01",
+        "prep-ai-103"
       ]
     },
     "82e7e3c90802ef10e6aa97c3f2bb83069e44279c77e7f924346a36ef21e35687": {
@@ -2662,6 +2723,144 @@
       "courses": [
         "terraform-aws",
         "terraform-azure"
+      ]
+    },
+    "7f776458e662fa95ec1d372c1304c605a9ec40765430b7cf9a4dfea62d88f555": {
+      "kind": "video",
+      "assetId": "f9729cff-7398-4a28-9eab-722f8b424d33",
+      "name": "llm-evaluation-explained-golden-sets-llm-as-judge-and-hallucination-tests.mp4",
+      "at": "2026-11-28T15:52:50.716Z",
+      "courses": [
+        "prep-aip-c01",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "725846fae60b8a436c7842a62acb15b7e731af4c9071d82a037fcef385b80eac": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e7574db9-fc1c-4103-94bd-4f4d3163fa82/resources/75e6dc7d-fca2-4982-8bf6-e60355b2684c/llm-evaluation-explained-golden-sets-llm-as-judge-and-hallucination-tests-slides.pdf",
+      "name": "llm-evaluation-explained-golden-sets-llm-as-judge-and-hallucination-tests-slides.pdf",
+      "at": "2026-11-28T15:52:52.422Z",
+      "courses": [
+        "prep-aip-c01",
+        "ai-for-devops-azure"
+      ]
+    },
+    "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e7574db9-fc1c-4103-94bd-4f4d3163fa82/resources/69dc9d96-52fa-4ee8-8749-88c75ffcba65/llm-evaluation-explained-golden-sets-llm-as-judge-and-hallucination-tests-lab.zip",
+      "name": "llm-evaluation-explained-golden-sets-llm-as-judge-and-hallucination-tests-lab.zip",
+      "at": "2026-11-28T15:52:52.676Z",
+      "courses": [
+        "prep-aip-c01",
+        "ai-for-devops-azure"
+      ]
+    },
+    "3dea9fb1046c8859869b9c1b6c33fa1feb4cbbea16487670208fe8c42cccb632": {
+      "kind": "video",
+      "assetId": "9b191d0f-2f5b-4991-9d91-82bbb81fe10c",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-azure.mp4",
+      "at": "2026-11-28T15:54:27.145Z",
+      "courses": [
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "7acdd002db11fbb83bec2828f7e8d473b435b5e8246cab5625a89e485ce60f75": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b9cb84d1-52e8-4188-a797-9488d0154b67/resources/6f7757b7-1632-4af5-a89f-845aa2b5abfa/welcome-what-youll-build-in-ai-for-devops-on-azure-slides.pdf",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-azure-slides.pdf",
+      "at": "2026-11-28T15:54:28.934Z",
+      "courses": [
+        "ai-for-devops-azure"
+      ]
+    },
+    "5a27d41538d3c421aa9c6d072d7d06c88b863d30bd5d09ed0c84aeb4e3e09cdd": {
+      "kind": "video",
+      "assetId": "08933f75-1c27-4b84-ade1-2c78262685f0",
+      "name": "locals-name-an-expression-once.mp4",
+      "at": "2026-11-28T15:55:27.567Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "bdab15d02e7f6ac0f134390688cceb95fd25a188febc00bac8052fb8bc006ef3": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/e8fbf5ca-95f5-4094-9157-7df4e7d29637/locals-name-an-expression-once-slides.pdf",
+      "name": "locals-name-an-expression-once-slides.pdf",
+      "at": "2026-11-28T15:55:28.585Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "4ce55d57ea7cd6b427bdd1ed9ef44c4c3762f286b63aa914697896ee199b51c4": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/bc1208b5-3888-45e8-baf0-ba70db532850/locals-name-an-expression-once-lab.zip",
+      "name": "locals-name-an-expression-once-lab.zip",
+      "at": "2026-11-28T15:55:28.840Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "6758a0138659b07b9bfb951079ce18a5a63814cc3d8fd4945964c67fe679c942": {
+      "kind": "video",
+      "assetId": "867a953b-6038-4139-a404-9d8fc962da46",
+      "name": "search-filter-and-sort-namespaces-and-contexts.mp4",
+      "at": "2026-11-28T15:55:59.733Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "9226be6fc8a6a26128cd92361d96ff013d8cdd06706a539d4281c7620cbf1f97": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/20329b74-f96c-4ce3-948d-1bc318d95659/search-filter-and-sort-namespaces-and-contexts-slides.pdf",
+      "name": "search-filter-and-sort-namespaces-and-contexts-slides.pdf",
+      "at": "2026-11-28T15:56:01.394Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "4d1aed8ce72ef1b88df4f7a4acbd15c88741f2e4da3562a1a3bc8428e69ce5fd": {
+      "kind": "video",
+      "assetId": "1cad4a6a-1479-48b1-8d9f-3567189b4b0a",
+      "name": "cpu-and-memory-in-k9s.mp4",
+      "at": "2026-11-28T15:56:17.179Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "193b97603ffb68d0417945709a86f3914e3e8e4191aafd8458c2d6ef14fbf057": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/a0a0c212-3936-491b-807c-04683721e446/cpu-and-memory-in-k9s-slides.pdf",
+      "name": "cpu-and-memory-in-k9s-slides.pdf",
+      "at": "2026-11-28T15:56:18.519Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "171340720d47c6d4aa56429a8e6e438ab725455a5637f356b9e5e33328aa3620": {
+      "kind": "video",
+      "assetId": "38a8c258-17a2-4677-ac70-f537b7bb2fbd",
+      "name": "from-rules-to-chat-assistants-a-short-history.mp4",
+      "at": "2026-11-28T15:57:05.376Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "ready"
+    },
+    "d25a64ec341c5d22b508bdcdddd847cd1805857686bc7f5074bc78c59c7e8f97": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/166afcde-a22a-4c10-a0ea-35ff02ce1164/from-rules-to-chat-assistants-a-short-history-slides.pdf",
+      "name": "from-rules-to-chat-assistants-a-short-history-slides.pdf",
+      "at": "2026-11-28T15:57:06.445Z",
+      "courses": [
+        "aie-1-first-conversation"
       ]
     }
   }

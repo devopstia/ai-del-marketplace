@@ -1,0 +1,68 @@
+{
+  "sections": {
+    "Inside the official exam": "e676677a-2fce-4fd7-b147-99f3a2f9f9f2",
+    "Identify AI concepts and capabilities (40–45%)": "bb6048d5-1259-4328-a0be-9c18cf54a996",
+    "Implement AI solutions by using Microsoft Foundry (55–60%)": "e84fa3fa-8bfd-49c0-9c6c-5db57814d081",
+    "Final preparation": "3b6f3823-c494-4068-a0cf-b17bdcdb9ade"
+  },
+  "lessons": {
+    "47-prep-ai-901/00-p901-cert-and-audience": "e8f84a88-5a9d-498d-83be-d59be6e5da38",
+    "47-prep-ai-901/01-p901-objectives-domains": "f486a986-a5f6-4c02-826a-829c6d1f9ead",
+    "47-prep-ai-901/02-p901-format-registration-resources": "ae57684c-4f9c-4047-b9da-6a3827fb3230",
+    "47-prep-ai-901/03-p901-course-map": "db87b524-0d1a-4c18-83e8-0a033bb1880e",
+    "47-prep-ai-901/04-p901-responsible-ai-principles": "94df4c46-c215-433f-9488-2acfc8748746",
+    "02-ai-foundations/01-tm1-big-words": "058f2401-41b8-402a-9222-078d72d9bc48",
+    "02-ai-foundations/03-tm3-model-words": "78cae9f8-6773-4434-ae35-e57ef977aa44",
+    "17-cloud-ai/03-choosing-ai-service": "a34dd694-e985-48fe-8e6b-c7dc6b00b47d",
+    "16-cloud-labs/03-azure-foundry-model-live": "00bab6a3-c9e9-4bbd-a711-6cdae256af41",
+    "47-prep-ai-901/05-p901-ai-workloads": "50fe23c7-3247-4c67-9d96-3be6a0d9b7e1",
+    "47-prep-ai-901/06-p901-vision-extraction-concepts": "73860b79-241c-4ce9-8c26-9c2b4486d5f6",
+    "02-ai-foundations/04-tm4-talking-to-a-model": "8129b90f-2708-4ff9-8208-7c46e41b3881",
+    "47-prep-ai-901/07-p901-system-user-prompts": "9daffb6b-c7d2-4c50-9fcf-034a700d7322",
+    "47-prep-ai-901/08-p901-foundry-sdk-chat": "61845f21-d8b3-493f-a470-c88ba43c00b9",
+    "47-prep-ai-901/09-p901-foundry-agent": "6f556a18-9c99-4b85-a3f5-8a54414653de",
+    "47-prep-ai-901/10-p901-text-analysis-app": "84a9a634-ca4f-403c-8c29-e417fbcb8f45",
+    "47-prep-ai-901/11-p901-speech": "10f84ae9-5918-4072-a799-9e84dd089bbf",
+    "47-prep-ai-901/12-p901-vision": "be576d0c-2925-4555-bb4e-5b84c27b1222",
+    "47-prep-ai-901/13-p901-content-understanding": "6c04febb-5190-40b2-8417-659e39aff843",
+    "47-prep-ai-901/14-p901-extraction-app": "0f75818d-92c5-4d21-afab-914e0fbe5581",
+    "47-prep-ai-901/mock-exams/mock-1": "ab747705-6bc4-4b4a-b9a6-a9a00bd5071c",
+    "47-prep-ai-901/mock-exams/mock-2": "5706cf66-5112-46bd-b859-74b1d37f0377",
+    "47-prep-ai-901/mock-exams/mock-3": "36fca73c-76c5-4e57-9261-a226c46982f0",
+    "47-prep-ai-901/mock-exams/mock-4": "4176e6f6-60d8-469b-ab67-9691b5b875c2",
+    "47-prep-ai-901/mock-exams/random-practice": "d587214a-cfc0-4fdb-8c47-01e2ae854566",
+    "47-prep-ai-901/15-p901-readiness-review": "3d861935-9e3f-4a9c-87fe-4af2a57da3e5"
+  },
+  "quizzes": {
+    "02-ai-foundations/01-tm1-big-words": "18e5f703-50ce-44b4-824b-a384297e4e5e",
+    "02-ai-foundations/03-tm3-model-words": "ec50e8a9-335c-4da1-8771-66e93f3b2f22",
+    "17-cloud-ai/03-choosing-ai-service": "c0af5586-5707-4c74-acc1-f6739a1998f9",
+    "16-cloud-labs/03-azure-foundry-model-live": "a937eca0-9efb-43c2-aca2-35890460af1a",
+    "02-ai-foundations/04-tm4-talking-to-a-model": "ad5bc78a-93ef-4378-91e5-cc9031c41a44"
+  },
+  "articles": {},
+  "files": {},
+  "courseId": "b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6",
+  "captions": {
+    "81debf00-70b0-4c3a-85ff-9751d6651681": "c23792b22dd6b99c0e4737b17f1eb9ddf2420eb4d1a17b55eb5a9bdb2312d5bd",
+    "a66a915d-6938-49c1-bafa-ce5156323e4f": "9e8c619b7f4aa7821c9d37bed21ee6ff7266c3e8a63d3a6396a3be7feb798ae3",
+    "a81d0abd-4e95-4745-a588-23c043f83d84": "6fd68038921c9d50250d3b4878d92d601d2de0970608e9485d845ed823fb43ae",
+    "5830c066-fdc9-4fe7-9d8b-846c45c82d49": "85bc372b2029cb85f0189427ce0e4da380baea1ea1bdcea25ac04cf73ba6a573",
+    "8e78cb0d-be51-466d-8fbe-0d399d0f9e97": "fdd16d0aad87ac54ffdd93843bdfa0eb31ddbc1578399d54f1908fdf1d16256e"
+  },
+  "resources": {
+    "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
+    "02-ai-foundations/03-tm3-model-words#slides": "0b8759870863ffcd062d9faceafbab2affcf1382f3f1be639ba95a5ef3c27520",
+    "17-cloud-ai/03-choosing-ai-service#slides": "0f9c47dc31969bf8eaec479bba5f994a86c088b21cfffbf124f8f31bf07d7f2b",
+    "16-cloud-labs/03-azure-foundry-model-live#slides": "82595dbc226820a053fe73aff899e9cb8e509c3b998d69cff83488a3968e7334",
+    "16-cloud-labs/03-azure-foundry-model-live#labs": "4ad00e1b1382faef1e7051c1505ceec44fbd3cca09ae2fa4a86905f4e50677b6",
+    "02-ai-foundations/04-tm4-talking-to-a-model#slides": "d0f292fa1aa29c4b0ee9f5b0b4a847a739c3c25cb6bf2f7e0a075b5daf121853"
+  },
+  "quizFiles": {
+    "02-ai-foundations/01-tm1-big-words": "e1152cbc5183bb6a9c4695c8d7cc4a7ef9b0bbc167243dedaa0ab85174fbe65c",
+    "02-ai-foundations/03-tm3-model-words": "897c21f8322a0caae0342b880478ad7bf693318c1b1111cdb2a0632a2746d62a",
+    "17-cloud-ai/03-choosing-ai-service": "90f0eed183d0b1e8c1d2e47ae68e987bb2133452e9c1346f5387bab9fb86b662",
+    "16-cloud-labs/03-azure-foundry-model-live": "575eb76578a22184c0e875c2c8833b89d067cb8c43fc84ba64e111e39bbc2927",
+    "02-ai-foundations/04-tm4-talking-to-a-model": "1a9738ce0994b3d5c389ae3376090aff527c81f42ce79cc422279831b17ef6b1"
+  }
+}
