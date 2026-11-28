@@ -1,5 +1,7 @@
 # AI operations courses: lesson delivery folders
 
+**26-llmops/07–19 are FINAL (2026-11-28, confirmed with GEN):** these LLMOps lessons ship in the AI for DevOps masterclasses first; the folder names hold whether or not the AIOps courses are approved.
+
 GEN delivers each NEW lesson into exactly this folder (AGENTS rule 39). Reused lessons point at existing folders (never re-delivered). LLMOps-strand lessons (26-llmops/07–19, CR-062…074) are one recording shared with the AI for DevOps masterclasses: **GEN to confirm these folder names** (they continue the delivered 26-llmops/01–06). Lessons shared with DevSecOps keep the DevSecOps folder. New groups: `43-aiops-shared/`, `44-aiops-aws/`, `45-aiops-azure/`.
 
 | ID | Course | Folder | Title | Request |
