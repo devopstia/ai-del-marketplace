@@ -11,8 +11,140 @@
     "31-aie-0-computer-basics/05-copy-paste-screenshots": "e841fd5c-cb64-48c8-a60d-d2fb70d73e8f",
     "31-aie-0-computer-basics/06-downloads-and-files": "80f98959-5805-4b40-bacc-de85f028f006"
   },
-  "quizzes": {},
+  "quizzes": {
+    "31-aie-0-computer-basics/01-your-screen-mouse-keyboard": "deba027c-8ba5-40f2-841b-1e2c3023621c",
+    "31-aie-0-computer-basics/02-using-a-web-browser": "12a91eb2-c4cd-4483-947e-7791afc71609",
+    "31-aie-0-computer-basics/03-phone-or-computer": "e33b38d3-c86c-4415-807c-9e7574fbbe6b",
+    "31-aie-0-computer-basics/04-accounts-safe-passwords": "39dc21a6-73d6-4a15-8cc2-e1606db854b0",
+    "31-aie-0-computer-basics/05-copy-paste-screenshots": "0c3b83a4-7c85-4f52-bd93-333b7c644776",
+    "31-aie-0-computer-basics/06-downloads-and-files": "4dbb8cdc-a39d-4350-9e6a-b4d7a0b23406"
+  },
   "articles": {},
-  "files": {},
-  "courseId": "334dbff3-bce9-4dc8-9260-cf0d2734ce5b"
+  "files": {
+    "3510d6c0b6104662925193be565ffa6b36ee13730baa4bc8fd8b1c50c1c7a731": {
+      "kind": "video",
+      "assetId": "06bbf05f-686a-46c3-8d24-5de10e5f2cca",
+      "name": "your-screen-mouse-keyboard-and-touch-screen-the-few-things-you-need.mp4",
+      "at": "2026-11-28T13:06:33.234Z"
+    },
+    "07505a9198054d75d51985d6fb7f5e8a956cb5d42834458f4a800c84d2755ea3": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/2fe58558-44db-46af-867e-6e9d200dbd12/your-screen-mouse-keyboard-and-touch-screen-the-few-things-you-need-slides.pdf",
+      "name": "your-screen-mouse-keyboard-and-touch-screen-the-few-things-you-need-slides.pdf",
+      "at": "2026-11-28T13:06:34.416Z"
+    },
+    "6ae1a9fc0a934eb6c00d8ad8f320d499ded741e73d9864d8890f808df1b8b7ab": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/a43974ec-05d6-4bfd-a658-73a186fabfb6/your-screen-mouse-keyboard-and-touch-screen-the-few-things-you-need-buttons-and-keys-card-pdf-a4.pdf",
+      "name": "your-screen-mouse-keyboard-and-touch-screen-the-few-things-you-need-buttons-and-keys-card-pdf-a4.pdf",
+      "at": "2026-11-28T13:06:34.765Z"
+    },
+    "bf4cc59a2ad1b63e4d8b2e38718c59804fefba7212ddf35511c116b8e6ac9add": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/89ab383e-6837-402e-834a-334157e9b8b8/your-screen-mouse-keyboard-and-touch-screen-the-few-things-you-need-buttons-and-keys-card-pdf-letter.pdf",
+      "name": "your-screen-mouse-keyboard-and-touch-screen-the-few-things-you-need-buttons-and-keys-card-pdf-letter.pdf",
+      "at": "2026-11-28T13:06:35.084Z"
+    },
+    "8acc16f80faadbdd70483bd7e1101d9b7cb43cb8c7904a9a8020ffef528c5a67": {
+      "kind": "video",
+      "assetId": "6ffa0542-48bd-4014-aa25-adcb7f9afb32",
+      "name": "using-a-web-browser-addresses-tabs-back-and-search.mp4",
+      "at": "2026-11-28T13:07:04.722Z"
+    },
+    "ce89a953562a3aa8355f712cb09ab9f08b1435b071b11fdf360293127d0fecd6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/f2b91fe1-2e20-4322-8251-2b9045dacd32/using-a-web-browser-addresses-tabs-back-and-search-slides.pdf",
+      "name": "using-a-web-browser-addresses-tabs-back-and-search-slides.pdf",
+      "at": "2026-11-28T13:07:05.743Z"
+    },
+    "85c9128befdff17a6dc3ddf66dc3c752ec02ec81bea44c112d587ebc975c5f4f": {
+      "kind": "video",
+      "assetId": "834bc345-c2c1-48ec-8b78-2c2874daf007",
+      "name": "phone-or-computer-taking-these-courses-on-either.mp4",
+      "at": "2026-11-28T13:07:23.396Z"
+    },
+    "7002d061c4392228c35205d20ddb9694ab4b3ea6fef33fa2c3b3fb7b76ea11dc": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/cc0e3a9f-df94-4a35-9c39-4acc888978bc/phone-or-computer-taking-these-courses-on-either-slides.pdf",
+      "name": "phone-or-computer-taking-these-courses-on-either-slides.pdf",
+      "at": "2026-11-28T13:07:24.335Z"
+    },
+    "5dd0bc310a81e7c0abd6dcd225168b9ef323f178a1d70ed7e97ff745adca1c57": {
+      "kind": "video",
+      "assetId": "e9f432d5-9b63-4637-9315-285ebd7cedf9",
+      "name": "accounts-and-safe-passwords-and-the-code-on-your-phone.mp4",
+      "at": "2026-11-28T13:07:49.096Z"
+    },
+    "8893355eddbef1262c21448d161a0b26b5350e1a9b4f9674818b549c3137e1e3": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/418ea17c-a099-46a7-918c-ab17b41e28e1/accounts-and-safe-passwords-and-the-code-on-your-phone-slides.pdf",
+      "name": "accounts-and-safe-passwords-and-the-code-on-your-phone-slides.pdf",
+      "at": "2026-11-28T13:07:50.432Z"
+    },
+    "ae7241afc303ca510e767d3dc53bd5f51c86a4836edb7a6b8fecaec69011161e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/ec720ccd-3d3d-4a5f-89bd-c0a464ae90cd/accounts-and-safe-passwords-and-the-code-on-your-phone-password-checklist-pdf-a4.pdf",
+      "name": "accounts-and-safe-passwords-and-the-code-on-your-phone-password-checklist-pdf-a4.pdf",
+      "at": "2026-11-28T13:07:50.856Z"
+    },
+    "d6f979c5f51870db01ba168ce74191023980c3754ea1326d669aa6ca778d6ea4": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/af281014-d5be-4762-8c9a-6f60d6c5d1dd/accounts-and-safe-passwords-and-the-code-on-your-phone-password-checklist-pdf-letter.pdf",
+      "name": "accounts-and-safe-passwords-and-the-code-on-your-phone-password-checklist-pdf-letter.pdf",
+      "at": "2026-11-28T13:07:51.176Z"
+    },
+    "20235b52205034479719d84cafaf9abfc65dfb8f6e575ca8aeac5e38c65fac00": {
+      "kind": "video",
+      "assetId": "a0214105-0ef6-4ee5-bbaa-f6b43f9d563b",
+      "name": "copy-paste-and-screenshots-on-a-computer-and-a-phone.mp4",
+      "at": "2026-11-28T13:08:11.263Z"
+    },
+    "05118e78b0266bd702bb62be7fee8ac1efd1952f472cf088edce67cd97a1aa3e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/e83400af-066a-4977-866b-50ed857ad87b/copy-paste-and-screenshots-on-a-computer-and-a-phone-slides.pdf",
+      "name": "copy-paste-and-screenshots-on-a-computer-and-a-phone-slides.pdf",
+      "at": "2026-11-28T13:08:12.140Z"
+    },
+    "30f543b1a9d46b06524bec9e9c3a33f76f75c399beacaa449891420d62716e23": {
+      "kind": "video",
+      "assetId": "dcca9d02-f855-4150-86e1-4408ec744981",
+      "name": "downloads-and-files-where-they-go-and-how-to-open-a-pdf.mp4",
+      "at": "2026-11-28T13:08:35.095Z"
+    },
+    "04e9917d07d5f83275244c9eb03e77a08d3bd9b78048f2220d54950d2ac24db2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/383e5f82-67b3-4b9f-a54b-e4f7f200fc98/downloads-and-files-where-they-go-and-how-to-open-a-pdf-slides.pdf",
+      "name": "downloads-and-files-where-they-go-and-how-to-open-a-pdf-slides.pdf",
+      "at": "2026-11-28T13:08:36.357Z"
+    }
+  },
+  "courseId": "334dbff3-bce9-4dc8-9260-cf0d2734ce5b",
+  "captions": {
+    "06bbf05f-686a-46c3-8d24-5de10e5f2cca": "3980d15b1b5f5113b76bc81348077fe146d4d800cd2fc170b6fe87248bab3360",
+    "6ffa0542-48bd-4014-aa25-adcb7f9afb32": "76a0a05767ff02ad58d3e2fdb56204a74b451e1cf1334cf043ccc65f7030f630",
+    "834bc345-c2c1-48ec-8b78-2c2874daf007": "d3b3044325babd5b451baa6884e7b0aaabff0c81177baa681ab316e9fe33ae9d",
+    "e9f432d5-9b63-4637-9315-285ebd7cedf9": "1e209b8d4b05072ccb4b777ef03dded78bbf9689b84a8af8150ddbe906e071f3",
+    "a0214105-0ef6-4ee5-bbaa-f6b43f9d563b": "1d2b729d798dbea0ce0be1350f14cb3191d6a8447723b63b5c1331832eb8be6c",
+    "dcca9d02-f855-4150-86e1-4408ec744981": "822059dbfaecdd3499929eb2374d4d29d62d4dfbd2d94b8bd461f9ead1390904"
+  },
+  "resources": {
+    "31-aie-0-computer-basics/01-your-screen-mouse-keyboard#slides": "07505a9198054d75d51985d6fb7f5e8a956cb5d42834458f4a800c84d2755ea3",
+    "31-aie-0-computer-basics/01-your-screen-mouse-keyboard#extra:Buttons and Keys Card (PDF, A4)": "6ae1a9fc0a934eb6c00d8ad8f320d499ded741e73d9864d8890f808df1b8b7ab",
+    "31-aie-0-computer-basics/01-your-screen-mouse-keyboard#extra:Buttons and Keys Card (PDF, Letter)": "bf4cc59a2ad1b63e4d8b2e38718c59804fefba7212ddf35511c116b8e6ac9add",
+    "31-aie-0-computer-basics/02-using-a-web-browser#slides": "ce89a953562a3aa8355f712cb09ab9f08b1435b071b11fdf360293127d0fecd6",
+    "31-aie-0-computer-basics/03-phone-or-computer#slides": "7002d061c4392228c35205d20ddb9694ab4b3ea6fef33fa2c3b3fb7b76ea11dc",
+    "31-aie-0-computer-basics/04-accounts-safe-passwords#slides": "8893355eddbef1262c21448d161a0b26b5350e1a9b4f9674818b549c3137e1e3",
+    "31-aie-0-computer-basics/04-accounts-safe-passwords#extra:Password Checklist (PDF, A4)": "ae7241afc303ca510e767d3dc53bd5f51c86a4836edb7a6b8fecaec69011161e",
+    "31-aie-0-computer-basics/04-accounts-safe-passwords#extra:Password Checklist (PDF, Letter)": "d6f979c5f51870db01ba168ce74191023980c3754ea1326d669aa6ca778d6ea4",
+    "31-aie-0-computer-basics/05-copy-paste-screenshots#slides": "05118e78b0266bd702bb62be7fee8ac1efd1952f472cf088edce67cd97a1aa3e",
+    "31-aie-0-computer-basics/06-downloads-and-files#slides": "04e9917d07d5f83275244c9eb03e77a08d3bd9b78048f2220d54950d2ac24db2"
+  },
+  "quizFiles": {
+    "31-aie-0-computer-basics/01-your-screen-mouse-keyboard": "16d03d1c5a8a0bd5eea021484829602f3d2442be5422f1ce3dbf6c3080f351f8",
+    "31-aie-0-computer-basics/02-using-a-web-browser": "518e8939a56f5655a2af8d89a121a57c645214cc42d7f1a170513c50dc473cfd",
+    "31-aie-0-computer-basics/03-phone-or-computer": "63bfbc3b431b794b4c67d8a01eb71706937d2bad77c2225b1cb92a3e06025275",
+    "31-aie-0-computer-basics/04-accounts-safe-passwords": "f23615927389f92bcaccf31a45188137575e24a586f36e6e7e33040ae9ea7caf",
+    "31-aie-0-computer-basics/05-copy-paste-screenshots": "cad730c78c5cf456df133cb31c2e0782026da672e6aada5f15b055976e1c871a",
+    "31-aie-0-computer-basics/06-downloads-and-files": "1a3cd9659ab69958c2c1787c9d1d60a8772e117855f202280adf5a63763d60d7"
+  }
 }

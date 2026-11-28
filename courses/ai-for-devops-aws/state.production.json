@@ -66,7 +66,10 @@
     "18-automation-n8n/23-n23-n8n-ai-pr-review-live": "cbbdaf12-9f7a-4c9b-b821-ec5c10e755c1",
     "26-llmops/01-llmops-01-five-disciplines": "6b95342c-35e1-4c6c-a739-ddacf278a601",
     "24-ai-devops-aws/00-intro-ai-for-devops-aws": "c5938e96-b7cf-42ef-8bfd-2925e678abef",
-    "26-llmops/02-llmops-02-lifecycle": "cea37813-aacc-4177-8047-3e8550bbe092"
+    "26-llmops/02-llmops-02-lifecycle": "cea37813-aacc-4177-8047-3e8550bbe092",
+    "26-llmops/04-llmops-04-project1-ollama-app": "91120200-19ec-4286-9f97-9283d21e9c40",
+    "26-llmops/05-llmops-05-project1b-production-ready": "0d46a84e-ea29-49f1-babd-9ce1cc84538d",
+    "26-llmops/06-llmops-06-prompt-versions": "627ac108-d6f2-42dd-9ac6-5b82b3777900"
   },
   "quizzes": {
     "17-cloud-ai/01-aws-ai-services-map": "b80a8649-5a07-4487-964a-30f43ffb1c08",
@@ -119,7 +122,10 @@
     "08-ai-production/20-r6-who-builds-who-runs": "cc59692c-cec0-4b59-8503-11f8a8607c74",
     "08-ai-production/21-r8-managed-or-self-hosted": "43f8bd8b-d10c-4340-ba55-a08dc7ca7103",
     "02-ai-foundations/12-tm12-operating-securing": "81c95050-98d6-4c0c-ae7f-738d9b860eab",
-    "26-llmops/02-llmops-02-lifecycle": "6b907442-3165-499e-9963-512388b5eff6"
+    "26-llmops/02-llmops-02-lifecycle": "6b907442-3165-499e-9963-512388b5eff6",
+    "26-llmops/04-llmops-04-project1-ollama-app": "9bea6d65-7a87-4589-83a0-97d32453cbdf",
+    "26-llmops/05-llmops-05-project1b-production-ready": "eaad0175-e829-4b20-8ce6-34fb7f281786",
+    "26-llmops/06-llmops-06-prompt-versions": "bc5c27e6-e74e-493a-a323-36e5b227851a"
   },
   "files": {
     "93b5668cfc2fcb517143d14aad42b900527403f3b1b39ff8ef2181574fb0fb92": {
@@ -439,6 +445,60 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/6a97c443-c73d-4c00-8166-7ff9c88fecb5/the-llm-application-lifecycle-why-testing-becomes-evaluation-lab.zip",
       "name": "the-llm-application-lifecycle-why-testing-becomes-evaluation-lab.zip",
       "at": "2026-11-28T01:36:34.181Z"
+    },
+    "dfbc218a0a32a4fe43621c360c83d5e927d68423da211234ecde1add9d56fd72": {
+      "kind": "video",
+      "assetId": "fdeb0e38-7c4e-407c-beb3-447a789d7c5b",
+      "name": "project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con.mp4",
+      "at": "2026-11-28T13:11:01.260Z"
+    },
+    "a34e2a79ae702b1be79f8a34096d1ee3530fa0f7e796020d58af3a919802dc95": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/ace493c2-6d1e-45e9-9bfd-ebc4e86f318f/project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con-slides.pdf",
+      "name": "project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con-slides.pdf",
+      "at": "2026-11-28T13:11:02.491Z"
+    },
+    "3784cf07de46bf38987a4f5a3d9720b4113f31253cadf04a3e8def26797526d9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/cfa6f260-46cf-499f-97ee-e388a1b1ea89/project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con-lab.zip",
+      "name": "project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con-lab.zip",
+      "at": "2026-11-28T13:11:02.951Z"
+    },
+    "09b0419f2e2103f75f9fa9243dabf851e6f85bb7deec7f25752c5d9eb8afc438": {
+      "kind": "video",
+      "assetId": "f7a2000a-8cad-493a-a4c7-a18f3e478826",
+      "name": "project-1b-from-demo-to-production-ready-with-an-evaluation-gate.mp4",
+      "at": "2026-11-28T13:11:25.903Z"
+    },
+    "183afd8ff30ab96fc87c43c1c00d9a78c9a749398b3c126e4c960aa262ff50d9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/88ad158c-1300-4a04-bb98-02255c9db763/project-1b-from-demo-to-production-ready-with-an-evaluation-gate-slides.pdf",
+      "name": "project-1b-from-demo-to-production-ready-with-an-evaluation-gate-slides.pdf",
+      "at": "2026-11-28T13:11:27.299Z"
+    },
+    "326fac90a6bcc39a311fa43d4eb0dce45dce5ed56e6dc4525a95d3582257f05c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/4a18383e-60fa-4d96-9fa6-b87b950a2de4/project-1b-from-demo-to-production-ready-with-an-evaluation-gate-lab.zip",
+      "name": "project-1b-from-demo-to-production-ready-with-an-evaluation-gate-lab.zip",
+      "at": "2026-11-28T13:11:27.673Z"
+    },
+    "5bbb2baee951cb554bdc5bc9f3802aa92966b1bd6abe04bf76c1e00e06f3d120": {
+      "kind": "video",
+      "assetId": "989e6720-9d13-4500-9977-196d5a261d16",
+      "name": "prompt-versions-pin-compare-promote-and-roll-back.mp4",
+      "at": "2026-11-28T13:11:39.958Z"
+    },
+    "ea977d59ddea23b0aa245dd5b064aa64064df5f25252cac06249ffdf21a82bce": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/8ec2a2a2-f16e-4b57-a505-2f6815aef299/prompt-versions-pin-compare-promote-and-roll-back-slides.pdf",
+      "name": "prompt-versions-pin-compare-promote-and-roll-back-slides.pdf",
+      "at": "2026-11-28T13:11:41.177Z"
+    },
+    "844bdeb552d3cb7b5b8a5aa7ac1bf12e89981249d57093d85b7cd75cfa11ccc2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/d20a796c-4777-408d-aac6-948f0c788405/prompt-versions-pin-compare-promote-and-roll-back-lab.zip",
+      "name": "prompt-versions-pin-compare-promote-and-roll-back-lab.zip",
+      "at": "2026-11-28T13:11:41.574Z"
     }
   },
   "courseId": "b2375ce8-a6ef-480f-8ff2-8972362afb6e",
@@ -498,7 +558,10 @@
     "b743ec1c-1315-40a7-9014-1f62e5e05044": "d85eacfccb6cace33547afafe68fcd8fafbefa7d655f651c18eefce0c0387193",
     "fc67c806-ae75-47d9-ab1a-3027f775f624": "68cde47120941ab29606b8ac1d5717083734700e4c27007bf999354ff89c6e2f",
     "04ff89af-6373-4ab4-9c91-1cd17d8c0438": "cfbf19d31cb76286e9a3ae152795ae612ebe772d1517774506c3bf2ba8a8a821",
-    "0c47d2f6-d923-44f0-8ce5-a87aaacee8ce": "07493880322cbf8e0227fe5131b9256763229c40e6ab7db9d385ed72321d0f03"
+    "0c47d2f6-d923-44f0-8ce5-a87aaacee8ce": "07493880322cbf8e0227fe5131b9256763229c40e6ab7db9d385ed72321d0f03",
+    "fdeb0e38-7c4e-407c-beb3-447a789d7c5b": "9d7bd75792df76d7da37cbd276b21a63039e7cf2bdb782f7d8ee753f35b380c5",
+    "f7a2000a-8cad-493a-a4c7-a18f3e478826": "8ba95b767eb35ae060e9d410ad6930beca2dba9baea8b694c5249075c02d1276",
+    "989e6720-9d13-4500-9977-196d5a261d16": "11778561b8e4ffa75d4096fbcad9c600eb824e493ecbb3d5b2e1470a34b78480"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -574,7 +637,13 @@
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
     "24-ai-devops-aws/00-intro-ai-for-devops-aws#slides": "03c00dcc6e2b574b1c1c5daf8e7ae337a16622c7d21d52f700be8b7750e5c305",
     "26-llmops/02-llmops-02-lifecycle#slides": "c138a6ab6d7b3be97434bdc1a3c911fcaa73867b267608f81c04c486073bb01d",
-    "26-llmops/02-llmops-02-lifecycle#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503"
+    "26-llmops/02-llmops-02-lifecycle#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503",
+    "26-llmops/04-llmops-04-project1-ollama-app#slides": "a34e2a79ae702b1be79f8a34096d1ee3530fa0f7e796020d58af3a919802dc95",
+    "26-llmops/04-llmops-04-project1-ollama-app#labs": "3784cf07de46bf38987a4f5a3d9720b4113f31253cadf04a3e8def26797526d9",
+    "26-llmops/05-llmops-05-project1b-production-ready#slides": "183afd8ff30ab96fc87c43c1c00d9a78c9a749398b3c126e4c960aa262ff50d9",
+    "26-llmops/05-llmops-05-project1b-production-ready#labs": "326fac90a6bcc39a311fa43d4eb0dce45dce5ed56e6dc4525a95d3582257f05c",
+    "26-llmops/06-llmops-06-prompt-versions#slides": "ea977d59ddea23b0aa245dd5b064aa64064df5f25252cac06249ffdf21a82bce",
+    "26-llmops/06-llmops-06-prompt-versions#labs": "844bdeb552d3cb7b5b8a5aa7ac1bf12e89981249d57093d85b7cd75cfa11ccc2"
   },
   "quizFiles": {
     "01-before-ai/01-computers-before-ai": "f8e05c94bc7905cbc0ceaa4d41b1c11941831aa4d9b8eff1d8cba6dfb6ff515f",
@@ -587,7 +656,7 @@
     "02-ai-foundations/11-tm11-running-models": "c6bc77bf2efe78888da6eff21d97d8bf43cbaaa96e47c933eb0a13d7bc500e64",
     "02-ai-foundations/04-tm4-talking-to-a-model": "1a9738ce0994b3d5c389ae3376090aff527c81f42ce79cc422279831b17ef6b1",
     "21-claude-code/01-cc1-claude-md-in-depth": "0d140b0c8f6bc7ebf6882fa8410f3b98bf4377ee4f525f9eeaf4516d33ddd810",
-    "21-claude-code/02-cc1-claude-md-live": "a8a7327aeaec8159c9a34cb024822c2a6e83bd9a3f7b056cb7ebb24b943a06a1",
+    "21-claude-code/02-cc1-claude-md-live": "35702f42cf8efec4bab63beb3bf82f065fc3eded52b31c20fcf74e26b583ea96",
     "21-claude-code/03-cc2-claude-folder-live": "51f9dc24d9fc83a32dd44616075ed6ba3d37b8a67deb270d66a88dd8bd022396",
     "17-cloud-ai/01-aws-ai-services-map": "2445c614e5cd4656895ecb55629d8376027bba269398e6bbf28ab31b1edbfed5",
     "17-cloud-ai/03-choosing-ai-service": "90f0eed183d0b1e8c1d2e47ae68e987bb2133452e9c1346f5387bab9fb86b662",
@@ -602,7 +671,7 @@
     "02-ai-foundations/09-tm9-where-data-lives": "9591680962cd20a44c8f7699219df42093311a4a817696f274f652c3c11f9e27",
     "07-building-rag/20-r7-one-architecture-three-implementations": "72efaaefe9f822dd0cb4ee018ff4e67b370220b13d3af5266b1dbbfedd888c68",
     "16-cloud-labs/06-rag-stack-live": "fea21d74e0d7bbd35311ee222e9497dd0dd805ff71af13d2c4b1a4ea3e6986cf",
-    "16-cloud-labs/08-aws-rag-live": "23b07a25a6bfc74859327b79ff0821e6ea8546dbbbae63b29051ed5d41f67833",
+    "16-cloud-labs/08-aws-rag-live": "6116bbd8b53029ac64654c0c16d84d8fc77df0807c77352cfc0a4b2cd69a318d",
     "02-ai-foundations/10-tm10-agent-words": "1783ff9859d4c1842cdb45c8d897009b57f385b0303270b0228e430573aef778",
     "05-agents-rag-ideas/19-agent-vs-chatbot": "4b9a6012747c8f7d38a3b2bf610a66adb98840e68dc3e4cdf52c196866fe3b38",
     "05-agents-rag-ideas/20-s1-skill-based-agents": "04f1dcb0f1aa88b5b9b24b4257aeada1432020ba03d0a5c6e1a4b7c6964b37a5",
@@ -614,12 +683,12 @@
     "18-automation-n8n/09-n7-n8n-github-pr-live": "8c629845f7b7b63b27f315b3f455de6879ae2ce2f9397561121d25310d7a1262",
     "18-automation-n8n/12-n12-n8n-incident-management-live": "ef207f3db0e17b88097cd3644d4235016f45da76039129b01fe55edde04f4dfd",
     "18-automation-n8n/21-n21-n8n-intelligent-alerting-live": "4ac4d7c79b2c986bf597f745558d23a77c3d596ee8996c656c5f41b6fbb6589f",
-    "18-automation-n8n/17-n17-n8n-ai-assisted-live": "831476f88e1effbc1fd72a2e181660e52371dd4e9fee069caeeb7af2675e9900",
-    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live": "7d69153866022f4d6847481647d8c486e56ac46b28d74034d401244148623487",
+    "18-automation-n8n/17-n17-n8n-ai-assisted-live": "002b057d03db574083f38bb41f5107e8537fe154a6a3c06b59a1a6e8e652b312",
+    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live": "1f1cd4d9455b7602da52b585201bb2d2191392796209143377658de3ef61264a",
     "18-automation-n8n/19-n19-n8n-ai-agent-live": "69af0b44a6bde92f45ee0e9639478870d75d5c2f69e4f081590a48bbc637c81f",
     "18-automation-n8n/22-n22-n8n-ai-cicd-live": "0c8b1cf89696519ecb0e39415a5d015e8c9a3905e9282501a0950119303b6506",
-    "18-automation-n8n/23-n23-n8n-ai-pr-review-live": "7c8db40b832506ab3bde3fbb9c2765c3c29f25e9d34409a48767d9d6c169e9f8",
-    "20-mcp/01-m1-what-is-mcp": "06e7a2344aa01c090946de77b824ea0461c44ef73121854088d999e90619dcce",
+    "18-automation-n8n/23-n23-n8n-ai-pr-review-live": "32a3bb7322b60e660db461d57eeac74101fc3da6caf85aae78e172c2c90a7cf1",
+    "20-mcp/01-m1-what-is-mcp": "c903b9c394c6d91b37183ac865d5a55306bbf56218e54169b9830b6632d6c77b",
     "20-mcp/02-m2-inside-mcp": "2c17954b5da18554a602c031f58802efd5216200a024efc262d10eb685b8c76f",
     "20-mcp/03-m3-first-mcp-server-live": "5a730c17e7d7bd485b73e91c74dd839e0f87e2e4e1f04c7beeff6e8c6d938214",
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -628,20 +697,23 @@
     "08-ai-production/21-r8-managed-or-self-hosted": "987696f5dc3f755f573b838ba8e27d9ba82a9c6f9ba88a12e2ad3cd99dcdbc6d",
     "02-ai-foundations/12-tm12-operating-securing": "2aceada9e6d3d163d3d3ed805480b0c826134615c8d82f186c601808f5829a45",
     "assessment:module-1": "f3526d0d94a11ce972026db58486d98125fd0d2054d50e5fc4048f94cdd8a0ed",
-    "assessment:module-2": "702d3b85d580d6c8400f6fd99906e0c96ea16564eda861eeb185dc3cda3e2083",
-    "assessment:module-3": "96b561710c37d436c47eeee627a38db1c5e736b1d9dc1f85582b5bde2e5dcd72",
+    "assessment:module-2": "eda09961006273d30450d7ea38c8c15730cb8615d174a5a16b9c26b5522d85a4",
+    "assessment:module-3": "e8022c51f16f88c9123982354656663604d7b5a05c9b044eb94d7bc07745fc22",
     "assessment:module-4": "9c63d33438c1d466531ad5ee2cbcf8457e9a39c8ec86468911a0303bec326ef8",
-    "assessment:scenario-bedrock-app-failing": "6d2b326e72ab464f65fc1c5008973d8e94714a43282383efc1f91607aa921e5a",
+    "assessment:scenario-bedrock-app-failing": "01de8463edccd652f18b16c3ffe9acd5f406280b4c63aaf8edfb91552838a76c",
     "assessment:module-6": "0682c1c3630efb9a2afd5bd9e3957c8dfd14ee8d40e750285be75d8f4f65b409",
     "assessment:module-8": "d76409f7a3e08a5ac7bc1f06f0f49999ff292e26cfab045feca0ec9358607341",
     "assessment:scenario-rag-wrong-answers": "af17f2ef2651c8573c311152c743588c4bfe0735b97733b11ee0fbb4f1946ec4",
     "assessment:module-9": "e5e5d4cb4d2c7ff7dcb502e7925ea777af46760ffe643dbd93c724ae5647e7b3",
     "assessment:scenario-agent-overreach": "e3d67e8df63d0ed5883002cff805f3f2a5b9bb42a73d06bf6d1c6c0cb68a6e37",
-    "assessment:module-11": "5221905152a0036862de86db99dd138dba804b619b60001a6a0959de99e0def5",
+    "assessment:module-11": "d80cca63b9dd985e98551fc0f33c19ec08f8fea84658dfea5d8f889fea61d1c5",
     "assessment:module-12": "3cd9c68e3ec5d97ce5dab1eb5d7db5d5c19717f443b37e8efc1f7537296641d7",
     "assessment:module-13": "c1a0f66dfc084af3eb267ae928ef2c238b7b5aaa91467b548bc9eb9f26f3d82d",
-    "assessment:final": "c89bb23969e72a376ff3f28aaa8a7dba3ca5ace5f905a9143ff8be06cdd68c2f",
-    "26-llmops/02-llmops-02-lifecycle": "c9873797794e0d9b465d97c141d5e7d018ecdaa2d31a8511b91d1f531644a5f1"
+    "assessment:final": "162fb1fa98f33b6b3e921ed95ca652e14730d11f7f3bb1d1b53284ef6ef11e44",
+    "26-llmops/02-llmops-02-lifecycle": "c9873797794e0d9b465d97c141d5e7d018ecdaa2d31a8511b91d1f531644a5f1",
+    "26-llmops/04-llmops-04-project1-ollama-app": "336228b747ab5bf9152c033e749dab4614396834f86302a969a1c68628e5ac1c",
+    "26-llmops/05-llmops-05-project1b-production-ready": "d21ab5f88187a1da424d98e9d5c473bd51d59e8e142162f2a804205f7a6cf625",
+    "26-llmops/06-llmops-06-prompt-versions": "a08ffd42b6079f4c1da06bfe8de8d3ecdc94cc84042612c39e2d30eecbce082e"
   },
   "assessments": {
     "module-1": "78d3a5f9-6311-4091-a98a-8d6f4ff59b08",

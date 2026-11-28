@@ -455,7 +455,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "devsecops-aws",
+        "devsecops-azure"
       ],
       "status": "ready"
     },
@@ -467,7 +469,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "devsecops-aws",
+        "devsecops-azure"
       ]
     },
     "2cf31ba3c4218f969f6a46de3f8437c5433290edac14f2dbff0c6d8139932ea8": {
@@ -547,7 +551,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "devsecops-aws",
+        "devsecops-azure"
       ],
       "status": "ready"
     },
@@ -559,7 +565,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "devsecops-aws",
+        "devsecops-azure"
       ]
     },
     "533bbf7bb37aaeb6469f38711fa7964a846c0a8b71519d4ef9bcfbbbe85a1467": {
@@ -791,7 +799,8 @@
       "name": "build-an-ai-chatbot-on-amazon-bedrock-the-devops-way.mp4",
       "at": "2026-11-27T06:54:57.090Z",
       "courses": [
-        "ai-for-devops-aws"
+        "ai-for-devops-aws",
+        "devsecops-aws"
       ],
       "status": "ready"
     },
@@ -801,7 +810,8 @@
       "name": "build-an-ai-chatbot-on-amazon-bedrock-the-devops-way-slides.pdf",
       "at": "2026-11-27T06:54:58.238Z",
       "courses": [
-        "ai-for-devops-aws"
+        "ai-for-devops-aws",
+        "devsecops-aws"
       ]
     },
     "871bac1694932b57dcd1a88918ada2d0d79429313926ce34d7af6f8c3c2e12e6": {
@@ -810,7 +820,8 @@
       "name": "build-an-ai-chatbot-on-amazon-bedrock-the-devops-way-lab.zip",
       "at": "2026-11-27T06:54:58.488Z",
       "courses": [
-        "ai-for-devops-aws"
+        "ai-for-devops-aws",
+        "devsecops-aws"
       ]
     },
     "99cb778d22e858d5badcde698e3e671a4dc76359951fa891d4008d7d2ece3bd0": {
@@ -921,7 +932,9 @@
       "at": "2026-11-27T06:56:30.753Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "devsecops-aws",
+        "devsecops-azure"
       ]
     },
     "8a4c7d7b05445c742d256981c602382f74a8ad6968bb3a2892c87a65b2ca3b22": {
@@ -931,7 +944,9 @@
       "at": "2026-11-27T06:57:02.073Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "devsecops-aws",
+        "devsecops-azure"
       ],
       "status": "ready"
     },
@@ -942,7 +957,9 @@
       "at": "2026-11-27T06:57:03.520Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "devsecops-aws",
+        "devsecops-azure"
       ]
     },
     "1feba0c631d2dca2fd573a0594a2f82acfe966ac7cee556ec8a285f2a17360da": {
@@ -1136,7 +1153,8 @@
       "name": "deploy-your-first-model-in-microsoft-foundry.mp4",
       "at": "2026-11-27T07:00:19.362Z",
       "courses": [
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "devsecops-azure"
       ],
       "status": "ready"
     },
@@ -1146,7 +1164,8 @@
       "name": "deploy-your-first-model-in-microsoft-foundry-slides.pdf",
       "at": "2026-11-27T07:00:21.051Z",
       "courses": [
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "devsecops-azure"
       ]
     },
     "4ad00e1b1382faef1e7051c1505ceec44fbd3cca09ae2fa4a86905f4e50677b6": {
@@ -1155,7 +1174,8 @@
       "name": "deploy-your-first-model-in-microsoft-foundry-lab.zip",
       "at": "2026-11-27T07:00:21.364Z",
       "courses": [
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "devsecops-azure"
       ]
     },
     "101c069a466532ee3330ae6fddbd3b8d58b1429e40597df2cb571a696be281dd": {
@@ -1493,7 +1513,9 @@
       "courses": [
         "n8n-automation",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "devsecops-aws",
+        "devsecops-azure"
       ],
       "status": "ready"
     },
@@ -1505,7 +1527,9 @@
       "courses": [
         "n8n-automation",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "devsecops-aws",
+        "devsecops-azure"
       ]
     },
     "0598a5f0914ebdf1b66c988319fcf8722fd9724ac74f27a779b59be2b1978796": {
@@ -1516,7 +1540,9 @@
       "courses": [
         "n8n-automation",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "devsecops-aws",
+        "devsecops-azure"
       ]
     },
     "cc9d42e4cb9c6d8f2be124d70ac37e0203706dcbf5a60cc493a1bacec28f9942": {
@@ -1659,7 +1685,9 @@
       "courses": [
         "n8n-automation",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "devsecops-aws",
+        "devsecops-azure"
       ],
       "status": "ready"
     },
@@ -1671,7 +1699,9 @@
       "courses": [
         "n8n-automation",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "devsecops-aws",
+        "devsecops-azure"
       ]
     },
     "c1d1c1a7d616328b358d19cac3e7fc8439278d367dcc9dee5f907b980b663c41": {
@@ -1682,7 +1712,9 @@
       "courses": [
         "n8n-automation",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "devsecops-aws",
+        "devsecops-azure"
       ]
     },
     "9d7ee135d70e4e5416d1b80a58c1b039c95831faffe150545ff61eeeb18af463": {
@@ -1772,7 +1804,8 @@
       "at": "2026-11-28T01:36:34.183Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "intro-ai-for-devops"
       ]
     },
     "d844b93e45179928e7ac34cc65da7810fb5f216e7f3eb76edcc3a79a2ddfe754": {
@@ -1866,6 +1899,635 @@
       "courses": [
         "terraform-aws",
         "terraform-azure"
+      ]
+    },
+    "9cc428c7bbe011aa90bb70520af7dd8f70671b9bd918a1698dd0aee69f120a58": {
+      "kind": "video",
+      "assetId": "734e97b1-6a93-4e95-b5b4-5c7cf02247b3",
+      "name": "vs-code-and-the-terraform-extensions.mp4",
+      "at": "2026-11-28T13:02:57.849Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "d5dd94c63132a8c6378c8258f5b429a118486a7a97725f876942c6a271464402": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/cfda2793-2b2d-4881-acf4-c492ceaf81b3/vs-code-and-the-terraform-extensions-slides.pdf",
+      "name": "vs-code-and-the-terraform-extensions-slides.pdf",
+      "at": "2026-11-28T13:02:59.324Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "1a3487db9b4b25ff687bb49fc7a4899d5e9ed3fe3b8322b608465737f42d00d2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/71227011-f60e-46d0-9f67-0ac9d55a4168/vs-code-and-the-terraform-extensions-lab.zip",
+      "name": "vs-code-and-the-terraform-extensions-lab.zip",
+      "at": "2026-11-28T13:02:59.614Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "591cf59f1a2c31d128cfb41bc9acba79e35f585bdbd6e46cedee693557e26a6b": {
+      "kind": "video",
+      "assetId": "3786d358-5fdf-4ba6-a47f-395126957e6c",
+      "name": "install-terraform-the-right-way-versions-tfenv-and-docker.mp4",
+      "at": "2026-11-28T13:03:20.363Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "65fe3ab1502f3e09fdf25cc976057c11c7057d62073e75767c8bf15a078022a0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/d5548411-4003-49a5-9dee-7aa87371856f/install-terraform-the-right-way-versions-tfenv-and-docker-slides.pdf",
+      "name": "install-terraform-the-right-way-versions-tfenv-and-docker-slides.pdf",
+      "at": "2026-11-28T13:03:23.736Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "dc24c3060f83c7ad3bfe39412202c96c904df20bd17d8f737633bcc476fae002": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/84d058df-4d1f-45f4-87a3-499bae0804d4/install-terraform-the-right-way-versions-tfenv-and-docker-lab.zip",
+      "name": "install-terraform-the-right-way-versions-tfenv-and-docker-lab.zip",
+      "at": "2026-11-28T13:03:24.024Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "f60eacd2e239f5a18b06ca2eba385ae098ada3adfe6e27b75f07ffbc04de4f82": {
+      "kind": "video",
+      "assetId": "c460f86c-f6f2-428f-a736-330d8e844b16",
+      "name": "the-core-workflow-init-fmt-validate-plan-apply-destroy.mp4",
+      "at": "2026-11-28T13:03:45.425Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "02c1049bc7de432f77ea64c7331d6d4ee175b92be35d3e968b4de492f1144d17": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/c1a5b345-62fe-49d9-a64e-0c35d6872468/the-core-workflow-init-fmt-validate-plan-apply-destroy-slides.pdf",
+      "name": "the-core-workflow-init-fmt-validate-plan-apply-destroy-slides.pdf",
+      "at": "2026-11-28T13:03:46.607Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "828591b7a1935dc0e1842a0ea2de2fb5a6d6d5331cecb2e2cead165f6f2f1c01": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/eee818ce-a9b1-481b-b891-3c50a2628fa2/the-core-workflow-init-fmt-validate-plan-apply-destroy-lab.zip",
+      "name": "the-core-workflow-init-fmt-validate-plan-apply-destroy-lab.zip",
+      "at": "2026-11-28T13:03:47.015Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "2fb0023b7ae8867979a563d4e5bcd32688e10cdc0e0a2a7f47eab00c10889dd4": {
+      "kind": "video",
+      "assetId": "1e28859e-97e9-4d6e-be62-cb59845687c0",
+      "name": "terraform-files-and-project-layout.mp4",
+      "at": "2026-11-28T13:04:04.475Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "96d7c1f09025c9faaf9164dbc4d56d9276c7b81f04599222b54ccbdf57f39eea": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/dea382d4-8e40-45d7-af35-47da4611965a/terraform-files-and-project-layout-slides.pdf",
+      "name": "terraform-files-and-project-layout-slides.pdf",
+      "at": "2026-11-28T13:04:05.917Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "327e09ec3ace758424ff418017a16dfc3d6783ef9271b9a112347b7f2644a187": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/a992f14d-3bc7-4160-9308-98f29f121b38/terraform-files-and-project-layout-lab.zip",
+      "name": "terraform-files-and-project-layout-lab.zip",
+      "at": "2026-11-28T13:04:06.223Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "996a255d071db486231ecec2492d7211bd336b78c1e8aa3c5138fe8ceebf6dc5": {
+      "kind": "video",
+      "assetId": "20fdebda-295f-4b75-ace3-3d41ea5e4be7",
+      "name": "install-k9s-and-start-the-lab.mp4",
+      "at": "2026-11-28T13:04:32.266Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "e78d47dd983771eb1444b16ff6a9d63313aab9cc380c4dfd76413609a975d909": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/904f1b3d-f6aa-4a17-b086-21bfb2ce0597/install-k9s-and-start-the-lab-slides.pdf",
+      "name": "install-k9s-and-start-the-lab-slides.pdf",
+      "at": "2026-11-28T13:04:33.209Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "2fbd4095e5a409e6e00a3af7f958defecf3dd31c2990b9179a6269b21326da71": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/e04212a1-4c81-4e4f-bdd9-117c6c5cbcb2/install-k9s-and-start-the-lab-lab.zip",
+      "name": "install-k9s-and-start-the-lab-lab.zip",
+      "at": "2026-11-28T13:04:33.493Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "1624809f3d7e5f7f00eee02b5af004176094f1e84d4152d101b2d2c69aa2362f": {
+      "kind": "video",
+      "assetId": "03d7341d-5a09-47d9-8d5d-c336f993aaf5",
+      "name": "the-k9s-screen-command-mode-help-status-colours-and-essential-keys.mp4",
+      "at": "2026-11-28T13:04:42.756Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "3c8cb2503d26346cdcca9c8e9068e5750bb9867fe62eb8a7ec52ab545fe6a435": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/3f76754a-96fb-42d1-82c7-bad531ca720c/the-k9s-screen-command-mode-help-status-colours-and-essential-keys-slides.pdf",
+      "name": "the-k9s-screen-command-mode-help-status-colours-and-essential-keys-slides.pdf",
+      "at": "2026-11-28T13:04:43.505Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "708136d049bff669ad284a0fa1b4ae467c6bdc97049f6178e00cd963d5c6dd7c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/67eec1d6-242b-4f40-a0a8-fe3b7262ff05/the-k9s-screen-command-mode-help-status-colours-and-essential-keys-lab.zip",
+      "name": "the-k9s-screen-command-mode-help-status-colours-and-essential-keys-lab.zip",
+      "at": "2026-11-28T13:04:43.756Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "c43b1bbcaa4139f60943634a1ca4553726bdf38515bb9cd7949337b28ce83a11": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/57125083-1f66-4886-8ded-1ec88a33e628/the-k9s-screen-command-mode-help-status-colours-and-essential-keys-k9s-essential-shortcuts-pdf-a4.pdf",
+      "name": "the-k9s-screen-command-mode-help-status-colours-and-essential-keys-k9s-essential-shortcuts-pdf-a4.pdf",
+      "at": "2026-11-28T13:04:44.076Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "4bd6c6e881feaa1405942d81a72a806d5cc881bfd1d114c020583c8d982e02ac": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/6ca3cd92-3d59-4672-88cd-63144ba7a269/the-k9s-screen-command-mode-help-status-colours-and-essential-keys-k9s-essential-shortcuts-pdf-letter.pdf",
+      "name": "the-k9s-screen-command-mode-help-status-colours-and-essential-keys-k9s-essential-shortcuts-pdf-letter.pdf",
+      "at": "2026-11-28T13:04:44.405Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "0a2e4ae35a10822fce59c7e16e47f6ae4285f89f7e53fb08d8bab5ce7c56b33e": {
+      "kind": "video",
+      "assetId": "ea88b953-9922-41e0-a923-ab3df98f40da",
+      "name": "jump-to-any-resource-in-a-few-keys.mp4",
+      "at": "2026-11-28T13:04:54.257Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "864a85c4cdd58a706123e778341bcc9508077b2230fc04b1c76b593c20a47f3f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/449b8379-71ca-4cf6-b5bc-6cb944c74205/jump-to-any-resource-in-a-few-keys-slides.pdf",
+      "name": "jump-to-any-resource-in-a-few-keys-slides.pdf",
+      "at": "2026-11-28T13:04:55.158Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "5785ae9462a1261122e424aabf2f5906d82810c35b5ea04d8b941051085d4a43": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/a6729f04-4a18-4219-be46-1660c039cd66/jump-to-any-resource-in-a-few-keys-k9s-resource-navigation-pdf-a4.pdf",
+      "name": "jump-to-any-resource-in-a-few-keys-k9s-resource-navigation-pdf-a4.pdf",
+      "at": "2026-11-28T13:04:55.645Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "be2103939ccf8223f5e79a66e95ebbb4ac62a2b6b4d4bbf0e8864b1c602101b4": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/ebd92c1c-b65e-4ebb-afb8-5326b45bfeb1/jump-to-any-resource-in-a-few-keys-k9s-resource-navigation-pdf-letter.pdf",
+      "name": "jump-to-any-resource-in-a-few-keys-k9s-resource-navigation-pdf-letter.pdf",
+      "at": "2026-11-28T13:04:56.028Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "d47cb92dff04420954f0e9e6f357f865b09822be1c8ae93e1c2413301ef90549": {
+      "kind": "video",
+      "assetId": "09b75122-9f8d-4d64-b443-19fba8e0371d",
+      "name": "search-filter-and-sort-namespaces-and-contexts.mp4",
+      "at": "2026-11-28T13:05:08.714Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "409c73696b1df5f9eacb02054b3187526327eb82c81579dfa8331241f1f90e0a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/aa8bfb22-2c7b-4430-8c45-015f4eb3a2ba/search-filter-and-sort-namespaces-and-contexts-slides.pdf",
+      "name": "search-filter-and-sort-namespaces-and-contexts-slides.pdf",
+      "at": "2026-11-28T13:05:10.106Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "840bb998d35bc10b13fff9a80c831c33c31d21ac5bc29e7d196abfdd896ed4ef": {
+      "kind": "video",
+      "assetId": "a88352d0-f80e-46e6-9404-aeb3d57e3a70",
+      "name": "describe-yaml-edit-scale-restart-and-delete-safely.mp4",
+      "at": "2026-11-28T13:05:24.887Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "22c9e3a4495163edc9cb8dee60b60d43453c8b671e90a44dbd4659356ac5dc72": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/b87c9f08-ddf9-4ca5-8ae8-5c55dc3ab91c/describe-yaml-edit-scale-restart-and-delete-safely-slides.pdf",
+      "name": "describe-yaml-edit-scale-restart-and-delete-safely-slides.pdf",
+      "at": "2026-11-28T13:05:25.905Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "4ea4309a1a96518d499784890e5b52fc634a786618c4c49d3cd79d6e958ed47c": {
+      "kind": "video",
+      "assetId": "1734361d-3105-4a93-b4d3-5a18fafaf76f",
+      "name": "logs-shell-and-port-forward.mp4",
+      "at": "2026-11-28T13:05:34.663Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "86ebf7af6074103f4b2ab3e3ccf6eb8993378a0750fef44c398baa04b626e672": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/f2222dd6-725a-4459-a5bc-a3b9c727f34f/logs-shell-and-port-forward-slides.pdf",
+      "name": "logs-shell-and-port-forward-slides.pdf",
+      "at": "2026-11-28T13:05:35.798Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "ef0682338b032e9800689852d4c503802f1ea1963e985719bd783a6ac45f4629": {
+      "kind": "video",
+      "assetId": "d0d7f58c-2f02-40d4-bc9d-963bd1f48e64",
+      "name": "troubleshoot-kubernetes-with-k9s.mp4",
+      "at": "2026-11-28T13:05:53.270Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "e6269bdeac84de15abe35566d5a6f97a2b6d0be9f13a963f8e6dcd0dab82eb59": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/201436ab-e4e1-4c8b-b243-479bc0bac420/troubleshoot-kubernetes-with-k9s-slides.pdf",
+      "name": "troubleshoot-kubernetes-with-k9s-slides.pdf",
+      "at": "2026-11-28T13:05:54.474Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "da20c9780291a5f07602a60725de2613a29392c82fb66100bae087a79754066b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/3d353723-8539-4779-a020-1d01ade97f40/troubleshoot-kubernetes-with-k9s-k9s-troubleshooting-pdf-a4.pdf",
+      "name": "troubleshoot-kubernetes-with-k9s-k9s-troubleshooting-pdf-a4.pdf",
+      "at": "2026-11-28T13:05:54.957Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "9fa36949966ee186dc39547ff6d7b2c8f2c46168694853159b42b2eade2e89a9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/0bc384be-21ae-4e32-a5f5-cc1eac7035ce/troubleshoot-kubernetes-with-k9s-k9s-troubleshooting-pdf-letter.pdf",
+      "name": "troubleshoot-kubernetes-with-k9s-k9s-troubleshooting-pdf-letter.pdf",
+      "at": "2026-11-28T13:05:55.443Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "3510d6c0b6104662925193be565ffa6b36ee13730baa4bc8fd8b1c50c1c7a731": {
+      "kind": "video",
+      "assetId": "06bbf05f-686a-46c3-8d24-5de10e5f2cca",
+      "name": "your-screen-mouse-keyboard-and-touch-screen-the-few-things-you-need.mp4",
+      "at": "2026-11-28T13:06:33.236Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ],
+      "status": "ready"
+    },
+    "07505a9198054d75d51985d6fb7f5e8a956cb5d42834458f4a800c84d2755ea3": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/2fe58558-44db-46af-867e-6e9d200dbd12/your-screen-mouse-keyboard-and-touch-screen-the-few-things-you-need-slides.pdf",
+      "name": "your-screen-mouse-keyboard-and-touch-screen-the-few-things-you-need-slides.pdf",
+      "at": "2026-11-28T13:06:34.418Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ]
+    },
+    "6ae1a9fc0a934eb6c00d8ad8f320d499ded741e73d9864d8890f808df1b8b7ab": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/a43974ec-05d6-4bfd-a658-73a186fabfb6/your-screen-mouse-keyboard-and-touch-screen-the-few-things-you-need-buttons-and-keys-card-pdf-a4.pdf",
+      "name": "your-screen-mouse-keyboard-and-touch-screen-the-few-things-you-need-buttons-and-keys-card-pdf-a4.pdf",
+      "at": "2026-11-28T13:06:34.767Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ]
+    },
+    "bf4cc59a2ad1b63e4d8b2e38718c59804fefba7212ddf35511c116b8e6ac9add": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/89ab383e-6837-402e-834a-334157e9b8b8/your-screen-mouse-keyboard-and-touch-screen-the-few-things-you-need-buttons-and-keys-card-pdf-letter.pdf",
+      "name": "your-screen-mouse-keyboard-and-touch-screen-the-few-things-you-need-buttons-and-keys-card-pdf-letter.pdf",
+      "at": "2026-11-28T13:06:35.085Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ]
+    },
+    "8acc16f80faadbdd70483bd7e1101d9b7cb43cb8c7904a9a8020ffef528c5a67": {
+      "kind": "video",
+      "assetId": "6ffa0542-48bd-4014-aa25-adcb7f9afb32",
+      "name": "using-a-web-browser-addresses-tabs-back-and-search.mp4",
+      "at": "2026-11-28T13:07:04.724Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ],
+      "status": "ready"
+    },
+    "ce89a953562a3aa8355f712cb09ab9f08b1435b071b11fdf360293127d0fecd6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/f2b91fe1-2e20-4322-8251-2b9045dacd32/using-a-web-browser-addresses-tabs-back-and-search-slides.pdf",
+      "name": "using-a-web-browser-addresses-tabs-back-and-search-slides.pdf",
+      "at": "2026-11-28T13:07:05.745Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ]
+    },
+    "85c9128befdff17a6dc3ddf66dc3c752ec02ec81bea44c112d587ebc975c5f4f": {
+      "kind": "video",
+      "assetId": "834bc345-c2c1-48ec-8b78-2c2874daf007",
+      "name": "phone-or-computer-taking-these-courses-on-either.mp4",
+      "at": "2026-11-28T13:07:23.397Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ],
+      "status": "ready"
+    },
+    "7002d061c4392228c35205d20ddb9694ab4b3ea6fef33fa2c3b3fb7b76ea11dc": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/cc0e3a9f-df94-4a35-9c39-4acc888978bc/phone-or-computer-taking-these-courses-on-either-slides.pdf",
+      "name": "phone-or-computer-taking-these-courses-on-either-slides.pdf",
+      "at": "2026-11-28T13:07:24.337Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ]
+    },
+    "5dd0bc310a81e7c0abd6dcd225168b9ef323f178a1d70ed7e97ff745adca1c57": {
+      "kind": "video",
+      "assetId": "e9f432d5-9b63-4637-9315-285ebd7cedf9",
+      "name": "accounts-and-safe-passwords-and-the-code-on-your-phone.mp4",
+      "at": "2026-11-28T13:07:49.097Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ],
+      "status": "ready"
+    },
+    "8893355eddbef1262c21448d161a0b26b5350e1a9b4f9674818b549c3137e1e3": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/418ea17c-a099-46a7-918c-ab17b41e28e1/accounts-and-safe-passwords-and-the-code-on-your-phone-slides.pdf",
+      "name": "accounts-and-safe-passwords-and-the-code-on-your-phone-slides.pdf",
+      "at": "2026-11-28T13:07:50.433Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ]
+    },
+    "ae7241afc303ca510e767d3dc53bd5f51c86a4836edb7a6b8fecaec69011161e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/ec720ccd-3d3d-4a5f-89bd-c0a464ae90cd/accounts-and-safe-passwords-and-the-code-on-your-phone-password-checklist-pdf-a4.pdf",
+      "name": "accounts-and-safe-passwords-and-the-code-on-your-phone-password-checklist-pdf-a4.pdf",
+      "at": "2026-11-28T13:07:50.857Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ]
+    },
+    "d6f979c5f51870db01ba168ce74191023980c3754ea1326d669aa6ca778d6ea4": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/af281014-d5be-4762-8c9a-6f60d6c5d1dd/accounts-and-safe-passwords-and-the-code-on-your-phone-password-checklist-pdf-letter.pdf",
+      "name": "accounts-and-safe-passwords-and-the-code-on-your-phone-password-checklist-pdf-letter.pdf",
+      "at": "2026-11-28T13:07:51.177Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ]
+    },
+    "20235b52205034479719d84cafaf9abfc65dfb8f6e575ca8aeac5e38c65fac00": {
+      "kind": "video",
+      "assetId": "a0214105-0ef6-4ee5-bbaa-f6b43f9d563b",
+      "name": "copy-paste-and-screenshots-on-a-computer-and-a-phone.mp4",
+      "at": "2026-11-28T13:08:11.264Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ],
+      "status": "ready"
+    },
+    "05118e78b0266bd702bb62be7fee8ac1efd1952f472cf088edce67cd97a1aa3e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/e83400af-066a-4977-866b-50ed857ad87b/copy-paste-and-screenshots-on-a-computer-and-a-phone-slides.pdf",
+      "name": "copy-paste-and-screenshots-on-a-computer-and-a-phone-slides.pdf",
+      "at": "2026-11-28T13:08:12.142Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ]
+    },
+    "30f543b1a9d46b06524bec9e9c3a33f76f75c399beacaa449891420d62716e23": {
+      "kind": "video",
+      "assetId": "dcca9d02-f855-4150-86e1-4408ec744981",
+      "name": "downloads-and-files-where-they-go-and-how-to-open-a-pdf.mp4",
+      "at": "2026-11-28T13:08:35.096Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ],
+      "status": "ready"
+    },
+    "04e9917d07d5f83275244c9eb03e77a08d3bd9b78048f2220d54950d2ac24db2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/383e5f82-67b3-4b9f-a54b-e4f7f200fc98/downloads-and-files-where-they-go-and-how-to-open-a-pdf-slides.pdf",
+      "name": "downloads-and-files-where-they-go-and-how-to-open-a-pdf-slides.pdf",
+      "at": "2026-11-28T13:08:36.358Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ]
+    },
+    "d8449aa568d0e3503999314cf410003eb738116c281c986e50534183c213ab74": {
+      "kind": "video",
+      "assetId": "3263f2b4-fab4-4438-8d92-28b830b52e88",
+      "name": "ai-is-already-in-your-day-phone-maps-spam-filters-recommendations.mp4",
+      "at": "2026-11-28T13:08:59.633Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "ready"
+    },
+    "4d227b924b5c8466b9f17e06fb793931ba0060070f3eee04b2b72a52e20d84d0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/4097d2fd-2a51-4e37-b3a1-5f72601cda0b/ai-is-already-in-your-day-phone-maps-spam-filters-recommendations-slides.pdf",
+      "name": "ai-is-already-in-your-day-phone-maps-spam-filters-recommendations-slides.pdf",
+      "at": "2026-11-28T13:09:00.674Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ]
+    },
+    "8d1470a1027806e609091ebc8afadd0bc58d6de87d4f51c8b572cb14c3ad86e4": {
+      "kind": "video",
+      "assetId": "06d21662-8ec7-4d2e-85f5-21cde2bef202",
+      "name": "welcome-what-youll-build-in-this-course.mp4",
+      "at": "2026-11-28T13:09:34.497Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "a8918b252a6b97614eeb6aa523a8481ac58ea0abafd17d41028c91a8c16b963e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/400562ba-43a4-4d68-96f2-fd5ad488f786/welcome-what-youll-build-in-this-course-slides.pdf",
+      "name": "welcome-what-youll-build-in-this-course-slides.pdf",
+      "at": "2026-11-28T13:09:35.477Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "dfbc218a0a32a4fe43621c360c83d5e927d68423da211234ecde1add9d56fd72": {
+      "kind": "video",
+      "assetId": "fdeb0e38-7c4e-407c-beb3-447a789d7c5b",
+      "name": "project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con.mp4",
+      "at": "2026-11-28T13:11:01.261Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "a34e2a79ae702b1be79f8a34096d1ee3530fa0f7e796020d58af3a919802dc95": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/ace493c2-6d1e-45e9-9bfd-ebc4e86f318f/project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con-slides.pdf",
+      "name": "project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con-slides.pdf",
+      "at": "2026-11-28T13:11:02.493Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "3784cf07de46bf38987a4f5a3d9720b4113f31253cadf04a3e8def26797526d9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/cfa6f260-46cf-499f-97ee-e388a1b1ea89/project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con-lab.zip",
+      "name": "project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con-lab.zip",
+      "at": "2026-11-28T13:11:02.953Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "09b0419f2e2103f75f9fa9243dabf851e6f85bb7deec7f25752c5d9eb8afc438": {
+      "kind": "video",
+      "assetId": "f7a2000a-8cad-493a-a4c7-a18f3e478826",
+      "name": "project-1b-from-demo-to-production-ready-with-an-evaluation-gate.mp4",
+      "at": "2026-11-28T13:11:25.904Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "183afd8ff30ab96fc87c43c1c00d9a78c9a749398b3c126e4c960aa262ff50d9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/88ad158c-1300-4a04-bb98-02255c9db763/project-1b-from-demo-to-production-ready-with-an-evaluation-gate-slides.pdf",
+      "name": "project-1b-from-demo-to-production-ready-with-an-evaluation-gate-slides.pdf",
+      "at": "2026-11-28T13:11:27.301Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "326fac90a6bcc39a311fa43d4eb0dce45dce5ed56e6dc4525a95d3582257f05c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/4a18383e-60fa-4d96-9fa6-b87b950a2de4/project-1b-from-demo-to-production-ready-with-an-evaluation-gate-lab.zip",
+      "name": "project-1b-from-demo-to-production-ready-with-an-evaluation-gate-lab.zip",
+      "at": "2026-11-28T13:11:27.675Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "5bbb2baee951cb554bdc5bc9f3802aa92966b1bd6abe04bf76c1e00e06f3d120": {
+      "kind": "video",
+      "assetId": "989e6720-9d13-4500-9977-196d5a261d16",
+      "name": "prompt-versions-pin-compare-promote-and-roll-back.mp4",
+      "at": "2026-11-28T13:11:39.960Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "ea977d59ddea23b0aa245dd5b064aa64064df5f25252cac06249ffdf21a82bce": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/8ec2a2a2-f16e-4b57-a505-2f6815aef299/prompt-versions-pin-compare-promote-and-roll-back-slides.pdf",
+      "name": "prompt-versions-pin-compare-promote-and-roll-back-slides.pdf",
+      "at": "2026-11-28T13:11:41.178Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "844bdeb552d3cb7b5b8a5aa7ac1bf12e89981249d57093d85b7cd75cfa11ccc2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/d20a796c-4777-408d-aac6-948f0c788405/prompt-versions-pin-compare-promote-and-roll-back-lab.zip",
+      "name": "prompt-versions-pin-compare-promote-and-roll-back-lab.zip",
+      "at": "2026-11-28T13:11:41.576Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "82e7e3c90802ef10e6aa97c3f2bb83069e44279c77e7f924346a36ef21e35687": {
+      "kind": "video",
+      "assetId": "1b59df78-8ceb-415c-8777-d2d6768a1d82",
+      "name": "what-llmops-is-and-why-your-next-ai-app-needs-it.mp4",
+      "at": "2026-11-28T13:13:17.867Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "6b2c6e5b0df9d502da42350b445018e7e41db8b64dcf4d9e2f8a05eea59952ca": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e9cdf994-15c0-44ff-aeda-445d012b9bad/resources/e0d1b98f-3db5-4c40-9c98-ed49c86d07e9/what-llmops-is-and-why-your-next-ai-app-needs-it-slides.pdf",
+      "name": "what-llmops-is-and-why-your-next-ai-app-needs-it-slides.pdf",
+      "at": "2026-11-28T13:13:19.237Z",
+      "courses": [
+        "intro-ai-for-devops"
       ]
     }
   }

@@ -15,8 +15,32 @@
     "32-aie-1-first-conversation/08-confidently-wrong": "8c5451eb-f836-42e0-a35f-c2ca70b0cf3b",
     "32-aie-1-first-conversation/09-assistant-or-agent": "e37f8876-4b50-4dc7-bf60-1ec26651e0c3"
   },
-  "quizzes": {},
+  "quizzes": {
+    "32-aie-1-first-conversation/01-ai-in-your-day": "16bfbc86-19a7-4bba-bb5f-780ea67859bd"
+  },
   "articles": {},
-  "files": {},
-  "courseId": "7a760ba0-46d8-4049-9d80-47ab715c37d5"
+  "files": {
+    "d8449aa568d0e3503999314cf410003eb738116c281c986e50534183c213ab74": {
+      "kind": "video",
+      "assetId": "3263f2b4-fab4-4438-8d92-28b830b52e88",
+      "name": "ai-is-already-in-your-day-phone-maps-spam-filters-recommendations.mp4",
+      "at": "2026-11-28T13:08:59.630Z"
+    },
+    "4d227b924b5c8466b9f17e06fb793931ba0060070f3eee04b2b72a52e20d84d0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/4097d2fd-2a51-4e37-b3a1-5f72601cda0b/ai-is-already-in-your-day-phone-maps-spam-filters-recommendations-slides.pdf",
+      "name": "ai-is-already-in-your-day-phone-maps-spam-filters-recommendations-slides.pdf",
+      "at": "2026-11-28T13:09:00.673Z"
+    }
+  },
+  "courseId": "7a760ba0-46d8-4049-9d80-47ab715c37d5",
+  "captions": {
+    "3263f2b4-fab4-4438-8d92-28b830b52e88": "63c6c295457af76bb9cad23ce6e432cc17bf851536097913109cb2196b5b9f70"
+  },
+  "resources": {
+    "32-aie-1-first-conversation/01-ai-in-your-day#slides": "4d227b924b5c8466b9f17e06fb793931ba0060070f3eee04b2b72a52e20d84d0"
+  },
+  "quizFiles": {
+    "32-aie-1-first-conversation/01-ai-in-your-day": "14753ed3b5ebe33a97f311c3d3a684bb4a1163011962c2915c8021bc87982cdf"
+  }
 }

@@ -18,7 +18,8 @@
     "02-ai-foundations/10-tm10-agent-words": "ec77f838-e6ba-4bc9-8502-e496b2a59669",
     "05-agents-rag-ideas/19-agent-vs-chatbot": "3a648475-87a4-4858-b29d-087e7d6590c8",
     "20-mcp/01-m1-what-is-mcp": "09200391-e215-456e-87c6-705cd5774e70",
-    "23-intro-ai-devops/99-ai-next-step-recommendation": "5ba7c765-e5ad-4634-a6c4-d48b33894629"
+    "23-intro-ai-devops/99-ai-next-step-recommendation": "5ba7c765-e5ad-4634-a6c4-d48b33894629",
+    "26-llmops/03-llmops-03-why-llmops": "3fae337a-c88e-4f84-94d7-353fb432f551"
   },
   "quizzes": {
     "05-agents-rag-ideas/19-agent-vs-chatbot": "a4f1ba0b-5904-439b-9ed9-969e86ce8ab0",
@@ -32,7 +33,8 @@
     "02-ai-foundations/04-tm4-talking-to-a-model": "b0f3fd2e-8c06-4ee6-8ffd-db5ead471ff5",
     "02-ai-foundations/05-tm5-answer-quality": "331e5b36-1dac-445d-8949-2a0a3a7e1683",
     "02-ai-foundations/07-tm7-embeddings-vectors": "bca52e96-5901-48c7-bf9c-323797f128af",
-    "02-ai-foundations/10-tm10-agent-words": "9208e754-6701-4cf7-9c08-b76cac0fe77a"
+    "02-ai-foundations/10-tm10-agent-words": "9208e754-6701-4cf7-9c08-b76cac0fe77a",
+    "26-llmops/03-llmops-03-why-llmops": "92e151b7-7365-429a-8b07-10c1f216294b"
   },
   "files": {
     "3ab7c2c9865971322f3d71ab0cda5c4634d21af29192057e0816026975e9ee5d": {
@@ -340,6 +342,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e9cdf994-15c0-44ff-aeda-445d012b9bad/resources/71500db4-57fe-4c6a-920d-276bdcfef5f4/your-next-step-in-ai-powered-devops-slides.pdf",
       "name": "your-next-step-in-ai-powered-devops-slides.pdf",
       "at": "2026-11-27T21:07:10.614Z"
+    },
+    "82e7e3c90802ef10e6aa97c3f2bb83069e44279c77e7f924346a36ef21e35687": {
+      "kind": "video",
+      "assetId": "1b59df78-8ceb-415c-8777-d2d6768a1d82",
+      "name": "what-llmops-is-and-why-your-next-ai-app-needs-it.mp4",
+      "at": "2026-11-28T13:13:17.864Z"
+    },
+    "6b2c6e5b0df9d502da42350b445018e7e41db8b64dcf4d9e2f8a05eea59952ca": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e9cdf994-15c0-44ff-aeda-445d012b9bad/resources/e0d1b98f-3db5-4c40-9c98-ed49c86d07e9/what-llmops-is-and-why-your-next-ai-app-needs-it-slides.pdf",
+      "name": "what-llmops-is-and-why-your-next-ai-app-needs-it-slides.pdf",
+      "at": "2026-11-28T13:13:19.235Z"
     }
   },
   "courseId": "e9cdf994-15c0-44ff-aeda-445d012b9bad",
@@ -359,7 +373,8 @@
     "37d92889-5ef4-4500-b120-f7db262fcd3d": "8c6bf7418f855db35e0c0dc0b4b9d7d6057a6f73cfcf325eed845aec0d59324d",
     "cc7bb0a6-7cf1-4f46-bb2a-b0540aa25c3a": "41eb397a395a66bca3c1bfb2715c82be17725b496b4b1b8fe2feffd3623a5ef6",
     "78d31b73-eee0-414d-8be3-5bce24c7738b": "cc1346cb9d2f6de24c84e94e279a7eb9049b4b7574a7200dba2b46207e2ba6f5",
-    "3fb5a68e-1336-46ff-898c-063996dddba0": "f415692a8e76cc5d5d6342813bb076146c725a5a50de0c4bc0608779a753a4fa"
+    "3fb5a68e-1336-46ff-898c-063996dddba0": "f415692a8e76cc5d5d6342813bb076146c725a5a50de0c4bc0608779a753a4fa",
+    "1b59df78-8ceb-415c-8777-d2d6768a1d82": "a4774f8708e44a5bbd150bd92c20e7bbbf51276b6cb6cceb02199b0c09ae6558"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -377,7 +392,9 @@
     "05-agents-rag-ideas/19-agent-vs-chatbot#slides": "72ab4e70f4d2b15290a1bbc53915a55ac8673f139dc6374a34487edb4aa16c27",
     "05-agents-rag-ideas/19-agent-vs-chatbot#labs": "def0dad5315f77c3188561ac59eced56d91af0a297c728b4bbb505dbe6324484",
     "20-mcp/01-m1-what-is-mcp#slides": "9aa8d3dec4d5fc9194f1be7de23d3aa0140c701b78625f23008662caebd73c6a",
-    "23-intro-ai-devops/99-ai-next-step-recommendation#slides": "370dcdeee19eee0c17419adaccbeec697027a0579889963ab542aeacbbe78837"
+    "23-intro-ai-devops/99-ai-next-step-recommendation#slides": "370dcdeee19eee0c17419adaccbeec697027a0579889963ab542aeacbbe78837",
+    "26-llmops/03-llmops-03-why-llmops#slides": "6b2c6e5b0df9d502da42350b445018e7e41db8b64dcf4d9e2f8a05eea59952ca",
+    "26-llmops/03-llmops-03-why-llmops#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503"
   },
   "quizFiles": {
     "01-before-ai/01-computers-before-ai": "f8e05c94bc7905cbc0ceaa4d41b1c11941831aa4d9b8eff1d8cba6dfb6ff515f",
@@ -391,13 +408,14 @@
     "02-ai-foundations/07-tm7-embeddings-vectors": "d9130d19803834677840b9526434905de1f4945b48c30534fe556670f7336793",
     "02-ai-foundations/10-tm10-agent-words": "1783ff9859d4c1842cdb45c8d897009b57f385b0303270b0228e430573aef778",
     "05-agents-rag-ideas/19-agent-vs-chatbot": "4b9a6012747c8f7d38a3b2bf610a66adb98840e68dc3e4cdf52c196866fe3b38",
-    "20-mcp/01-m1-what-is-mcp": "06e7a2344aa01c090946de77b824ea0461c44ef73121854088d999e90619dcce",
+    "20-mcp/01-m1-what-is-mcp": "c903b9c394c6d91b37183ac865d5a55306bbf56218e54169b9830b6632d6c77b",
     "assessment:module-1": "d0833afe1e40a0a24a88db8c62a73a4563cd5e5c4e32602edbef82bc37f2c848",
     "assessment:scenario-first-ai-incident": "4823bd9569e190c7c39825f22e657f4497d578589e8ae1447d71b0b6650ba06c",
     "assessment:module-2": "a3d7dee77984ee5403513f7e433f42284c47d5fdf2a2c32660437668154495bd",
     "assessment:module-3": "ddf152f653bd08a371118a1b0d756fe815945b07044e7d369355b4e3c417257c",
     "assessment:scenario-agent-or-chatbot": "40cbdea71033715d5155a941278f49eb5840b4c5f063cdfc5eefafdcea0c6448",
-    "assessment:final": "32f00ff5546bf2b0e531358d92f81af52c7afbe7982be85523756479a2ee1ce9"
+    "assessment:final": "32f00ff5546bf2b0e531358d92f81af52c7afbe7982be85523756479a2ee1ce9",
+    "26-llmops/03-llmops-03-why-llmops": "dcff36f74ae10eac0008ee87d79b7f2d42c438ae080d225a90becf65fba9e796"
   },
   "assessments": {
     "module-1": "1f5508f0-382c-425b-825f-6c3686c5b824",

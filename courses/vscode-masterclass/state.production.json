@@ -139,14 +139,14 @@
   "quizFiles": {
     "22-vscode/01-vsc-01-why-vscode": "4bf0e1e92d01f162c5a3298c560e049a4cda0f5df425f1bbe88645b73daa5fd6",
     "22-vscode/02-vsc-02-vscode-words": "45597f244ba323e65a078f74d92cdb14d581099e8951bc5c22945c4829c9e427",
-    "22-vscode/03-vsc-03-interface-tour": "ab3420c819a447d14d740e7499fe508c4402e956f41f8b85c8fda7514487f832",
+    "22-vscode/03-vsc-03-interface-tour": "5068fc922521ddbfe182d5629bb90f2f2ac01cbf77e1a4af042f5d875d8e2d51",
     "21-claude-code/01-cc1-claude-md-in-depth": "0d140b0c8f6bc7ebf6882fa8410f3b98bf4377ee4f525f9eeaf4516d33ddd810",
-    "21-claude-code/02-cc1-claude-md-live": "a8a7327aeaec8159c9a34cb024822c2a6e83bd9a3f7b056cb7ebb24b943a06a1",
+    "21-claude-code/02-cc1-claude-md-live": "35702f42cf8efec4bab63beb3bf82f065fc3eded52b31c20fcf74e26b583ea96",
     "21-claude-code/03-cc2-claude-folder-live": "51f9dc24d9fc83a32dd44616075ed6ba3d37b8a67deb270d66a88dd8bd022396",
     "assessment:scenario-new-repo-setup": "06f3d65c7d37a242dd81195950d9a198b591573747e9b95614fa205384902f23",
-    "assessment:module-3": "ea39a56e2d7b85e94b73e2a506d785876026ded9ef7194ac983cc7d8227d803b",
+    "assessment:module-3": "cd0e88b55a12eb3b9bf016451540730cbcbb7947b99f216c71a51187930c73f2",
     "assessment:scenario-coding-agent-guardrails": "cd601e97ce2e9cdd6bf8eb5b1d9465610b8c7f33613ddd2b6b134d676ad0ebe4",
-    "assessment:final": "76ad4eb85a56f9e118b28fedf2356d69c764cf8a2f6e9130d403dba4a55177b6"
+    "assessment:final": "098c52c9ac8522a4d079ece4b537fe6fbd42a98450512381053a6f1da5c7a220"
   },
   "assessments": {
     "scenario-new-repo-setup": "f0ae62e7-4405-4210-8a72-4ef593cb1054",

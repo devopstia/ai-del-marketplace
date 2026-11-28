@@ -19,8 +19,189 @@
     "28-k9s/10-k9s-10-daily-workflow": "ed6a668d-9a4f-4a89-8098-f96ca259aa8d",
     "28-k9s/11-k9s-11-challenge-and-cleanup": "55695269-c86b-40cd-8a50-51fe609510f0"
   },
-  "quizzes": {},
+  "quizzes": {
+    "28-k9s/01-k9s-01-install-and-lab": "b17b0ac6-0c57-4ac3-a722-5f79ce28e223",
+    "28-k9s/02-k9s-02-interface": "19422a3a-c8f7-473f-8fa9-d7fe2871979a",
+    "28-k9s/03-k9s-03-navigation": "639e3910-b1e3-4ff6-bd83-11662ae191fc",
+    "28-k9s/04-k9s-04-filter-namespaces-contexts": "33cf9d30-1a3b-4aeb-b4f5-23fc18749990",
+    "28-k9s/05-k9s-05-inspect-and-manage": "9a26b796-2c6a-4990-b4a0-e7307448f534",
+    "28-k9s/06-k9s-06-logs-shell-portforward": "63bd1694-548f-4124-8a45-9a9cfa21fe20",
+    "28-k9s/07-k9s-07-troubleshooting": "4e0ea5d2-6b67-4013-84cd-86e9092d18e1"
+  },
   "articles": {},
-  "files": {},
-  "courseId": "31dfccb2-606b-492c-8e7a-81b197b3826e"
+  "files": {
+    "996a255d071db486231ecec2492d7211bd336b78c1e8aa3c5138fe8ceebf6dc5": {
+      "kind": "video",
+      "assetId": "20fdebda-295f-4b75-ace3-3d41ea5e4be7",
+      "name": "install-k9s-and-start-the-lab.mp4",
+      "at": "2026-11-28T13:04:32.264Z"
+    },
+    "e78d47dd983771eb1444b16ff6a9d63313aab9cc380c4dfd76413609a975d909": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/904f1b3d-f6aa-4a17-b086-21bfb2ce0597/install-k9s-and-start-the-lab-slides.pdf",
+      "name": "install-k9s-and-start-the-lab-slides.pdf",
+      "at": "2026-11-28T13:04:33.207Z"
+    },
+    "2fbd4095e5a409e6e00a3af7f958defecf3dd31c2990b9179a6269b21326da71": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/e04212a1-4c81-4e4f-bdd9-117c6c5cbcb2/install-k9s-and-start-the-lab-lab.zip",
+      "name": "install-k9s-and-start-the-lab-lab.zip",
+      "at": "2026-11-28T13:04:33.491Z"
+    },
+    "1624809f3d7e5f7f00eee02b5af004176094f1e84d4152d101b2d2c69aa2362f": {
+      "kind": "video",
+      "assetId": "03d7341d-5a09-47d9-8d5d-c336f993aaf5",
+      "name": "the-k9s-screen-command-mode-help-status-colours-and-essential-keys.mp4",
+      "at": "2026-11-28T13:04:42.755Z"
+    },
+    "3c8cb2503d26346cdcca9c8e9068e5750bb9867fe62eb8a7ec52ab545fe6a435": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/3f76754a-96fb-42d1-82c7-bad531ca720c/the-k9s-screen-command-mode-help-status-colours-and-essential-keys-slides.pdf",
+      "name": "the-k9s-screen-command-mode-help-status-colours-and-essential-keys-slides.pdf",
+      "at": "2026-11-28T13:04:43.503Z"
+    },
+    "708136d049bff669ad284a0fa1b4ae467c6bdc97049f6178e00cd963d5c6dd7c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/67eec1d6-242b-4f40-a0a8-fe3b7262ff05/the-k9s-screen-command-mode-help-status-colours-and-essential-keys-lab.zip",
+      "name": "the-k9s-screen-command-mode-help-status-colours-and-essential-keys-lab.zip",
+      "at": "2026-11-28T13:04:43.755Z"
+    },
+    "c43b1bbcaa4139f60943634a1ca4553726bdf38515bb9cd7949337b28ce83a11": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/57125083-1f66-4886-8ded-1ec88a33e628/the-k9s-screen-command-mode-help-status-colours-and-essential-keys-k9s-essential-shortcuts-pdf-a4.pdf",
+      "name": "the-k9s-screen-command-mode-help-status-colours-and-essential-keys-k9s-essential-shortcuts-pdf-a4.pdf",
+      "at": "2026-11-28T13:04:44.075Z"
+    },
+    "4bd6c6e881feaa1405942d81a72a806d5cc881bfd1d114c020583c8d982e02ac": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/6ca3cd92-3d59-4672-88cd-63144ba7a269/the-k9s-screen-command-mode-help-status-colours-and-essential-keys-k9s-essential-shortcuts-pdf-letter.pdf",
+      "name": "the-k9s-screen-command-mode-help-status-colours-and-essential-keys-k9s-essential-shortcuts-pdf-letter.pdf",
+      "at": "2026-11-28T13:04:44.404Z"
+    },
+    "0a2e4ae35a10822fce59c7e16e47f6ae4285f89f7e53fb08d8bab5ce7c56b33e": {
+      "kind": "video",
+      "assetId": "ea88b953-9922-41e0-a923-ab3df98f40da",
+      "name": "jump-to-any-resource-in-a-few-keys.mp4",
+      "at": "2026-11-28T13:04:54.255Z"
+    },
+    "864a85c4cdd58a706123e778341bcc9508077b2230fc04b1c76b593c20a47f3f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/449b8379-71ca-4cf6-b5bc-6cb944c74205/jump-to-any-resource-in-a-few-keys-slides.pdf",
+      "name": "jump-to-any-resource-in-a-few-keys-slides.pdf",
+      "at": "2026-11-28T13:04:55.156Z"
+    },
+    "5785ae9462a1261122e424aabf2f5906d82810c35b5ea04d8b941051085d4a43": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/a6729f04-4a18-4219-be46-1660c039cd66/jump-to-any-resource-in-a-few-keys-k9s-resource-navigation-pdf-a4.pdf",
+      "name": "jump-to-any-resource-in-a-few-keys-k9s-resource-navigation-pdf-a4.pdf",
+      "at": "2026-11-28T13:04:55.643Z"
+    },
+    "be2103939ccf8223f5e79a66e95ebbb4ac62a2b6b4d4bbf0e8864b1c602101b4": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/ebd92c1c-b65e-4ebb-afb8-5326b45bfeb1/jump-to-any-resource-in-a-few-keys-k9s-resource-navigation-pdf-letter.pdf",
+      "name": "jump-to-any-resource-in-a-few-keys-k9s-resource-navigation-pdf-letter.pdf",
+      "at": "2026-11-28T13:04:56.026Z"
+    },
+    "d47cb92dff04420954f0e9e6f357f865b09822be1c8ae93e1c2413301ef90549": {
+      "kind": "video",
+      "assetId": "09b75122-9f8d-4d64-b443-19fba8e0371d",
+      "name": "search-filter-and-sort-namespaces-and-contexts.mp4",
+      "at": "2026-11-28T13:05:08.712Z"
+    },
+    "409c73696b1df5f9eacb02054b3187526327eb82c81579dfa8331241f1f90e0a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/aa8bfb22-2c7b-4430-8c45-015f4eb3a2ba/search-filter-and-sort-namespaces-and-contexts-slides.pdf",
+      "name": "search-filter-and-sort-namespaces-and-contexts-slides.pdf",
+      "at": "2026-11-28T13:05:10.104Z"
+    },
+    "840bb998d35bc10b13fff9a80c831c33c31d21ac5bc29e7d196abfdd896ed4ef": {
+      "kind": "video",
+      "assetId": "a88352d0-f80e-46e6-9404-aeb3d57e3a70",
+      "name": "describe-yaml-edit-scale-restart-and-delete-safely.mp4",
+      "at": "2026-11-28T13:05:24.886Z"
+    },
+    "22c9e3a4495163edc9cb8dee60b60d43453c8b671e90a44dbd4659356ac5dc72": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/b87c9f08-ddf9-4ca5-8ae8-5c55dc3ab91c/describe-yaml-edit-scale-restart-and-delete-safely-slides.pdf",
+      "name": "describe-yaml-edit-scale-restart-and-delete-safely-slides.pdf",
+      "at": "2026-11-28T13:05:25.904Z"
+    },
+    "4ea4309a1a96518d499784890e5b52fc634a786618c4c49d3cd79d6e958ed47c": {
+      "kind": "video",
+      "assetId": "1734361d-3105-4a93-b4d3-5a18fafaf76f",
+      "name": "logs-shell-and-port-forward.mp4",
+      "at": "2026-11-28T13:05:34.662Z"
+    },
+    "86ebf7af6074103f4b2ab3e3ccf6eb8993378a0750fef44c398baa04b626e672": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/f2222dd6-725a-4459-a5bc-a3b9c727f34f/logs-shell-and-port-forward-slides.pdf",
+      "name": "logs-shell-and-port-forward-slides.pdf",
+      "at": "2026-11-28T13:05:35.797Z"
+    },
+    "ef0682338b032e9800689852d4c503802f1ea1963e985719bd783a6ac45f4629": {
+      "kind": "video",
+      "assetId": "d0d7f58c-2f02-40d4-bc9d-963bd1f48e64",
+      "name": "troubleshoot-kubernetes-with-k9s.mp4",
+      "at": "2026-11-28T13:05:53.269Z"
+    },
+    "e6269bdeac84de15abe35566d5a6f97a2b6d0be9f13a963f8e6dcd0dab82eb59": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/201436ab-e4e1-4c8b-b243-479bc0bac420/troubleshoot-kubernetes-with-k9s-slides.pdf",
+      "name": "troubleshoot-kubernetes-with-k9s-slides.pdf",
+      "at": "2026-11-28T13:05:54.472Z"
+    },
+    "da20c9780291a5f07602a60725de2613a29392c82fb66100bae087a79754066b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/3d353723-8539-4779-a020-1d01ade97f40/troubleshoot-kubernetes-with-k9s-k9s-troubleshooting-pdf-a4.pdf",
+      "name": "troubleshoot-kubernetes-with-k9s-k9s-troubleshooting-pdf-a4.pdf",
+      "at": "2026-11-28T13:05:54.956Z"
+    },
+    "9fa36949966ee186dc39547ff6d7b2c8f2c46168694853159b42b2eade2e89a9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/0bc384be-21ae-4e32-a5f5-cc1eac7035ce/troubleshoot-kubernetes-with-k9s-k9s-troubleshooting-pdf-letter.pdf",
+      "name": "troubleshoot-kubernetes-with-k9s-k9s-troubleshooting-pdf-letter.pdf",
+      "at": "2026-11-28T13:05:55.442Z"
+    }
+  },
+  "courseId": "31dfccb2-606b-492c-8e7a-81b197b3826e",
+  "captions": {
+    "20fdebda-295f-4b75-ace3-3d41ea5e4be7": "a8a9d233003f61bb8ed09a354c49fd40f30b08ac51599605a0b4bd6655cd14e7",
+    "03d7341d-5a09-47d9-8d5d-c336f993aaf5": "764360a311608b8a123c320e76380a14fa210199df1745b5334402a0876a2e2c",
+    "ea88b953-9922-41e0-a923-ab3df98f40da": "b43edc18bc0cf44e202a97ba42fd2ffce95b24ff8f84e97320023e30f714c6f5",
+    "09b75122-9f8d-4d64-b443-19fba8e0371d": "d08bdf845427b68ad9dd95aa4253721fb5b303559a89062e48e57d7d8a5820e0",
+    "a88352d0-f80e-46e6-9404-aeb3d57e3a70": "ffe3cd7428986c3d3bbd3aca73d5267560f52a712ae0764e5d56ae1b98e384ae",
+    "1734361d-3105-4a93-b4d3-5a18fafaf76f": "274122238152ffe853937b55f68ca7b083be20a908b565d79ed5868e57ea3382",
+    "d0d7f58c-2f02-40d4-bc9d-963bd1f48e64": "ed22ca7d03ed0705b15ff4998c754c5730a22244faf674c572454de5f729d3d1"
+  },
+  "resources": {
+    "28-k9s/01-k9s-01-install-and-lab#slides": "e78d47dd983771eb1444b16ff6a9d63313aab9cc380c4dfd76413609a975d909",
+    "28-k9s/01-k9s-01-install-and-lab#labs": "2fbd4095e5a409e6e00a3af7f958defecf3dd31c2990b9179a6269b21326da71",
+    "28-k9s/02-k9s-02-interface#slides": "3c8cb2503d26346cdcca9c8e9068e5750bb9867fe62eb8a7ec52ab545fe6a435",
+    "28-k9s/02-k9s-02-interface#labs": "708136d049bff669ad284a0fa1b4ae467c6bdc97049f6178e00cd963d5c6dd7c",
+    "28-k9s/02-k9s-02-interface#extra:K9s Essential Shortcuts (PDF, A4)": "c43b1bbcaa4139f60943634a1ca4553726bdf38515bb9cd7949337b28ce83a11",
+    "28-k9s/02-k9s-02-interface#extra:K9s Essential Shortcuts (PDF, Letter)": "4bd6c6e881feaa1405942d81a72a806d5cc881bfd1d114c020583c8d982e02ac",
+    "28-k9s/03-k9s-03-navigation#slides": "864a85c4cdd58a706123e778341bcc9508077b2230fc04b1c76b593c20a47f3f",
+    "28-k9s/03-k9s-03-navigation#labs": "708136d049bff669ad284a0fa1b4ae467c6bdc97049f6178e00cd963d5c6dd7c",
+    "28-k9s/03-k9s-03-navigation#extra:K9s Resource Navigation (PDF, A4)": "5785ae9462a1261122e424aabf2f5906d82810c35b5ea04d8b941051085d4a43",
+    "28-k9s/03-k9s-03-navigation#extra:K9s Resource Navigation (PDF, Letter)": "be2103939ccf8223f5e79a66e95ebbb4ac62a2b6b4d4bbf0e8864b1c602101b4",
+    "28-k9s/04-k9s-04-filter-namespaces-contexts#slides": "409c73696b1df5f9eacb02054b3187526327eb82c81579dfa8331241f1f90e0a",
+    "28-k9s/04-k9s-04-filter-namespaces-contexts#labs": "708136d049bff669ad284a0fa1b4ae467c6bdc97049f6178e00cd963d5c6dd7c",
+    "28-k9s/05-k9s-05-inspect-and-manage#slides": "22c9e3a4495163edc9cb8dee60b60d43453c8b671e90a44dbd4659356ac5dc72",
+    "28-k9s/05-k9s-05-inspect-and-manage#labs": "708136d049bff669ad284a0fa1b4ae467c6bdc97049f6178e00cd963d5c6dd7c",
+    "28-k9s/06-k9s-06-logs-shell-portforward#slides": "86ebf7af6074103f4b2ab3e3ccf6eb8993378a0750fef44c398baa04b626e672",
+    "28-k9s/06-k9s-06-logs-shell-portforward#labs": "708136d049bff669ad284a0fa1b4ae467c6bdc97049f6178e00cd963d5c6dd7c",
+    "28-k9s/07-k9s-07-troubleshooting#slides": "e6269bdeac84de15abe35566d5a6f97a2b6d0be9f13a963f8e6dcd0dab82eb59",
+    "28-k9s/07-k9s-07-troubleshooting#labs": "708136d049bff669ad284a0fa1b4ae467c6bdc97049f6178e00cd963d5c6dd7c",
+    "28-k9s/07-k9s-07-troubleshooting#extra:K9s Troubleshooting (PDF, A4)": "da20c9780291a5f07602a60725de2613a29392c82fb66100bae087a79754066b",
+    "28-k9s/07-k9s-07-troubleshooting#extra:K9s Troubleshooting (PDF, Letter)": "9fa36949966ee186dc39547ff6d7b2c8f2c46168694853159b42b2eade2e89a9"
+  },
+  "quizFiles": {
+    "28-k9s/01-k9s-01-install-and-lab": "eb69502feaa3a84f8dfd13043bbf2747c00b37fe8d09a8ac88ab6a9a5853dbe2",
+    "28-k9s/02-k9s-02-interface": "88e8d2aa263c0f7303c638504b7d2b92095470e46855881dd5784ab2620442d1",
+    "28-k9s/03-k9s-03-navigation": "3fa538b794336559caadc29b47414a41f5f5353c980edd62eb7c7c6a4f5351dc",
+    "28-k9s/04-k9s-04-filter-namespaces-contexts": "f43a10f3901629fc8d5a21e438483715c1e0704aebdfdad9c9f79dc2da5963e5",
+    "28-k9s/05-k9s-05-inspect-and-manage": "ffcf3bb0ee766b027bef3a41020f26bf30c53c244b199640406f0441fb58b42e",
+    "28-k9s/06-k9s-06-logs-shell-portforward": "67a96a5735debaa9cf34c652ea5dc2dcef70f713e37993fed216f463f508c2a9",
+    "28-k9s/07-k9s-07-troubleshooting": "14e0271c6cf5ffd8eb859391e42a53e423af8d4484f95762e42feea5237b9ec5"
+  }
 }

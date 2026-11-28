@@ -129,7 +129,11 @@
   "quizzes": {
     "27-terraform-shared/01-tf-click-ops-to-code": "b9f45f33-a7ce-4246-ac3b-e1afd700a0e5",
     "27-terraform-shared/02-tf-what-is-iac": "76c34cb8-da77-47f5-a9d7-586704fc5267",
-    "27-terraform-shared/03-tf-iac-tools-compared": "99ef0344-d722-495b-8a8f-11bd2d2c7bc2"
+    "27-terraform-shared/03-tf-iac-tools-compared": "99ef0344-d722-495b-8a8f-11bd2d2c7bc2",
+    "27-terraform-shared/04-tf-vs-code-terraform-extensions": "3f82092b-8b68-41e9-a73c-15c61880965b",
+    "27-terraform-shared/05-tf-install-terraform-right-way": "8aa4d7ce-d523-456c-9f4c-3a8dcc73d57a",
+    "27-terraform-shared/07-tf-core-workflow": "5da14b1b-ec3d-4288-91dd-5c1c095f7444",
+    "27-terraform-shared/09-tf-terraform-files-project-layout": "83f8c45b-9099-4168-97f6-84baad8d41da"
   },
   "articles": {},
   "files": {
@@ -186,13 +190,89 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/b78939c7-182d-433b-94d1-03c9e7b59ab6/iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi-lab.zip",
       "name": "iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi-lab.zip",
       "at": "2026-11-28T03:03:44.953Z"
+    },
+    "9cc428c7bbe011aa90bb70520af7dd8f70671b9bd918a1698dd0aee69f120a58": {
+      "kind": "video",
+      "assetId": "734e97b1-6a93-4e95-b5b4-5c7cf02247b3",
+      "name": "vs-code-and-the-terraform-extensions.mp4",
+      "at": "2026-11-28T13:02:57.847Z"
+    },
+    "d5dd94c63132a8c6378c8258f5b429a118486a7a97725f876942c6a271464402": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/cfda2793-2b2d-4881-acf4-c492ceaf81b3/vs-code-and-the-terraform-extensions-slides.pdf",
+      "name": "vs-code-and-the-terraform-extensions-slides.pdf",
+      "at": "2026-11-28T13:02:59.322Z"
+    },
+    "1a3487db9b4b25ff687bb49fc7a4899d5e9ed3fe3b8322b608465737f42d00d2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/71227011-f60e-46d0-9f67-0ac9d55a4168/vs-code-and-the-terraform-extensions-lab.zip",
+      "name": "vs-code-and-the-terraform-extensions-lab.zip",
+      "at": "2026-11-28T13:02:59.613Z"
+    },
+    "591cf59f1a2c31d128cfb41bc9acba79e35f585bdbd6e46cedee693557e26a6b": {
+      "kind": "video",
+      "assetId": "3786d358-5fdf-4ba6-a47f-395126957e6c",
+      "name": "install-terraform-the-right-way-versions-tfenv-and-docker.mp4",
+      "at": "2026-11-28T13:03:20.361Z"
+    },
+    "65fe3ab1502f3e09fdf25cc976057c11c7057d62073e75767c8bf15a078022a0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/d5548411-4003-49a5-9dee-7aa87371856f/install-terraform-the-right-way-versions-tfenv-and-docker-slides.pdf",
+      "name": "install-terraform-the-right-way-versions-tfenv-and-docker-slides.pdf",
+      "at": "2026-11-28T13:03:23.735Z"
+    },
+    "dc24c3060f83c7ad3bfe39412202c96c904df20bd17d8f737633bcc476fae002": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/84d058df-4d1f-45f4-87a3-499bae0804d4/install-terraform-the-right-way-versions-tfenv-and-docker-lab.zip",
+      "name": "install-terraform-the-right-way-versions-tfenv-and-docker-lab.zip",
+      "at": "2026-11-28T13:03:24.022Z"
+    },
+    "f60eacd2e239f5a18b06ca2eba385ae098ada3adfe6e27b75f07ffbc04de4f82": {
+      "kind": "video",
+      "assetId": "c460f86c-f6f2-428f-a736-330d8e844b16",
+      "name": "the-core-workflow-init-fmt-validate-plan-apply-destroy.mp4",
+      "at": "2026-11-28T13:03:45.423Z"
+    },
+    "02c1049bc7de432f77ea64c7331d6d4ee175b92be35d3e968b4de492f1144d17": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/c1a5b345-62fe-49d9-a64e-0c35d6872468/the-core-workflow-init-fmt-validate-plan-apply-destroy-slides.pdf",
+      "name": "the-core-workflow-init-fmt-validate-plan-apply-destroy-slides.pdf",
+      "at": "2026-11-28T13:03:46.606Z"
+    },
+    "828591b7a1935dc0e1842a0ea2de2fb5a6d6d5331cecb2e2cead165f6f2f1c01": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/eee818ce-a9b1-481b-b891-3c50a2628fa2/the-core-workflow-init-fmt-validate-plan-apply-destroy-lab.zip",
+      "name": "the-core-workflow-init-fmt-validate-plan-apply-destroy-lab.zip",
+      "at": "2026-11-28T13:03:47.013Z"
+    },
+    "2fb0023b7ae8867979a563d4e5bcd32688e10cdc0e0a2a7f47eab00c10889dd4": {
+      "kind": "video",
+      "assetId": "1e28859e-97e9-4d6e-be62-cb59845687c0",
+      "name": "terraform-files-and-project-layout.mp4",
+      "at": "2026-11-28T13:04:04.473Z"
+    },
+    "96d7c1f09025c9faaf9164dbc4d56d9276c7b81f04599222b54ccbdf57f39eea": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/dea382d4-8e40-45d7-af35-47da4611965a/terraform-files-and-project-layout-slides.pdf",
+      "name": "terraform-files-and-project-layout-slides.pdf",
+      "at": "2026-11-28T13:04:05.914Z"
+    },
+    "327e09ec3ace758424ff418017a16dfc3d6783ef9271b9a112347b7f2644a187": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/a992f14d-3bc7-4160-9308-98f29f121b38/terraform-files-and-project-layout-lab.zip",
+      "name": "terraform-files-and-project-layout-lab.zip",
+      "at": "2026-11-28T13:04:06.221Z"
     }
   },
   "courseId": "133e7748-a408-4985-99f9-e4c2e1e39464",
   "captions": {
     "c8e851f2-0f89-48ca-a044-3155d76e7c81": "69d89ff668faf81a4fbd737a7e2c04f333c4354541ea4ffd4c92d57c90649ece",
     "cd101e4e-f981-4128-8d7a-32ac8dc7e3e7": "9f565453f1f4de78e238c4378abe328069f6e2712786aa374eb795ca4b66f281",
-    "845981fe-a1ae-4ff7-a4a2-aa2a01cf4b24": "7fab30f2b6ee0c51db8531ec84af5bf1d7ef4918ac64c9726e24d0a310c14837"
+    "845981fe-a1ae-4ff7-a4a2-aa2a01cf4b24": "7fab30f2b6ee0c51db8531ec84af5bf1d7ef4918ac64c9726e24d0a310c14837",
+    "734e97b1-6a93-4e95-b5b4-5c7cf02247b3": "40875507b1b2e37173d87d57b27a99c754962c0d6e481dcef97a0f2cb90b2807",
+    "3786d358-5fdf-4ba6-a47f-395126957e6c": "bacc2c743c9766a8d4e0a837a897c5adb51c50b2469a820301daff020345407e",
+    "c460f86c-f6f2-428f-a736-330d8e844b16": "154df0a3adca8ccf14207f590fbae7710db8215a01fb596f6e25227c61e4be8a",
+    "1e28859e-97e9-4d6e-be62-cb59845687c0": "e2e0b5984f915019c525af4864fbde433d07b22270b43016192a7cfb4ead3826"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
@@ -200,11 +280,23 @@
     "27-terraform-shared/02-tf-what-is-iac#slides": "ac3da9e74fccd32dc918c797c3d349ce2397a76f85d603130662d42c398b2de8",
     "27-terraform-shared/02-tf-what-is-iac#labs": "78104afdbb8e77926a8d05c20280a0435a565be63256551d86c72e4e5648f632",
     "27-terraform-shared/03-tf-iac-tools-compared#slides": "7efadafa8eaa9e8f3c670f57fa06f2eee8c4d3dc6f558daff83b3c395d0cf328",
-    "27-terraform-shared/03-tf-iac-tools-compared#labs": "55605ec0a705bfbc0d78b1f54f08858f4d87fccf6b6075a56249ec00229c38bd"
+    "27-terraform-shared/03-tf-iac-tools-compared#labs": "55605ec0a705bfbc0d78b1f54f08858f4d87fccf6b6075a56249ec00229c38bd",
+    "27-terraform-shared/04-tf-vs-code-terraform-extensions#slides": "d5dd94c63132a8c6378c8258f5b429a118486a7a97725f876942c6a271464402",
+    "27-terraform-shared/04-tf-vs-code-terraform-extensions#labs": "1a3487db9b4b25ff687bb49fc7a4899d5e9ed3fe3b8322b608465737f42d00d2",
+    "27-terraform-shared/05-tf-install-terraform-right-way#slides": "65fe3ab1502f3e09fdf25cc976057c11c7057d62073e75767c8bf15a078022a0",
+    "27-terraform-shared/05-tf-install-terraform-right-way#labs": "dc24c3060f83c7ad3bfe39412202c96c904df20bd17d8f737633bcc476fae002",
+    "27-terraform-shared/07-tf-core-workflow#slides": "02c1049bc7de432f77ea64c7331d6d4ee175b92be35d3e968b4de492f1144d17",
+    "27-terraform-shared/07-tf-core-workflow#labs": "828591b7a1935dc0e1842a0ea2de2fb5a6d6d5331cecb2e2cead165f6f2f1c01",
+    "27-terraform-shared/09-tf-terraform-files-project-layout#slides": "96d7c1f09025c9faaf9164dbc4d56d9276c7b81f04599222b54ccbdf57f39eea",
+    "27-terraform-shared/09-tf-terraform-files-project-layout#labs": "327e09ec3ace758424ff418017a16dfc3d6783ef9271b9a112347b7f2644a187"
   },
   "quizFiles": {
     "27-terraform-shared/01-tf-click-ops-to-code": "8c894d8b9cbd511531bf852959d12e091722034c361e781de09f6226a66c4b71",
     "27-terraform-shared/02-tf-what-is-iac": "d359e6b2ec05a6f2bc8d531b4f8e0594da74ba6b21bc4c1b8da39466bdc7eeed",
-    "27-terraform-shared/03-tf-iac-tools-compared": "94a637c6ab841b79ea63f6adca4ba7a4eaaad5b880be3a875861b9a418fba5f5"
+    "27-terraform-shared/03-tf-iac-tools-compared": "94a637c6ab841b79ea63f6adca4ba7a4eaaad5b880be3a875861b9a418fba5f5",
+    "27-terraform-shared/04-tf-vs-code-terraform-extensions": "346658b2c41fc183676986f24768b93d1ba45c4b1fc035b412cfeea15aa2cf1e",
+    "27-terraform-shared/05-tf-install-terraform-right-way": "7c0f77f69c5c3b40f981f7ce8cb59797de463ea095c50c335d0461d14ee6513c",
+    "27-terraform-shared/07-tf-core-workflow": "66c9f27ea28e3ac77451f9b2453170d29c9f51918dbda2f4400875dd4e326391",
+    "27-terraform-shared/09-tf-terraform-files-project-layout": "19a77adfc73c24cda66009796e71619576faf1728425c652e852a413007d6a00"
   }
 }

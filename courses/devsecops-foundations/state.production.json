@@ -1,0 +1,26 @@
+{
+  "sections": {
+    "Start here": "94f52f2a-dfef-4ff8-867e-8693a45711f7",
+    "Who you are and what you can open": "a32a1385-30fd-4f51-b44e-4808c4fee404",
+    "How teams build safe software": "72d7f4c5-8bb1-4328-952b-93222054492e"
+  },
+  "lessons": {
+    "39-devsecops-foundations/00-intro-devsecops-foundations": "a213d3fb-dfaf-4239-b73b-12c06eed7865",
+    "39-devsecops-foundations/01-dsf-what-security-means": "0d7ee375-c494-42db-a735-eaf7eecadd95",
+    "39-devsecops-foundations/02-dsf-cia": "80cca428-d54e-4b71-ac3f-d3e43c337605",
+    "39-devsecops-foundations/03-dsf-threats-risks": "0122bf4b-4dac-4735-bfa4-455f69a57ea3",
+    "39-devsecops-foundations/04-dsf-identity-mfa": "27556b43-5d8e-437a-8e27-77d07f339d41",
+    "39-devsecops-foundations/05-dsf-encryption-hashing": "4b0b6007-1309-4a34-8e23-fd760a4ca121",
+    "39-devsecops-foundations/06-dsf-https-certificates": "d2134794-1e33-47d5-8128-2d6f21eb17f3",
+    "39-devsecops-foundations/07-dsf-secrets-keys": "4748cb8f-6780-4f2e-8641-00ba1f8b2062",
+    "39-devsecops-foundations/08-dsf-least-privilege-zero-trust": "af900325-5388-4eb3-bb75-192823cb089d",
+    "39-devsecops-foundations/09-dsf-vulnerabilities-updates": "2435da52-f360-4311-9169-eb98b24a2f2d",
+    "39-devsecops-foundations/10-dsf-devsecops-lifecycle": "5e3e04c5-e7bb-4a40-82a4-fd0a5dbf51e0",
+    "39-devsecops-foundations/11-dsf-ai-security-safe-use": "c75935ce-ef19-48e9-bfee-2299ce967a0f",
+    "39-devsecops-foundations/12-dsf-checklist-next-steps": "92cab21e-d3ab-4692-b5bf-4ee814fa7414"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "b47b2aea-9aa8-462f-843e-b71a640eaa4c"
+}
