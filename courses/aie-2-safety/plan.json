@@ -66,8 +66,7 @@
         {
           "folder": "33-aie-2-safety/03-checking-answers",
           "title": "Checking an answer when you're not an expert",
-          "summary": "Simple ways anyone can check an AI answer: ask for the source, compare with a trusted site, ask someone who knows.",
-          "planned": true
+          "summary": "Simple ways anyone can check an AI answer: ask for the source, compare with a trusted site, ask someone who knows."
         }
       ]
     },
