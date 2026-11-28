@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Check, Clock, Users, BarChart3, PlayCircle } from "lucide-react";
 import type { CourseCard } from "@/lib/types";
-import { compact, courseLength, hours, levelLabel, money, plural } from "@/lib/format";
+import { compact, courseLength, levelLabel, money, plural } from "@/lib/format";
 import { CourseCover } from "./CourseCover";
 import { RatingInline } from "./Stars";
 import { SaleEnds } from "./SaleEnds";
