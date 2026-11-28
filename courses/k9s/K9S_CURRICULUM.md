@@ -25,7 +25,7 @@ curriculum, materials and versions. Requests: CR-500 … CR-521 in `courses/CONT
 | Versions | **K9s v0.51.0** (latest release, 2026-06-06), Minikube v1.39.0 (docker driver), kubectl matching the Minikube Kubernetes version, metrics-server addon. Every shortcut, command and config key shown or printed is checked against v0.51.0 |
 | Course folder | AI videos root `28-k9s/` (lesson folders below), plan `courses/k9s/plan.json` |
 | Lab package | `courses/k9s/lab/` (built and verified by UPLOAD on Minikube; GEN records with it and attaches it as `k9s-lab.zip`) |
-| Covers / sharing | new original motif (terminal + cluster grid; **no Kubernetes or K9s logos**, rule 17/35), three cover options and the banner shown to the owner first |
+| Covers / sharing | **Owner's pick 2026-11-28: Option A2 "Orange-led (bolder)"**: template `blueprint-k9s-orange`, palette `k9s-ember` (orange glow, mint accents, original terminal + keys motif, no logos); matching banner `k9s-orange` (design 3). Branch `feat/k9s-covers`. FREE COURSE tag on covers: waiting for the owner |
 | Related (plan `related`) | VS Code Masterclass (the editor used in lesson 10), AI-Powered DevOps Automation with n8n (Kubernetes alerts lesson), AI for DevOps on AWS / on Azure (EKS/AKS operations). Only published courses |
 
 ## Curriculum

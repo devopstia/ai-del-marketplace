@@ -3143,5 +3143,5 @@ v0.51.0 on the lab Minikube; key overlays; cheat sheets mandatory. Group folder 
 | CR-517 | K9s Masterclass | quiz.json per lesson (§8a counts in the curriculum) | GEN | 2026-11-28 | requested | — | K9s use, not Kubernetes theory |
 | CR-518 | K9s Masterclass | Assessments: modules 1–4 (15 each), final (30), 2 scenarios | GEN | 2026-11-28 | requested | — | `28-k9s/assessments/` |
 | CR-519 | K9s Masterclass | Lab package `courses/k9s/lab/` (manifests, setup/cleanup, scenarios, K9s config examples) | UPLOAD | 2026-11-28 | built and verified (2026-11-28) | `courses/k9s/lab/` (zip: `./make-zip.sh` → `dist/k9s-lab.zip`, 24 KB) | checks and the K9s v0.51.0 facts for videos/cheat sheets in `courses/k9s/lab/VERIFIED.md` (sorting changed; `:dp` is not a command) |
-| CR-520 | K9s Masterclass | Three cover options + sharing banner (original motif, no logos) | UPLOAD | 2026-11-28 | in progress | — | owner picks |
+| CR-520 | K9s Masterclass | Three cover options + sharing banner (original motif, no logos) | UPLOAD | 2026-11-28 | owner chose A2 orange-led (2026-11-28) | feat/k9s-covers | matching banner in progress; FREE tag decision pending |
 | CR-521 | K9s Masterclass | Course page text (§3a), plan.json, related courses | UPLOAD | 2026-11-28 | in progress | — | |
