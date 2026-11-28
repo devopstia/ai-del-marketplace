@@ -199,7 +199,8 @@
         {
           "folder": "27-terraform-shared/12-tf-input-variables-types-tfvars-files",
           "title": "Input variables, types and .tfvars files",
-          "summary": "Declare variables with type, default and description, pass values with -var, -var-file and TF_VAR_ and explain variable precedence."
+          "summary": "Declare variables with type, default and description, pass values with -var, -var-file and TF_VAR_ and explain variable precedence.",
+          "planned": true
         },
         {
           "folder": "27-terraform-shared/13-tf-locals",
@@ -210,7 +211,8 @@
         {
           "folder": "27-terraform-shared/14-tf-string-number-bool-variables",
           "title": "String, number and bool variables",
-          "summary": "Use string, number and bool types, turn a resource on or off with a bool and catch wrong types early."
+          "summary": "Use string, number and bool types, turn a resource on or off with a bool and catch wrong types early.",
+          "planned": true
         },
         {
           "folder": "27-terraform-shared/15-tf-collections",
