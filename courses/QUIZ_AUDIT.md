@@ -197,3 +197,12 @@ The table below is the caption-only count before these banks (the baseline the b
 - GEN delivers a `quiz.json` bank per lesson (schema `courses/quiz.schema.json`), module and final assessments in the course's `assessments/` folder.
 - The publisher prefers `quiz.json` over the captions, validates it (count vs duration, explanation per option, valid answer, no duplicates, timestamps inside the video) and replaces a lesson's quiz when the file changes, keeping the quiz lesson (and students' results).
 - Status per lesson is tracked here: re-run the audit after each delivery.
+
+## 2026-11-28: giveaway fixes (GEN commit 55524b3)
+GEN's new export check (question shares a distinctive phrase with the correct option) flagged 21 questions in 15 banks.
+Re-delivered: 12 lesson quiz.json (aws-rag-live, azure-ai-services-map, cc1-claude-md-live, m1-what-is-mcp, n4, n10, n13,
+n16, n17, n20, n23, vsc-03) and 17 assessment files (n8n modules 1–4; AWS final, modules 2/3/11, Bedrock scenario; Azure
+final, modules 2/3/4/11, Foundry scenario; VS Code final, module 3). **Answer-key bug fixed:** az-final-q13 (Azure final
+assessment) pointed at a wrong option in production; it now marks "Try it in the Foundry playground". Product names used
+as the subject stay (every option uses them). Terraform tf-input-variables q1 is with the Terraform agent. UPLOAD
+dry-runs: n8n, AWS, Azure, intro, VS Code import cleanly; re-publish at the owner's next sign-in (attempts are kept).
