@@ -135,8 +135,7 @@
         {
           "folder": "28-k9s/11-k9s-11-challenge-and-cleanup",
           "title": "Final challenge, cheat sheets and cleanup",
-          "summary": "A hands-on navigation and troubleshooting challenge, the five cheat sheets, cleaning up the lab and what to learn next.",
-          "planned": true
+          "summary": "A hands-on navigation and troubleshooting challenge, the five cheat sheets, cleaning up the lab and what to learn next."
         }
       ]
     }
