@@ -17,7 +17,7 @@ export function ComingSoonBadge({ className = "", tone = "page" }: { className?:
   const look = tone === "stage" ? "bg-white/12 text-white ring-1 ring-white/25" : "bg-violet-soft text-violet";
   return (
     <span className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-0.5 text-xs font-bold ${look} ${className}`} data-testid="coming-soon-badge">
-      <CircleDashed className="size-3.5" aria-hidden="true" />Coming soon · being recorded
+      <CircleDashed className="size-3.5" aria-hidden="true" />Coming soon
     </span>
   );
 }
@@ -123,7 +123,7 @@ export function ComingSoonCard({ course, firstPreviewId }: { course: CourseDetai
       <div className="p-5 sm:p-6">
         <ComingSoonBadge />
         <p className="mt-3 leading-none" data-testid="course-price"><PlannedPrice cents={course.listPriceCents ?? course.priceCents} currency={course.currency} className="text-[1.75rem] leading-none" /></p>
-        <p className="mt-2 text-sm text-ink-2">This course is being recorded now. It isn’t open yet, so there is nothing to buy or enrol in.</p>
+        <p className="mt-2 text-sm text-ink-2">This course isn’t open yet, so there is nothing to buy or enrol in. Press Notify me to hear when it opens.</p>
         <div className="mt-4"><NotifyMe course={course} /></div>
         <h3 className="mt-6 font-display text-sm font-bold text-ink">The plan</h3>
         <ul className="mt-2.5 space-y-2 text-sm text-ink-2">

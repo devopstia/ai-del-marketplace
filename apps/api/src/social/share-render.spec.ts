@@ -189,13 +189,13 @@ describe('Terraform masterclass banners (2026-11-28)', () => {
     if (process.env.TF_OUT) writeFileSync(join(process.env.TF_OUT, `${key}-banner-bold.${img.ext}`), img.buf);
   });
 
-  it('Coming soon (owner 2026-11-28): COMING SOON badge, Notify me, "being recorded" facts; every family stays inside the safe area and the size cap', async () => {
+  it('Coming soon (owner 2026-11-28): COMING SOON badge, Notify me, "Coming soon" facts; every family stays inside the safe area and the size cap', async () => {
     const t = defaultTemplateFor('kubernetes');
     expect(t.key).toBe('k9s-orange');
     for (const free of [true, false]) {
       const input = courseBannerInput({ ...facts('K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', free), comingSoon: true, lessons: 0, durationSec: 0 }, 'pro', t);
       expect(input).toMatchObject({ cta: 'Notify me', comingSoon: true });
-      expect(input.panels![0]!.line).toBe(free ? 'Free · being recorded' : 'Being recorded now');
+      expect(input.panels![0]!.line).toBe(free ? 'Free · Coming soon' : 'Coming soon');
       for (const family of FAMILIES) {
         const one = { ...input, family };
         const { boxes } = bannerSvg(one);

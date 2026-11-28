@@ -1,7 +1,7 @@
 # Coming soon courses
 
 Owner, 2026-11-28: "Courses that are already planned should be seen at the frontend as coming soon." (AGENTS rule 39.)
-A planned course is public before its videos exist: listed on /courses with the label **Coming soon · being recorded**,
+A planned course is public before its videos exist: listed on /courses with the label **Coming soon**,
 its planned roadmap, the lessons recorded so far, and **Notify me**. Nothing can be bought or enrolled in until a super
 admin launches it.
 
@@ -10,7 +10,7 @@ admin launches it.
 | Place | Coming soon course |
 |---|---|
 | /courses, search, topic pages | Card with the cover, title, the label (instead of rating, "New" or a sale), and the planned price: "Free" or "Launch price $49.99" |
-| Course page hero | Title, subtitle, "Coming soon · being recorded" badge (no rating, no duration), share buttons |
+| Course page hero | Title, subtitle, "Coming soon" badge (no rating, no duration), share buttons |
 | Course page side card | Cover (a recorded free-preview lesson plays from it), the badge, the planned price, one honest sentence, **Notify me**, and "The plan" facts (modules, lessons planned, lessons recorded so far) |
 | Course page body | What you'll learn, **The plan** (every planned module and lesson title; a lesson already recorded is marked Recorded), **Recorded so far** (the real lessons; free previews play), requirements, description, instructor. No reviews and no FAQ (they are about buying and access) |
 | Preview player | "Notify me" instead of Enroll |

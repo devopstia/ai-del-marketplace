@@ -12,7 +12,7 @@ import type { Prisma } from '../generated/prisma/client';
 
 /**
  * Coming soon courses (owner 2026-11-28: "Courses that are already planned should be seen at the frontend as coming
- * soon"; docs/COMING_SOON.md). A planned course is public with a "Coming soon · being recorded" label, its roadmap and
+ * soon"; docs/COMING_SOON.md). A planned course is public with a "Coming soon" label, its roadmap and
  * "Notify me"; it can't be bought, enrolled in, reviewed or certified (every one of those paths requires `published`).
  *
  * Waitlist: a signed-in learner is on the list with one click; a guest confirms by email first (double opt-in). Tokens

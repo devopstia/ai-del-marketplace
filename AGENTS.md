@@ -283,8 +283,8 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
 
 39. **Coming soon courses** (owner 2026-11-28: "Courses that are already planned should be seen at the frontend as coming
     soon"; docs/COMING_SOON.md). A planned course is created in full in advance (every module and lesson title, from its
-    plan: `course.comingSoon: true`, lessons `planned: true` until recorded) and listed on /courses as "Coming soon ·
-    being recorded"; videos and materials are added into the SAME lessons as they arrive. Status `coming_soon`: every
+    plan: `course.comingSoon: true`, lessons `planned: true` until recorded) and listed on /courses as "Coming soon"
+    (owner 2026-11-28: the label is only "Coming soon", never "being recorded"); videos and materials are added into the SAME lessons as they arrive. Status `coming_soon`: every
     purchase, cart, checkout, enrolment, review, certificate and paid-content path requires `published`, so they are
     refused by default; never add a buy/enrol path that accepts it. Planned lessons are never playable or previews and
     exist only in Coming soon courses; launch (publish) is refused until every lesson has its video. "Notify me": one

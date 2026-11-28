@@ -118,7 +118,7 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
           ) : (
             <section className="mt-12">
               <h2 className="mb-4 font-display text-2xl font-extrabold">Course content</h2>
-              {soon ? <p className="-mt-2 mb-4 text-sm text-ink-2" data-testid="soon-progress">The whole course is planned below. Lessons marked Coming soon are being recorded; the others are ready.</p> : null}
+              {soon ? <p className="-mt-2 mb-4 text-sm text-ink-2" data-testid="soon-progress">The whole course is planned below. Lessons marked Coming soon are on the way; the others are ready to watch.</p> : null}
               <Curriculum sections={c.sections} />
             </section>
           )}
