@@ -113,6 +113,7 @@ export function toCourseCard(x: unknown): CourseCard {
     studentCount: num(o.studentCount),
     totalDurationSec: num(o.totalDurationSec ?? o.durationSec),
     lectureCount: o.lectureCount != null ? num(o.lectureCount) : undefined,
+    lessonCount: o.lessonCount != null ? num(o.lessonCount) : undefined,
     level: toLevel(o.level),
     category: cat.slug ? { slug: str(cat.slug), name: str(cat.name) } : o.categorySlug ? { slug: str(o.categorySlug), name: str(o.categoryName) } : null,
     publishedAt: (o.publishedAt as string) ?? null,

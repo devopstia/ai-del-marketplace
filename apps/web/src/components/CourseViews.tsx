@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Check, Clock, Users, BarChart3, PlayCircle } from "lucide-react";
 import type { CourseCard } from "@/lib/types";
-import { compact, hours, levelLabel, money, plural } from "@/lib/format";
+import { compact, courseLength, hours, levelLabel, money, plural } from "@/lib/format";
 import { CourseCover } from "./CourseCover";
 import { RatingInline } from "./Stars";
 import { SaleEnds } from "./SaleEnds";
@@ -66,7 +66,7 @@ export function CourseTile({ c, priority = false, coverSeed }: { c: CourseCard; 
       <p className="mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-1 text-sm empty:hidden"><CourseBadges c={c} /></p>
       <div className="mt-2 flex items-baseline gap-3">
         <CardPrice c={c} className="text-[1.05rem]" />
-        <span className="text-sm text-ink-2">{hours(c.totalDurationSec)}</span><span className="text-sm text-ink-2">{levelLabel[c.level]}</span>
+        <span className="text-sm text-ink-2">{courseLength(c)}</span><span className="text-sm text-ink-2">{levelLabel[c.level]}</span>
       </div>
     </Link>
   );
@@ -84,8 +84,8 @@ export function CourseResultRow({ c }: { c: CourseCard }) {
         <p className="mt-1 text-sm text-muted">{courseBy(c.instructor)}</p>
         <div className="mt-1.5">{c.comingSoon ? <ComingSoonBadge /> : <RatingInline avg={c.ratingAvg} count={c.ratingCount} />}</div>
         <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted">
-          <span className="inline-flex items-center gap-1"><Clock className="size-3.5" />{hours(c.totalDurationSec)}</span>
-          {c.lectureCount ? <span>{plural(c.lectureCount, "lecture")}</span> : null}
+          <span className="inline-flex items-center gap-1"><Clock className="size-3.5" />{courseLength(c)}</span>
+          {c.lectureCount && !c.comingSoon ? <span>{plural(c.lectureCount, "lecture")}</span> : null}
           <span className="inline-flex items-center gap-1"><BarChart3 className="size-3.5" />{levelLabel[c.level]}</span>
           {c.studentCount ? <span className="inline-flex items-center gap-1"><Users className="size-3.5" />{compact(c.studentCount)} students</span> : null}
         </p>
@@ -113,7 +113,7 @@ export function CourseResultCard({ c, coverSeed, priority = false }: { c: Course
         <CourseBadges c={c} />
       </p>
       <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm text-ink-2">
-        <span className="inline-flex items-center gap-1.5"><Clock className="size-4 text-muted" />{hours(c.totalDurationSec)}</span>
+        <span className="inline-flex items-center gap-1.5"><Clock className="size-4 text-muted" />{courseLength(c)}</span>
         {c.lectureCount ? <span>{plural(c.lectureCount, "lecture")}</span> : null}
         <span className="inline-flex items-center gap-1.5"><BarChart3 className="size-4 text-muted" />{levelLabel[c.level]}</span>
         {c.studentCount >= MIN_STUDENTS_SHOWN ? <span className="inline-flex items-center gap-1.5"><Users className="size-4 text-muted" />{compact(c.studentCount)} students</span> : null}

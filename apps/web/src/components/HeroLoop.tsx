@@ -4,7 +4,12 @@ import { Pause, Play, PlayCircle } from "lucide-react";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { LOOP_FULL, LOOP_LEFT, LOOP_RIGHT } from "./Logo";
 import { CourseCover } from "./CourseCover";
-import { Price } from "./CourseViews";
+import { CardPrice } from "./CourseViews";
+import { ComingSoonBadge } from "./ComingSoon";
+import { Rotator } from "./home/Rotator";
+import { courseBy } from "@/lib/brand";
+import { courseLength } from "@/lib/format";
+import type { CourseCard } from "@/lib/types";
 import { RatingInline } from "./Stars";
 
 // Stations sit on the DEL infinity loop: the left lobe is where you learn and build, the right lobe is where you ship and run.
@@ -139,7 +144,23 @@ function RagSlide({ reduced }: { reduced: boolean }) {
   );
 }
 
-export function HeroLoop({ spotlight }: { spotlight?: { slug: string; title: string; href: string; meta: string; thumbnailUrl?: string | null; ratingAvg: number; ratingCount: number; priceCents: number; listPriceCents?: number; currency?: string } | null }) {
+/** One course in the hero's spotlight card. A Coming soon course shows its label and planned price, never "New" or a
+ *  price that implies it can be bought today (owner 2026-11-28). */
+function Spotlight({ c }: { c: CourseCard }) {
+  return (
+    <Link href={`/courses/${c.slug}`} className="flex w-full items-center gap-4 rounded-tile border border-line bg-surface p-3 shadow-float transition-colors hover:border-violet">
+      <CourseCover slug={c.slug} title={c.title} thumbnailUrl={c.thumbnailUrl} size="sm" className="!w-32 shrink-0 !rounded-lg" />
+      <div className="min-w-0">
+        {c.comingSoon ? <ComingSoonBadge /> : c.hasPreview ? <p className="flex items-center gap-1.5 text-xs font-bold text-mint"><PlayCircle className="size-3.5" />Free preview available</p> : null}
+        <p className="mt-1 line-clamp-2 font-display text-sm font-bold leading-snug text-ink">{c.title}</p>
+        <p className="mt-1 line-clamp-1 text-xs text-muted">{courseBy(c.instructor)}, {courseLength(c)}</p>
+        <p className="mt-1.5 flex items-center gap-3">{!c.comingSoon ? <RatingInline avg={c.ratingAvg} count={c.ratingCount} /> : null}<CardPrice c={c} className="text-sm" /></p>
+      </div>
+    </Link>
+  );
+}
+
+export function HeroLoop({ spotlights = [], interval = 8, rotate = true }: { spotlights?: CourseCard[]; interval?: number; rotate?: boolean }) {
   const reduced = useReducedMotion();
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
@@ -200,16 +221,10 @@ export function HeroLoop({ spotlight }: { spotlight?: { slug: string; title: str
           </button>
         )}
       </div>
-      {spotlight ? (
-        <Link href={spotlight.href} className="ml-auto hidden w-full max-w-md items-center gap-4 self-end rounded-tile border border-line bg-surface p-3 shadow-float transition-colors hover:border-violet sm:flex">
-          <CourseCover slug={spotlight.slug} title={spotlight.title} thumbnailUrl={spotlight.thumbnailUrl} size="sm" className="!w-32 shrink-0 !rounded-lg" />
-          <div className="min-w-0">
-            <p className="flex items-center gap-1.5 text-xs font-bold text-mint"><PlayCircle className="size-3.5" />Free preview available</p>
-            <p className="mt-1 line-clamp-2 font-display text-sm font-bold leading-snug text-ink">{spotlight.title}</p>
-            <p className="mt-1 line-clamp-1 text-xs text-muted">{spotlight.meta}</p>
-            <p className="mt-1.5 flex items-center gap-3"><RatingInline avg={spotlight.ratingAvg} count={spotlight.ratingCount} /><Price cents={spotlight.priceCents} listCents={spotlight.listPriceCents} currency={spotlight.currency} className="text-sm" /></p>
-          </div>
-        </Link>
+      {spotlights.length ? (
+        <Rotator label="Featured course" interval={interval} enabled={rotate} className="ml-auto hidden w-full max-w-md self-end sm:block" controlsClassName="justify-end">
+          {spotlights.map((c) => <Spotlight key={c.slug} c={c} />)}
+        </Rotator>
       ) : null}
     </div>
   );

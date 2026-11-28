@@ -1,16 +1,17 @@
 import Link from "next/link";
 import { ArrowUpRight, Search } from "lucide-react";
-import { getCategories, getCourse, getCourses, getFeaturedInstructors, getInstructor } from "@/lib/catalog";
+import { getCategories, getCourse, getCourses, getFeaturedInstructors, getHomeFeatured, getInstructor } from "@/lib/catalog";
+import { Rotator } from "@/components/home/Rotator";
 import { InstructorShowcase, TeachInvite } from "@/components/home/InstructorShowcase";
 import { CoursePath } from "@/components/home/CoursePath";
 import { HeroLoop } from "@/components/HeroLoop";
 import { FullProgram } from "@/components/promo/FullProgram";
 import { PathsBand } from "@/components/paths/PathsBand";
 import { getPaths } from "@/lib/paths-server";
-import { CourseBadges, CourseTile, MIN_STUDENTS_SHOWN, Price } from "@/components/CourseViews";
+import { CardPrice, CourseBadges, CourseTile, MIN_STUDENTS_SHOWN } from "@/components/CourseViews";
 import { CourseCover, coverSeeds } from "@/components/CourseCover";
 import { categoryIcon } from "@/components/CategoryIcon";
-import { hours, levelLabel, plural } from "@/lib/format";
+import { courseLength, levelLabel, plural } from "@/lib/format";
 import type { CourseCard } from "@/lib/types";
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/JsonLd";
@@ -48,15 +49,15 @@ function Spread({ c }: { c: CourseCard }) {
       <CourseCover slug={c.slug} title={c.title} category={c.category?.name} thumbnailUrl={c.thumbnailUrl} size="lg" showTitle={false} />
       <div className="grid gap-x-10 gap-y-4 px-2 pb-2 md:grid-cols-[1fr_auto] md:px-3">
         <div>
-        <span className="text-sm font-bold text-violet">Our pick to start with</span>
+        <span className="text-sm font-bold text-violet">{c.comingSoon ? "Coming soon: worth a look" : "Our pick to start with"}</span>
         <h3 className="mt-2 font-display text-2xl font-extrabold leading-tight text-ink group-hover:text-violet md:text-[1.75rem]">{c.title}</h3>
         <p className="mt-3 text-ink-2">{c.subtitle}</p>
         <p className="mt-4 text-sm text-muted">By {courseBy(c.instructor)}</p>
         <p className="mt-2 flex flex-wrap items-center gap-2 text-sm"><CourseBadges c={c} /></p>
         </div>
         <div className="flex items-end justify-between gap-4 md:flex-col md:items-end md:justify-end md:text-right">
-          <span className="text-sm text-muted">{hours(c.totalDurationSec)} of lessons<br className="hidden md:block" /><span className="md:hidden">, </span>{levelLabel[c.level]}</span>
-          <Price cents={c.priceCents} listCents={c.listPriceCents} currency={c.currency} className="text-3xl" />
+          <span className="text-sm text-muted">{c.comingSoon ? courseLength(c) : `${courseLength(c)} of lessons`}<br className="hidden md:block" /><span className="md:hidden">, </span>{levelLabel[c.level]}</span>
+          <CardPrice c={c} className="text-3xl" />
         </div>
       </div>
     </Link>
@@ -76,24 +77,31 @@ function RankedRow({ c, rank, fill = false }: { c: CourseCard; rank?: number; fi
             {c.studentCount >= MIN_STUDENTS_SHOWN ? <span className="tabular-nums">{plural(c.studentCount, "learner")}</span> : null}
           </span>
         </span>
-        <Price cents={c.priceCents} listCents={c.listPriceCents} currency={c.currency} />
+        <CardPrice c={c} />
       </Link>
     </li>
   );
 }
 
 export default async function Home() {
-  const [cats, popular, newest, rated, instructors, paths] = await Promise.all([
+  const [cats, popular, newest, rated, instructors, paths, home] = await Promise.all([
     getCategories(),
     getCourses({ sort: "popular", pageSize: 5 }),
     getCourses({ sort: "newest", pageSize: 8 }),
     getCourses({ sort: "rating", pageSize: 3 }),
     getFeaturedInstructors(3),
     getPaths(),
+    getHomeFeatured(),
   ]);
   const all = [...popular.items, ...newest.items, ...rated.items];
-  const featured = rated.items[0] ?? popular.items[0];
-  const runnersUp = (rated.items.length > 1 ? rated.items.slice(1, 3) : newest.items.filter((c) => c.slug !== featured?.slug).slice(0, 2));
+  // Featured places rotate through the whole catalogue (docs/HOMEPAGE_ROTATION.md). The old fallback (top rated) is
+  // used only if the rotation API can't be reached.
+  const fallback = rated.items[0] ?? popular.items[0];
+  const heroQueue = home.ok ? home.hero : fallback ? [fallback] : [];
+  const startQueue = home.ok ? home.start : fallback ? [fallback] : [];
+  const sideQueue = home.ok ? home.side : [rated.items.slice(1, 3)].filter((p) => p.length === 2);
+  const featured = startQueue[0];
+  const runnersUp = sideQueue[0] ?? [];
   // "Most enrolled" only ranks what learners really chose: it needs three courses with learners.
   const enrolled = popular.items.filter((c) => c.studentCount > 0);
   const newSeeds = coverSeeds(newest.items.map((c) => c.slug));
@@ -132,7 +140,7 @@ export default async function Home() {
               <button className="btn btn-primary !rounded-full">Search</button>
             </form>
           </div>
-          <HeroLoop spotlight={featured ? { slug: featured.slug, thumbnailUrl: featured.thumbnailUrl, ratingAvg: featured.ratingAvg, ratingCount: featured.ratingCount, priceCents: featured.priceCents, listPriceCents: featured.listPriceCents, currency: featured.currency, title: featured.title, href: `/courses/${featured.slug}`, meta: `${featured.instructor.name}, ${hours(featured.totalDurationSec)}` } : null} />
+          <HeroLoop spotlights={heroQueue} interval={home.intervals.hero} rotate={home.enabled} />
         </div>
       </section>
 
@@ -179,10 +187,16 @@ export default async function Home() {
         <section className="container-x pt-16 md:pt-20">
           <SectionHead title="Start here" sub="Where we suggest beginning, and two more courses worth a look." href="/courses" cta="Browse all courses" />
           <div className="grid gap-8 lg:grid-cols-[1.9fr_1fr]">
-            <Spread c={featured} />
-            <div className="grid content-start gap-8 sm:grid-cols-2 lg:grid-cols-1">
-              {runnersUp.map((c, i) => <CourseTile key={c.slug} c={c} coverSeed={pickSeeds[i]} />)}
-            </div>
+            <Rotator label="Our pick to start with" interval={home.intervals.start} enabled={home.enabled}>
+              {startQueue.map((c) => <Spread key={c.slug} c={c} />)}
+            </Rotator>
+            <Rotator label="Two more courses worth a look" interval={home.intervals.side} enabled={home.enabled}>
+              {sideQueue.map((pair) => (
+                <div key={pair.map((c) => c.slug).join("+")} className="grid content-start gap-8 sm:grid-cols-2 lg:grid-cols-1">
+                  {pair.map((c, i) => <CourseTile key={c.slug} c={c} coverSeed={pickSeeds[i]} />)}
+                </div>
+              ))}
+            </Rotator>
           </div>
         </section>
       ) : null}
