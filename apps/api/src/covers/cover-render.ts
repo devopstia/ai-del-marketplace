@@ -648,7 +648,7 @@ export function motifSvg(m: Motif, b: Box, p: Palette): string {
     // ---- AI for Everyone: friendly everyday objects in the blueprint line style (accent outlines on dark panels, ±100 units) ----
     case 'aie-computer': case 'aie-chat': case 'aie-shield': case 'aie-talk':
     case 'aie-work': case 'aie-create': case 'aie-website': case 'aie-shop':
-    case 'dso-shield': case 'dso-pipe-aws': case 'dso-pipe-azure':
+    case 'dso-shield': case 'dso-pipe-aws': case 'dso-pipe-azure': case 'aiops-console':
       return `<g transform="translate(${cx} ${cy}) scale(${u / 266})">${aieSymbol(m, p)}</g>`;
     case 'container': {
       const s = u * 0.15;
@@ -872,6 +872,7 @@ const AIE_CHIPS: Record<string, string[]> = {
   'aie-talk': ['Email', 'Letter', 'Plan'], 'aie-work': ['CV', 'Letter', 'Interview'], 'aie-create': ['Image', 'Voice', 'Video'],
   'aie-website': ['Build', 'Edit', 'Publish'], 'aie-shop': ['Posts', 'Replies', 'Prices'],
   'dso-shield': ['Protect', 'Detect', 'Respond'], 'dso-pipe-aws': ['Scan', 'Sign', 'Deploy'], 'dso-pipe-azure': ['Scan', 'Sign', 'Deploy'],
+  'aiops-console': ['Evaluate', 'Observe', 'Approve'],
 };
 /**
  * Each course's drawing in the K9s look (±100 units): a bright framed window in the course colour showing the subject,
@@ -938,6 +939,17 @@ function aieSymbol(m: Motif, p: Palette): string {
         + `<g transform="translate(-6 8)"><path d="${cloud}" fill="${a}"/>${cue}</g>`
         + `<rect x="-88" y="-4" width="56" height="12" rx="6" fill="#4fd69a" fill-opacity="0.25"/><text x="-82" y="6" font-family="${FAMILY}" font-weight="800" font-size="10" fill="#4fd69a">0 high</text>`
         + `<rect x="44" y="20" width="44" height="12" rx="6" fill="${c}" fill-opacity="0.25"/><text x="50" y="30" font-family="${FAMILY}" font-weight="800" font-size="10" fill="${c}">signed</text>`;
+      break;
+    }
+    case 'aiops-console': { // an ops console: a trace waterfall, a scorecard gauge (red to green), an agent awaiting approval
+      const spans: [number, number, number][] = [[-88, 92, 1], [-80, 40, 0.75], [-54, 50, 0.75], [-34, 22, 0.55], [-14, 34, 0.9]];
+      const trace = spans.map(([x, w, op], i) => `<rect x="${x}" y="${-60 + i * 15}" width="${w}" height="9" rx="4.5" fill="${i === 4 ? a : c}" fill-opacity="${op}"/>`).join('')
+        + `<path d="M-88,16 H8" stroke="${c}" stroke-opacity="0.35" stroke-width="2"/>${[-88, -56, -24, 8].map((x) => `<path d="M${x},12 v8" stroke="${c}" stroke-opacity="0.5" stroke-width="2"/>`).join('')}`;
+      const arc = (from: number, to: number, col: string) => { const r = 30; const p1 = [52 + r * Math.cos(Math.PI * (1 + from)), -26 + r * Math.sin(Math.PI * (1 + from))]; const p2 = [52 + r * Math.cos(Math.PI * (1 + to)), -26 + r * Math.sin(Math.PI * (1 + to))]; return `<path d="M${p1[0]!.toFixed(1)},${p1[1]!.toFixed(1)} A${r},${r} 0 0 1 ${p2[0]!.toFixed(1)},${p2[1]!.toFixed(1)}" fill="none" stroke="${col}" stroke-width="8"/>`; };
+      const gauge = arc(0, 0.32, '#ff6b6b') + arc(0.34, 0.64, '#ffc145') + arc(0.66, 1, '#4fd69a') + `<path d="M52,-26 L72,-40" stroke="${c}" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="-26" r="5" fill="${c}"/>`;
+      const agent = `<path d="M30,24 L52,14 M30,24 L18,8" stroke="${a}" stroke-width="3" stroke-opacity="0.7"/><circle cx="18" cy="8" r="5" fill="${a}" fill-opacity="0.7"/><circle cx="52" cy="14" r="5" fill="${a}" fill-opacity="0.7"/><circle cx="30" cy="24" r="13" fill="${D}" stroke="${a}" stroke-width="4"/><circle cx="25" cy="22" r="2.5" fill="${a}"/><circle cx="35" cy="22" r="2.5" fill="${a}"/><rect x="24" y="28" width="12" height="3" rx="1.5" fill="${a}"/>`
+        + `<circle cx="74" cy="22" r="13" fill="#4fd69a"/><path d="M67,22 l5,5 l9,-10" fill="none" stroke="${D}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`;
+      body = frame('ops console') + trace + gauge + agent;
       break;
     }
     default: // 'aie-shop': a small shop with an awning, its window and door

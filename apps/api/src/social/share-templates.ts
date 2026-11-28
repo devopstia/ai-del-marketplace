@@ -24,7 +24,7 @@ export const FAMILY_NAMES: Record<Family, string> = {
 /** Symbols: cover motifs reused from covers/cover-render.ts plus five drawn for sharing banners in share-render.ts. */
 export const SHARE_SYMBOLS = ['neural-net', 'cloud-chip', 'cloud-nodes', 'editor', 'flow-ai', 'loop', 'tf-blocks', 'k8s-wheel', 'shield-lock', 'brackets', 'spark', 'k9s-term', 'tf-aws', 'tf-azure',
   'aie-computer', 'aie-chat', 'aie-shield', 'aie-talk', 'aie-work', 'aie-create', 'aie-website', 'aie-shop',
-  'dso-shield', 'dso-pipe-aws', 'dso-pipe-azure'] as const;
+  'dso-shield', 'dso-pipe-aws', 'dso-pipe-azure', 'aiops-console'] as const;
 export type ShareSymbol = (typeof SHARE_SYMBOLS)[number];
 
 export interface ShareTemplate {
@@ -69,6 +69,9 @@ export const SHARE_TEMPLATES: ShareTemplate[] = [
   { key: 'devsecops-foundations', name: 'DevSecOps', symbol: 'dso-shield', a: '#ff5a6e', b: '#ffc2ca', topics: [] },
   { key: 'devsecops-aws', name: 'DevSecOps on AWS', symbol: 'dso-pipe-aws', a: '#ffa62b', b: '#ffd59a', topics: [] },
   { key: 'devsecops-azure', name: 'DevSecOps on Azure', symbol: 'dso-pipe-azure', a: '#4aa3ff', b: '#bcdcff', topics: [] },
+  // AI Ops on AWS / Azure (owner 2026-11-28): the covers' colours and ops-console drawing; picked in the plans.
+  { key: 'aiops-aws', name: 'AI Ops on AWS', symbol: 'aiops-console', a: '#e89b2a', b: '#8b6cf0', topics: [] },
+  { key: 'aiops-azure', name: 'AI Ops on Azure', symbol: 'aiops-console', a: '#18b4a6', b: '#3b8eea', topics: [] },
   { key: 'k9s-orange', name: 'K9s', symbol: 'k9s-term', a: '#ff7a45', b: '#2fd4a5', status: '#2fd4a5', badge: '#2fd4a5', topics: ['kubernetes', 'kubernetes-tools', 'k9s'] },
   { key: 'kubernetes', name: 'Kubernetes', symbol: 'k8s-wheel', a: '#3a7bf0', b: '#58c3f2', topics: ['kubernetes', 'containers'] },
   // K9s Masterclass (CR-520): the cover's original terminal-and-key-caps symbol, mint accent (never the K9s dog).

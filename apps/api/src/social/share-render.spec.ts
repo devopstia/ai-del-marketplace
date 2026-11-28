@@ -243,3 +243,18 @@ describe('DevSecOps banners (owner 2026-11-28)', () => {
     if (process.env.DSO_OUT) writeFileSync(join(process.env.DSO_OUT, `${key}-banner-pro.${img.ext}`), img.buf);
   });
 });
+
+describe('AI Ops banners (owner 2026-11-28)', () => {
+  it.each([['aiops-aws', 'AWS'], ['aiops-azure', 'Azure']] as const)('%s renders in design 3, paid, under 300 KB, text in the safe area', async (key, cloud) => {
+    const t = SHARE_TEMPLATES.find((x) => x.key === key)!;
+    const title = `AI-Powered LLMOps, AgentOps and AIOps on ${cloud}: Run AI Systems in Production`;
+    const input = courseBannerInput({ title, headline: title.split(':')[0], subtitle: 'Evaluate, observe and approve AI in production.', topic: 'AI Ops', free: false, lessons: 0, durationSec: 0, others: [], chips: [] }, 'pro', t);
+    const { svg, boxes } = bannerSvg(input);
+    expect(inside(boxes)).toEqual([]);
+    expect(svg).not.toContain('FREE COURSE');
+    expect(svg).not.toMatch(/<image|href=/);
+    const img = await bannerImage(input);
+    expect(img.buf.length).toBeLessThanOrEqual(MAX_BYTES);
+    if (process.env.AIOPS_OUT) writeFileSync(join(process.env.AIOPS_OUT, `${key}-banner-pro.${img.ext}`), img.buf);
+  });
+});
