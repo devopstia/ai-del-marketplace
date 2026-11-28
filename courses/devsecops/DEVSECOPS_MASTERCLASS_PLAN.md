@@ -146,7 +146,13 @@ final 40–60, a defensive configuration challenge. Premium intros per §4a (8�
 4. AWS modules, AWS capstone, AWS intro.
 5. Azure modules, Azure capstone, Azure intro.
 
-## Outstanding owner decisions
+## Owner approval (2026-11-28)
+Owner: "this is approved please move on" (review page https://claude.ai/artifact/5siBkpye5BanQmi9xeS9c6). Applied as
+proposed: three courses, one masterclass per cloud (~34 h each, not split), prices free / $99.99 / $99.99, new category
+`security`, covers in the approved night-blueprint style. Still open: the $169.99 bundle (needs a bundle feature; not
+built). Production follows the waves above; the courses go on the site as Coming soon (plan-first workflow).
+
+## Outstanding owner decisions (as proposed before approval)
 1. Approve the plan (or modules to cut). ~34 h per masterclass; alternative: Part 1 (core, S00–S10, S23–S25) and Part 2
    (Kubernetes, supply chain, runtime, cloud, capstone) as two products.
 2. Prices: free / $99.99 / $99.99; bundle later (needs a bundle feature).
