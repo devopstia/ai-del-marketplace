@@ -424,6 +424,13 @@
           "short": "Prompt versions"
         },
         {
+          "folder": "26-llmops/07-llmops-07-evaluation-promptfoo",
+          "title": "LLM evaluation explained: golden sets, LLM-as-judge and hallucination tests",
+          "summary": "Test answers that change every time: a golden set, deterministic checks and a model that grades another, with promptfoo catching a prompt change that invents facts.",
+          "preview": false,
+          "short": "LLM evaluation"
+        },
+        {
           "folder": "08-ai-production/19-r1-llmops-day-to-day",
           "title": "LLMOps day to day: what you manage once an AI app is live",
           "summary": "What changes from classic ML, and what you manage every day: prompts as production configuration, model versions, evaluation, knowledge freshness, cost, latency and feedback.",
