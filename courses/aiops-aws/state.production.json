@@ -141,7 +141,9 @@
     "20-mcp/01-m1-what-is-mcp": "dc4aa028-000e-4ce1-9e3c-886d2d5e23dd",
     "16-cloud-labs/09-k8s-doctor-live": "59542a7e-a2c5-424b-946b-029fc6f62128",
     "18-automation-n8n/21-n21-n8n-intelligent-alerting-live": "3e2cfeeb-0a9f-4910-ad72-66a86b33cff1",
-    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live": "59b7177a-5f24-46a6-a64c-bd1ecd994504"
+    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live": "59b7177a-5f24-46a6-a64c-bd1ecd994504",
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "5443d1cd-84c8-4886-828d-f1cfad52a1a4",
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "94acb085-6f3d-41d5-8bcd-f59dda66de70"
   },
   "articles": {},
   "files": {},
@@ -163,7 +165,9 @@
     "78d31b73-eee0-414d-8be3-5bce24c7738b": "cc1346cb9d2f6de24c84e94e279a7eb9049b4b7574a7200dba2b46207e2ba6f5",
     "76339c51-5fc3-4ad3-99a6-353428d5b2e6": "de0b5199fbdd3dd41fe3f717a0d036499dce1c54c7bf319a3a837b76f2697f89",
     "bf9dfa13-2901-4d89-8a4a-aa813793e281": "8308a7c791509e6afe5726860ab7aa6738c57e20b48348e78861a39688310d19",
-    "83fed391-7516-47e0-a4b2-348b32b304f6": "4ddcc0f654c65b57e41339a60ea1ab11b655c3b6d61aa6ca6ba036800088e645"
+    "83fed391-7516-47e0-a4b2-348b32b304f6": "4ddcc0f654c65b57e41339a60ea1ab11b655c3b6d61aa6ca6ba036800088e645",
+    "f9729cff-7398-4a28-9eab-722f8b424d33": "957cbd4bbc91641a839d20da11d75d0ce14ab32a4bffd07f7f15ce1c8faed92d",
+    "364c7ca1-df85-4294-942c-2ccd3b2beabc": "0bf685f47a77cac0489a16c26af3ff153af877c85114e99d7e2d6f2ebc034c41"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -191,7 +195,11 @@
     "18-automation-n8n/21-n21-n8n-intelligent-alerting-live#slides": "a7d75de10dce63b5330670e0b68136144eba5f2744fef0983e8ecc1ccca34e01",
     "18-automation-n8n/21-n21-n8n-intelligent-alerting-live#labs": "c18722517508fbe833872bc9a18cb14318e0a46cd9fc4782045b91eecc6dc5f7",
     "18-automation-n8n/20-n20-n8n-ai-incident-triage-live#slides": "d8bb9fa954fa6efac454a92c11c26ffd726cfddb5df78f089471ac8cfe801ee8",
-    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live#labs": "0598a5f0914ebdf1b66c988319fcf8722fd9724ac74f27a779b59be2b1978796"
+    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live#labs": "0598a5f0914ebdf1b66c988319fcf8722fd9724ac74f27a779b59be2b1978796",
+    "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "725846fae60b8a436c7842a62acb15b7e731af4c9071d82a037fcef385b80eac",
+    "26-llmops/07-llmops-07-evaluation-promptfoo#labs": "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986",
+    "26-llmops/08-llmops-08-eval-gate-github-actions#slides": "1432339f1d67916ee637b3a3fa4d9cd2367688370933b3c13b66fb2e109fee1a",
+    "26-llmops/08-llmops-08-eval-gate-github-actions#labs": "ae732ca6c1dcd7ce6a690b1652c209a84c11b71dc2aa60b5965e059da91402f9"
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -210,6 +218,8 @@
     "20-mcp/01-m1-what-is-mcp": "c903b9c394c6d91b37183ac865d5a55306bbf56218e54169b9830b6632d6c77b",
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
     "18-automation-n8n/21-n21-n8n-intelligent-alerting-live": "4ac4d7c79b2c986bf597f745558d23a77c3d596ee8996c656c5f41b6fbb6589f",
-    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live": "1f1cd4d9455b7602da52b585201bb2d2191392796209143377658de3ef61264a"
+    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live": "1f1cd4d9455b7602da52b585201bb2d2191392796209143377658de3ef61264a",
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "71d3e6ec13e3e1e7861faa09cd6bfe2f98e4db96e5b2b5ee47e95ba3a519a0e0",
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "582af131dc2b622e773b28104c79860470649bdf95b2fc05aa6132fac198075f"
   }
 }

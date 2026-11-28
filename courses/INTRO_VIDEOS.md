@@ -71,3 +71,5 @@ from before the stage safe area). Both are being re-recorded in place (content a
 versions at the next sign-in. CR-301, CR-303 and CR-304 pass the check.
 
 - 2026-11-28: CR-302 n8n intro redelivered (5:27, replaced in place): person icon centred in its node in the AI incident triage and AI PR review flows, labels readable (frames 2:44, 3:17 checked); layout-check now fails icons outside their node or over a label. Score stays 92; ready for the next sign-in.
+
+- 2026-11-28: CR-300 redelivery (8:13): s04, s10–s16 fixed, "Nine live automations" now matches the plan; SENT BACK: the certificate scene (~6:40–6:51) kicker "YOUR CERTIFICATE" is still covered by the certificate image (layout-check missed media/animated elements).

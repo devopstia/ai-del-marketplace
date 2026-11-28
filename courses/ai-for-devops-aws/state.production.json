@@ -69,7 +69,9 @@
     "26-llmops/02-llmops-02-lifecycle": "cea37813-aacc-4177-8047-3e8550bbe092",
     "26-llmops/04-llmops-04-project1-ollama-app": "91120200-19ec-4286-9f97-9283d21e9c40",
     "26-llmops/05-llmops-05-project1b-production-ready": "0d46a84e-ea29-49f1-babd-9ce1cc84538d",
-    "26-llmops/06-llmops-06-prompt-versions": "627ac108-d6f2-42dd-9ac6-5b82b3777900"
+    "26-llmops/06-llmops-06-prompt-versions": "627ac108-d6f2-42dd-9ac6-5b82b3777900",
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "9776e677-7058-41da-b495-2793d60292ea",
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "c4fe5988-f2f6-4ab3-be5e-cef54465e2f4"
   },
   "quizzes": {
     "17-cloud-ai/01-aws-ai-services-map": "b80a8649-5a07-4487-964a-30f43ffb1c08",
@@ -125,7 +127,9 @@
     "26-llmops/02-llmops-02-lifecycle": "6b907442-3165-499e-9963-512388b5eff6",
     "26-llmops/04-llmops-04-project1-ollama-app": "9bea6d65-7a87-4589-83a0-97d32453cbdf",
     "26-llmops/05-llmops-05-project1b-production-ready": "eaad0175-e829-4b20-8ce6-34fb7f281786",
-    "26-llmops/06-llmops-06-prompt-versions": "bc5c27e6-e74e-493a-a323-36e5b227851a"
+    "26-llmops/06-llmops-06-prompt-versions": "bc5c27e6-e74e-493a-a323-36e5b227851a",
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "1ad65489-163f-40bc-a4e3-5f8d63e7d89f",
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "9e676135-da68-4726-a315-a03c25ebf70d"
   },
   "files": {
     "93b5668cfc2fcb517143d14aad42b900527403f3b1b39ff8ef2181574fb0fb92": {
@@ -499,6 +503,24 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/d20a796c-4777-408d-aac6-948f0c788405/prompt-versions-pin-compare-promote-and-roll-back-lab.zip",
       "name": "prompt-versions-pin-compare-promote-and-roll-back-lab.zip",
       "at": "2026-11-28T13:11:41.574Z"
+    },
+    "35e88c61c66fc71e9d0f8cfeaae8d2000559e51f482e37e232a7c5dd29580e4b": {
+      "kind": "video",
+      "assetId": "364c7ca1-df85-4294-942c-2ccd3b2beabc",
+      "name": "an-evaluation-gate-in-github-actions-that-blocks-a-bad-prompt.mp4",
+      "at": "2026-11-28T17:48:59.342Z"
+    },
+    "1432339f1d67916ee637b3a3fa4d9cd2367688370933b3c13b66fb2e109fee1a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/7b660d1d-2d43-4146-b014-7268c655eeac/an-evaluation-gate-in-github-actions-that-blocks-a-bad-prompt-slides.pdf",
+      "name": "an-evaluation-gate-in-github-actions-that-blocks-a-bad-prompt-slides.pdf",
+      "at": "2026-11-28T17:49:00.675Z"
+    },
+    "ae732ca6c1dcd7ce6a690b1652c209a84c11b71dc2aa60b5965e059da91402f9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/4f1430ef-998d-4d06-9c82-02e78718946a/an-evaluation-gate-in-github-actions-that-blocks-a-bad-prompt-lab.zip",
+      "name": "an-evaluation-gate-in-github-actions-that-blocks-a-bad-prompt-lab.zip",
+      "at": "2026-11-28T17:49:01.189Z"
     }
   },
   "courseId": "b2375ce8-a6ef-480f-8ff2-8972362afb6e",
@@ -561,7 +583,9 @@
     "0c47d2f6-d923-44f0-8ce5-a87aaacee8ce": "07493880322cbf8e0227fe5131b9256763229c40e6ab7db9d385ed72321d0f03",
     "fdeb0e38-7c4e-407c-beb3-447a789d7c5b": "9d7bd75792df76d7da37cbd276b21a63039e7cf2bdb782f7d8ee753f35b380c5",
     "f7a2000a-8cad-493a-a4c7-a18f3e478826": "8ba95b767eb35ae060e9d410ad6930beca2dba9baea8b694c5249075c02d1276",
-    "989e6720-9d13-4500-9977-196d5a261d16": "11778561b8e4ffa75d4096fbcad9c600eb824e493ecbb3d5b2e1470a34b78480"
+    "989e6720-9d13-4500-9977-196d5a261d16": "11778561b8e4ffa75d4096fbcad9c600eb824e493ecbb3d5b2e1470a34b78480",
+    "f9729cff-7398-4a28-9eab-722f8b424d33": "957cbd4bbc91641a839d20da11d75d0ce14ab32a4bffd07f7f15ce1c8faed92d",
+    "364c7ca1-df85-4294-942c-2ccd3b2beabc": "0bf685f47a77cac0489a16c26af3ff153af877c85114e99d7e2d6f2ebc034c41"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -643,7 +667,11 @@
     "26-llmops/05-llmops-05-project1b-production-ready#slides": "183afd8ff30ab96fc87c43c1c00d9a78c9a749398b3c126e4c960aa262ff50d9",
     "26-llmops/05-llmops-05-project1b-production-ready#labs": "326fac90a6bcc39a311fa43d4eb0dce45dce5ed56e6dc4525a95d3582257f05c",
     "26-llmops/06-llmops-06-prompt-versions#slides": "ea977d59ddea23b0aa245dd5b064aa64064df5f25252cac06249ffdf21a82bce",
-    "26-llmops/06-llmops-06-prompt-versions#labs": "844bdeb552d3cb7b5b8a5aa7ac1bf12e89981249d57093d85b7cd75cfa11ccc2"
+    "26-llmops/06-llmops-06-prompt-versions#labs": "844bdeb552d3cb7b5b8a5aa7ac1bf12e89981249d57093d85b7cd75cfa11ccc2",
+    "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "725846fae60b8a436c7842a62acb15b7e731af4c9071d82a037fcef385b80eac",
+    "26-llmops/07-llmops-07-evaluation-promptfoo#labs": "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986",
+    "26-llmops/08-llmops-08-eval-gate-github-actions#slides": "1432339f1d67916ee637b3a3fa4d9cd2367688370933b3c13b66fb2e109fee1a",
+    "26-llmops/08-llmops-08-eval-gate-github-actions#labs": "ae732ca6c1dcd7ce6a690b1652c209a84c11b71dc2aa60b5965e059da91402f9"
   },
   "quizFiles": {
     "01-before-ai/01-computers-before-ai": "f8e05c94bc7905cbc0ceaa4d41b1c11941831aa4d9b8eff1d8cba6dfb6ff515f",
@@ -713,7 +741,9 @@
     "26-llmops/02-llmops-02-lifecycle": "c9873797794e0d9b465d97c141d5e7d018ecdaa2d31a8511b91d1f531644a5f1",
     "26-llmops/04-llmops-04-project1-ollama-app": "336228b747ab5bf9152c033e749dab4614396834f86302a969a1c68628e5ac1c",
     "26-llmops/05-llmops-05-project1b-production-ready": "d21ab5f88187a1da424d98e9d5c473bd51d59e8e142162f2a804205f7a6cf625",
-    "26-llmops/06-llmops-06-prompt-versions": "a08ffd42b6079f4c1da06bfe8de8d3ecdc94cc84042612c39e2d30eecbce082e"
+    "26-llmops/06-llmops-06-prompt-versions": "a08ffd42b6079f4c1da06bfe8de8d3ecdc94cc84042612c39e2d30eecbce082e",
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "71d3e6ec13e3e1e7861faa09cd6bfe2f98e4db96e5b2b5ee47e95ba3a519a0e0",
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "582af131dc2b622e773b28104c79860470649bdf95b2fc05aa6132fac198075f"
   },
   "assessments": {
     "module-1": "78d3a5f9-6311-4091-a98a-8d6f4ff59b08",

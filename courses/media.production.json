@@ -2732,7 +2732,10 @@
       "at": "2026-11-28T15:52:50.716Z",
       "courses": [
         "prep-aip-c01",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "ai-for-devops-aws",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -2743,7 +2746,10 @@
       "at": "2026-11-28T15:52:52.422Z",
       "courses": [
         "prep-aip-c01",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "ai-for-devops-aws",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986": {
@@ -2753,7 +2759,10 @@
       "at": "2026-11-28T15:52:52.676Z",
       "courses": [
         "prep-aip-c01",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "ai-for-devops-aws",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "3dea9fb1046c8859869b9c1b6c33fa1feb4cbbea16487670208fe8c42cccb632": {
@@ -2880,6 +2889,81 @@
       "at": "2026-11-28T17:46:34.902Z",
       "courses": [
         "n8n-automation"
+      ]
+    },
+    "35e88c61c66fc71e9d0f8cfeaae8d2000559e51f482e37e232a7c5dd29580e4b": {
+      "kind": "video",
+      "assetId": "364c7ca1-df85-4294-942c-2ccd3b2beabc",
+      "name": "an-evaluation-gate-in-github-actions-that-blocks-a-bad-prompt.mp4",
+      "at": "2026-11-28T17:48:59.346Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "1432339f1d67916ee637b3a3fa4d9cd2367688370933b3c13b66fb2e109fee1a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/7b660d1d-2d43-4146-b014-7268c655eeac/an-evaluation-gate-in-github-actions-that-blocks-a-bad-prompt-slides.pdf",
+      "name": "an-evaluation-gate-in-github-actions-that-blocks-a-bad-prompt-slides.pdf",
+      "at": "2026-11-28T17:49:00.681Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "ae732ca6c1dcd7ce6a690b1652c209a84c11b71dc2aa60b5965e059da91402f9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/4f1430ef-998d-4d06-9c82-02e78718946a/an-evaluation-gate-in-github-actions-that-blocks-a-bad-prompt-lab.zip",
+      "name": "an-evaluation-gate-in-github-actions-that-blocks-a-bad-prompt-lab.zip",
+      "at": "2026-11-28T17:49:01.193Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "343065bd28b3215317297e0e306cb5430ad0d87f87f5d037ebaf1481297f4056": {
+      "kind": "video",
+      "assetId": "c75bf3f4-cb00-479e-8a4e-242eaa945607",
+      "name": "how-computers-worked-before-ai.mp4",
+      "at": "2026-11-28T17:51:02.293Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "ready"
+    },
+    "2a51f594b3cd28a39fdc9d3130a645c1819a820e7b2bd4851915d24c69946a22": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/965f7e67-81e9-483d-a71f-8b86fb7ccadb/how-computers-worked-before-ai-slides.pdf",
+      "name": "how-computers-worked-before-ai-slides.pdf",
+      "at": "2026-11-28T17:51:03.460Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ]
+    },
+    "12943b1919ff5e4e16f64c43aaae8876636a6569132e2584d002787269acfb5f": {
+      "kind": "video",
+      "assetId": "6c388110-062b-4965-92ac-a94e17b813d9",
+      "name": "how-a-machine-learns-the-child-who-learns-dog.mp4",
+      "at": "2026-11-28T17:51:30.199Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "ready"
+    },
+    "21c84f4dafd51d455b07fc5a667dbb90119ddd8829d860b56979a52ed0ad3fd9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/f0302185-5805-4e67-a4df-39a14105336d/how-a-machine-learns-the-child-who-learns-dog-slides.pdf",
+      "name": "how-a-machine-learns-the-child-who-learns-dog-slides.pdf",
+      "at": "2026-11-28T17:51:31.056Z",
+      "courses": [
+        "aie-1-first-conversation"
       ]
     }
   }

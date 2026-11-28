@@ -17,7 +17,9 @@
   },
   "quizzes": {
     "32-aie-1-first-conversation/01-ai-in-your-day": "16bfbc86-19a7-4bba-bb5f-780ea67859bd",
-    "32-aie-1-first-conversation/04-short-history": "fa27e1aa-2a8c-4470-af80-1f3f8f5232c9"
+    "32-aie-1-first-conversation/04-short-history": "fa27e1aa-2a8c-4470-af80-1f3f8f5232c9",
+    "32-aie-1-first-conversation/02-before-ai": "e7aa14b5-2f2e-4e13-aa04-44eaa6593911",
+    "32-aie-1-first-conversation/03-how-a-machine-learns": "a6398cd1-7f23-4011-8c85-90bf4d83b8b3"
   },
   "articles": {},
   "files": {
@@ -44,19 +46,49 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/166afcde-a22a-4c10-a0ea-35ff02ce1164/from-rules-to-chat-assistants-a-short-history-slides.pdf",
       "name": "from-rules-to-chat-assistants-a-short-history-slides.pdf",
       "at": "2026-11-28T15:57:06.443Z"
+    },
+    "343065bd28b3215317297e0e306cb5430ad0d87f87f5d037ebaf1481297f4056": {
+      "kind": "video",
+      "assetId": "c75bf3f4-cb00-479e-8a4e-242eaa945607",
+      "name": "how-computers-worked-before-ai.mp4",
+      "at": "2026-11-28T17:51:02.290Z"
+    },
+    "2a51f594b3cd28a39fdc9d3130a645c1819a820e7b2bd4851915d24c69946a22": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/965f7e67-81e9-483d-a71f-8b86fb7ccadb/how-computers-worked-before-ai-slides.pdf",
+      "name": "how-computers-worked-before-ai-slides.pdf",
+      "at": "2026-11-28T17:51:03.458Z"
+    },
+    "12943b1919ff5e4e16f64c43aaae8876636a6569132e2584d002787269acfb5f": {
+      "kind": "video",
+      "assetId": "6c388110-062b-4965-92ac-a94e17b813d9",
+      "name": "how-a-machine-learns-the-child-who-learns-dog.mp4",
+      "at": "2026-11-28T17:51:30.196Z"
+    },
+    "21c84f4dafd51d455b07fc5a667dbb90119ddd8829d860b56979a52ed0ad3fd9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/f0302185-5805-4e67-a4df-39a14105336d/how-a-machine-learns-the-child-who-learns-dog-slides.pdf",
+      "name": "how-a-machine-learns-the-child-who-learns-dog-slides.pdf",
+      "at": "2026-11-28T17:51:31.052Z"
     }
   },
   "courseId": "7a760ba0-46d8-4049-9d80-47ab715c37d5",
   "captions": {
     "3263f2b4-fab4-4438-8d92-28b830b52e88": "63c6c295457af76bb9cad23ce6e432cc17bf851536097913109cb2196b5b9f70",
-    "38a8c258-17a2-4677-ac70-f537b7bb2fbd": "b7df2d5153836cb181aa53fbc22a9f0448d24626244dd13d2e0483ff5c4e7e26"
+    "38a8c258-17a2-4677-ac70-f537b7bb2fbd": "b7df2d5153836cb181aa53fbc22a9f0448d24626244dd13d2e0483ff5c4e7e26",
+    "c75bf3f4-cb00-479e-8a4e-242eaa945607": "ec72cf6d132a41c0818e4410f08d982d5e27460ef95529914a2d7f2f2e7d1b94",
+    "6c388110-062b-4965-92ac-a94e17b813d9": "bee2cfdd0c0562adec5d0551e0d83d6a5d497696123aa530284d1e6e7a56b587"
   },
   "resources": {
     "32-aie-1-first-conversation/01-ai-in-your-day#slides": "4d227b924b5c8466b9f17e06fb793931ba0060070f3eee04b2b72a52e20d84d0",
-    "32-aie-1-first-conversation/04-short-history#slides": "d25a64ec341c5d22b508bdcdddd847cd1805857686bc7f5074bc78c59c7e8f97"
+    "32-aie-1-first-conversation/04-short-history#slides": "d25a64ec341c5d22b508bdcdddd847cd1805857686bc7f5074bc78c59c7e8f97",
+    "32-aie-1-first-conversation/02-before-ai#slides": "2a51f594b3cd28a39fdc9d3130a645c1819a820e7b2bd4851915d24c69946a22",
+    "32-aie-1-first-conversation/03-how-a-machine-learns#slides": "21c84f4dafd51d455b07fc5a667dbb90119ddd8829d860b56979a52ed0ad3fd9"
   },
   "quizFiles": {
     "32-aie-1-first-conversation/01-ai-in-your-day": "14753ed3b5ebe33a97f311c3d3a684bb4a1163011962c2915c8021bc87982cdf",
-    "32-aie-1-first-conversation/04-short-history": "649740bfdcf7b492a3ea2baa0e5279e4426a0f0fd2572697e49eec9f9e2bb4af"
+    "32-aie-1-first-conversation/04-short-history": "649740bfdcf7b492a3ea2baa0e5279e4426a0f0fd2572697e49eec9f9e2bb4af",
+    "32-aie-1-first-conversation/02-before-ai": "d0138e897a7566a407b8d9b88e5166343b181b5e320ae28635804a137631cd4a",
+    "32-aie-1-first-conversation/03-how-a-machine-learns": "ab8f07ee699b21353d394c38c6daa92a35bf40390fee2b7578bf70de7347417a"
   }
 }

@@ -70,7 +70,8 @@
     "26-llmops/05-llmops-05-project1b-production-ready": "9c7519c3-de0e-4eab-9bc0-27c7880810dd",
     "26-llmops/06-llmops-06-prompt-versions": "4e0f07ac-b308-458d-a911-b4767c46eabf",
     "25-ai-devops-azure/00-intro-ai-for-devops-azure": "30bc1849-f82b-436c-98e5-f949c79a0020",
-    "26-llmops/07-llmops-07-evaluation-promptfoo": "cd2848be-b1d6-484d-9245-688056f9c5a0"
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "cd2848be-b1d6-484d-9245-688056f9c5a0",
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "8414a046-46db-41e1-a0f7-ac9426667c8c"
   },
   "quizzes": {
     "17-cloud-ai/02-azure-ai-services-map": "df556a89-a441-47d8-8cc1-be2acd69a792",
@@ -127,7 +128,8 @@
     "26-llmops/04-llmops-04-project1-ollama-app": "e1829fac-6179-40eb-a211-d6f0cc812b9b",
     "26-llmops/05-llmops-05-project1b-production-ready": "18523d7a-514b-44e1-b971-959cf68578c8",
     "26-llmops/06-llmops-06-prompt-versions": "1e711917-5c85-4edb-810d-9b0723cf9ad5",
-    "26-llmops/07-llmops-07-evaluation-promptfoo": "6a1454d8-8c55-422e-8ac3-1b74a8802681"
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "6a1454d8-8c55-422e-8ac3-1b74a8802681",
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "5e4ede9a-3825-47ea-bc41-2c893a4b94be"
   },
   "files": {
     "bcf79e95b624063084e39f151e51558bcdbd8affd5d4c72ab5fc69a1430a0adc": {
@@ -282,7 +284,8 @@
     "f7a2000a-8cad-493a-a4c7-a18f3e478826": "8ba95b767eb35ae060e9d410ad6930beca2dba9baea8b694c5249075c02d1276",
     "989e6720-9d13-4500-9977-196d5a261d16": "11778561b8e4ffa75d4096fbcad9c600eb824e493ecbb3d5b2e1470a34b78480",
     "9b191d0f-2f5b-4991-9d91-82bbb81fe10c": "3c649a41d55711d7526b742bcfb8e8baf032a1c30f44949abf3c7f6dcaf637c3",
-    "f9729cff-7398-4a28-9eab-722f8b424d33": "957cbd4bbc91641a839d20da11d75d0ce14ab32a4bffd07f7f15ce1c8faed92d"
+    "f9729cff-7398-4a28-9eab-722f8b424d33": "957cbd4bbc91641a839d20da11d75d0ce14ab32a4bffd07f7f15ce1c8faed92d",
+    "364c7ca1-df85-4294-942c-2ccd3b2beabc": "0bf685f47a77cac0489a16c26af3ff153af877c85114e99d7e2d6f2ebc034c41"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -366,7 +369,9 @@
     "26-llmops/06-llmops-06-prompt-versions#labs": "844bdeb552d3cb7b5b8a5aa7ac1bf12e89981249d57093d85b7cd75cfa11ccc2",
     "25-ai-devops-azure/00-intro-ai-for-devops-azure#slides": "7acdd002db11fbb83bec2828f7e8d473b435b5e8246cab5625a89e485ce60f75",
     "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "725846fae60b8a436c7842a62acb15b7e731af4c9071d82a037fcef385b80eac",
-    "26-llmops/07-llmops-07-evaluation-promptfoo#labs": "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986"
+    "26-llmops/07-llmops-07-evaluation-promptfoo#labs": "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986",
+    "26-llmops/08-llmops-08-eval-gate-github-actions#slides": "1432339f1d67916ee637b3a3fa4d9cd2367688370933b3c13b66fb2e109fee1a",
+    "26-llmops/08-llmops-08-eval-gate-github-actions#labs": "ae732ca6c1dcd7ce6a690b1652c209a84c11b71dc2aa60b5965e059da91402f9"
   },
   "quizFiles": {
     "01-before-ai/01-computers-before-ai": "f8e05c94bc7905cbc0ceaa4d41b1c11941831aa4d9b8eff1d8cba6dfb6ff515f",
@@ -437,7 +442,8 @@
     "26-llmops/04-llmops-04-project1-ollama-app": "336228b747ab5bf9152c033e749dab4614396834f86302a969a1c68628e5ac1c",
     "26-llmops/05-llmops-05-project1b-production-ready": "d21ab5f88187a1da424d98e9d5c473bd51d59e8e142162f2a804205f7a6cf625",
     "26-llmops/06-llmops-06-prompt-versions": "a08ffd42b6079f4c1da06bfe8de8d3ecdc94cc84042612c39e2d30eecbce082e",
-    "26-llmops/07-llmops-07-evaluation-promptfoo": "71d3e6ec13e3e1e7861faa09cd6bfe2f98e4db96e5b2b5ee47e95ba3a519a0e0"
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "71d3e6ec13e3e1e7861faa09cd6bfe2f98e4db96e5b2b5ee47e95ba3a519a0e0",
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "582af131dc2b622e773b28104c79860470649bdf95b2fc05aa6132fac198075f"
   },
   "assessments": {
     "module-1": "f72b3cef-e11c-45e1-91db-05fc9c99981e",
