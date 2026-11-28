@@ -299,6 +299,10 @@ function proGround(t: ShareTemplate): string {
   switch (t.look) {
     case 'editorial':
       return `${full('#f7f8fc')}<rect x="730" y="0" width="${SHARE_W - 730}" height="${SHARE_H}" fill="${t.a}"/><rect x="730" y="0" width="${SHARE_W - 730}" height="${SHARE_H}" fill="#0f1330" fill-opacity="0.18"/>`;
+    case 'bold': { // the bold cover's deep ground and glow behind the panels; the text side stays light
+      const [g0, g1] = t.ground ?? ['#0b1030', '#171b48'];
+      return `${full('url(#bg)')}<linearGradient id="boldg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="${g0}"/><stop offset="1" stop-color="${g1}"/></linearGradient><radialGradient id="boldglow" cx="0.55" cy="0.5" r="0.6"><stop offset="0" stop-color="${t.a}" stop-opacity="0.4"/><stop offset="1" stop-color="${t.a}" stop-opacity="0"/></radialGradient><pattern id="boldgrid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#ffffff" stroke-opacity="0.07"/></pattern><rect x="730" y="0" width="${SHARE_W - 730}" height="${SHARE_H}" fill="url(#boldg)"/><rect x="730" y="0" width="${SHARE_W - 730}" height="${SHARE_H}" fill="url(#boldgrid)"/><rect x="730" y="0" width="${SHARE_W - 730}" height="${SHARE_H}" fill="url(#boldglow)"/><path d="M1200,40 H1150 l-24,24 H1140 M730,600 H800 l20,-20 H860" fill="none" stroke="${t.a}" stroke-width="3" stroke-opacity="0.7"/>`;
+    }
     default:
       return full('url(#bg)');
   }

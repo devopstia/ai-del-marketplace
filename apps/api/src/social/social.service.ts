@@ -12,7 +12,7 @@ import { defaultTemplateFor, type Family, FAMILIES, FAMILY_NAMES, SHARE_TEMPLATE
 
 /** Version of the banner drawing code: bump it to redraw every banner after a renderer change. */
 /** s2 (2026-11-28): Coming soon banners (COMING SOON badge, Notify me). */
-export const SHARE_RENDER_VERSION = 's2';
+export const SHARE_RENDER_VERSION = 's3'; // s3 (2026-11-28): Terraform banners follow the bold option-B covers
 const SETTINGS_KEY = 'social_sharing';
 const SITE_KEY = 'social_site_banner';
 

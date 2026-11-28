@@ -42,7 +42,9 @@ export interface ShareTemplate {
   /** Optional FREE COURSE badge fill (dark text on it); defaults to `warm`, then the standard greens. */
   badge?: string;
   /** `editorial`: design 3 drawn like the light-editorial cover (paper ground, the course colour as a block behind the panels). */
-  look?: 'editorial';
+  look?: 'editorial' | 'bold';
+  /** `bold`: the cover's deep ground (two stops) behind the panels, like the bold night-blueprint covers. */
+  ground?: [string, string];
   /** Category slugs this template is the default for (first match wins, in list order). */
   topics: string[];
 }
@@ -72,10 +74,10 @@ export const SHARE_TEMPLATES: ShareTemplate[] = [
   // K9s Masterclass (CR-520): the cover's original terminal-and-key-caps symbol, mint accent (never the K9s dog).
   // K9s default (owner 2026-11-28 picked cover A2 "orange-led"): orange symbol and accents, mint for healthy rows and the
   // FREE COURSE badge, as on the cover. The mint versions below stay available per course.
-  // Terraform masterclasses: the owner picked the light editorial covers (2026-11-28), so their banners use the editorial
-  // look with the covers' colours (aws-orange / azure-blue) and plan-and-blocks symbol; chosen per course, no category default.
-  { key: 'terraform-aws', name: 'Terraform on AWS', symbol: 'tf-aws', a: '#ff9900', b: '#ffb84d', look: 'editorial', topics: [] },
-  { key: 'terraform-azure', name: 'Terraform on Azure', symbol: 'tf-azure', a: '#2f8ff0', b: '#6fb6ff', look: 'editorial', topics: [] },
+  // Terraform masterclasses: the owner moved to option B bold (2026-11-28), so their banners use the bold look: the cover's
+  // deep cloud-coloured ground with its glow behind the panels, the plan-and-blocks symbol, the shared violet accent.
+  { key: 'terraform-aws', name: 'Terraform on AWS', symbol: 'tf-aws', a: '#ff9900', b: '#a78bfa', status: '#4fd69a', look: 'bold', ground: ['#0e0c22', '#4a2408'], topics: [] },
+  { key: 'terraform-azure', name: 'Terraform on Azure', symbol: 'tf-azure', a: '#2f8ff0', b: '#a78bfa', status: '#4fd69a', look: 'bold', ground: ['#08102e', '#0a3478'], topics: [] },
   { key: 'k9s', name: 'K9s', symbol: 'k9s-term', a: '#14a37a', b: '#2fd4a5', topics: [] },
   // Owner 2026-11-28 "a little bit of orange": the same mint with an ember accent; chosen per course (no category default).
   { key: 'k9s-ember', name: 'K9s', symbol: 'k9s-term', a: '#14a37a', b: '#2fd4a5', warm: '#ff7a45', topics: [] },

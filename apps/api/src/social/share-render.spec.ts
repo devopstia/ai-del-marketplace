@@ -181,12 +181,12 @@ describe('Terraform masterclass banners (2026-11-28)', () => {
     const { svg, boxes } = bannerSvg(input);
     expect(inside(boxes)).toEqual([]);
     expect(svg).not.toContain('FREE COURSE');
-    expect(t.look).toBe('editorial');
-    expect(svg).toContain('fill="#f7f8fc"'); // paper ground, as on the chosen editorial cover
-    expect(svg).toContain(`fill="${t.a}"`); // the course colour block
+    expect(t.look).toBe('bold'); // option B (owner 2026-11-28): the bold cover's deep ground behind the panels
+    expect(svg).toContain(`stop-color="${t.ground![1]}"`);
+    expect(svg).toContain('#a78bfa'); // the violet accent both Terraform courses share
     const img = await bannerImage(input);
     expect(img.buf.length).toBeLessThanOrEqual(MAX_BYTES);
-    if (process.env.TF_OUT) writeFileSync(join(process.env.TF_OUT, `${key}-banner-pro.${img.ext}`), img.buf);
+    if (process.env.TF_OUT) writeFileSync(join(process.env.TF_OUT, `${key}-banner-bold.${img.ext}`), img.buf);
   });
 
   it('Coming soon (owner 2026-11-28): COMING SOON badge, Notify me, "being recorded" facts; every family stays inside the safe area and the size cap', async () => {
