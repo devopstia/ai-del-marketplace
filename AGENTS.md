@@ -362,6 +362,10 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     present a feature as native when a tool lacks it (Ollama is a model runtime; Amazon Q Developer CLI is now Kiro CLI). No
     third-party logos on covers unless the owner confirms permission. **Planning only until the owner approves.**
 
+47. **Membership and pricing review** (owner 2026-11-28; `docs/pricing/`, start at BRIEF_REVIEW.md). Planning only:
+    no price, Stripe, commission or membership change without the owner's explicit approval. Payments are live; every current
+    course is DEL-owned; membership is proposed behind a switch and launched only at the agreed catalogue threshold.
+
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).
 - After sign-in/registration use a full navigation (`window.location.assign`), not `router.push`: production Next.js may serve a

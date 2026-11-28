@@ -27,6 +27,9 @@ completion. After release, run "Issue missing certificates" once in Super Admin 
 
 ## 2. Waiting on the owner (do not do these yourself)
 
+0a. **Membership and pricing review (2026-11-28, planning only):** docs/pricing/ (BRIEF_REVIEW.md first): owner decides timing, two price changes, instructor-pool model and the pricing-page design.
+
+
 00. **Released 2026-11-26 evening** (owner: "please deploy"): Official DevOps Easy Learning Instructors, simpler checkout,
     no yellow notices (docs/DECISIONS.md). Next for the owner: live payments (Stripe activation, Managed Payments OFF in
     live mode, Connect, live webhook for the production URL, SES production access, rehearse with test keys on production,
