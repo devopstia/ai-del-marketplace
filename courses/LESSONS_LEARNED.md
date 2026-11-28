@@ -144,3 +144,5 @@ Read before every upload; add to it after every upload. Newest first.
   need a published course and a student enrolment.
 - Playwright sign-in on staging: wait for the URL with `waitUntil: "commit"` (the dashboard keeps loading).
 - Revoke the agent key when the course is done (Super Admin › AI agents) and delete the scratchpad copy.
+
+- 2026-11-28: The owner made complete step-by-step videos mandatory (AGENTS rule 48): reviewing captions, frames, lab and quiz is not enough for a hands-on lesson; it also needs the §6 checklist and an independent reproducibility test by a separate QA agent before upload. Validated-but-unuploaded hands-on lessons (CR-064 Ragas, CR-156, CR-158 Terraform) are held until they pass.

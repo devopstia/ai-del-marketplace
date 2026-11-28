@@ -138,3 +138,10 @@ Four prep courses planned with every official objective mapped (AIF-C01 69, AI-9
 
 ## AI Agents & CLI courses (owner 2026-11-28): planning only
 Free "Introduction to AI Agents & CLI Tools" (9 lessons, 1 h 30) and premium "AI Agents & CLI Masterclass" (39 lessons, ~9 h, 3 reused) built around StatusDesk and a 14-ticket board; owner's models-cli agents-cli image used and improved for the container lesson and kit. Plan `courses/ai-agents-cli/AGENTS_CLI_PLAN.md`; CR-1300–CR-1349; waiting for the owner's approval.
+
+## Complete step-by-step videos (owner 2026-11-28, PERMANENT; AGENTS rule 48)
+Hands-on lessons are uploaded only when they pass the video repository's `docs/VIDEO_PRODUCTION_STANDARDS.md` §6 checklist and
+§7 independent reproducibility test (Video QA agent, recorded in `docs/VIDEO_REVIEW_REPORT.md` there). Never replace a published
+video without the owner's approval. Before uploading a hands-on lesson, confirm: QA verdict PASS with the reproducibility test,
+lifecycle shown (intro → prerequisites → setup → implementation → verification → clean-up), secrets/webhooks shown masked, lab ZIP
+with code + README + `.env.example`, slides, quiz.

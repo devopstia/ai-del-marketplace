@@ -109,3 +109,9 @@ Every planned course is published as **Coming soon** from its plan, labelled, un
 and a top-level `roadmap` (`[{ module, lessons: [titles] }]`), keep `sections` to recorded lessons only, and publish in
 session mode. Never submit or approve a coming-soon course; the owner launches it (Super Admin › Coming soon › Launch now).
 
+## Complete step-by-step videos (owner 2026-11-28, PERMANENT; AGENTS rule 48)
+Hands-on lessons are uploaded only when they pass the video repository's `docs/VIDEO_PRODUCTION_STANDARDS.md` §6 checklist and
+§7 independent reproducibility test (Video QA agent, recorded in `docs/VIDEO_REVIEW_REPORT.md` there). Never replace a published
+video without the owner's approval. Before uploading a hands-on lesson, confirm: QA verdict PASS with the reproducibility test,
+lifecycle shown (intro → prerequisites → setup → implementation → verification → clean-up), secrets/webhooks shown masked, lab ZIP
+with code + README + `.env.example`, slides, quiz.

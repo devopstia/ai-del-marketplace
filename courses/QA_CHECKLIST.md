@@ -43,3 +43,10 @@ course's report before saying "done", submitting for review, or closing a conten
 - [ ] Report written (`reports/<env>-*.md`) with what was actually checked.
 - [ ] `COURSE_STATUS.md`, request statuses, `LESSONS_LEARNED.md`, `HANDOVER.md` "Now" updated; committed.
 - [ ] Sessions signed out, scratchpad credentials deleted.
+
+## Complete step-by-step videos (owner 2026-11-28, PERMANENT; AGENTS rule 48)
+Hands-on lessons are uploaded only when they pass the video repository's `docs/VIDEO_PRODUCTION_STANDARDS.md` §6 checklist and
+§7 independent reproducibility test (Video QA agent, recorded in `docs/VIDEO_REVIEW_REPORT.md` there). Never replace a published
+video without the owner's approval. Before uploading a hands-on lesson, confirm: QA verdict PASS with the reproducibility test,
+lifecycle shown (intro → prerequisites → setup → implementation → verification → clean-up), secrets/webhooks shown masked, lab ZIP
+with code + README + `.env.example`, slides, quiz.

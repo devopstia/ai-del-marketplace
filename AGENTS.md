@@ -366,6 +366,16 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     no price, Stripe, commission or membership change without the owner's explicit approval. Payments are live; every current
     course is DEL-owned; membership is proposed behind a switch and launched only at the agreed catalogue threshold. Owner 2026-11-28: future pricing page = design 01 Modern SaaS; build membership and /pricing only once enough paid courses are published (≈8 / 60 h), never before; check this threshold whenever a paid course launches.
 
+48. **Complete step-by-step videos** (owner 2026-11-28, PERMANENT, MANDATORY; full text in the video repository
+    `/home/tia/work/ai-videos/docs/VIDEO_PRODUCTION_STANDARDS.md`, its AGENTS rule 53). Every hands-on lesson shows the whole
+    lifecycle on screen (introduction, prerequisites, setup, implementation, verification, clean-up); nothing bypassed or off
+    camera; secrets, keys and webhooks created and used on screen with masked values. **"If a student cannot independently
+    reproduce the demonstration by following the video and its supporting materials, the video is not ready for publication."**
+    The course upload agent (this repository) publishes a hands-on lesson only after it passes the standard's §6 checklist and
+    the independent reproducibility test (§7) recorded by the Video QA agent, with all materials (slides, lab ZIP with README and
+    `.env.example`, quiz). **Never replace a published video without the owner's approval** (corrections come from the owner-
+    approved plan in the video repository's `docs/VIDEO_REVIEW_REPORT.md`). Concept lessons, intros and quizzes keep the usual review.
+
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).
 - After sign-in/registration use a full navigation (`window.location.assign`), not `router.push`: production Next.js may serve a
