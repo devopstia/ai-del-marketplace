@@ -315,3 +315,9 @@ screen). docs/CERTIFICATES.md › Course completion, AGENTS rule 31.
 - Email job ids: BullMQ refuses custom ids with ":" unless they split into exactly 3 parts, so keys like
   `nudge:<step>:<user>:<course>`, `receipt-resend:<order>:<ms>` and the certificate resend `completed:<id>:resend:<n>`
   failed to queue ("email enqueue failed" in the log; the email was never sent). Fixed centrally in `mailJobId`.
+
+## 2026-11-28 · Homepage course rotation (owner brief "Implement Dynamic Course Rotation on the Homepage")
+Checkpoint `checkpoint-2026-11-28-rotation` + branch `backup/pre-rotation-2026-11-28` at f7ba24f; work on
+`feat/home-rotation`. Root cause: featured places came from the rating sort, which ties at 0 without reviews and falls
+back to course id order. Decision: one public endpoint returns three disjoint, fairly shuffled queues per page view
+(cached pool, no new tables, settings in platform_settings); the browser cycles them with the existing designs.

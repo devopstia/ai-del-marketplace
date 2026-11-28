@@ -573,3 +573,8 @@ Nadia: `n8n-automation-for-devops-teams`, `aiops-monitoring-and-incident-respons
   `isPreview: false`); `totals.plannedLectures` counts them. `POST /api/admin/courses/:id/publish` answers
   `409 lessons_missing_video` while any video lesson has no video.
 - Email dedupe keys may contain any number of ":"; the queue maps them to a valid BullMQ id (`mailJobId`, common/jobs.ts).
+
+## Homepage rotation (2026-11-28; docs/HOMEPAGE_ROTATION.md)
+- `GET /api/home/featured` public: `{ enabled, intervals, hero: Card[], start: Card[], side: Card[][] }` (disjoint queues).
+- `GET|PUT /api/admin/home-rotation`, `POST /api/admin/home-rotation/preview` (super admin; audited on save).
+- Cards gain `lessonCount` (video lessons, recorded or planned).

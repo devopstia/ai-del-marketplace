@@ -291,6 +291,12 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     click signed in, double opt-in for guests, hashed tokens, a stop link in every email, ONE launch email per entry.
     Only a super admin shows, edits or launches it.
 
+41. **Homepage course rotation** (owner 2026-11-28; docs/HOMEPAGE_ROTATION.md). The hero course card, "Our pick to start
+    with" and the two cards beside it rotate through the whole catalogue (`GET /home/featured`, Super Admin › Homepage
+    rotation): fair, seeded per page view, never the same course in two places, Start here beginner-friendly and
+    published first, Coming soon labelled with its planned price and lesson count. Never feature courses by a sort order
+    alone (ties freeze the page); keep the existing homepage design; respect reduced motion and avoid layout shift.
+
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).
 - After sign-in/registration use a full navigation (`window.location.assign`), not `router.push`: production Next.js may serve a

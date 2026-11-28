@@ -127,3 +127,7 @@ page, roadmap, "Notify me" waitlist (double opt-in, one launch email), Super Adm
 `roadmap`, COMING SOON sharing banners, the FREE COURSE cover tag (RENDER_VERSION r2: every cover is redrawn once) and
 the K9s / Terraform covers and banners. docs/COMING_SOON.md. After release: publish the three plans (terraform-aws,
 terraform-azure, k9s) in session mode; they appear on /courses as Coming soon.
+
+## Homepage course rotation (2026-11-28, branch feat/home-rotation, waiting for the owner's approval)
+Hero card, "Our pick to start with" and the two side cards rotate through the whole catalogue; Super Admin › Homepage
+rotation. docs/HOMEPAGE_ROTATION.md. No migration.
