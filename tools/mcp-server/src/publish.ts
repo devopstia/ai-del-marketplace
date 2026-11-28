@@ -115,7 +115,7 @@ const VIDEO = new Set(['.mp4', '.m4v', '.mov', '.webm']);
 const NEVER = [/^\.env$/i, /\.pem$/i, /\.key$/i, /^id_(rsa|ed25519|ecdsa)/i, /credential/i, /secret.*\.(json|txt|ya?ml)$/i];
 const SKIP_EXT = new Set(['.pptx', '.ppt', '.png', '.jpg', '.jpeg', '.psd', '.aep', '.prproj', '.tmp', '.log', '.md']);
 
-export interface LessonFiles { video?: string; captions?: string; slides?: string; lab?: string; /** The lesson's quiz bank (owner 2026-11-28). */ quiz?: string; skipped: { file: string; why: string }[]; problems: string[] }
+export interface LessonFiles { video?: string; captions?: string; slides?: string; lab?: string; /** Extra learner PDFs in the folder (cheat sheets, printable guides), attached as named downloads. */ extras?: { path: string; title: string }[]; /** The lesson's quiz bank (owner 2026-11-28). */ quiz?: string; skipped: { file: string; why: string }[]; problems: string[] }
 
 /** What a lesson folder holds, by the upload rules: one video, captions, the PDF slides, the lab ZIP; never PowerPoint or secrets. */
 export async function discover(folder: string): Promise<LessonFiles> {
@@ -132,9 +132,11 @@ export async function discover(folder: string): Promise<LessonFiles> {
   const zips = names.filter((n) => extname(n).toLowerCase() === '.zip');
   out.lab = zips.find((n) => /lab|exercise/i.test(n)) ? join(folder, zips.find((n) => /lab|exercise/i.test(n))!) : zips[0] ? join(folder, zips[0]) : undefined;
   if (names.includes('quiz.json')) out.quiz = join(folder, 'quiz.json');
+  // Other PDFs are learner materials (owner 2026-11-28: cheat sheets travel inside their lessons), never secrets.
+  out.extras = pdfs.map((n) => join(folder, n)).filter((p) => p !== out.slides && !NEVER.some((r) => r.test(extname(p) ? p.split('/').pop()! : p))).map((p) => ({ path: p, title: extraTitle(p.split('/').pop()!) }));
   for (const n of names) {
     const p = join(folder, n);
-    if ([out.video, out.slides, out.lab, out.quiz].includes(p)) continue;
+    if ([out.video, out.slides, out.lab, out.quiz].includes(p) || out.extras.some((x) => x.path === p)) continue;
     if (NEVER.some((r) => r.test(n))) out.skipped.push({ file: n, why: 'looks like a secret: never uploaded' });
     else if (SKIP_EXT.has(extname(n).toLowerCase())) out.skipped.push({ file: n, why: /\.pptx?$/i.test(n) ? 'PowerPoint: the PDF is uploaded instead' : 'production file, not for learners' });
     else out.skipped.push({ file: n, why: 'not part of the upload rules' });
@@ -150,6 +152,15 @@ export async function discover(folder: string): Promise<LessonFiles> {
 export const slug = (s: string) => s.toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, '').trim().replace(/[\s_]+/g, '-').replace(/-+/g, '-').slice(0, 80);
 export const SLIDES_TITLE = 'Slides (PDF)';
 export const LAB_TITLE = 'Hands-on lab (ZIP)';
+/** "k9s-essential-shortcuts-a4.pdf" → "K9s Essential Shortcuts (PDF, A4)": a name learners understand. */
+export function extraTitle(file: string): string {
+  let base = file.replace(/\.pdf$/i, '');
+  let paper = '';
+  const m = base.match(/[-_](a4|letter)$/i);
+  if (m) { paper = m[1]!.toLowerCase() === 'a4' ? 'A4' : 'Letter'; base = base.slice(0, -m[0].length); }
+  const words = base.split(/[-_\s]+/).filter(Boolean).map((w) => (/^(k9s|ai|aws|cli|tls|pki|vs|kubectl)$/i.test(w) ? (w.toLowerCase() === 'k9s' ? 'K9s' : w.toLowerCase() === 'kubectl' ? 'kubectl' : w.toLowerCase() === 'vs' ? 'vs' : w.toUpperCase()) : w[0]!.toUpperCase() + w.slice(1)));
+  return `${words.join(' ')} (PDF${paper ? `, ${paper}` : ''})`.slice(0, 120);
+}
 /** Quiz row in the curriculum, right after its lesson: short so the list stays scannable (owner review 2026-11-27). */
 export const quizTitle = (lesson: { title: string; short?: string } | string) => {
   const l = typeof lesson === 'string' ? { title: lesson } : lesson;
@@ -557,7 +568,7 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
   unplanned.forEach((d) => issues.push(`folder not in the plan (not uploaded): ${d}`));
   const articleCount = plan.sections.reduce((n, s) => n + (s.articles?.length ?? 0), 0);
   log(`Inventory: ${planned.size} lessons${articleCount ? ` + ${articleCount} article(s)` : ''} in ${plan.sections.length} sections; ${issues.length} issue(s).`);
-  for (const [k, f] of inventory) log(`  ${k}: video ${f.video ? 'yes' : plannedFolders.has(k) ? 'planned' : 'NO'}, captions ${f.captions ? 'yes' : 'no'}, slides ${f.slides ? 'yes' : 'no'}, lab ${f.lab ? 'yes' : 'no'}${f.skipped.length ? `; skipped ${f.skipped.map((x) => x.file.replace(k, '…')).join(', ')}` : ''}`);
+  for (const [k, f] of inventory) log(`  ${k}: video ${f.video ? 'yes' : plannedFolders.has(k) ? 'planned' : 'NO'}, captions ${f.captions ? 'yes' : 'no'}, slides ${f.slides ? 'yes' : 'no'}, lab ${f.lab ? 'yes' : 'no'}${f.extras?.length ? `, extras ${f.extras.map((x) => x.title).join(' · ')}` : ''}${f.skipped.length ? `; skipped ${f.skipped.map((x) => x.file.replace(k, '…')).join(', ')}` : ''}`);
   const quizzes = new Map<string, ParsedQuiz>();
   // A lesson's quiz.json (owner 2026-11-28) wins over the questions read from the captions. The full bank (explanations
   // per option, takeaway, topic, timestamp, assessments) needs the quiz-bank API: switched on with "quizBanks": true in
@@ -777,12 +788,12 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
       if (Object.keys(patch).length) await del.call('PATCH', `/courses/${courseId}/lectures/${lec.id}`, patch);
 
       // Study materials, attached once per title, with names learners understand.
-      for (const [path, title, suffix, kind] of [[files.slides, SLIDES_TITLE, 'slides', 'slides'], [files.lab, LAB_TITLE, 'lab', 'labs']] as const) {
+      for (const [path, title, suffix, kind] of [[files.slides, SLIDES_TITLE, 'slides', 'slides'], [files.lab, LAB_TITLE, 'lab', 'labs'], ...(files.extras ?? []).map((x) => [x.path, x.title, slug(x.title), 'slides'] as const)] as const) {
         if (!path) continue;
         // A file already attached stays unless the source file changed (owner 2026-11-28: re-delivered labs replace the
         // old download). Change = a different checksum from the one recorded, or, before anything was recorded, a
         // different size from the attached file.
-        const rkey = `${lp.folder}#${kind}`;
+        const rkey = title === SLIDES_TITLE || title === LAB_TITLE ? `${lp.folder}#${kind}` : `${lp.folder}#extra:${title}`;
         const attached = lec.resources.find((r) => r.title === title);
         const sha = await del.sha256(path);
         state.resources ??= {};

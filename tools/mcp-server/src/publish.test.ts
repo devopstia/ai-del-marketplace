@@ -337,3 +337,15 @@ test('planned lessons: only in Coming soon courses; a missing folder is not a pr
   assert.ok('dryRun' in r);
   assert.deepEqual((r as { issues: string[] }).issues.filter((i) => i.includes('folder not found') || i.includes('no video')), []);
 });
+
+test('extra PDFs in a lesson folder become named downloads (cheat sheets)', async () => {
+  const { discover, extraTitle } = await import('./publish.js');
+  assert.equal(extraTitle('k9s-essential-shortcuts-a4.pdf'), 'K9s Essential Shortcuts (PDF, A4)');
+  assert.equal(extraTitle('k9s-vs-kubectl-letter.pdf'), 'K9s vs kubectl (PDF, Letter)');
+  const dir = await mkdtemp(join(tmpdir(), 'extras-'));
+  for (const f of ['lesson.mp4', 'lesson-presentation.pdf', 'k9s-essential-shortcuts-a4.pdf', 'lesson-lab.zip', 'lesson.pptx']) await writeFile(join(dir, f), 'x');
+  const files = await discover(dir);
+  assert.equal(files.slides, join(dir, 'lesson-presentation.pdf'));
+  assert.deepEqual(files.extras?.map((x) => x.title), ['K9s Essential Shortcuts (PDF, A4)']);
+  assert.ok(!files.skipped.some((x) => x.file.endsWith('.pdf')));
+});
