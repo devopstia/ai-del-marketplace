@@ -74,3 +74,6 @@ Owner: "we will turn it on later" / "only Pay Per Course will be on now" → cho
 `pricing.page.enabled` ON (the /pricing page, homepage section and header/footer link go live with two choices: DEL Free and
 Pay Per Course) and `membership.enabled` OFF (All-Access, toggle, badges, checkout appear only when the owner turns it on).
 Screenshots of the two-choice page go to the owner before release.
+
+## Owner approval 2026-11-28: membership receipt
+The DEL All-Access receipt sample (annual $249.99 and monthly $29.99, official "Corporate Professional" receipt with service period, billing interval, next-renewal box and cancellation note; https://claude.ai/artifact/BK932xHyK1yJJqn6JBgv8m) is approved ("This look good"). Built and released with the membership (switch off); course receipts unchanged.
