@@ -3104,7 +3104,7 @@ quiz files only, built videos are never modified).
 | ID | Course | What | Owner | Requested | Status | Delivered | Notes |
 |---|---|---|---|---|---|---|---|
 | CR-300 | AI for DevOps on AWS | Premium intro, 8–12 min | GEN | 2026-11-28 | **approved 92/100** (2026-11-28) | `24-ai-devops-aws/00-intro-ai-for-devops-aws` (8:13) | score in INTRO_VIDEOS.md; first lesson of the AWS plan (intro, preview, promo); publishes at the next sign-in |
-| CR-301 | AI for DevOps on Azure | Premium intro, 8–12 min | GEN | 2026-11-28 | requested | — | after CR-300's direction is approved |
+| CR-301 | AI for DevOps on Azure | Premium intro, 8–12 min | GEN | 2026-11-28 | **approved 92/100** (2026-11-28) | `25-ai-devops-azure/00-intro-ai-for-devops-azure` (8:16) | first lesson of the Azure plan; publishes at the next sign-in |
 | CR-302 | n8n | Premium intro, 5–8 min | GEN | 2026-11-28 | **approved 92/100** (2026-11-28, after a facts fix) | `18-automation-n8n/00-n0-n8n-course-intro` (5:27) | replaces the live intro in place at the next sign-in |
 | CR-303 | Introduction to AI for DevOps | Premium intro, 4–6 min | GEN | 2026-11-28 | **approved 91/100** (2026-11-28, after a layout fix) | `23-intro-ai-devops/00-intro-ai-for-devops` (4:05) | first lesson of the free intro (intro, preview, promo); publishes at the next sign-in |
 | CR-304 | VS Code Masterclass | Premium intro, 3–5 min | GEN | 2026-11-28 | requested | — | replaces held CR-017 |

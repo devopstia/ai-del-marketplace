@@ -57,3 +57,10 @@ Redelivered with the three collisions fixed (checked frames ~1:00, ~1:40, ~2:30)
 14 · projects 14 · audio 9 · engagement 9 · branding 5 · CTA 4 = 91. GEN added a layout check (kicker band reserved,
 windows placed below it, overlap fails the build). Note: the live n8n intro (CR-302) had one kicker-under-window frame too;
 GEN is re-recording it; replace at the next sign-in.
+
+### AI for DevOps on Azure: CR-301, `25-ai-devops-azure/00-intro-ai-for-devops-azure`, 8:16: **92/100, approved 2026-11-28**
+Mirrors the approved AWS intro with Azure footage and facts ("Microsoft Foundry"; 13 modules, 10 module assessments, final,
+3 scenarios, all derived from the plan and checked by GEN's build); honest "being added" lines; portal footage blurred (account,
+keys). Scores: coverage 19 · visual 17 · marketing 13 · projects 15 · audio 9 · engagement 9 · branding 5 · CTA 5 = 92. Note: one
+quiz clip from an older Foundry lesson still shows "Azure AI Foundry" in that lesson's own frame (pre-rename); acceptable.
+First lesson of the Azure plan (intro, preview, promo); publishes at the next sign-in.
