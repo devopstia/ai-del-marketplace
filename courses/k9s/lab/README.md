@@ -38,11 +38,11 @@ the lab's own context, never on whatever cluster your kubectl currently points a
 
 | Namespace | What | Lessons |
 |---|---|---|
-| `shop` | A healthy app: `web` (nginx, 2 replicas, Service), `api` (2 replicas, Service), `orders` (one pod with two containers: `app` and `log-shipper`; the app logs an ERROR every few lines), `redis` (StatefulSet with a PersistentVolumeClaim), `node-agent` (DaemonSet), `db-migrate` (Job), `sales-report` (CronJob, every 2 minutes), the ConfigMaps `shop-config` and `web-content`, the Secret `shop-db-credentials` (fake lab values) | 2–7, 11 |
-| `broken` | Six problems: `payment` CrashLoopBackOff, `catalog` ImagePullBackOff, `reports` Pending, `inventory` failing readiness probe, `checkout` stuck rollout, `frontend` Service with no endpoints | 8, 11, 12 |
-| `load` | `cpu-burner` (uses its CPU limit), `mem-hog` (holds about 150 MiB), three `idle` pods | 9 |
+| `shop` | A healthy app: `web` (nginx, 2 replicas, Service), `api` (2 replicas, Service), `orders` (one pod with two containers: `app` and `log-shipper`; the app logs an ERROR every few lines), `redis` (StatefulSet with a PersistentVolumeClaim), `node-agent` (DaemonSet), `db-migrate` (Job), `sales-report` (CronJob, every 2 minutes), the ConfigMaps `shop-config` and `web-content`, the Secret `shop-db-credentials` (fake lab values) | most lessons |
+| `broken` | Six problems: `payment` CrashLoopBackOff, `catalog` ImagePullBackOff, `reports` Pending, `inventory` failing readiness probe, `checkout` stuck rollout, `frontend` Service with no endpoints | Troubleshoot with K9s, A day with K9s, the final challenge |
+| `load` | `cpu-burner` (uses its CPU limit), `mem-hog` (holds about 150 MiB), three `idle` pods | CPU and memory in K9s |
 
-Port-forward the web app in lesson 7 (`:svc shop`, select `web`, `shift-f`). The dialog proposes the container port
+Port-forward the web app in the lesson "Logs, shell, port-forward" (`:svc shop`, select `web`, `shift-f`). The dialog proposes the container port
 (80) as the local port; ports below 1024 need root on Linux and macOS, so change the local port to e.g. **8080**, OK,
 and open http://localhost:8080: you should see "The shop is up".
 
@@ -62,7 +62,7 @@ Try each one yourself before reading the fix.
 
 Fixed them all and want to practise again? `./reset-broken.sh` puts the six problems back.
 
-## A second context (lessons 5 and 10)
+## A second context (lessons "Search, filter, sort; namespaces, contexts" and "Make K9s yours")
 
 ```bash
 ./second-context.sh           # adds the context "k9s-lab-prod-sim"
@@ -71,7 +71,7 @@ Fixed them all and want to practise again? `./reset-broken.sh` puts the six prob
 It points at the same lab cluster (nothing new to run) and opens in namespace `shop`. Treat it as "production":
 switch to it in K9s with `:ctx`, and make it read-only with `k9s/contexts-readonly.yaml`.
 
-## K9s configuration examples (lesson 10)
+## K9s configuration examples (lesson "Make K9s yours")
 
 Run `k9s info` to see where your K9s reads its files. The usual folders:
 
