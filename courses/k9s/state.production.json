@@ -1,0 +1,26 @@
+{
+  "sections": {
+    "Get started": "0956baa2-87c1-4e18-a80b-ad6e9bf927f8",
+    "Navigate and manage": "1bc743b4-c0f5-4fce-a154-91e9e73f8641",
+    "Debug and monitor": "60f3b5f6-c125-425b-a461-4df4638ea564",
+    "Work like a pro": "abdfb1b5-04d3-4436-9f9d-8d47b9096228"
+  },
+  "lessons": {
+    "28-k9s/00-k9s-00-course-intro": "268a1520-ce12-4d30-8409-8a63bb9d09ef",
+    "28-k9s/01-k9s-01-install-and-lab": "9c9457da-de49-4c1d-a2d4-4f902a903259",
+    "28-k9s/02-k9s-02-interface": "12f86ee1-b1be-49c2-a7f2-19f043e781fe",
+    "28-k9s/03-k9s-03-navigation": "262a2789-e1cb-4ae3-9d56-35535db0dce2",
+    "28-k9s/04-k9s-04-filter-namespaces-contexts": "b110013a-8707-45b8-864d-cf4345a44e7f",
+    "28-k9s/05-k9s-05-inspect-and-manage": "af2c5816-54d2-45e3-bdeb-42d62306336b",
+    "28-k9s/06-k9s-06-logs-shell-portforward": "5df60d18-8bef-41ba-bb5e-9e216c388ccf",
+    "28-k9s/07-k9s-07-troubleshooting": "5b99fcc5-55eb-4c66-b276-f16c6708e48a",
+    "28-k9s/08-k9s-08-monitoring": "90398258-9d83-4fdb-9950-ed358d35e81f",
+    "28-k9s/09-k9s-09-config-aliases-plugins": "c79c3399-dd61-46ff-986c-7704073750a0",
+    "28-k9s/10-k9s-10-daily-workflow": "ed6a668d-9a4f-4a89-8098-f96ca259aa8d",
+    "28-k9s/11-k9s-11-challenge-and-cleanup": "55695269-c86b-40cd-8a50-51fe609510f0"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "31dfccb2-606b-492c-8e7a-81b197b3826e"
+}

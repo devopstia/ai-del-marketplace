@@ -1,0 +1,22 @@
+{
+  "sections": {
+    "What AI is": "3a73fc45-90a3-4b3d-9137-ab5646079778",
+    "Your first conversation": "a97448f1-e245-4534-bfa4-40e7fc09dcc6"
+  },
+  "lessons": {
+    "32-aie-1-first-conversation/00-welcome": "d2415821-20e0-4ec9-9c9b-2b2855753bd4",
+    "32-aie-1-first-conversation/01-ai-in-your-day": "fa680a0e-b0fe-4fa2-a1d7-8301c5be4a41",
+    "32-aie-1-first-conversation/02-before-ai": "7af69e48-4940-4799-9b68-ee8b9292d03a",
+    "32-aie-1-first-conversation/03-how-a-machine-learns": "2e2c1851-d9c9-41de-9435-c25356dc4203",
+    "32-aie-1-first-conversation/04-short-history": "a8493a8a-45a7-46ac-94f5-18d909c9d379",
+    "32-aie-1-first-conversation/05-ai-words": "bdd85337-8578-4f95-85b4-ef3e3269a882",
+    "32-aie-1-first-conversation/06-first-conversation": "8099db1d-576b-4a8c-af1a-7bf7d0281727",
+    "32-aie-1-first-conversation/07-what-ai-doesnt-know": "b2028670-d8ff-46c5-9676-b513730b53c2",
+    "32-aie-1-first-conversation/08-confidently-wrong": "8c5451eb-f836-42e0-a35f-c2ca70b0cf3b",
+    "32-aie-1-first-conversation/09-assistant-or-agent": "e37f8876-4b50-4dc7-bf60-1ec26651e0c3"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "7a760ba0-46d8-4049-9d80-47ab715c37d5"
+}

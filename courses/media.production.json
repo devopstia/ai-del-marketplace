@@ -1774,6 +1774,99 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure"
       ]
+    },
+    "d844b93e45179928e7ac34cc65da7810fb5f216e7f3eb76edcc3a79a2ddfe754": {
+      "kind": "video",
+      "assetId": "c8e851f2-0f89-48ca-a044-3155d76e7c81",
+      "name": "from-click-ops-to-code-how-infrastructure-used-to-be-managed.mp4",
+      "at": "2026-11-28T03:02:25.640Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/add47027-6064-4db2-a9dc-3cd46c848e03/from-click-ops-to-code-how-infrastructure-used-to-be-managed-slides.pdf",
+      "name": "from-click-ops-to-code-how-infrastructure-used-to-be-managed-slides.pdf",
+      "at": "2026-11-28T03:02:28.939Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "56854db9d06e16041f0625c790bbdb44246fe2d8288db5dd9fc59073f62a80f9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/bda5be8a-4529-44ff-b8e7-e53fc4cf297d/from-click-ops-to-code-how-infrastructure-used-to-be-managed-lab.zip",
+      "name": "from-click-ops-to-code-how-infrastructure-used-to-be-managed-lab.zip",
+      "at": "2026-11-28T03:02:29.220Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "ea0b3f209e69d45a75e3f12f1c735ca055f3701a87b6d8ed023073f53617a5d2": {
+      "kind": "video",
+      "assetId": "cd101e4e-f981-4128-8d7a-32ac8dc7e3e7",
+      "name": "what-infrastructure-as-code-is-and-why-it-pays-off.mp4",
+      "at": "2026-11-28T03:03:15.110Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "ac3da9e74fccd32dc918c797c3d349ce2397a76f85d603130662d42c398b2de8": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/b5d64fab-5a05-4c0e-af2c-9f6d85b33b93/what-infrastructure-as-code-is-and-why-it-pays-off-slides.pdf",
+      "name": "what-infrastructure-as-code-is-and-why-it-pays-off-slides.pdf",
+      "at": "2026-11-28T03:03:16.924Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "78104afdbb8e77926a8d05c20280a0435a565be63256551d86c72e4e5648f632": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/e1bb90f8-e1e4-4124-af3d-fecadcd270cf/what-infrastructure-as-code-is-and-why-it-pays-off-lab.zip",
+      "name": "what-infrastructure-as-code-is-and-why-it-pays-off-lab.zip",
+      "at": "2026-11-28T03:03:17.186Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "85ec5f0d0a90feb8ad58677beadb671aa9d3009ccdd8f3bfa0a7f6192c4b786a": {
+      "kind": "video",
+      "assetId": "845981fe-a1ae-4ff7-a4a2-aa2a01cf4b24",
+      "name": "iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi.mp4",
+      "at": "2026-11-28T03:03:43.547Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "7efadafa8eaa9e8f3c670f57fa06f2eee8c4d3dc6f558daff83b3c395d0cf328": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/d1d3fef6-221d-49c2-902d-cdf5c7da9849/iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi-slides.pdf",
+      "name": "iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi-slides.pdf",
+      "at": "2026-11-28T03:03:44.675Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "55605ec0a705bfbc0d78b1f54f08858f4d87fccf6b6075a56249ec00229c38bd": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/b78939c7-182d-433b-94d1-03c9e7b59ab6/iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi-lab.zip",
+      "name": "iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi-lab.zip",
+      "at": "2026-11-28T03:03:44.954Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
     }
   }
 }
