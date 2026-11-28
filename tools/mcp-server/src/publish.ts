@@ -3,7 +3,7 @@
  * del-publish-course: sync a course plan to the marketplace through the agent API (owner 2026-11-26, Course Upload and
  * Publishing Agent; .claude/skills/del-course-publisher/SKILL.md).
  *
- *   DEL_AGENT_TOKEN=del_agent_… node dist/publish.js courses/<course>/plan.json [--env staging|production] [--dry-run] [--wait 45]
+ *   DEL_AGENT_TOKEN=del_agent_… node dist/publish.js courses/<course>/plan.json [--env staging|production|local] [--dry-run] [--wait 45]
  *   DEL_SESSION_JAR=<jar> node dist/publish.js courses/<course>/plan.json --auth session …   (owner's session as DEL Studio;
  *     sign in with `! scripts/del-signin.sh <site> <jar>`; no agent token)
  *
@@ -33,7 +33,9 @@ export type PlanItem = LessonPlan | ArticlePlan;
 export const isArticle = (x: unknown): x is ArticlePlan => !!x && typeof x === 'object' && (x as { type?: string }).type === 'article';
 /** After `normalizePlan`: `lessons` holds the video lessons, `articles` the text lessons, `order` both in plan order. */
 export interface SectionPlan { title: string; lessons: LessonPlan[]; articles?: ArticlePlan[]; order?: ({ folder: string } | { article: string })[] }
-export type Env = 'staging' | 'production';
+export type Env = 'staging' | 'production' | 'local';
+/** The owner's local stack (owner 2026-11-28: "deploy that local first"); used when a plan has no `environments.local`. */
+export const LOCAL_API = process.env.DEL_LOCAL_API ?? 'http://127.0.0.1:4000/api';
 /** Per-environment settings; the chosen one overrides `apiUrl` and `course.priceCents`. */
 export interface EnvProfile { apiUrl: string; priceCents?: number }
 export interface CoursePlan {
@@ -285,7 +287,7 @@ export function fillCourseLinks(md: string, urls: Record<string, string | undefi
 /** Plan with the chosen environment applied (`environments[env]` overrides apiUrl and the price). */
 export function forEnv(plan: CoursePlan, env?: Env): CoursePlan {
   const e = env ?? plan.environment;
-  const prof = plan.environments?.[e];
+  const prof = plan.environments?.[e] ?? (e === 'local' ? { apiUrl: LOCAL_API, priceCents: plan.environments?.production?.priceCents } : undefined);
   if (env && env !== plan.environment && !prof) throw new Error(`The plan has no "${e}" profile (environments.${e}).`);
   return { ...plan, environment: e, apiUrl: prof?.apiUrl ?? plan.apiUrl, course: { ...plan.course, ...(prof?.priceCents !== undefined ? { priceCents: prof.priceCents } : {}) } };
 }
@@ -1054,7 +1056,7 @@ if (process.argv[1] && ['publish.js', 'del-publish-course'].includes(basename(pr
   const env = val('--env') as Env | undefined;
   const auth = val('--auth') as AuthMode | undefined;
   const planPath = args.find((a, i) => !a.startsWith('--') && !['--wait', '--env', '--auth'].includes(args[i - 1] ?? ''));
-  if (!planPath || (env && !['staging', 'production'].includes(env)) || (auth && !['agent', 'session'].includes(auth))) { console.error('Usage: DEL_AGENT_TOKEN=del_agent_… node dist/publish.js <plan.json> [--env staging|production] [--dry-run] [--wait minutes]\n       DEL_SESSION_JAR=<cookie jar from scripts/del-signin.sh> node dist/publish.js <plan.json> --auth session [...]'); process.exit(2); }
+  if (!planPath || (env && !['staging', 'production', 'local'].includes(env)) || (auth && !['agent', 'session'].includes(auth))) { console.error('Usage: DEL_AGENT_TOKEN=del_agent_… node dist/publish.js <plan.json> [--env staging|production|local] [--dry-run] [--wait minutes]\n       DEL_SESSION_JAR=<cookie jar from scripts/del-signin.sh> node dist/publish.js <plan.json> --auth session [...]'); process.exit(2); }
   publish(planPath, { dryRun: args.includes('--dry-run'), waitMinutes: wait, env, auth, prune: args.includes('--prune') || args.includes('--prune-published'), prunePublished: args.includes('--prune-published') })
     .then((r) => { if ('dryRun' in r) console.log(JSON.stringify({ environment: r.environment, apiUrl: r.apiUrl, priceCents: r.priceCents, quizzes: r.quizzes, issues: r.issues, quizSkips: r.quizSkips?.length }, null, 2)); else console.log(JSON.stringify({ courseId: r.courseId, counts: r.counts, issues: r.issues.length }, null, 2)); })
     .catch((e) => { console.error(e instanceof ApiError ? `${e.code} (${e.status}): ${e.message}` : (e as Error).message); process.exit(1); });
