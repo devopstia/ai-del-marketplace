@@ -216,7 +216,7 @@ describe('Terraform masterclass covers (options for the owner, 2026-11-28)', () 
   });
 });
 
-describe('AI for Everyone covers (three family options for the owner, 2026-11-28)', () => {
+describe('AI for Everyone covers (owner 2026-11-28: course 1 keeps editorial-ai, 0 and 2–7 are editorial variations)', () => {
   const TITLES = [
     'Computer and Internet Basics for Using AI',
     'AI for Absolute Beginners: What AI Is and Your First Conversation',
@@ -228,35 +228,36 @@ describe('AI for Everyone covers (three family options for the owner, 2026-11-28
     'AI for Your Small Business',
   ];
   const out = process.env.AIE_OUT;
-  it.each(['warm', 'card', 'sky'])('option %s: all 8 courses render at 1280x720 with drawn shapes only, the step badge, the free tag and the whole title', (o) => {
+  const keyOf = (n: number) => (n === 1 ? 'editorial-ai' : `editorial-aie-${n}`);
+  it('all 8 render in the light-editorial layout with drawn shapes only, the topic label, the free tag and the whole title', () => {
     TITLES.forEach((title, n) => {
-      const t = BUILT_IN_TEMPLATES.find((x) => x.key === `aie-${o}-${n}`)!;
-      expect(t.topics).toEqual(['ai-for-everyone']);
+      const t = BUILT_IN_TEMPLATES.find((x) => x.key === keyOf(n))!;
+      expect(t.layout).toBe('light-editorial');
       const spec = { layout: t.layout, palette: PALETTES[t.palette], motif: t.motif };
       const svg = coverSvg(spec, { title, topic: 'AI for Everyone', free: true });
       expect(svg).not.toMatch(/<image|href=/);
       expect(svg).toContain('FREE COURSE');
-      expect(svg).toContain((n === 0 ? 'Warm-up' : n === 1 ? 'Start here' : n <= 3 ? `Step ${n}` : 'Choose your goal') + ' · AI for Everyone');
-      // nothing cut: every word of the title is drawn (no ellipsis)
       expect(svg).not.toContain('…');
       for (const w of title.replace(/[:,]/g, '').split(' ')) expect(svg).toContain(esc(w));
-      const png = coverPng(spec, { title, topic: 'AI for Everyone', free: true });
-      expect(png.readUInt32BE(16)).toBe(1280);
-      expect(png.readUInt32BE(20)).toBe(720);
-      if (out) { writeFileSync(join(out, `aie-${o}-${n}.png`), png); writeFileSync(join(out, `aie-${o}-${n}-320.png`), coverPng(spec, { title, topic: 'AI for Everyone', free: true }, 320)); }
+      if (out) { writeFileSync(join(out, `final-${n}.png`), coverPng(spec, { title, topic: 'AI for Everyone', free: true })); writeFileSync(join(out, `final-${n}-320.png`), coverPng(spec, { title, topic: 'AI for Everyone', free: true }, 320)); }
     });
   });
-  it('text colours reach 4.5:1: white on each course colour (card), ink on cream and on each tint (warm, sky), the badges and tags', () => {
-    for (let n = 0; n < 8; n++) {
-      const p = PALETTES[`aie-${n}` as keyof typeof PALETTES];
-      expect(contrast('#ffffff', p.bg[0])).toBeGreaterThanOrEqual(4.5); // card title, path numbers
-      expect(contrast('#ffffff', p.bg[1])).toBeGreaterThanOrEqual(4.5);
-      expect(contrast('#1f1a3d', p.b)).toBeGreaterThanOrEqual(4.5); // sky title over the tint, "Your path"
-      expect(contrast(p.bg[0], '#ffffff')).toBeGreaterThanOrEqual(4.5); // card badge text on white
+  it('course 1 is the live editorial-ai cover, unchanged (no variation fields)', () => {
+    const t = BUILT_IN_TEMPLATES.find((x) => x.key === 'editorial-ai')!;
+    const p = PALETTES[t.palette] as { paper?: string; block?: string; deco?: string };
+    expect([p.paper, p.block, p.deco]).toEqual([undefined, undefined, undefined]);
+  });
+  it('each variation has its own accent, paper, block and pattern combination, and the label reaches 4.5:1 on its paper', () => {
+    const seen = new Set<string>();
+    for (const n of [0, 2, 3, 4, 5, 6, 7]) {
+      const p = PALETTES[`aie-${n}` as keyof typeof PALETTES] as { a: string; paper: string; block: string; deco: string };
+      seen.add(p.a);
+      expect(seen.has(PALETTES['ai-violet'].a)).toBe(false);
+      expect(contrast(readableAccent(p.a, p.paper), p.paper)).toBeGreaterThanOrEqual(4.5);
+      expect(contrast('#0f1330', p.paper)).toBeGreaterThanOrEqual(4.5);
+      expect(contrast('#ffffff', '#0f7a4f')).toBeGreaterThanOrEqual(4.5);
     }
-    expect(contrast('#1f1a3d', '#fff8ef')).toBeGreaterThanOrEqual(4.5);
-    expect(contrast('#ffffff', '#1f1a3d')).toBeGreaterThanOrEqual(4.5);
-    expect(contrast('#1f1a3d', '#ffd84d')).toBeGreaterThanOrEqual(4.5); // card FREE COURSE
-    expect(contrast('#ffffff', '#0f7a4f')).toBeGreaterThanOrEqual(4.5);
+    expect(seen.size).toBe(7);
+    expect(new Set([0, 2, 3, 4, 5, 6, 7].map((n) => { const p = PALETTES[`aie-${n}` as keyof typeof PALETTES] as { block: string; deco: string }; return `${p.block}/${p.deco}`; })).size).toBe(7);
   });
 });

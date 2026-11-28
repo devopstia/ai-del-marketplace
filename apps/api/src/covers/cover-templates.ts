@@ -11,10 +11,7 @@ export const LAYOUTS = ['statement', 'split', 'band', 'frame', 'spotlight', 'col
   'night-blueprint',
   // Its approved alternative (owner 2026-11-27, Family B "Light editorial"): paper ground, the course colour as a block on
   // the right third holding the symbol in an ink circle, ink title left.
-  'light-editorial',
-  // "AI for Everyone" (owner 2026-11-28: absolute beginners, "that should use different cover as well"): three warm,
-  // human family options for the owner; each shows the course's step on the shared 8-stop path. See aie* in cover-render.
-  'aie-warm', 'aie-card', 'aie-sky'] as const;
+  'light-editorial'] as const;
 export type Layout = (typeof LAYOUTS)[number];
 
 export const MOTIFS = [
@@ -52,6 +49,11 @@ export interface Palette {
   warm?: string;
   /** Optional colour of healthy status dots in the K9s symbols (defaults to the main accent). */
   status?: string;
+  /** Light-editorial variations (AI for Everyone, owner 2026-11-28 "visual consistency without visual repetition"): a paper
+   * tint, the accent block's shape and a soft pattern inside it. Templates without them draw the standard editorial cover. */
+  paper?: string;
+  block?: 'full' | 'inset' | 'arch';
+  deco?: 'grid' | 'dots' | 'waves' | 'diagonal' | 'rings' | 'lines';
 }
 
 export const PALETTES = {
@@ -84,16 +86,14 @@ export const PALETTES = {
   // violet small accent makes the two courses a pair, green marks the "+" lines.
   'tf-aws-bold': { bg: ['#0e0c22', '#4a2408'], ink: '#ffffff', a: '#ff9900', b: '#a78bfa', status: '#4fd69a', tone: 'dark' },
   'tf-azure-bold': { bg: ['#08102e', '#0a3478'], ink: '#ffffff', a: '#2f8ff0', b: '#a78bfa', status: '#4fd69a', tone: 'dark' },
-  // AI for Everyone: one warm colour per course. a = the bright accent (shapes only), b = its light tint, bg[0] = a deep
-  // shade that white text reads on at 4.5:1 or more (the bold card option), bg[1] = deeper still.
-  'aie-0': { bg: ['#0f5e57', '#0b4a45'], ink: '#ffffff', a: '#14b8a6', b: '#ccfbf1', tone: 'light' },
-  'aie-1': { bg: ['#5b30c9', '#4a23a8'], ink: '#ffffff', a: '#8b5cf6', b: '#ede9fe', tone: 'light' },
-  'aie-2': { bg: ['#166534', '#11502a'], ink: '#ffffff', a: '#22c55e', b: '#dcfce7', tone: 'light' },
-  'aie-3': { bg: ['#b4234a', '#951b3c'], ink: '#ffffff', a: '#fb7185', b: '#ffe4e6', tone: 'light' },
-  'aie-4': { bg: ['#1d4ed8', '#173ea8'], ink: '#ffffff', a: '#3b82f6', b: '#dbeafe', tone: 'light' },
-  'aie-5': { bg: ['#a21caf', '#86198f'], ink: '#ffffff', a: '#e879f9', b: '#fae8ff', tone: 'light' },
-  'aie-6': { bg: ['#9a4b06', '#7c3c05'], ink: '#ffffff', a: '#f59e0b', b: '#fef3c7', tone: 'light' },
-  'aie-7': { bg: ['#b23c0a', '#93300a'], ink: '#ffffff', a: '#f97316', b: '#ffedd5', tone: 'light' },
+  // AI for Everyone (owner 2026-11-28): course 1 keeps the live editorial-ai cover; courses 0 and 2–7 are variations of it.
+  'aie-0': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#1fb5a7', b: '#8ee8de', tone: 'dark', paper: '#f3f8f8', block: 'full', deco: 'grid' },
+  'aie-2': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#38b866', b: '#a7f3c0', tone: 'dark', paper: '#f4f8f4', block: 'inset', deco: 'dots' },
+  'aie-3': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#f0679f', b: '#ffc1dc', tone: 'dark', paper: '#fbf5f8', block: 'arch', deco: 'waves' },
+  'aie-4': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#3b9cf0', b: '#a9dbff', tone: 'dark', paper: '#f3f6fb', block: 'full', deco: 'diagonal' },
+  'aie-5': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#b86ff0', b: '#ecc6ff', tone: 'dark', paper: '#f7f4fb', block: 'inset', deco: 'rings' },
+  'aie-6': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#e0a11b', b: '#f6d98a', tone: 'dark', paper: '#fbf8f0', block: 'arch', deco: 'lines' },
+  'aie-7': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#f2774a', b: '#ffd0b5', tone: 'dark', paper: '#fbf5f1', block: 'full', deco: 'dots' },
   'k9s-ember': { bg: ['#0b1030', '#1d1640'], ink: '#ffffff', a: '#ff7a45', b: '#2fd4a5', status: '#2fd4a5', tone: 'dark' },
 } as const satisfies Record<string, Palette>;
 export type PaletteKey = keyof typeof PALETTES;
@@ -128,13 +128,16 @@ export const BLUEPRINT_TOPICS = {
   aie: ['ai-for-everyone'],
 } as const;
 
-/** AI for Everyone path, in order (course 0 … 7): symbol and colour per course. The step shown on a cover comes from the symbol. */
+/** AI for Everyone courses in path order (0 … 7): one original everyday symbol each. */
 export const AIE_COURSES = ['aie-computer', 'aie-chat', 'aie-shield', 'aie-talk', 'aie-work', 'aie-create', 'aie-website', 'aie-shop'] as const;
-export const AIE_OPTIONS = { warm: 'aie-warm', card: 'aie-card', sky: 'aie-sky' } as const;
-const AIE_NAMES = { warm: 'Warm daylight', card: 'Colour card', sky: 'Sky path' } as const;
-/** Templates `aie-<option>-<n>` (options for the owner, 2026-11-28): 3 families × 8 courses. */
-export const AIE_TEMPLATES: TemplateDef[] = (Object.keys(AIE_OPTIONS) as (keyof typeof AIE_OPTIONS)[]).flatMap((o, oi) =>
-  AIE_COURSES.map((motif, n) => ({ key: `aie-${o}-${n}`, name: `AI for Everyone · ${AIE_NAMES[o]} · ${n}`, layout: AIE_OPTIONS[o], palette: `aie-${n}` as PaletteKey, motif, topics: [...BLUEPRINT_TOPICS.aie], sort: 40 + oi * 10 + n })));
+/**
+ * AI for Everyone (owner 2026-11-28: "retain one of the existing designs and create seven different variations").
+ * Course 1 keeps the live `editorial-ai` cover; `editorial-aie-<n>` (n = 0, 2…7) are light-editorial variations of it:
+ * one accent, paper tint, block shape and pattern per course, and the course's own subject symbol.
+ */
+export const AIE_TEMPLATES: TemplateDef[] = AIE_COURSES.flatMap((motif, n): TemplateDef[] => n === 1 ? [] : [
+  { key: `editorial-aie-${n}`, name: `Light editorial · AI for Everyone ${n}`, layout: 'light-editorial', palette: `aie-${n}` as PaletteKey, motif, topics: [...BLUEPRINT_TOPICS.aie], sort: 30 + n },
+]);
 
 export const BUILT_IN_TEMPLATES: TemplateDef[] = [
   ...AIE_TEMPLATES,

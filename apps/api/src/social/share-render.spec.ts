@@ -210,22 +210,18 @@ describe('Terraform masterclass banners (2026-11-28)', () => {
   });
 });
 
-describe('AI for Everyone banners (one per cover family, course 1; options for the owner 2026-11-28)', () => {
-  it.each(['aie-warm', 'aie-card', 'aie-sky'])('%s renders in design 3: free badge, drawn shapes only, under 300 KB, text in the safe area', async (key) => {
-    const t = SHARE_TEMPLATES.find((x) => x.key === key)!;
-    expect(t.look).toBe(key);
-    const input = courseBannerInput({
-      title: 'AI for Absolute Beginners: What AI Is and Your First Conversation',
-      headline: 'AI for Absolute Beginners',
-      subtitle: 'What AI is, in plain words, and your first real conversation with it. No tech background needed.',
-      topic: 'AI for Everyone', free: true, lessons: 0, durationSec: 45 * 60, others: [], chips: [],
-    }, 'pro', t);
+describe('AI for Everyone banners (standard pattern, owner 2026-11-28)', () => {
+  const COURSES = ['Computer and Internet Basics for Using AI', 'AI for Absolute Beginners: What AI Is and Your First Conversation', 'Use AI Safely: Privacy, Scams and Checking Answers', 'Talk to AI: Everyday Requests That Work', 'AI for Your Job Search and Work', 'Create with AI: Images, Voice and Simple Videos', 'Build Your First Website with AI, No Coding', 'AI for Your Small Business'];
+  it.each(COURSES.map((t, n) => [n, t] as const))('aie-%s renders in design 3 with its symbol and the free badge, under 300 KB, text in the safe area', async (n, title) => {
+    const t = SHARE_TEMPLATES.find((x) => x.key === `aie-${n}`)!;
+    expect(t.look).toBeUndefined();
+    const input = courseBannerInput({ title, headline: title.split(':')[0], subtitle: 'A friendly, free course for complete beginners. No tech background needed.', topic: 'AI for Everyone', free: true, lessons: 0, durationSec: 45 * 60, others: [], chips: [] }, 'pro', t);
     const { svg, boxes } = bannerSvg(input);
     expect(inside(boxes)).toEqual([]);
     expect(svg).toContain('FREE COURSE');
     expect(svg).not.toMatch(/<image|href=/);
     const img = await bannerImage(input);
     expect(img.buf.length).toBeLessThanOrEqual(MAX_BYTES);
-    if (process.env.AIE_OUT) writeFileSync(join(process.env.AIE_OUT, `${key}-banner-pro.${img.ext}`), img.buf);
+    if (process.env.AIE_OUT && n === 1) writeFileSync(join(process.env.AIE_OUT, `aie-1-banner-pro.${img.ext}`), img.buf);
   });
 });

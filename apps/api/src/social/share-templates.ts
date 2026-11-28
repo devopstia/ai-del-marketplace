@@ -41,9 +41,7 @@ export interface ShareTemplate {
   /** Optional FREE COURSE badge fill (dark text on it); defaults to `warm`, then the standard greens. */
   badge?: string;
   /** `editorial`: design 3 drawn like the light-editorial cover (paper ground, the course colour as a block behind the panels). */
-  look?: 'editorial' | 'aie-warm' | 'aie-card' | 'aie-sky';
-  /** Deep shade of the accent (the AI for Everyone colour-card look). */
-  deep?: string;
+  look?: 'editorial';
   /** Category slugs this template is the default for (first match wins, in list order). */
   topics: string[];
 }
@@ -54,11 +52,16 @@ export const SHARE_TEMPLATES: ShareTemplate[] = [
   { key: 'terraform', name: 'Terraform', symbol: 'tf-blocks', a: '#8a5cf6', b: '#3db1ec', topics: ['terraform', 'infrastructure-as-code', 'iac'] },
   // The "kubernetes" category (owner 2026-11-28) holds only the K9s Masterclass today, so its default banner is K9s A2;
   // a later Kubernetes course sets course.share or this order moves the generic template back in front.
-  // AI for Everyone (options for the owner, 2026-11-28): one banner look per cover family, in course 1's violet with its
-  // conversation symbol. No category default until the owner picks a family.
-  { key: 'aie-warm', name: 'AI for Everyone', symbol: 'aie-chat', a: '#8b5cf6', b: '#ede9fe', deep: '#5b30c9', look: 'aie-warm', topics: [] },
-  { key: 'aie-card', name: 'AI for Everyone', symbol: 'aie-chat', a: '#8b5cf6', b: '#ede9fe', deep: '#5b30c9', look: 'aie-card', topics: [] },
-  { key: 'aie-sky', name: 'AI for Everyone', symbol: 'aie-chat', a: '#8b5cf6', b: '#ede9fe', deep: '#5b30c9', look: 'aie-sky', topics: [] },
+  // AI for Everyone (owner 2026-11-28: the standard pattern): one design-3 template per course in its cover's accent and
+  // symbol; the course plans pick theirs (course.share), no category default.
+  { key: 'aie-0', name: 'AI for Everyone', symbol: 'aie-computer', a: '#22c7b8', b: '#8ee8de', topics: [] },
+  { key: 'aie-1', name: 'AI for Everyone', symbol: 'aie-chat', a: '#ffc93c', b: '#ffe08a', topics: [] },
+  { key: 'aie-2', name: 'AI for Everyone', symbol: 'aie-shield', a: '#4ade80', b: '#a7f3c0', topics: [] },
+  { key: 'aie-3', name: 'AI for Everyone', symbol: 'aie-talk', a: '#ff7eb6', b: '#ffc1dc', topics: [] },
+  { key: 'aie-4', name: 'AI for Everyone', symbol: 'aie-work', a: '#5cb8ff', b: '#a9dbff', topics: [] },
+  { key: 'aie-5', name: 'AI for Everyone', symbol: 'aie-create', a: '#d58cff', b: '#ecc6ff', topics: [] },
+  { key: 'aie-6', name: 'AI for Everyone', symbol: 'aie-website', a: '#c6e94b', b: '#e5f5a6', topics: [] },
+  { key: 'aie-7', name: 'AI for Everyone', symbol: 'aie-shop', a: '#ff9f6e', b: '#ffd0b5', topics: [] },
   { key: 'k9s-orange', name: 'K9s', symbol: 'k9s-term', a: '#ff7a45', b: '#2fd4a5', status: '#2fd4a5', badge: '#2fd4a5', topics: ['kubernetes', 'kubernetes-tools', 'k9s'] },
   { key: 'kubernetes', name: 'Kubernetes', symbol: 'k8s-wheel', a: '#3a7bf0', b: '#58c3f2', topics: ['kubernetes', 'containers'] },
   // K9s Masterclass (CR-520): the cover's original terminal-and-key-caps symbol, mint accent (never the K9s dog).
