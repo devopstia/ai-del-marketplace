@@ -39,8 +39,12 @@ Reviewed: 24 frames across the video plus section boundaries, full captions (1,1
 
 Placement: first lesson of the AWS course (role intro, free preview, promo video); publishes at the next sign-in.
 
-### n8n: CR-302, `18-automation-n8n/00-n0-n8n-course-intro`, 5:27: **sent back 2026-11-28 (facts)**
+### n8n: CR-302, `18-automation-n8n/00-n0-n8n-course-intro`, 5:27: **92/100, approved 2026-11-28** (after one fix round)
 Quality ≈ 92 (light workflow-canvas identity, real footage, no empty frames, honest AI-drafts message), but two facts were
 wrong: "21 lessons" (spoken ~1:02, roadmap header ~2:10, stats card ~4:15) — the course has 22 lessons after the intro —
 and "19 hands-on labs" — 20 lessons have a lab. Correct as delivered: 251 quiz questions, 4 module assessments, 42-question
 final, 3 scenarios. Re-check on redelivery; numbers must come from the plan and folders at build time.
+Redelivered with "22 lessons" in the narration, roadmap header and stats card (checked in captions and frames). Scores:
+coverage 19 · visual 18 · marketing 13 · projects 15 · audio 9 · engagement 9 · branding 5 · CTA 4 = 92. Replaces the live
+intro in place (same lesson id) at the next sign-in. GEN now derives every count from the plans at build time
+(`course-facts.mjs`, build fails on a mismatch); it already caught "eleven module assessments" in the Azure draft (10).
