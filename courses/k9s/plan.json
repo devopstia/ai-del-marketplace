@@ -125,8 +125,7 @@
         {
           "folder": "28-k9s/09-k9s-09-config-aliases-plugins",
           "title": "Make K9s yours: config, aliases, views, plugins and skins",
-          "summary": "Customise K9s with its configuration file, aliases, custom views, plugins and skins, and use read-only mode where it matters.",
-          "planned": true
+          "summary": "Customise K9s with its configuration file, aliases, custom views, plugins and skins, and use read-only mode where it matters."
         },
         {
           "folder": "28-k9s/10-k9s-10-daily-workflow",
