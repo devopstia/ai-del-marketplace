@@ -13,7 +13,7 @@ export function Curriculum({ sections }: { sections: SectionOutline[] }) {
   return (
     <div>
       <div className="mb-3 flex flex-wrap items-center justify-between gap-2 text-sm text-ink-2">
-        <span>{plural(sections.length, "section")}, {plural(lectures, "lecture")}, {hours(total)} total</span>
+        <span>{plural(sections.length, "section")}, {plural(lectures, "lecture")}{total ? `, ${hours(total)} total` : ""}</span>
         <button type="button" className="link" onClick={() => setOpen(allOpen ? new Set() : new Set(sections.map((s) => s.id)))}>
           {allOpen ? "Collapse all sections" : "Expand all sections"}
         </button>
@@ -34,7 +34,7 @@ export function Curriculum({ sections }: { sections: SectionOutline[] }) {
                 >
                   <ChevronDown className={`size-4 shrink-0 transition-transform ${isOpen ? "rotate-180" : ""}`} />
                   <span className="flex-1 font-display font-bold text-ink">{s.title}</span>
-                  <span className="hidden text-sm text-muted sm:inline">{plural(s.lectures.length, "lecture")}, {hours(dur)}</span>
+                  <span className="hidden text-sm text-muted sm:inline">{plural(s.lectures.length, "lecture")}{dur ? `, ${hours(dur)}` : ""}</span>
                 </button>
               </h3>
               {/* Every lesson title is in the page's HTML (search engines read the whole outline); closed sections are only hidden. */}
