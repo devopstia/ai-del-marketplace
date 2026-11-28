@@ -402,6 +402,13 @@
           "short": "Project 1: local LLM app"
         },
         {
+          "folder": "26-llmops/05-llmops-05-project1b-production-ready",
+          "title": "Project 1b: from demo to production-ready, with an evaluation gate",
+          "summary": "Harden the project 1 chatbot for production: health checks, limits, logs and costs, and an evaluation gate that blocks a weak model and ships a good one.",
+          "preview": false,
+          "short": "Project 1b: production-ready"
+        },
+        {
           "folder": "08-ai-production/19-r1-llmops-day-to-day",
           "title": "LLMOps day to day: what you manage once an AI app is live",
           "summary": "What changes from classic ML, and what you manage every day: prompts as production configuration, model versions, evaluation, knowledge freshness, cost, latency and feedback.",
