@@ -1,0 +1,18 @@
+# The three lab namespaces. Everything in this lab lives in them; cleanup.sh deletes them.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: shop
+  labels: { del-lab: k9s, purpose: healthy-app }
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: broken
+  labels: { del-lab: k9s, purpose: troubleshooting }
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: load
+  labels: { del-lab: k9s, purpose: monitoring }

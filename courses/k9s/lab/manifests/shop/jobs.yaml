@@ -1,0 +1,35 @@
+# A one-off Job (completes in a few seconds) and a CronJob that runs every 2 minutes.
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: db-migrate
+  namespace: shop
+spec:
+  backoffLimit: 1
+  ttlSecondsAfterFinished: 86400
+  template:
+    spec:
+      restartPolicy: Never
+      containers:
+        - name: migrate
+          image: busybox:1.36
+          command: ["sh", "-c", "echo 'applying migration 0042_add_orders_index'; sleep 3; echo 'migration done'"]
+---
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: sales-report
+  namespace: shop
+spec:
+  schedule: "*/2 * * * *"
+  successfulJobsHistoryLimit: 3
+  failedJobsHistoryLimit: 1
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          restartPolicy: Never
+          containers:
+            - name: report
+              image: busybox:1.36
+              command: ["sh", "-c", "echo \"$(date -Iseconds) daily sales report: 128 orders, 0 refunds\""]

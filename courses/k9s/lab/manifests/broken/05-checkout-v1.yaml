@@ -1,0 +1,28 @@
+# Scenario 5 · Stuck rollout: "checkout" starts healthy (v1). setup.sh then rolls out v2 with an image tag that
+# doesn't exist: the new ReplicaSet never becomes ready, the old pods keep serving, and after 60 s the rollout
+# reports ProgressDeadlineExceeded.
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: checkout
+  namespace: broken
+  labels: { app: checkout, scenario: rollout }
+  annotations: { kubernetes.io/change-cause: "v1: nginx 1.27" }
+spec:
+  replicas: 2
+  progressDeadlineSeconds: 60
+  strategy:
+    type: RollingUpdate
+    rollingUpdate: { maxUnavailable: 0, maxSurge: 1 }
+  selector: { matchLabels: { app: checkout } }
+  template:
+    metadata: { labels: { app: checkout } }
+    spec:
+      containers:
+        - name: checkout
+          image: nginx:1.27-alpine
+          ports: [{ containerPort: 80, name: http }]
+          readinessProbe: { httpGet: { path: /, port: http }, periodSeconds: 5 }
+          resources:
+            requests: { cpu: 10m, memory: 16Mi }
+            limits: { cpu: 100m, memory: 64Mi }

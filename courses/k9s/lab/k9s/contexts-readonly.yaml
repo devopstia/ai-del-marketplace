@@ -1,0 +1,12 @@
+# Read-only for ONE context (lesson 10: production safety). K9s keeps per-context settings under the folder
+# `k9s info` prints next to "Context Configs", in <cluster>/<context>/config.yaml. For the lab's simulated
+# production context (created by ../second-context.sh) that is, on Linux:
+#   ~/.local/share/k9s/clusters/k9s-lab/k9s-lab-prod-sim/config.yaml
+# K9s creates that file the first time you open the context; replace its readOnly line or the whole file with:
+k9s:
+  cluster: k9s-lab
+  readOnly: true        # no edit, delete, scale, restart, shell or dangerous plugins on this context
+  namespace:
+    active: shop
+    lockFavorites: false
+    favorites: [shop, broken, load]

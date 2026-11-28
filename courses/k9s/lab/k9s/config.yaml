@@ -1,0 +1,23 @@
+# K9s main configuration (K9s v0.51.0). Copy to the folder `k9s info` prints next to "Config"
+# (Linux ~/.config/k9s/config.yaml · macOS ~/Library/Application Support/k9s/config.yaml · Windows %LOCALAPPDATA%\k9s\config.yaml).
+k9s:
+  refreshRate: 2              # seconds between refreshes (2 is the minimum)
+  liveViewAutoRefresh: false  # describe/YAML views don't refresh on their own
+  maxConnRetry: 5
+  readOnly: false             # true = no edits, deletes, scaling or shells anywhere (see contexts-readonly.yaml for one context only)
+  noExitOnCtrlC: true         # ctrl-c won't close K9s by accident; quit with :q
+  ui:
+    skin: del-lab             # file name in the skins folder, without .yaml
+    enableMouse: false
+    logoless: false
+    crumbsless: false
+    reactive: true            # reload this file and the skin when they change
+  logger:
+    tail: 200                 # lines loaded when logs open
+    buffer: 5000              # lines kept in the log view
+    sinceSeconds: -1          # -1 = from the start of the tail; 300 = last five minutes
+    textWrap: false
+    showTime: false
+  thresholds:                 # colours for CPU/MEM in the header and pod views
+    cpu: { warn: 70, critical: 90 }
+    memory: { warn: 70, critical: 90 }

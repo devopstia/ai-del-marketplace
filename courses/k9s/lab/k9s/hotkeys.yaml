@@ -1,0 +1,18 @@
+# One-key jumps (K9s v0.51.0). Copy next to config.yaml as hotkeys.yaml. Listed in the help view (?).
+hotKeys:
+  shift-0:
+    shortCut: Shift-0
+    description: All pods
+    command: pods
+  shift-1:
+    shortCut: Shift-1
+    description: Deployments
+    command: deploy        # note: "dp" is not a command in K9s v0.51.0
+  shift-2:
+    shortCut: Shift-2
+    description: Broken namespace
+    command: pod broken
+  shift-3:
+    shortCut: Shift-3
+    description: Events
+    command: events

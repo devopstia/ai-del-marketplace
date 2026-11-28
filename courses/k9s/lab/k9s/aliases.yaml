@@ -1,0 +1,9 @@
+# Your own command shortcuts (K9s v0.51.0). Copy next to config.yaml as aliases.yaml.
+# Type them in command mode, e.g. :dep  or  :bk
+aliases:
+  dep: apps/v1/deployments
+  sec: v1/secrets
+  cfg: v1/configmaps
+  ev: v1/events
+  bk: pod broken            # the pods of namespace "broken" (alias to a command with a namespace)
+  shopweb: pod shop app=web # pods in "shop" with the label app=web

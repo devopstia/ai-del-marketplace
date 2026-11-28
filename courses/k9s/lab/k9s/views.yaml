@@ -1,0 +1,35 @@
+# Custom columns (K9s v0.51.0). Copy next to config.yaml as views.yaml. ctrl-w (wide) still adds the other columns.
+views:
+  v1/pods:
+    sortColumn: RESTARTS:desc       # problems first
+    columns:
+      - NAMESPACE
+      - NAME
+      - READY
+      - STATUS
+      - RESTARTS
+      - CPU
+      - MEM
+      - '%CPU/L'
+      - '%MEM/L'
+      - NODE
+      - AGE
+  v1/pods@load:                     # only in namespace "load": resource use first
+    sortColumn: CPU:desc
+    columns:
+      - NAME
+      - CPU
+      - MEM
+      - '%CPU/L'
+      - '%MEM/L'
+      - STATUS
+      - AGE
+  apps/v1/deployments:
+    columns:
+      - NAMESPACE
+      - NAME
+      - READY
+      - UP-TO-DATE
+      - AVAILABLE
+      - IMAGE:.spec.template.spec.containers[0].image   # a column pulled from the manifest
+      - AGE

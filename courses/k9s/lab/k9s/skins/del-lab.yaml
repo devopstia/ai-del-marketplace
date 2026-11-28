@@ -1,0 +1,96 @@
+# -----------------------------------------------------------------------------
+# DEL lab skin (DevOps Easy Learning colours) for K9s v0.51.0.
+# Copy to the skins folder `k9s info` prints, then set k9s.ui.skin: del-lab in config.yaml.
+# -----------------------------------------------------------------------------
+foreground: &foreground "#e8eaf7"
+background: &background "#0c0f22"
+surface: &surface "#1b2042"
+line: &line "#262c52"
+muted: &muted "#9599b8"
+violet: &violet "#9d8fff"
+sky: &sky "#7fd2f6"
+green: &green "#5fd39a"
+amber: &amber "#f2b84b"
+coral: &coral "#ff7a6b"
+
+k9s:
+  body:
+    fgColor: *foreground
+    bgColor: *background
+    logoColor: *violet
+  prompt:
+    fgColor: *foreground
+    bgColor: *background
+    suggestColor: *muted
+  info:
+    fgColor: *sky
+    sectionColor: *foreground
+  dialog:
+    fgColor: *foreground
+    bgColor: *background
+    buttonFgColor: *background
+    buttonBgColor: *violet
+    buttonFocusFgColor: *background
+    buttonFocusBgColor: *sky
+    labelFgColor: *amber
+    fieldFgColor: *foreground
+  frame:
+    border:
+      fgColor: *line
+      focusColor: *violet
+    menu:
+      fgColor: *foreground
+      keyColor: *sky
+      numKeyColor: *violet
+    crumbs:
+      fgColor: *background
+      bgColor: *violet
+      activeColor: *sky
+    status:
+      newColor: *sky
+      modifyColor: *violet
+      addColor: *green
+      errorColor: *coral
+      highlightColor: *amber
+      killColor: *muted
+      completedColor: *muted
+    title:
+      fgColor: *foreground
+      bgColor: *surface
+      highlightColor: *amber
+      counterColor: *violet
+      filterColor: *sky
+  views:
+    charts:
+      bgColor: default
+      defaultDialColors:
+        - *violet
+        - *coral
+      defaultChartColors:
+        - *violet
+        - *coral
+    table:
+      fgColor: *foreground
+      bgColor: *background
+      header:
+        fgColor: *muted
+        bgColor: *background
+        sorterColor: *sky
+    xray:
+      fgColor: *foreground
+      bgColor: *background
+      cursorColor: *surface
+      graphicColor: *violet
+      showIcons: false
+    yaml:
+      keyColor: *sky
+      colonColor: *muted
+      valueColor: *foreground
+    logs:
+      fgColor: *foreground
+      bgColor: *background
+      indicator:
+        fgColor: *foreground
+        bgColor: *surface
+        toggleOnColor: *green
+        toggleOffColor: *muted

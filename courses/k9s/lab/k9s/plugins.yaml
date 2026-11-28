@@ -1,0 +1,30 @@
+# Plugins (K9s v0.51.0). Copy next to config.yaml as plugins.yaml. They run kubectl on your machine
+# (kubectl 1.26 or newer for "kubectl events"). Each one appears in the key hints of its views.
+plugins:
+  pod-events:
+    shortCut: Shift-E
+    description: Events of this pod
+    scopes: [pods]
+    command: sh
+    background: false
+    args:
+      - -c
+      - kubectl events --context "$CONTEXT" -n "$NAMESPACE" --for "pod/$NAME" | less -K
+  rollout-status:
+    shortCut: Shift-W
+    description: Watch rollout
+    scopes: [deployments]
+    command: sh
+    background: false
+    args:
+      - -c
+      - kubectl rollout status --context "$CONTEXT" -n "$NAMESPACE" "deploy/$NAME" --timeout=90s; printf '\nPress Enter to return to K9s '; read _
+  debug-container:
+    shortCut: Shift-D
+    description: Debug container (busybox)
+    scopes: [containers]
+    confirm: true          # shows the command and asks first
+    dangerous: true        # disabled in read-only mode
+    command: kubectl
+    background: false
+    args: [debug, -it, --context, $CONTEXT, -n, $NAMESPACE, $POD, --image=busybox:1.36, --target=$NAME, --, sh]

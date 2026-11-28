@@ -1,0 +1,35 @@
+# Configuration for the healthy "shop" app. The Secret holds FAKE lab values only.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: shop-config
+  namespace: shop
+data:
+  SHOP_MODE: "lab"
+  API_URL: "http://api.shop.svc.cluster.local"
+  CACHE_HOST: "redis.shop.svc.cluster.local"
+  LOG_LEVEL: "info"
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: web-content
+  namespace: shop
+data:
+  index.html: |
+    <!doctype html>
+    <html lang="en"><head><meta charset="utf-8"><title>DEL K9s lab · shop</title>
+    <style>body{font-family:system-ui,sans-serif;background:#0c0f22;color:#e8eaf7;display:grid;place-items:center;height:100vh;margin:0}
+    main{text-align:center}h1{font-size:2.4rem;margin:0}p{color:#9599b8}b{color:#9d8fff}</style></head>
+    <body><main><h1>The shop is up</h1><p>Served by the <b>web</b> Deployment in namespace <b>shop</b>, reached through a K9s port-forward.</p>
+    <p>DevOps Easy Learning · K9s Masterclass lab</p></main></body></html>
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: shop-db-credentials
+  namespace: shop
+type: Opaque
+stringData:
+  DB_USER: "lab-user"
+  DB_PASSWORD: "not-a-real-password-lab-only"

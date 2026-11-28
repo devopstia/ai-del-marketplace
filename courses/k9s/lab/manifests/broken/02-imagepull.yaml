@@ -1,0 +1,19 @@
+# Scenario 2 · ImagePullBackOff: "catalog" asks for an image tag that does not exist (a typo).
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: catalog
+  namespace: broken
+  labels: { app: catalog, scenario: imagepull }
+spec:
+  replicas: 1
+  selector: { matchLabels: { app: catalog } }
+  template:
+    metadata: { labels: { app: catalog } }
+    spec:
+      containers:
+        - name: catalog
+          image: nginx:1.27-alpinee
+          resources:
+            requests: { cpu: 10m, memory: 16Mi }
+            limits: { cpu: 100m, memory: 64Mi }
