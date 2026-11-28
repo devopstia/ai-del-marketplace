@@ -115,3 +115,5 @@ Hands-on lessons are uploaded only when they pass the video repository's `docs/V
 video without the owner's approval. Before uploading a hands-on lesson, confirm: QA verdict PASS with the reproducibility test,
 lifecycle shown (intro → prerequisites → setup → implementation → verification → clean-up), secrets/webhooks shown masked, lab ZIP
 with code + README + `.env.example`, slides, quiz.
+
+Gate table: `/home/tia/work/ai-videos/projects/ai-devops/docs/VIDEO_REVIEW_REPORT.md` (one row per hands-on lesson: CR, folder, §6 PASS/FAIL, §7 PASS/FAIL/not run, date). Check the row before every hands-on upload. Order: CR-064, CR-156, CR-158 first, then new deliveries, then the backlog.
