@@ -1,0 +1,197 @@
+{
+  "sections": {
+    "Set up your automation stack": "947183ba-a6c5-48a9-b249-19d94a358c20",
+    "Your first real automations": "9fcec832-7a17-40f6-9238-4d0887c43f7d"
+  },
+  "lessons": {
+    "00-n0-n8n-course-intro": "f32fd4ae-c563-4a93-84d9-ae355c6afae9",
+    "01-n1-n8n-mattermost-explained": "45d848ed-6091-40d0-bd74-62700a73aba5",
+    "02-n2-deploy-n8n-mattermost-live": "88fb613c-5c1a-4ada-a3a9-033a4c64df08",
+    "03-n3-mattermost-webhook-live": "8265bd62-215a-48bf-a650-2a9b74b998b1",
+    "04-n4-n8n-tour-first-workflow-live": "43bad3f5-83a2-4dfc-99de-bba84bfd83e9",
+    "18-n18-n8n-cloud-vm-live": "f0ff66fd-a138-49d9-bfce-01b301f3fe20",
+    "05-nt1-n8n-words": "1b6c871a-2154-4583-a2e8-18253aebb268",
+    "06-n6-n8n-deploy-notifications-live": "59f56203-4738-4b3b-b9d1-05ea24036bc5",
+    "09-n7-n8n-github-pr-live": "3bf11df8-a3aa-478e-a8a7-3a6f665b1373"
+  },
+  "quizzes": {
+    "01-n1-n8n-mattermost-explained": "1def25aa-89b5-4195-91bd-3feade9f9907",
+    "02-n2-deploy-n8n-mattermost-live": "de075591-3073-469b-b303-448250d9ed78",
+    "03-n3-mattermost-webhook-live": "a61024ec-bb91-41b6-bf96-3673bd7589b7",
+    "04-n4-n8n-tour-first-workflow-live": "816633f6-915d-4360-b3b6-4be71e43b985",
+    "18-n18-n8n-cloud-vm-live": "7d97af5c-ad5b-4efa-83cd-61156954b890",
+    "05-nt1-n8n-words": "4a1c3dbf-7237-4668-b8da-a21dac0fa3a1",
+    "06-n6-n8n-deploy-notifications-live": "c297d85a-dc01-4ada-b348-8297293aa822"
+  },
+  "articles": {},
+  "files": {
+    "312b6277dadcc291bb7c6f1ed4c50a28245a7de4b598b172a37099ba84c4e434": {
+      "kind": "video",
+      "assetId": "53b39eeb-fdb8-4e88-9555-b99166255f7f",
+      "name": "welcome-what-youll-build-in-this-course.mp4",
+      "at": "2026-11-28T18:38:28.090Z"
+    },
+    "e3ee99c05ba55f8466ba0c9c2f3a1125955665ece55a1b99e6ca5fc90cab364c": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/c60d76b2-ac5a-4bb6-a1f1-9f2733cc2cdf/welcome-what-youll-build-in-this-course-slides.pdf",
+      "name": "welcome-what-youll-build-in-this-course-slides.pdf",
+      "at": "2026-11-28T18:38:28.495Z"
+    },
+    "c114ff3f7b157da6407fcbacda9107015a94f2002807e1d0460d101e6528c71b": {
+      "kind": "video",
+      "assetId": "54564ffd-a5fa-4fd9-a4c8-4600bbe66d61",
+      "name": "how-n8n-and-mattermost-work-together-for-devops.mp4",
+      "at": "2026-11-28T18:38:32.205Z"
+    },
+    "a427dae1d6ddf632f0d7f74f886079599b97313bbff64d9b5b3cc38b35ea13de": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/4c92bc1c-1529-4ded-ab22-99ed8c4491fd/how-n8n-and-mattermost-work-together-for-devops-slides.pdf",
+      "name": "how-n8n-and-mattermost-work-together-for-devops-slides.pdf",
+      "at": "2026-11-28T18:38:32.646Z"
+    },
+    "b648c562fe50ee561c812d0bc74fd1028d5ce0f6080f4b8cd3285341455efbc1": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/6407d85b-6f4d-40ac-a8b2-7fadafa202ca/how-n8n-and-mattermost-work-together-for-devops-lab.zip",
+      "name": "how-n8n-and-mattermost-work-together-for-devops-lab.zip",
+      "at": "2026-11-28T18:38:32.788Z"
+    },
+    "4305f4ee1c2e6c2d829c77e1ccca21e87f139eb047f7ae90827ca06e31dbdfe7": {
+      "kind": "video",
+      "assetId": "e5a0671c-7ff4-4d3b-82f1-f3a6edc07f7e",
+      "name": "deploy-n8n-and-mattermost-with-docker-compose.mp4",
+      "at": "2026-11-28T18:38:41.638Z"
+    },
+    "7e20db712de27e1b1f91c886058c84f031d14f7fb5561e85efef4e6fbe024976": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/9f277031-7cd3-4318-ade1-8f485f237370/deploy-n8n-and-mattermost-with-docker-compose-slides.pdf",
+      "name": "deploy-n8n-and-mattermost-with-docker-compose-slides.pdf",
+      "at": "2026-11-28T18:38:42.177Z"
+    },
+    "34ae5b45c8fedf2226a8c7c5402d9d92ccb32b8bdb3286a618d0ec9037e77817": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/aa99ccf7-7c38-4a9f-80d1-4acb7e52120d/deploy-n8n-and-mattermost-with-docker-compose-lab.zip",
+      "name": "deploy-n8n-and-mattermost-with-docker-compose-lab.zip",
+      "at": "2026-11-28T18:38:42.316Z"
+    },
+    "c5b6ffaa8f5b49eb04b63d2d6d4f08ecf2b26f2c19d4199eb13003ea11aadf5b": {
+      "kind": "video",
+      "assetId": "38b49c10-a0fb-4d70-9fbf-450fea2a562a",
+      "name": "set-up-mattermost-channels-and-incoming-webhooks.mp4",
+      "at": "2026-11-28T18:38:52.246Z"
+    },
+    "8bc0acfcc3ee801ef79032b393f3c8da21700e7c627a404df9bd5a8a66868016": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/e81e6142-c7d5-48a7-9d2e-7ae7ccd01718/set-up-mattermost-channels-and-incoming-webhooks-slides.pdf",
+      "name": "set-up-mattermost-channels-and-incoming-webhooks-slides.pdf",
+      "at": "2026-11-28T18:38:52.672Z"
+    },
+    "70096e2f43423ed0837b5cb235b6bd3e66ecc391026424990c71cab7902bdf77": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/22adf5f4-b024-4d94-aec0-5fe2e3c97cce/set-up-mattermost-channels-and-incoming-webhooks-lab.zip",
+      "name": "set-up-mattermost-channels-and-incoming-webhooks-lab.zip",
+      "at": "2026-11-28T18:38:52.771Z"
+    },
+    "2ce4efeeb5a0f92f94b5c24f220f15d6c9fc318dfb81df63076b62a4cbdecd35": {
+      "kind": "video",
+      "assetId": "ff6e51ff-574e-4814-913e-c8a6dbd1902f",
+      "name": "tour-n8n-and-build-your-first-workflows.mp4",
+      "at": "2026-11-28T18:38:58.904Z"
+    },
+    "7cf988f5b54e3c0776c4b175cf8a44e815c4e48367e41265de13b1d16f3b940b": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/b1125d75-0c7e-46ec-98b3-81ece2b3a10c/tour-n8n-and-build-your-first-workflows-slides.pdf",
+      "name": "tour-n8n-and-build-your-first-workflows-slides.pdf",
+      "at": "2026-11-28T18:38:59.280Z"
+    },
+    "ae425722190233a65efd7d22e0d18ab90afaddbe7115b9891b71603f5ab282d9": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/6e6b82fa-c3b4-4921-8a0f-e3614d74bf7b/tour-n8n-and-build-your-first-workflows-lab.zip",
+      "name": "tour-n8n-and-build-your-first-workflows-lab.zip",
+      "at": "2026-11-28T18:38:59.354Z"
+    },
+    "8ab27bce4ba5a58af498d977f4c2cf61b4a6ea74b819b3d4359dcc5b03207045": {
+      "kind": "video",
+      "assetId": "c90946ac-3e3a-48c2-a58a-50beebaa45ba",
+      "name": "run-the-lab-on-an-aws-vm-with-terraform.mp4",
+      "at": "2026-11-28T18:39:05.509Z"
+    },
+    "b02c7e0be8b99b75d54d20c7664b482de47108f9e000d6b87e59c86fadb1454e": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/b5d0811a-a8e4-4249-a16f-33e88cc8703f/run-the-lab-on-an-aws-vm-with-terraform-slides.pdf",
+      "name": "run-the-lab-on-an-aws-vm-with-terraform-slides.pdf",
+      "at": "2026-11-28T18:39:06.025Z"
+    },
+    "8209bca8b06f82a26d71964b8ad2f5a38cb254b09c6cc1e2d321c36fc499044a": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/956acf5f-caf8-43ad-a99b-e7fd2d8f5ac7/run-the-lab-on-an-aws-vm-with-terraform-lab.zip",
+      "name": "run-the-lab-on-an-aws-vm-with-terraform-lab.zip",
+      "at": "2026-11-28T18:39:06.144Z"
+    },
+    "c694d668833043d9653d647612ac6a19f3aa70419f1e9e887150257dfc7f5b2b": {
+      "kind": "video",
+      "assetId": "975618df-e096-4fcc-8c58-68ecc2c18bcf",
+      "name": "n8n-vocabulary-workflows-triggers-nodes-and-executions.mp4",
+      "at": "2026-11-28T18:39:11.116Z"
+    },
+    "8eab41adbc9b2f15a96589de73b086ac14bac637af067e5c275b02818624ff45": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/0688c799-ff36-4abb-a32a-dc2debe2304d/n8n-vocabulary-workflows-triggers-nodes-and-executions-slides.pdf",
+      "name": "n8n-vocabulary-workflows-triggers-nodes-and-executions-slides.pdf",
+      "at": "2026-11-28T18:39:11.516Z"
+    },
+    "dac37cd4e911e7bbdfe2685c45684c7860469b4cf2894dc3886c870ad7ca582e": {
+      "kind": "video",
+      "assetId": "e03c3689-b116-4b34-a8fd-f00e359e4890",
+      "name": "send-deployment-notifications-from-your-ci-pipeline.mp4",
+      "at": "2026-11-28T18:39:18.544Z"
+    },
+    "0141c8c90c7cca27a5d5b49b369531c5f68ffe75478c1648c00bc2662c5bd0b5": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/4e6991d5-bea7-4966-bfaa-03c88a8c2c1c/send-deployment-notifications-from-your-ci-pipeline-slides.pdf",
+      "name": "send-deployment-notifications-from-your-ci-pipeline-slides.pdf",
+      "at": "2026-11-28T18:39:19.134Z"
+    },
+    "a9c3c7a1fcaf2f7b55a45fe1b0e6b1bda1cb1cbb0ebe4c79d36f21776c74cc1d": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/e9f745a0-3739-456f-b47a-1869be186d49/send-deployment-notifications-from-your-ci-pipeline-lab.zip",
+      "name": "send-deployment-notifications-from-your-ci-pipeline-lab.zip",
+      "at": "2026-11-28T18:39:19.255Z"
+    }
+  },
+  "courseId": "eda626fb-ac88-482f-8cd4-1a3953eb50c6",
+  "captions": {
+    "53b39eeb-fdb8-4e88-9555-b99166255f7f": "6823fcbb174640d9a33034f6d1fc7ed9d37e716ccad813d25356997ae61440b6",
+    "54564ffd-a5fa-4fd9-a4c8-4600bbe66d61": "75414c95ac7ca52894806b7ea325be8314e743e2f5cb1723e4279302d08d61e4",
+    "e5a0671c-7ff4-4d3b-82f1-f3a6edc07f7e": "c7faf3a758dbc31abcc8790761eba5151cfa026b4290afe8844a749a7eae5474",
+    "38b49c10-a0fb-4d70-9fbf-450fea2a562a": "4c31b15b510b021783a1e6971ad2e49b828bb1bd3493e34bb1dd35fe34882dde",
+    "ff6e51ff-574e-4814-913e-c8a6dbd1902f": "5e6db94c9fe9934653b86bd027f7e618b1cb39de8707a6b005bc33b05e3ae731",
+    "c90946ac-3e3a-48c2-a58a-50beebaa45ba": "c8f0623bffe28a9519fb10d3f5ad383635f5350fdb5eb18466d877d086a36ae8",
+    "975618df-e096-4fcc-8c58-68ecc2c18bcf": "ca167df4bf13b1ca6c3d284d31c36af14268355a561b1ea391cba52e621ae40a",
+    "e03c3689-b116-4b34-a8fd-f00e359e4890": "04da45eca7d1c429889948795edccce8ca5b7cdd922fb5608b072aa269d7aa39"
+  },
+  "resources": {
+    "00-n0-n8n-course-intro#slides": "e3ee99c05ba55f8466ba0c9c2f3a1125955665ece55a1b99e6ca5fc90cab364c",
+    "01-n1-n8n-mattermost-explained#slides": "a427dae1d6ddf632f0d7f74f886079599b97313bbff64d9b5b3cc38b35ea13de",
+    "01-n1-n8n-mattermost-explained#labs": "b648c562fe50ee561c812d0bc74fd1028d5ce0f6080f4b8cd3285341455efbc1",
+    "02-n2-deploy-n8n-mattermost-live#slides": "7e20db712de27e1b1f91c886058c84f031d14f7fb5561e85efef4e6fbe024976",
+    "02-n2-deploy-n8n-mattermost-live#labs": "34ae5b45c8fedf2226a8c7c5402d9d92ccb32b8bdb3286a618d0ec9037e77817",
+    "03-n3-mattermost-webhook-live#slides": "8bc0acfcc3ee801ef79032b393f3c8da21700e7c627a404df9bd5a8a66868016",
+    "03-n3-mattermost-webhook-live#labs": "70096e2f43423ed0837b5cb235b6bd3e66ecc391026424990c71cab7902bdf77",
+    "04-n4-n8n-tour-first-workflow-live#slides": "7cf988f5b54e3c0776c4b175cf8a44e815c4e48367e41265de13b1d16f3b940b",
+    "04-n4-n8n-tour-first-workflow-live#labs": "ae425722190233a65efd7d22e0d18ab90afaddbe7115b9891b71603f5ab282d9",
+    "18-n18-n8n-cloud-vm-live#slides": "b02c7e0be8b99b75d54d20c7664b482de47108f9e000d6b87e59c86fadb1454e",
+    "18-n18-n8n-cloud-vm-live#labs": "8209bca8b06f82a26d71964b8ad2f5a38cb254b09c6cc1e2d321c36fc499044a",
+    "05-nt1-n8n-words#slides": "8eab41adbc9b2f15a96589de73b086ac14bac637af067e5c275b02818624ff45",
+    "06-n6-n8n-deploy-notifications-live#slides": "0141c8c90c7cca27a5d5b49b369531c5f68ffe75478c1648c00bc2662c5bd0b5",
+    "06-n6-n8n-deploy-notifications-live#labs": "a9c3c7a1fcaf2f7b55a45fe1b0e6b1bda1cb1cbb0ebe4c79d36f21776c74cc1d"
+  },
+  "quizFiles": {
+    "01-n1-n8n-mattermost-explained": "e32b9c31fdd7fcf0407a7794964c8c7cd51df05e92190439545d9c69bf880313",
+    "02-n2-deploy-n8n-mattermost-live": "c381335abbd4dea545059470686b4fbcbbc2339cb31a14a0cbc216332595acc5",
+    "03-n3-mattermost-webhook-live": "850e1b42985fe75e0ce7ea88574d19adc22dcce3e3705dd06098f3c157edd4bc",
+    "04-n4-n8n-tour-first-workflow-live": "f3bd898ced6c843c1372905a4ee050d3f062a1e4f760e20daa1d73424756f834",
+    "18-n18-n8n-cloud-vm-live": "f6768059572f1866392701192ee0e9fe8074f1dadc9833e29fb5089dd397906b",
+    "05-nt1-n8n-words": "64272a1b216561938d5371fb94afd68f1be27bd9e7d4b427ff0b0086e6372281",
+    "06-n6-n8n-deploy-notifications-live": "4f627fbad3930b56a91cd51d0bcb9889a5056f48c8e632ce711ac73add51423e"
+  }
+}

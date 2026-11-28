@@ -1,0 +1,315 @@
+{
+  "sections": {
+    "What AI is, and what it changes for DevOps": "5a70ee82-d900-4f0e-a9cd-01318266dc31",
+    "The essential vocabulary": "f7314875-7cc2-465e-a709-6454de501755",
+    "AI agents and MCP": "0a3977af-53ea-49d8-9846-3508850d5966",
+    "Your next step": "aabb20b8-edbd-474b-a438-4d3fe64c38e7"
+  },
+  "lessons": {
+    "23-intro-ai-devops/00-intro-ai-for-devops": "d16eb8b7-3997-402e-a0fb-5160378d0323",
+    "01-before-ai/01-computers-before-ai": "d23d5dc5-bb02-4791-9ab2-3f0a7b092dc2",
+    "01-before-ai/04-what-is-machine-learning": "f2a809f4-5781-431f-b83b-9f7ef02ca762",
+    "02-ai-foundations/01-tm1-big-words": "56fdefe5-fee5-406a-9048-0588805ee0db",
+    "01-before-ai/02-devops-before-ai": "d1e980d1-d341-409d-8521-dc9822ab0fd7",
+    "04-by-hand-vs-ai/01-devops-with-ai": "1be09a78-0baa-4f9e-a499-f076c5c617fb",
+    "02-ai-foundations/03-tm3-model-words": "89fa5586-3b00-41d5-88da-7b3eb7f83e95",
+    "02-ai-foundations/04-tm4-talking-to-a-model": "82f10072-1620-4cd1-a693-460a97d10fc8",
+    "02-ai-foundations/05-tm5-answer-quality": "a7e433a8-e5ad-4526-8dcb-e9a60c2eca85",
+    "02-ai-foundations/07-tm7-embeddings-vectors": "735d4864-9346-45c3-b366-51c969dfdc3a",
+    "02-ai-foundations/10-tm10-agent-words": "77e75044-9437-48b5-81a2-e5088c5734fe",
+    "05-agents-rag-ideas/19-agent-vs-chatbot": "2a9443ff-4627-46d0-8a61-71e9505930b6",
+    "20-mcp/01-m1-what-is-mcp": "ece4c083-15bd-42e3-abb3-aaeb34276221",
+    "26-llmops/03-llmops-03-why-llmops": "c3e261e8-7851-4d4c-8d0b-3adb1a56fa13",
+    "23-intro-ai-devops/99-ai-next-step-recommendation": "ba8b3f50-1b91-47c1-ab7b-a076e727343b"
+  },
+  "quizzes": {
+    "01-before-ai/01-computers-before-ai": "d607162c-0c47-477c-b4fc-a2651a0506ea",
+    "01-before-ai/04-what-is-machine-learning": "fcf96d82-fe42-4ad0-a76e-2981da133f20",
+    "02-ai-foundations/01-tm1-big-words": "5a56f5be-51e7-4306-953d-f893f3b18ae6",
+    "01-before-ai/02-devops-before-ai": "2c59a5b7-052d-48cf-9b95-ecf1e7b16a21",
+    "04-by-hand-vs-ai/01-devops-with-ai": "8e0298fe-85d2-4d16-870f-85cec0a6362e",
+    "02-ai-foundations/03-tm3-model-words": "4c2df3dd-eac9-4f69-ba1e-e4df4ef4f0f4",
+    "02-ai-foundations/04-tm4-talking-to-a-model": "11009916-c632-4b32-a6ac-b197d1f63ba0",
+    "02-ai-foundations/05-tm5-answer-quality": "828ea7fc-fe05-4536-b2af-602b4278f6b3",
+    "02-ai-foundations/07-tm7-embeddings-vectors": "7dce55f3-7a7a-4b83-9a64-f74309ea7fd8",
+    "02-ai-foundations/10-tm10-agent-words": "a8a5fe12-56ad-4d2f-aafb-173626d6fe71",
+    "05-agents-rag-ideas/19-agent-vs-chatbot": "467c347b-fd79-45bd-9111-e4c963aa3ab8",
+    "20-mcp/01-m1-what-is-mcp": "fb4eecb1-16c0-4fa2-a282-90c15385b697",
+    "26-llmops/03-llmops-03-why-llmops": "c6b6081d-7284-4dc7-bb85-6286de9be9b8"
+  },
+  "articles": {},
+  "files": {
+    "60c412129d69c484da92184e8fe2ad8b2cf973a74bd3659eb882f380e142675c": {
+      "kind": "video",
+      "assetId": "9232cb34-a5ef-44f6-99d7-4b1f5d9ded5e",
+      "name": "welcome-what-youll-learn-in-introduction-to-ai-for-devops.mp4",
+      "at": "2026-11-28T18:37:12.652Z"
+    },
+    "d5dd423a7ba0e3b5e833fb517bf4605980fcce7414505670a3be202b6b1bbc28": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/6d9df577-5456-4316-813b-8592d0d7dee5/welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
+      "name": "welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
+      "at": "2026-11-28T18:37:13.034Z"
+    },
+    "3ab7c2c9865971322f3d71ab0cda5c4634d21af29192057e0816026975e9ee5d": {
+      "kind": "video",
+      "assetId": "6c18b29b-7f8a-4fa8-8f7f-22c00a6d72d9",
+      "name": "how-computers-solved-problems-before-ai.mp4",
+      "at": "2026-11-28T18:37:15.245Z"
+    },
+    "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/d123da97-49b1-4953-a629-922ad065de3c/how-computers-solved-problems-before-ai-slides.pdf",
+      "name": "how-computers-solved-problems-before-ai-slides.pdf",
+      "at": "2026-11-28T18:37:15.545Z"
+    },
+    "00c4fc64969ed02d51ff297bd79c6083edf7c228a9b0abc741dee01c37d88143": {
+      "kind": "video",
+      "assetId": "eb58ce6f-45c1-4106-a656-b0ccc06360fd",
+      "name": "what-machine-learning-is-a-spam-filter-step-by-step.mp4",
+      "at": "2026-11-28T18:37:17.603Z"
+    },
+    "ad0f83d3b466eae5ed9a7ec7d9d6844471a08bb4b302fe948df458befc4a91bb": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/1b814479-fce5-4530-90d6-e4fcd4945b98/what-machine-learning-is-a-spam-filter-step-by-step-slides.pdf",
+      "name": "what-machine-learning-is-a-spam-filter-step-by-step-slides.pdf",
+      "at": "2026-11-28T18:37:17.905Z"
+    },
+    "97e1d01fb12b68d3fdcfd9ae0ff3def04c44fed9fe1e4ea90597730c8b11a176": {
+      "kind": "video",
+      "assetId": "2bf748b7-a011-4616-930f-eaa18c4485c1",
+      "name": "ai-machine-learning-deep-learning-and-generative-ai.mp4",
+      "at": "2026-11-28T18:37:21.256Z"
+    },
+    "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/8cf6bac7-feb0-410e-be1d-a10d58be3877/ai-machine-learning-deep-learning-and-generative-ai-slides.pdf",
+      "name": "ai-machine-learning-deep-learning-and-generative-ai-slides.pdf",
+      "at": "2026-11-28T18:37:21.560Z"
+    },
+    "c91ce9dae9816d8544d027689fcdba540cdc6ea5697f596be92994233b1bf496": {
+      "kind": "video",
+      "assetId": "764a2f75-33cf-4ce3-b5af-87f80034d720",
+      "name": "fix-a-3-am-outage-the-classic-way.mp4",
+      "at": "2026-11-28T18:37:26.771Z"
+    },
+    "6ae51ba70ddffcc72dc7bdd5835af763619c6198c1d82f9bba47d3f661786078": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/dcb3fba6-229c-4237-b71a-6847f476adfc/fix-a-3-am-outage-the-classic-way-slides.pdf",
+      "name": "fix-a-3-am-outage-the-classic-way-slides.pdf",
+      "at": "2026-11-28T18:37:27.268Z"
+    },
+    "d21e23ce71a4aa5c54142f4c264a84d999c1801e9970b5421893e84d748c263e": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/d4099c0b-60d9-4012-b94e-4401921794af/fix-a-3-am-outage-the-classic-way-lab.zip",
+      "name": "fix-a-3-am-outage-the-classic-way-lab.zip",
+      "at": "2026-11-28T18:37:27.405Z"
+    },
+    "482da7db5a2ef75465c1107d9f8442dd062f040d04c1700ff8585155fe571e05": {
+      "kind": "video",
+      "assetId": "f986c92c-227a-402b-80dd-a5e5bcaf0a44",
+      "name": "the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock.mp4",
+      "at": "2026-11-28T18:37:34.456Z"
+    },
+    "85a096562d3f3acb97a0b3d79aea2c4d7901c58e56a9bea9254fedb6f0ca3d34": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/b5cd17a4-c1eb-420c-aaa1-0b51739951ac/the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock-slides.pdf",
+      "name": "the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock-slides.pdf",
+      "at": "2026-11-28T18:37:34.881Z"
+    },
+    "48000586ebe3bf1ce32d9a56fe19a1f9023784db4375b0f18b32ba8626d81fc0": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/f8f95ae8-131a-4acc-8269-660e9914bb35/the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock-lab.zip",
+      "name": "the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock-lab.zip",
+      "at": "2026-11-28T18:37:35.016Z"
+    },
+    "ffdaf9cd2a0aefb59aa94e91865fa8a274ab1521cfc752201565921486d8fe86": {
+      "kind": "video",
+      "assetId": "eea545ab-5c43-464b-a430-6d28c331819d",
+      "name": "models-parameters-training-inference-and-model-cards.mp4",
+      "at": "2026-11-28T18:37:37.546Z"
+    },
+    "0b8759870863ffcd062d9faceafbab2affcf1382f3f1be639ba95a5ef3c27520": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/bfeac2b7-5af0-4ff6-9220-793bb67e15cc/models-parameters-training-inference-and-model-cards-slides.pdf",
+      "name": "models-parameters-training-inference-and-model-cards-slides.pdf",
+      "at": "2026-11-28T18:37:38.080Z"
+    },
+    "c00d39d1271d8c1fd4cd11343411ebb3a641c95f4380c13cf23204e3b1844604": {
+      "kind": "video",
+      "assetId": "f5f6ab1f-a687-42c5-a366-b512f77b80ed",
+      "name": "prompts-tokens-context-windows-and-temperature.mp4",
+      "at": "2026-11-28T18:37:40.589Z"
+    },
+    "d0f292fa1aa29c4b0ee9f5b0b4a847a739c3c25cb6bf2f7e0a075b5daf121853": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/f0559a06-12ff-4f6f-b94b-0ac96354c329/prompts-tokens-context-windows-and-temperature-slides.pdf",
+      "name": "prompts-tokens-context-windows-and-temperature-slides.pdf",
+      "at": "2026-11-28T18:37:41.025Z"
+    },
+    "f02a2341cf282519535d498c57ef25db59a813d9190092e29bd59d251f982576": {
+      "kind": "video",
+      "assetId": "46f475b6-b456-4e36-8d46-74cf60ff6de1",
+      "name": "hallucinations-grounding-and-judging-ai-answers.mp4",
+      "at": "2026-11-28T18:37:43.732Z"
+    },
+    "dc174e86fd53665693fdbd6af4ac9b297be3ca855aa50f001a57ceddae77624e": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/be9df767-103b-4fd7-993c-fff2b4c18c0d/hallucinations-grounding-and-judging-ai-answers-slides.pdf",
+      "name": "hallucinations-grounding-and-judging-ai-answers-slides.pdf",
+      "at": "2026-11-28T18:37:44.071Z"
+    },
+    "19a4494f73bbb7f3637f13d4e78739f349757db24247a86dd0f93313e8157cc7": {
+      "kind": "video",
+      "assetId": "4bb89083-9840-4765-885a-afcdc3d2a3db",
+      "name": "embeddings-and-vectors-matching-meaning-not-words.mp4",
+      "at": "2026-11-28T18:37:46.272Z"
+    },
+    "03d5204823a145071b66cfc47a370bb73792b1d18234d42c804885ef204dc35e": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/12d16197-a763-42c7-bb43-d185657bd5fc/embeddings-and-vectors-matching-meaning-not-words-slides.pdf",
+      "name": "embeddings-and-vectors-matching-meaning-not-words-slides.pdf",
+      "at": "2026-11-28T18:37:46.584Z"
+    },
+    "4d4f9dab231e27397375f9dd3540fb39262c5a1c7f1589e61fa2d766cc4542c8": {
+      "kind": "video",
+      "assetId": "c32b623e-743a-4ddb-980f-a625a7156ced",
+      "name": "ai-agents-tools-the-agent-loop-memory-and-guardrails.mp4",
+      "at": "2026-11-28T18:37:49.326Z"
+    },
+    "8d59395c83d17bc058992db030e6d7fcfc62071ffb1f2aae4cd965970af7f2cc": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/65111343-4c1a-408a-9637-4d3f6085dc5e/ai-agents-tools-the-agent-loop-memory-and-guardrails-slides.pdf",
+      "name": "ai-agents-tools-the-agent-loop-memory-and-guardrails-slides.pdf",
+      "at": "2026-11-28T18:37:49.618Z"
+    },
+    "740fcd8ea8ed17cb5e95c18d6d7d3994aef9a78a61f2fb73e8179fbb1d5d4e95": {
+      "kind": "video",
+      "assetId": "a7c31a81-9c9a-4b28-a6c5-26633295b45a",
+      "name": "ai-chatbot-versus-ai-agent-side-by-side.mp4",
+      "at": "2026-11-28T18:37:59.477Z"
+    },
+    "72ab4e70f4d2b15290a1bbc53915a55ac8673f139dc6374a34487edb4aa16c27": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/ee8ce3bf-af47-4308-9087-9d94955244d6/ai-chatbot-versus-ai-agent-side-by-side-slides.pdf",
+      "name": "ai-chatbot-versus-ai-agent-side-by-side-slides.pdf",
+      "at": "2026-11-28T18:38:00.069Z"
+    },
+    "def0dad5315f77c3188561ac59eced56d91af0a297c728b4bbb505dbe6324484": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/e8db8a29-60f5-4243-bb3f-45038da499ed/ai-chatbot-versus-ai-agent-side-by-side-lab.zip",
+      "name": "ai-chatbot-versus-ai-agent-side-by-side-lab.zip",
+      "at": "2026-11-28T18:38:00.205Z"
+    },
+    "4807fd9ca3d52e9a2ab861d6d855db3762ca986fb3591ad2282b64062b950250": {
+      "kind": "video",
+      "assetId": "b229dbc0-ee23-47ca-b350-3ca313af03fc",
+      "name": "what-mcp-is-and-why-every-platform-adopted-it.mp4",
+      "at": "2026-11-28T18:38:03.960Z"
+    },
+    "9aa8d3dec4d5fc9194f1be7de23d3aa0140c701b78625f23008662caebd73c6a": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/b9fc17f0-b902-4c3e-9224-46428d7f2821/what-mcp-is-and-why-every-platform-adopted-it-slides.pdf",
+      "name": "what-mcp-is-and-why-every-platform-adopted-it-slides.pdf",
+      "at": "2026-11-28T18:38:04.258Z"
+    },
+    "82e7e3c90802ef10e6aa97c3f2bb83069e44279c77e7f924346a36ef21e35687": {
+      "kind": "video",
+      "assetId": "863663c3-4c07-44f1-8fa8-f88cc0eabbda",
+      "name": "what-llmops-is-and-why-your-next-ai-app-needs-it.mp4",
+      "at": "2026-11-28T18:38:07.100Z"
+    },
+    "6b2c6e5b0df9d502da42350b445018e7e41db8b64dcf4d9e2f8a05eea59952ca": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/b3b9e3ea-77c2-41e6-b704-6de78723654f/what-llmops-is-and-why-your-next-ai-app-needs-it-slides.pdf",
+      "name": "what-llmops-is-and-why-your-next-ai-app-needs-it-slides.pdf",
+      "at": "2026-11-28T18:38:07.364Z"
+    },
+    "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/9812de14-ca19-40d6-ae7a-7d4e83375616/what-llmops-is-and-why-your-next-ai-app-needs-it-lab.zip",
+      "name": "what-llmops-is-and-why-your-next-ai-app-needs-it-lab.zip",
+      "at": "2026-11-28T18:38:07.490Z"
+    },
+    "9d7ee135d70e4e5416d1b80a58c1b039c95831faffe150545ff61eeeb18af463": {
+      "kind": "video",
+      "assetId": "5a49170f-2cc8-491a-8d91-6edc5e2042b7",
+      "name": "your-next-step-in-ai-powered-devops.mp4",
+      "at": "2026-11-28T18:38:09.031Z"
+    },
+    "370dcdeee19eee0c17419adaccbeec697027a0579889963ab542aeacbbe78837": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/f3d37cf7-005d-47db-b6a8-b3a16cc9df57/your-next-step-in-ai-powered-devops-slides.pdf",
+      "name": "your-next-step-in-ai-powered-devops-slides.pdf",
+      "at": "2026-11-28T18:38:09.300Z"
+    }
+  },
+  "courseId": "b60a0b6c-21b8-4325-bf17-a072b6f14f4a",
+  "captions": {
+    "9232cb34-a5ef-44f6-99d7-4b1f5d9ded5e": "ec7eca79687754b04b0f6916739cadfdfc3507e4b7656f7bab5b7a46fe325918",
+    "6c18b29b-7f8a-4fa8-8f7f-22c00a6d72d9": "6cb583c3eb77a264059c5da8b61f4ee895fcf89e114a237d9ec00e0d99ad5f02",
+    "eb58ce6f-45c1-4106-a656-b0ccc06360fd": "83b32b8de87e5b737c8139a61e66cbb08358868ce76a027a3b3ae47203a310c0",
+    "2bf748b7-a011-4616-930f-eaa18c4485c1": "c23792b22dd6b99c0e4737b17f1eb9ddf2420eb4d1a17b55eb5a9bdb2312d5bd",
+    "764a2f75-33cf-4ce3-b5af-87f80034d720": "08ee8f35b96cd4f4f6201f5f0cbf855a137d3f08a8365b8e4827b12122d7d24f",
+    "f986c92c-227a-402b-80dd-a5e5bcaf0a44": "9e13ab188fc42e3f19a1618eeb6ce48dec993842a804ff8f762597a3bc8e090f",
+    "eea545ab-5c43-464b-a430-6d28c331819d": "9e8c619b7f4aa7821c9d37bed21ee6ff7266c3e8a63d3a6396a3be7feb798ae3",
+    "f5f6ab1f-a687-42c5-a366-b512f77b80ed": "fdd16d0aad87ac54ffdd93843bdfa0eb31ddbc1578399d54f1908fdf1d16256e",
+    "46f475b6-b456-4e36-8d46-74cf60ff6de1": "5c856c9d68788020f2c5ed9487e384a76f57a18c16caadcd80478c36c185aa7b",
+    "4bb89083-9840-4765-885a-afcdc3d2a3db": "19f340f3313312ebb8952d8ae46f0730ab9937f2d8a64f55c45b1e844cc2d104",
+    "c32b623e-743a-4ddb-980f-a625a7156ced": "8c6bf7418f855db35e0c0dc0b4b9d7d6057a6f73cfcf325eed845aec0d59324d",
+    "a7c31a81-9c9a-4b28-a6c5-26633295b45a": "41eb397a395a66bca3c1bfb2715c82be17725b496b4b1b8fe2feffd3623a5ef6",
+    "b229dbc0-ee23-47ca-b350-3ca313af03fc": "cc1346cb9d2f6de24c84e94e279a7eb9049b4b7574a7200dba2b46207e2ba6f5",
+    "863663c3-4c07-44f1-8fa8-f88cc0eabbda": "a4774f8708e44a5bbd150bd92c20e7bbbf51276b6cb6cceb02199b0c09ae6558",
+    "5a49170f-2cc8-491a-8d91-6edc5e2042b7": "f415692a8e76cc5d5d6342813bb076146c725a5a50de0c4bc0608779a753a4fa"
+  },
+  "resources": {
+    "23-intro-ai-devops/00-intro-ai-for-devops#slides": "d5dd423a7ba0e3b5e833fb517bf4605980fcce7414505670a3be202b6b1bbc28",
+    "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
+    "01-before-ai/04-what-is-machine-learning#slides": "ad0f83d3b466eae5ed9a7ec7d9d6844471a08bb4b302fe948df458befc4a91bb",
+    "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
+    "01-before-ai/02-devops-before-ai#slides": "6ae51ba70ddffcc72dc7bdd5835af763619c6198c1d82f9bba47d3f661786078",
+    "01-before-ai/02-devops-before-ai#labs": "d21e23ce71a4aa5c54142f4c264a84d999c1801e9970b5421893e84d748c263e",
+    "04-by-hand-vs-ai/01-devops-with-ai#slides": "85a096562d3f3acb97a0b3d79aea2c4d7901c58e56a9bea9254fedb6f0ca3d34",
+    "04-by-hand-vs-ai/01-devops-with-ai#labs": "48000586ebe3bf1ce32d9a56fe19a1f9023784db4375b0f18b32ba8626d81fc0",
+    "02-ai-foundations/03-tm3-model-words#slides": "0b8759870863ffcd062d9faceafbab2affcf1382f3f1be639ba95a5ef3c27520",
+    "02-ai-foundations/04-tm4-talking-to-a-model#slides": "d0f292fa1aa29c4b0ee9f5b0b4a847a739c3c25cb6bf2f7e0a075b5daf121853",
+    "02-ai-foundations/05-tm5-answer-quality#slides": "dc174e86fd53665693fdbd6af4ac9b297be3ca855aa50f001a57ceddae77624e",
+    "02-ai-foundations/07-tm7-embeddings-vectors#slides": "03d5204823a145071b66cfc47a370bb73792b1d18234d42c804885ef204dc35e",
+    "02-ai-foundations/10-tm10-agent-words#slides": "8d59395c83d17bc058992db030e6d7fcfc62071ffb1f2aae4cd965970af7f2cc",
+    "05-agents-rag-ideas/19-agent-vs-chatbot#slides": "72ab4e70f4d2b15290a1bbc53915a55ac8673f139dc6374a34487edb4aa16c27",
+    "05-agents-rag-ideas/19-agent-vs-chatbot#labs": "def0dad5315f77c3188561ac59eced56d91af0a297c728b4bbb505dbe6324484",
+    "20-mcp/01-m1-what-is-mcp#slides": "9aa8d3dec4d5fc9194f1be7de23d3aa0140c701b78625f23008662caebd73c6a",
+    "26-llmops/03-llmops-03-why-llmops#slides": "6b2c6e5b0df9d502da42350b445018e7e41db8b64dcf4d9e2f8a05eea59952ca",
+    "26-llmops/03-llmops-03-why-llmops#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503",
+    "23-intro-ai-devops/99-ai-next-step-recommendation#slides": "370dcdeee19eee0c17419adaccbeec697027a0579889963ab542aeacbbe78837"
+  },
+  "quizFiles": {
+    "01-before-ai/01-computers-before-ai": "f8e05c94bc7905cbc0ceaa4d41b1c11941831aa4d9b8eff1d8cba6dfb6ff515f",
+    "01-before-ai/04-what-is-machine-learning": "df1305713e58b7b7e8c63790eb91631c4a3af57af5acf22e5ed7ae1a19cce00d",
+    "02-ai-foundations/01-tm1-big-words": "e1152cbc5183bb6a9c4695c8d7cc4a7ef9b0bbc167243dedaa0ab85174fbe65c",
+    "01-before-ai/02-devops-before-ai": "279c57f0df51f6c44a651f1f0d3dd4b9a1c38a84f7aba37478eca9eccc6210e7",
+    "04-by-hand-vs-ai/01-devops-with-ai": "b8561726d25e4171fb524542ff882659b55d7d1eb6119f5bd509f2b3bc3eb37d",
+    "02-ai-foundations/03-tm3-model-words": "897c21f8322a0caae0342b880478ad7bf693318c1b1111cdb2a0632a2746d62a",
+    "02-ai-foundations/04-tm4-talking-to-a-model": "1a9738ce0994b3d5c389ae3376090aff527c81f42ce79cc422279831b17ef6b1",
+    "02-ai-foundations/05-tm5-answer-quality": "2702711e1093157415ec36d61f91c226bca117fa61b89647dca315163a9f34ea",
+    "02-ai-foundations/07-tm7-embeddings-vectors": "d9130d19803834677840b9526434905de1f4945b48c30534fe556670f7336793",
+    "02-ai-foundations/10-tm10-agent-words": "1783ff9859d4c1842cdb45c8d897009b57f385b0303270b0228e430573aef778",
+    "05-agents-rag-ideas/19-agent-vs-chatbot": "4b9a6012747c8f7d38a3b2bf610a66adb98840e68dc3e4cdf52c196866fe3b38",
+    "20-mcp/01-m1-what-is-mcp": "c903b9c394c6d91b37183ac865d5a55306bbf56218e54169b9830b6632d6c77b",
+    "26-llmops/03-llmops-03-why-llmops": "dcff36f74ae10eac0008ee87d79b7f2d42c438ae080d225a90becf65fba9e796",
+    "assessment:module-1": "d0833afe1e40a0a24a88db8c62a73a4563cd5e5c4e32602edbef82bc37f2c848",
+    "assessment:scenario-first-ai-incident": "4823bd9569e190c7c39825f22e657f4497d578589e8ae1447d71b0b6650ba06c",
+    "assessment:module-2": "a3d7dee77984ee5403513f7e433f42284c47d5fdf2a2c32660437668154495bd",
+    "assessment:module-3": "ddf152f653bd08a371118a1b0d756fe815945b07044e7d369355b4e3c417257c",
+    "assessment:scenario-agent-or-chatbot": "40cbdea71033715d5155a941278f49eb5840b4c5f063cdfc5eefafdcea0c6448",
+    "assessment:final": "32f00ff5546bf2b0e531358d92f81af52c7afbe7982be85523756479a2ee1ce9"
+  },
+  "assessments": {
+    "module-1": "56e1968a-dab2-431e-b542-f1cb7868b786",
+    "scenario-first-ai-incident": "8d3aaffa-54b2-4d68-959e-2bc5665e2d86",
+    "module-2": "a3d50e80-a5b8-44ee-b51c-0658df0c693a",
+    "module-3": "bbf4aa81-2423-4a8d-835f-4bfd1ade984f",
+    "scenario-agent-or-chatbot": "3c3da68c-14f0-474d-9750-1d91f4f7c5b9",
+    "final": "88b12159-087a-4569-b07a-c6a190b426e3"
+  }
+}

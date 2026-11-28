@@ -1,0 +1,531 @@
+{
+  "files": {
+    "60c412129d69c484da92184e8fe2ad8b2cf973a74bd3659eb882f380e142675c": {
+      "kind": "video",
+      "assetId": "9232cb34-a5ef-44f6-99d7-4b1f5d9ded5e",
+      "name": "welcome-what-youll-learn-in-introduction-to-ai-for-devops.mp4",
+      "at": "2026-11-28T18:37:12.655Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "d5dd423a7ba0e3b5e833fb517bf4605980fcce7414505670a3be202b6b1bbc28": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/6d9df577-5456-4316-813b-8592d0d7dee5/welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
+      "name": "welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
+      "at": "2026-11-28T18:37:13.037Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "3ab7c2c9865971322f3d71ab0cda5c4634d21af29192057e0816026975e9ee5d": {
+      "kind": "video",
+      "assetId": "6c18b29b-7f8a-4fa8-8f7f-22c00a6d72d9",
+      "name": "how-computers-solved-problems-before-ai.mp4",
+      "at": "2026-11-28T18:37:15.248Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/d123da97-49b1-4953-a629-922ad065de3c/how-computers-solved-problems-before-ai-slides.pdf",
+      "name": "how-computers-solved-problems-before-ai-slides.pdf",
+      "at": "2026-11-28T18:37:15.554Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "00c4fc64969ed02d51ff297bd79c6083edf7c228a9b0abc741dee01c37d88143": {
+      "kind": "video",
+      "assetId": "eb58ce6f-45c1-4106-a656-b0ccc06360fd",
+      "name": "what-machine-learning-is-a-spam-filter-step-by-step.mp4",
+      "at": "2026-11-28T18:37:17.607Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "ad0f83d3b466eae5ed9a7ec7d9d6844471a08bb4b302fe948df458befc4a91bb": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/1b814479-fce5-4530-90d6-e4fcd4945b98/what-machine-learning-is-a-spam-filter-step-by-step-slides.pdf",
+      "name": "what-machine-learning-is-a-spam-filter-step-by-step-slides.pdf",
+      "at": "2026-11-28T18:37:17.908Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "97e1d01fb12b68d3fdcfd9ae0ff3def04c44fed9fe1e4ea90597730c8b11a176": {
+      "kind": "video",
+      "assetId": "2bf748b7-a011-4616-930f-eaa18c4485c1",
+      "name": "ai-machine-learning-deep-learning-and-generative-ai.mp4",
+      "at": "2026-11-28T18:37:21.258Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/8cf6bac7-feb0-410e-be1d-a10d58be3877/ai-machine-learning-deep-learning-and-generative-ai-slides.pdf",
+      "name": "ai-machine-learning-deep-learning-and-generative-ai-slides.pdf",
+      "at": "2026-11-28T18:37:21.562Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "c91ce9dae9816d8544d027689fcdba540cdc6ea5697f596be92994233b1bf496": {
+      "kind": "video",
+      "assetId": "764a2f75-33cf-4ce3-b5af-87f80034d720",
+      "name": "fix-a-3-am-outage-the-classic-way.mp4",
+      "at": "2026-11-28T18:37:26.775Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "6ae51ba70ddffcc72dc7bdd5835af763619c6198c1d82f9bba47d3f661786078": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/dcb3fba6-229c-4237-b71a-6847f476adfc/fix-a-3-am-outage-the-classic-way-slides.pdf",
+      "name": "fix-a-3-am-outage-the-classic-way-slides.pdf",
+      "at": "2026-11-28T18:37:27.269Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "d21e23ce71a4aa5c54142f4c264a84d999c1801e9970b5421893e84d748c263e": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/d4099c0b-60d9-4012-b94e-4401921794af/fix-a-3-am-outage-the-classic-way-lab.zip",
+      "name": "fix-a-3-am-outage-the-classic-way-lab.zip",
+      "at": "2026-11-28T18:37:27.408Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "482da7db5a2ef75465c1107d9f8442dd062f040d04c1700ff8585155fe571e05": {
+      "kind": "video",
+      "assetId": "f986c92c-227a-402b-80dd-a5e5bcaf0a44",
+      "name": "the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock.mp4",
+      "at": "2026-11-28T18:37:34.460Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "85a096562d3f3acb97a0b3d79aea2c4d7901c58e56a9bea9254fedb6f0ca3d34": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/b5cd17a4-c1eb-420c-aaa1-0b51739951ac/the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock-slides.pdf",
+      "name": "the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock-slides.pdf",
+      "at": "2026-11-28T18:37:34.884Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "48000586ebe3bf1ce32d9a56fe19a1f9023784db4375b0f18b32ba8626d81fc0": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/f8f95ae8-131a-4acc-8269-660e9914bb35/the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock-lab.zip",
+      "name": "the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock-lab.zip",
+      "at": "2026-11-28T18:37:35.020Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "ffdaf9cd2a0aefb59aa94e91865fa8a274ab1521cfc752201565921486d8fe86": {
+      "kind": "video",
+      "assetId": "eea545ab-5c43-464b-a430-6d28c331819d",
+      "name": "models-parameters-training-inference-and-model-cards.mp4",
+      "at": "2026-11-28T18:37:37.551Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "0b8759870863ffcd062d9faceafbab2affcf1382f3f1be639ba95a5ef3c27520": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/bfeac2b7-5af0-4ff6-9220-793bb67e15cc/models-parameters-training-inference-and-model-cards-slides.pdf",
+      "name": "models-parameters-training-inference-and-model-cards-slides.pdf",
+      "at": "2026-11-28T18:37:38.091Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "c00d39d1271d8c1fd4cd11343411ebb3a641c95f4380c13cf23204e3b1844604": {
+      "kind": "video",
+      "assetId": "f5f6ab1f-a687-42c5-a366-b512f77b80ed",
+      "name": "prompts-tokens-context-windows-and-temperature.mp4",
+      "at": "2026-11-28T18:37:40.592Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "d0f292fa1aa29c4b0ee9f5b0b4a847a739c3c25cb6bf2f7e0a075b5daf121853": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/f0559a06-12ff-4f6f-b94b-0ac96354c329/prompts-tokens-context-windows-and-temperature-slides.pdf",
+      "name": "prompts-tokens-context-windows-and-temperature-slides.pdf",
+      "at": "2026-11-28T18:37:41.060Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "f02a2341cf282519535d498c57ef25db59a813d9190092e29bd59d251f982576": {
+      "kind": "video",
+      "assetId": "46f475b6-b456-4e36-8d46-74cf60ff6de1",
+      "name": "hallucinations-grounding-and-judging-ai-answers.mp4",
+      "at": "2026-11-28T18:37:43.738Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "dc174e86fd53665693fdbd6af4ac9b297be3ca855aa50f001a57ceddae77624e": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/be9df767-103b-4fd7-993c-fff2b4c18c0d/hallucinations-grounding-and-judging-ai-answers-slides.pdf",
+      "name": "hallucinations-grounding-and-judging-ai-answers-slides.pdf",
+      "at": "2026-11-28T18:37:44.076Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "19a4494f73bbb7f3637f13d4e78739f349757db24247a86dd0f93313e8157cc7": {
+      "kind": "video",
+      "assetId": "4bb89083-9840-4765-885a-afcdc3d2a3db",
+      "name": "embeddings-and-vectors-matching-meaning-not-words.mp4",
+      "at": "2026-11-28T18:37:46.276Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "03d5204823a145071b66cfc47a370bb73792b1d18234d42c804885ef204dc35e": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/12d16197-a763-42c7-bb43-d185657bd5fc/embeddings-and-vectors-matching-meaning-not-words-slides.pdf",
+      "name": "embeddings-and-vectors-matching-meaning-not-words-slides.pdf",
+      "at": "2026-11-28T18:37:46.603Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "4d4f9dab231e27397375f9dd3540fb39262c5a1c7f1589e61fa2d766cc4542c8": {
+      "kind": "video",
+      "assetId": "c32b623e-743a-4ddb-980f-a625a7156ced",
+      "name": "ai-agents-tools-the-agent-loop-memory-and-guardrails.mp4",
+      "at": "2026-11-28T18:37:49.327Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "8d59395c83d17bc058992db030e6d7fcfc62071ffb1f2aae4cd965970af7f2cc": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/65111343-4c1a-408a-9637-4d3f6085dc5e/ai-agents-tools-the-agent-loop-memory-and-guardrails-slides.pdf",
+      "name": "ai-agents-tools-the-agent-loop-memory-and-guardrails-slides.pdf",
+      "at": "2026-11-28T18:37:49.625Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "740fcd8ea8ed17cb5e95c18d6d7d3994aef9a78a61f2fb73e8179fbb1d5d4e95": {
+      "kind": "video",
+      "assetId": "a7c31a81-9c9a-4b28-a6c5-26633295b45a",
+      "name": "ai-chatbot-versus-ai-agent-side-by-side.mp4",
+      "at": "2026-11-28T18:37:59.479Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "72ab4e70f4d2b15290a1bbc53915a55ac8673f139dc6374a34487edb4aa16c27": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/ee8ce3bf-af47-4308-9087-9d94955244d6/ai-chatbot-versus-ai-agent-side-by-side-slides.pdf",
+      "name": "ai-chatbot-versus-ai-agent-side-by-side-slides.pdf",
+      "at": "2026-11-28T18:38:00.072Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "def0dad5315f77c3188561ac59eced56d91af0a297c728b4bbb505dbe6324484": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/e8db8a29-60f5-4243-bb3f-45038da499ed/ai-chatbot-versus-ai-agent-side-by-side-lab.zip",
+      "name": "ai-chatbot-versus-ai-agent-side-by-side-lab.zip",
+      "at": "2026-11-28T18:38:00.207Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "4807fd9ca3d52e9a2ab861d6d855db3762ca986fb3591ad2282b64062b950250": {
+      "kind": "video",
+      "assetId": "b229dbc0-ee23-47ca-b350-3ca313af03fc",
+      "name": "what-mcp-is-and-why-every-platform-adopted-it.mp4",
+      "at": "2026-11-28T18:38:03.967Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "9aa8d3dec4d5fc9194f1be7de23d3aa0140c701b78625f23008662caebd73c6a": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/b9fc17f0-b902-4c3e-9224-46428d7f2821/what-mcp-is-and-why-every-platform-adopted-it-slides.pdf",
+      "name": "what-mcp-is-and-why-every-platform-adopted-it-slides.pdf",
+      "at": "2026-11-28T18:38:04.260Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "82e7e3c90802ef10e6aa97c3f2bb83069e44279c77e7f924346a36ef21e35687": {
+      "kind": "video",
+      "assetId": "863663c3-4c07-44f1-8fa8-f88cc0eabbda",
+      "name": "what-llmops-is-and-why-your-next-ai-app-needs-it.mp4",
+      "at": "2026-11-28T18:38:07.102Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "6b2c6e5b0df9d502da42350b445018e7e41db8b64dcf4d9e2f8a05eea59952ca": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/b3b9e3ea-77c2-41e6-b704-6de78723654f/what-llmops-is-and-why-your-next-ai-app-needs-it-slides.pdf",
+      "name": "what-llmops-is-and-why-your-next-ai-app-needs-it-slides.pdf",
+      "at": "2026-11-28T18:38:07.366Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/9812de14-ca19-40d6-ae7a-7d4e83375616/what-llmops-is-and-why-your-next-ai-app-needs-it-lab.zip",
+      "name": "what-llmops-is-and-why-your-next-ai-app-needs-it-lab.zip",
+      "at": "2026-11-28T18:38:07.492Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "9d7ee135d70e4e5416d1b80a58c1b039c95831faffe150545ff61eeeb18af463": {
+      "kind": "video",
+      "assetId": "5a49170f-2cc8-491a-8d91-6edc5e2042b7",
+      "name": "your-next-step-in-ai-powered-devops.mp4",
+      "at": "2026-11-28T18:38:09.033Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "370dcdeee19eee0c17419adaccbeec697027a0579889963ab542aeacbbe78837": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/b60a0b6c-21b8-4325-bf17-a072b6f14f4a/resources/f3d37cf7-005d-47db-b6a8-b3a16cc9df57/your-next-step-in-ai-powered-devops-slides.pdf",
+      "name": "your-next-step-in-ai-powered-devops-slides.pdf",
+      "at": "2026-11-28T18:38:09.302Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "312b6277dadcc291bb7c6f1ed4c50a28245a7de4b598b172a37099ba84c4e434": {
+      "kind": "video",
+      "assetId": "53b39eeb-fdb8-4e88-9555-b99166255f7f",
+      "name": "welcome-what-youll-build-in-this-course.mp4",
+      "at": "2026-11-28T18:38:28.096Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "processing"
+    },
+    "e3ee99c05ba55f8466ba0c9c2f3a1125955665ece55a1b99e6ca5fc90cab364c": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/c60d76b2-ac5a-4bb6-a1f1-9f2733cc2cdf/welcome-what-youll-build-in-this-course-slides.pdf",
+      "name": "welcome-what-youll-build-in-this-course-slides.pdf",
+      "at": "2026-11-28T18:38:28.502Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "c114ff3f7b157da6407fcbacda9107015a94f2002807e1d0460d101e6528c71b": {
+      "kind": "video",
+      "assetId": "54564ffd-a5fa-4fd9-a4c8-4600bbe66d61",
+      "name": "how-n8n-and-mattermost-work-together-for-devops.mp4",
+      "at": "2026-11-28T18:38:32.209Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "processing"
+    },
+    "a427dae1d6ddf632f0d7f74f886079599b97313bbff64d9b5b3cc38b35ea13de": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/4c92bc1c-1529-4ded-ab22-99ed8c4491fd/how-n8n-and-mattermost-work-together-for-devops-slides.pdf",
+      "name": "how-n8n-and-mattermost-work-together-for-devops-slides.pdf",
+      "at": "2026-11-28T18:38:32.651Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "b648c562fe50ee561c812d0bc74fd1028d5ce0f6080f4b8cd3285341455efbc1": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/6407d85b-6f4d-40ac-a8b2-7fadafa202ca/how-n8n-and-mattermost-work-together-for-devops-lab.zip",
+      "name": "how-n8n-and-mattermost-work-together-for-devops-lab.zip",
+      "at": "2026-11-28T18:38:32.789Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "4305f4ee1c2e6c2d829c77e1ccca21e87f139eb047f7ae90827ca06e31dbdfe7": {
+      "kind": "video",
+      "assetId": "e5a0671c-7ff4-4d3b-82f1-f3a6edc07f7e",
+      "name": "deploy-n8n-and-mattermost-with-docker-compose.mp4",
+      "at": "2026-11-28T18:38:41.640Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "processing"
+    },
+    "7e20db712de27e1b1f91c886058c84f031d14f7fb5561e85efef4e6fbe024976": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/9f277031-7cd3-4318-ade1-8f485f237370/deploy-n8n-and-mattermost-with-docker-compose-slides.pdf",
+      "name": "deploy-n8n-and-mattermost-with-docker-compose-slides.pdf",
+      "at": "2026-11-28T18:38:42.180Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "34ae5b45c8fedf2226a8c7c5402d9d92ccb32b8bdb3286a618d0ec9037e77817": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/aa99ccf7-7c38-4a9f-80d1-4acb7e52120d/deploy-n8n-and-mattermost-with-docker-compose-lab.zip",
+      "name": "deploy-n8n-and-mattermost-with-docker-compose-lab.zip",
+      "at": "2026-11-28T18:38:42.319Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "c5b6ffaa8f5b49eb04b63d2d6d4f08ecf2b26f2c19d4199eb13003ea11aadf5b": {
+      "kind": "video",
+      "assetId": "38b49c10-a0fb-4d70-9fbf-450fea2a562a",
+      "name": "set-up-mattermost-channels-and-incoming-webhooks.mp4",
+      "at": "2026-11-28T18:38:52.249Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "processing"
+    },
+    "8bc0acfcc3ee801ef79032b393f3c8da21700e7c627a404df9bd5a8a66868016": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/e81e6142-c7d5-48a7-9d2e-7ae7ccd01718/set-up-mattermost-channels-and-incoming-webhooks-slides.pdf",
+      "name": "set-up-mattermost-channels-and-incoming-webhooks-slides.pdf",
+      "at": "2026-11-28T18:38:52.675Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "70096e2f43423ed0837b5cb235b6bd3e66ecc391026424990c71cab7902bdf77": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/22adf5f4-b024-4d94-aec0-5fe2e3c97cce/set-up-mattermost-channels-and-incoming-webhooks-lab.zip",
+      "name": "set-up-mattermost-channels-and-incoming-webhooks-lab.zip",
+      "at": "2026-11-28T18:38:52.773Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "2ce4efeeb5a0f92f94b5c24f220f15d6c9fc318dfb81df63076b62a4cbdecd35": {
+      "kind": "video",
+      "assetId": "ff6e51ff-574e-4814-913e-c8a6dbd1902f",
+      "name": "tour-n8n-and-build-your-first-workflows.mp4",
+      "at": "2026-11-28T18:38:58.906Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "processing"
+    },
+    "7cf988f5b54e3c0776c4b175cf8a44e815c4e48367e41265de13b1d16f3b940b": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/b1125d75-0c7e-46ec-98b3-81ece2b3a10c/tour-n8n-and-build-your-first-workflows-slides.pdf",
+      "name": "tour-n8n-and-build-your-first-workflows-slides.pdf",
+      "at": "2026-11-28T18:38:59.282Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "ae425722190233a65efd7d22e0d18ab90afaddbe7115b9891b71603f5ab282d9": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/6e6b82fa-c3b4-4921-8a0f-e3614d74bf7b/tour-n8n-and-build-your-first-workflows-lab.zip",
+      "name": "tour-n8n-and-build-your-first-workflows-lab.zip",
+      "at": "2026-11-28T18:38:59.356Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "8ab27bce4ba5a58af498d977f4c2cf61b4a6ea74b819b3d4359dcc5b03207045": {
+      "kind": "video",
+      "assetId": "c90946ac-3e3a-48c2-a58a-50beebaa45ba",
+      "name": "run-the-lab-on-an-aws-vm-with-terraform.mp4",
+      "at": "2026-11-28T18:39:05.516Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "processing"
+    },
+    "b02c7e0be8b99b75d54d20c7664b482de47108f9e000d6b87e59c86fadb1454e": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/b5d0811a-a8e4-4249-a16f-33e88cc8703f/run-the-lab-on-an-aws-vm-with-terraform-slides.pdf",
+      "name": "run-the-lab-on-an-aws-vm-with-terraform-slides.pdf",
+      "at": "2026-11-28T18:39:06.027Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "8209bca8b06f82a26d71964b8ad2f5a38cb254b09c6cc1e2d321c36fc499044a": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/956acf5f-caf8-43ad-a99b-e7fd2d8f5ac7/run-the-lab-on-an-aws-vm-with-terraform-lab.zip",
+      "name": "run-the-lab-on-an-aws-vm-with-terraform-lab.zip",
+      "at": "2026-11-28T18:39:06.145Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "c694d668833043d9653d647612ac6a19f3aa70419f1e9e887150257dfc7f5b2b": {
+      "kind": "video",
+      "assetId": "975618df-e096-4fcc-8c58-68ecc2c18bcf",
+      "name": "n8n-vocabulary-workflows-triggers-nodes-and-executions.mp4",
+      "at": "2026-11-28T18:39:11.119Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "processing"
+    },
+    "8eab41adbc9b2f15a96589de73b086ac14bac637af067e5c275b02818624ff45": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/0688c799-ff36-4abb-a32a-dc2debe2304d/n8n-vocabulary-workflows-triggers-nodes-and-executions-slides.pdf",
+      "name": "n8n-vocabulary-workflows-triggers-nodes-and-executions-slides.pdf",
+      "at": "2026-11-28T18:39:11.519Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "dac37cd4e911e7bbdfe2685c45684c7860469b4cf2894dc3886c870ad7ca582e": {
+      "kind": "video",
+      "assetId": "e03c3689-b116-4b34-a8fd-f00e359e4890",
+      "name": "send-deployment-notifications-from-your-ci-pipeline.mp4",
+      "at": "2026-11-28T18:39:18.547Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "processing"
+    },
+    "0141c8c90c7cca27a5d5b49b369531c5f68ffe75478c1648c00bc2662c5bd0b5": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/4e6991d5-bea7-4966-bfaa-03c88a8c2c1c/send-deployment-notifications-from-your-ci-pipeline-slides.pdf",
+      "name": "send-deployment-notifications-from-your-ci-pipeline-slides.pdf",
+      "at": "2026-11-28T18:39:19.140Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "a9c3c7a1fcaf2f7b55a45fe1b0e6b1bda1cb1cbb0ebe4c79d36f21776c74cc1d": {
+      "kind": "resource",
+      "storageKey": "instructors/184e27e0-155f-4038-a308-d228547f3dd2/courses/eda626fb-ac88-482f-8cd4-1a3953eb50c6/resources/e9f745a0-3739-456f-b47a-1869be186d49/send-deployment-notifications-from-your-ci-pipeline-lab.zip",
+      "name": "send-deployment-notifications-from-your-ci-pipeline-lab.zip",
+      "at": "2026-11-28T18:39:19.289Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    }
+  }
+}

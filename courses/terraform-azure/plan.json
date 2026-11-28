@@ -200,8 +200,7 @@
         {
           "folder": "27-terraform-shared/12-tf-input-variables-types-tfvars-files",
           "title": "Input variables, types and .tfvars files",
-          "summary": "Declare variables with type, default and description, pass values with -var, -var-file and TF_VAR_ and explain variable precedence.",
-          "planned": true
+          "summary": "Declare variables with type, default and description, pass values with -var, -var-file and TF_VAR_ and explain variable precedence."
         },
         {
           "folder": "27-terraform-shared/13-tf-locals",
