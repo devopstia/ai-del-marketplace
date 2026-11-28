@@ -245,4 +245,32 @@ describe('e2e: Coming soon courses and the launch waitlist', () => {
     // After launch, the published page has no roadmap or waitlist.
     expect((await request(app.getHttpServer()).get(`/api/courses/${c.slug}`).expect(200)).body.roadmap).toEqual([]);
   });
+
+  it('planned lessons: real lesson rows shown as Coming soon; launch waits until every lesson has its video', async () => {
+    if (!available) return;
+    const boss = await person('boss5@soon-e2e.example', ['student', 'admin', 'super_admin']);
+    const { course: c } = await planned(4999);
+    const s = await prisma.section.create({ data: { courseId: c.id, title: 'Module 1: Get started', position: 0 } });
+    const intro = await prisma.lecture.create({ data: { sectionId: s.id, title: 'K9s in 4 minutes', position: 0, type: 'video', summary: 'Why engineers live in K9s', isPreview: true } });
+    const later = await prisma.lecture.create({ data: { sectionId: s.id, title: 'Install and start the lab', position: 1, type: 'video', summary: 'One script' } });
+    await boss.send('post', `/api/admin/courses/${c.id}/coming-soon`, { on: true }).expect(200); // the lessons are the plan
+    const page = (await request(app.getHttpServer()).get(`/api/courses/${c.slug}`).expect(200)).body;
+    expect(page.curriculum[0].lectures.map((l: any) => [l.title, l.planned, l.isPreview])).toEqual([['K9s in 4 minutes', true, false], ['Install and start the lab', true, false]]);
+    expect(page.totals.plannedLectures).toBe(2);
+    expect((await boss.send('post', `/api/admin/courses/${c.id}/publish`, {}).expect(409)).body.error.code).toBe('lessons_missing_video');
+
+    // The intro is recorded: its video goes into the SAME lesson (same id), which stops being planned and can preview.
+    const owner = await prisma.user.findUniqueOrThrow({ where: { id: c.instructorId } });
+    const v1 = await prisma.videoAsset.create({ data: { ownerId: owner.id, status: 'ready', durationSec: 240 } });
+    await prisma.lecture.update({ where: { id: intro.id }, data: { videoAssetId: v1.id, durationSec: 240 } });
+    const after = (await request(app.getHttpServer()).get(`/api/courses/${c.slug}`).expect(200)).body;
+    expect(after.curriculum[0].lectures.map((l: any) => [l.id, l.planned, l.isPreview])).toEqual([[intro.id, false, true], [later.id, true, false]]);
+    await boss.send('post', `/api/admin/courses/${c.id}/publish`, {}).expect(409);
+    const v2 = await prisma.videoAsset.create({ data: { ownerId: owner.id, status: 'ready', durationSec: 480 } });
+    await prisma.lecture.update({ where: { id: later.id }, data: { videoAssetId: v2.id, durationSec: 480 } });
+    await boss.send('post', `/api/admin/courses/${c.id}/publish`, {}).expect(200);
+    const live = (await request(app.getHttpServer()).get(`/api/courses/${c.slug}`).expect(200)).body;
+    expect(live.status).toBe('published');
+    expect(live.curriculum[0].lectures.every((l: any) => l.planned === false)).toBe(true);
+  });
 });

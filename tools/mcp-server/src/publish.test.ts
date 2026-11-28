@@ -313,11 +313,27 @@ test('coming soon: the roadmap is checked like the API does, and a coming-soon p
   assert.ok(roadmapErrors(Array.from({ length: 41 }, () => ({ module: 'M', lessons: [] }))).length);
   const empty = basePlan([]) as CoursePlan;
   empty.course.comingSoon = true;
-  assert.ok(validatePlan(empty).errors.some((e) => e.includes('comingSoon needs a roadmap')));
+  assert.ok(validatePlan(empty).errors.some((e) => e.includes('comingSoon needs its lessons')));
   empty.roadmap = [{ module: 'Module 1: Get started', lessons: ['Install'] }];
   assert.deepEqual(validatePlan(empty).errors, []);
 });
 
 test('share templates: the Terraform and K9s banners chosen by the owner are accepted', () => {
   for (const t of ['terraform-aws', 'terraform-azure', 'k9s-orange']) assert.ok(SHARE_TEMPLATES.includes(t), t);
+});
+
+test('planned lessons: only in Coming soon courses; a missing folder is not a problem for them', async () => {
+  const p = basePlan([{ title: 'Module 1', lessons: [{ folder: '28-k9s/00-intro', title: 'Intro' }] }]) as CoursePlan;
+  (p.sections[0]!.lessons[0] as { planned?: boolean }).planned = true;
+  assert.ok(validatePlan(p).errors.some((e) => e.includes('only for Coming soon')));
+  p.course.comingSoon = true;
+  assert.deepEqual(validatePlan(p).errors, []);
+  const r = await publish(await (async () => {
+    const d = await mkdtemp(join(tmpdir(), 'plan-'));
+    await mkdir(join(d, 'k9s'));
+    await writeFile(join(d, 'k9s', 'plan.json'), JSON.stringify({ ...p, sourceDir: join(d, 'videos') }));
+    return join(d, 'k9s', 'plan.json');
+  })(), { dryRun: true, log: () => {} });
+  assert.ok('dryRun' in r);
+  assert.deepEqual((r as { issues: string[] }).issues.filter((i) => i.includes('folder not found') || i.includes('no video')), []);
 });

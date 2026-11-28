@@ -20,14 +20,24 @@ type Row = { id: string; slug: string; title: string; status: string };
 
 test.describe.serial("coming soon", () => {
   let course: Row | null = null;
+  /** When the stack's only candidates are already Coming soon, the test borrows one and restores it at the end. */
+  let restore: { roadmap: unknown } | null = null;
 
   test("a super admin shows a planned course as Coming soon with its plan", async ({ page }) => {
     const apiBase = watchApiBase(page);
     await login(page, USERS.admin, undefined, "/admin/courses");
     await expect.poll(apiBase).not.toBe("");
-    const rows = (await call<{ items: Row[] }>(page, apiBase(), "GET", "/admin/courses?status=draft&pageSize=50")).json.items ?? [];
-    course = rows[0] ?? null;
-    test.skip(!course, "no draft course on this stack to show as Coming soon");
+    const drafts = (await call<{ items: Row[] }>(page, apiBase(), "GET", "/admin/courses?status=draft&pageSize=24")).json.items ?? [];
+    course = drafts[0] ?? null;
+    if (!course) {
+      const soon = (await call<{ items: Row[] }>(page, apiBase(), "GET", "/admin/courses?status=coming_soon&pageSize=24")).json.items ?? [];
+      course = soon[0] ?? null;
+      if (course) {
+        restore = { roadmap: (await call<{ roadmap: unknown }>(page, apiBase(), "GET", `/admin/courses/${course.id}/coming-soon`)).json.roadmap };
+        expect((await call(page, apiBase(), "POST", `/admin/courses/${course.id}/coming-soon`, { on: false })).status).toBe(200);
+      }
+    }
+    test.skip(!course, "no draft or Coming soon course on this stack");
     await page.goto(`/admin/courses/${course!.id}`);
     const box = page.getByTestId("coming-soon-admin");
     await expect(box).toBeVisible();
@@ -42,8 +52,8 @@ test.describe.serial("coming soon", () => {
     await expect(card.getByTestId("coming-soon-badge")).toBeVisible();
     await page.goto(`/courses/${course!.slug}`);
     await expect(visible(page, "coming-soon-card")).toBeVisible();
-    await expect(page.getByTestId("course-roadmap")).toContainText("Module 2: Troubleshoot");
-    await expect(page.getByTestId("course-roadmap")).toContainText("Planned");
+    // The plan: the full curriculum (planned lessons marked Coming soon) or, for a course with no lessons yet, the roadmap.
+    await expect(page.getByTestId("soon-progress").or(page.getByTestId("course-roadmap"))).toBeVisible();
     await expect(page.getByTestId("add-to-cart")).toHaveCount(0);
     await expect(page.getByTestId("buy-now")).toHaveCount(0);
     await expect(page.locator("#reviews")).toHaveCount(0);
@@ -71,12 +81,16 @@ test.describe.serial("coming soon", () => {
     await expect(visible(page, "coming-soon-card").getByTestId("notify-button")).toBeVisible();
   });
 
-  test("clean-up: back to draft, off the catalogue", async ({ page }) => {
+  test("clean-up: back to draft, off the catalogue (a borrowed course gets its plan back)", async ({ page }) => {
     test.skip(!course, "no Coming soon course");
     const apiBase = watchApiBase(page);
     await login(page, USERS.admin, undefined, "/admin/courses");
     await expect.poll(apiBase).not.toBe("");
     expect((await call(page, apiBase(), "POST", `/admin/courses/${course!.id}/coming-soon`, { on: false })).status).toBe(200);
+    if (restore) {
+      expect((await call(page, apiBase(), "POST", `/admin/courses/${course!.id}/coming-soon`, { on: true, roadmap: restore.roadmap })).status).toBe(200);
+      return;
+    }
     // Signed out, a draft is not public any more.
     await logout(page);
     const out = await page.goto(`/courses/${course!.slug}`);

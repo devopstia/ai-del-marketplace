@@ -193,3 +193,6 @@ Launch = Super Admin › Courses › the course › Coming soon › Launch now (
 Covers: free courses carry the FREE COURSE tag (owner 2026-11-28). Categories: `infrastructure-as-code` (Terraform
 covers `editorial-terraform-aws/-azure`, set per course), `kubernetes` (K9s: cover `blueprint-k9s-orange`, banner
 `k9s-orange`, also the default banner of that category while it holds only K9s).
+Planned lessons (owner 2026-11-28): plan lessons `{ folder, title, summary, planned: true }` are created as real lessons
+before their folder exists; the run that finds the video attaches it, with its materials, to the same lesson id. Launch
+needs every lesson's video.

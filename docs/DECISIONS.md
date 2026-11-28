@@ -309,3 +309,9 @@ screen). docs/CERTIFICATES.md › Course completion, AGENTS rule 31.
   clearly labelled Coming soon.
 - Waitlist with double opt-in for guests, hashed tokens, one launch email per entry (claimed row by row + dedupe key).
 - FREE COURSE cover tag for free courses (owner said yes); RENDER_VERSION r2.
+- Planned lessons are derived (a video lesson without its video in a Coming soon course) rather than a new column: no
+  migration, nothing to keep in sync, and the publish check ("every video lesson has its video") enforces the rule that a
+  published course never shows an empty lesson.
+- Email job ids: BullMQ refuses custom ids with ":" unless they split into exactly 3 parts, so keys like
+  `nudge:<step>:<user>:<course>`, `receipt-resend:<order>:<ms>` and the certificate resend `completed:<id>:resend:<n>`
+  failed to queue ("email enqueue failed" in the log; the email was never sent). Fixed centrally in `mailJobId`.

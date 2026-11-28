@@ -29,11 +29,24 @@ admin launches it.
   draft, or launches it. The studio edits its fields and lessons directly (as for a draft); recorded lessons appear on
   the public page as they are uploaded.
 
-## Roadmap
+## Planned lessons (owner 2026-11-28, "course planning and progressive content development")
+
+A planned course is created **in full** in advance: every module and every lesson exists as a real lesson row with its
+title and summary. In a Coming soon course, a video lesson whose video hasn't arrived yet is a **planned lesson**
+(derived, no extra column: `type = video` and no `videoAssetId`): the curriculum shows it with "Coming soon", it is
+never playable and never a free preview (the API forces `isPreview: false` and sends `planned: true`). When the video
+is delivered, the publisher attaches it, with captions, slides, lab and quiz, to **that same lesson** (same id, recorded
+in `state.<env>.json`), so the course structure is never recreated. Recorded lessons can be free previews.
+`totals.plannedLectures` counts what is still missing.
+
+Launch (Coming soon → Published) is refused while any video lesson has no video (`409 lessons_missing_video`): a
+published course never shows an empty lesson. Planned lessons exist only in Coming soon courses (the publisher refuses
+`planned: true` without `course.comingSoon`).
+
+## Roadmap (optional, older plans)
 
 `courses.roadmap` (JSON): `[{ "module": "Module 1: Get started", "lessons": ["…", "…"] }]`, up to 40 modules of up to 80
-lesson titles. Text only: it never creates lessons (no empty placeholders, rule 30). A roadmap title that matches a real
-lesson's title is shown as Recorded. Kept after launch but not shown.
+lesson titles. Text only, shown only while the course has no lessons at all; plans now use planned lessons instead.
 
 ## Notify me (the waitlist)
 
@@ -64,9 +77,11 @@ crash halfway never emails anyone twice. Launch needs at least one lesson (the e
 
 ## Publisher (tools/mcp-server)
 
-Plan fields: `course.comingSoon: true` and a top-level `roadmap`. Session mode only (super admin). Idempotent: the course
-is switched to Coming soon once (never a published course), and the roadmap is replaced only when it changed. The
-publisher never launches a course. `sections` hold only recorded lessons; a plan with zero sections is fine (K9s).
+Plan fields: `course.comingSoon: true`, and lessons `{ folder, title, summary, planned: true }` for the ones not recorded
+yet (their folder may not exist: not an error). Session mode only (super admin). Idempotent: the course is switched to
+Coming soon once (never a published course); a planned lesson is created once and filled in place when its folder gets
+a video (the run logs "recorded now"). A lesson without a video that isn't marked planned is reported. The publisher
+never launches a course. The optional top-level `roadmap` is still accepted.
 
 ## API
 

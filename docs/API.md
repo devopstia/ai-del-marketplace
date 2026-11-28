@@ -569,3 +569,7 @@ Nadia: `n8n-automation-for-devops-teams`, `aiops-monitoring-and-incident-respons
   launch = `POST /api/admin/courses/:id/publish` (one email per confirmed entry).
 - Catalogue: course cards carry `comingSoon`; the course detail carries `status` and `roadmap`. `GET /api/admin/courses`
   accepts `status=coming_soon` and returns `waitlist` per row.
+- Planned lessons: in a Coming soon course's detail, a video lesson without its video has `planned: true` (and
+  `isPreview: false`); `totals.plannedLectures` counts them. `POST /api/admin/courses/:id/publish` answers
+  `409 lessons_missing_video` while any video lesson has no video.
+- Email dedupe keys may contain any number of ":"; the queue maps them to a valid BullMQ id (`mailJobId`, common/jobs.ts).

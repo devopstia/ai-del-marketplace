@@ -282,14 +282,14 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     captions and sends weak quizzes back. Expanding a quiz keeps past attempts and progress.
 
 39. **Coming soon courses** (owner 2026-11-28: "Courses that are already planned should be seen at the frontend as coming
-    soon"; docs/COMING_SOON.md). Every planned course is listed on /courses from its plan (`course.comingSoon: true` +
-    `roadmap`) with the label "Coming soon · being recorded", its planned modules and lessons, the recorded lessons so far
-    and "Notify me", until a super admin launches it (publish). Status `coming_soon`: every purchase, cart, checkout,
-    enrolment, review, certificate and paid-content path requires `published`, so they are refused by default; never add
-    a buy/enrol path that accepts it. No sale or "New" mark, the planned price shown as "Launch price", no reviews or
-    FAQ section, recommendations never suggest it. "Notify me": one click signed in, double opt-in by email for guests,
-    tokens hashed, a stop link in every email, ONE launch email per confirmed entry (notifiedAt + dedupe key, audited).
-    The roadmap is text only: never create empty placeholder lessons. Only a super admin shows, edits or launches it.
+    soon"; docs/COMING_SOON.md). A planned course is created in full in advance (every module and lesson title, from its
+    plan: `course.comingSoon: true`, lessons `planned: true` until recorded) and listed on /courses as "Coming soon ·
+    being recorded"; videos and materials are added into the SAME lessons as they arrive. Status `coming_soon`: every
+    purchase, cart, checkout, enrolment, review, certificate and paid-content path requires `published`, so they are
+    refused by default; never add a buy/enrol path that accepts it. Planned lessons are never playable or previews and
+    exist only in Coming soon courses; launch (publish) is refused until every lesson has its video. "Notify me": one
+    click signed in, double opt-in for guests, hashed tokens, a stop link in every email, ONE launch email per entry.
+    Only a super admin shows, edits or launches it.
 
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).

@@ -108,24 +108,17 @@ export default async function CoursePage({ params }: { params: Promise<{ slug: s
             </section>
           ) : null}
 
-          {soon ? (
-            <>
-              {c.roadmap.length ? (
-                <section className="mt-12" aria-labelledby="roadmap-h">
-                  <h2 id="roadmap-h" className="mb-4 font-display text-2xl font-extrabold">The plan</h2>
-                  <Roadmap roadmap={c.roadmap} sections={c.sections} />
-                </section>
-              ) : null}
-              {c.sections.some((s) => s.lectures.length) ? (
-                <section className="mt-12">
-                  <h2 className="mb-4 font-display text-2xl font-extrabold">Recorded so far</h2>
-                  <Curriculum sections={c.sections} />
-                </section>
-              ) : null}
-            </>
+          {soon && !c.sections.some((s) => s.lectures.length) ? (
+            c.roadmap.length ? (
+              <section className="mt-12" aria-labelledby="roadmap-h">
+                <h2 id="roadmap-h" className="mb-4 font-display text-2xl font-extrabold">The plan</h2>
+                <Roadmap roadmap={c.roadmap} sections={c.sections} />
+              </section>
+            ) : null
           ) : (
             <section className="mt-12">
               <h2 className="mb-4 font-display text-2xl font-extrabold">Course content</h2>
+              {soon ? <p className="-mt-2 mb-4 text-sm text-ink-2" data-testid="soon-progress">The whole course is planned below. Lessons marked Coming soon are being recorded; the others are ready.</p> : null}
               <Curriculum sections={c.sections} />
             </section>
           )}

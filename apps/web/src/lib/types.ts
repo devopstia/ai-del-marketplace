@@ -111,6 +111,10 @@ export interface LectureOutline {
   type: "video" | "article" | "quiz";
   durationSec: number;
   isPreview: boolean;
+  /** Coming soon course: the lesson exists (title, summary) but its video isn't recorded yet. Never playable. */
+  planned?: boolean;
+  /** One line on what the lesson covers. */
+  summary?: string;
   position?: number;
   completed?: boolean;
   positionSec?: number;

@@ -222,6 +222,7 @@ export class CatalogueService {
       quizzes: lectures.filter((l) => l.quiz).length,
       resources: labFiles.length,
       captionedLectures: lectures.filter((l) => l.videoAsset?.captionsKey).length,
+      plannedLectures: c.status === 'coming_soon' ? lectures.filter((l) => l.type === 'video' && !l.videoAssetId).length : 0,
       durationSec: card.totalDurationSec,
     };
     return {
@@ -256,7 +257,9 @@ export class CatalogueService {
       curriculum: c.sections.map((s) => ({
         id: s.id,
         title: s.title,
-        lectures: s.lectures.map(({ resources, quiz, videoAsset, videoAssetId: _asset, ...l }) => ({ ...l, resourceCount: resources.length, hasQuiz: !!quiz, hasCaptions: !!videoAsset?.captionsKey })),
+        // Planned lesson (owner 2026-11-28, docs/COMING_SOON.md): in a Coming soon course, a video lesson whose video
+        // hasn't arrived yet. Shown with its title and summary as "Coming soon", never playable.
+        lectures: s.lectures.map(({ resources, quiz, videoAsset, videoAssetId, ...l }) => ({ ...l, resourceCount: resources.length, hasQuiz: !!quiz, hasCaptions: !!videoAsset?.captionsKey, planned: c.status === 'coming_soon' && l.type === 'video' && !videoAssetId, ...(c.status === 'coming_soon' && l.type === 'video' && !videoAssetId ? { isPreview: false } : {}) })),
       })),
       viewer: viewerState,
       // "Continue your learning journey" (owner 2026-11-28): published related courses only; `owned` only for a signed-in viewer.

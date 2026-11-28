@@ -31,6 +31,18 @@ export interface EmailJob {
   track?: { certificateId: string };
 }
 
+/**
+ * The BullMQ job id of an email's dedupe key. BullMQ refuses a custom id containing ":" unless it has exactly two
+ * (bullmq classes/job.js: "Custom Id cannot contain :"), so a key such as `nudge:<step>:<user>:<course>` or
+ * `completed:<id>:resend:<n>` used to fail to queue (logged as "email enqueue failed", the email never sent). The first
+ * part keeps its colon (ids that already worked, e.g. `mail:receipt:<id>`, are unchanged); later colons become "|".
+ */
+export function mailJobId(dedupeKey: string): string {
+  const i = dedupeKey.indexOf(':');
+  if (i < 0) return `mail:${dedupeKey}:-`;
+  return `mail:${dedupeKey.slice(0, i)}:${dedupeKey.slice(i + 1).replace(/:/g, '|')}`;
+}
+
 /** Thin wrapper over BullMQ so services (and tests) don't depend on queue internals. */
 @Injectable()
 export class JobsService {
@@ -101,7 +113,7 @@ export class JobsService {
   /** Queues an email; true when queued (or already queued under the same dedupe key). Never throws. */
   async sendEmail(job: EmailJob): Promise<boolean> {
     try {
-      await this.email.add('send', job, { attempts: EMAIL_ATTEMPTS, backoff: { type: 'exponential', delay: 30_000 }, removeOnComplete: 5000, removeOnFail: 5000, ...(job.dedupeKey ? { jobId: `mail:${job.dedupeKey}` } : {}) });
+      await this.email.add('send', job, { attempts: EMAIL_ATTEMPTS, backoff: { type: 'exponential', delay: 30_000 }, removeOnComplete: 5000, removeOnFail: 5000, ...(job.dedupeKey ? { jobId: mailJobId(job.dedupeKey) } : {}) });
       return true;
     } catch (e) {
       // Email is best effort: never fail a business action because the queue is down.

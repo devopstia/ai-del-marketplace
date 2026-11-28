@@ -19,7 +19,11 @@ import { assessmentFiles, probeSeconds, readQuizFile, sha256Text, type BankSetti
 
 // ---------- plan ----------
 export type LessonRole = 'intro' | 'lesson' | 'vocabulary' | 'project' | 'conclusion';
-export interface LessonPlan { folder: string; title: string; summary?: string; preview?: boolean; role?: LessonRole; /** Short name for its quiz row ("Quiz: <short>"); default: the title up to its first colon. */ short?: string }
+export interface LessonPlan { folder: string; title: string; summary?: string; preview?: boolean; role?: LessonRole; /** Short name for its quiz row ("Quiz: <short>"); default: the title up to its first colon. */ short?: string;
+  /** Coming soon courses only (owner 2026-11-28, docs/COMING_SOON.md): the lesson exists on the site with its title and
+   *  summary before its video is recorded. When the folder gets its video, the next run attaches it to the SAME lesson
+   *  (same id) and it stops being planned. */
+  planned?: boolean }
 /**
  * A text lesson written in the plan (owner 2026-11-27: the free gateway course ends with a "your next step" lesson).
  * Kept in `state.articles[key]`; `{{course:<plan-slug>}}` in `articleMd` becomes that course's public URL.
@@ -317,7 +321,8 @@ export function validatePlan(plan: CoursePlan): { errors: string[]; warnings: st
   }
   for (const r of plan.related ?? []) if (r.label && !RELATED_LABELS.includes(r.label)) errors.push(`related "${r.course}": label "${r.label}" is not one of ${RELATED_LABELS.join(', ')}`);
   errors.push(...roadmapErrors(plan.roadmap));
-  if (c.comingSoon && !plan.roadmap?.length && !plan.sections.some((s) => s.lessons.length)) errors.push('comingSoon needs a roadmap (or at least one recorded lesson) so the page shows what is coming');
+  if (!c.comingSoon && plan.sections.some((s) => s.lessons.some((l) => l.planned))) errors.push('planned lessons are only for Coming soon courses (set course.comingSoon: true); a published course never shows an empty lesson');
+  if (c.comingSoon && !plan.roadmap?.length && !plan.sections.some((s) => s.lessons.length)) errors.push('comingSoon needs its lessons (planned or recorded) so the page shows what is coming');
   const folders = new Set<string>();
   const intros: string[] = [];
   const keys = new Set<string>();
@@ -527,13 +532,15 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
   const media = await loadMediaMap(opts.mediaPath ?? join(planDir, '..', `media.${plan.environment}.json`));
   const report: string[] = [];
   const issues: string[] = [];
-  const counts = { lessons: 0, videos: 0, videoSec: 0, slides: 0, labs: 0, captions: 0, quizzes: 0, quizQuestions: 0, uploaded: 0, reused: 0, failed: 0 };
+  const counts = { lessons: 0, planned: 0, videos: 0, videoSec: 0, slides: 0, labs: 0, captions: 0, quizzes: 0, quizQuestions: 0, uploaded: 0, reused: 0, failed: 0 };
   const quizSkips: string[] = [];
 
   // 1. Inventory (no network).
   const inventory = new Map<string, LessonFiles>();
   for (const s of plan.sections) for (const l of s.lessons) {
     const f = await discover(join(plan.sourceDir, l.folder));
+    // A planned lesson without its video yet is expected, not a problem: it is created as a planned lesson.
+    if (l.planned && !f.video) f.problems = f.problems.filter((p) => p !== 'no video' && !p.startsWith('folder not found'));
     inventory.set(l.folder, f);
     f.problems.forEach((p) => issues.push(`${l.folder}: ${p}`));
   }
@@ -543,13 +550,14 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
   const { manifest, problems: mprob } = await readManifest(plan.sourceDir);
   warnings.push(...mprob.map((p) => `manifest unreadable: ${p}`), ...manifestNotes(plan, manifest));
   const planned = new Set(plan.sections.flatMap((s) => s.lessons.map((l) => l.folder)));
+  const plannedFolders = new Set(plan.sections.flatMap((s) => s.lessons.filter((l) => l.planned).map((l) => l.folder)));
   // Catalogue plans pick lessons from shared groups on purpose: only their `watchGroups` are reported as unplanned.
   const nestedPlan = [...planned].some((f) => f.includes('/'));
   const unplanned = (nestedPlan ? (plan.watchGroups?.length ? await lessonFolders({ sourceDir: plan.sourceDir, sections: [], watchGroups: plan.watchGroups }) : []) : await lessonFolders(plan)).filter((f) => !planned.has(f));
   unplanned.forEach((d) => issues.push(`folder not in the plan (not uploaded): ${d}`));
   const articleCount = plan.sections.reduce((n, s) => n + (s.articles?.length ?? 0), 0);
   log(`Inventory: ${planned.size} lessons${articleCount ? ` + ${articleCount} article(s)` : ''} in ${plan.sections.length} sections; ${issues.length} issue(s).`);
-  for (const [k, f] of inventory) log(`  ${k}: video ${f.video ? 'yes' : 'NO'}, captions ${f.captions ? 'yes' : 'no'}, slides ${f.slides ? 'yes' : 'no'}, lab ${f.lab ? 'yes' : 'no'}${f.skipped.length ? `; skipped ${f.skipped.map((x) => x.file.replace(k, '…')).join(', ')}` : ''}`);
+  for (const [k, f] of inventory) log(`  ${k}: video ${f.video ? 'yes' : plannedFolders.has(k) ? 'planned' : 'NO'}, captions ${f.captions ? 'yes' : 'no'}, slides ${f.slides ? 'yes' : 'no'}, lab ${f.lab ? 'yes' : 'no'}${f.skipped.length ? `; skipped ${f.skipped.map((x) => x.file.replace(k, '…')).join(', ')}` : ''}`);
   const quizzes = new Map<string, ParsedQuiz>();
   // A lesson's quiz.json (owner 2026-11-28) wins over the questions read from the captions. The full bank (explanations
   // per option, takeaway, topic, timestamp, assessments) needs the quiz-bank API: switched on with "quizBanks": true in
@@ -716,10 +724,10 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
       const all = c.sections.flatMap((s) => s.lectures);
       let lec = all.find((l) => l.id === state.lessons[lp.folder]) ?? all.find((l) => l.title === lp.title);
       if (!lec) {
-        const made = await del.call<{ id: string }>('POST', `/courses/${courseId}/sections/${sec.id}/lectures`, { title: lp.title, type: 'video', summary: lp.summary ?? '', isPreview: !!lp.preview });
+        const made = await del.call<{ id: string }>('POST', `/courses/${courseId}/sections/${sec.id}/lectures`, { title: lp.title, type: 'video', summary: lp.summary ?? '', isPreview: !!lp.preview && !!files.video });
         c = await detail();
         lec = c.sections.flatMap((s) => s.lectures).find((l) => l.id === made.id)!;
-        log(`+ lesson ${lp.title}`);
+        log(`+ lesson ${lp.title}${files.video ? '' : ' (planned)'}`);
       }
       state.lessons[lp.folder] = lec.id;
       await saveState();
@@ -727,7 +735,19 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
       const patch: Record<string, unknown> = {};
       if (lec.title !== lp.title) patch.title = lp.title;
       if ((lec.summary ?? '') !== (lp.summary ?? '')) patch.summary = lp.summary ?? '';
-      if (lec.isPreview !== !!lp.preview) patch.isPreview = !!lp.preview;
+      // A planned lesson is never a free preview until its video is attached.
+      const preview = !!lp.preview && (!!files.video || !!lec.videoAssetId);
+      if (lec.isPreview !== preview) patch.isPreview = preview;
+
+      // A planned lesson (no video delivered yet): title, summary and position only; the video, captions, slides, lab
+      // and quiz are attached to this same lesson by the run that finds them in its folder.
+      if (!files.video) {
+        if (Object.keys(patch).length) await del.call('PATCH', `/courses/${courseId}/lectures/${lec.id}`, patch);
+        if (!lp.planned) issues.push(`${lp.folder}: no video (not marked planned)`);
+        else counts.planned++;
+        continue;
+      }
+      if (lp.planned) log(`  ✓ recorded now: ${lp.title} (its video goes into the planned lesson)`);
 
       // Video (checksum de-duplication makes a re-run cheap).
       try {

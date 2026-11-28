@@ -81,6 +81,10 @@ export class CourseAdminService {
     if (c.status === 'published') return this.state(id);
     const lessons = await this.prisma.lecture.count({ where: { section: { courseId: id } } });
     if (!lessons) throw conflict('A course needs at least one lesson before it can be published.', 'course_empty');
+    // A published course never shows an empty lesson (owner 2026-11-28): every video lesson needs its video first
+    // (planned lessons of a Coming soon course get theirs as they are recorded).
+    const missing = await this.prisma.lecture.findMany({ where: { section: { courseId: id }, type: 'video', videoAssetId: null }, select: { title: true }, take: 5 });
+    if (missing.length) throw conflict(`Every lesson needs its video before publishing. Still missing: ${missing.map((m) => `“${m.title}”`).join(', ')}${missing.length === 5 ? ' and more' : ''}.`, 'lessons_missing_video');
     await this.prisma.course.update({ where: { id }, data: { status: 'published', reviewNote: note?.trim() || null, ...(c.publishedAt ? {} : { publishedAt: new Date() }) } });
     await this.audit.log({ actorId: a.user.id, action: 'course.published_by_admin', targetType: 'course', targetId: id, ip: a.ip, meta: { from: c.status, note: note?.trim() || null } });
     // Launch of a Coming soon course: everyone on its list gets one email (docs/COMING_SOON.md).

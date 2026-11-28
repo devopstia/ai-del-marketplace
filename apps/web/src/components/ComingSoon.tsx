@@ -103,8 +103,10 @@ export function NotifyMe({ course, compact = false }: { course: Pick<CourseDetai
 
 /** The side card of a Coming soon course page, in the place and frame of the purchase card. */
 export function ComingSoonCard({ course, firstPreviewId }: { course: CourseDetail; firstPreviewId?: string }) {
-  const planned = course.roadmap.reduce((n, m) => n + m.lessons.length, 0);
-  const recorded = course.sections.reduce((n, s) => n + s.lectures.length, 0);
+  const lessons = course.sections.flatMap((s) => s.lectures).filter((l) => l.type !== "quiz");
+  const recorded = lessons.filter((l) => !l.planned).length;
+  const planned = lessons.length ? lessons.length : course.roadmap.reduce((n, m) => n + m.lessons.length, 0);
+  const modules = lessons.length ? course.sections.filter((s) => s.lectures.length).length : course.roadmap.length;
   return (
     <div className="overflow-hidden rounded-panel border border-line bg-surface shadow-float" data-testid="coming-soon-card">
       <div className="relative" data-qa-on-media>
@@ -125,8 +127,8 @@ export function ComingSoonCard({ course, firstPreviewId }: { course: CourseDetai
         <div className="mt-4"><NotifyMe course={course} /></div>
         <h3 className="mt-6 font-display text-sm font-bold text-ink">The plan</h3>
         <ul className="mt-2.5 space-y-2 text-sm text-ink-2">
-          {course.roadmap.length ? <li className="flex items-center gap-2.5"><CircleDashed className="size-4 text-muted" />{plural(course.roadmap.length, "module")}, {plural(planned, "lesson")} planned</li> : null}
-          <li className="flex items-center gap-2.5"><MonitorPlay className="size-4 text-muted" />{recorded ? `${plural(recorded, "lesson")} recorded so far` : "Recording has started"}</li>
+          {planned ? <li className="flex items-center gap-2.5"><CircleDashed className="size-4 text-muted" />{plural(modules, "module")}, {plural(planned, "lesson")} in the plan</li> : null}
+          <li className="flex items-center gap-2.5"><MonitorPlay className="size-4 text-muted" />{recorded ? `${recorded} of ${plural(planned, "lesson")} recorded so far` : "Recording has started"}</li>
           <li className="flex items-center gap-2.5"><BellRing className="size-4 text-muted" />One email when it opens, if you ask for it</li>
         </ul>
       </div>
