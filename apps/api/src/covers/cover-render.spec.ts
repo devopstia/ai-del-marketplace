@@ -255,3 +255,32 @@ describe('AI for Everyone covers (owner 2026-11-28: the K9s cover style)', () =>
     expect(seen.size).toBe(8);
   });
 });
+
+describe('DevSecOps covers (owner 2026-11-28, the K9s / AI for Everyone pattern)', () => {
+  const COURSES: [string, string, boolean, string[]][] = [
+    ['foundations', 'Security Fundamentals for DevSecOps and AI', true, ['Protect', 'Detect', 'Respond']],
+    ['aws', 'AI-Powered DevSecOps on AWS: From Beginner to Advanced', false, ['Scan', 'Sign', 'Deploy']],
+    ['azure', 'AI-Powered DevSecOps on Azure: From Beginner to Advanced', false, ['Scan', 'Sign', 'Deploy']],
+  ];
+  const out = process.env.DSO_OUT;
+  it.each(COURSES)('blueprint-devsecops-%s: night blueprint, drawn shapes only, DevSecOps pill, chips, free pill only when free, whole title', (k, title, free, chips) => {
+    const t = BUILT_IN_TEMPLATES.find((x) => x.key === `blueprint-devsecops-${k}`)!;
+    expect(t.layout).toBe('night-blueprint');
+    expect(t.topics).toContain('security');
+    const spec = { layout: t.layout, palette: PALETTES[t.palette], motif: t.motif };
+    const svg = coverSvg(spec, { title, topic: 'DevSecOps', free });
+    expect(svg).not.toMatch(/<image|href=/);
+    expect(svg).toContain('>DevSecOps</text>');
+    for (const c of chips) expect(svg).toContain(`>${c}</text>`);
+    if (free) expect(svg).toContain('FREE COURSE'); else expect(svg).not.toContain('FREE COURSE');
+    expect(svg).not.toContain('…');
+    for (const w of title.replace(/[:,]/g, '').split(' ')) expect(svg).toContain(esc(w));
+    if (out) { writeFileSync(join(out, `devsecops-${k}.png`), coverPng(spec, { title, topic: 'DevSecOps', free })); writeFileSync(join(out, `devsecops-${k}-320.png`), coverPng(spec, { title, topic: 'DevSecOps', free }, 320)); }
+  });
+  it('three distinct colours; white and pill/chip text reach 4.5:1 on both ground stops and the window panel', () => {
+    const ks = ['dso-foundations', 'dso-aws', 'dso-azure'] as const;
+    expect(new Set(ks.map((k) => PALETTES[k].a)).size).toBe(3);
+    expect(PALETTES['dso-aws'].a).not.toBe(PALETTES['aws-orange'].a);
+    for (const k of ks) for (const g of [...PALETTES[k].bg, '#0d122e']) { expect(contrast('#ffffff', g)).toBeGreaterThanOrEqual(4.5); expect(contrast(PALETTES[k].b, g)).toBeGreaterThanOrEqual(4.5); }
+  });
+});

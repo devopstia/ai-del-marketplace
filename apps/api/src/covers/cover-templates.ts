@@ -32,6 +32,8 @@ export const MOTIFS = [
   'tf-aws', 'tf-azure',
   // AI for Everyone: one friendly everyday object per course, drawn originally (no screens of code, no logos).
   'aie-computer', 'aie-chat', 'aie-shield', 'aie-talk', 'aie-work', 'aie-create', 'aie-website', 'aie-shop',
+  // DevSecOps (owner 2026-11-28): a shield and lock with Protect/Detect/Respond, and a pipeline with scan gates (AWS/Azure).
+  'dso-shield', 'dso-pipe-aws', 'dso-pipe-azure',
 ] as const;
 export type Motif = (typeof MOTIFS)[number];
 
@@ -96,6 +98,11 @@ export const PALETTES = {
   'aie-5': { bg: ['#0d0c26', '#2a1450'], ink: '#ffffff', a: '#c084fc', b: '#e9d5ff', tone: 'dark' },
   'aie-6': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#a3e635', b: '#d9f99d', tone: 'dark' },
   'aie-7': { bg: ['#0e0c22', '#46200c'], ink: '#ffffff', a: '#ff8a5c', b: '#ffc4ab', tone: 'dark' },
+  // DevSecOps (owner 2026-11-28): security red, colour-led (free foundations); amber glow (AWS, distinct from the
+  // Terraform AWS editorial orange); azure blue, colour-led.
+  'dso-foundations': { bg: ['#0e0c22', '#3d0f1c'], ink: '#ffffff', a: '#ff5a6e', b: '#ffc2ca', tone: 'dark' },
+  'dso-aws': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#ffa62b', b: '#ffd59a', tone: 'dark' },
+  'dso-azure': { bg: ['#08102e', '#0a2a5c'], ink: '#ffffff', a: '#4aa3ff', b: '#bcdcff', tone: 'dark' },
   'k9s-ember': { bg: ['#0b1030', '#1d1640'], ink: '#ffffff', a: '#ff7a45', b: '#2fd4a5', status: '#2fd4a5', tone: 'dark' },
 } as const satisfies Record<string, Palette>;
 export type PaletteKey = keyof typeof PALETTES;
@@ -128,6 +135,7 @@ export const BLUEPRINT_TOPICS = {
   terraformAws: ['infrastructure-as-code', 'terraform-aws'],
   terraformAzure: ['infrastructure-as-code', 'terraform-azure'],
   aie: ['ai-for-everyone'],
+  devsecops: ['security', 'devsecops'],
 } as const;
 
 /** AI for Everyone courses in path order (0 … 7): one original everyday symbol each. */
@@ -139,7 +147,15 @@ export const AIE_COURSES = ['aie-computer', 'aie-chat', 'aie-shield', 'aie-talk'
  */
 export const AIE_TEMPLATES: TemplateDef[] = AIE_COURSES.map((motif, n): TemplateDef => ({ key: `blueprint-aie-${n}`, name: `Night blueprint · AI for Everyone ${n}`, layout: 'night-blueprint', palette: `aie-${n}` as PaletteKey, motif, topics: [...BLUEPRINT_TOPICS.aie], sort: 30 + n }));
 
+/** DevSecOps courses (owner 2026-11-28), the K9s / AI for Everyone pattern; the course plans set the exact template. */
+export const DEVSECOPS_TEMPLATES: TemplateDef[] = [
+  { key: 'blueprint-devsecops-foundations', name: 'Night blueprint · Security Fundamentals for DevSecOps and AI', layout: 'night-blueprint', palette: 'dso-foundations', motif: 'dso-shield', topics: [...BLUEPRINT_TOPICS.devsecops], sort: 4 },
+  { key: 'blueprint-devsecops-aws', name: 'Night blueprint · DevSecOps on AWS', layout: 'night-blueprint', palette: 'dso-aws', motif: 'dso-pipe-aws', topics: [...BLUEPRINT_TOPICS.devsecops], sort: 5 },
+  { key: 'blueprint-devsecops-azure', name: 'Night blueprint · DevSecOps on Azure', layout: 'night-blueprint', palette: 'dso-azure', motif: 'dso-pipe-azure', topics: [...BLUEPRINT_TOPICS.devsecops], sort: 6 },
+];
+
 export const BUILT_IN_TEMPLATES: TemplateDef[] = [
+  ...DEVSECOPS_TEMPLATES,
   ...AIE_TEMPLATES,
   // ---- The DEL catalog family (night blueprint); sorted first so they are suggested before older templates ----
   { key: 'blueprint-aws', name: 'Night blueprint · AWS', layout: 'night-blueprint', palette: 'aws-orange', motif: 'cloud-chip', topics: [...BLUEPRINT_TOPICS.aws], sort: 1 },
@@ -241,5 +257,6 @@ const GROUPS: Record<Motif, TemplateGroup> = {
   'cloud-chip': 'ai', 'cloud-nodes': 'ai', 'neural-net': 'ai', editor: 'it', 'flow-ai': 'devops',
   'k9s-term': 'it', 'k9s-keys': 'it', 'tf-aws': 'devops', 'tf-azure': 'devops',
   'aie-computer': 'ai', 'aie-chat': 'ai', 'aie-shield': 'ai', 'aie-talk': 'ai', 'aie-work': 'ai', 'aie-create': 'ai', 'aie-website': 'ai', 'aie-shop': 'ai',
+  'dso-shield': 'it', 'dso-pipe-aws': 'devops', 'dso-pipe-azure': 'devops',
 };
 export const groupOf = (m: Motif): TemplateGroup => GROUPS[m];

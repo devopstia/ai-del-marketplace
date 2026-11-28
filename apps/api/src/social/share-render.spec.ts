@@ -225,3 +225,21 @@ describe('AI for Everyone banners (standard pattern, owner 2026-11-28)', () => {
     if (process.env.AIE_OUT && n === 1) writeFileSync(join(process.env.AIE_OUT, `aie-1-banner-pro.${img.ext}`), img.buf);
   });
 });
+
+describe('DevSecOps banners (owner 2026-11-28)', () => {
+  it.each([
+    ['devsecops-foundations', 'Security Fundamentals for DevSecOps and AI', true],
+    ['devsecops-aws', 'AI-Powered DevSecOps on AWS: From Beginner to Advanced', false],
+    ['devsecops-azure', 'AI-Powered DevSecOps on Azure: From Beginner to Advanced', false],
+  ] as const)('%s renders in design 3, under 300 KB, text in the safe area, free badge only when free', async (key, title, free) => {
+    const t = SHARE_TEMPLATES.find((x) => x.key === key)!;
+    const input = courseBannerInput({ title, headline: title.split(':')[0], subtitle: free ? 'Protect, detect and respond: security basics for DevOps and AI work.' : 'Secure pipelines, scanning, signing and policy as code, with AI that helps and humans who decide.', topic: 'DevSecOps', free, lessons: 0, durationSec: 0, others: [], chips: [] }, 'pro', t);
+    const { svg, boxes } = bannerSvg(input);
+    expect(inside(boxes)).toEqual([]);
+    if (free) expect(svg).toContain('FREE COURSE'); else expect(svg).not.toContain('FREE COURSE');
+    expect(svg).not.toMatch(/<image|href=/);
+    const img = await bannerImage(input);
+    expect(img.buf.length).toBeLessThanOrEqual(MAX_BYTES);
+    if (process.env.DSO_OUT) writeFileSync(join(process.env.DSO_OUT, `${key}-banner-pro.${img.ext}`), img.buf);
+  });
+});

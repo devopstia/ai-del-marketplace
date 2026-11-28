@@ -648,6 +648,7 @@ export function motifSvg(m: Motif, b: Box, p: Palette): string {
     // ---- AI for Everyone: friendly everyday objects in the blueprint line style (accent outlines on dark panels, ±100 units) ----
     case 'aie-computer': case 'aie-chat': case 'aie-shield': case 'aie-talk':
     case 'aie-work': case 'aie-create': case 'aie-website': case 'aie-shop':
+    case 'dso-shield': case 'dso-pipe-aws': case 'dso-pipe-azure':
       return `<g transform="translate(${cx} ${cy}) scale(${u / 266})">${aieSymbol(m, p)}</g>`;
     case 'container': {
       const s = u * 0.15;
@@ -870,6 +871,7 @@ const AIE_CHIPS: Record<string, string[]> = {
   'aie-computer': ['tab', 'copy', 'paste'], 'aie-chat': ['Ask', 'Follow up', 'New chat'], 'aie-shield': ['Private', 'Check', 'Safe'],
   'aie-talk': ['Email', 'Letter', 'Plan'], 'aie-work': ['CV', 'Letter', 'Interview'], 'aie-create': ['Image', 'Voice', 'Video'],
   'aie-website': ['Build', 'Edit', 'Publish'], 'aie-shop': ['Posts', 'Replies', 'Prices'],
+  'dso-shield': ['Protect', 'Detect', 'Respond'], 'dso-pipe-aws': ['Scan', 'Sign', 'Deploy'], 'dso-pipe-azure': ['Scan', 'Sign', 'Deploy'],
 };
 /**
  * Each course's drawing in the K9s look (±100 units): a bright framed window in the course colour showing the subject,
@@ -914,6 +916,30 @@ function aieSymbol(m: Motif, p: Palette): string {
       body = frame('my-site') + `<rect x="-86" y="-62" width="172" height="20" rx="5" fill="${a}"/>${bar(-76, -52, 40, D, 0.8)}<rect x="-86" y="-34" width="70" height="56" rx="6" fill="${c}" fill-opacity="0.22"/><circle cx="-64" cy="-16" r="8" fill="${a}" fill-opacity="0.8"/>${bar(-6, -28, 70)}${bar(-6, -14, 54)}${bar(-6, 0, 64)}<rect x="-6" y="12" width="40" height="14" rx="7" fill="${a}"/>`
         + `<path d="M44,40 L86,-2" stroke="${c}" stroke-width="9" stroke-linecap="round"/><path d="M80,4 L88,-4" stroke="${a}" stroke-width="9" stroke-linecap="round"/><path d="M92,-30 C93,-22 95,-20 102,-19 C95,-18 93,-16 92,-8 C91,-16 89,-18 82,-19 C89,-20 91,-22 92,-30Z" fill="${a}"/>`;
       break;
+    case 'dso-shield': // security basics: a shield with a lock, and three status rows (protected, watched, alert handled)
+      body = frame('security') + `<path d="M-46,-64 L-4,-50 V-20 C-4,4 -22,20 -46,30 C-70,20 -88,4 -88,-20 V-50 Z" fill="${a}" fill-opacity="0.25" stroke="${a}" stroke-width="5" stroke-linejoin="round"/>`
+        + `<path d="M-56,-24 v-8 a10,10 0 0 1 20,0 v8" fill="none" stroke="${c}" stroke-width="5"/><rect x="-62" y="-26" width="32" height="26" rx="5" fill="${c}"/><circle cx="-46" cy="-14" r="4" fill="${D}"/>`
+        + `<rect x="8" y="-60" width="80" height="24" rx="7" fill="${a}" fill-opacity="0.2"/><path d="M16,-48 l5,5 l9,-10" fill="none" stroke="${a}" stroke-width="3.5" stroke-linecap="round"/>${bar(38, -48, 42)}`
+        + `<rect x="8" y="-30" width="80" height="24" rx="7" fill="${a}" fill-opacity="0.2"/><circle cx="23" cy="-18" r="6" fill="none" stroke="${c}" stroke-width="3"/><path d="M27,-14 l5,5" stroke="${c}" stroke-width="3" stroke-linecap="round"/>${bar(38, -18, 36)}`
+        + `<rect x="8" y="0" width="80" height="24" rx="7" fill="#ff6b6b" fill-opacity="0.18" stroke="#ff6b6b" stroke-width="2"/><circle cx="23" cy="12" r="5" fill="#ff6b6b"/>${bar(38, 12, 40, '#ff6b6b', 0.8)}`
+        + `<rect x="-88" y="34" width="176" height="6" rx="3" fill="${c}" fill-opacity="0.2"/><rect x="-88" y="34" width="120" height="6" rx="3" fill="${a}"/>`;
+      break;
+    case 'dso-pipe-aws':
+    case 'dso-pipe-azure': { // a delivery pipeline: build, scan gate, sign gate, deploy to the cloud
+      const stage = (x: number, y: number) => `<rect x="${x}" y="${y}" width="36" height="28" rx="7" fill="${c}" fill-opacity="0.22" stroke="${c}" stroke-opacity="0.6" stroke-width="2"/>${bar(x + 7, y + 14, 22, c, 0.85)}`;
+      const gate = (x: number, y: number) => `<path d="M${x},${y - 18} l14,5 v10 c0,9 -6,15 -14,19 c-8,-4 -14,-10 -14,-19 v-10 z" fill="${a}"/><path d="M${x - 6},${y - 2} l4,4 l8,-9" fill="none" stroke="${D}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`;
+      const arrow = (x1: number, x2: number, y: number) => `<path d="M${x1},${y} H${x2} m-6,-6 l6,6 l-6,6" fill="none" stroke="${a}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
+      const cloud = 'M-30,12 a16,16 0 0 1 4,-31 a22,22 0 0 1 42,-3 a17,17 0 0 1 10,34 z';
+      const cue = m === 'dso-pipe-aws'
+        ? `<rect x="-9" y="-10" width="18" height="18" rx="3" fill="${D}"/><rect x="-4" y="-5" width="8" height="8" rx="1.5" fill="${a}"/>`
+        : `<line x1="-10" y1="2" x2="2" y2="-8" stroke="${D}" stroke-width="3"/><line x1="2" y1="-8" x2="12" y2="4" stroke="${D}" stroke-width="3"/>${[[-10, 2], [2, -8], [12, 4]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="4" fill="${D}"/>`).join('')}`;
+      body = frame('pipeline') + stage(-88, -52) + arrow(-50, -38, -38) + gate(-24, -38) + arrow(-8, 4, -38) + stage(6, -52) + arrow(44, 54, -38) + gate(68, -38)
+        + `<path d="M68,-18 V-2 H24" fill="none" stroke="${a}" stroke-width="3" stroke-dasharray="4 5"/>`
+        + `<g transform="translate(-6 8)"><path d="${cloud}" fill="${a}"/>${cue}</g>`
+        + `<rect x="-88" y="-4" width="56" height="12" rx="6" fill="#4fd69a" fill-opacity="0.25"/><text x="-82" y="6" font-family="${FAMILY}" font-weight="800" font-size="10" fill="#4fd69a">0 high</text>`
+        + `<rect x="44" y="20" width="44" height="12" rx="6" fill="${c}" fill-opacity="0.25"/><text x="50" y="30" font-family="${FAMILY}" font-weight="800" font-size="10" fill="${c}">signed</text>`;
+      break;
+    }
     default: // 'aie-shop': a small shop with an awning, its window and door
       body = frame('my-shop') + [0, 1, 2, 3, 4].map((i) => `<path d="M${-86 + i * 34.4},-62 h34.4 v22 a17.2,17.2 0 0 1 -34.4,0 z" fill="${i % 2 ? c : a}" fill-opacity="${i % 2 ? 0.75 : 1}"/>`).join('')
         + `<rect x="-76" y="-14" width="70" height="40" rx="5" fill="${c}" fill-opacity="0.2" stroke="${c}" stroke-opacity="0.5" stroke-width="2"/>${bar(-66, 6, 50, c, 0.7)}<rect x="18" y="-14" width="44" height="58" rx="5" fill="${a}"/><circle cx="54" cy="16" r="4" fill="${D}"/>`;
