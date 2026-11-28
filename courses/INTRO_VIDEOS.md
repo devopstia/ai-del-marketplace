@@ -64,3 +64,8 @@ Mirrors the approved AWS intro with Azure footage and facts ("Microsoft Foundry"
 keys). Scores: coverage 19 · visual 17 · marketing 13 · projects 15 · audio 9 · engagement 9 · branding 5 · CTA 5 = 92. Note: one
 quiz clip from an older Foundry lesson still shows "Azure AI Foundry" in that lesson's own frame (pre-rename); acceptable.
 First lesson of the Azure plan (intro, preview, promo); publishes at the next sign-in.
+
+**2026-11-28 layout follow-up:** GEN's extended layout check (icons must sit inside their nodes and never touch labels; kickers
+never under windows) found: CR-302 n8n s07/s08 (person icon over labels) and CR-300 AWS s04, s11–s16 (kickers under windows,
+from before the stage safe area). Both are being re-recorded in place (content and counts unchanged) and will replace the live
+versions at the next sign-in. CR-301, CR-303 and CR-304 pass the check.
