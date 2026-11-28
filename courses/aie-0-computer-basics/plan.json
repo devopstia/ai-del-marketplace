@@ -1,0 +1,113 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "Computer and Internet Basics for Using AI",
+    "subtitle": "The few computer and phone skills you need before you use AI: the browser, accounts, safe passwords, copy and paste, and downloads.",
+    "description": "The few computer and phone skills you need before you use AI: the browser, accounts, safe passwords, copy and paste, and downloads.\n\nThis free course is for complete beginners: you don't need any experience with computers, technology or AI. Every step is shown on screen, every new word is explained before it's used, and everything works in a web browser or on a phone with free tools. It is the optional warm-up of the free AI for Everyone path.\n\n**Coming soon: this course is being recorded now.** You can read every lesson below and press \"Notify me\" to get one email when it opens. It will be free; until then there is nothing to enrol in.\n\n## By the end\nYou can open a website, create an account safely, copy text from one place to another and find a file you downloaded.\n\n## What you get\n- 6 short lessons of 3–8 minutes, about 29 minutes in total, each with one small task to try straight away\n- A short quiz after each lesson, with every answer explained\n- A printable sheet to keep: Buttons-and-keys card and a password checklist (one printable page each)\n- A final practice task you can repeat on your own: Create a free email-style account with a strong password and the code on your phone, then copy a sentence from a web page into a note and find a PDF you downloaded.\n\n## Who it's for\nAnyone starting from zero: people who have never used AI, haven't worked in IT and may not use a computer often. No code, no installs, nothing to pay.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-for-everyone",
+    "cover": "editorial-ai",
+    "share": {
+      "template": "ai"
+    },
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Open a website, use tabs and go back",
+      "Create an account with a strong password and the extra code on your phone",
+      "Copy and paste text and take a screenshot on a computer and a phone",
+      "Find a downloaded file and open a PDF"
+    ],
+    "requirements": [
+      "A phone or computer with internet. Nothing else.",
+      "No computer or technical skills needed: this course starts from the very beginning."
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Your computer and phone",
+      "lessons": [
+        {
+          "folder": "31-aie-0-computer-basics/01-your-screen-mouse-keyboard",
+          "title": "Your screen, mouse, keyboard and touch screen: the few things you need",
+          "summary": "The handful of buttons, clicks, taps and keys you need for every lesson, shown slowly on a computer and on a phone.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "31-aie-0-computer-basics/02-using-a-web-browser",
+          "title": "Using a web browser: addresses, tabs, back and search",
+          "summary": "What a browser is, how to type a web address, open and close tabs, go back, and search for something.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "31-aie-0-computer-basics/03-phone-or-computer",
+          "title": "Phone or computer? Taking these courses on either",
+          "summary": "How to follow every course on a phone or a computer, and the small differences to expect.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Accounts, text and files",
+      "lessons": [
+        {
+          "folder": "31-aie-0-computer-basics/04-accounts-safe-passwords",
+          "title": "Accounts and safe passwords, and the code on your phone",
+          "summary": "How to create an account, choose a strong password you can remember, and switch on the extra code that protects it.",
+          "planned": true
+        },
+        {
+          "folder": "31-aie-0-computer-basics/05-copy-paste-screenshots",
+          "title": "Copy, paste and screenshots on a computer and a phone",
+          "summary": "Copy words from one place and paste them into another, and take a picture of your screen.",
+          "planned": true
+        },
+        {
+          "folder": "31-aie-0-computer-basics/06-downloads-and-files",
+          "title": "Downloads and files: where they go and how to open a PDF",
+          "summary": "Where a downloaded file goes, how to find it again and how to open a PDF.",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "aie-1-first-conversation",
+      "reason": "Next in the free AI for Everyone path: AI for Absolute Beginners: What AI Is and Your First Conversation",
+      "label": "next"
+    }
+  ],
+  "notes": [
+    "Owner 2026-11-28: AI for Everyone path, free (keep free; revisit courses 6 and 7 pricing after launch with data). Plan: courses/ai-for-everyone/AI_FOR_EVERYONE_PLAN.md (folders, reuse map). Absolute-beginner level: COURSE_STANDARD §1a.",
+    "Created in full as Coming soon; every lesson is a planned slot filled when GEN delivers its folder (AGENTS rule 39).",
+    "Category ai-for-everyone must exist in production before the first upload (create it in Super Admin › Categories). Cover editorial-ai is a placeholder until a beginner cover family is approved."
+  ],
+  "watchGroups": [
+    "31-aie-0-computer-basics"
+  ]
+}

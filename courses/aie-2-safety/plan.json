@@ -1,0 +1,120 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "Use AI Safely: Privacy, Scams and Checking Answers",
+    "subtitle": "What never to type into an AI, the privacy settings to switch on, how to check an answer, and how to spot fake voices, videos and AI scams.",
+    "description": "What never to type into an AI, the privacy settings to switch on, how to check an answer, and how to spot fake voices, videos and AI scams.\n\nThis free course is for complete beginners: you don't need any experience with computers, technology or AI. Every step is shown on screen, every new word is explained before it's used, and everything works in a web browser or on a phone with free tools. It is the second course of the free AI for Everyone path.\n\n**Coming soon: this course is being recorded now.** You can read every lesson below and press \"Notify me\" to get one email when it opens. It will be free; until then there is nothing to enrol in.\n\n## By the end\nYou know what never to type into an AI, how to switch on privacy settings, how to check an answer, and how to spot fake voices, videos and AI scams.\n\n## What you get\n- 7 short lessons of 3–8 minutes, about 35 minutes in total, each with one small task to try straight away\n- A short quiz after each lesson, with every answer explained\n- A printable sheet to keep: AI safety checklist (a one-page sheet for the fridge)\n- A final practice task you can repeat on your own: Switch on the privacy settings in the free assistant you use, then check one answer it gives you against a trusted website.\n\n## Who it's for\nAnyone starting from zero: people who have never used AI, haven't worked in IT and may not use a computer often. No code, no installs, nothing to pay.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-for-everyone",
+    "cover": "editorial-ai",
+    "share": {
+      "template": "ai"
+    },
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Know which personal details never to type into an AI",
+      "Switch on the privacy settings in a free assistant",
+      "Check an answer when you are not an expert",
+      "Spot fake voices, fake videos and AI scams, and protect your family with a code word",
+      "Use AI honestly at school and at work"
+    ],
+    "requirements": [
+      "A phone or computer with internet. Nothing else.",
+      "New to computers? Take \"Computer and Internet Basics for Using AI\" (course 0) first."
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Protect yourself",
+      "lessons": [
+        {
+          "folder": "33-aie-2-safety/01-never-type-this",
+          "title": "What never to type into an AI: ID numbers, passwords, bank and health details",
+          "summary": "The personal details that should never go into an AI chat, and what to do instead.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "33-aie-2-safety/02-privacy-settings",
+          "title": "Privacy settings in the free assistants, step by step",
+          "summary": "Where the privacy settings are in the main free assistants and which ones to switch on.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "33-aie-2-safety/03-checking-answers",
+          "title": "Checking an answer when you're not an expert",
+          "summary": "Simple ways anyone can check an AI answer: ask for the source, compare with a trusted site, ask someone who knows.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Scams, fakes and fair use",
+      "lessons": [
+        {
+          "folder": "33-aie-2-safety/04-fake-voices-videos",
+          "title": "Fake voices and videos: how to spot them, and a family code word",
+          "summary": "How fake voices and videos are made, the signs to look for, and a family code word that stops the \"it's me, send money\" call.",
+          "planned": true
+        },
+        {
+          "folder": "33-aie-2-safety/05-ai-scams",
+          "title": "AI scams: \"investment bots\", fake support, urgent messages",
+          "summary": "The AI scams people fall for most, why they work, and the one rule that beats them: slow down and check.",
+          "planned": true
+        },
+        {
+          "folder": "33-aie-2-safety/06-honest-use",
+          "title": "Using AI honestly at school and at work",
+          "summary": "When using AI is fine, when it is cheating, and how to say you used it.",
+          "planned": true
+        },
+        {
+          "folder": "33-aie-2-safety/07-family-rules",
+          "title": "Children and family: a few simple rules",
+          "summary": "A few simple rules for using AI safely at home with children and older relatives.",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "aie-3-everyday-requests",
+      "reason": "Next in the free AI for Everyone path: Talk to AI: Everyday Requests That Work",
+      "label": "next"
+    }
+  ],
+  "notes": [
+    "Owner 2026-11-28: AI for Everyone path, free (keep free; revisit courses 6 and 7 pricing after launch with data). Plan: courses/ai-for-everyone/AI_FOR_EVERYONE_PLAN.md (folders, reuse map). Absolute-beginner level: COURSE_STANDARD §1a.",
+    "Created in full as Coming soon; every lesson is a planned slot filled when GEN delivers its folder (AGENTS rule 39).",
+    "Category ai-for-everyone must exist in production before the first upload (create it in Super Admin › Categories). Cover editorial-ai is a placeholder until a beginner cover family is approved."
+  ],
+  "watchGroups": [
+    "33-aie-2-safety"
+  ]
+}

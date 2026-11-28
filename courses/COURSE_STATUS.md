@@ -111,3 +111,9 @@ changes need a production sync (session) to go live.
 Free, ~87 min, 12 lessons in 4 modules, K9s v0.51.0 on Minikube. **A K9s course, not a Kubernetes course** (scope rules in
 `courses/k9s/K9S_CURRICULUM.md`). Status: planning done; CR-500–CR-518 sent to GEN; lab package, covers and the course
 page in progress (UPLOAD). Nothing published.
+
+## AI for Everyone (owner 2026-11-28): free courses for absolute beginners
+Approved: 8 free courses, 67 lessons (60 new, 7 re-cuts of existing videos), about 5.6 h. Plans written as Coming soon
+(`courses/aie-0-computer-basics` … `courses/aie-7-small-business`), dry runs clean; requests CR-600–CR-682 sent to GEN
+(wave 1 = courses 0–3). Pricing: all free; revisit courses 6 and 7 after launch with data. Not on the site yet: the
+`ai-for-everyone` category must be created first.

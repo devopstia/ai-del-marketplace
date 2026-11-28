@@ -1,0 +1,125 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "AI for Your Small Business",
+    "subtitle": "Social posts, customer replies, a clear price list and a simple look for your business, made with AI, checked by you, with your customers' data kept private.",
+    "description": "Social posts, customer replies, a clear price list and a simple look for your business, made with AI, checked by you, with your customers' data kept private.\n\nThis free course is for complete beginners: you don't need any experience with computers, technology or AI. Every step is shown on screen, every new word is explained before it's used, and everything works in a web browser or on a phone with free tools. It is an elective of the free AI for Everyone path, for after the core courses.\n\n**Coming soon: this course is being recorded now.** You can read every lesson below and press \"Notify me\" to get one email when it opens. It will be free; until then there is nothing to enrol in.\n\n## By the end\nYou have a week of social posts, replies for your common customer questions and a clear price list, made with AI and checked by you, with your customers' data kept private.\n\n## What you get\n- 8 short lessons of 3–8 minutes, about 42 minutes in total, each with one small task to try straight away\n- A short quiz after each lesson, with every answer explained\n- A printable sheet to keep: Small-business request pack\n- A final practice task you can repeat on your own: Make a week of social posts, five ready replies to your common customer questions and a clear price list for your business.\n\n## Who it's for\nAnyone starting from zero: people who have never used AI, haven't worked in IT and may not use a computer often. No code, no installs, nothing to pay.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-for-everyone",
+    "cover": "editorial-ai",
+    "share": {
+      "template": "ai"
+    },
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Know where AI helps a small business and where it does not",
+      "Make a week of social posts and ready customer replies",
+      "Create a clear price list or menu and a simple look for your business",
+      "Keep customer data private and market honestly"
+    ],
+    "requirements": [
+      "A phone or computer with internet. Nothing else.",
+      "Best after the core path (courses 1–3), especially \"Talk to AI: Everyday Requests That Work\"."
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Get started",
+      "lessons": [
+        {
+          "folder": "38-aie-7-small-business/01-where-ai-helps",
+          "title": "Where AI helps a small business, and where it doesn't",
+          "summary": "The everyday jobs AI does well for a small business, and the ones you should keep for yourself.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "38-aie-7-small-business/02-week-of-posts",
+          "title": "A week of social media posts",
+          "summary": "Plan and write a week of social media posts for your business.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "38-aie-7-small-business/03-customer-replies",
+          "title": "Replies to your common customer questions",
+          "summary": "Prepare friendly, clear replies to the questions customers ask most.",
+          "planned": true
+        },
+        {
+          "folder": "38-aie-7-small-business/04-price-list-menu",
+          "title": "A clear price list or menu",
+          "summary": "Make a clear, good-looking price list or menu.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Look and trust",
+      "lessons": [
+        {
+          "folder": "38-aie-7-small-business/05-simple-look",
+          "title": "A simple look for your business: name ideas, colours, a logo, with care",
+          "summary": "Use AI for name ideas, colours and a simple logo, and check you are not copying anyone.",
+          "planned": true
+        },
+        {
+          "folder": "38-aie-7-small-business/06-messages-and-reviews",
+          "title": "Customer messages and reviews",
+          "summary": "Reply to customer messages and reviews, including unhappy ones, politely and quickly.",
+          "planned": true
+        },
+        {
+          "folder": "38-aie-7-small-business/07-customer-data-private",
+          "title": "Keep customer data private",
+          "summary": "What customer information should never go into an AI, and how to work without it.",
+          "planned": true
+        },
+        {
+          "folder": "38-aie-7-small-business/08-honest-marketing",
+          "title": "Honest marketing: no fake reviews, no false promises",
+          "summary": "Why fake reviews and big promises hurt your business, and how to market honestly.",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "aie-6-website",
+      "reason": "Next in the free AI for Everyone path: Build Your First Website with AI, No Coding",
+      "label": "next"
+    }
+  ],
+  "notes": [
+    "Owner 2026-11-28: AI for Everyone path, free (keep free; revisit courses 6 and 7 pricing after launch with data). Plan: courses/ai-for-everyone/AI_FOR_EVERYONE_PLAN.md (folders, reuse map). Absolute-beginner level: COURSE_STANDARD §1a.",
+    "Created in full as Coming soon; every lesson is a planned slot filled when GEN delivers its folder (AGENTS rule 39).",
+    "Category ai-for-everyone must exist in production before the first upload (create it in Super Admin › Categories). Cover editorial-ai is a placeholder until a beginner cover family is approved."
+  ],
+  "watchGroups": [
+    "38-aie-7-small-business"
+  ]
+}

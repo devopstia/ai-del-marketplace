@@ -1,0 +1,126 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "AI for Your Job Search and Work",
+    "subtitle": "Find jobs that fit you, improve your CV honestly, write a cover letter and practise an interview out loud with a free AI assistant.",
+    "description": "Find jobs that fit you, improve your CV honestly, write a cover letter and practise an interview out loud with a free AI assistant.\n\nThis free course is for complete beginners: you don't need any experience with computers, technology or AI. Every step is shown on screen, every new word is explained before it's used, and everything works in a web browser or on a phone with free tools. It is an elective of the free AI for Everyone path, for after the core courses.\n\n**Coming soon: this course is being recorded now.** You can read every lesson below and press \"Notify me\" to get one email when it opens. It will be free; until then there is nothing to enrol in.\n\n## By the end\nYou have a clearer CV, a cover letter for a real job advert and an interview practised out loud with AI, all honest about your real experience.\n\n## What you get\n- 8 short lessons of 3–8 minutes, about 43 minutes in total, each with one small task to try straight away\n- A short quiz after each lesson, with every answer explained\n- A printable sheet to keep: Job-search request pack\n- A final practice task you can repeat on your own: Improve your CV for one real job advert, write the cover letter, and practise three interview questions out loud.\n\n## Who it's for\nAnyone starting from zero: people who have never used AI, haven't worked in IT and may not use a computer often. No code, no installs, nothing to pay.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-for-everyone",
+    "cover": "editorial-ai",
+    "share": {
+      "template": "ai"
+    },
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Find jobs that fit you with AI",
+      "Improve your CV and write a cover letter without inventing anything",
+      "Practise an interview out loud",
+      "Write work emails and summaries",
+      "Use AI as a patient tutor for a new skill"
+    ],
+    "requirements": [
+      "A phone or computer with internet. Nothing else.",
+      "Best after the core path (courses 1–3), especially \"Talk to AI: Everyday Requests That Work\"."
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Find the job",
+      "lessons": [
+        {
+          "folder": "35-aie-4-job-search-work/01-find-jobs",
+          "title": "Find jobs that fit you, with AI as your helper",
+          "summary": "Use AI to understand which jobs match what you can do, and to read job adverts more clearly.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "35-aie-4-job-search-work/02-improve-your-cv",
+          "title": "Improve your CV without inventing anything",
+          "summary": "Make your CV clearer and stronger with AI while keeping every word true.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "35-aie-4-job-search-work/03-cover-letter",
+          "title": "A cover letter for a real job advert",
+          "summary": "Write a short, personal cover letter for a real job advert.",
+          "planned": true
+        },
+        {
+          "folder": "35-aie-4-job-search-work/04-practise-interview",
+          "title": "Practise an interview by voice",
+          "summary": "Practise common interview questions out loud with an AI assistant and get kind, useful feedback.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "At work",
+      "lessons": [
+        {
+          "folder": "35-aie-4-job-search-work/05-work-messages",
+          "title": "Emails and messages at work",
+          "summary": "Write clear, polite emails and messages at work, and reply to a difficult one calmly.",
+          "planned": true
+        },
+        {
+          "folder": "35-aie-4-job-search-work/06-notes-and-summaries",
+          "title": "Notes and summaries from a meeting or a long document",
+          "summary": "Turn your meeting notes or a long document into a short summary, without sharing private company details.",
+          "planned": true
+        },
+        {
+          "folder": "35-aie-4-job-search-work/07-learn-a-skill",
+          "title": "Learn a new skill with AI as a patient tutor",
+          "summary": "Use AI as a patient tutor that explains a new skill at your pace.",
+          "planned": true
+        },
+        {
+          "folder": "35-aie-4-job-search-work/08-staying-honest",
+          "title": "What employers think about AI, and staying honest",
+          "summary": "What employers expect when you use AI, and how to stay honest about it.",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "aie-6-website",
+      "reason": "Next in the free AI for Everyone path: Build Your First Website with AI, No Coding",
+      "label": "next"
+    }
+  ],
+  "notes": [
+    "Owner 2026-11-28: AI for Everyone path, free (keep free; revisit courses 6 and 7 pricing after launch with data). Plan: courses/ai-for-everyone/AI_FOR_EVERYONE_PLAN.md (folders, reuse map). Absolute-beginner level: COURSE_STANDARD §1a.",
+    "Created in full as Coming soon; every lesson is a planned slot filled when GEN delivers its folder (AGENTS rule 39).",
+    "Category ai-for-everyone must exist in production before the first upload (create it in Super Admin › Categories). Cover editorial-ai is a placeholder until a beginner cover family is approved."
+  ],
+  "watchGroups": [
+    "35-aie-4-job-search-work"
+  ]
+}

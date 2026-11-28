@@ -18,6 +18,21 @@ For every course and every lesson ask:
 - Are the explanations and labs right for the audience (level)?
 - What makes the course valuable and worth buying? What can a student do after it?
 
+### 1a. Four learner levels (owner 2026-11-28, permanent, every course)
+Every course and lesson is written for one level, stated on the course page; agents check the level before placing a lesson.
+
+| Level | Who it is | How we teach them | Our courses at this level |
+|---|---|---|---|
+| **Absolute beginner** | Has never worked in IT, written code or used an AI tool; very limited computer experience; no technical vocabulary; may have little formal education; never used a terminal or developer tool | Browser and phone only; every click and tap shown, highlighted and zoomed; every word explained before it's used, with an everyday picture; one idea and one small win per 3–8 minute lesson; no installs, terminal, code or paid accounts; never talks down | AI for Everyone, courses 0–7 (`courses/ai-for-everyone/AI_FOR_EVERYONE_PLAN.md`) |
+| **Technical beginner** | Comfortable with a computer, may work near IT, new to the topic | Installs software with guidance, follows terminal commands shown on screen, free cloud accounts, terms explained once | Introduction to AI for DevOps, VS Code Masterclass, early Terraform modules |
+| **Intermediate** | Works with the technology and knows its basics | Hands-on labs with real tools and production-like scenarios | K9s Masterclass, n8n automation, AI for DevOps on AWS / Azure |
+| **Advanced** | Designs and runs production systems | Architecture choices, scale, security and operations | Terraform advanced modules, LLMOps |
+
+Never write "no experience needed" unless the course is for absolute beginners. Technical-beginner courses say "no X
+experience needed; you should be comfortable using a computer". Never reuse a video for absolute beginners because its
+title says "Introduction" or "Beginner": watch it against the definition above (an unexplained term, a terminal, code, an
+install or a paid account fails it).
+
 ## 2. Study every lesson before placing it
 Read the captions/transcript (start, end, the in-video questions, the promises: "download the lab…"), the slides
 (page count, a look at the pages), every lab README and its files, and the video itself (duration, format; ffprobe).

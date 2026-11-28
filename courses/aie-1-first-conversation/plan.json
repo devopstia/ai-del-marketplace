@@ -1,0 +1,144 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "AI for Absolute Beginners: What AI Is and Your First Conversation",
+    "subtitle": "Understand what AI is in plain words, have your first real conversation with a free AI assistant, and learn when to double-check its answers.",
+    "description": "Understand what AI is in plain words, have your first real conversation with a free AI assistant, and learn when to double-check its answers.\n\nThis free course is for complete beginners: you don't need any experience with computers, technology or AI. Every step is shown on screen, every new word is explained before it's used, and everything works in a web browser or on a phone with free tools. It is the first course of the free AI for Everyone path.\n\n**Coming soon: this course is being recorded now.** You can read every lesson below and press \"Notify me\" to get one email when it opens. It will be free; until then there is nothing to enrol in.\n\n## By the end\nYou can have a useful conversation with a free AI assistant, explain in your own words what AI is, and know when to double-check its answers.\n\n## What you get\n- 10 short lessons of 3–8 minutes, about 44 minutes in total, each with one small task to try straight away\n- A short quiz after each lesson, with every answer explained\n- A printable sheet to keep: \"AI words in plain language\" glossary and a \"my first chat\" step card\n- A final practice task you can repeat on your own: Ask a free AI assistant to help plan a real day out, ask two follow-up questions, then start a new chat and check one fact it gave you.\n\n## Who it's for\nAnyone starting from zero: people who have never used AI, haven't worked in IT and may not use a computer often. No code, no installs, nothing to pay.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-for-everyone",
+    "cover": "editorial-ai",
+    "share": {
+      "template": "ai"
+    },
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain in your own words what AI is and where you already use it",
+      "Sign up for a free AI assistant, ask a question, follow up and start a new chat",
+      "Know what an AI assistant may not know, and why it can be confidently wrong",
+      "Check an answer before you rely on it",
+      "Tell a chat assistant from an AI agent"
+    ],
+    "requirements": [
+      "A phone or computer with internet. Nothing else.",
+      "New to computers? Take \"Computer and Internet Basics for Using AI\" (course 0) first."
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "What AI is",
+      "lessons": [
+        {
+          "folder": "32-aie-1-first-conversation/00-welcome",
+          "title": "Welcome: what you'll be able to do",
+          "summary": "What this free course covers, who it is for, and what you will be able to do with AI by the end.",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "32-aie-1-first-conversation/01-ai-in-your-day",
+          "title": "AI is already in your day: phone, maps, spam filters, recommendations",
+          "summary": "The AI you already use without noticing, from your phone's keyboard to the films a streaming service suggests.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "32-aie-1-first-conversation/02-before-ai",
+          "title": "How computers worked before AI",
+          "summary": "Before AI, people wrote exact rules for computers; see why that works for an alarm clock but not for sorting your email.",
+          "planned": true
+        },
+        {
+          "folder": "32-aie-1-first-conversation/03-how-a-machine-learns",
+          "title": "How a machine learns: the child who learns \"dog\"",
+          "summary": "A machine learns from many examples, the way a child learns what a dog is, and it can still be unsure.",
+          "planned": true
+        },
+        {
+          "folder": "32-aie-1-first-conversation/04-short-history",
+          "title": "From rules to chat assistants: a short history",
+          "summary": "How we went from rule books to the chat assistants everyone talks about, in a few simple steps.",
+          "planned": true
+        },
+        {
+          "folder": "32-aie-1-first-conversation/05-ai-words",
+          "title": "The AI words you'll hear, in plain language",
+          "summary": "AI, machine learning, generative AI and narrow AI, explained with everyday examples.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Your first conversation",
+      "lessons": [
+        {
+          "folder": "32-aie-1-first-conversation/06-first-conversation",
+          "title": "Your first conversation with an AI assistant: sign up free, ask, follow up, start a new chat",
+          "summary": "Create a free account, ask your first question, follow up, and start a fresh chat, every click shown.",
+          "planned": true
+        },
+        {
+          "folder": "32-aie-1-first-conversation/07-what-ai-doesnt-know",
+          "title": "What AI doesn't know: the student in the library",
+          "summary": "An AI assistant learned from a library that stopped at a certain date, so it may not know recent news.",
+          "planned": true
+        },
+        {
+          "folder": "32-aie-1-first-conversation/08-confidently-wrong",
+          "title": "When AI is confidently wrong: check before you trust",
+          "summary": "A fluent answer is not always a correct one; learn simple ways to check before you rely on it.",
+          "planned": true
+        },
+        {
+          "folder": "32-aie-1-first-conversation/09-assistant-or-agent",
+          "title": "Chat assistant or AI agent? The info desk and the travel agent",
+          "summary": "An assistant answers your questions; an agent can also do things for you. See the difference with an airport info desk and a travel agent.",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "aie-2-safety",
+      "reason": "Next in the free AI for Everyone path: Use AI Safely: Privacy, Scams and Checking Answers",
+      "label": "next"
+    },
+    {
+      "course": "aie-3-everyday-requests",
+      "reason": "Next in the free AI for Everyone path: Talk to AI: Everyday Requests That Work",
+      "label": "next"
+    }
+  ],
+  "notes": [
+    "Owner 2026-11-28: AI for Everyone path, free (keep free; revisit courses 6 and 7 pricing after launch with data). Plan: courses/ai-for-everyone/AI_FOR_EVERYONE_PLAN.md (folders, reuse map). Absolute-beginner level: COURSE_STANDARD §1a.",
+    "Created in full as Coming soon; every lesson is a planned slot filled when GEN delivers its folder (AGENTS rule 39).",
+    "Category ai-for-everyone must exist in production before the first upload (create it in Super Admin › Categories). Cover editorial-ai is a placeholder until a beginner cover family is approved."
+  ],
+  "watchGroups": [
+    "32-aie-1-first-conversation"
+  ]
+}

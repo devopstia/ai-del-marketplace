@@ -1,0 +1,143 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "Build Your First Website with AI, No Coding",
+    "subtitle": "Plan, build and publish a real one-page website for yourself, a club or a small business, in your browser with AI and no code.",
+    "description": "Plan, build and publish a real one-page website for yourself, a club or a small business, in your browser with AI and no code.\n\nThis free course is for complete beginners: you don't need any experience with computers, technology or AI. Every step is shown on screen, every new word is explained before it's used, and everything works in a web browser or on a phone with free tools. It is an elective of the free AI for Everyone path, for after the core courses.\n\n**Coming soon: this course is being recorded now.** You can read every lesson below and press \"Notify me\" to get one email when it opens. It will be free; until then there is nothing to enrol in.\n\n## By the end\nYou have a real one-page website online for yourself, a club or a small business, made in your browser with AI, and you know how to change it.\n\n## What you get\n- 10 short lessons of 3–8 minutes, about 54 minutes in total, each with one small task to try straight away\n- A short quiz after each lesson, with every answer explained\n- A printable sheet to keep: Website plan sheet and launch checklist\n- A final practice task you can repeat on your own: Build and publish a one-page website for yourself, a club or a business, then change one photo and one sentence on it.\n\n## Who it's for\nAnyone starting from zero: people who have never used AI, haven't worked in IT and may not use a computer often. No code, no installs, nothing to pay.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-for-everyone",
+    "cover": "editorial-ai",
+    "share": {
+      "template": "ai"
+    },
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Plan a one-page website with AI",
+      "Build it in a free AI website builder without code",
+      "Add contact details, a map and opening hours and check it on a phone",
+      "Publish it for free and keep it safe and up to date",
+      "Understand web addresses and when to buy one"
+    ],
+    "requirements": [
+      "A phone or computer with internet. Nothing else.",
+      "Best after the core path (courses 1–3), especially \"Talk to AI: Everyday Requests That Work\"."
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Plan it",
+      "lessons": [
+        {
+          "folder": "37-aie-6-website/01-what-a-website-is",
+          "title": "What a website is, in plain words",
+          "summary": "What a website is, what a web address is and what \"online\" really means, in plain words.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "37-aie-6-website/02-idea-to-plan",
+          "title": "From idea to a one-page plan, with AI's help",
+          "summary": "Turn your idea into a simple one-page plan with AI: who it is for, what it says, what visitors should do.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "37-aie-6-website/03-choose-a-builder",
+          "title": "Choose a free AI website builder (checked at recording)",
+          "summary": "Pick a free website builder that uses AI, checked to be free at the time of recording.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Build it",
+      "lessons": [
+        {
+          "folder": "37-aie-6-website/04-first-version",
+          "title": "Let AI make the first version",
+          "summary": "Describe your site and let the AI builder make the first version.",
+          "planned": true
+        },
+        {
+          "folder": "37-aie-6-website/05-words-photos-colours",
+          "title": "Change words, photos and colours",
+          "summary": "Change the words, photos and colours until the site feels like yours.",
+          "planned": true
+        },
+        {
+          "folder": "37-aie-6-website/06-contact-map-hours",
+          "title": "Add a contact form, a map and your opening hours",
+          "summary": "Add the things visitors look for: a way to contact you, a map and your opening hours.",
+          "planned": true
+        },
+        {
+          "folder": "37-aie-6-website/07-check-on-a-phone",
+          "title": "Check it on a phone",
+          "summary": "See how your site looks on a phone and fix anything that looks wrong.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Put it online",
+      "lessons": [
+        {
+          "folder": "37-aie-6-website/08-put-it-online",
+          "title": "Put it online for free",
+          "summary": "Publish your website for free and share its address.",
+          "planned": true
+        },
+        {
+          "folder": "37-aie-6-website/09-web-addresses",
+          "title": "Web addresses (domains) in plain words, and when to buy one",
+          "summary": "What a web address (domain) is, what it costs, and when it is worth buying your own.",
+          "planned": true
+        },
+        {
+          "folder": "37-aie-6-website/10-keep-it-safe",
+          "title": "Keep it safe and up to date",
+          "summary": "Keep your site safe, your account protected and your information up to date.",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "aie-7-small-business",
+      "reason": "Next in the free AI for Everyone path: AI for Your Small Business",
+      "label": "next"
+    }
+  ],
+  "notes": [
+    "Owner 2026-11-28: AI for Everyone path, free (keep free; revisit courses 6 and 7 pricing after launch with data). Plan: courses/ai-for-everyone/AI_FOR_EVERYONE_PLAN.md (folders, reuse map). Absolute-beginner level: COURSE_STANDARD §1a.",
+    "Created in full as Coming soon; every lesson is a planned slot filled when GEN delivers its folder (AGENTS rule 39).",
+    "Category ai-for-everyone must exist in production before the first upload (create it in Super Admin › Categories). Cover editorial-ai is a placeholder until a beginner cover family is approved."
+  ],
+  "watchGroups": [
+    "37-aie-6-website"
+  ]
+}

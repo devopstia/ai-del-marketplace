@@ -304,6 +304,13 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     click signed in, double opt-in for guests, hashed tokens, a stop link in every email, ONE launch email per entry.
     Only a super admin shows, edits or launches it.
 
+40. **Four learner levels and AI for Everyone** (owner 2026-11-28; docs/COURSE_STANDARD.md §1a). Every course states its
+    level: absolute beginner, technical beginner, intermediate or advanced; an absolute beginner has never used AI, code,
+    a terminal or much of a computer. "No experience needed" only on absolute-beginner courses. The free absolute-beginner
+    path is AI for Everyone (`courses/ai-for-everyone/AI_FOR_EVERYONE_PLAN.md`, 8 free courses, browser and phone only,
+    every click shown, every word explained); its lessons fail review on any unexplained term, terminal, code, install or
+    paid account.
+
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).
 - After sign-in/registration use a full navigation (`window.location.assign`), not `router.push`: production Next.js may serve a

@@ -1,0 +1,148 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "Talk to AI: Everyday Requests That Work",
+    "subtitle": "Get a good answer the first time for everyday tasks: emails, letters, summaries, translations and plans for your week.",
+    "description": "Get a good answer the first time for everyday tasks: emails, letters, summaries, translations and plans for your week.\n\nThis free course is for complete beginners: you don't need any experience with computers, technology or AI. Every step is shown on screen, every new word is explained before it's used, and everything works in a web browser or on a phone with free tools. It is the third course of the free AI for Everyone path.\n\n**Coming soon: this course is being recorded now.** You can read every lesson below and press \"Notify me\" to get one email when it opens. It will be free; until then there is nothing to enrol in.\n\n## By the end\nYou can get a good answer the first time for everyday tasks: an email, a letter, a summary, a translation, a plan for your week.\n\n## What you get\n- 10 short lessons of 3–8 minutes, about 50 minutes in total, each with one small task to try straight away\n- A short quiz after each lesson, with every answer explained\n- A printable sheet to keep: Everyday prompt card (20 ready requests) and the four-part request template\n- A final practice task you can repeat on your own: Use the four-part request to write a real email or letter you need this week, improve it twice, and save the final version.\n\n## Who it's for\nAnyone starting from zero: people who have never used AI, haven't worked in IT and may not use a computer often. No code, no installs, nothing to pay.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-for-everyone",
+    "cover": "editorial-ai",
+    "share": {
+      "template": "ai"
+    },
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Write a clear four-part request that gets a good answer the first time",
+      "Improve an answer by asking again or letting the AI ask you questions",
+      "Understand a letter, form or menu from a photo without sharing private details",
+      "Write emails and letters, summarise, explain and translate",
+      "Plan your week, meals and budget with AI"
+    ],
+    "requirements": [
+      "A phone or computer with internet. Nothing else.",
+      "New to computers? Take \"Computer and Internet Basics for Using AI\" (course 0) first."
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Ask better",
+      "lessons": [
+        {
+          "folder": "34-aie-3-everyday-requests/01-better-question",
+          "title": "Same AI, better question",
+          "summary": "The same assistant gives a vague answer to a vague question and a great one to a clear question; see both side by side.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "34-aie-3-everyday-requests/02-two-people-same-ai",
+          "title": "Two people, same AI, very different results",
+          "summary": "Why two people asking the same AI get such different results, and what the better one did.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "34-aie-3-everyday-requests/03-four-part-request",
+          "title": "A good request has four parts: who you are, what you want, the background, the format",
+          "summary": "A simple four-part pattern that makes almost any request work.",
+          "planned": true
+        },
+        {
+          "folder": "34-aie-3-everyday-requests/04-example-and-role",
+          "title": "Show an example, give it a role",
+          "summary": "Show the AI an example of what you want, or ask it to answer as a teacher, a doctor's receptionist or a friend.",
+          "planned": true
+        },
+        {
+          "folder": "34-aie-3-everyday-requests/05-improve-the-answer",
+          "title": "Make the answer better: ask again, or let it ask you questions",
+          "summary": "How to improve an answer step by step, and how to let the AI ask you questions first.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Everyday tasks",
+      "lessons": [
+        {
+          "folder": "34-aie-3-everyday-requests/06-photos-and-documents",
+          "title": "Photos and documents: understand a letter, a form or a menu",
+          "summary": "Take a photo of a letter, a form or a menu and ask the AI to explain it, without sharing private details.",
+          "planned": true
+        },
+        {
+          "folder": "34-aie-3-everyday-requests/07-emails-and-letters",
+          "title": "Write an email or letter that sounds like you",
+          "summary": "Write a clear email or letter in your own voice, and check it before you send it.",
+          "planned": true
+        },
+        {
+          "folder": "34-aie-3-everyday-requests/08-summarise-translate",
+          "title": "Summarise, explain and translate",
+          "summary": "Turn a long text into a short summary, ask for a simpler explanation, and translate a message.",
+          "planned": true
+        },
+        {
+          "folder": "34-aie-3-everyday-requests/09-plan-your-week",
+          "title": "Plan your week, your meals and your budget",
+          "summary": "Use AI to plan your week, a shopping list and a simple budget.",
+          "planned": true
+        },
+        {
+          "folder": "34-aie-3-everyday-requests/10-which-assistant",
+          "title": "Which free assistant? The big ones compared simply",
+          "summary": "The main free AI assistants side by side, and why any of them works for this course.",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "aie-4-job-search-work",
+      "reason": "Next in the free AI for Everyone path: AI for Your Job Search and Work",
+      "label": "next"
+    },
+    {
+      "course": "aie-6-website",
+      "reason": "Next in the free AI for Everyone path: Build Your First Website with AI, No Coding",
+      "label": "next"
+    },
+    {
+      "course": "intro-ai-for-devops",
+      "reason": "Ready for more: the free technical introduction to AI for people heading into IT",
+      "label": "explore"
+    }
+  ],
+  "notes": [
+    "Owner 2026-11-28: AI for Everyone path, free (keep free; revisit courses 6 and 7 pricing after launch with data). Plan: courses/ai-for-everyone/AI_FOR_EVERYONE_PLAN.md (folders, reuse map). Absolute-beginner level: COURSE_STANDARD §1a.",
+    "Created in full as Coming soon; every lesson is a planned slot filled when GEN delivers its folder (AGENTS rule 39).",
+    "Category ai-for-everyone must exist in production before the first upload (create it in Super Admin › Categories). Cover editorial-ai is a placeholder until a beginner cover family is approved."
+  ],
+  "watchGroups": [
+    "34-aie-3-everyday-requests"
+  ]
+}

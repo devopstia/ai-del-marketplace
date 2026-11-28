@@ -1,0 +1,125 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "Create with AI: Images, Voice and Simple Videos",
+    "subtitle": "Make images, posters and invitations, talk to AI out loud and turn your words into a short video, while respecting other people's pictures and rights.",
+    "description": "Make images, posters and invitations, talk to AI out loud and turn your words into a short video, while respecting other people's pictures and rights.\n\nThis free course is for complete beginners: you don't need any experience with computers, technology or AI. Every step is shown on screen, every new word is explained before it's used, and everything works in a web browser or on a phone with free tools. It is an elective of the free AI for Everyone path, for after the core courses.\n\n**Coming soon: this course is being recorded now.** You can read every lesson below and press \"Notify me\" to get one email when it opens. It will be free; until then there is nothing to enrol in.\n\n## By the end\nYou can make an image, a poster or an invitation, talk to an assistant by voice, and turn your text into a short video, while respecting other people's pictures and rights.\n\n## What you get\n- 8 short lessons of 3–8 minutes, about 40 minutes in total, each with one small task to try straight away\n- A short quiz after each lesson, with every answer explained\n- A printable sheet to keep: Image request card\n- A final practice task you can repeat on your own: Make an invitation for a real event: the picture, the words and a short slideshow to share.\n\n## Who it's for\nAnyone starting from zero: people who have never used AI, haven't worked in IT and may not use a computer often. No code, no installs, nothing to pay.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-for-everyone",
+    "cover": "editorial-ai",
+    "share": {
+      "template": "ai"
+    },
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Make and improve an image from a description",
+      "Create posters, invitations and cards",
+      "Talk to AI by voice and turn your words into a short video",
+      "Use other people's images and faces fairly and honestly"
+    ],
+    "requirements": [
+      "A phone or computer with internet. Nothing else.",
+      "Best after the core path (courses 1–3), especially \"Talk to AI: Everyday Requests That Work\"."
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Images",
+      "lessons": [
+        {
+          "folder": "36-aie-5-create/01-first-image",
+          "title": "Your first AI image: describe what you want",
+          "summary": "Describe a picture in words and let AI draw it, then change it until you like it.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "36-aie-5-create/02-fix-a-picture",
+          "title": "Fix and improve a picture",
+          "summary": "Brighten, crop and tidy up a photo with free AI tools.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "36-aie-5-create/03-posters-invitations",
+          "title": "Posters, invitations and greeting cards",
+          "summary": "Make a poster, an invitation or a greeting card with AI.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Voice, video and rights",
+      "lessons": [
+        {
+          "folder": "36-aie-5-create/04-talk-out-loud",
+          "title": "Talk to AI out loud, and have it read to you",
+          "summary": "Speak to an AI assistant instead of typing, and have it read answers aloud.",
+          "planned": true
+        },
+        {
+          "folder": "36-aie-5-create/05-short-video",
+          "title": "A short video or slideshow from your own words",
+          "summary": "Turn a few sentences into a short video or slideshow.",
+          "planned": true
+        },
+        {
+          "folder": "36-aie-5-create/06-ask-about-a-photo",
+          "title": "Ask about a photo: what's this plant, this sign, this error on screen?",
+          "summary": "Take a photo and ask the AI what it shows, from a plant to a message on your screen.",
+          "planned": true
+        },
+        {
+          "folder": "36-aie-5-create/07-rights-and-honesty",
+          "title": "Rights and honesty: other people's faces, labels and sharing",
+          "summary": "What you may and may not do with other people's faces and pictures, and when to say an image was made with AI.",
+          "planned": true
+        },
+        {
+          "folder": "36-aie-5-create/08-mini-project",
+          "title": "Your mini project: an invitation for a real event",
+          "summary": "Put it all together: an invitation for a real event, ready to share.",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "aie-6-website",
+      "reason": "Next in the free AI for Everyone path: Build Your First Website with AI, No Coding",
+      "label": "next"
+    }
+  ],
+  "notes": [
+    "Owner 2026-11-28: AI for Everyone path, free (keep free; revisit courses 6 and 7 pricing after launch with data). Plan: courses/ai-for-everyone/AI_FOR_EVERYONE_PLAN.md (folders, reuse map). Absolute-beginner level: COURSE_STANDARD §1a.",
+    "Created in full as Coming soon; every lesson is a planned slot filled when GEN delivers its folder (AGENTS rule 39).",
+    "Category ai-for-everyone must exist in production before the first upload (create it in Super Admin › Categories). Cover editorial-ai is a placeholder until a beginner cover family is approved."
+  ],
+  "watchGroups": [
+    "36-aie-5-create"
+  ]
+}

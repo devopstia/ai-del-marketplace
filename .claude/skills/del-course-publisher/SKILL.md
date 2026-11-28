@@ -263,3 +263,9 @@ in `courses/k9s/lab/`. The five cheat sheets/guide are mandatory before the cour
 - On each validated delivery: re-run the plan; the publisher fills the existing planned lesson (same id) and clears
   `planned`. Never delete and recreate sections or lessons to add content.
 - Launch = owner approval only, once every lesson has video, captions, slides, lab and quiz (§8b).
+
+## Learner level check (owner 2026-11-28, COURSE_STANDARD §1a)
+Check every lesson against its course's level before placing it. An **absolute-beginner** lesson (AI for Everyone,
+`courses/aie-*`) fails review if it uses an unexplained term, a terminal, code, an install or a paid account, or skips a
+click; send it back with the exact moment. Don't place a lesson for absolute beginners because its title says
+"Introduction" or "Beginner".

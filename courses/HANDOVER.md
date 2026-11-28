@@ -16,6 +16,12 @@ in a chat or a context window.
 5. **Before you stop:** update `COURSE_STATUS.md`, the request statuses, `LESSONS_LEARNED.md`; commit; say in your final
    message what is waiting and on whom.
 
+## Now (2026-11-28): AI for Everyone, free courses for absolute beginners
+- Eight free courses (0 optional warm-up, 1–3 core path, 4–7 electives), 67 lessons, about 5.6 h; plan, folders and the
+  reuse map in `courses/ai-for-everyone/AI_FOR_EVERYONE_PLAN.md`; requests CR-600–CR-682; plans `courses/aie-*/plan.json`
+  (Coming soon, every lesson planned). Waves: 1 = courses 0–3, 2 = 6 and 4, 3 = 5 and 7. Level rules: COURSE_STANDARD §1a.
+- Before the first upload: create the category "AI for Everyone" (`ai-for-everyone`) in production.
+
 ## Course development workflow (owner 2026-11-28, permanent): plan first, Coming soon, fill progressively
 New courses are created in full on the site as **Coming soon** before recording (every module and lesson, cover,
 description), then each delivery fills its existing planned lesson; launch (Published) only when complete and approved.
