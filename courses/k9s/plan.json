@@ -1,0 +1,89 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "K9s Masterclass: Master Kubernetes Navigation and Troubleshooting",
+    "subtitle": "Navigate clusters, read logs, troubleshoot failing pods and monitor workloads from the keyboard with K9s, on a ready-made lab, with five cheat sheets.",
+    "description": "K9s turns a Kubernetes cluster into something you can move through with a few keys: find any resource, read its logs, open a shell, forward a port and see why a pod is failing, without typing long kubectl commands. This free course teaches K9s the way engineers use it every day.\n\n**This course is being recorded now.** Lessons are added to the curriculum as each one is finished and checked. The \"Course roadmap\" lesson shows the complete plan.\n\n## What you'll learn\n- **Move through a cluster fast:** command mode, aliases, namespaces, contexts, search, filters and sorting.\n- **Inspect and manage resources:** describe, YAML, edit, scale, restart and delete, with the precautions that keep production safe.\n- **Debug from the keyboard:** live and previous logs, container shells, port-forwarding checked in the browser.\n- **Troubleshoot real failures:** CrashLoopBackOff, ImagePullBackOff, Pending pods, failing probes, a stuck rollout and a Service with no endpoints.\n- **Watch resource usage:** CPU and memory for pods and nodes, and the heaviest workloads.\n- **Make it yours:** configuration, aliases, plugins, skins and read-only mode.\n\n## What you get\n- **A ready lab:** one script deploys every resource the course uses on Minikube, including six deliberately broken apps, so you practise K9s from the first minute.\n- **Five professional cheat sheets** to keep beside your terminal.\n- Real terminal demonstrations on K9s v0.51.0, with every key shown on screen, and a quiz after each lesson.\n\n## Who it's for\nEngineers who already work with Kubernetes and kubectl and want to be much faster at daily operations and troubleshooting. This course does not teach Kubernetes itself.",
+    "level": "intermediate",
+    "language": "en",
+    "categorySlug": "developer-tools",
+    "cover": "blueprint-k9s-orange",
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Move between any Kubernetes resource, namespace and context in K9s in a few keystrokes",
+      "Search, filter and sort large resource lists",
+      "Describe, edit, scale, restart and delete resources safely, with read-only mode where it matters",
+      "Read live and previous logs, open container shells and port-forward from K9s",
+      "Find the cause of CrashLoopBackOff, ImagePullBackOff, Pending pods, failing probes and broken Services",
+      "Customise K9s with aliases, views, plugins and skins"
+    ],
+    "requirements": [
+      "Working knowledge of Kubernetes resources and basic kubectl",
+      "Docker and Minikube on Windows (WSL2), macOS or Linux; the lab README covers the install",
+      "About 4 GB of free memory for the lab cluster"
+    ],
+    "priceCents": 0
+  },
+  "sections": [
+    {
+      "title": "Get started",
+      "lessons": [
+        {
+          "type": "article",
+          "key": "course-roadmap",
+          "title": "Course roadmap: 4 modules, 12 lessons, about 87 minutes",
+          "summary": "The complete plan of the course, the lab package and the five cheat sheets.",
+          "articleMd": "This page is the full plan of the course: 4 modules, 12 lessons, about 87 minutes. The course is being recorded now with K9s v0.51.0 on a Minikube lab, and lessons appear in the curriculum as each one is finished and checked with its quiz.\n\n## Module 1: Get started\n- Lesson 1: K9s in 4 minutes: why Kubernetes engineers live in it (~4 min)\n- Lesson 2: Install K9s and start the lab: Minikube, one script, connect, verify (~8 min)\n- Lesson 3: The K9s screen: header, crumbs, command mode, help, status colours, essential keys (~6 min)\n\n## Module 2: Navigate and manage\n- Lesson 4: Jump to any resource: pods, deployments, services, StatefulSets, DaemonSets, ConfigMaps, Secrets, Jobs, CronJobs, nodes, events and storage (~8 min)\n- Lesson 5: Search, filter and sort; namespaces, all namespaces and contexts; large clusters (~7 min)\n- Lesson 6: Describe, YAML, edit, scale, restart and delete, and the precautions that keep you safe (~8 min)\n\n## Module 3: Debug and monitor\n- Lesson 7: Logs, shell and port-forward: follow, filter, previous logs, containers, and a check in the browser (~8 min)\n- Lesson 8: Troubleshoot with K9s: CrashLoopBackOff, ImagePullBackOff, Pending, failing probes, a stuck rollout, a Service with no endpoints (~12 min)\n- Lesson 9: CPU and memory in K9s: pods, nodes and the heaviest workloads (~6 min)\n\n## Module 4: Work like a pro\n- Lesson 10: Make K9s yours: config, aliases, custom views, plugins, skins and read-only mode (~8 min)\n- Lesson 11: A day with K9s: the on-call routine, and the same steps in kubectl side by side (~7 min)\n- Lesson 12: Final challenge, the cheat sheets, cleanup and what to learn next (~5 min)\n\n## Downloads\n- **The lab package:** one ZIP with a healthy app, six broken apps for troubleshooting, a load generator for monitoring, example K9s configuration, aliases, plugins and a skin, and one-step setup and cleanup scripts.\n- **Five cheat sheets:** K9s Essential Shortcuts, Resource Navigation, Troubleshooting Quick Reference, K9s vs kubectl, and the combined K9s Reference Guide.\n\nThis is a K9s course, not a Kubernetes course: you are expected to know Kubernetes resources and basic kubectl already."
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "vscode-masterclass",
+      "reason": "The free editor setup used for the K9s configuration files"
+    },
+    {
+      "course": "n8n-automation",
+      "reason": "Turn Kubernetes alerts into automated notifications"
+    },
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "AI troubleshooting agents for Kubernetes use the same views and evidence"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "AI troubleshooting agents for Kubernetes use the same views and evidence"
+    }
+  ],
+  "notes": [
+    "Owner 2026-11-28: create as a PRIVATE DRAFT so the owner can review the page; never submit until the owner says so.",
+    "A K9s course, not a Kubernetes course (AGENTS rule 38, courses/k9s/K9S_CURRICULUM.md).",
+    "Cover blueprint-k9s-orange (owner's pick A2) and share template k9s-orange live on branch feat/k9s-covers, not deployed yet: until then the cover step reports 'no cover template found'; share is left out because the publisher only accepts deployed share templates.",
+    "Category: no Kubernetes category exists in production; developer-tools is used until the owner creates one.",
+    "No lesson is recorded yet: the curriculum holds only the Course roadmap text lesson (no empty placeholder lessons). Add lessons (28-k9s/...) as they are validated."
+  ],
+  "watchGroups": [
+    "28-k9s"
+  ]
+}
