@@ -69,3 +69,5 @@ First lesson of the Azure plan (intro, preview, promo); publishes at the next si
 never under windows) found: CR-302 n8n s07/s08 (person icon over labels) and CR-300 AWS s04, s11–s16 (kickers under windows,
 from before the stage safe area). Both are being re-recorded in place (content and counts unchanged) and will replace the live
 versions at the next sign-in. CR-301, CR-303 and CR-304 pass the check.
+
+- 2026-11-28: CR-302 n8n intro redelivered (5:27, replaced in place): person icon centred in its node in the AI incident triage and AI PR review flows, labels readable (frames 2:44, 3:17 checked); layout-check now fails icons outside their node or over a label. Score stays 92; ready for the next sign-in.
