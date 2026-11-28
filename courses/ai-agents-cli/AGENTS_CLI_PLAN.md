@@ -28,3 +28,6 @@ PLANNING ONLY. Source brief: /home/tia/work/agent.md.
 6. One cloud for the VM lesson (AWS or Azure, learner's choice) and fully optional; everything else runs locally.
 
 Files: FREE_CURRICULUM.md, PREMIUM_CURRICULUM.md, TOOL_MATRIX.md, RESEARCH_REGISTER.md, REUSE_INVENTORY.md, PROJECT_ARCHITECTURE.md, STARTER_KIT.md, LESSON_FOLDERS.md; plans courses/agents-cli-free/plan.json, courses/agents-cli/plan.json; requests CR-1300+.
+
+## Owner approval 2026-11-28
+"go with recommendations": both courses approved; masterclass $49.99 with a time-limited $29.99 launch sale at launch; free course teaches Gemini CLI first; category Developer Tools; original covers (no logos) designed with the cover playbook and approved before listing as Coming soon.

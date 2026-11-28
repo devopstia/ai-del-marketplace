@@ -360,7 +360,7 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     premium masterclass taught on one real project (StatusDesk) with a ticket board: every CLI lesson closes a real ticket with
     tests and a reviewed PR. Tool facts come from TOOL_MATRIX.md and are re-checked on the official pages before recording; never
     present a feature as native when a tool lacks it (Ollama is a model runtime; Amazon Q Developer CLI is now Kiro CLI). No
-    third-party logos on covers unless the owner confirms permission. **Planning only until the owner approves.**
+    third-party logos on covers unless the owner confirms permission. **Approved by the owner 2026-11-28** ("go with recommendations": masterclass $49.99 with a $29.99 launch sale, free course first agent Gemini CLI, category Developer Tools, no logos); listed as Coming soon once its covers are approved.
 
 47. **Membership and pricing review** (owner 2026-11-28; `docs/pricing/`, start at BRIEF_REVIEW.md). Planning only:
     no price, Stripe, commission or membership change without the owner's explicit approval. Payments are live; every current

@@ -486,6 +486,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/400562ba-43a4-4d68-96f2-fd5ad488f786/welcome-what-youll-build-in-this-course-slides.pdf",
       "name": "welcome-what-youll-build-in-this-course-slides.pdf",
       "at": "2026-11-28T13:09:35.475Z"
+    },
+    "312b6277dadcc291bb7c6f1ed4c50a28245a7de4b598b172a37099ba84c4e434": {
+      "kind": "video",
+      "assetId": "9a27617f-50e5-4c6c-9b1a-404d166f2f2e",
+      "name": "welcome-what-youll-build-in-this-course.mp4",
+      "at": "2026-11-28T17:46:33.723Z"
+    },
+    "e3ee99c05ba55f8466ba0c9c2f3a1125955665ece55a1b99e6ca5fc90cab364c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/a1a989b8-d710-4714-8f8f-67d3386255c4/welcome-what-youll-build-in-this-course-slides.pdf",
+      "name": "welcome-what-youll-build-in-this-course-slides.pdf",
+      "at": "2026-11-28T17:46:34.898Z"
     }
   },
   "courseId": "bd30f93e-293d-42b4-89b8-121f1826531c",
@@ -516,10 +528,11 @@
     "2710ec3d-76f3-4160-9023-83fe10a64a5f": "15fbbc9f187bf7b60f51e03847bd6e86987695091bdde29fb9dd2512f24a1c3b",
     "856f5db9-fb04-437b-8f51-c62fadeeda7f": "0a0ef09a894cc6f63f3ed9af65f7206a4b1153cc6f7158fd85d7df40136ac1b4",
     "1bca329b-6c6a-4ab9-ad19-520600cd0751": "ab58d66d3748d79ee2bdb6b8e0d6d249326d9e3b6325a89bf0d7b757553cfcd8",
-    "06d21662-8ec7-4d2e-85f5-21cde2bef202": "6823fcbb174640d9a33034f6d1fc7ed9d37e716ccad813d25356997ae61440b6"
+    "06d21662-8ec7-4d2e-85f5-21cde2bef202": "6823fcbb174640d9a33034f6d1fc7ed9d37e716ccad813d25356997ae61440b6",
+    "9a27617f-50e5-4c6c-9b1a-404d166f2f2e": "6823fcbb174640d9a33034f6d1fc7ed9d37e716ccad813d25356997ae61440b6"
   },
   "resources": {
-    "00-n0-n8n-course-intro#slides": "a8918b252a6b97614eeb6aa523a8481ac58ea0abafd17d41028c91a8c16b963e",
+    "00-n0-n8n-course-intro#slides": "e3ee99c05ba55f8466ba0c9c2f3a1125955665ece55a1b99e6ca5fc90cab364c",
     "01-n1-n8n-mattermost-explained#slides": "a427dae1d6ddf632f0d7f74f886079599b97313bbff64d9b5b3cc38b35ea13de",
     "01-n1-n8n-mattermost-explained#labs": "b648c562fe50ee561c812d0bc74fd1028d5ce0f6080f4b8cd3285341455efbc1",
     "02-n2-deploy-n8n-mattermost-live#slides": "7e20db712de27e1b1f91c886058c84f031d14f7fb5561e85efef4e6fbe024976",

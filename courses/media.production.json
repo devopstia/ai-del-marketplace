@@ -2862,6 +2862,25 @@
       "courses": [
         "aie-1-first-conversation"
       ]
+    },
+    "312b6277dadcc291bb7c6f1ed4c50a28245a7de4b598b172a37099ba84c4e434": {
+      "kind": "video",
+      "assetId": "9a27617f-50e5-4c6c-9b1a-404d166f2f2e",
+      "name": "welcome-what-youll-build-in-this-course.mp4",
+      "at": "2026-11-28T17:46:33.727Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "e3ee99c05ba55f8466ba0c9c2f3a1125955665ece55a1b99e6ca5fc90cab364c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/a1a989b8-d710-4714-8f8f-67d3386255c4/welcome-what-youll-build-in-this-course-slides.pdf",
+      "name": "welcome-what-youll-build-in-this-course-slides.pdf",
+      "at": "2026-11-28T17:46:34.902Z",
+      "courses": [
+        "n8n-automation"
+      ]
     }
   }
 }
