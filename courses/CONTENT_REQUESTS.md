@@ -3152,7 +3152,7 @@ Plan, scope rules, folders and the reuse map: `courses/ai-for-everyone/AI_FOR_EV
 
 | ID | Course | Lesson | Folder | New / edit (source) | Min | Owner | Date | Status |
 |---|---|---|---|---|---|---|---|---|
-| CR-600 | AI for Everyone 0: Computer and Internet Basics for Using AI | Your screen, mouse, keyboard and touch screen: the few things you need | `31-aie-0-computer-basics/01-your-screen-mouse-keyboard` | new | 5 | GEN | 2026-11-28 | requested |
+| CR-600 | AI for Everyone 0: Computer and Internet Basics for Using AI | Your screen, mouse, keyboard and touch screen: the few things you need | `31-aie-0-computer-basics/01-your-screen-mouse-keyboard` | new | 5 | GEN | 2026-11-28 | validated (2026-11-28): 6:08, absolute-beginner check passed (Grace story, every word defined first), quiz 4, printable card A4 + Letter attached |
 | CR-601 | AI for Everyone 0: Computer and Internet Basics for Using AI | Using a web browser: addresses, tabs, back and search | `31-aie-0-computer-basics/02-using-a-web-browser` | new | 5 | GEN | 2026-11-28 | requested |
 | CR-602 | AI for Everyone 0: Computer and Internet Basics for Using AI | Phone or computer? Taking these courses on either | `31-aie-0-computer-basics/03-phone-or-computer` | new | 4 | GEN | 2026-11-28 | validated (2026-11-28) |
 | CR-603 | AI for Everyone 0: Computer and Internet Basics for Using AI | Accounts and safe passwords, and the code on your phone | `31-aie-0-computer-basics/04-accounts-safe-passwords` | new | 6 | GEN | 2026-11-28 | requested |
