@@ -252,3 +252,10 @@ A free K9s course, **not** a Kubernetes course (AGENTS rule 38, `courses/k9s/K9S
 K9s lesson or cheat sheet: check every shortcut, command mode alias and config key shown against **K9s v0.51.0** (send a
 lesson back for one wrong key), check the lesson doesn't drift into Kubernetes teaching, and that it uses the lab package
 in `courses/k9s/lab/`. The five cheat sheets/guide are mandatory before the course goes live.
+
+## Plan first, Coming soon, fill progressively (owner 2026-11-28, COURSE_STANDARD §3e)
+- A new course's plan lists **every** module and lesson; unrecorded lessons are `"planned": true` with the exact folder
+  GEN will deliver into; `course.comingSoon: true`. Create it on the site right away (session mode).
+- On each validated delivery: re-run the plan; the publisher fills the existing planned lesson (same id) and clears
+  `planned`. Never delete and recreate sections or lessons to add content.
+- Launch = owner approval only, once every lesson has video, captions, slides, lab and quiz (§8b).

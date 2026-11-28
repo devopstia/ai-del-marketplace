@@ -16,6 +16,11 @@ in a chat or a context window.
 5. **Before you stop:** update `COURSE_STATUS.md`, the request statuses, `LESSONS_LEARNED.md`; commit; say in your final
    message what is waiting and on whom.
 
+## Course development workflow (owner 2026-11-28, permanent): plan first, Coming soon, fill progressively
+New courses are created in full on the site as **Coming soon** before recording (every module and lesson, cover,
+description), then each delivery fills its existing planned lesson; launch (Published) only when complete and approved.
+GEN delivers into the exact lesson folders listed in the course's curriculum doc. Details: COURSE_STANDARD §3e, AGENTS 39.
+
 ## Now (2026-11-28): K9s Masterclass (free, ~87 min)
 - **A K9s course, not a Kubernetes course** (AGENTS rule 38). 12 lessons, 4 modules, K9s v0.51.0 on Minikube, five
   mandatory cheat sheets/guide. Everything in `courses/k9s/K9S_CURRICULUM.md`; requests CR-500–CR-521. GEN records with the

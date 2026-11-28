@@ -89,6 +89,24 @@ every paid course stands on its own. The map of who recommends what: `courses/CO
 No generic filler, no exaggeration, nothing the videos don't teach. If the owner wants a topic the content doesn't
 cover (e.g. more AI), say so, describe only what exists, and send the gap to the generation agent (§7).
 
+### 3e. Plan the whole course first, fill it progressively (owner 2026-11-28, permanent, every new course)
+"Whenever we plan a new course, even if we have not started producing the videos, we should create the complete course
+structure in advance." The workflow for every new course:
+1. **Plan in full** (UPLOAD, from the approved curriculum): title, subtitle, description (§3a), generated cover and sharing
+   banner, objectives, requirements, level, price, related courses, every module and **every lesson** (title, one honest
+   sentence, the folder GEN will deliver into). One `courses/<slug>/plan.json`; folder names are fixed in the curriculum
+   doc so GEN delivers into exactly them.
+2. **Create it on the site as Coming soon** (`course.comingSoon: true`; unrecorded lessons `"planned": true`). The public
+   page carries a professional **Coming soon** label; students browse the complete curriculum, planned lessons are marked
+   "Coming soon" and can't be played; there is no Buy/Enroll, only "Notify me when it launches". Purchases, enrolment,
+   reviews and certificates are refused by the API.
+3. **Fill progressively.** Each validated delivery (video, captions, PDF slides, lab ZIP, cheat sheets, quiz) is uploaded
+   **into its existing planned lesson** (same lesson id), never by recreating sections or lessons. Recorded lessons in a
+   Coming-soon course may be free previews.
+4. **Launch** only when every lesson has its materials (§8b), the three reviews are done (§9) and the owner approves:
+   status Coming soon → Published, enrolment and purchase open, the waitlist gets one launch email.
+Planned (empty) lessons exist only in Coming-soon courses; a published course never shows an empty lesson.
+
 ### 3c. Free gateway courses (owner 2026-11-27)
 A free course is concise (about 12 videos): the essential terms and ideas plus one or two striking live demos, chosen for
 their hooks. It ends with a "your next step" text lesson that introduces the related paid courses (honest outcomes, the

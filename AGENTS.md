@@ -276,6 +276,14 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     sheets plus the combined reference guide are mandatory, and every shortcut in them is checked against the installed
     version. Ideas that would expand it go to `docs/IMPROVEMENTS.md`, not into the course.
 
+39. **Plan first, fill progressively, Coming soon until launch** (owner 2026-11-28; docs/COURSE_STANDARD.md §3e). Every new
+    course is created on the site in full before any video exists (title, description, cover, objectives, every module
+    and lesson) with a professional **Coming soon** label: browsable curriculum, planned lessons marked and unplayable, no
+    purchase or enrolment (enforced in the API), "Notify me" instead. Deliveries are uploaded into the existing planned
+    lessons (same lesson ids); the structure is never recreated. Coming soon → Published only when every lesson is
+    complete, reviewed and approved by the owner. This is the one exception to "never advertise unavailable content":
+    the course is clearly labelled Coming soon and nothing can be bought.
+
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).
 - After sign-in/registration use a full navigation (`window.location.assign`), not `router.push`: production Next.js may serve a
