@@ -373,8 +373,9 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     reproduce the demonstration by following the video and its supporting materials, the video is not ready for publication."**
     The course upload agent (this repository) publishes a hands-on lesson only after it passes the standard's §6 checklist and
     the independent reproducibility test (§7) recorded by the Video QA agent, with all materials (slides, lab ZIP with README and
-    `.env.example`, quiz). **Never replace a published video without the owner's approval** (corrections come from the owner-
-    approved plan in the video repository's `docs/VIDEO_REVIEW_REPORT.md`). Concept lessons, intros and quizzes keep the usual review.
+    `.env.example`, quiz). **Corrected videos replace the published ones** (owner, directly 2026-11-28: "Yes corrected videos should replace the
+    published ones") once the corrected file is redelivered in place AND its row in the video repository's
+    `docs/VIDEO_REVIEW_REPORT.md` shows §6 PASS and §7 PASS (or §7 "N/A: concept"); same lesson id, progress kept. Concept lessons, intros and quizzes keep the usual review.
 
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).
