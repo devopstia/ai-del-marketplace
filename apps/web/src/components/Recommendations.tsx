@@ -38,7 +38,7 @@ const isNew = (d?: string | null) => !!d && Date.now() - new Date(d).getTime() <
  * it connects ("Next step", "Also on Azure", "Free warm-up"), arrows on desktop and swipe on phones; `compact` = rows
  * for side panels. Real data only; renders nothing when there's nothing relevant. Never inside a video, never a pop-up.
  */
-export function Recommendations({ location, sourceIds = [], sectionId, initial, variant = "section", title, intro, className = "", onAdded, fallback = null }: {
+export function Recommendations({ location, sourceIds = [], sectionId, initial, variant = "section", title, intro, className = "", onAdded, fallback = null, bare = false, linkLabel = "View course" }: {
   location: RecLocation;
   sourceIds?: string[];
   sectionId?: string;
@@ -52,6 +52,10 @@ export function Recommendations({ location, sourceIds = [], sectionId, initial, 
   onAdded?: (courseId: string) => void;
   /** Shown instead when, once loaded, there is nothing relevant to recommend. */
   fallback?: React.ReactNode;
+  /** compact only: no panel of its own (it sits inside another card, e.g. the completion celebration). */
+  bare?: boolean;
+  /** compact only: the course link's text ("Explore course" at the end of a course). */
+  linkLabel?: string;
 }) {
   const { me, loading } = useAuth();
   const [items, setItems] = useState<RelatedCourse[] | null>(initial ?? null);
@@ -87,7 +91,7 @@ export function Recommendations({ location, sourceIds = [], sectionId, initial, 
 
   if (variant === "compact") {
     return (
-      <section ref={box} aria-labelledby={`rec-${location}-h`} className={`rounded-panel border border-line bg-surface p-4 sm:p-5 ${className}`} data-testid={`recs-${location}`}>
+      <section ref={box} aria-labelledby={`rec-${location}-h`} className={`${bare ? "" : "rounded-panel border border-line bg-surface p-4 sm:p-5"} ${className}`} data-testid={`recs-${location}`}>
         <h2 id={`rec-${location}-h`} className="font-display text-base font-bold text-ink">{heading}</h2>
         {lead ? <p className="mt-1 text-sm text-ink-2">{lead}</p> : null}
         <ul className="mt-3 divide-y divide-line">
@@ -106,7 +110,7 @@ export function Recommendations({ location, sourceIds = [], sectionId, initial, 
                   ) : (
                     <>
                       <Price cents={r.priceCents} listCents={r.listPriceCents} currency={r.currency} className="text-sm" />
-                      <Link href={`/courses/${r.slug}`} className="link inline-flex items-center gap-1 text-sm" aria-label={`View ${r.title}`} onClick={() => click(r)}>View course<ArrowRight className="size-4" /></Link>
+                      <Link href={`/courses/${r.slug}`} className="link inline-flex items-center gap-1 text-sm" aria-label={linkLabel === "View course" ? `View ${r.title}` : `${linkLabel}: ${r.title}`} onClick={() => click(r)}>{linkLabel}<ArrowRight className="size-4" /></Link>
                     </>
                   )}
                 </div>

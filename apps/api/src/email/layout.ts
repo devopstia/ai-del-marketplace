@@ -18,7 +18,11 @@ export type Block =
   | { code: string }
   | { rows: [string, string][] }
   | { link: string }
-  | { note: string };
+  | { note: string }
+  /** Secondary actions under the main button: outlined buttons side by side (wrap on phones). */
+  | { links: { href: string; label: string }[] }
+  /** Course suggestions: linked title, a short line (price, reason). */
+  | { courses: { href: string; title: string; meta: string }[] };
 
 // Light palette (the site's light tokens). Contrast on the white card: ink 17:1, ink2 9.8:1, muted 5.6:1, link 8.2:1,
 // button text on violet 8.2:1; fine print on the page background 4.6:1.
@@ -40,6 +44,8 @@ function html(b: Block): string {
   if ('code' in b) return `<p style="margin:4px 0 18px;"><span class="code" style="display:inline-block;padding:12px 18px;border:1px solid ${C.line};border-radius:8px;background:${C.soft};font-family:Menlo,Consolas,monospace;font-size:26px;font-weight:700;letter-spacing:6px;color:${C.ink};">${esc(b.code)}</span></p>`;
   if ('rows' in b) return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 18px;border-top:1px solid ${C.line};" class="rows">${b.rows.map(([k, v]) => `<tr><td class="muted" style="padding:9px 0;border-bottom:1px solid ${C.line};color:${C.muted};font-size:14px;">${esc(k)}</td><td class="ink" align="right" style="padding:9px 0 9px 12px;border-bottom:1px solid ${C.line};color:${C.ink};font-size:14px;font-weight:600;">${esc(v)}</td></tr>`).join('')}</table>`;
   if ('link' in b) return `<p class="muted" style="margin:0 0 14px;color:${C.muted};font-size:13px;">If the button doesn’t work, paste this link into your browser:<br><span style="font-family:Menlo,Consolas,monospace;font-size:11px;word-break:break-all;color:${C.ink2};">${esc(b.link)}</span></p>`;
+  if ('links' in b) return `<p style="margin:-8px 0 20px;">${b.links.map((l) => `<a href="${esc(l.href)}" class="ghost" style="display:inline-block;margin:0 8px 8px 0;padding:10px 16px;border:1px solid ${C.line};border-radius:8px;color:${C.violet};text-decoration:none;font-weight:700;font-size:14px;">${esc(l.label)}</a>`).join('')}</p>`;
+  if ('courses' in b) return `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 18px;border-top:1px solid ${C.line};">${b.courses.map((c) => `<tr><td style="padding:11px 0;border-bottom:1px solid ${C.line};"><a href="${esc(c.href)}" style="color:${C.violet};font-weight:700;text-decoration:none;font-size:15px;">${esc(c.title)}</a><br><span class="muted" style="color:${C.muted};font-size:13.5px;">${esc(c.meta)}</span></td></tr>`).join('')}</table>`;
   const { href, label } = b.cta;
   return `<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:6px 0 20px;"><tr><td align="center" bgcolor="${C.violet}" class="btn" style="border-radius:8px;background:${C.violet};">
 <!--[if mso]><v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" href="${esc(href)}" style="height:46px;v-text-anchor:middle;width:280px;" arcsize="16%" fillcolor="${C.violet}" stroke="f"><center style="color:${C.onBtn};font-family:Arial,sans-serif;font-size:15px;font-weight:bold;"><![endif]-->
@@ -56,6 +62,8 @@ function text(b: Block): string {
   if ('code' in b) return `    ${b.code}`;
   if ('rows' in b) return b.rows.map(([k, v]) => `${k}: ${v}`).join('\n');
   if ('link' in b) return '';
+  if ('links' in b) return b.links.map((l) => `${l.label}: ${l.href}`).join('\n');
+  if ('courses' in b) return b.courses.map((c) => `- ${c.title} (${c.meta}): ${c.href}`).join('\n');
   return `${b.cta.label}: ${b.cta.href}`;
 }
 

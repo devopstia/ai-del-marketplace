@@ -92,10 +92,10 @@ export class CertificatesService {
       this.prisma.certificate.count({ where }),
       this.prisma.certificate.findMany({
         where, orderBy: { issuedAt: 'desc' }, skip: (page - 1) * pageSize, take: pageSize,
-        select: { code: true, issuedAt: true, revokedAt: true, revokedReason: true, user: { select: { id: true, name: true } }, course: { select: { title: true, slug: true } } },
+        select: { code: true, issuedAt: true, revokedAt: true, revokedReason: true, emailStatus: true, emailSentAt: true, issuedBy: true, user: { select: { id: true, name: true } }, course: { select: { title: true, slug: true } } },
       }),
     ]);
-    return { total, page, pageSize, items: rows.map((r) => ({ code: r.code, issuedAt: r.issuedAt, status: r.revokedAt ? 'revoked' : 'valid', revokedAt: r.revokedAt, revokedReason: r.revokedReason, student: r.user, course: r.course })) };
+    return { total, page, pageSize, items: rows.map((r) => ({ code: r.code, issuedAt: r.issuedAt, status: r.revokedAt ? 'revoked' : 'valid', revokedAt: r.revokedAt, revokedReason: r.revokedReason, emailStatus: r.emailStatus, emailSentAt: r.emailSentAt, recovered: r.issuedBy === 'recovered', student: r.user, course: r.course })) };
   }
 
   private async stepUp(a: Actor, code?: string) {

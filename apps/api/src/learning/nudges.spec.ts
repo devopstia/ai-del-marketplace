@@ -108,8 +108,28 @@ describe('free-course learning emails', () => {
       expect(r.text).toContain('Turn them off');
     }
     const done = render('course-completed', { name: 'Ada', course: 'Intro', slug: 'intro', code: 'DEL-1', certUrl: 'https://x.test/certificates/DEL-1', linkedInUrl: 'https://www.linkedin.com/profile/add?x=1', reviewed: false })!;
-    expect(done.subject).toContain('certificate');
+    expect(done.subject).toContain('Congratulations! You\'ve completed Intro');
     expect(done.text).toContain('?tab=review');
     expect(render('course-completed', { name: 'Ada', course: 'Intro', slug: 'intro', code: 'DEL-1', certUrl: 'u', reviewed: true })!.text).not.toContain('?tab=review');
+  });
+});
+
+describe('completion email (owner 2026-11-28)', () => {
+  const data = {
+    name: 'Amina Okafor', course: 'Introduction to AI for DevOps', slug: 'intro', code: 'DEL-7K2QX9M4P',
+    certUrl: 'https://x.test/certificates/DEL-7K2QX9M4P', pdfUrl: 'https://x.test/api/certificates/DEL-7K2QX9M4P/certificate.pdf',
+    completedOn: '2026-11-28T10:00:00Z', dashboardUrl: 'https://x.test/student', linkedInUrl: 'https://www.linkedin.com/profile/add?x=1', reviewed: false,
+    next: [{ title: 'AI for DevOps on AWS', url: 'https://x.test/courses/aws', priceCents: 9999, reason: 'Next step' }, { title: 'Free one', url: 'https://x.test/courses/f', priceCents: 0 }],
+  };
+  it('has the agreed subject and every part of the brief', () => {
+    const r = render('course-completed', data)!;
+    expect(r.subject).toBe("Congratulations! You've completed Introduction to AI for DevOps 🎉");
+    for (const part of ['Congratulations, Amina!', 'November 28, 2026', 'DEL-7K2QX9M4P', 'View your certificate', 'certificate.pdf', 'Add to LinkedIn', 'AI for DevOps on AWS', '$99.99 · Next step', 'Free', 'https://x.test/student/certificates', 'Go to my dashboard', 'without signing in']) {
+      expect(r.html).toContain(part);
+    }
+    expect(r.text).toContain('Download the PDF: https://x.test/api/certificates/DEL-7K2QX9M4P/certificate.pdf');
+  });
+  it('leaves out the next-course block when there is nothing to recommend', () => {
+    expect(render('course-completed', { ...data, next: [] })!.html).not.toContain('Keep going');
   });
 });

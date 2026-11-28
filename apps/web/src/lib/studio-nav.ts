@@ -21,6 +21,7 @@ export function studentNav(me: Me | null, opts: { careerPaths?: boolean } = {}):
     { label: "Learning", items: [
       { href: "/student/courses", label: "My courses", icon: BookOpen, testId: "nav-my-courses" },
       { href: "/student/progress", label: "Learning progress", icon: ChartNoAxesColumnIncreasing },
+      { href: "/student/certificates", label: "My certificates", icon: Award, testId: "nav-my-certificates" },
       // Only while a career path is published or followed (docs/CAREER_PATHS.md; rule 4: no menu to an empty feature).
       ...(opts.careerPaths ? [{ href: "/student/paths", label: "Career paths", icon: Route, testId: "nav-career-paths" }] : []),
       { href: "/student/reviews", label: "Course reviews", icon: MessageSquareText },

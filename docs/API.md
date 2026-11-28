@@ -166,7 +166,7 @@ type Order = { id; status: 'pending'|'paid'|'failed'|'refunded'|'partially_refun
 |---|---|---|
 | GET | `/me/learning` | `{ items: [{ course: { id, slug, title, thumbnailUrl, instructor: { name } }, enrolledAt, progress: { total, completed, percent }, lastLecture: { id, title, positionSec, at } \| null, certificateCode }] }` |
 | GET | `/me/courses/:slug` | Player data: `{ id, slug, title, subtitle, instructor, thumbnailUrl, access: 'enrolled'\|'owner'\|'admin', progress, lastLectureId, certificate, myReview, sections: [{ id, title, lectures: [{ id, title, summary, type, durationSec, isPreview, articleMd?, videoStatus, hasCaptions, sizes: { auto, low, audio } (bytes per data-saver setting) \| null, hasQuiz, resources: [{ id, title, sizeBytes, mime }], progress: { positionSec, completed } }] }] }`. `403 not_enrolled` otherwise. |
-| GET | `/me/certificates` | `{ items: [{ code, issuedAt, course: { slug, title } }] }` |
+| GET | `/me/certificates` | `{ items: [{ code, issuedAt, status: valid\|revoked, url, linkedInUrl \| null, course: { slug, title, thumbnailUrl } }] }`; kept after access ends |
 | POST | `/lectures/:id/playback` | → Playback. Previews are allowed for anyone signed in. |
 | PUT | `/lectures/:id/progress` | `{ positionSec, completed? }` → `{ lectureId, positionSec, completed, courseProgress: { total, completed, percent } }`. Completion is sticky. Send every ~10 s and on pause/end. |
 | GET | `/lectures/:id/resources` | `{ items: [{ id, title, sizeBytes, mime }] }` |
@@ -175,7 +175,11 @@ type Order = { id; status: 'pending'|'paid'|'failed'|'refunded'|'partially_refun
 | POST | `/lectures/:id/quiz` | Either `{ answers: number[] }` (one option index per question, in the quiz's order; the original form) or `{ responses: [{ id, choice }], draw, mode?: 'full' }` (by question id, any order; must answer exactly the drawn questions) or `{ responses, mode: 'retry' }` (a practice round on any of the quiz's questions: graded and explained, **not recorded**, never completes the lesson). → `{ score (0–100), passed (≥70), practice?, bestScore, results: [{ index, id, chosen, correct, isCorrect, why, explanations?, takeaway?, topic?, difficulty?, timestamp?, videoLectureId?, related?: [{ videoLectureId, timestamp }] }], topics: [{ topic, correct, total }], certificateCode? }`. Full attempts are stored by question id (`{ v: 2, mode, items }`); older attempts stay number arrays |
 | PUT / DELETE | `/lectures/:id/quiz/bookmarks/:questionId` | Bookmark a question to review again (only the quiz's own or pooled questions; `404` otherwise). Enrolled students, owner, admins; blocked in support sessions |
 | POST | `/courses/:slug/reviews` | enrolled only: `{ rating 1–5, body }` → review (creates or updates yours) |
-| POST | `/courses/:slug/certificate` | enrolled + 100% complete → `{ id, code, issuedAt, ... }` (idempotent); `409 not_complete` otherwise |
+| POST | `/courses/:slug/certificate` | own active enrolment (any role; never the course's own instructor) + 100% complete → `{ code, issuedAt, celebratedAt, status }` (idempotent: one certificate, one completion email); `403 not_enrolled`, `409 not_complete` otherwise. docs/CERTIFICATES.md › Course completion |
+| POST | `/courses/:slug/certificate/celebrated` | the certificate's owner: the completion celebration was shown → `{ celebratedAt }` (idempotent; plays once on any device); `404` without a certificate |
+| GET | `/admin/certificates/summary?days=30` | super admin: `{ days, certificates: { total, recent, revoked, recovered, celebrated }, email: { sent, queued, failed, skipped, unknown }, missing, failedEmails: [{ code, issuedAt, emailError, user: { name }, course: { title } }] }` |
+| POST | `/admin/certificates/recover` | super admin: `{ dryRun? }` → `{ found, issued, codes }`; issues missing certificates to finished learners with active access (idempotent, audited, one email each) |
+| POST | `/admin/certificates/:code/resend-email` | super admin: queue the completion email again (new dedupe key) → `{ code, queued, resend }`; `409 revoked` |
 
 ## Instructor studio
 

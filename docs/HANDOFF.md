@@ -20,6 +20,11 @@ Pre-release snapshot of the last release: `pre-release-8b04df9cc8f7-20261127-214
 Git: `main` is current and pushed (`origin` = github.com/devopstia/ai-del-marketplace). `prompts.md` (the owner's prompt
 history) is deliberately untracked. Restore points: tags `checkpoint-*`, `release-*`, branches `backup/*`.
 
+**Built, waiting for the owner's approval (not deployed): course completion** on `feat/course-completion` (celebration
+once, calm panel, completion email with status and resend, My certificates page, Super Admin completion figures and
+"Issue missing certificates"; migration `20261128190000_certificate_completion`, additive). docs/CERTIFICATES.md › Course
+completion. After release, run "Issue missing certificates" once in Super Admin › Certificates.
+
 ## 2. Waiting on the owner (do not do these yourself)
 
 00. **Released 2026-11-26 evening** (owner: "please deploy"): Official DevOps Easy Learning Instructors, simpler checkout,

@@ -228,7 +228,11 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     signed automatically with the DEL seal + "Authorized Representative · DevOps Easy Learning" (never a person's
     handwriting), verifiable by QR or ID against the database (valid / revoked / invalid), revoked only by a super
     admin with a reason and code. Never "accredited". Change the template only with the owner's approval and bump
-    `RENDER_VERSION`.
+    `RENDER_VERSION`. **Completion** (owner 2026-11-28, docs/CERTIFICATES.md › Course
+    completion): eligibility is the learner's own active enrolment, whatever other roles they hold (never `access()`,
+    which answers "admin" first; the course's own instructor never certifies themselves); the celebration plays once
+    (`celebratedAt`), then a calm panel; one completion email per certificate (dedupe `completed:<id>`, status on the
+    certificate, resend with a new key); missing certificates are recovered by the idempotent recovery, never by hand.
 32. **Receipts** (owner 2026-11-27; docs/RECEIPTS.md). The official receipt is "Corporate Professional": one view
     model drives the web page and the PDF (pdf-lib, vector). Receipt numbers `DEL-RCP-<year>-<6 digits>` are assigned
     once inside fulfilment; order references `ORD-XXXXXXXX` are derived from the uuid. Amounts come only from the

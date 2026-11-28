@@ -758,8 +758,20 @@ model Certificate {
   revokedAt     DateTime?
   revokedReason String?
   revokedById   String?
+  /// The learner saw the completion celebration (owner 2026-11-28): it plays once, on any device; afterwards a calm panel.
+  celebratedAt  DateTime?
+  /// Completion email (docs/CERTIFICATES.md › Completion email): queued → sent | failed, written by the email worker.
+  emailStatus   String?
+  emailQueuedAt DateTime?
+  emailSentAt   DateTime?
+  emailError    String?
+  /// Times a super admin resent the completion email (each resend uses a new dedupe key: `completed:<id>:resend:<n>`).
+  emailResends  Int       @default(0)
+  /// "recovered" when a super admin's recovery issued it to a learner who had already finished (otherwise automatic).
+  issuedBy      String?
 
   @@unique([userId, courseId])
+  @@index([emailStatus])
   @@map("certificates")
 }
 
