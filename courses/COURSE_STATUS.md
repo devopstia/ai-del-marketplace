@@ -106,3 +106,8 @@ changes need a production sync (session) to go live.
 | Requests | CR-129 … CR-299 (Terragrunt module 16 = CR-282 … CR-295; CR-129/130, CR-202/203, CR-293, CR-296 … CR-299 superseded); not yet sent to GEN | same |
 | Code | 11 lesson folders in `courses/terraform/code/` + 24 updated owner folders in `code/owner-updated/` + `code/terragrunt/aws` | 6 in `code/azure/` + `code/terragrunt/azure` |
 | Waiting | owner: recording order, training domain (11.6) | same |
+
+## K9s Masterclass (owner 2026-11-28)
+Free, ~87 min, 12 lessons in 4 modules, K9s v0.51.0 on Minikube. **A K9s course, not a Kubernetes course** (scope rules in
+`courses/k9s/K9S_CURRICULUM.md`). Status: planning done; CR-500–CR-518 sent to GEN; lab package, covers and the course
+page in progress (UPLOAD). Nothing published.

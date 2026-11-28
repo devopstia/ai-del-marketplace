@@ -270,6 +270,12 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     scenario assessments. Only from the course's own content; GEN writes `quiz.json`, UPLOAD validates against the
     captions and sends weak quizzes back. Expanding a quiz keeps past attempts and progress.
 
+38. **K9s Masterclass scope** (owner 2026-11-28; `courses/k9s/K9S_CURRICULUM.md`). A free, concise (60–90 min, 12 videos)
+    course about **K9s, not Kubernetes**: Kubernetes knowledge is a prerequisite, the lab package provides every resource,
+    lessons show K9s keys and views on the lab cluster (K9s v0.51.0) and never teach Kubernetes fundamentals. The four cheat
+    sheets plus the combined reference guide are mandatory, and every shortcut in them is checked against the installed
+    version. Ideas that would expand it go to `docs/IMPROVEMENTS.md`, not into the course.
+
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).
 - After sign-in/registration use a full navigation (`window.location.assign`), not `router.push`: production Next.js may serve a

@@ -3114,3 +3114,34 @@ quiz files only, built videos are never modified).
 | CR-402 | AI for DevOps on Azure | quiz retrofit + assessments | GEN | 2026-11-28 | validated 2026-11-28 (publish at next sign-in) | 49 lessons (399 questions; 5 new Azure banks), 14 assessment files (247) | shared modules reuse AWS assessments with az- ids |
 | CR-403 | Introduction to AI for DevOps | quiz retrofit + assessments | GEN | 2026-11-28 | validated 2026-11-28 (publish at next sign-in) | 12 lessons (81, shared banks), 6 assessment files (79) | next-step video has no quiz (teaches nothing to test) |
 | CR-404 | VS Code Masterclass | quiz retrofit + assessments | GEN | 2026-11-28 | validated 2026-11-28 (publish at next sign-in) | 6 lessons (66; 3 new banks), 4 assessment files (51) | |
+
+## K9s Masterclass (owner 2026-11-28, free, 60–90 min): CR-500 … CR-521
+
+Scope, curriculum, lab and cheat-sheet requirements: `courses/k9s/K9S_CURRICULUM.md` (read it first). **A K9s course, not a
+Kubernetes course**: Kubernetes knowledge is a prerequisite; the resources are provided by the lab package; concise; K9s
+v0.51.0 on the lab Minikube; key overlays; cheat sheets mandatory. Group folder `28-k9s/`.
+
+| ID | Course | Item | Owner | Date | Status | Delivered | Notes |
+|---|---|---|---|---|---|---|---|
+| CR-500 | K9s Masterclass | L1 `00-k9s-00-course-intro`: premium intro, ~4 min (§4a), free-course message, prerequisites | GEN | 2026-11-28 | requested | — | recorded last, once the other lessons exist (real footage from them) |
+| CR-501 | K9s Masterclass | L2 `01-k9s-01-install-and-lab`, ~8 min | GEN | 2026-11-28 | requested | — | uses `courses/k9s/lab/` |
+| CR-502 | K9s Masterclass | L3 `02-k9s-02-interface`, ~6 min | GEN | 2026-11-28 | requested | — | |
+| CR-503 | K9s Masterclass | L4 `03-k9s-03-navigation`, ~8 min | GEN | 2026-11-28 | requested | — | |
+| CR-504 | K9s Masterclass | L5 `04-k9s-04-filter-namespaces-contexts`, ~7 min | GEN | 2026-11-28 | requested | — | needs a second context (lab README) |
+| CR-505 | K9s Masterclass | L6 `05-k9s-05-inspect-and-manage`, ~8 min | GEN | 2026-11-28 | requested | — | precautions on screen |
+| CR-506 | K9s Masterclass | L7 `06-k9s-06-logs-shell-portforward`, ~8 min | GEN | 2026-11-28 | requested | — | browser check of the port-forward |
+| CR-507 | K9s Masterclass | L8 `07-k9s-07-troubleshooting`, ~12 min | GEN | 2026-11-28 | requested | — | the six `broken` scenarios |
+| CR-508 | K9s Masterclass | L9 `08-k9s-08-monitoring`, ~6 min | GEN | 2026-11-28 | requested | — | metrics-server addon |
+| CR-509 | K9s Masterclass | L10 `09-k9s-09-config-aliases-plugins`, ~8 min | GEN | 2026-11-28 | requested | — | VS Code for the config files |
+| CR-510 | K9s Masterclass | L11 `10-k9s-10-daily-workflow`, ~7 min | GEN | 2026-11-28 | requested | — | K9s vs kubectl side by side |
+| CR-511 | K9s Masterclass | L12 `11-k9s-11-challenge-and-cleanup`, ~5 min | GEN | 2026-11-28 | requested | — | recommends published courses only |
+| CR-512 | K9s Masterclass | Cheat sheet 1: K9s Essential Shortcuts (PDF) | GEN | 2026-11-28 | requested | — | checked against v0.51.0 by UPLOAD |
+| CR-513 | K9s Masterclass | Cheat sheet 2: K9s Resource Navigation (PDF) | GEN | 2026-11-28 | requested | — | |
+| CR-514 | K9s Masterclass | Cheat sheet 3: K9s Troubleshooting Quick Reference (PDF) | GEN | 2026-11-28 | requested | — | |
+| CR-515 | K9s Masterclass | Cheat sheet 4: K9s vs kubectl (PDF) | GEN | 2026-11-28 | requested | — | |
+| CR-516 | K9s Masterclass | The K9s Reference Guide: all four combined (PDF) | GEN | 2026-11-28 | requested | — | |
+| CR-517 | K9s Masterclass | quiz.json per lesson (§8a counts in the curriculum) | GEN | 2026-11-28 | requested | — | K9s use, not Kubernetes theory |
+| CR-518 | K9s Masterclass | Assessments: modules 1–4 (15 each), final (30), 2 scenarios | GEN | 2026-11-28 | requested | — | `28-k9s/assessments/` |
+| CR-519 | K9s Masterclass | Lab package `courses/k9s/lab/` (manifests, setup/cleanup, scenarios, K9s config examples) | UPLOAD | 2026-11-28 | in progress | — | verified on Minikube with K9s v0.51.0 |
+| CR-520 | K9s Masterclass | Three cover options + sharing banner (original motif, no logos) | UPLOAD | 2026-11-28 | in progress | — | owner picks |
+| CR-521 | K9s Masterclass | Course page text (§3a), plan.json, related courses | UPLOAD | 2026-11-28 | in progress | — | |

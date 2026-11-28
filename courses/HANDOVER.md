@@ -16,6 +16,11 @@ in a chat or a context window.
 5. **Before you stop:** update `COURSE_STATUS.md`, the request statuses, `LESSONS_LEARNED.md`; commit; say in your final
    message what is waiting and on whom.
 
+## Now (2026-11-28): K9s Masterclass (free, ~87 min)
+- **A K9s course, not a Kubernetes course** (AGENTS rule 38). 12 lessons, 4 modules, K9s v0.51.0 on Minikube, five
+  mandatory cheat sheets/guide. Everything in `courses/k9s/K9S_CURRICULUM.md`; requests CR-500–CR-521. GEN records with the
+  lab package in `courses/k9s/lab/` (UPLOAD builds and verifies it).
+
 ## Now (2026-11-28): Terraform masterclasses, Terragrunt inside (planning)
 - **AI-Powered Terraform on AWS / on Azure: From Beginner to Advanced**: titles and price ($49.99 → $69.99) approved.
   **Terragrunt is part of both courses** (owner: "terragrunt should be added into AWS and Azure terraform course"): module
