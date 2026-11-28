@@ -63,3 +63,8 @@ When membership is built (still only at the published-course threshold):
 - **/pricing:** the full design-01 page (comparison table, included courses, savings calculator, FAQ, policies).
 - Both read the same backend plan configuration (no prices hard-coded on either). Mock the homepage section and /pricing
   (390/1440/1920, light/dark) for owner approval before building.
+
+## Owner decision 2026-11-28: build now, switched off
+Owner: "that looks good. Can we build it now if it does not have any effect on the existing structure?" → build the membership,
+/pricing (design 01) and the homepage section now, entirely behind `membership.enabled` = OFF in every environment, so the live
+site is unchanged. Launch (switch ON, live Stripe products) remains an owner decision at the published-course threshold.
