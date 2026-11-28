@@ -41,11 +41,22 @@ example changes, or when the course moves to a newer K9s.
    `deployments`, `sts`, `ds`, `cj`, `ep`, `pvc`, `pv`, `events`, `nodes`, `svc`, `rs`, `ctx`.
 10. **Read-only per context**: `second-context.sh` adds `<profile>-prod-sim`; with `contexts-readonly.yaml` as its
     context config, the pods view has no `<ctrl-d> Delete` or `<s> Shell`, while the normal lab context keeps them.
-11. **Cleanup**: `cleanup.sh` removed the three namespaces, the PV and the prod-sim context; `--delete-cluster`
+11. **Keys pressed in K9s v0.51.0** (2026-11-28, second round; K9s driven in a pseudo-terminal with the lab's `k9s/`
+    files): hotkeys `shift-1` → `deployments`, `shift-0` → `pods`, `shift-2` → `pods(broken)`, `shift-3` →
+    `events(broken)`; `:dp` → `deployments(broken)` (default aliases kept). Scenario 5: `:rs broken`, old ReplicaSet,
+    `ctrl-l`, OK → `can not rollback current replica` (nothing changed); then `:deploy broken`, `checkout`, `i`,
+    `nginx:1.27-alpine`, OK → `image updated successfully`, rollout complete, failed ReplicaSet at 0.
+    `?` help shows `<-> Last Used Command`, `<[> History Back`, `<]> History Forward` and Set Image.
+12. **Cleanup**: `cleanup.sh` removed the three namespaces, the PV and the prod-sim context; `--delete-cluster`
     removes the profile.
-12. **Safety**: every script calls kubectl with `--context "$PROFILE"` (found during verification: `minikube kubectl`
+13. **Safety**: every script calls kubectl with `--context "$PROFILE"` (found during verification: `minikube kubectl`
     alone follows the *current* kubeconfig context, which could be another cluster). No secrets: the only Secret
     has fake values.
+14. **Two Minikube clusters on one Linux/WSL2 host** (second round, while GEN's `k9s-lab` was running): the new
+    cluster's kube-proxy, storage-provisioner and metrics-server crash with `too many open files`
+    (`fs.inotify.max_user_instances` = 128), so Services and PVCs fail and setup times out on `redis`. Documented in
+    the README with the fix (stop the other cluster or raise the limit). The K9s checks in 11 talk to the API server
+    directly and were unaffected; the full workload checks 1–7 are from the first round on a single cluster.
 
 ## K9s v0.51.0 facts the videos and cheat sheets must use
 
@@ -54,13 +65,22 @@ Checked in the v0.51.0 source (`internal/view/*.go`) and in K9s itself:
 - **Sorting changed**: there are no per-column sort keys on the pod view any more (older `shift-c` CPU, `shift-m`
   MEM etc. are gone). Every table has `shift-n` (name), `shift-a` (age), `shift-s` (status); for any other column,
   select it with `shift-←` / `shift-→` and press `shift-o` (Sort Selected Column).
-- **`dp` is not a command** in v0.51.0 (`"dp" command not found`); use `:deploy` or `:deployments` (or an alias).
+- **`:dp` comes from an alias file, not from K9s itself.** On first start v0.51.0 writes a default `aliases.yaml` with
+  `dp`, `sec`, `jo`, `cr`, `crb`, `ro`, `rb`, `np`. A user `aliases.yaml` *replaces* it, and then `:dp` fails with
+  `"dp" command not found`. The lab's `aliases.yaml` keeps all eight defaults. `:deploy` / `:deployments` always work.
 - Deployments: `s` Scale, `r` Restart, `i` Set Image, `z` ReplicaSets, `l` Logs, `p` Logs Previous.
-- ReplicaSets: `ctrl-l` Rollback (asks for confirmation).
+- ReplicaSets: `ctrl-l` Rollback (asks for confirmation) **only to a ReplicaSet with 0 pods**. On the old ReplicaSet
+  of a stuck rollout (still serving) K9s refuses: `can not rollback current replica` (reproduced). Fix a stuck rollout
+  in K9s with `i` Set Image on the Deployment (scenario 5); `kubectl rollout undo` is the kubectl equivalent.
+- `i` (Set Image) is not shown in the Deployments key hints; `?` lists it.
 - Pods: `s` Shell, `a` Attach, `t` Transfer, `o` Show Node, `ctrl-k` Kill, `shift-f` Port-Forward, `f` Show
   PortForward, `shift-j` Jump Owner, `l` / `p` logs; dangerous keys (`s`, `a`, `t`, `ctrl-k`, `z`) disappear in
   read-only mode.
 - Services: `enter` lists the pods the selector matches; `shift-f` Port-Forward.
+- Navigation: `-` = **Last Used Command** (runs the previous command again), `[` = History Back, `]` = History
+  Forward (from the `?` help of v0.51.0). `esc` goes back out of a sub-view.
+- Port-forward dialog: the local port defaults to the container port (80 for nginx); below 1024 needs root on
+  Linux/macOS, so the lessons use 8080/8081.
 - All tables: `/` filter, `space` mark, `ctrl-space` mark range, `ctrl-\` clear marks, `ctrl-s` save, `ctrl-w` wide,
   `ctrl-z` toggle faults, `?` help.
 - Flags: `--context`, `-n`, `-A`, `-c <command>`, `--readonly`, `--write`, `--headless`, `--logoless`,

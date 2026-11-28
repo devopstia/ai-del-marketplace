@@ -40,8 +40,9 @@ the lab's own context, never on whatever cluster your kubectl currently points a
 | `broken` | Six problems: `payment` CrashLoopBackOff, `catalog` ImagePullBackOff, `reports` Pending, `inventory` failing readiness probe, `checkout` stuck rollout, `frontend` Service with no endpoints | 8, 11, 12 |
 | `load` | `cpu-burner` (uses its CPU limit), `mem-hog` (holds about 150 MiB), three `idle` pods | 9 |
 
-Port-forward the web app in lesson 7 (`:svc shop`, select `web`, `shift-f`) and open the address in your browser: you
-should see "The shop is up".
+Port-forward the web app in lesson 7 (`:svc shop`, select `web`, `shift-f`). The dialog proposes the container port
+(80) as the local port; ports below 1024 need root on Linux and macOS, so change the local port to e.g. **8080**, OK,
+and open http://localhost:8080: you should see "The shop is up".
 
 ## The troubleshooting scenarios
 
@@ -82,7 +83,7 @@ The files in `k9s/` (all checked against K9s v0.51.0):
 | File | Copy to | What it shows |
 |---|---|---|
 | `config.yaml` | `config.yaml` | refresh rate, read-only switch, log settings, CPU/memory thresholds, the skin |
-| `aliases.yaml` | `aliases.yaml` | your own commands: `:dep`, `:sec`, `:cfg`, `:ev`, `:bk` (pods in `broken`), `:shopweb` (pods with `app=web`) |
+| `aliases.yaml` | `aliases.yaml` | K9s's eight default aliases (`:dp`, `:sec`, `:jo`, `:cr`, `:crb`, `:ro`, `:rb`, `:np`; your file replaces the default one, so they are kept) plus `:dep`, `:cfg`, `:ev`, `:bk` (pods in `broken`), `:shopweb` (pods with `app=web`) |
 | `hotkeys.yaml` | `hotkeys.yaml` | `shift-0` pods, `shift-1` deployments, `shift-2` the broken namespace, `shift-3` events |
 | `views.yaml` | `views.yaml` | your own pod columns (restarts first), a CPU-sorted view for namespace `load`, an IMAGE column on deployments |
 | `plugins.yaml` | `plugins.yaml` | `shift-e` events of a pod, `shift-w` watch a rollout, `shift-d` debug a container (asks first, off in read-only) |
@@ -100,6 +101,12 @@ Already have K9s files? Merge by hand instead of overwriting yours. K9s reloads 
 
 ## Good to know
 
+- The scripts use `minikube kubectl`, which downloads a kubectl matching the cluster the first time (a few seconds,
+  once); your own kubectl is not needed for them.
+- Running a second Minikube cluster at the same time on Linux/WSL2 can exhaust the inotify limit: system pods such as
+  kube-proxy crash with `too many open files`, Services and volumes stop working (setup waits on `redis`). Stop the
+  other cluster (`minikube stop -p <name>`), or raise the limit:
+  `sudo sysctl fs.inotify.max_user_instances=512`.
 - Every command here (`setup.sh`, `reset-broken.sh`, `cleanup.sh`) targets the lab context by name. It will not touch
   another cluster even if your kubectl currently points at one.
 - The Secret holds fake values on purpose. Never put real credentials in a lab.

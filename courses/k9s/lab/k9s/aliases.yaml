@@ -1,9 +1,19 @@
 # Your own command shortcuts (K9s v0.51.0). Copy next to config.yaml as aliases.yaml.
-# Type them in command mode, e.g. :dep  or  :bk
+# On first start K9s writes a default aliases.yaml with the eight entries below. Your file REPLACES that default,
+# so they are kept here; drop them and :dp stops working ("dp command not found").
 aliases:
-  dep: apps/v1/deployments
+  # K9s v0.51.0 defaults
+  dp: deployments
   sec: v1/secrets
+  jo: jobs
+  cr: clusterroles
+  crb: clusterrolebindings
+  ro: roles
+  rb: rolebindings
+  np: networkpolicies
+  # Added for the lab. Type them in command mode, e.g. :dep or :bk
+  dep: apps/v1/deployments
   cfg: v1/configmaps
   ev: v1/events
-  bk: pod broken            # the pods of namespace "broken" (alias to a command with a namespace)
+  bk: pod broken            # the pods of namespace "broken" (an alias can carry a namespace)
   shopweb: pod shop app=web # pods in "shop" with the label app=web

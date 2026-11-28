@@ -11,5 +11,5 @@
 **Fix.** `:svc broken`, select `frontend`, `e` (edit) and change the selector to `app: frontend`.
 kubectl equivalent: `kubectl -n broken patch svc frontend -p '{"spec":{"selector":{"app":"frontend"}}}'`
 
-**Verify.** `enter` on the Service now lists the two pods; `shift-f` to port 80, open http://localhost:<local port>
-and the nginx welcome page loads.
+**Verify.** `enter` on the Service now lists the two pods; `shift-f`, set the local port to e.g. 8081 (not 80:
+ports below 1024 need root on Linux and macOS), open http://localhost:8081 and the nginx welcome page loads.
