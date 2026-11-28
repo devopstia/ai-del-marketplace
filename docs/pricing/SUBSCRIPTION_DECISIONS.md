@@ -68,3 +68,9 @@ When membership is built (still only at the published-course threshold):
 Owner: "that looks good. Can we build it now if it does not have any effect on the existing structure?" → build the membership,
 /pricing (design 01) and the homepage section now, entirely behind `membership.enabled` = OFF in every environment, so the live
 site is unchanged. Launch (switch ON, live Stripe products) remains an owner decision at the published-course threshold.
+
+## Owner decision 2026-11-28: pricing page live now with Free + Pay Per Course; membership later
+Owner: "we will turn it on later" / "only Pay Per Course will be on now" → chose "Free + Pay Per Course". Two switches:
+`pricing.page.enabled` ON (the /pricing page, homepage section and header/footer link go live with two choices: DEL Free and
+Pay Per Course) and `membership.enabled` OFF (All-Access, toggle, badges, checkout appear only when the owner turns it on).
+Screenshots of the two-choice page go to the owner before release.
