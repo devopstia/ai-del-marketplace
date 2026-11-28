@@ -50,6 +50,9 @@ describe('night-blueprint family (owner 2026-11-27)', () => {
     ['blueprint-n8n', 'AI-Powered DevOps Automation with n8n', 'n8n · Automation'],
     ['blueprint-k9s', 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', 'K9s · Kubernetes'],
     ['blueprint-k9s-keys', 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', 'K9s · Kubernetes'],
+    ['blueprint-k9s-ember', 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', 'K9s · Kubernetes'],
+    ['blueprint-k9s-keys-ember', 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', 'K9s · Kubernetes'],
+    ['blueprint-k9s-orange', 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', 'K9s · Kubernetes'],
   ];
   const out = process.env.COVER_SAMPLES_DIR;
 
@@ -92,6 +95,7 @@ describe('light-editorial family, the approved alternative (owner 2026-11-27)', 
     ['editorial-vscode', 'VS Code Masterclass for DevOps and AI', 'Visual Studio Code'],
     ['editorial-n8n', 'AI-Powered DevOps Automation with n8n', 'n8n · Automation'],
     ['editorial-k9s', 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', 'K9s · Kubernetes'],
+    ['editorial-k9s-ember', 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', 'K9s · Kubernetes'],
   ];
   const out = process.env.COVER_SAMPLES_DIR;
 
@@ -136,7 +140,7 @@ describe('light-editorial family, the approved alternative (owner 2026-11-27)', 
 describe('free-course tag (K9s brief 2026-11-28)', () => {
   const title = 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting';
   const out = process.env.K9S_OUT;
-  it.each(['blueprint-k9s', 'editorial-k9s', 'blueprint-k9s-keys'])('%s draws FREE COURSE only for free courses, readable at 4.5:1', (key) => {
+  it.each(['blueprint-k9s', 'editorial-k9s', 'blueprint-k9s-keys', 'blueprint-k9s-ember', 'editorial-k9s-ember', 'blueprint-k9s-keys-ember', 'blueprint-k9s-orange'])('%s draws FREE COURSE only for free courses, readable at 4.5:1', (key) => {
     const t = BUILT_IN_TEMPLATES.find((x) => x.key === key)!;
     const spec = { layout: t.layout, palette: PALETTES[t.palette], motif: t.motif };
     expect(coverSvg(spec, { title, topic: 'K9s · Kubernetes', free: true })).toContain('FREE COURSE');
@@ -153,5 +157,16 @@ describe('free-course tag (K9s brief 2026-11-28)', () => {
     expect(contrast('#ffffff', '#0f7a4f')).toBeGreaterThanOrEqual(4.5);
     expect(contrast(readableAccent(PALETTES['k9s-mint'].a), '#f7f8fc')).toBeGreaterThanOrEqual(4.5);
     expect(contrast(PALETTES['k9s-mint'].b, '#0b1030')).toBeGreaterThanOrEqual(4.5);
+  });
+  it('the ember variants: warm text pairs reach 4.5:1, mint labels stay readable, and the orange is not AWS orange', () => {
+    const warm = PALETTES['k9s-mint-ember'].warm;
+    expect(contrast('#0b1030', warm)).toBeGreaterThanOrEqual(4.5); // FREE COURSE on the night tag
+    expect(contrast('#0f1330', warm)).toBeGreaterThanOrEqual(4.5); // FREE COURSE on the paper tag
+    expect(contrast(PALETTES['k9s-ember'].b, '#0b1030')).toBeGreaterThanOrEqual(4.5); // mint topic label, orange-led
+    expect(contrast(readableAccent(PALETTES['k9s-mint-ember'].a), '#f7f8fc')).toBeGreaterThanOrEqual(4.5);
+    // Hue at least 10 degrees away from aws-orange (#ff9900, 36 degrees), so the course never reads as AWS.
+    const hue = (h: string) => { const [r, g, b] = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255) as [number, number, number]; const mx = Math.max(r, g, b); const d = mx - Math.min(r, g, b); const x = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; return (x * 60 + 360) % 360; };
+    expect(hue(PALETTES['aws-orange'].a) - hue(warm)).toBeGreaterThanOrEqual(10);
+    expect(PALETTES['k9s-ember'].a).toBe(warm);
   });
 });

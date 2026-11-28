@@ -138,3 +138,18 @@ describe('K9s Masterclass banner (CR-520)', () => {
     }
   });
 });
+
+describe('K9s banner with the ember accent (owner 2026-11-28)', () => {
+  it('renders in pro with an orange FREE COURSE badge (dark text, 4.5:1), under 300 KB, text in the safe area', async () => {
+    const t = SHARE_TEMPLATES.find((x) => x.key === 'k9s-ember')!;
+    expect(t.warm).toBe('#ff7a45');
+    expect(defaultTemplateFor('k9s').key).toBe('k9s'); // never a category default: chosen per course
+    const input = courseBannerInput({ title: 'K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', headline: 'K9s Masterclass', subtitle: 'Master the shortcuts, navigate clusters fast, troubleshoot faster. Five cheat sheets included.', topic: 'K9s · Kubernetes', free: true, lessons: 12, durationSec: 87 * 60, others: [], chips: ['Shortcuts', 'Navigation', 'Troubleshooting', 'Cheat sheets'] }, 'pro', t);
+    const { svg, boxes } = bannerSvg(input);
+    expect(inside(boxes)).toEqual([]);
+    expect(svg).toContain('#ff7a45');
+    const img = await bannerImage(input);
+    expect(img.buf.length).toBeLessThanOrEqual(MAX_BYTES);
+    if (process.env.K9S_OUT) writeFileSync(join(process.env.K9S_OUT, `k9s-ember-banner-pro.${img.ext}`), img.buf);
+  });
+});

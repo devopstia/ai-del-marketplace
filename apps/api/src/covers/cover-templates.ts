@@ -40,6 +40,10 @@ export interface Palette {
   b: string;
   /** Dark or light ground: decides label and mark colours. */
   tone: 'dark' | 'light';
+  /** Optional warm accent for the small highlights (title rule, circuit ends, free tag, selected row, key outlines). */
+  warm?: string;
+  /** Optional colour of healthy status dots in the K9s symbols (defaults to the main accent). */
+  status?: string;
 }
 
 export const PALETTES = {
@@ -64,6 +68,11 @@ export const PALETTES = {
   'code-blue': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#1f9cf0', b: '#5cc0ff', tone: 'dark' },
   'n8n-coral': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#ff6d5a', b: '#ff9f8f', tone: 'dark' },
   'k9s-mint': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#2fd4a5', b: '#8af0d2', tone: 'dark' },
+  // Owner 2026-11-28 "another color with a little bit of orange": mint stays dominant, an ember orange on the highlights
+  // (a redder orange than aws-orange #ff9900, so the course never reads as AWS).
+  'k9s-mint-ember': { bg: ['#0b1030', '#171b48'], ink: '#ffffff', a: '#2fd4a5', b: '#8af0d2', warm: '#ff7a45', tone: 'dark' },
+  // The bolder version: ember-led glow and symbol, mint as the small accent and the healthy status colour.
+  'k9s-ember': { bg: ['#0b1030', '#1d1640'], ink: '#ffffff', a: '#ff7a45', b: '#2fd4a5', status: '#2fd4a5', tone: 'dark' },
 } as const satisfies Record<string, Palette>;
 export type PaletteKey = keyof typeof PALETTES;
 
@@ -109,6 +118,11 @@ export const BUILT_IN_TEMPLATES: TemplateDef[] = [
   { key: 'blueprint-k9s', name: 'Night blueprint · K9s', layout: 'night-blueprint', palette: 'k9s-mint', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 11 },
   { key: 'editorial-k9s', name: 'Light editorial · K9s', layout: 'light-editorial', palette: 'k9s-mint', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 12 },
   { key: 'blueprint-k9s-keys', name: 'Night blueprint · K9s keys', layout: 'night-blueprint', palette: 'k9s-mint', motif: 'k9s-keys', topics: [...BLUEPRINT_TOPICS.k9s], sort: 13 },
+  // The same three with a touch of orange (variant 1), and option A orange-led (variant 2).
+  { key: 'blueprint-k9s-ember', name: 'Night blueprint · K9s, ember accent', layout: 'night-blueprint', palette: 'k9s-mint-ember', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 14 },
+  { key: 'editorial-k9s-ember', name: 'Light editorial · K9s, ember accent', layout: 'light-editorial', palette: 'k9s-mint-ember', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 15 },
+  { key: 'blueprint-k9s-keys-ember', name: 'Night blueprint · K9s keys, ember accent', layout: 'night-blueprint', palette: 'k9s-mint-ember', motif: 'k9s-keys', topics: [...BLUEPRINT_TOPICS.k9s], sort: 16 },
+  { key: 'blueprint-k9s-orange', name: 'Night blueprint · K9s, orange-led', layout: 'night-blueprint', palette: 'k9s-ember', motif: 'k9s-term', topics: [...BLUEPRINT_TOPICS.k9s], sort: 17 },
   { key: 'loop-midnight', name: 'Loop', layout: 'statement', palette: 'midnight', motif: 'loop', topics: ['devops', 'ai-for-devops', 'general'] },
   { key: 'pipeline-ocean', name: 'Pipeline', layout: 'band', palette: 'ocean', motif: 'pipeline', topics: ['cicd-gitops', 'devops'] },
   { key: 'neural-aurora', name: 'Neural', layout: 'split', palette: 'aurora', motif: 'neural', topics: ['ai-foundations', 'ai-for-devops', 'mcp-agents'] },

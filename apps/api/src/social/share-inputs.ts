@@ -73,7 +73,7 @@ export function mergeSettings(raw: unknown): SocialSettings {
 
 const panelOf = (key: string, title: string, line: string): SharePanel => {
   const t = templateByKey(key) ?? templateByKey('general')!;
-  return { symbol: t.symbol, a: t.a, b: t.b, title, line };
+  return { symbol: t.symbol, a: t.a, b: t.b, title, line, warm: t.warm };
 };
 
 /** The site banner (homepage, catalogue, topic pages and every page without its own image). */

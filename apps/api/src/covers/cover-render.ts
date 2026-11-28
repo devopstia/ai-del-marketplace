@@ -596,13 +596,14 @@ export function motifSvg(m: Motif, b: Box, p: Palette): string {
       const s = u / 266;
       const rows = [[-34, 'ok', 84], [-14, 'sel', 70], [6, 'bad', 92], [26, 'ok', 60]] as const;
       const list = rows.map(([y, st, w]) => {
-        const sel = st === 'sel' ? `<rect x="-88" y="${y - 8}" width="176" height="17" rx="4" fill="${a}" fill-opacity="0.22"/>` : '';
-        const dot = st === 'bad' ? '#ff6b6b' : a;
+        const sel = st === 'sel' ? `<rect x="-88" y="${y - 8}" width="176" height="17" rx="4" fill="${p.warm ?? a}" fill-opacity="${p.warm ? 0.3 : 0.22}"/>` : '';
+        const dot = st === 'bad' ? '#ff6b6b' : (p.status ?? a);
         return `${sel}<circle cx="-76" cy="${y}" r="5" fill="${dot}"/><rect x="-64" y="${y - 4}" width="${w}" height="8" rx="4" fill="${c}" fill-opacity="${st === 'sel' ? 1 : 0.62}"/><rect x="${w - 52}" y="${y - 4}" width="22" height="8" rx="4" fill="${dot}" fill-opacity="0.85"/><rect x="52" y="${y - 4}" width="30" height="8" rx="4" fill="${c}" fill-opacity="0.35"/>`;
       }).join('');
       const caps = [':', '/', 'l', 'd'].map((k, i) => {
         const x = -87 + i * 46;
-        return `<rect x="${x}" y="62" width="36" height="36" rx="8" fill="${a}" fill-opacity="0.18" stroke="${a}" stroke-width="3"/><rect x="${x + 4}" y="65" width="28" height="25" rx="6" fill="#11163a"/><text x="${x + 18}" y="84" text-anchor="middle" font-family="${FAMILY}" font-weight="800" font-size="19" fill="${c}">${k}</text>`;
+        const k1 = p.warm ?? a;
+        return `<rect x="${x}" y="62" width="36" height="36" rx="8" fill="${k1}" fill-opacity="0.18" stroke="${k1}" stroke-width="3"/><rect x="${x + 4}" y="65" width="28" height="25" rx="6" fill="#11163a"/><text x="${x + 18}" y="84" text-anchor="middle" font-family="${FAMILY}" font-weight="800" font-size="19" fill="${c}">${k}</text>`;
       }).join('');
       return `<g transform="translate(${cx} ${cy}) scale(${s})"><rect x="-100" y="-98" width="200" height="146" rx="14" fill="#0d122e" stroke="${a}" stroke-width="6"/><path d="M-100,-72 h200" stroke="${a}" stroke-width="3" stroke-opacity="0.55"/><text x="-84" y="-79" font-family="${FAMILY}" font-weight="800" font-size="15" fill="${a}">:pods</text><rect x="-34" y="-86" width="2.5" height="10" fill="${a}"/><rect x="30" y="-85" width="54" height="7" rx="3.5" fill="${c}" fill-opacity="0.35"/><rect x="-88" y="-60" width="40" height="6" rx="3" fill="${c}" fill-opacity="0.5"/><rect x="18" y="-60" width="30" height="6" rx="3" fill="${c}" fill-opacity="0.5"/>${list}${caps}</g>`;
     }
@@ -612,7 +613,8 @@ export function motifSvg(m: Motif, b: Box, p: Palette): string {
       const keys = ['l', 's', 'd', 'y', 'e', '/'];
       const cap = (x: number, y: number, k: string, big: boolean) => {
         const h = big ? 30 : 21;
-        return `<rect x="${x - h}" y="${y - h}" width="${h * 2}" height="${h * 2}" rx="${big ? 13 : 9}" fill="${a}" fill-opacity="${big ? 1 : 0.2}" stroke="${a}" stroke-width="${big ? 0 : 3}"/><rect x="${x - h + 5}" y="${y - h + 4}" width="${h * 2 - 10}" height="${h * 2 - 13}" rx="${big ? 9 : 6}" fill="${big ? '#0d122e' : '#11163a'}"/><text x="${x}" y="${y + (big ? 9 : 6)}" text-anchor="middle" font-family="${FAMILY}" font-weight="800" font-size="${big ? 30 : 20}" fill="${big ? a : c}">${k}</text>`;
+        const ka = big ? (p.warm ?? a) : a;
+        return `<rect x="${x - h}" y="${y - h}" width="${h * 2}" height="${h * 2}" rx="${big ? 13 : 9}" fill="${ka}" fill-opacity="${big ? 1 : 0.2}" stroke="${ka}" stroke-width="${big ? 0 : 3}"/><rect x="${x - h + 5}" y="${y - h + 4}" width="${h * 2 - 10}" height="${h * 2 - 13}" rx="${big ? 9 : 6}" fill="${big ? '#0d122e' : '#11163a'}"/><text x="${x}" y="${y + (big ? 9 : 6)}" text-anchor="middle" font-family="${FAMILY}" font-weight="800" font-size="${big ? 30 : 20}" fill="${big ? ka : c}">${k}</text>`;
       };
       let lines = '';
       let caps = '';
@@ -746,11 +748,11 @@ function nightBlueprintSvg(spec: CoverSpec, input: CoverInput): string {
     label = `<rect x="${X}" y="72" width="${lw}" height="44" rx="22" fill="${p.b}" fill-opacity="0.16" stroke="${p.b}" stroke-width="2"/><text x="${X + 20}" y="101" font-family="${FAMILY}" font-weight="700" font-size="${ls}" fill="${p.b}">${esc(input.topic)}</text>`;
     lx += lw + 12;
   }
-  if (input.free) label += freeTag(lx, 72, 44, FREE_ON_DARK);
+  if (input.free) label += freeTag(lx, 72, 44, p.warm ? { fill: p.warm, fg: '#0b1030' } : FREE_ON_DARK);
   const markText = 'DevOps Easy Learning';
   const my = COVER_H - M + 4 - 28;
   const mark = `<g transform="translate(${X} ${my}) scale(${56 / 120})" fill="none" stroke-width="10" stroke-linecap="round"><path d="${LOOP}" stroke="url(#delmark)"/></g><text x="${X + 70}" y="${my + 22}" font-family="${FAMILY}" font-weight="700" font-size="24" fill="${p.ink}" fill-opacity="0.82">${markText}</text>`;
-  const circuits = `<path d="M1280,150 H1120 l-36,36 H880 M1280,590 H1150 l-30,-30 H900 M720,690 V640 l30,-30 H860" fill="none" stroke="${p.a}" stroke-width="3" stroke-opacity="0.7"/>${[[880, 186], [900, 560], [860, 610]].map(([cx, cy]) => `<circle cx="${cx}" cy="${cy}" r="7" fill="${p.a}"/>`).join('')}`;
+  const circuits = `<path d="M1280,150 H1120 l-36,36 H880 M1280,590 H1150 l-30,-30 H900 M720,690 V640 l30,-30 H860" fill="none" stroke="${p.a}" stroke-width="3" stroke-opacity="0.7"/>${[[880, 186], [900, 560], [860, 610]].map(([cx, cy]) => `<circle cx="${cx}" cy="${cy}" r="7" fill="${p.warm ?? p.a}"/>`).join('')}`;
   const box: Box = { x: 830, y: 180, w: 360, h: 360 };
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${COVER_W}" height="${COVER_H}" viewBox="0 0 ${COVER_W} ${COVER_H}">
 <defs>
@@ -769,7 +771,7 @@ ${circuits}
 ${motifSvg(spec.motif, box, p)}
 ${label}
 ${text}
-<rect x="${X}" y="${ruleY}" width="90" height="6" rx="3" fill="${p.a}"/>
+<rect x="${X}" y="${ruleY}" width="90" height="6" rx="3" fill="${p.warm ?? p.a}"/>
 ${mark}
 </svg>`;
 }
@@ -798,7 +800,7 @@ function lightEditorialSvg(spec: CoverSpec, input: CoverInput): string {
   const X = 80;
   const { text, ruleY } = catalogTitleBlock(input.title, X, 690, INK, { max: 74, oneLineMin: 54 });
   let label = input.topic ? `<text x="${X}" y="120" font-family="${FAMILY}" font-weight="700" font-size="24" fill="${readableAccent(p.a)}">${esc(input.topic)}</text>` : '';
-  if (input.free) label += freeTag(input.topic ? X + fonts().label.getAdvanceWidth(input.topic, 24, { kerning: true }) + 18 : X, 92, 38, FREE_ON_LIGHT);
+  if (input.free) label += freeTag(input.topic ? X + fonts().label.getAdvanceWidth(input.topic, 24, { kerning: true }) + 18 : X, 92, 38, p.warm ? { fill: p.warm, fg: INK } : FREE_ON_LIGHT);
   const my = COVER_H - M + 4 - 28;
   const mark = `<g transform="translate(${X} ${my}) scale(${56 / 120})" fill="none" stroke-width="10" stroke-linecap="round"><path d="${LOOP}" stroke="url(#delmark)"/></g><text x="${X + 70}" y="${my + 22}" font-family="${FAMILY}" font-weight="700" font-size="24" fill="${INK}" fill-opacity="0.86">DevOps Easy Learning</text>`;
   // The symbol sits in a dark ink circle, so motifs keep the dark-ground colours they were drawn for.
@@ -815,7 +817,7 @@ function lightEditorialSvg(spec: CoverSpec, input: CoverInput): string {
 ${motifSvg(spec.motif, box, symbolPalette)}
 ${label}
 ${text}
-<rect x="${X}" y="${ruleY}" width="90" height="6" rx="3" fill="${p.a}"/>
+<rect x="${X}" y="${ruleY}" width="90" height="6" rx="3" fill="${p.warm ?? p.a}"/>
 ${mark}
 </svg>`;
 }
