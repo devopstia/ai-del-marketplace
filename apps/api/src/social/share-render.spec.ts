@@ -181,12 +181,12 @@ describe('Terraform masterclass banners (2026-11-28)', () => {
     const { svg, boxes } = bannerSvg(input);
     expect(inside(boxes)).toEqual([]);
     expect(svg).not.toContain('FREE COURSE');
-    expect(t.look).toBe('editorial');
-    expect(svg).toContain('fill="#f7f8fc"'); // paper ground, as on the chosen editorial cover
-    expect(svg).toContain(`fill="${t.a}"`); // the course colour block
+    expect(t.look).toBe('bold'); // option B (owner 2026-11-28): the bold cover's deep ground behind the panels
+    expect(svg).toContain(`stop-color="${t.ground![1]}"`);
+    expect(svg).toContain('#a78bfa'); // the violet accent both Terraform courses share
     const img = await bannerImage(input);
     expect(img.buf.length).toBeLessThanOrEqual(MAX_BYTES);
-    if (process.env.TF_OUT) writeFileSync(join(process.env.TF_OUT, `${key}-banner-pro.${img.ext}`), img.buf);
+    if (process.env.TF_OUT) writeFileSync(join(process.env.TF_OUT, `${key}-banner-bold.${img.ext}`), img.buf);
   });
 
   it('Coming soon (owner 2026-11-28): COMING SOON badge, Notify me, "being recorded" facts; every family stays inside the safe area and the size cap', async () => {
@@ -241,5 +241,20 @@ describe('DevSecOps banners (owner 2026-11-28)', () => {
     const img = await bannerImage(input);
     expect(img.buf.length).toBeLessThanOrEqual(MAX_BYTES);
     if (process.env.DSO_OUT) writeFileSync(join(process.env.DSO_OUT, `${key}-banner-pro.${img.ext}`), img.buf);
+  });
+});
+
+describe('AI Ops banners (owner 2026-11-28)', () => {
+  it.each([['aiops-aws', 'AWS'], ['aiops-azure', 'Azure']] as const)('%s renders in design 3, paid, under 300 KB, text in the safe area', async (key, cloud) => {
+    const t = SHARE_TEMPLATES.find((x) => x.key === key)!;
+    const title = `AI-Powered LLMOps, AgentOps and AIOps on ${cloud}: Run AI Systems in Production`;
+    const input = courseBannerInput({ title, headline: title.split(':')[0], subtitle: 'Evaluate, observe and approve AI in production.', topic: 'AI Ops', free: false, lessons: 0, durationSec: 0, others: [], chips: [] }, 'pro', t);
+    const { svg, boxes } = bannerSvg(input);
+    expect(inside(boxes)).toEqual([]);
+    expect(svg).not.toContain('FREE COURSE');
+    expect(svg).not.toMatch(/<image|href=/);
+    const img = await bannerImage(input);
+    expect(img.buf.length).toBeLessThanOrEqual(MAX_BYTES);
+    if (process.env.AIOPS_OUT) writeFileSync(join(process.env.AIOPS_OUT, `${key}-banner-pro.${img.ext}`), img.buf);
   });
 });

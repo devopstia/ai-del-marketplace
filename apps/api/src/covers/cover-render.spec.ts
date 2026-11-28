@@ -284,3 +284,35 @@ describe('DevSecOps covers (owner 2026-11-28, the K9s / AI for Everyone pattern)
     for (const k of ks) for (const g of [...PALETTES[k].bg, '#0d122e']) { expect(contrast('#ffffff', g)).toBeGreaterThanOrEqual(4.5); expect(contrast(PALETTES[k].b, g)).toBeGreaterThanOrEqual(4.5); }
   });
 });
+
+describe('AI Ops covers (owner 2026-11-28)', () => {
+  const COURSES: [string, string][] = [
+    ['aws', 'AI-Powered LLMOps, AgentOps and AIOps on AWS: Run AI Systems in Production'],
+    ['azure', 'AI-Powered LLMOps, AgentOps and AIOps on Azure: Run AI Systems in Production'],
+  ];
+  const out = process.env.AIOPS_OUT;
+  it.each(COURSES)('blueprint-aiops-%s: night blueprint, drawn shapes only, AI Ops pill, chips, no free pill, whole title', (k, title) => {
+    const t = BUILT_IN_TEMPLATES.find((x) => x.key === `blueprint-aiops-${k}`)!;
+    expect(t.layout).toBe('night-blueprint');
+    const spec = { layout: t.layout, palette: PALETTES[t.palette], motif: t.motif };
+    const svg = coverSvg(spec, { title, topic: 'AI Ops', free: false });
+    expect(svg).not.toMatch(/<image|href=/);
+    expect(svg).toContain('>AI Ops</text>');
+    for (const c of ['Evaluate', 'Observe', 'Approve']) expect(svg).toContain(`>${c}</text>`);
+    expect(svg).not.toContain('FREE COURSE');
+    expect(svg).not.toContain('…');
+    for (const w of title.replace(/[:,]/g, '').split(' ')) expect(svg).toContain(esc(w));
+    if (out) { writeFileSync(join(out, `aiops-${k}.png`), coverPng(spec, { title, topic: 'AI Ops' })); writeFileSync(join(out, `aiops-${k}-320.png`), coverPng(spec, { title, topic: 'AI Ops' }, 320)); }
+  });
+  it('distinct from Terraform bold, DevSecOps and AI for DevOps; text reaches 4.5:1 on both ground stops and the panel', () => {
+    const others = ['tf-aws-bold', 'tf-azure-bold', 'dso-foundations', 'dso-aws', 'dso-azure', 'aws-orange', 'azure-blue'] as const;
+    for (const k of ['aiops-aws', 'aiops-azure'] as const) {
+      for (const o of others) expect(PALETTES[k].a).not.toBe(PALETTES[o].a);
+      for (const g of [...PALETTES[k].bg, '#0d122e']) { expect(contrast('#ffffff', g)).toBeGreaterThanOrEqual(4.5); expect(contrast(PALETTES[k].b, g)).toBeGreaterThanOrEqual(4.5); }
+    }
+    if (out) for (const [key, title, topic, free] of [['blueprint-terraform-aws-bold', 'AI-Powered Terraform on AWS: From Beginner to Advanced', 'Terraform · AWS', false], ['blueprint-terraform-azure-bold', 'AI-Powered Terraform on Azure: From Beginner to Advanced', 'Terraform · Azure', false], ['blueprint-devsecops-foundations', 'Security Fundamentals for DevSecOps and AI', 'DevSecOps', true], ['blueprint-devsecops-aws', 'AI-Powered DevSecOps on AWS: From Beginner to Advanced', 'DevSecOps', false], ['blueprint-devsecops-azure', 'AI-Powered DevSecOps on Azure: From Beginner to Advanced', 'DevSecOps', false], ['blueprint-aws', 'AI for DevOps on AWS: From Fundamentals to Production', 'AWS · Amazon Bedrock', false], ['blueprint-azure', 'AI for DevOps on Azure: From Fundamentals to Production', 'Microsoft Azure · Foundry', false]] as const) {
+      const t = BUILT_IN_TEMPLATES.find((x) => x.key === key)!;
+      writeFileSync(join(out, `neighbour-${key}-320.png`), coverPng({ layout: t.layout, palette: PALETTES[t.palette], motif: t.motif }, { title, topic, free }, 320));
+    }
+  });
+});
