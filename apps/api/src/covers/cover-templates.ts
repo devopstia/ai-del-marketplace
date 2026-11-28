@@ -36,6 +36,8 @@ export const MOTIFS = [
   'dso-shield', 'dso-pipe-aws', 'dso-pipe-azure',
   // AI Ops (owner 2026-11-28): an ops console with a trace waterfall, a scorecard gauge and an agent node with an approval badge.
   'aiops-console',
+  // Certification exam prep (owner 2026-11-28): an exam sheet with domain progress bars, a stopwatch and a checklist tick.
+  'prep-exam',
 ] as const;
 export type Motif = (typeof MOTIFS)[number];
 
@@ -109,6 +111,12 @@ export const PALETTES = {
   // glow on a violet ground (violet-to-amber); Azure: a teal glow on a deep blue-teal ground (teal-to-blue).
   'aiops-aws': { bg: ['#100b2a', '#3b1d5e'], ink: '#ffffff', a: '#ffbf5e', b: '#e3d4ff', tone: 'dark' },
   'aiops-azure': { bg: ['#061a33', '#0b3d55'], ink: '#ffffff', a: '#3ee0d0', b: '#b8d8ff', tone: 'dark' },
+  // Certification exam prep (owner 2026-11-28): one collection; the AWS pair warm (copper grounds), the Azure pair cool;
+  // the fundamentals exams lighter and brighter than the professional / associate ones.
+  'prep-aif-c01': { bg: ['#170e16', '#4a2a1c'], ink: '#ffffff', a: '#ffcf70', b: '#ffe7b8', tone: 'dark' },
+  'prep-aip-c01': { bg: ['#16090f', '#561a1c'], ink: '#ffffff', a: '#ef7a4a', b: '#ffc7b0', tone: 'dark' },
+  'prep-ai-901': { bg: ['#06142e', '#0c3360'], ink: '#ffffff', a: '#7dd3fc', b: '#d4f1ff', tone: 'dark' },
+  'prep-ai-103': { bg: ['#0a0a2e', '#262a6e'], ink: '#ffffff', a: '#7c9cff', b: '#d6deff', tone: 'dark' },
   'k9s-ember': { bg: ['#0b1030', '#1d1640'], ink: '#ffffff', a: '#ff7a45', b: '#2fd4a5', status: '#2fd4a5', tone: 'dark' },
 } as const satisfies Record<string, Palette>;
 export type PaletteKey = keyof typeof PALETTES;
@@ -143,6 +151,7 @@ export const BLUEPRINT_TOPICS = {
   aie: ['ai-for-everyone'],
   devsecops: ['security', 'devsecops'],
   aiops: ['aiops', 'llmops'],
+  prep: ['certification-prep', 'exam-prep'],
 } as const;
 
 /** AI for Everyone courses in path order (0 … 7): one original everyday symbol each. */
@@ -156,6 +165,11 @@ export const AIE_TEMPLATES: TemplateDef[] = AIE_COURSES.map((motif, n): Template
 
 /** DevSecOps courses (owner 2026-11-28), the K9s / AI for Everyone pattern; the course plans set the exact template. */
 /** AI Ops courses (owner 2026-11-28); category cloud-ai, set per course in the plans. */
+/** Certification exam prep (owner 2026-11-28): one collection, one colour per exam; the plans name their template. */
+export const PREP_TEMPLATES: TemplateDef[] = (['aif-c01', 'ai-901', 'aip-c01', 'ai-103'] as const).map((code, i): TemplateDef => ({
+  key: `blueprint-prep-${code}`, name: `Night blueprint · Exam prep ${code.toUpperCase()}`, layout: 'night-blueprint', palette: `prep-${code}`, motif: 'prep-exam', topics: [...BLUEPRINT_TOPICS.prep], sort: 9 + i,
+}));
+
 export const AIOPS_TEMPLATES: TemplateDef[] = [
   { key: 'blueprint-aiops-aws', name: 'Night blueprint · LLMOps, AgentOps and AIOps on AWS', layout: 'night-blueprint', palette: 'aiops-aws', motif: 'aiops-console', topics: [...BLUEPRINT_TOPICS.aiops], sort: 7 },
   { key: 'blueprint-aiops-azure', name: 'Night blueprint · LLMOps, AgentOps and AIOps on Azure', layout: 'night-blueprint', palette: 'aiops-azure', motif: 'aiops-console', topics: [...BLUEPRINT_TOPICS.aiops], sort: 8 },
@@ -170,6 +184,7 @@ export const DEVSECOPS_TEMPLATES: TemplateDef[] = [
 export const BUILT_IN_TEMPLATES: TemplateDef[] = [
   ...DEVSECOPS_TEMPLATES,
   ...AIOPS_TEMPLATES,
+  ...PREP_TEMPLATES,
   ...AIE_TEMPLATES,
   // ---- The DEL catalog family (night blueprint); sorted first so they are suggested before older templates ----
   { key: 'blueprint-aws', name: 'Night blueprint · AWS', layout: 'night-blueprint', palette: 'aws-orange', motif: 'cloud-chip', topics: [...BLUEPRINT_TOPICS.aws], sort: 1 },
@@ -271,6 +286,6 @@ const GROUPS: Record<Motif, TemplateGroup> = {
   'cloud-chip': 'ai', 'cloud-nodes': 'ai', 'neural-net': 'ai', editor: 'it', 'flow-ai': 'devops',
   'k9s-term': 'it', 'k9s-keys': 'it', 'tf-aws': 'devops', 'tf-azure': 'devops',
   'aie-computer': 'ai', 'aie-chat': 'ai', 'aie-shield': 'ai', 'aie-talk': 'ai', 'aie-work': 'ai', 'aie-create': 'ai', 'aie-website': 'ai', 'aie-shop': 'ai',
-  'dso-shield': 'it', 'dso-pipe-aws': 'devops', 'dso-pipe-azure': 'devops', 'aiops-console': 'ai',
+  'dso-shield': 'it', 'dso-pipe-aws': 'devops', 'dso-pipe-azure': 'devops', 'aiops-console': 'ai', 'prep-exam': 'ai',
 };
 export const groupOf = (m: Motif): TemplateGroup => GROUPS[m];

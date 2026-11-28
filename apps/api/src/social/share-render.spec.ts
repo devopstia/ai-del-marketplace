@@ -189,13 +189,13 @@ describe('Terraform masterclass banners (2026-11-28)', () => {
     if (process.env.TF_OUT) writeFileSync(join(process.env.TF_OUT, `${key}-banner-bold.${img.ext}`), img.buf);
   });
 
-  it('Coming soon (owner 2026-11-28): COMING SOON badge, Notify me, "being recorded" facts; every family stays inside the safe area and the size cap', async () => {
+  it('Coming soon (owner 2026-11-28): COMING SOON badge, Notify me, "Coming soon" facts; every family stays inside the safe area and the size cap', async () => {
     const t = defaultTemplateFor('kubernetes');
     expect(t.key).toBe('k9s-orange');
     for (const free of [true, false]) {
       const input = courseBannerInput({ ...facts('K9s Masterclass: Master Kubernetes Navigation and Troubleshooting', free), comingSoon: true, lessons: 0, durationSec: 0 }, 'pro', t);
       expect(input).toMatchObject({ cta: 'Notify me', comingSoon: true });
-      expect(input.panels![0]!.line).toBe(free ? 'Free · being recorded' : 'Being recorded now');
+      expect(input.panels![0]!.line).toBe(free ? 'Free · Coming soon' : 'Coming soon');
       for (const family of FAMILIES) {
         const one = { ...input, family };
         const { boxes } = bannerSvg(one);
@@ -256,5 +256,25 @@ describe('AI Ops banners (owner 2026-11-28)', () => {
     const img = await bannerImage(input);
     expect(img.buf.length).toBeLessThanOrEqual(MAX_BYTES);
     if (process.env.AIOPS_OUT) writeFileSync(join(process.env.AIOPS_OUT, `${key}-banner-pro.${img.ext}`), img.buf);
+  });
+});
+
+describe('Certification exam prep banners (owner 2026-11-28)', () => {
+  it.each([
+    ['aif-c01', 'Prepare for the AWS Certified AI Practitioner (AIF-C01) Exam', 'AWS Certified AI Practitioner'],
+    ['ai-901', 'Prepare for the Microsoft Azure AI Fundamentals (AI-901) Exam', 'Microsoft Azure AI Fundamentals'],
+    ['aip-c01', 'Prepare for the AWS Certified Generative AI Developer – Professional (AIP-C01) Exam', 'AWS Certified Generative AI Developer – Professional'],
+    ['ai-103', 'Prepare for the Microsoft Azure AI Apps and Agents Developer Associate (AI-103) Exam', 'Microsoft Azure AI Apps and Agents Developer Associate'],
+  ] as const)('prep-%s renders in design 3 with the certification as the headline, paid, under 300 KB, text in the safe area', async (code, title, cert) => {
+    const t = SHARE_TEMPLATES.find((x) => x.key === `prep-${code}`)!;
+    const input = courseBannerInput({ title, headline: cert, subtitle: 'Objectives, practice and mock exams.', topic: `Exam prep · ${code.toUpperCase()}`, free: false, lessons: 0, durationSec: 0, others: [], chips: [] }, 'pro', t);
+    const { svg, boxes } = bannerSvg(input);
+    expect(inside(boxes)).toEqual([]);
+    expect(svg).not.toContain('FREE COURSE');
+    expect(svg).not.toMatch(/<image|href=/);
+    expect(svg).not.toMatch(/\b(Pass|Guarantee)/i);
+    const img = await bannerImage(input);
+    expect(img.buf.length).toBeLessThanOrEqual(MAX_BYTES);
+    if (process.env.PREP_OUT) writeFileSync(join(process.env.PREP_OUT, `prep-${code}-banner-pro.${img.ext}`), img.buf);
   });
 });

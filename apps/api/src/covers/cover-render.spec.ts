@@ -1,6 +1,6 @@
 import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { contrast, coverPng, coverSvg, esc, fitTitle, readableAccent, splitTitle } from './cover-render';
+import { contrast, coverPng, coverSvg, esc, examTitle, fitTitle, readableAccent, splitTitle } from './cover-render';
 import { BLUEPRINT_TOPICS, BUILT_IN_TEMPLATES, LAYOUTS, MOTIFS, PALETTES } from './cover-templates';
 
 describe('cover renderer', () => {
@@ -313,6 +313,50 @@ describe('AI Ops covers (owner 2026-11-28)', () => {
     if (out) for (const [key, title, topic, free] of [['blueprint-terraform-aws-bold', 'AI-Powered Terraform on AWS: From Beginner to Advanced', 'Terraform · AWS', false], ['blueprint-terraform-azure-bold', 'AI-Powered Terraform on Azure: From Beginner to Advanced', 'Terraform · Azure', false], ['blueprint-devsecops-foundations', 'Security Fundamentals for DevSecOps and AI', 'DevSecOps', true], ['blueprint-devsecops-aws', 'AI-Powered DevSecOps on AWS: From Beginner to Advanced', 'DevSecOps', false], ['blueprint-devsecops-azure', 'AI-Powered DevSecOps on Azure: From Beginner to Advanced', 'DevSecOps', false], ['blueprint-aws', 'AI for DevOps on AWS: From Fundamentals to Production', 'AWS · Amazon Bedrock', false], ['blueprint-azure', 'AI for DevOps on Azure: From Fundamentals to Production', 'Microsoft Azure · Foundry', false]] as const) {
       const t = BUILT_IN_TEMPLATES.find((x) => x.key === key)!;
       writeFileSync(join(out, `neighbour-${key}-320.png`), coverPng({ layout: t.layout, palette: PALETTES[t.palette], motif: t.motif }, { title, topic, free }, 320));
+    }
+  });
+});
+
+describe('Certification exam prep covers (owner 2026-11-28)', () => {
+  const COURSES: [string, string][] = [
+    ['aif-c01', 'Prepare for the AWS Certified AI Practitioner (AIF-C01) Exam'],
+    ['ai-901', 'Prepare for the Microsoft Azure AI Fundamentals (AI-901) Exam'],
+    ['aip-c01', 'Prepare for the AWS Certified Generative AI Developer – Professional (AIP-C01) Exam'],
+    ['ai-103', 'Prepare for the Microsoft Azure AI Apps and Agents Developer Associate (AI-103) Exam'],
+  ];
+  const out = process.env.PREP_OUT;
+  it('reads "Prepare for the <certification> (<CODE>) Exam" titles', () => {
+    expect(examTitle(COURSES[2]![1])).toEqual({ cert: 'AWS Certified Generative AI Developer – Professional', code: 'AIP-C01' });
+    expect(examTitle('AI for DevOps on AWS: From Fundamentals to Production')).toBeNull();
+  });
+  it.each(COURSES)('blueprint-prep-%s: certification as the title, Exam prep + code pills, chips, every word drawn, no logos, no pass wording', (code, title) => {
+    const t = BUILT_IN_TEMPLATES.find((x) => x.key === `blueprint-prep-${code}`)!;
+    expect(t.layout).toBe('night-blueprint');
+    const spec = { layout: t.layout, palette: PALETTES[t.palette], motif: t.motif };
+    const svg = coverSvg(spec, { title, topic: 'Certification prep', free: false });
+    const ex = examTitle(title)!;
+    expect(svg).not.toMatch(/<image|href=/);
+    expect(svg).toContain('>Exam prep</text>');
+    expect(svg).toContain(`>${ex.code}</text>`);
+    for (const c of ['Objectives', 'Practice', 'Mock exams']) expect(svg).toContain(`>${c}</text>`);
+    expect(svg).not.toMatch(/\b(Pass|Guarantee)/i);
+    expect(svg).not.toContain('FREE COURSE');
+    expect(svg).not.toContain('…');
+    for (const w of `${ex.cert} Prepare for the ${ex.code} exam`.split(' ')) expect(svg).toContain(esc(w));
+    if (out) { writeFileSync(join(out, `prep-${code}.png`), coverPng(spec, { title, topic: 'Certification prep' })); writeFileSync(join(out, `prep-${code}-320.png`), coverPng(spec, { title, topic: 'Certification prep' }, 320)); }
+  });
+  it('one colour per exam, distinct from every other cover palette; text and the code pill reach 4.5:1', () => {
+    const mine = ['prep-aif-c01', 'prep-ai-901', 'prep-aip-c01', 'prep-ai-103'] as const;
+    const others = Object.entries(PALETTES).filter(([k]) => !k.startsWith('prep-')).map(([, v]) => v.a);
+    expect(new Set(mine.map((k) => PALETTES[k].a)).size).toBe(4);
+    for (const k of mine) {
+      expect(others).not.toContain(PALETTES[k].a);
+      for (const g of [...PALETTES[k].bg, '#0d122e']) { expect(contrast('#ffffff', g)).toBeGreaterThanOrEqual(4.5); expect(contrast(PALETTES[k].b, g)).toBeGreaterThanOrEqual(4.5); }
+      expect(contrast('#0b1030', PALETTES[k].a)).toBeGreaterThanOrEqual(4.5);
+    }
+    if (out) for (const [key, t, topic] of [['blueprint-aiops-aws', 'AI-Powered LLMOps, AgentOps and AIOps on AWS: Run AI Systems in Production', 'AI Ops'], ['blueprint-aiops-azure', 'AI-Powered LLMOps, AgentOps and AIOps on Azure: Run AI Systems in Production', 'AI Ops'], ['blueprint-devsecops-aws', 'AI-Powered DevSecOps on AWS: From Beginner to Advanced', 'DevSecOps'], ['blueprint-devsecops-azure', 'AI-Powered DevSecOps on Azure: From Beginner to Advanced', 'DevSecOps'], ['blueprint-terraform-aws-bold', 'AI-Powered Terraform on AWS: From Beginner to Advanced', 'Terraform · AWS'], ['blueprint-terraform-azure-bold', 'AI-Powered Terraform on Azure: From Beginner to Advanced', 'Terraform · Azure'], ['blueprint-aws', 'AI for DevOps on AWS: From Fundamentals to Production', 'AWS · Amazon Bedrock'], ['blueprint-azure', 'AI for DevOps on Azure: From Fundamentals to Production', 'Microsoft Azure · Foundry']] as const) {
+      const tt = BUILT_IN_TEMPLATES.find((x) => x.key === key)!;
+      writeFileSync(join(out, `neighbour-${key}-320.png`), coverPng({ layout: tt.layout, palette: PALETTES[tt.palette], motif: tt.motif }, { title: t, topic }, 320));
     }
   });
 });

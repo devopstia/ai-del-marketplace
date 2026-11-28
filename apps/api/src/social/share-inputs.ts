@@ -97,7 +97,7 @@ export interface CourseFacts {
   headline?: string | null;
   topic: string | null;
   free: boolean;
-  /** Coming soon (owner 2026-11-28): COMING SOON badge, "Notify me" call to action, "being recorded" facts. */
+  /** Coming soon (owner 2026-11-28): COMING SOON badge, "Notify me" call to action, "Coming soon" facts. */
   comingSoon?: boolean;
   lessons: number;
   durationSec: number;
@@ -117,7 +117,7 @@ export function durationLabel(sec: number): string {
 
 /** A course's banner: its family and template, title (or its custom headline), topic, free badge and real facts. */
 export function courseBannerInput(c: CourseFacts, family: Family, t: ShareTemplate): BannerInput {
-  const facts = c.comingSoon ? (c.free ? 'Free · being recorded' : 'Being recorded now') : [c.lessons ? `${c.lessons} ${c.lessons === 1 ? 'lesson' : 'lessons'}` : '', durationLabel(c.durationSec)].filter(Boolean).join(' · ') || 'Online course';
+  const facts = c.comingSoon ? (c.free ? 'Free · Coming soon' : 'Coming soon') : [c.lessons ? `${c.lessons} ${c.lessons === 1 ? 'lesson' : 'lessons'}` : '', durationLabel(c.durationSec)].filter(Boolean).join(' · ') || 'Online course';
   return {
     family,
     template: t,

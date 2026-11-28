@@ -40,7 +40,7 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     design, make sure the current working version is committed, mark it with an annotated tag (`design-approved-<date>`) and a
     `backup/…` branch, record the hash, and do the work on a dedicated `feat/…` branch. Never merge or deploy a redesign without the
     owner's approval. Rollback on request: `git checkout <tag> -- apps/web` (or the affected paths) on the working branch, then
-    rebuild the web container; unrelated work stays. Current baseline: `main` = production release `release-2026-11-28-aiops-covers` (commit `5deeb7c`; rollback target `release-2026-11-28-tf-bold-banners`; light default theme); earlier approved design tags `design-approved-2026-11-24` = `9b0170e`, `release-local-2026-11-24`.
+    rebuild the web container; unrelated work stays. Current baseline: `main` = production release `release-2026-11-28-prep-covers` (commit `5d0b62a`; rollback target `release-2026-11-28-soon-label`; light default theme); earlier approved design tags `design-approved-2026-11-24` = `9b0170e`, `release-local-2026-11-24`.
 14. **Natural, not AI-generated design** (owner, 2026-11-24): clean typography, consistent spacing, proper alignment, professional
     colour; avoid excessive gradients, glows, repetitive cards, oversized headings, needless animation and decoration. Improve the
     existing identity, don't replace it. Preserve the course listing and course detail pages (owner likes them).
@@ -312,8 +312,8 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     the course is clearly labelled Coming soon and nothing can be bought.
     **How it works** (owner 2026-11-28: "Courses that are already planned should be seen at the frontend as coming
     soon"; docs/COMING_SOON.md). A planned course is created in full in advance (every module and lesson title, from its
-    plan: `course.comingSoon: true`, lessons `planned: true` until recorded) and listed on /courses as "Coming soon ·
-    being recorded"; videos and materials are added into the SAME lessons as they arrive. Status `coming_soon`: every
+    plan: `course.comingSoon: true`, lessons `planned: true` until recorded) and listed on /courses as "Coming soon"
+    (owner 2026-11-28: the label is only "Coming soon", never "being recorded"); videos and materials are added into the SAME lessons as they arrive. Status `coming_soon`: every
     purchase, cart, checkout, enrolment, review, certificate and paid-content path requires `published`, so they are
     refused by default; never add a buy/enrol path that accepts it. Planned lessons are never playable or previews and
     exist only in Coming soon courses; launch (publish) is refused until every lesson has its video. "Notify me": one
