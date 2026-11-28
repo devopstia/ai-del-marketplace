@@ -1,6 +1,6 @@
 import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { contrast, coverPng, coverSvg, fitTitle, readableAccent, splitTitle } from './cover-render';
+import { contrast, coverPng, coverSvg, esc, fitTitle, readableAccent, splitTitle } from './cover-render';
 import { BLUEPRINT_TOPICS, BUILT_IN_TEMPLATES, LAYOUTS, MOTIFS, PALETTES } from './cover-templates';
 
 describe('cover renderer', () => {
@@ -213,5 +213,50 @@ describe('Terraform masterclass covers (options for the owner, 2026-11-28)', () 
     const sorted = BUILT_IN_TEMPLATES.map((t, i) => ({ t, sort: t.sort ?? (i + 1) * 10 })).sort((a, b) => a.sort - b.sort);
     expect(sorted.filter(({ t }) => t.topics.includes('terraform-aws')).map(({ t }) => t.key)).toEqual(['editorial-terraform-aws', 'blueprint-terraform-aws', 'blueprint-terraform-aws-bold']);
     expect(sorted.filter(({ t }) => t.topics.includes('terraform-azure')).map(({ t }) => t.key)).toEqual(['editorial-terraform-azure', 'blueprint-terraform-azure', 'blueprint-terraform-azure-bold']);
+  });
+});
+
+describe('AI for Everyone covers (three family options for the owner, 2026-11-28)', () => {
+  const TITLES = [
+    'Computer and Internet Basics for Using AI',
+    'AI for Absolute Beginners: What AI Is and Your First Conversation',
+    'Use AI Safely: Privacy, Scams and Checking Answers',
+    'Talk to AI: Everyday Requests That Work',
+    'AI for Your Job Search and Work',
+    'Create with AI: Images, Voice and Simple Videos',
+    'Build Your First Website with AI, No Coding',
+    'AI for Your Small Business',
+  ];
+  const out = process.env.AIE_OUT;
+  it.each(['warm', 'card', 'sky'])('option %s: all 8 courses render at 1280x720 with drawn shapes only, the step badge, the free tag and the whole title', (o) => {
+    TITLES.forEach((title, n) => {
+      const t = BUILT_IN_TEMPLATES.find((x) => x.key === `aie-${o}-${n}`)!;
+      expect(t.topics).toEqual(['ai-for-everyone']);
+      const spec = { layout: t.layout, palette: PALETTES[t.palette], motif: t.motif };
+      const svg = coverSvg(spec, { title, topic: 'AI for Everyone', free: true });
+      expect(svg).not.toMatch(/<image|href=/);
+      expect(svg).toContain('FREE COURSE');
+      expect(svg).toContain((n === 0 ? 'Warm-up' : n === 1 ? 'Start here' : n <= 3 ? `Step ${n}` : 'Choose your goal') + ' · AI for Everyone');
+      // nothing cut: every word of the title is drawn (no ellipsis)
+      expect(svg).not.toContain('…');
+      for (const w of title.replace(/[:,]/g, '').split(' ')) expect(svg).toContain(esc(w));
+      const png = coverPng(spec, { title, topic: 'AI for Everyone', free: true });
+      expect(png.readUInt32BE(16)).toBe(1280);
+      expect(png.readUInt32BE(20)).toBe(720);
+      if (out) { writeFileSync(join(out, `aie-${o}-${n}.png`), png); writeFileSync(join(out, `aie-${o}-${n}-320.png`), coverPng(spec, { title, topic: 'AI for Everyone', free: true }, 320)); }
+    });
+  });
+  it('text colours reach 4.5:1: white on each course colour (card), ink on cream and on each tint (warm, sky), the badges and tags', () => {
+    for (let n = 0; n < 8; n++) {
+      const p = PALETTES[`aie-${n}` as keyof typeof PALETTES];
+      expect(contrast('#ffffff', p.bg[0])).toBeGreaterThanOrEqual(4.5); // card title, path numbers
+      expect(contrast('#ffffff', p.bg[1])).toBeGreaterThanOrEqual(4.5);
+      expect(contrast('#1f1a3d', p.b)).toBeGreaterThanOrEqual(4.5); // sky title over the tint, "Your path"
+      expect(contrast(p.bg[0], '#ffffff')).toBeGreaterThanOrEqual(4.5); // card badge text on white
+    }
+    expect(contrast('#1f1a3d', '#fff8ef')).toBeGreaterThanOrEqual(4.5);
+    expect(contrast('#ffffff', '#1f1a3d')).toBeGreaterThanOrEqual(4.5);
+    expect(contrast('#1f1a3d', '#ffd84d')).toBeGreaterThanOrEqual(4.5); // card FREE COURSE
+    expect(contrast('#ffffff', '#0f7a4f')).toBeGreaterThanOrEqual(4.5);
   });
 });

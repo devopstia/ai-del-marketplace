@@ -645,6 +645,10 @@ export function motifSvg(m: Motif, b: Box, p: Palette): string {
       const cloud = `<g transform="translate(73 -82) scale(0.34)"><path d="${cloudPath}" fill="#0d122e" stroke="${a}" stroke-width="12" stroke-linejoin="round"/>${inner}</g>`;
       return `<g transform="translate(${cx} ${cy}) scale(${s})">${panel}${links}${blocks}${cloud}</g>`;
     }
+    // ---- AI for Everyone: friendly everyday objects, flat style with ink outlines (±100 units) ----
+    case 'aie-computer': case 'aie-chat': case 'aie-shield': case 'aie-talk':
+    case 'aie-work': case 'aie-create': case 'aie-website': case 'aie-shop':
+      return `<g transform="translate(${cx} ${cy}) scale(${u / 240})">${aieSymbol(m, p)}</g>`;
     case 'container': {
       const s = u * 0.15;
       const iso = (x: number, y: number, col: string, op: number) => {
@@ -692,6 +696,9 @@ function layoutFrame(l: Layout, p: Palette): Frame {
       return { bg: '', motif: { x: 290, y: 20, w: 700, h: 680 }, motifOpacity: 0.22, title: { x: 150, y: 150, w: COVER_W - 300, h: 420, anchor: 'center', align: 'middle', maxLines: 3, max: 88, min: 44 }, label: { x: COVER_W / 2, y: M, align: 'middle' }, mark: { x: COVER_W / 2, y: COVER_H - M + 4, align: 'middle' } };
     case 'night-blueprint': // drawn by nightBlueprintSvg; this frame only keeps the switch exhaustive
     case 'light-editorial': // drawn by lightEditorialSvg
+    case 'aie-warm': // drawn by aieWarmSvg / aieCardSvg / aieSkySvg
+    case 'aie-card':
+    case 'aie-sky':
     case 'column':
       return { bg: `<rect x="0" y="0" width="400" height="${COVER_H}" fill="${p.tone === 'dark' ? '#000' : '#fff'}" fill-opacity="${p.tone === 'dark' ? 0.24 : 0.5}"/><rect x="400" y="0" width="6" height="${COVER_H}" fill="url(#acc)"/>`, motif: { x: 20, y: 150, w: 360, h: 420 }, title: { x: 470, y: 150, w: 740, h: 440, anchor: 'center', align: 'start', maxLines: 4, max: 80, min: 42 }, label: { x: 470, y: M, align: 'start' }, mark: { x: 470, y: COVER_H - M + 4, align: 'start' } };
   }
@@ -840,9 +847,157 @@ ${mark}
 }
 
 
+// ---------- AI for Everyone (owner 2026-11-28: absolute beginners; three warm family options) ----------
+const AIE_INK = '#1f1a3d';
+const AIE_CREAM = '#fff8ef';
+/** The original everyday object of each course, drawn in ±100 units: ink outlines, white and the course colours. */
+function aieSymbol(m: Motif, p: Palette): string {
+  const K = AIE_INK, W = '#ffffff', a = p.a, b = p.b;
+  const o = `stroke="${K}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"`;
+  const bars = (x: number, y: number, ws: number[], fill = K, op = 0.8) => ws.map((w, i) => `<rect x="${x}" y="${y + i * 14}" width="${w}" height="7" rx="3.5" fill="${fill}" fill-opacity="${op}"/>`).join('');
+  switch (m) {
+    case 'aie-computer': // a laptop showing the world (the internet), with a mouse pointer
+      return `<rect x="-82" y="-74" width="164" height="110" rx="12" fill="${W}" ${o}/><rect x="-68" y="-60" width="136" height="82" rx="6" fill="${b}"/>`
+        + `<circle cx="0" cy="-19" r="30" fill="${W}" stroke="${a}" stroke-width="6"/><ellipse cx="0" cy="-19" rx="13" ry="30" fill="none" stroke="${a}" stroke-width="5"/><path d="M-30,-19 h60 M-26,-34 h52 M-26,-4 h52" stroke="${a}" stroke-width="4"/>`
+        + `<path d="M-100,40 h200 l-12,22 h-176 z" fill="${a}" ${o}/><path d="M38,4 l0,44 l11,-11 l9,19 l9,-4 l-9,-19 l15,0 z" fill="${W}" ${o}/>`;
+    case 'aie-chat': // your first conversation: your question, and the AI's friendly answer
+      return `<path d="M-96,-82 h112 a20,20 0 0 1 20,20 v34 a20,20 0 0 1 -20,20 h-70 l-22,20 v-20 h-20 a20,20 0 0 1 -20,-20 v-34 a20,20 0 0 1 20,-20 z" fill="${W}" ${o}/>${bars(-80, -66, [96, 70, 84], K, 0.75)}`
+        + `<path d="M-24,-2 h104 a20,20 0 0 1 20,20 v44 a20,20 0 0 1 -20,20 h-16 v22 l-24,-22 h-64 a20,20 0 0 1 -20,-20 v-44 a20,20 0 0 1 20,-20 z" fill="${a}" ${o}/>`
+        + `<path d="M8,16 C10,32 14,36 30,38 C14,40 10,44 8,60 C6,44 2,40 -14,38 C2,36 6,32 8,16Z" fill="${W}"/>${bars(40, 26, [42, 30, 38], W, 0.95)}`;
+    case 'aie-shield': // safety: a shield with a tick, and a magnifying glass to check answers
+      return `<path d="M-14,-92 L52,-68 V-14 C52,34 22,62 -14,78 C-50,62 -80,34 -80,-14 V-68 Z" fill="${a}" ${o}/><path d="M-14,-74 L36,-56 V-14 C36,22 14,44 -14,58 Z" fill="${W}" fill-opacity="0.28"/>`
+        + `<path d="M-44,-10 l20,22 l40,-44" fill="none" stroke="${W}" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>`
+        + `<circle cx="58" cy="44" r="28" fill="${W}" ${o}/><circle cx="58" cy="44" r="15" fill="${b}"/><path d="M78,64 l22,22" stroke="${K}" stroke-width="12" stroke-linecap="round"/>`;
+    case 'aie-talk': // everyday requests: a phone with a short chat and a ticked list
+      return `<rect x="-74" y="-98" width="96" height="190" rx="18" fill="${K}"/><rect x="-64" y="-84" width="76" height="160" rx="9" fill="${W}"/>`
+        + `<rect x="-56" y="-72" width="50" height="18" rx="9" fill="${b}"/><rect x="-30" y="-46" width="36" height="18" rx="9" fill="${a}"/>`
+        + [0, 1, 2].map((i) => `<rect x="-56" y="${-14 + i * 24}" width="13" height="13" rx="3" fill="${W}" stroke="${a}" stroke-width="3"/><path d="M-53,${-8 + i * 24} l3,3 l6,-7" fill="none" stroke="${a}" stroke-width="3" stroke-linecap="round"/><rect x="-37" y="${-11 + i * 24}" width="${[40, 30, 36][i]}" height="7" rx="3.5" fill="${K}" fill-opacity="0.7"/>`).join('')
+        + `<path d="M36,-56 h52 a16,16 0 0 1 16,16 v22 a16,16 0 0 1 -16,16 h-26 l-18,16 v-16 h-8 a16,16 0 0 1 -16,-16 v-22 a16,16 0 0 1 16,-16 z" fill="${a}" ${o}/>${[48, 64, 80].map((x) => `<circle cx="${x}" cy="-29" r="5" fill="${W}"/>`).join('')}`;
+    case 'aie-work': // job search and work: a briefcase and a CV
+      return `<g transform="rotate(8 50 -50)"><rect x="10" y="-100" width="80" height="104" rx="8" fill="${W}" ${o}/><circle cx="34" cy="-74" r="12" fill="${b}" stroke="${a}" stroke-width="4"/>${bars(52, -80, [26, 20], K, 0.7)}${bars(22, -50, [56, 48, 54, 40], K, 0.55)}</g>`
+        + `<path d="M-40,-36 v-14 a12,12 0 0 1 12,-12 h36 a12,12 0 0 1 12,12 v14" fill="none" ${o}/><rect x="-94" y="-36" width="148" height="110" rx="16" fill="${a}" ${o}/><path d="M-94,6 h148" ${o}/><rect x="-30" y="-6" width="20" height="24" rx="5" fill="${W}" ${o}/>`;
+    case 'aie-create': // create: a picture, a paintbrush and a music note
+      return `<rect x="-96" y="-78" width="132" height="104" rx="10" fill="${W}" ${o}/><rect x="-84" y="-66" width="108" height="80" rx="4" fill="${b}"/><circle cx="2" cy="-44" r="11" fill="${a}"/><path d="M-84,14 l34,-40 l22,24 l14,-14 l38,30 z" fill="${a}"/>`
+        + `<g transform="rotate(38 40 10)"><rect x="32" y="-60" width="16" height="90" rx="7" fill="${K}"/><rect x="30" y="28" width="20" height="16" fill="#c7c2d9" ${o}/><path d="M30,44 h20 c0,20 -6,34 -10,40 c-4,-6 -10,-20 -10,-40z" fill="${a}" ${o}/></g>`
+        + `<path d="M-70,52 v40 M-70,52 l28,-8 v36" stroke="${K}" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="-78" cy="92" r="11" fill="${a}" ${o}/><circle cx="-50" cy="82" r="11" fill="${a}" ${o}/>`;
+    case 'aie-website': // a website without code: a browser page and a magic wand
+      return `<rect x="-96" y="-82" width="176" height="150" rx="12" fill="${W}" ${o}/><path d="M-96,-56 h176" ${o}/>${['#ff6b6b', '#ffc145', '#4fd69a'].map((c, i) => `<circle cx="${-80 + i * 14}" cy="-69" r="4.5" fill="${c}"/>`).join('')}`
+        + `<rect x="-82" y="-44" width="148" height="30" rx="6" fill="${a}"/><rect x="-82" y="-6" width="64" height="58" rx="6" fill="${b}"/><circle cx="-60" cy="12" r="9" fill="${a}" fill-opacity="0.7"/><path d="M-82,52 l22,-24 l16,14 l26,-22 v32z" fill="${a}" fill-opacity="0.55"/>${bars(-8, -2, [70, 58, 66, 44], K, 0.6)}`
+        + `<path d="M40,96 L92,44" stroke="${K}" stroke-width="12" stroke-linecap="round"/><path d="M86,50 L94,42" stroke="${W}" stroke-width="7" stroke-linecap="round"/><path d="M98,14 C99,24 101,26 110,27 C101,28 99,30 98,40 C97,30 95,28 86,27 C95,26 97,24 98,14Z" fill="${a}"/>`;
+    case 'aie-shop': // a small business: a shop with a striped awning and an OPEN sign
+    default: {
+      const scallops = [0, 1, 2, 3, 4].map((i) => `<path d="M${-95 + i * 38},-20 h38 v12 a19,19 0 0 1 -38,0 z" fill="${i % 2 ? W : a}" ${o}/>`).join('');
+      return `<rect x="-84" y="-20" width="168" height="112" fill="${W}" ${o}/><path d="M-95,-62 h190 l0,42 h-190 z" fill="${b}" ${o}/>${[0, 1, 2, 3, 4].map((i) => `<rect x="${-95 + i * 38}" y="-62" width="38" height="42" fill="${i % 2 ? W : a}" ${o}/>`).join('')}${scallops}`
+        + `<rect x="-66" y="18" width="62" height="46" rx="4" fill="${b}" ${o}/><rect x="16" y="14" width="48" height="78" rx="4" fill="${a}" ${o}/><circle cx="54" cy="56" r="4" fill="${W}"/>`
+        + `<rect x="-40" y="-96" width="80" height="26" rx="6" fill="${K}"/><text x="0" y="-77" text-anchor="middle" font-family="${FAMILY}" font-weight="800" font-size="17" fill="${W}">OPEN</text>`;
+    }
+  }
+}
+
+/** Course number on the path (0 = "Start here"), from its symbol. */
+function aieStep(m: Motif): number {
+  return ['aie-computer', 'aie-chat', 'aie-shield', 'aie-talk', 'aie-work', 'aie-create', 'aie-website', 'aie-shop'].indexOf(m);
+}
+/**
+ * The shared path (courses/ai-for-everyone plan): an optional warm-up (0, dashed), the core path 1 → 2 → 3 in order, then
+ * a fork into the four choose-your-goal courses (4–7). This course's stop is large with its number; earlier core stops filled.
+ */
+function aiePath(x0: number, x1: number, y: number, step: number, look: { line: string; done: string; todo: string; ring: string; now: string; nowText: string }): string {
+  const xc = x0 + (x1 - x0) * 0.6;
+  const gap = (xc - x0) / 3;
+  const core = [0, 1, 2, 3].map((i) => [x0 + gap * i, y] as [number, number]);
+  const ends = [-48, -16, 16, 48].map((dy) => [x1, y + dy] as [number, number]);
+  const reached = step >= 4 ? 3 : Math.max(0, step);
+  let out = `<line x1="${x0}" y1="${y}" x2="${xc}" y2="${y}" stroke="${look.line}" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 12"/>`;
+  out += ends.map(([ex, ey]) => `<path d="M${xc},${y} C${xc + 40},${y} ${ex - 50},${ey} ${ex},${ey}" fill="none" stroke="${look.line}" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10"/>`).join('');
+  if (reached > 0) out += `<line x1="${x0}" y1="${y}" x2="${x0 + gap * reached}" y2="${y}" stroke="${look.done}" stroke-width="7" stroke-linecap="round"/>`;
+  if (step >= 4) { const [ex, ey] = ends[step - 4]!; out += `<path d="M${xc},${y} C${xc + 40},${y} ${ex - 50},${ey} ${ex},${ey}" fill="none" stroke="${look.done}" stroke-width="6" stroke-linecap="round"/>`; }
+  const stop = (x: number, yy: number, i: number, done: boolean, dashed = false) => i === step
+    ? `<circle cx="${x}" cy="${yy}" r="23" fill="${look.now}" stroke="${look.ring}" stroke-width="5"/><text x="${x}" y="${yy + 9}" text-anchor="middle" font-family="${FAMILY}" font-weight="800" font-size="24" fill="${look.nowText}">${i}</text>`
+    : `<circle cx="${x}" cy="${yy}" r="${i >= 4 ? 8 : 10}" fill="${done ? look.done : look.todo}" stroke="${look.line}" stroke-width="${done ? 0 : 3}"${dashed && !done ? ' stroke-dasharray="3 3"' : ''}/>`;
+  core.forEach(([x, yy], i) => { out += stop(x, yy, i, step >= 1 && i < reached + (step >= 4 ? 1 : 0) && i !== step, i === 0); });
+  ends.forEach(([x, yy], k) => { out += stop(x, yy, k + 4, false); });
+  return out;
+}
+function aieBadge(x: number, y: number, step: number, fill: string, fg: string): { svg: string; w: number } {
+  const label = (step === 0 ? 'Warm-up' : step === 1 ? 'Start here' : step <= 3 ? `Step ${step}` : 'Choose your goal') + ' · AI for Everyone';
+  const size = 22;
+  const w = Math.round(fonts().label.getAdvanceWidth(label, size, { kerning: true }) + 40);
+  return { svg: `<rect x="${x}" y="${y}" width="${w}" height="46" rx="23" fill="${fill}"/><text x="${x + 20}" y="${y + 31}" font-family="${FAMILY}" font-weight="700" font-size="${size}" fill="${fg}">${esc(label)}</text>`, w };
+}
+function aieMark(x: number, y: number, ink: string) {
+  return `<g transform="translate(${x} ${y}) scale(${56 / 120})" fill="none" stroke-width="10" stroke-linecap="round"><path d="${LOOP}" stroke="url(#delmark)"/></g><text x="${x + 70}" y="${y + 22}" font-family="${FAMILY}" font-weight="700" font-size="24" fill="${ink}">DevOps Easy Learning</text>`;
+}
+const AIE_DEFS = `<linearGradient id="delmark" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6f5fe0"/><stop offset="1" stop-color="#1e9bd7"/></linearGradient>`;
+
+/** Option A "Warm daylight": cream paper, ink title, the object in a large soft circle, the path along the bottom. */
+function aieWarmSvg(spec: CoverSpec, input: CoverInput): string {
+  const p = spec.palette;
+  const step = aieStep(spec.motif);
+  const badge = aieBadge(80, 64, step, AIE_INK, '#ffffff');
+  const free = input.free ? freeTag(80 + badge.w + 12, 64, 46, FREE_ON_LIGHT) : '';
+  const { text } = catalogTitleBlock(input.title, 80, 640, AIE_INK, { max: 80 });
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${COVER_W}" height="${COVER_H}" viewBox="0 0 ${COVER_W} ${COVER_H}"><defs>${AIE_DEFS}</defs>
+<rect width="${COVER_W}" height="${COVER_H}" fill="${AIE_CREAM}"/>
+<circle cx="1010" cy="300" r="230" fill="${p.b}"/><circle cx="1010" cy="300" r="230" fill="none" stroke="${p.a}" stroke-width="6" stroke-dasharray="3 16" stroke-linecap="round"/>
+${motifSvg(spec.motif, { x: 830, y: 120, w: 360, h: 360 }, p)}
+${badge.svg}${free}
+${text}
+${aiePath(800, 1196, 616, step, { line: '#b9b3cc', done: p.bg[0], todo: '#ffffff', ring: '#ffffff', now: p.bg[0], nowText: '#ffffff' })}
+${aieMark(80, 604, AIE_INK)}
+</svg>`;
+}
+
+/** Option B "Colour card": the course's deep colour, white title, the object on a white card with the path inside it. */
+function aieCardSvg(spec: CoverSpec, input: CoverInput): string {
+  const p = spec.palette;
+  const step = aieStep(spec.motif);
+  const badge = aieBadge(80, 64, step, '#ffffff', p.bg[0]);
+  const free = input.free ? freeTag(80 + badge.w + 12, 64, 46, { fill: '#ffd84d', fg: AIE_INK }) : '';
+  const { text } = catalogTitleBlock(input.title, 80, 620, '#ffffff', { max: 80 });
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${COVER_W}" height="${COVER_H}" viewBox="0 0 ${COVER_W} ${COVER_H}"><defs>${AIE_DEFS}
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${p.bg[0]}"/><stop offset="1" stop-color="${p.bg[1]}"/></linearGradient></defs>
+<rect width="${COVER_W}" height="${COVER_H}" fill="url(#bg)"/>
+<circle cx="760" cy="760" r="210" fill="#ffffff" fill-opacity="0.06"/><circle cx="160" cy="-60" r="160" fill="#ffffff" fill-opacity="0.05"/>
+<rect x="780" y="70" width="420" height="580" rx="36" fill="#ffffff"/>
+<rect x="808" y="98" width="364" height="380" rx="24" fill="${p.b}"/>
+${motifSvg(spec.motif, { x: 810, y: 108, w: 360, h: 360 }, p)}
+<text x="990" y="516" text-anchor="middle" font-family="${FAMILY}" font-weight="700" font-size="22" fill="${AIE_INK}">Your path</text>
+${aiePath(838, 1150, 586, step, { line: '#c9c4d8', done: p.bg[0], todo: '#ffffff', ring: '#ffffff', now: p.bg[0], nowText: '#ffffff' })}
+${badge.svg}${free}
+${text}
+${aieMark(80, 604, '#ffffff')}
+</svg>`;
+}
+
+/** Option C "Sky path": a soft sky in the course tint with rolling hills, the object above them, the path on a white band. */
+function aieSkySvg(spec: CoverSpec, input: CoverInput): string {
+  const p = spec.palette;
+  const step = aieStep(spec.motif);
+  const badge = aieBadge(80, 64, step, AIE_INK, '#ffffff');
+  const free = input.free ? freeTag(80 + badge.w + 12, 64, 46, FREE_ON_LIGHT) : '';
+  const { text } = catalogTitleBlock(input.title, 80, 640, AIE_INK, { max: 80 });
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${COVER_W}" height="${COVER_H}" viewBox="0 0 ${COVER_W} ${COVER_H}"><defs>${AIE_DEFS}
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="${p.b}"/></linearGradient></defs>
+<rect width="${COVER_W}" height="${COVER_H}" fill="url(#sky)"/>
+<circle cx="1150" cy="110" r="54" fill="${p.a}" fill-opacity="0.35"/>
+<path d="M620,720 C760,600 900,640 1040,580 S1220,520 1280,520 V720 Z" fill="${p.a}" fill-opacity="0.22"/>
+<path d="M880,720 C980,660 1100,650 1280,610 V720 Z" fill="${p.a}" fill-opacity="0.3"/>
+${motifSvg(spec.motif, { x: 820, y: 150, w: 340, h: 340 }, p)}
+<rect x="770" y="548" width="470" height="122" rx="61" fill="#ffffff" fill-opacity="0.85"/>
+${aiePath(812, 1196, 609, step, { line: '#9d97b5', done: p.bg[0], todo: '#ffffff', ring: '#ffffff', now: p.bg[0], nowText: '#ffffff' })}
+${badge.svg}${free}
+${text}
+${aieMark(80, 604, AIE_INK)}
+</svg>`;
+}
+
 export function coverSvg(spec: CoverSpec, input: CoverInput): string {
   if (spec.layout === 'night-blueprint') return nightBlueprintSvg(spec, input);
   if (spec.layout === 'light-editorial') return lightEditorialSvg(spec, input);
+  if (spec.layout === 'aie-warm') return aieWarmSvg(spec, input);
+  if (spec.layout === 'aie-card') return aieCardSvg(spec, input);
+  if (spec.layout === 'aie-sky') return aieSkySvg(spec, input);
   const p = spec.palette;
   const f = layoutFrame(spec.layout, p) as Frame & { veil?: string };
   const t = fitTitle(input.title, f.title.w, f.title.maxLines, f.title.max, f.title.min);

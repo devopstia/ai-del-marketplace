@@ -293,6 +293,22 @@ function labelRow(ctx: Ctx, x: number, y: number, topic: string | null | undefin
 }
 
 // ---------- family: pro (design 3) ----------
+/** The design-3 ground: the standard sky-blue, or a template's look (light editorial; the AI for Everyone families). */
+function proGround(t: ShareTemplate): string {
+  const full = (fill: string) => `<rect width="${SHARE_W}" height="${SHARE_H}" fill="${fill}"/>`;
+  switch (t.look) {
+    case 'editorial':
+      return `${full('#f7f8fc')}<rect x="730" y="0" width="${SHARE_W - 730}" height="${SHARE_H}" fill="${t.a}"/><rect x="730" y="0" width="${SHARE_W - 730}" height="${SHARE_H}" fill="#0f1330" fill-opacity="0.18"/>`;
+    case 'aie-warm': // cream paper and a large soft circle in the course tint behind the panels
+      return `${full('#fff8ef')}<circle cx="975" cy="315" r="240" fill="${t.b}"/><circle cx="975" cy="315" r="240" fill="none" stroke="${t.a}" stroke-width="5" stroke-dasharray="3 15" stroke-linecap="round"/>`;
+    case 'aie-card': // the course's deep colour as a block behind the panels
+      return `${full('#fff8ef')}<rect x="730" y="0" width="${SHARE_W - 730}" height="${SHARE_H}" fill="${t.deep ?? t.a}"/><circle cx="1150" cy="600" r="160" fill="#ffffff" fill-opacity="0.07"/>`;
+    case 'aie-sky': // a soft sky into the course tint with rolling hills
+      return `<linearGradient id="aiesky" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="${t.b}"/></linearGradient>${full('url(#aiesky)')}<path d="M560,630 C700,520 860,560 990,500 S1150,450 1200,450 V630 Z" fill="${t.a}" fill-opacity="0.2"/><path d="M820,630 C920,580 1040,570 1200,540 V630 Z" fill="${t.a}" fill-opacity="0.28"/>`;
+    default:
+      return full('url(#bg)');
+  }
+}
 function proSvg(ctx: Ctx, i: BannerInput): string {
   const t = i.template;
   const course = !!i.topic || i.free !== undefined;
@@ -319,9 +335,7 @@ function proSvg(ctx: Ctx, i: BannerInput): string {
   }).join('');
   return `<defs><linearGradient id="bg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#eaf4ff"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
 <linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${t.a}"/><stop offset="1" stop-color="${t.b}"/></linearGradient></defs>
-${t.look === 'editorial'
-    ? `<rect width="${SHARE_W}" height="${SHARE_H}" fill="#f7f8fc"/><rect x="730" y="0" width="${SHARE_W - 730}" height="${SHARE_H}" fill="${t.a}"/><rect x="730" y="0" width="${SHARE_W - 730}" height="${SHARE_H}" fill="#0f1330" fill-opacity="0.18"/>`
-    : `<rect width="${SHARE_W}" height="${SHARE_H}" fill="url(#bg)"/>`}
+${proGround(t)}
 ${panels}
 ${delMark(ctx, 70, 58, '#141833')}
 ${label}${head}
