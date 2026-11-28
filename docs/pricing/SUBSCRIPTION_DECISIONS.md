@@ -45,3 +45,10 @@
 - AWS + Azure pair bundle (25% off): approved as an idea, but the platform has no bundle feature yet → future work, not built.
 - Phase-2 instructor pool: share of ALL eligible engagement (recommended model), only when independent instructors exist.
 Live price changes go through each course's reviewed revision (publisher + approve) at the next sign-in.
+
+## Homepage placement (proposal for when membership is built; owner asked 2026-11-28)
+Keep the approved homepage; add only: a "Pricing" link in the header; ONE compact All-Access band after "Start here" /
+course sections (annual $249.99 headline, ~$20.83/mo secondary, "See pricing" + "Browse courses"), never in the hero;
+"Included with All-Access" labels on eligible paid course cards/pages and a short line under the course price; a footer link.
+No pop-ups, no countdowns, nothing on free courses, Coming soon never counted. Mock the homepage with the band (390/1440/1920,
+light/dark) for owner approval before building.
