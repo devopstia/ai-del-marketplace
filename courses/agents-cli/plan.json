@@ -1,0 +1,387 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 4999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 4999
+    }
+  },
+  "course": {
+    "title": "AI Agents & CLI Masterclass: From Setup to Multi-Agent Automation",
+    "subtitle": "Install and master every major AI CLI agent on a real project, then lead a team of agents that ships a release",
+    "description": "Learn AI coding agents the way teams actually use them: on a real project with a real backlog. You'll set up Claude Code, OpenAI Codex CLI, Gemini CLI, GitHub Copilot CLI, Kiro CLI, OpenCode, Aider and local models with Ollama, and use each one to close a real ticket in StatusDesk, the course's web app, with tests and a reviewed pull request. Then you make agents remember your project, reuse skills, work in parallel, hand work to each other, run safely in CI, and finally ship a release as an AI-powered DevOps team that you lead.\n\n**Coming soon.** You can read every lesson below and press \"Notify me\" to get one email when it opens.\n\n## What you'll learn\n- Every major AI CLI agent, installed and used on a real ticket, compared by evidence\n- AGENTS.md, CLAUDE.md, GEMINI.md, copilot instructions, skills, memory and handover that survive a fresh session\n- Quality gates for agent work: tests, review checklists, cost per ticket\n- Orchestration: sub-agents, delegation, git worktrees, cross-tool hand-offs, failure recovery, MCP\n- Safety: permissions, secrets, prompt injection, headless agents in CI with least privilege\n- Two projects: a multi-agent website and a capstone release of StatusDesk\n\n## Who it's for\nDevelopers, DevOps and platform engineers who use the terminal and Git (the basics are recapped). No previous agent experience needed. AI tools have their own subscriptions or API costs; every lesson says what it needs, and local/free options are shown.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "developer-tools",
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Install, configure and use Claude Code, Codex CLI, Gemini CLI, Copilot CLI, Kiro CLI, OpenCode, Aider and Ollama on real tickets",
+      "Choose the right agent for a task with evidence: tests, diff size, time and cost",
+      "Write instruction files, skills and handover notes that every tool and every new session follows",
+      "Judge agent output with tests and review checklists, and track cost per ticket",
+      "Orchestrate sub-agents, parallel agents in git worktrees and cross-tool hand-offs, and recover from failures",
+      "Connect agents to tools with MCP, read-only first",
+      "Run agents safely: permissions, secrets, prompt-injection defence, headless review in CI",
+      "Lead a team of agents that ships a real release, with you approving every merge"
+    ],
+    "requirements": [
+      "Terminal and Git at a basic level (recapped in the course)",
+      "Docker installed (setup lesson included)",
+      "Accounts for the AI tools you choose; at least one is required (several have free tiers; costs are shown per lesson)",
+      "Optional: an AWS or Azure account with a budget alert for the cloud VM lesson (one cloud is enough)"
+    ],
+    "priceCents": 4999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Foundations",
+      "lessons": [
+        {
+          "folder": "51-agents-cli/00-acl-intro",
+          "title": "Course introduction: from chat to a team of agents",
+          "summary": "See the StatusDesk project, the ticket board and the final release you will ship. Hands-on: premium intro (§4a) with real footage of every module.",
+          "short": "Course introduction",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "51-agents-cli/01-acl-chat-vs-agents",
+          "title": "AI chatbots vs AI agents, side by side",
+          "summary": "Same as free F01 (one recording, two courses). Hands-on: same question to a chat and to an agent.",
+          "short": "AI chatbots vs AI agents, side by side",
+          "preview": true,
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/02-acl-tokens-context",
+          "title": "Tokens, context windows and why agents forget",
+          "summary": "Measure what fills an agent's context on a real repo and keep it lean. Hands-on: count tokens of the repo, see compaction happen, trim with ignore files.",
+          "short": "Tokens, context windows and why agents forget",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/03-acl-how-agents-work",
+          "title": "How agents plan, use tools and execute tasks",
+          "summary": "Read an agent's plan, tool calls and diff, and stop it when it goes wrong. Hands-on: watch SD-101 being investigated; interrupt and redirect.",
+          "short": "How agents plan, use tools and execute tasks",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Your environment and the project",
+      "lessons": [
+        {
+          "folder": "51-agents-cli/04-acl-local-environment",
+          "title": "Local environment: WSL, macOS or Linux, Git and GitHub",
+          "summary": "Prepare a clean, safe workstation for agents (Node, Python, Docker, Git, gh). Hands-on: install check script turns green.",
+          "short": "Local environment",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/04b-acl-cli-container",
+          "title": "All the CLIs in one container (based on the owner's agents-cli image)",
+          "summary": "Run every CLI from one pinned, non-root container with your project mounted and credentials passed at run time, never baked in. Hands-on: build the course image, check versions, open StatusDesk in a devcontainer.",
+          "short": "All the CLIs in one container (based on the owner's agents-c",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/05-acl-meet-statusdesk",
+          "title": "Meet StatusDesk and the ticket board",
+          "summary": "Clone the course project, run it, run its tests and read the backlog. Hands-on: docker compose up, tests, TASKS.md / STATUS.md walk-through.",
+          "short": "Meet StatusDesk and the ticket board",
+          "preview": true,
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/06-acl-cloud-vm",
+          "title": "Optional: a cloud dev VM on AWS or Azure with Terraform",
+          "summary": "Create (and destroy) a budget-capped dev VM on ONE cloud of your choice. Hands-on: terraform apply → work → terraform destroy; budget alert first.",
+          "short": "Optional",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/07-acl-ssh-vscode-remote",
+          "title": "SSH and VS Code Remote: agents on a remote machine",
+          "summary": "Connect VS Code to the VM (or WSL) and run an agent there safely. Hands-on: Remote-SSH into the VM, run an agent in its terminal.",
+          "short": "SSH and VS Code Remote",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "The CLI agents, each on a real ticket",
+      "lessons": [
+        {
+          "folder": "51-agents-cli/08-acl-claude-code",
+          "title": "Claude Code: install, configure, fix SD-101",
+          "summary": "Install, sign in, set permissions, and fix a real bug test-first. Hands-on: SD-101: failing test → fix → PR.",
+          "short": "Claude Code",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/09-acl-codex-cli",
+          "title": "OpenAI Codex CLI: install, configure, build SD-102",
+          "summary": "Install, sign in, choose approval mode, and add a feature with tests. Hands-on: SD-102: feature + tests + README.",
+          "short": "OpenAI Codex CLI",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/10-acl-gemini-cli",
+          "title": "Gemini CLI: install, configure, fix the docs in SD-105",
+          "summary": "Install, sign in, use GEMINI.md, and rewrite docs verified by a clean run. Hands-on: SD-105: README + ARCHITECTURE verified.",
+          "short": "Gemini CLI",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/11-acl-copilot-cli",
+          "title": "GitHub Copilot CLI: install, configure, cure the flaky test SD-104",
+          "summary": "Install, sign in, use repo instructions, and fix a flaky test properly. Hands-on: SD-104: run 20x green.",
+          "short": "GitHub Copilot CLI",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/12-acl-kiro-cli",
+          "title": "Kiro CLI (formerly Amazon Q Developer CLI): harden the Dockerfile in SD-107",
+          "summary": "Install, sign in with Builder ID, and slim and secure a container image. Hands-on: SD-107: non-root, multi-stage, scanned.",
+          "short": "Kiro CLI (formerly Amazon Q Developer CLI)",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/13-acl-opencode-aider",
+          "title": "OpenCode and Aider: the open-source agents on SD-103",
+          "summary": "Use two open-source agents on a breaking dependency upgrade and compare. Hands-on: SD-103: upgrade with green tests.",
+          "short": "OpenCode and Aider",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/14-acl-ollama-local",
+          "title": "Local models with Ollama: privacy, cost and honest limits",
+          "summary": "Run a local model behind an agent and measure where it falls short. Hands-on: same small ticket with a local model vs a hosted one.",
+          "short": "Local models with Ollama",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/15-acl-choose-the-tool",
+          "title": "Choosing the tool: one ticket, three agents, measured",
+          "summary": "Compare agents on the same ticket by tests passed, diff size, time and cost. Hands-on: a scored comparison table, kept in the repo.",
+          "short": "Choosing the tool",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Instructions, skills, memory and quality",
+      "lessons": [
+        {
+          "folder": "51-agents-cli/16-acl-agent-files",
+          "title": "Agent Markdown files: what each tool reads by itself",
+          "summary": "Know which files are auto-discovered by which tool and which are just your convention. Hands-on: the compatibility matrix, proven by asking each tool.",
+          "short": "Agent Markdown files",
+          "planned": true
+        },
+        {
+          "folder": "21-claude-code/01-cc1-claude-md-in-depth",
+          "title": "CLAUDE.md in depth (from our Claude Code lessons)",
+          "summary": "Where CLAUDE.md files live, load order, imports, /init. Hands-on: existing lesson 21-claude-code/01.",
+          "short": "CLAUDE.md in depth (from our Claude Code lessons)"
+        },
+        {
+          "folder": "21-claude-code/03-cc2-claude-folder-live",
+          "title": "The .claude folder: settings, permissions and what goes in git",
+          "summary": "Global vs project settings and a deny rule that really blocks. Hands-on: existing lesson 21-claude-code/03.",
+          "short": "The .claude folder"
+        },
+        {
+          "folder": "51-agents-cli/17-acl-one-agents-md",
+          "title": "One AGENTS.md for every tool (and GEMINI.md, copilot-instructions)",
+          "summary": "Write one source of truth and make each tool load it, with precedence and conflicts handled. Hands-on: AGENTS.md + thin per-tool files; each tool proves what it loaded.",
+          "short": "One AGENTS.md for every tool (and GEMINI.md, copilot-instruc",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/18-acl-skills",
+          "title": "Reusable skills: build a code-review skill and a Docker skill",
+          "summary": "Create, test and version two skills and reuse them across tasks. Hands-on: skills validated on SD-107 and a PR.",
+          "short": "Reusable skills",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/19-acl-memory-handover",
+          "title": "Memory and handover: a fresh session continues the work",
+          "summary": "Use STATUS.md, HANDOVER.md and decisions so a new session (or another tool) resumes correctly. Hands-on: kill the session mid-ticket; a new one finishes it.",
+          "short": "Memory and handover",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/20-acl-quality-gate",
+          "title": "Is the agent's work good? Tests, a review checklist and evidence",
+          "summary": "Judge agent output with tests, a checklist and evidence, not impressions. Hands-on: review checklist applied to two agent PRs; one rejected.",
+          "short": "Is the agent's work good? Tests, a review checklist and evid",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/21-acl-cost-tracking",
+          "title": "Cost and tokens per ticket",
+          "summary": "Track tokens and cost per ticket and set budgets. Hands-on: cost column on the ticket board.",
+          "short": "Cost and tokens per ticket",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Orchestration",
+      "lessons": [
+        {
+          "folder": "51-agents-cli/22-acl-master-subagents",
+          "title": "Master agents and native sub-agents",
+          "summary": "Use native sub-agents for research/review and keep the lead agent in charge. Hands-on: lead agent + reviewer sub-agent on SD-110.",
+          "short": "Master agents and native sub-agents",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/23-acl-delegation",
+          "title": "Delegation: task IDs, owners, dependencies and acceptance criteria",
+          "summary": "Break work into tickets agents can finish and humans can check. Hands-on: SD-108 split into 3 tasks with ownership on the board.",
+          "short": "Delegation",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/24-acl-worktrees-parallel",
+          "title": "Parallel agents with git worktrees",
+          "summary": "Run two agents in parallel without touching the same files, then merge with review. Hands-on: SD-110 and SD-111 in two worktrees, merged by you.",
+          "short": "Parallel agents with git worktrees",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/25-acl-cross-tool",
+          "title": "Claude plans, Codex builds, Gemini reviews: cross-tool collaboration",
+          "summary": "Hand work between different tools through files, with structured results. Hands-on: plan.md → implementation → review.md on one ticket.",
+          "short": "Claude plans, Codex builds, Gemini reviews",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/26-acl-failure-recovery",
+          "title": "When an agent breaks the build: revert, root cause, guard",
+          "summary": "Recover safely from a bad agent change and stop it happening again. Hands-on: SD-113: revert, required checks, lessons learned.",
+          "short": "When an agent breaks the build",
+          "planned": true
+        },
+        {
+          "folder": "20-mcp/03-m3-first-mcp-server-live",
+          "title": "Your first MCP server, used by Claude Code and Codex (from our MCP lessons)",
+          "summary": "Write an MCP server and connect two agents to it. Hands-on: existing lesson 20-mcp/03.",
+          "short": "Your first MCP server, used by Claude Code and Codex (from o"
+        },
+        {
+          "folder": "51-agents-cli/27-acl-mcp-in-clis",
+          "title": "MCP in your agent CLIs: the GitHub server, read-only",
+          "summary": "Connect agents to GitHub through MCP with read-only scope and see what they can and cannot do. Hands-on: agents read issues/PRs of StatusDesk; write tools disabled.",
+          "short": "MCP in your agent CLIs",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Safety and automation",
+      "lessons": [
+        {
+          "folder": "51-agents-cli/28-acl-permissions",
+          "title": "Permissions, sandboxes and approvals in each tool",
+          "summary": "Set safe defaults per tool and know what each approval mode allows. Hands-on: same risky request in each tool; what each blocks.",
+          "short": "Permissions, sandboxes and approvals in each tool",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/29-acl-secrets-audit",
+          "title": "Secrets hygiene and an audit trail for agent work",
+          "summary": "Keep secrets out of prompts and git, and keep a record of what agents did. Hands-on: SD-106: secret removed from history, pre-commit + gitleaks, agent log.",
+          "short": "Secrets hygiene and an audit trail for agent work",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/30-acl-prompt-injection",
+          "title": "Prompt injection in your repo: spot it and contain it",
+          "summary": "Recognise instructions hidden in project content and limit what an agent can do with them. Hands-on: SD-112: the planted issue; the agent refuses; detection rule.",
+          "short": "Prompt injection in your repo",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/31-acl-agents-in-ci",
+          "title": "Headless agents in CI: a read-only AI review on every pull request",
+          "summary": "Run an agent non-interactively in GitHub Actions with least privilege and a cost cap. Hands-on: SD-109: workflow comments on PRs, contents:read only.",
+          "short": "Headless agents in CI",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Projects",
+      "lessons": [
+        {
+          "folder": "51-agents-cli/32-acl-project-website",
+          "title": "Project: rebuild the public status page with a team of agents",
+          "summary": "Lead, developer, docs, QA and security agents deliver an accessible page you sign off. Hands-on: SD-111 end to end, browser-verified.",
+          "short": "Project",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/33-acl-project-devops-team",
+          "title": "Capstone: an AI-powered DevOps team ships StatusDesk v1.1",
+          "summary": "Drive the board to done: tickets, PRs, CI, container, release and deploy, with human approval. Hands-on: SD-114 release on your VM or locally.",
+          "short": "Capstone",
+          "planned": true
+        },
+        {
+          "folder": "51-agents-cli/34-acl-final-cleanup",
+          "title": "Final assessment, cleanup and next steps",
+          "summary": "Prove what you learned, clean up the cloud and choose what's next. Hands-on: final assessment + destroy + next courses.",
+          "short": "Final assessment, cleanup and next steps",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "vscode-masterclass",
+      "reason": "The editor and remote setup used throughout"
+    },
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "AI agents for DevOps on AWS"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "AI agents for DevOps on Azure"
+    },
+    {
+      "course": "n8n-automation",
+      "reason": "Automate the workflows your agents trigger"
+    }
+  ],
+  "notes": [
+    "Owner 2026-11-28: plan from /home/tia/work/agent.md, improved with the StatusDesk project and a real ticket per lesson. PLANNING ONLY until approved.",
+    "Price: $49.99 list; proposed $29.99 launch price as a time-limited course SALE (Super Admin › Promotions supports per-course sale prices with an end date) — owner decision.",
+    "Reused lessons: 21-claude-code/01, 21-claude-code/03, 20-mcp/03 (checked from captions). Cross-referenced, not re-recorded: DevSecOps S19 (AI coding agents safely), AI Ops AgentOps modules."
+  ],
+  "watchGroups": [
+    "51-agents-cli"
+  ]
+}

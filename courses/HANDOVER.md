@@ -38,6 +38,9 @@ Prep courses follow COURSE_STANDARD §4b / AGENTS rule 44: module 0 walks throug
 every official objective is mapped (`courses/certifications/OBJECTIVE_MAP_<exam>.md`) and taught; re-verify every 6 months.
 Plan: `courses/certifications/PREP_COURSES_PLAN.md`; regenerate with `courses/certifications/generator/prep_gen.py`.
 
+## Now (2026-11-28): AI Agents & CLI courses (planning only)
+- Free intro + premium masterclass; every CLI lesson closes a real StatusDesk ticket with tests and a reviewed PR. Start at `courses/ai-agents-cli/AGENTS_CLI_PLAN.md`; tool facts in TOOL_MATRIX.md (VERIFY items checked on official pages before recording; Amazon Q Developer CLI is now Kiro CLI). Owner's `models-cli/agents-cli` image is the basis of the course container (never copy `google-gemini/README.md`: it holds a credential). AGENTS rule 46.
+
 ## Course development workflow (owner 2026-11-28, permanent): plan first, Coming soon, fill progressively
 New courses are created in full on the site as **Coming soon** before recording (every module and lesson, cover,
 description), then each delivery fills its existing planned lesson; launch (Published) only when complete and approved.

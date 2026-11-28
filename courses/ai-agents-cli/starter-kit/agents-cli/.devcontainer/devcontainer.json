@@ -1,0 +1,15 @@
+{
+  "name": "StatusDesk + AI agent CLIs",
+  "build": { "dockerfile": "../Dockerfile", "context": ".." },
+  "remoteUser": "dev",
+  "workspaceFolder": "/workspace",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+  "mounts": [
+    "source=claude-home,target=/home/dev/.claude,type=volume",
+    "source=codex-home,target=/home/dev/.codex,type=volume",
+    "source=gemini-home,target=/home/dev/.gemini,type=volume",
+    "source=copilot-home,target=/home/dev/.copilot,type=volume"
+  ],
+  "customizations": { "vscode": { "extensions": ["ms-python.python", "ms-azuretools.vscode-docker"] } },
+  "postCreateCommand": "gemini --version && claude --version && codex --version && copilot --version && opencode --version"
+}

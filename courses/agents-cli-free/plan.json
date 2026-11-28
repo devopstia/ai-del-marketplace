@@ -1,0 +1,143 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "course": {
+    "title": "Introduction to AI Agents & CLI Tools",
+    "subtitle": "From browser chat to your first AI agent in the terminal: install it, guide it, and build something real",
+    "description": "AI agents don't just chat: they read your project, run tools and change files, while you stay in charge. This free course takes you from a browser chat to your first AI CLI agent, the instruction files that make it remember your project, how a lead agent delegates to helpers, and a small website you build and check yourself.\n\n**Coming soon.** You can read every lesson below and press \"Notify me\" to get one email when it opens. It will be free.\n\n## What you'll do\n- Compare a chatbot and an agent on the same task\n- Learn just enough terminal and Git to work safely\n- Install a CLI agent with a free tier and finish a real small task you review\n- Write instructions the agent follows, and resume work in a fresh session\n- Build a small website with an agent and verify it in the browser\n\n## Who it's for\nPeople who use a computer confidently and want to start with AI coding agents. No previous agent experience needed; the terminal and Git basics are taught gently. Free course; some AI tools have their own free tiers and limits, explained in lesson 3.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "developer-tools",
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain the difference between an AI chatbot and an AI agent",
+      "Install an AI CLI agent and complete a bounded task you review",
+      "Write instruction files and resume work in a fresh session",
+      "Explain how a lead agent delegates to sub-agents",
+      "Build and verify a simple website with an agent"
+    ],
+    "requirements": [
+      "A computer you can install software on (Windows, macOS or Linux)",
+      "Comfortable using a computer; terminal and Git basics are taught",
+      "A free account for the AI tool you choose (free tiers and limits explained)"
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Your first AI agent",
+      "lessons": [
+        {
+          "folder": "50-agents-cli-free/00-acf-intro",
+          "title": "Introduction to AI agents and CLI tools: what you'll be able to do",
+          "summary": "See the path: chat → CLI agent → instructions → a small website built and checked by you. Hands-on: the final website from F07, previewed.",
+          "short": "Introduction to AI agents and CLI tools",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "51-agents-cli/01-acl-chat-vs-agents",
+          "title": "AI chatbots vs AI agents, side by side",
+          "summary": "Explain the difference: an agent reads your project, runs tools and changes files, with you approving. Hands-on: same question to a chat and to an agent on a tiny repo.",
+          "short": "AI chatbots vs AI agents, side by side",
+          "preview": true,
+          "planned": true
+        },
+        {
+          "folder": "50-agents-cli-free/02-acf-understanding-cli-tools",
+          "title": "Understanding AI CLI tools: which one, and what it costs",
+          "summary": "Recognise the main CLI agents, what each needs (account, cost) and choose one honestly. Hands-on: a one-page comparison: free tiers, sign-in, platforms.",
+          "short": "Understanding AI CLI tools",
+          "planned": true
+        },
+        {
+          "folder": "50-agents-cli-free/03-acf-terminal-git-basics",
+          "title": "Just enough terminal and Git for AI agents",
+          "summary": "Open a terminal, move around, clone a repo, see a diff and undo a change. Hands-on: clone the starter repo; git status/diff/restore.",
+          "short": "Just enough terminal and Git for AI agents",
+          "planned": true
+        },
+        {
+          "folder": "50-agents-cli-free/04-acf-first-cli-agent",
+          "title": "Install your first AI CLI agent and finish a small task",
+          "summary": "Install a CLI agent with a free tier, sign in safely and complete a bounded task you review in a diff. Hands-on: fix a typo bug + add one test in the starter repo, approve each step.",
+          "short": "Install your first AI CLI agent and finish a small task",
+          "preview": true,
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Make it remember, delegate, and build",
+      "lessons": [
+        {
+          "folder": "50-agents-cli-free/05-acf-instructions-memory-skills",
+          "title": "Instructions, memory and skills: make the agent remember your project",
+          "summary": "Write a short AGENTS.md / GEMINI.md, close the session, start a fresh one and resume from your notes. Hands-on: fresh session continues the task from HANDOVER.md.",
+          "short": "Instructions, memory and skills",
+          "planned": true
+        },
+        {
+          "folder": "50-agents-cli-free/06-acf-master-and-sub-agents",
+          "title": "Master agents and sub-agents, explained",
+          "summary": "Explain delegation, task boundaries and why a person still reviews. Hands-on: watch a lead agent split a task and review results.",
+          "short": "Master agents and sub-agents, explained",
+          "planned": true
+        },
+        {
+          "folder": "50-agents-cli-free/07-acf-website-with-agent",
+          "title": "Build and check a simple website with an AI agent",
+          "summary": "Plan, build and verify a one-page site locally in the browser, then review what changed. Hands-on: a small status page built from a written plan; checked in the browser.",
+          "short": "Build and check a simple website with an AI agent",
+          "planned": true
+        },
+        {
+          "folder": "50-agents-cli-free/08-acf-next-steps",
+          "title": "Your next steps in AI agent engineering",
+          "summary": "Review what you can do now and choose a next course. Hands-on: recap + real links to available courses.",
+          "short": "Your next steps in AI agent engineering",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "vscode-masterclass",
+      "reason": "The editor most agent work happens in"
+    },
+    {
+      "course": "intro-ai-for-devops",
+      "reason": "The AI ideas behind agents, free"
+    }
+  ],
+  "notes": [
+    "Owner 2026-11-28: plan from /home/tia/work/agent.md, improved. PLANNING ONLY until the owner approves; then Coming soon.",
+    "Recommend the premium course at the end with its real URL once it exists; never invent links."
+  ],
+  "watchGroups": [
+    "50-agents-cli-free",
+    "51-agents-cli"
+  ]
+}

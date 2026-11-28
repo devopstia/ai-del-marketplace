@@ -135,3 +135,6 @@ Planned: AI-Powered LLMOps, AgentOps and AIOps on AWS / on Azure (99 lessons eac
 Four prep courses planned with every official objective mapped (AIF-C01 69, AI-901 29, AIP-C01 98, AI-103 64): `courses/certifications/PREP_COURSES_PLAN.md`. Module 0 = official-page walkthroughs (§4b). Plans `courses/prep-*/plan.json` (Coming soon, not on the site yet). Waiting: owner approval, category, timed-mock feature.
 
 - 2026-11-28: **AI for Everyone course 0 LAUNCHED** (Coming soon → Published, free, 6 lessons + quizzes, owner approved). Its plan now has `comingSoon: false`. Certification Prep category created; the four prep courses are Coming soon.
+
+## AI Agents & CLI courses (owner 2026-11-28): planning only
+Free "Introduction to AI Agents & CLI Tools" (9 lessons, 1 h 30) and premium "AI Agents & CLI Masterclass" (39 lessons, ~9 h, 3 reused) built around StatusDesk and a 14-ticket board; owner's models-cli agents-cli image used and improved for the container lesson and kit. Plan `courses/ai-agents-cli/AGENTS_CLI_PLAN.md`; CR-1300–CR-1349; waiting for the owner's approval.

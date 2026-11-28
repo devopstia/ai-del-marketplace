@@ -356,6 +356,12 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     Every prep course ends with 4 distinct full-length timed mock exams matching the official count, duration and domain
     weights (original, objective-tagged questions; per-domain results with an estimated scaled score; §4b item 5).
 
+46. **AI Agents & CLI courses** (owner 2026-11-28; `courses/ai-agents-cli/AGENTS_CLI_PLAN.md`). A free introduction and a
+    premium masterclass taught on one real project (StatusDesk) with a ticket board: every CLI lesson closes a real ticket with
+    tests and a reviewed PR. Tool facts come from TOOL_MATRIX.md and are re-checked on the official pages before recording; never
+    present a feature as native when a tool lacks it (Ollama is a model runtime; Amazon Q Developer CLI is now Kiro CLI). No
+    third-party logos on covers unless the owner confirms permission. **Planning only until the owner approves.**
+
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).
 - After sign-in/registration use a full navigation (`window.location.assign`), not `router.push`: production Next.js may serve a

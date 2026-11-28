@@ -22,6 +22,8 @@ would duplicate the three above.
 | *planned (owner brief 2026-11-28, awaiting approval):* Security Fundamentals for DevSecOps and AI | `devsecops-foundations` | Free | security (new, decision) | absolute beginner |
 | *planned:* AI-Powered DevSecOps on AWS: From Beginner to Advanced | `devsecops-aws` | $99.99 | security (new, decision) | technical beginner → advanced |
 | *planned:* AI-Powered DevSecOps on Azure: From Beginner to Advanced | `devsecops-azure` | $99.99 | security (new, decision) | technical beginner → advanced |
+| *planned (owner brief 2026-11-28, awaiting approval):* Introduction to AI Agents & CLI Tools | `agents-cli-free` | Free | developer-tools | technical beginner |
+| *planned:* AI Agents & CLI Masterclass: From Setup to Multi-Agent Automation | `agents-cli` | $49.99 (launch sale $29.99 proposed) | developer-tools | technical beginner → advanced |
 
 **Titles:** the owner's titles are kept. They already lead with AI and DevOps, are under 60 characters, and the two
 cloud courses share one pattern (`AI for DevOps on <cloud>: From Fundamentals to Production`) that reads as a series.

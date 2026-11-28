@@ -1,0 +1,18 @@
+# docker compose run --rm agents     (from the folder of the project you want the agents to work on)
+# Credentials are passed at run time from your own .env (copy .env.example) or by signing in inside the container;
+# sign-in state lives in named volumes, never in the image and never in git.
+services:
+  agents:
+    build: .
+    image: del/agents-cli:course
+    env_file: [.env]
+    volumes:
+      - ${PROJECT_DIR:-.}:/workspace
+      - claude-home:/home/dev/.claude
+      - codex-home:/home/dev/.codex
+      - gemini-home:/home/dev/.gemini
+      - copilot-home:/home/dev/.copilot
+      - opencode-home:/home/dev/.local/share/opencode
+    stdin_open: true
+    tty: true
+volumes: { claude-home: {}, codex-home: {}, gemini-home: {}, copilot-home: {}, opencode-home: {} }
