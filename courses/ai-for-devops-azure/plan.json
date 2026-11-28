@@ -445,6 +445,13 @@
           "short": "RAG eval with Ragas"
         },
         {
+          "folder": "26-llmops/10-llmops-10-observability-langfuse-otel",
+          "title": "LLM observability with Langfuse and OpenTelemetry: trace every answer",
+          "summary": "Run Langfuse locally with Docker, send OpenTelemetry spans from a chatbot and an ops agent, and use the trace (tool results, model input and output, cost, latency) to explain a wrong answer. Every step on camera, keys masked.",
+          "preview": false,
+          "short": "Observability with Langfuse"
+        },
+        {
           "folder": "08-ai-production/19-r1-llmops-day-to-day",
           "title": "LLMOps day to day: what you manage once an AI app is live",
           "summary": "What changes from classic ML, and what you manage every day: prompts as production configuration, model versions, evaluation, knowledge freshness, cost, latency and feedback.",
