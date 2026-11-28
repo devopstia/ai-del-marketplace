@@ -1,5 +1,7 @@
 # K9s Masterclass lab
 
+> **Before you start:** every lesson needs the lab running. It is set up, step by step, in the lesson "Install K9s and start the lab" (`28-k9s/01-k9s-01-install-and-lab`).
+
 DevOps Easy Learning · K9s Masterclass: Master Kubernetes Navigation and Troubleshooting
 
 This package gives you a ready-made cluster to practise K9s on. One script starts Minikube and deploys everything the
