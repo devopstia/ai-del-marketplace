@@ -35,6 +35,14 @@
       "title": "What AI is, and what it changes for DevOps",
       "lessons": [
         {
+          "folder": "23-intro-ai-devops/00-intro-ai-for-devops",
+          "title": "Welcome: what you'll learn in Introduction to AI for DevOps",
+          "role": "intro",
+          "preview": true,
+          "short": "Welcome",
+          "summary": "A 4-minute tour: the same outage fixed by hand and with AI, the four modules, what each AI word really means, the free materials and assessments, and where to go next."
+        },
+        {
           "folder": "01-before-ai/01-computers-before-ai",
           "title": "How computers solved problems before AI",
           "summary": "See how rule-based programs work, why most of the software you run still works that way, and where hand-written rules break down: everyday language, images and cases nobody planned for.",
