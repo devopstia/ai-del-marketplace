@@ -69,7 +69,6 @@
           "folder": "39-devsecops-foundations/02-dsf-cia",
           "title": "Keep it private, correct and available",
           "summary": "Describe confidentiality, integrity and availability with everyday examples. Three short stories: a read message, a changed bank figure, a shop that won't open.",
-          "planned": true,
           "preview": true
         },
         {
