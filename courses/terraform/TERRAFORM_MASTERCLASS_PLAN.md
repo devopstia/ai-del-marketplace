@@ -185,3 +185,9 @@ CI (13) and the AI modules (14–15), before Kubernetes (17) and the capstone (1
 - The old 9.4 "Terragrunt: keep environments DRY" is folded into module 16 (CR-202/203 superseded); 9.3 points ahead.
 - Code: `code/terragrunt/` (validated, unchanged). Requests: CR-282 … CR-295 re-mapped to module 16; CR-293 and
   CR-296 … CR-299 superseded ("folded into the Terraform masterclass").
+
+## Covers and sharing banners (owner 2026-11-28)
+Owner's pick: **Option C · Light editorial** for both courses: templates `editorial-terraform-aws` and
+`editorial-terraform-azure` (paper ground, course accent block, original plan → infrastructure-blocks symbol, no
+HashiCorp/AWS/Microsoft logos). Sharing banners `terraform-aws` / `terraform-azure` (design 3) restyled to match.
+Code on branch `feat/k9s-covers` (with the K9s covers); goes live with the course creation.
