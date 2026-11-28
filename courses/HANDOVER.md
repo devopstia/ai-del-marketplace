@@ -109,5 +109,3 @@ Every planned course is published as **Coming soon** from its plan, labelled, un
 and a top-level `roadmap` (`[{ module, lessons: [titles] }]`), keep `sections` to recorded lessons only, and publish in
 session mode. Never submit or approve a coming-soon course; the owner launches it (Super Admin › Coming soon › Launch now).
 
-## Local review site (owner 2026-11-28)
-Owner: "deploy that local first" and "Please keep updating http://127.0.0.1:3000/ with all the changes". Every validated delivery is published to the local stack right away (`--env local --auth session`, session from `scripts/del-signin.sh http://127.0.0.1:4000 <jar>` as the local seed admin; no owner credentials), production still at the owner sign-in.
