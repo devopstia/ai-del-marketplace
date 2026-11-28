@@ -648,7 +648,7 @@ export function motifSvg(m: Motif, b: Box, p: Palette): string {
     // ---- AI for Everyone: friendly everyday objects in the blueprint line style (accent outlines on dark panels, ±100 units) ----
     case 'aie-computer': case 'aie-chat': case 'aie-shield': case 'aie-talk':
     case 'aie-work': case 'aie-create': case 'aie-website': case 'aie-shop':
-    case 'dso-shield': case 'dso-pipe-aws': case 'dso-pipe-azure': case 'aiops-console':
+    case 'dso-shield': case 'dso-pipe-aws': case 'dso-pipe-azure': case 'aiops-console': case 'prep-exam':
       return `<g transform="translate(${cx} ${cy}) scale(${u / 266})">${aieSymbol(m, p)}</g>`;
     case 'container': {
       const s = u * 0.15;
@@ -721,6 +721,15 @@ function freeTag(x: number, y: number, h: number, look: { fill: string; fg: stri
 
 // ---------- the night-blueprint family (owner 2026-11-27: "Mix A + C") ----------
 /** "AI for DevOps on AWS: From Fundamentals to Production" → title + subtitle; titles without ": " stay whole. */
+/**
+ * Certification prep titles "Prepare for the <certification> (<CODE>) Exam" (owner 2026-11-28): the cover shows the
+ * certification as the title and "Prepare for the <CODE> exam" under it, with "Exam prep" and the code as pills.
+ */
+export function examTitle(title: string): { cert: string; code: string } | null {
+  const m = /^Prepare for the (.+?) \(([A-Z0-9][A-Z0-9-]{2,})\) Exam$/.exec(title.replace(/\s+/g, ' ').trim());
+  return m ? { cert: m[1]!, code: m[2]! } : null;
+}
+
 export function splitTitle(title: string): { main: string; sub: string | null } {
   const t = title.replace(/\s+/g, ' ').trim();
   const i = t.indexOf(': ');
@@ -760,15 +769,23 @@ function nightBlueprintSvg(spec: CoverSpec, input: CoverInput): string {
   const p = spec.palette;
   const X = 80;
   const tf = fonts();
-  const { text, ruleY } = catalogTitleBlock(input.title, X, 680, p.ink); // the title column ends well before the symbol
+  const exam = spec.motif === 'prep-exam' ? examTitle(input.title) : null;
+  const shown = exam ? `${exam.cert}: Prepare for the ${exam.code} exam` : input.title;
+  const topic = exam ? 'Exam prep' : input.topic;
+  const { text, ruleY } = catalogTitleBlock(shown, X, 680, p.ink); // the title column ends well before the symbol
 
   let label = '';
   let lx = X;
-  if (input.topic) {
+  if (topic) {
     const ls = 24;
-    const lw = tf.label.getAdvanceWidth(input.topic, ls, { kerning: true }) + 40;
-    label = `<rect x="${X}" y="72" width="${lw}" height="44" rx="22" fill="${p.b}" fill-opacity="0.16" stroke="${p.b}" stroke-width="2"/><text x="${X + 20}" y="101" font-family="${FAMILY}" font-weight="700" font-size="${ls}" fill="${p.b}">${esc(input.topic)}</text>`;
+    const lw = tf.label.getAdvanceWidth(topic, ls, { kerning: true }) + 40;
+    label = `<rect x="${X}" y="72" width="${lw}" height="44" rx="22" fill="${p.b}" fill-opacity="0.16" stroke="${p.b}" stroke-width="2"/><text x="${X + 20}" y="101" font-family="${FAMILY}" font-weight="700" font-size="${ls}" fill="${p.b}">${esc(topic)}</text>`;
     lx += lw + 12;
+  }
+  if (exam) { // the exam code as a solid pill in the course colour
+    const cw = tf.label.getAdvanceWidth(exam.code, 22, { kerning: true }) + 36;
+    label += `<rect x="${lx}" y="72" width="${cw}" height="44" rx="22" fill="${p.a}"/><text x="${lx + 18}" y="101" font-family="${FAMILY}" font-weight="800" font-size="22" fill="#0b1030">${esc(exam.code)}</text>`;
+    lx += cw + 12;
   }
   if (input.free) label += freeTag(lx, 72, 44, p.warm ? { fill: p.warm, fg: '#0b1030' } : FREE_ON_DARK);
   const markText = 'DevOps Easy Learning';
@@ -873,6 +890,7 @@ const AIE_CHIPS: Record<string, string[]> = {
   'aie-website': ['Build', 'Edit', 'Publish'], 'aie-shop': ['Posts', 'Replies', 'Prices'],
   'dso-shield': ['Protect', 'Detect', 'Respond'], 'dso-pipe-aws': ['Scan', 'Sign', 'Deploy'], 'dso-pipe-azure': ['Scan', 'Sign', 'Deploy'],
   'aiops-console': ['Evaluate', 'Observe', 'Approve'],
+  'prep-exam': ['Objectives', 'Practice', 'Mock exams'],
 };
 /**
  * Each course's drawing in the K9s look (±100 units): a bright framed window in the course colour showing the subject,
@@ -941,6 +959,15 @@ function aieSymbol(m: Motif, p: Palette): string {
         + `<rect x="44" y="20" width="44" height="12" rx="6" fill="${c}" fill-opacity="0.25"/><text x="50" y="30" font-family="${FAMILY}" font-weight="800" font-size="10" fill="${c}">signed</text>`;
       break;
     }
+    case 'prep-exam': { // an exam sheet: domain progress bars, a checklist tick, and a stopwatch
+      const domains: [number, number][] = [[0.92, 1], [0.78, 1], [0.64, 0.85], [0.45, 0.7]];
+      const rows = domains.map(([f, op], i) => { const y = -52 + i * 20; return `<rect x="-86" y="${y - 4}" width="30" height="8" rx="4" fill="${c}" fill-opacity="0.7"/><rect x="-50" y="${y - 5}" width="96" height="10" rx="5" fill="${c}" fill-opacity="0.16"/><rect x="-50" y="${y - 5}" width="${Math.round(96 * f)}" height="10" rx="5" fill="${a}" fill-opacity="${op}"/>`; }).join('');
+      const check = `<rect x="-86" y="26" width="16" height="16" rx="4" fill="none" stroke="#4fd69a" stroke-width="3"/><path d="M-82,34 l4,4 l7,-8" fill="none" stroke="#4fd69a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>${bar(-62, 34, 60, c, 0.75)}`;
+      const watch = `<rect x="62" y="-58" width="12" height="7" rx="2" fill="${c}"/><circle cx="68" cy="-24" r="26" fill="${D}" stroke="${a}" stroke-width="5"/><path d="M68,-24 V-40 M68,-24 L80,-18" stroke="${c}" stroke-width="4" stroke-linecap="round"/><path d="M68,-48 A24,24 0 0 1 90,-30" fill="none" stroke="${a}" stroke-width="5" stroke-linecap="round"/>`;
+      const score = `<rect x="44" y="14" width="48" height="26" rx="8" fill="${a}"/><text x="68" y="32" text-anchor="middle" font-family="${FAMILY}" font-weight="800" font-size="14" fill="${D}">mock</text>`;
+      body = frame('exam') + rows + check + watch + score;
+      break;
+    }
     case 'aiops-console': { // an ops console: a trace waterfall, a scorecard gauge (red to green), an agent awaiting approval
       const spans: [number, number, number][] = [[-88, 92, 1], [-80, 40, 0.75], [-54, 50, 0.75], [-34, 22, 0.55], [-14, 34, 0.9]];
       const trace = spans.map(([x, w, op], i) => `<rect x="${x}" y="${-60 + i * 15}" width="${w}" height="9" rx="4.5" fill="${i === 4 ? a : c}" fill-opacity="${op}"/>`).join('')
@@ -962,7 +989,10 @@ function aieSymbol(m: Motif, p: Palette): string {
   let x = -(cw.reduce((s, w) => s + w, 0) + (chips.length - 1) * 8) / 2;
   const top = m === 'aie-talk' ? 66 : 62;
   const row = chips.map((t, i) => { const out = `<rect x="${x}" y="${top}" width="${cw[i]}" height="30" rx="8" fill="${a}" fill-opacity="0.18" stroke="${a}" stroke-width="3"/><text x="${x + cw[i]! / 2}" y="${top + 20.5}" text-anchor="middle" font-family="${FAMILY}" font-weight="800" font-size="14" fill="${c}">${t}</text>`; x += cw[i]! + 8; return out; }).join('');
-  return body + row;
+  // a long row (e.g. "Objectives · Practice · Mock exams") is scaled to stay within 260 units, so it never runs into the text beside a small symbol
+  const total = cw.reduce((s, w) => s + w, 0) + (chips.length - 1) * 8;
+  const k = Math.min(1, 260 / total);
+  return body + (k < 1 ? `<g transform="translate(0 ${top + 15}) scale(${k.toFixed(3)}) translate(0 ${-(top + 15)})">${row}</g>` : row);
 }
 
 
