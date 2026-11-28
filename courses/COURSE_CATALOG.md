@@ -468,3 +468,7 @@ Module 16 "Terraform at scale with Terragrunt" of both masterclasses (10 videos,
 root.hcl, generated backends with `use_lockfile`, dependencies and `run --all`, one account or subscription per
 environment, catalogs and stacks, CI with affected units, the AI blast-radius review, drift and day-2. The capstone can
 use Terragrunt for its environments. Masterclasses now 104 videos (~19 h 17 min) per course.
+
+## AI operations masterclasses: LLMOps, AgentOps and AIOps on AWS / on Azure (planned, owner 2026-11-28)
+Planning only, awaiting approval. `courses/aiops/AIOPS_MASTERCLASS_PLAN.md`. Proposed $99.99 each; 99 lessons, ~16 h per
+course, ~70% shared; 17 existing lessons reused, 11 from the requested LLMOps strand, 3 shared with DevSecOps.

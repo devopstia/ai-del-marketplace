@@ -1,0 +1,871 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 9999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 9999
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "AI-Powered LLMOps, AgentOps and AIOps on Azure: Run AI Systems in Production",
+    "subtitle": "Take a real AI system from demo to production on Azure: evaluations, tracing, cost control, guardrails, safe agents and AI-assisted operations.",
+    "description": "Building an AI demo is easy. Running AI systems in production, with quality you can prove, costs you control, agents that can't go rogue and incidents handled fast, is the job DevOps teams now get. In this course you take one realistic AI system, AssistOps (a RAG help assistant and an on-call ops agent), from a laptop demo to a monitored, evaluated, guarded deployment on Microsoft Foundry and AKS.\n\n**Coming soon: this course is being planned and recorded.** You can read the full curriculum below and press \"Notify me\" to get one email when it opens. Until then it can't be bought and nothing is charged.\n\n## What you'll learn\n- **LLMOps:** prompt and model versioning, evaluation suites and CI gates, RAG operations, canary releases and rollback.\n- **Observability and FinOps for AI:** OpenTelemetry and Langfuse traces, SLOs for quality, latency and cost, token budgets, caching and fallbacks.\n- **Guardrails and safety:** the OWASP Top 10 for LLM apps, open-source guardrails and Azure AI Content Safety, defensive red-teaming.\n- **AgentOps:** agent identities and least privilege, tool allow-lists and human approval, agent tracing and evaluation, loop and cost limits, incident playbooks.\n- **AIOps:** anomaly detection, alert correlation, AI root-cause hints and runbook automation with a person approving.\n- **MLOps essentials:** experiment tracking and model registry (MLflow and Azure Machine Learning), drift monitoring and serving options.\n- **On Azure:** Microsoft Foundry, Foundry Agent Service, Azure Monitor, AKS with GitOps.\n\n## Who it's for\nDevOps, SRE and platform engineers who know Docker, Git and the command line, and have used an AI assistant. No machine learning background needed. You don't need the other cloud's course or account.\n\n## How you learn\nReal terminals, VS Code and browsers; labs run locally for free, then on your own cloud account with budgets and cleanup; downloadable code, slides and cheat sheets; quizzes, module and scenario assessments, a capstone and a certificate.",
+    "level": "intermediate",
+    "language": "en",
+    "categorySlug": "cloud-ai",
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Version prompts and models and release them with evaluation gates, canaries and rollback",
+      "Evaluate LLM and RAG quality with golden sets, judges and human review",
+      "Trace, monitor and set SLOs for AI systems with OpenTelemetry, Langfuse and Grafana",
+      "Control token cost and reliability with budgets, caching, rate limits and fallbacks",
+      "Add guardrails and test them with defensive red-teaming",
+      "Run AI agents safely: identities, tool allow-lists, approvals, tracing, evals and kill switches",
+      "Use AIOps for anomaly detection, alert correlation, root-cause hints and approved runbooks",
+      "Operate all of it on Azure with Microsoft Foundry and AKS"
+    ],
+    "requirements": [
+      "Docker, Git and the Linux command line at a working level",
+      "Some experience with an AI assistant or API (the course recaps what it uses)",
+      "Kubernetes basics help for the deployment modules",
+      "A computer with 16 GB RAM for the full local lab (8 GB profile available)",
+      "Your own cloud account for the cloud modules, with a budget alert (set up in the first lesson)"
+    ],
+    "priceCents": 9999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Course introduction and your training account",
+      "lessons": [
+        {
+          "folder": "45-aiops-azure/00-intro-aiops-azure",
+          "title": "Course introduction: AI-Powered LLMOps, AgentOps and AIOps on Azure",
+          "summary": "See the whole curriculum, AssistOps and the capstone. Premium intro (§4a) with real footage of every module.",
+          "short": "Course introduction",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "42-devsecops-azure/01-dsz-training-account",
+          "title": "Your Azure training account, safely: budgets, MFA and cleanup",
+          "summary": "Set budgets, MFA and cleanup before any cloud lab. Budget alert and tagging policy.",
+          "short": "Your Azure training account, safely",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Welcome and your AI operations lab",
+      "lessons": [
+        {
+          "folder": "43-aiops-shared/01-aio-meet-assistops",
+          "title": "Meet AssistOps: the AI system you will run in production",
+          "summary": "Run AssistOps locally (a RAG help assistant + an on-call ops agent) and see what is missing for production. docker compose up: assistant, agent, Qdrant, Ollama; the 'production gaps' checklist.",
+          "short": "Meet AssistOps",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "43-aiops-shared/02-aio-lab-setup",
+          "title": "Set up the lab: Docker, Ollama, Langfuse, Prometheus and Grafana",
+          "summary": "Install and verify the local stack on Windows (WSL2), macOS or Linux, with a VM alternative. Every service healthy; budget cap and .env set, never committed.",
+          "short": "Set up the lab",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/03-aio-ops-scorecard",
+          "title": "The production-readiness scorecard: one page, every gap",
+          "summary": "Run the scorecard and read the baseline. make scorecard: evals, tracing, cost, guardrails, agent limits, alerts; baseline saved.",
+          "short": "The production-readiness scorecard",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/04-aio-working-safely",
+          "title": "Working safely with AI systems: data, keys, cost and people",
+          "summary": "Follow the course's data, key and cost rules. Redaction before any model call; synthetic data; human approval for actions.",
+          "short": "Working safely with AI systems",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "From DevOps to AI operations",
+      "lessons": [
+        {
+          "folder": "26-llmops/01-llmops-01-five-disciplines",
+          "title": "DevOps, MLOps, LLMOps, AIOps and AgentOps: one story, five disciplines",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "DevOps, MLOps, LLMOps, AIOps and AgentOps"
+        },
+        {
+          "folder": "26-llmops/02-llmops-02-lifecycle",
+          "title": "The LLM application lifecycle: why testing becomes evaluation",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "The LLM application lifecycle"
+        },
+        {
+          "folder": "26-llmops/03-llmops-03-why-llmops",
+          "title": "What LLMOps is, and why your next AI app needs it",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "What LLMOps is, and why your"
+        },
+        {
+          "folder": "08-ai-production/19-r1-llmops-day-to-day",
+          "title": "LLMOps day to day: what you manage once an AI app is live",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "LLMOps day to day"
+        },
+        {
+          "folder": "08-ai-production/20-r6-who-builds-who-runs",
+          "title": "Who builds and who runs AI applications",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "Who builds and who runs AI"
+        },
+        {
+          "folder": "43-aiops-shared/05-aio-ai-sre",
+          "title": "SRE for AI systems: SLIs and SLOs for quality, latency and cost",
+          "summary": "Define SLIs/SLOs that include answer quality and cost. AssistOps SLO sheet: groundedness ≥ 90%, p95 latency, cost per answer.",
+          "short": "SRE for AI systems",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "LLMOps: from demo to production",
+      "lessons": [
+        {
+          "folder": "26-llmops/04-llmops-04-project1-ollama-app",
+          "title": "Project 1: run an LLM chatbot locally, then switch to the cloud by configuration",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "Project 1"
+        },
+        {
+          "folder": "26-llmops/05-llmops-05-project1b-production-ready",
+          "title": "Project 1b: from demo to production-ready, with an evaluation gate",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "Project 1b"
+        },
+        {
+          "folder": "26-llmops/06-llmops-06-prompt-versions",
+          "title": "Prompt versions: pin, compare, promote and roll back",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "Prompt versions"
+        },
+        {
+          "folder": "43-aiops-shared/06-aio-model-versions",
+          "title": "Model versions, upgrades and fallbacks without surprises",
+          "summary": "Pin model versions, plan an upgrade and add a fallback. Model upgrade run through the eval set before switching; fallback on timeout.",
+          "short": "Model versions, upgrades and fallbacks without",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/07-aio-config-secrets",
+          "title": "Configuration, keys and environments for AI apps",
+          "summary": "Separate config per environment and keep keys out of code. dev/stage/prod .env profiles, key from a secret store, startup validation.",
+          "short": "Configuration, keys and environments for AI",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Evaluation: prove quality before users see it",
+      "lessons": [
+        {
+          "folder": "26-llmops/07-llmops-07-evaluation-promptfoo",
+          "title": "LLM evaluation explained: golden sets, LLM-as-judge and hallucination tests",
+          "summary": "Build an evaluation suite. promptfoo suite over AssistOps answers.",
+          "short": "LLM evaluation explained",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/08-llmops-08-eval-gate-github-actions",
+          "title": "An evaluation gate in GitHub Actions that blocks a bad prompt",
+          "summary": "Block regressions in CI. Pull request fails on a weaker prompt.",
+          "short": "An evaluation gate in GitHub Actions",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/09-llmops-09-rag-evaluation-ragas",
+          "title": "Evaluate a RAG app: retrieval and faithfulness with Ragas",
+          "summary": "Measure retrieval and faithfulness. Ragas scores before and after a chunking fix.",
+          "short": "Evaluate a RAG app",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/08-aio-judge-calibration",
+          "title": "Calibrate LLM-as-judge with human review",
+          "summary": "Check a judge against human labels and fix its prompt. Judge vs 30 human labels; agreement from 70% to 90%.",
+          "short": "Calibrate LLM-as-judge with human review",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/09-aio-online-evals",
+          "title": "Online evaluation and user feedback in production",
+          "summary": "Sample live traffic for scoring and collect feedback. Langfuse scores on 5% of traces; thumbs-down triage.",
+          "short": "Online evaluation and user feedback in",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "LLMOps on Microsoft Foundry",
+      "lessons": [
+        {
+          "folder": "16-cloud-labs/03-azure-foundry-model-live",
+          "title": "Recap: Microsoft Foundry with least privilege",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "Microsoft Foundry with least privilege"
+        },
+        {
+          "folder": "45-aiops-azure/01-aiz-model-access-quotas",
+          "title": "Microsoft Foundry model access, quotas and deployment types",
+          "summary": "Choose models and capacity correctly. Quota check, throttling handled.",
+          "short": "Microsoft Foundry model access, quotas and",
+          "planned": true
+        },
+        {
+          "folder": "45-aiops-azure/02-aiz-prompt-management",
+          "title": "Prompt management and evaluations in Microsoft Foundry",
+          "summary": "Version prompts and run managed evaluations. Two prompt versions evaluated in the console and by API.",
+          "short": "Prompt management and evaluations in Microsoft",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/12-llmops-12-foundry-azure-monitor",
+          "title": "Monitor Foundry apps with Azure Monitor and Application Insights",
+          "summary": "Monitor the cloud model. Dashboard and alarm on tokens and latency.",
+          "short": "Monitor Foundry apps with Azure Monitor",
+          "planned": true
+        },
+        {
+          "folder": "45-aiops-azure/03-aiz-managed-guardrails",
+          "title": "Azure AI Content Safety and Prompt Shields in front of AssistOps",
+          "summary": "Add the cloud's managed guardrails. Unsafe input blocked, logged, tested.",
+          "short": "Azure AI Content Safety and Prompt",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/17-llmops-17-project3-foundry",
+          "title": "Project: LLMOps with Microsoft Foundry, end to end",
+          "summary": "Run AssistOps on the cloud model end to end. Evals, tracing, guardrails, cost on the cloud.",
+          "short": "Project LLMOps with Microsoft Foundry, end",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "RAG in production",
+      "lessons": [
+        {
+          "folder": "07-building-rag/20-r7-one-architecture-three-implementations",
+          "title": "Recap: one RAG architecture, three implementations",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "One RAG architecture, three implementations"
+        },
+        {
+          "folder": "43-aiops-shared/10-aio-index-pipeline",
+          "title": "Indexing pipelines: freshness, re-embedding and versioned indexes",
+          "summary": "Keep the knowledge base fresh and reproducible. Nightly index job, index version tag, rollback to the previous index.",
+          "short": "Indexing pipelines",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/11-aio-rag-access-control",
+          "title": "Per-user access control in retrieval",
+          "summary": "Never retrieve documents a user can't see. Metadata filters enforced; test proves a forbidden document never appears.",
+          "short": "Per-user access control in retrieval",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/19-llmops-19-project6-enterprise-rag",
+          "title": "Project: operate an enterprise RAG app with LLMOps",
+          "summary": "Run the full RAG operations loop. Freshness, evals, tracing and cost on one dashboard.",
+          "short": "Project operate an enterprise RAG app",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Observability for AI systems",
+      "lessons": [
+        {
+          "folder": "26-llmops/10-llmops-10-observability-langfuse-otel",
+          "title": "LLM observability with Langfuse and OpenTelemetry: traces, tokens, latency and cost",
+          "summary": "Trace every call. AssistOps traces with tokens and cost per request.",
+          "short": "LLM observability with Langfuse and OpenTelemetr",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/12-aio-otel-genai",
+          "title": "OpenTelemetry GenAI conventions and the Collector",
+          "summary": "Send standard GenAI telemetry through a Collector. gen_ai.* attributes; Collector routes to Langfuse and Prometheus.",
+          "short": "OpenTelemetry GenAI conventions and the Collecto",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/13-aio-ai-dashboards",
+          "title": "Dashboards and SLOs for AI apps in Grafana",
+          "summary": "Build the AssistOps SLO dashboard. Quality, latency, cost and error budget panels.",
+          "short": "Dashboards and SLOs for AI apps",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/14-aio-ai-alerting",
+          "title": "Alerting on quality drops, latency and cost spikes",
+          "summary": "Alert on what users feel. Groundedness drop pages on-call; cost spike opens a ticket.",
+          "short": "Alerting on quality drops, latency and",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Cost, capacity and reliability (FinOps for tokens)",
+      "lessons": [
+        {
+          "folder": "26-llmops/15-llmops-15-cost-reliability-litellm",
+          "title": "Control LLM cost and keep it up: caching, rate limits, retries and fallbacks",
+          "summary": "Make the app cheaper and sturdier. LiteLLM gateway: cache hits, rate limits, fallback model.",
+          "short": "Control LLM cost and keep it",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/15-aio-token-budgets",
+          "title": "Token budgets and cost attribution per team and feature",
+          "summary": "Show who spends what and cap it. Per-key budgets; monthly report per feature.",
+          "short": "Token budgets and cost attribution per",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/16-aio-quotas-throttling",
+          "title": "Quotas, throttling and capacity planning",
+          "summary": "Plan capacity against provider quotas. 429s under load; queue and back-off design.",
+          "short": "Quotas, throttling and capacity planning",
+          "planned": true
+        },
+        {
+          "folder": "08-ai-production/21-r8-managed-or-self-hosted",
+          "title": "Managed or self-hosted models: the cost and control trade-off",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "Managed or self-hosted models"
+        },
+        {
+          "folder": "43-aiops-shared/17-aio-cost-review",
+          "title": "Monthly AI cost review: from bill to actions",
+          "summary": "Run a cost review with engineering and finance. Three changes that cut AssistOps cost by 40%.",
+          "short": "Monthly AI cost review",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Guardrails and safety",
+      "lessons": [
+        {
+          "folder": "02-ai-foundations/12-tm12-operating-securing",
+          "title": "Recap: operating and securing AI in production",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "Operating and securing AI in production"
+        },
+        {
+          "folder": "40-devsecops-shared/151-dso-owasp-llm",
+          "title": "The OWASP Top 10 for LLM applications",
+          "summary": "Explain the main LLM risks. Each risk located in AssistOps.",
+          "short": "The OWASP Top 10 for LLM",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/13-llmops-13-secure-llm-app",
+          "title": "Secure an LLM application: secrets, least privilege, prompt injection, PII and audit logs",
+          "summary": "Harden the app. Injection test blocked, PII redacted, audit trail.",
+          "short": "Secure an LLM application",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/18-aio-guardrails-frameworks",
+          "title": "Guardrails in code: NeMo Guardrails and Guardrails AI",
+          "summary": "Add input and output rails. Off-topic and unsafe answers blocked, tested.",
+          "short": "Guardrails in code",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/19-aio-defensive-red-team",
+          "title": "Defensive red-teaming with promptfoo",
+          "summary": "Test your own app against known attack patterns. Red-team report; fixes; re-run passes.",
+          "short": "Defensive red-teaming with promptfoo",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Delivery: CI/CD, canaries and rollback for AI",
+      "lessons": [
+        {
+          "folder": "26-llmops/14-llmops-14-cicd-llm-apps",
+          "title": "CI/CD for LLM apps: test, evaluate, build, deploy with approvals and rollback",
+          "summary": "Ship AI changes safely. Pipeline with eval gate and approval.",
+          "short": "CI/CD for LLM apps",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/20-aio-canary-shadow",
+          "title": "Canary and shadow releases for prompts and models",
+          "summary": "Release a new prompt to 10% and compare. Shadow traffic scored; canary promoted.",
+          "short": "Canary and shadow releases for prompts",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/18-llmops-18-project4-kubernetes",
+          "title": "Project: LLMOps on Kubernetes with Helm and Argo CD",
+          "summary": "Run AssistOps on Kubernetes with GitOps. kind cluster, Helm chart, Argo CD sync.",
+          "short": "Project LLMOps on Kubernetes with Helm",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/21-aio-rollback-drill",
+          "title": "Rollback drill: prompt, model and index",
+          "summary": "Roll back each moving part under pressure. Three rollbacks timed and verified.",
+          "short": "Rollback drill",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Run AssistOps on AKS",
+      "lessons": [
+        {
+          "folder": "45-aiops-azure/13-aiz-cluster-terraform",
+          "title": "A small AKS cluster for AI apps with Terraform",
+          "summary": "Build the cluster. Cluster with logging; budget tags.",
+          "short": "A small AKS cluster for AI",
+          "planned": true
+        },
+        {
+          "folder": "45-aiops-azure/14-aiz-workload-identity-ai",
+          "title": "Workload Identity for model access",
+          "summary": "Call the model without keys. Pod calls the model with a scoped identity.",
+          "short": "Workload Identity for model access",
+          "planned": true
+        },
+        {
+          "folder": "45-aiops-azure/15-aiz-deploy-gitops",
+          "title": "Deploy AssistOps to AKS with Argo CD and the eval gate",
+          "summary": "Ship with GitOps. Sync, canary, promotion.",
+          "short": "Deploy AssistOps to AKS with Argo",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AgentOps: running AI agents safely",
+      "lessons": [
+        {
+          "folder": "43-aiops-shared/22-aio-agentops-intro",
+          "title": "AgentOps: what changes when AI can act",
+          "summary": "Explain the new risks and controls for agents. Chatbot vs agent incidents compared.",
+          "short": "AgentOps",
+          "planned": true
+        },
+        {
+          "folder": "05-agents-rag-ideas/20-s1-skill-based-agents",
+          "title": "Recap: skill-based agents, one job and clear limits",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "Skill-based agents, one job and clear"
+        },
+        {
+          "folder": "20-mcp/01-m1-what-is-mcp",
+          "title": "Recap: what MCP is",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "What MCP is"
+        },
+        {
+          "folder": "40-devsecops-shared/154-dso-agent-identity",
+          "title": "Agent identities, permissions and human approval",
+          "summary": "Scope agent permissions. Agent reads freely, needs approval to act.",
+          "short": "Agent identities, permissions and human approval",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/23-aio-tool-allowlists",
+          "title": "Tool and MCP server allow-lists, scopes and approvals",
+          "summary": "Control which tools an agent may call and how. Allow-list, argument limits, approval step in chat.",
+          "short": "Tool and MCP server allow-lists, scopes",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/24-aio-agent-tracing",
+          "title": "Tracing agent runs: steps, tools, tokens and decisions",
+          "summary": "See every step an agent took. Trace tree of a failed run, root cause found.",
+          "short": "Tracing agent runs",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/25-aio-agent-evals",
+          "title": "Evaluating agents: task success, trajectories and tool-call accuracy",
+          "summary": "Test agents like software. Scenario suite; a regression caught before release.",
+          "short": "Evaluating agents",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/26-aio-runaway-limits",
+          "title": "Runaway loops, budgets and kill switches",
+          "summary": "Stop agents from looping or overspending. Step and cost caps; kill switch tested.",
+          "short": "Runaway loops, budgets and kill switches",
+          "planned": true
+        },
+        {
+          "folder": "16-cloud-labs/09-k8s-doctor-live",
+          "title": "Example: a read-only Kubernetes doctor agent",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "A read-only Kubernetes doctor agent"
+        }
+      ]
+    },
+    {
+      "title": "AgentOps in production",
+      "lessons": [
+        {
+          "folder": "43-aiops-shared/27-aio-multi-agent-ops",
+          "title": "Operating multi-agent systems: supervisors, hand-offs and limits",
+          "summary": "Run a supervisor and two workers safely. Hand-off traced; one worker denied an unsafe action.",
+          "short": "Operating multi-agent systems",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/28-aio-agent-state-memory",
+          "title": "Agent memory, state and data retention",
+          "summary": "Decide what agents remember and for how long. Retention policy for AssistOps' agent.",
+          "short": "Agent memory, state and data retention",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/29-aio-agent-incident",
+          "title": "When an agent misbehaves: the AgentOps incident playbook",
+          "summary": "Contain, investigate and fix an agent incident. Kill switch, trace review, permission fix, post-mortem.",
+          "short": "When an agent misbehaves",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/30-aio-agent-registry",
+          "title": "An agent registry: owners, versions, permissions and audit",
+          "summary": "Govern every agent like a service. Registry entry and quarterly review.",
+          "short": "An agent registry",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Agents on Azure",
+      "lessons": [
+        {
+          "folder": "45-aiops-azure/04-aiz-agent-runtime",
+          "title": "Host the ops agent on Foundry Agent Service",
+          "summary": "Run the agent on a managed agent platform. Agent deployed, invoked, versioned.",
+          "short": "Host the ops agent on Foundry",
+          "planned": true
+        },
+        {
+          "folder": "45-aiops-azure/05-aiz-agent-identity-cloud",
+          "title": "Agent identity on Azure: managed identities and Entra ID",
+          "summary": "Give the agent least-privilege cloud access. Agent can read logs, not change resources without approval.",
+          "short": "Agent identity on Azure",
+          "planned": true
+        },
+        {
+          "folder": "45-aiops-azure/06-aiz-agent-tools-cloud",
+          "title": "Tools as Functions with approval steps",
+          "summary": "Expose tools safely. Restart tool requires approval in chat.",
+          "short": "Tools as Functions with approval steps",
+          "planned": true
+        },
+        {
+          "folder": "45-aiops-azure/07-aiz-agent-observability-cloud",
+          "title": "Agent tracing and memory on Azure",
+          "summary": "Observe the managed agent. Traces in Foundry tracing / Application Insights.",
+          "short": "Agent tracing and memory on Azure",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AIOps: AI for IT operations",
+      "lessons": [
+        {
+          "folder": "43-aiops-shared/31-aio-aiops-intro",
+          "title": "AIOps: what it is, what it isn't, and where it pays off",
+          "summary": "Separate real AIOps value from marketing. Signal-to-action map for AssistOps.",
+          "short": "AIOps",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/32-aio-anomaly-detection",
+          "title": "Anomaly detection on metrics and logs",
+          "summary": "Detect unusual behaviour without fixed thresholds. Seasonal baseline flags a latency anomaly.",
+          "short": "Anomaly detection on metrics and logs",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/33-aio-alert-correlation",
+          "title": "Alert correlation and noise reduction",
+          "summary": "Group related alerts into one incident. 40 alerts become 2 incidents.",
+          "short": "Alert correlation and noise reduction",
+          "planned": true
+        },
+        {
+          "folder": "18-automation-n8n/21-n21-n8n-intelligent-alerting-live",
+          "title": "Example: intelligent alerting with n8n (200 alerts into 3 messages)",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "Intelligent alerting with n8n"
+        },
+        {
+          "folder": "18-automation-n8n/20-n20-n8n-ai-incident-triage-live",
+          "title": "Example: AI incident triage with n8n and human approval",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "AI incident triage with n8n and"
+        },
+        {
+          "folder": "43-aiops-shared/34-aio-root-cause-hints",
+          "title": "AI root-cause hints from logs, traces and deploys",
+          "summary": "Get a ranked list of likely causes with evidence. AI ranks 3 causes, quotes checked, on-call confirms.",
+          "short": "AI root-cause hints from logs, traces",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/35-aio-runbook-automation",
+          "title": "Runbook automation with human approval",
+          "summary": "Automate the fix, keep a person in the loop. Approval in chat, runbook runs, result verified.",
+          "short": "Runbook automation with human approval",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AIOps on Azure",
+      "lessons": [
+        {
+          "folder": "45-aiops-azure/08-aiz-cloud-anomaly",
+          "title": "Azure Monitor dynamic thresholds and smart detection",
+          "summary": "Use the cloud's built-in anomaly detection. Anomaly band alarm on latency.",
+          "short": "Azure Monitor dynamic thresholds and smart",
+          "planned": true
+        },
+        {
+          "folder": "45-aiops-azure/09-aiz-cloud-investigation",
+          "title": "AI-assisted investigation in Azure Monitor (verify availability)",
+          "summary": "Use the cloud's AI investigation features critically. Suggested cause checked against traces.",
+          "short": "AI-assisted investigation in Azure Monitor",
+          "planned": true
+        },
+        {
+          "folder": "45-aiops-azure/10-aiz-cloud-runbooks",
+          "title": "Alert processing rules and Logic Apps/n8n runbooks with approval",
+          "summary": "Automate a fix with approval. Approved restart, verified, audited.",
+          "short": "Alert processing rules and Logic Apps/n8n",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "MLOps essentials for DevOps engineers",
+      "lessons": [
+        {
+          "folder": "43-aiops-shared/36-aio-mlops-vs-llmops",
+          "title": "MLOps vs LLMOps: what carries over and what doesn't",
+          "summary": "Know where classic ML operations still matter. Same pipeline drawn for a classifier and a RAG app.",
+          "short": "MLOps vs LLMOps",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/37-aio-mlflow-registry",
+          "title": "Experiment tracking and the model registry with MLflow",
+          "summary": "Track runs and promote a model version. Two runs compared, champion registered.",
+          "short": "Experiment tracking and the model registry",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/38-aio-ml-pipelines",
+          "title": "Training pipelines and reproducibility",
+          "summary": "Make training repeatable and auditable. Data version + code + params = the same model.",
+          "short": "Training pipelines and reproducibility",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/39-aio-drift-evidently",
+          "title": "Data and prediction drift with Evidently",
+          "summary": "Detect drift and decide on retraining. Drift report on shifted data, alert raised.",
+          "short": "Data and prediction drift with Evidently",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/40-aio-model-serving",
+          "title": "Serving models: KServe, managed endpoints and when to use which",
+          "summary": "Choose a serving option. Decision table with cost and control.",
+          "short": "Serving models",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "MLOps essentials on Azure",
+      "lessons": [
+        {
+          "folder": "45-aiops-azure/11-aiz-ml-platform-tour",
+          "title": "Azure Machine Learning for DevOps engineers: pipelines, registry, monitoring",
+          "summary": "Know the managed MLOps building blocks. Console tour with costs.",
+          "short": "Azure Machine Learning for DevOps engineers",
+          "planned": true
+        },
+        {
+          "folder": "45-aiops-azure/12-aiz-cloud-registry-lab",
+          "title": "Register and promote a model in Azure ML",
+          "summary": "Use the managed registry, then clean up. Model version approved; everything stopped and deleted.",
+          "short": "Register and promote a model in",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Governance and responsible AI operations",
+      "lessons": [
+        {
+          "folder": "43-aiops-shared/41-aio-risk-register",
+          "title": "AI risk register, model cards and data lineage",
+          "summary": "Document AI systems for audit. AssistOps model card and risk register.",
+          "short": "AI risk register, model cards and",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/42-aio-frameworks-engineers",
+          "title": "NIST AI RMF and the EU AI Act for engineers",
+          "summary": "Turn regulation into engineering tasks. Checklist mapped to AssistOps controls.",
+          "short": "NIST AI RMF and the EU",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/43-aio-ops-review",
+          "title": "The AI operations review: weekly and quarterly rituals",
+          "summary": "Run reviews that keep AI systems healthy. Weekly eval/cost/incident review agenda.",
+          "short": "The AI operations review",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Azure capstone: AssistOps in production",
+      "lessons": [
+        {
+          "folder": "45-aiops-azure/16-aiz-capstone-plan",
+          "title": "Capstone: architecture, SLOs and plan",
+          "summary": "Plan production operations. Architecture and SLOs reviewed.",
+          "short": "Capstone",
+          "planned": true
+        },
+        {
+          "folder": "45-aiops-azure/17-aiz-capstone-llmops",
+          "title": "Capstone: evaluation, tracing, cost and guardrails",
+          "summary": "Bring the LLMOps loop to production. All gates green.",
+          "short": "Capstone (Z09)",
+          "planned": true
+        },
+        {
+          "folder": "45-aiops-azure/18-aiz-capstone-agentops",
+          "title": "Capstone: the ops agent with limits, approvals and evals",
+          "summary": "Operate the agent safely. Agent passes its scenario suite.",
+          "short": "Capstone 3",
+          "planned": true
+        },
+        {
+          "folder": "45-aiops-azure/19-aiz-capstone-aiops",
+          "title": "Capstone: an incident, from anomaly to approved fix",
+          "summary": "Run the AIOps loop. Detected, correlated, triaged, fixed, post-mortem.",
+          "short": "Capstone 4",
+          "planned": true
+        },
+        {
+          "folder": "45-aiops-azure/20-aiz-capstone-scorecard",
+          "title": "Capstone: drive the production-readiness scorecard to green and clean up",
+          "summary": "Close every gap and destroy everything. Scorecard green; cost at zero.",
+          "short": "Capstone 5",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Final assessment and next steps",
+      "lessons": [
+        {
+          "folder": "45-aiops-azure/21-aiz-final-assessment",
+          "title": "Final assessment",
+          "summary": "Prove your knowledge. Final assessment (40–60 questions).",
+          "short": "Final assessment",
+          "planned": true
+        },
+        {
+          "folder": "45-aiops-azure/22-aiz-ops-challenge",
+          "title": "AI operations challenge: fix a broken AI system",
+          "summary": "Find and fix planted problems. Eight planted issues: eval, cost, guardrail, agent limit.",
+          "short": "AI operations challenge",
+          "planned": true
+        },
+        {
+          "folder": "45-aiops-azure/23-aiz-interview-prep",
+          "title": "LLMOps, AgentOps and AIOps interview preparation",
+          "summary": "Explain your capstone in interviews. Practice questions.",
+          "short": "LLMOps, AgentOps and AIOps interview preparation",
+          "planned": true
+        },
+        {
+          "folder": "45-aiops-azure/24-aiz-checklist-next",
+          "title": "Your AI operations checklist and next courses",
+          "summary": "Plan your next steps. Printable checklist; related courses.",
+          "short": "Your AI operations checklist and next",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "The AI foundations on Azure this course builds on"
+    },
+    {
+      "course": "n8n-automation",
+      "reason": "The automation behind the alerting and runbook labs"
+    },
+    {
+      "course": "devsecops-azure",
+      "reason": "Security for AI apps and agents in depth"
+    },
+    {
+      "course": "k9s",
+      "reason": "Navigate the clusters you run AI systems on"
+    }
+  ],
+  "notes": [
+    "Owner 2026-11-28: one paid deep-dive per cloud (LLMOps + AgentOps + AIOps core, MLOps essentials module). PLANNING ONLY: created as Coming soon only after the owner approves.",
+    "Category: `cloud-ai` (exists) or a new `ai-operations` (owner decision). Cover: not chosen yet (AGENTS rule 17 'How to design covers').",
+    "Shared lessons are one recording used by several courses (§8d); progress, quizzes and certificates stay per course. Every lesson has a unique `short` so quiz titles never collide."
+  ],
+  "watchGroups": [
+    "43-aiops-shared",
+    "45-aiops-azure",
+    "26-llmops"
+  ]
+}

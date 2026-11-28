@@ -341,6 +341,12 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     decide; AI sees only redacted data and agents are read-only with scoped identities. Verify tool versions and licences at
     recording (Vault is BSL, labs use OpenBao; n8n is Sustainable Use; Dependency-Check moved repos).
 
+43. **AI operations masterclasses** (owner 2026-11-28; `courses/aiops/AIOPS_MASTERCLASS_PLAN.md`). AI-Powered LLMOps, AgentOps
+    and AIOps on AWS / on Azure (paid, technical beginner → advanced, ~70% shared, MLOps essentials as one module), built
+    around the AssistOps system and its production-readiness scorecard. **Planning only until the owner approves.** Reuse
+    recorded lessons and the LLMOps strand (CR-062…074, one recording with the AI for DevOps masterclasses); every lesson
+    has a unique `short` so quiz titles never collide. Agents act only with scoped identities, limits and human approval.
+
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).
 - After sign-in/registration use a full navigation (`window.location.assign`), not `router.push`: production Next.js may serve a

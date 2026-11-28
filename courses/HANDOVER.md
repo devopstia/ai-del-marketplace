@@ -22,6 +22,11 @@ in a chat or a context window.
   (Coming soon, every lesson planned). Waves: 1 = courses 0–3, 2 = 6 and 4, 3 = 5 and 7. Level rules: COURSE_STANDARD §1a.
 - Before the first upload: create the category "AI for Everyone" (`ai-for-everyone`) in production.
 
+## Now (2026-11-28): AI operations masterclasses (planning only)
+- LLMOps, AgentOps and AIOps on AWS / on Azure, MLOps essentials as a module; AssistOps hands-on system. Everything in
+  `courses/aiops/` (generator in `courses/aiops/generator/aiops_gen.py`). Not to be recorded until the owner approves (AGENTS 43).
+- The LLMOps strand folders `26-llmops/07…19` (CR-062…074) are proposed in AIOPS_LESSON_FOLDERS.md: GEN to confirm.
+
 ## Now (2026-11-28): DevSecOps courses (planning only)
 Free Security Fundamentals + AI-Powered DevSecOps on AWS / on Azure: everything in `courses/devsecops/` (plan, curricula with
 every lesson, research register, licence/cost matrix, reuse inventory, ShopStack architecture, folder table), plans

@@ -127,3 +127,6 @@ Approved: 8 free courses, 67 lessons (60 new, 7 re-cuts of existing videos), abo
 Plan: `courses/devsecops/DEVSECOPS_MASTERCLASS_PLAN.md`; requests CR-700–CR-987; not on the site yet.
 
 - 2026-11-28: **AI for Everyone course 0 (Computer and Internet Basics) complete**: all 6 lessons validated (CR-600–605), printable cards attached; publishes into its planned lessons at the next sign-in, then the course can launch on the owner's OK.
+
+## AI operations masterclasses (owner 2026-11-28)
+Planned: AI-Powered LLMOps, AgentOps and AIOps on AWS / on Azure (99 lessons each, ~16 h). Planning only; plans `courses/aiops-aws|aiops-azure/plan.json` dry-run clean; CR-1000…1097. Nothing recorded or published.
