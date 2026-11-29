@@ -1,4 +1,4 @@
-# Membership sections for the policy pages (DRAFT for owner approval, 2026-11-28)
+# Membership sections for the policy pages (APPROVED by the owner 2026-11-28: "it looks good")
 
 Numbers in braces come from settings (plan prices, refund policy window and watch limit, grace days); shown here with today's values.
 
