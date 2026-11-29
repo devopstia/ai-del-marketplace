@@ -7,8 +7,13 @@ K9s **v0.51.0**, lab profile/context **`k9s-lab`**. In K9s, `:` opens command mo
 
 | Command / key | What it does | Expect |
 |---|---|---|
-| Install K9s v0.51.0 (`brew install derailed/k9s/k9s`, `winget install k9s`, or the release archive from github.com/derailed/k9s/releases/tag/v0.51.0) | Installs the single `k9s` program. Linux archive: check it against `checksums.sha256` first (`sha256sum -c --ignore-missing checksums.sha256`) | `…: OK` for the archive |
-| `k9s version` | Shows the installed version | `Version: v0.51.0` |
+| `curl -LO https://github.com/derailed/k9s/releases/download/v0.51.0/k9s_Linux_amd64.tar.gz` | Downloads K9s v0.51.0 for Linux / WSL2 (use `k9s_Linux_arm64.tar.gz` on ARM) | The archive in the current folder |
+| `curl -LO https://github.com/derailed/k9s/releases/download/v0.51.0/checksums.sha256` | Downloads the published checksums | `checksums.sha256` |
+| `sha256sum -c --ignore-missing checksums.sha256` | Proves the archive is exactly what the K9s project published | `k9s_Linux_amd64.tar.gz: OK` (anything else: download again) |
+| `tar -xzf k9s_Linux_amd64.tar.gz k9s` | Extracts the `k9s` program | A `k9s` file |
+| `mkdir -p ~/.local/bin && install -m 0755 k9s ~/.local/bin/k9s` | Installs it for your user (make sure `~/.local/bin` is on your PATH) | No output |
+| macOS: `brew install derailed/k9s/k9s` · Windows: use WSL2 and the Linux steps above | Other systems | |
+| `k9s version` | Shows the installed version | `Version: v0.51.0` (troubleshooting: `command not found` → add `~/.local/bin` to PATH and open a new terminal) |
 | `unzip k9s-lab.zip && cd k9s-lab` | Opens the lab package | `setup.sh`, `reset-broken.sh`, `second-context.sh`, `cleanup.sh`, `manifests/`, `scenarios/`, `k9s/` |
 | `./setup.sh` | Starts the Minikube profile `k9s-lab` if needed, turns on metrics, deploys the lab, waits | Ends without errors (2–4 min the first time, about 1 min later) |
 | `k9s --context k9s-lab` | Opens K9s on the lab cluster, never on another one | Header shows `Context: k9s-lab` |
