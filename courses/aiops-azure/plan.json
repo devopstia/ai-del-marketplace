@@ -398,8 +398,7 @@
           "folder": "26-llmops/13-llmops-13-secure-llm-app",
           "title": "Secure an LLM application: secrets, least privilege, prompt injection, PII and audit logs",
           "summary": "Harden the app. Injection test blocked, PII redacted, audit trail.",
-          "short": "Secure an LLM application",
-          "planned": true
+          "short": "Secure an LLM application"
         },
         {
           "folder": "43-aiops-shared/18-aio-guardrails-frameworks",
