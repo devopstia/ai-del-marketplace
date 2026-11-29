@@ -150,3 +150,5 @@ Read before every upload; add to it after every upload. Newest first.
 - 2026-11-28: 15 lab ZIPs redelivered under rule 53 (README prerequisites, key/provider steps, MCP lab with both folders, current n8n lab); all scanned clean (no secrets), README + .env.example present. Re-sync at the next upload in every course that uses them (lab replaced in place, same lesson).
 
 - 2026-11-28: Pacing standard (owner): the shared typing helper (45 ms/char, Enter 0.3 s later) made commands unreadable; every command now stays on screen 3–5 s with explanation, and labs ship COMMANDS.md. Check pacing in the gate row before uploading hands-on lessons.
+
+- 2026-11-28: Simplicity standard (owner): demos had grown too complex for their objective; code is now labelled Developer / DevOps / shared, demos use the simplest app (LLMOps from a basic chatbot), and simplification/restructuring corrections of published videos need the owner's plan approval before replacement.

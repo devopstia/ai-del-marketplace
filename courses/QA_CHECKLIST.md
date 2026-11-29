@@ -52,3 +52,6 @@ with code + README + `.env.example`, slides, quiz.
 
 ## Pacing (owner 2026-11-28, PERMANENT; AGENTS rule 48)
 Before uploading a hands-on lesson, confirm its gate row includes the pacing items: commands explained, typed readably, held on screen 3–5 s (5–10 s if long), output readable and explained, pauses; files and console navigation shown at readable size; `COMMANDS.md` in the lab ZIP. Expect older terminal scenes to be re-recorded for pacing; replacements follow the usual gate.
+
+## Simple demonstrations (owner 2026-11-28, PERMANENT; AGENTS rule 48)
+Code labelled application (developers, high level) / DevOps (step by step) / shared; simplest app for the objective; simple → intermediate → advanced; simplicity checklist in the §6 gate. A published video replaced for a SIMPLIFICATION or RESTRUCTURING correction needs the owner's approval of the correction plan first; other corrections still replace once the gate passes.
