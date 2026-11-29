@@ -74,8 +74,7 @@
         {
           "folder": "39-devsecops-foundations/03-dsf-threats-risks",
           "title": "Threats, weaknesses and risks: what's the difference?",
-          "summary": "Tell a threat, a vulnerability and a risk apart. A rainy day, a broken window and the chance of water damage, then the same idea for a website.",
-          "planned": true
+          "summary": "Tell a threat, a vulnerability and a risk apart. A rainy day, a broken window and the chance of water damage, then the same idea for a website."
         }
       ]
     },
