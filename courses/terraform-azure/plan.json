@@ -124,8 +124,7 @@
         {
           "folder": "27-terraform-shared/06-tf-hcl",
           "title": "HCL: blocks, arguments and resources",
-          "summary": "Read a resource block (type, local name, arguments), tell blocks, arguments and expressions apart and explain what tags/labels are for.",
-          "planned": true
+          "summary": "Read a resource block (type, local name, arguments), tell blocks, arguments and expressions apart and explain what tags/labels are for."
         },
         {
           "folder": "27-terraform-shared/07-tf-core-workflow",
