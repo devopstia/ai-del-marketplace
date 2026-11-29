@@ -122,3 +122,6 @@ Before uploading a hands-on lesson, confirm its gate row includes the pacing ite
 
 ## Simple demonstrations (owner 2026-11-28, PERMANENT; AGENTS rule 48)
 Code labelled application (developers, high level) / DevOps (step by step) / shared; simplest app for the objective; simple → intermediate → advanced; simplicity checklist in the §6 gate. A published video replaced for a SIMPLIFICATION or RESTRUCTURING correction needs the owner's approval of the correction plan first; other corrections still replace once the gate passes.
+
+## 2026-11-28: corrections paused, new production first (owner, in the video session)
+Owner: "Let move on with other videos and we will correct those later." Corrections of existing (published) videos under rules 53/54/55 are paused; the video repo's VIDEO_REVIEW_REPORT.md stays the to-do list. New production: LLMOps CR-070, 066, 067, 069, 071–074; Terraform CR-140 then week T1; AI for Everyone; Security Fundamentals; the AWS/Azure CLI setup lesson then AIF-C01 prep (module 0 first); DevSecOps wave 1 (ShopStack lab, S00, S01, S24, S02, S25, S03–S06). New videos follow rules 53/54/55 and pass the QA gate before upload. Held new lessons (CR-064, CR-065, CR-142/156/158, K9s) stay held until their gate rows pass.
