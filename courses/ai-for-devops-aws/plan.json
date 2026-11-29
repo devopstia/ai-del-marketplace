@@ -438,13 +438,6 @@
           "short": "Eval gate in CI"
         },
         {
-          "folder": "26-llmops/10-llmops-10-observability-langfuse-otel",
-          "title": "LLM observability with Langfuse and OpenTelemetry: trace every answer",
-          "summary": "Run Langfuse locally with Docker, send OpenTelemetry spans from a chatbot and an ops agent, and use the trace (tool results, model input and output, cost, latency) to explain a wrong answer. Every step on camera, keys masked.",
-          "preview": false,
-          "short": "Observability with Langfuse"
-        },
-        {
           "folder": "08-ai-production/19-r1-llmops-day-to-day",
           "title": "LLMOps day to day: what you manage once an AI app is live",
           "summary": "What changes from classic ML, and what you manage every day: prompts as production configuration, model versions, evaluation, knowledge freshness, cost, latency and feedback.",
@@ -518,6 +511,18 @@
         "summary": "Score a RAG app per question with Ragas (context recall, faithfulness): TOP_K=1 blocks on retrieval even though the average looks fine, TOP_K=3 passes; diagnose low recall vs low faithfulness and fix the right layer.",
         "preview": false,
         "short": "RAG eval with Ragas"
+      }
+    },
+    {
+      "section": "LLMOps: run AI applications in production",
+      "after": "26-llmops/09-llmops-09-rag-evaluation-ragas",
+      "reason": "QA gate CR-065 §6 FAIL on pacing (rule 54), 2026-11-28; put back after \"ready\"",
+      "lesson": {
+        "folder": "26-llmops/10-llmops-10-observability-langfuse-otel",
+        "title": "LLM observability with Langfuse and OpenTelemetry: trace every answer",
+        "summary": "Run Langfuse locally with Docker, send OpenTelemetry spans from a chatbot and an ops agent, and use the trace (tool results, model input and output, cost, latency) to explain a wrong answer. Every step on camera, keys masked.",
+        "preview": false,
+        "short": "Observability with Langfuse"
       }
     }
   ]

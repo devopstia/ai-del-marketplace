@@ -136,7 +136,8 @@
         {
           "folder": "27-terraform-shared/08-tf-comments-code-style",
           "title": "Comments and code style",
-          "summary": "Use #, // and /* */ comments, comment out a block safely and keep comments useful."
+          "summary": "Use #, // and /* */ comments, comment out a block safely and keep comments useful.",
+          "planned": true
         },
         {
           "folder": "27-terraform-shared/09-tf-terraform-files-project-layout",
