@@ -49,3 +49,6 @@ Hands-on lessons are uploaded only when they pass the video repository's `docs/V
 §7 independent reproducibility test (Video QA agent, recorded in `docs/VIDEO_REVIEW_REPORT.md` there). Corrected videos replace the published ones (owner 2026-11-28) once the gate row shows §6 PASS + §7 PASS or "N/A: concept"; same lesson id, progress kept. Before uploading a hands-on lesson, confirm: QA verdict PASS with the reproducibility test,
 lifecycle shown (intro → prerequisites → setup → implementation → verification → clean-up), secrets/webhooks shown masked, lab ZIP
 with code + README + `.env.example`, slides, quiz.
+
+## Pacing (owner 2026-11-28, PERMANENT; AGENTS rule 48)
+Before uploading a hands-on lesson, confirm its gate row includes the pacing items: commands explained, typed readably, held on screen 3–5 s (5–10 s if long), output readable and explained, pauses; files and console navigation shown at readable size; `COMMANDS.md` in the lab ZIP. Expect older terminal scenes to be re-recorded for pacing; replacements follow the usual gate.

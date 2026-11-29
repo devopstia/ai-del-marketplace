@@ -375,7 +375,7 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     the independent reproducibility test (§7) recorded by the Video QA agent, with all materials (slides, lab ZIP with README and
     `.env.example`, quiz). **Corrected videos replace the published ones** (owner, directly 2026-11-28: "Yes corrected videos should replace the
     published ones") once the corrected file is redelivered in place AND its row in the video repository's
-    `docs/VIDEO_REVIEW_REPORT.md` shows §6 PASS and §7 PASS (or §7 "N/A: concept"); same lesson id, progress kept. Concept lessons, intros and quizzes keep the usual review.
+    `docs/VIDEO_REVIEW_REPORT.md` shows §6 PASS and §7 PASS (or §7 "N/A: concept"); same lesson id, progress kept. Concept lessons, intros and quizzes keep the usual review. **Pacing** (owner 2026-11-28, PERMANENT; video standards §10, video AGENTS rule 54): every important command is explained, typed readably, shown in full on screen 3–5 s (5–10 s if long), run, its output readable and explained, then a pause; the same care for code/config files and console navigation, large readable text; a `COMMANDS.md` in every hands-on lab ZIP; never rush to save time (extend or split the lesson). These items are part of the §6 gate; a lesson failing pacing is not uploaded.
 
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).

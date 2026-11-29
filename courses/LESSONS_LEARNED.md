@@ -148,3 +148,5 @@ Read before every upload; add to it after every upload. Newest first.
 - 2026-11-28: The owner made complete step-by-step videos mandatory (AGENTS rule 48): reviewing captions, frames, lab and quiz is not enough for a hands-on lesson; it also needs the §6 checklist and an independent reproducibility test by a separate QA agent before upload. Validated-but-unuploaded hands-on lessons (CR-064 Ragas, CR-156, CR-158 Terraform) are held until they pass.
 
 - 2026-11-28: 15 lab ZIPs redelivered under rule 53 (README prerequisites, key/provider steps, MCP lab with both folders, current n8n lab); all scanned clean (no secrets), README + .env.example present. Re-sync at the next upload in every course that uses them (lab replaced in place, same lesson).
+
+- 2026-11-28: Pacing standard (owner): the shared typing helper (45 ms/char, Enter 0.3 s later) made commands unreadable; every command now stays on screen 3–5 s with explanation, and labs ship COMMANDS.md. Check pacing in the gate row before uploading hands-on lessons.

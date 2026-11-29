@@ -116,3 +116,6 @@ lifecycle shown (intro → prerequisites → setup → implementation → verifi
 with code + README + `.env.example`, slides, quiz.
 
 Gate table: `/home/tia/work/ai-videos/projects/ai-devops/docs/VIDEO_REVIEW_REPORT.md` (one row per hands-on lesson: CR, folder, §6 PASS/FAIL, §7 PASS/FAIL/not run, date). Check the row before every hands-on upload. Order: CR-064, CR-156, CR-158 first, then new deliveries, then the backlog.
+
+## Pacing (owner 2026-11-28, PERMANENT; AGENTS rule 48)
+Before uploading a hands-on lesson, confirm its gate row includes the pacing items: commands explained, typed readably, held on screen 3–5 s (5–10 s if long), output readable and explained, pauses; files and console navigation shown at readable size; `COMMANDS.md` in the lab ZIP. Expect older terminal scenes to be re-recorded for pacing; replacements follow the usual gate.
