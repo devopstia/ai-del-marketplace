@@ -10,7 +10,8 @@
     "22-vscode/03-vsc-03-interface-tour": "7e314f0c-a5a3-49be-8017-7bf621223527",
     "21-claude-code/01-cc1-claude-md-in-depth": "c4ad6095-5c27-498c-8fdb-dd62f97f3de8",
     "21-claude-code/02-cc1-claude-md-live": "b6212860-2ae8-49ed-9146-22b8c7d47a13",
-    "21-claude-code/03-cc2-claude-folder-live": "c276f789-c366-43ca-8f24-a1aecd5bf24e"
+    "21-claude-code/03-cc2-claude-folder-live": "c276f789-c366-43ca-8f24-a1aecd5bf24e",
+    "22-vscode/00-vsc-00-course-intro": "a7193967-20c5-45ca-84ca-cefca9e0eccd"
   },
   "quizzes": {
     "22-vscode/01-vsc-01-why-vscode": "f8662872-3b53-431d-b861-a20d08151731",
@@ -110,6 +111,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/c6d45976-d59a-436c-8a05-8b7802c4551c/resources/370e1d77-af3e-49b6-a94b-5f4e2582dc8c/the-claude-folders-settings-permissions-and-deny-rules-lab.zip",
       "name": "the-claude-folders-settings-permissions-and-deny-rules-lab.zip",
       "at": "2026-11-27T06:53:06.992Z"
+    },
+    "e82355632dbdc52d4977bc348792785247f91b4473da9946a56c69e911cded64": {
+      "kind": "video",
+      "assetId": "206f13f1-1edf-4608-92d3-7442215b1ba0",
+      "name": "welcome-what-youll-learn-in-the-vs-code-masterclass.mp4",
+      "at": "2026-11-29T20:11:23.687Z"
+    },
+    "586610e9ed81da1d9065d02fd40ac611e405f839a43086fc477c5440a7ec9cb7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/c6d45976-d59a-436c-8a05-8b7802c4551c/resources/46dcb0aa-acc9-4b8c-86b5-6d9bb27d2d19/welcome-what-youll-learn-in-the-vs-code-masterclass-slides.pdf",
+      "name": "welcome-what-youll-learn-in-the-vs-code-masterclass-slides.pdf",
+      "at": "2026-11-29T20:11:24.869Z"
     }
   },
   "courseId": "c6d45976-d59a-436c-8a05-8b7802c4551c",
@@ -122,7 +135,8 @@
     "959bb08b-2a8e-4df5-a7cb-1ab78635f342": "73a635327fad4300685e307766ca4bd47b4f3b5b5d1490d8d06974a9bef81f90",
     "ec5d4ad8-b853-4b9c-8b98-c9006286b066": "677e3318f3e41482ded0fa6f71d3d0ae3e1b0b97f57cb6d556728a5f39d0311a",
     "de729d8a-495d-4e61-90ea-faa36f323500": "b18daddb231884f43e647240a7c1f14a3aa1a7a0fc61812048be2d5d5fabac0c",
-    "78b46ccb-6516-42f1-ab25-27f90221da9b": "df64e2bc9387671cbd2a6b05040e92d0a5bb967f5c2e806fef59503153818fe3"
+    "78b46ccb-6516-42f1-ab25-27f90221da9b": "df64e2bc9387671cbd2a6b05040e92d0a5bb967f5c2e806fef59503153818fe3",
+    "206f13f1-1edf-4608-92d3-7442215b1ba0": "b29741e3fd84e1f8b5b1075cdb6273f0b135355c1a072d4baf772a0e62a02f92"
   },
   "resources": {
     "22-vscode/01-vsc-01-why-vscode#slides": "473cea0ed934b858e14ddc01eff0fe1140266f9ccf37b28445a9b593b51c1966",
@@ -132,9 +146,10 @@
     "22-vscode/03-vsc-03-interface-tour#labs": "e356e8d46f49e61f57ad753c47e95bc0f823d3dfbfaead2933662ab2babcc723",
     "21-claude-code/01-cc1-claude-md-in-depth#slides": "f0780312ac823a619e1512fc2f14626a5fba9acda6631efbb12a97140dc8f3a1",
     "21-claude-code/02-cc1-claude-md-live#slides": "d8b5bea27ca3e65f872e51f466d437c89729a30f25d57179ac1ef8551effdbc5",
-    "21-claude-code/02-cc1-claude-md-live#labs": "c0198710f201711eb793dda1d2585246406a6f67cb1e646497709b52e06a8a2c",
+    "21-claude-code/02-cc1-claude-md-live#labs": "0c50725558b3ee38fe843c15d566e9a6a5fcd66eb89f772b43201cd873a3952a",
     "21-claude-code/03-cc2-claude-folder-live#slides": "9a4e6435370ddd31548563bfa0dbdc769953ecf91e464f8ecd78f028e6f9308d",
-    "21-claude-code/03-cc2-claude-folder-live#labs": "af3f61053582393e0ff75343bc66275d5732968e4de558582dd97ad0171104cc"
+    "21-claude-code/03-cc2-claude-folder-live#labs": "af3f61053582393e0ff75343bc66275d5732968e4de558582dd97ad0171104cc",
+    "22-vscode/00-vsc-00-course-intro#slides": "586610e9ed81da1d9065d02fd40ac611e405f839a43086fc477c5440a7ec9cb7"
   },
   "quizFiles": {
     "22-vscode/01-vsc-01-why-vscode": "4bf0e1e92d01f162c5a3298c560e049a4cda0f5df425f1bbe88645b73daa5fd6",

@@ -135,7 +135,12 @@
     "27-terraform-shared/07-tf-core-workflow": "5da14b1b-ec3d-4288-91dd-5c1c095f7444",
     "27-terraform-shared/09-tf-terraform-files-project-layout": "83f8c45b-9099-4168-97f6-84baad8d41da",
     "27-terraform-shared/10-tf-dependency-lock-file": "68e6ae47-dc6b-4b02-aa7b-1cce21fb3338",
-    "27-terraform-shared/13-tf-locals": "00e0e94a-75ec-4f50-9169-baace3dbcb27"
+    "27-terraform-shared/13-tf-locals": "00e0e94a-75ec-4f50-9169-baace3dbcb27",
+    "27-terraform-shared/06-tf-hcl": "f38a9742-b21f-4cfc-9286-7ad1f685d0ec",
+    "27-terraform-shared/08-tf-comments-code-style": "b525f6ce-6363-4597-92c9-80c95e0f022e",
+    "29-terraform-aws/03-tfa-providers-version-constraints": "0915856c-56ee-428e-b3ca-0cad39eed7ce",
+    "27-terraform-shared/12-tf-input-variables-types-tfvars-files": "3ea60ff0-2b17-4916-a415-a918d5121d2e",
+    "27-terraform-shared/14-tf-string-number-bool-variables": "ef4f96db-ecfc-4896-aecf-3149ebd89d03"
   },
   "articles": {},
   "files": {
@@ -300,6 +305,150 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/bc1208b5-3888-45e8-baf0-ba70db532850/locals-name-an-expression-once-lab.zip",
       "name": "locals-name-an-expression-once-lab.zip",
       "at": "2026-11-28T15:55:28.839Z"
+    },
+    "5991f7c9b841b2a00d057bd34fa05a9d5e2dc187c460ca615821e854e87c5843": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/737253bf-e22c-40e0-8a58-9b249220fbf8/from-click-ops-to-code-how-infrastructure-used-to-be-managed-lab.zip",
+      "name": "from-click-ops-to-code-how-infrastructure-used-to-be-managed-lab.zip",
+      "at": "2026-11-29T20:04:57.537Z"
+    },
+    "405aeb8eceb2c93cb618b9b117d713ec59c7c8855c5e8c2ed30bfbe680435e18": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/83ebd47f-e2f4-475c-b3e2-6b2c0ef0c2ea/what-infrastructure-as-code-is-and-why-it-pays-off-lab.zip",
+      "name": "what-infrastructure-as-code-is-and-why-it-pays-off-lab.zip",
+      "at": "2026-11-29T20:04:58.457Z"
+    },
+    "6bbed63d75a8d053a79b227008ba0f255fc3da570f95071cd009003160d3037d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/d13e5baf-4716-4b4a-9258-050576cf949c/iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi-lab.zip",
+      "name": "iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi-lab.zip",
+      "at": "2026-11-29T20:04:59.653Z"
+    },
+    "fe15b01bce4f5b13cbbdf47a1770347d941cedbaa31b38013fa1d2023817256c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/f81d4e4b-fc7d-4e68-a70d-f958c10cc598/vs-code-and-the-terraform-extensions-lab.zip",
+      "name": "vs-code-and-the-terraform-extensions-lab.zip",
+      "at": "2026-11-29T20:05:00.464Z"
+    },
+    "e815a52fadefe875880ff69c862bb864b053ce50e335aa880d17da84cdcb1652": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/6284d5d8-6901-4a36-8d24-bb460cc455cd/install-terraform-the-right-way-versions-tfenv-and-docker-lab.zip",
+      "name": "install-terraform-the-right-way-versions-tfenv-and-docker-lab.zip",
+      "at": "2026-11-29T20:05:01.242Z"
+    },
+    "10b35cffc22007b88d73575814aacc1edda10b1c6aa3ac687f47415fcb603eb9": {
+      "kind": "video",
+      "assetId": "e26b0de0-325d-4471-be75-6798f65346d2",
+      "name": "hcl-blocks-arguments-and-resources.mp4",
+      "at": "2026-11-29T20:05:21.696Z"
+    },
+    "75a74a7c2257820932faa23238e3c85048128e3f8c1c02b79482f59dbff7df5e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/4551002a-50f8-44eb-b6d5-5f16d973669f/hcl-blocks-arguments-and-resources-slides.pdf",
+      "name": "hcl-blocks-arguments-and-resources-slides.pdf",
+      "at": "2026-11-29T20:05:22.776Z"
+    },
+    "c3a13543449a243aa75059d92e33b7a6e202a7dd8ce4146e1d1b0155a1abc86e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/dde96d96-2c92-49b6-8859-f511ff4c6d29/hcl-blocks-arguments-and-resources-lab.zip",
+      "name": "hcl-blocks-arguments-and-resources-lab.zip",
+      "at": "2026-11-29T20:05:23.023Z"
+    },
+    "d6f9b2a9a4c1c9331a36db7d907581b54fbe3e099ff33da2169919e0df258b94": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/573d8689-6a10-4d73-87aa-af71d9d39aac/the-core-workflow-init-fmt-validate-plan-apply-destroy-lab.zip",
+      "name": "the-core-workflow-init-fmt-validate-plan-apply-destroy-lab.zip",
+      "at": "2026-11-29T20:05:24.450Z"
+    },
+    "7bc00ab85f13e88c83b888f116a6e50fbe2533bfc2c56047e51b669a5607d669": {
+      "kind": "video",
+      "assetId": "99968414-a228-452c-b807-7dc464c950c9",
+      "name": "comments-and-code-style.mp4",
+      "at": "2026-11-29T20:05:34.120Z"
+    },
+    "b0da96bb372f2d1d42db8d803d7bff884287cd9d939cf27894be4e37004a5223": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/e279eb76-cef6-4b53-8e5d-db50f5f0b223/comments-and-code-style-slides.pdf",
+      "name": "comments-and-code-style-slides.pdf",
+      "at": "2026-11-29T20:05:35.021Z"
+    },
+    "56fbe9dfc1cac12c9793cf3a312755a509978c51e234247771c34f89e5100fab": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/5549ed91-21e6-4af6-9731-fa49e830fac1/comments-and-code-style-lab.zip",
+      "name": "comments-and-code-style-lab.zip",
+      "at": "2026-11-29T20:05:35.298Z"
+    },
+    "67449c1cc4f4f32e1bd3db10c2a80dad816379bb92d10d7e988c527617c08713": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/2024e8d6-09df-484f-a646-1f79fcf8036c/terraform-files-and-project-layout-lab.zip",
+      "name": "terraform-files-and-project-layout-lab.zip",
+      "at": "2026-11-29T20:05:36.480Z"
+    },
+    "7ae2d15c96c49ea06fce136a279d816103c2c145f5418143bb9471f66c883c4c": {
+      "kind": "video",
+      "assetId": "84982754-1ba6-43ae-946f-d8fb82c83592",
+      "name": "providers-and-version-constraints.mp4",
+      "at": "2026-11-29T20:05:59.122Z"
+    },
+    "3a8a7281cfaf36488598049462006dc81577f7e67ba064260245d454d9ebf07a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/af05cdad-4d0a-4d2b-bb5a-394cc9f39cab/providers-and-version-constraints-slides.pdf",
+      "name": "providers-and-version-constraints-slides.pdf",
+      "at": "2026-11-29T20:06:00.295Z"
+    },
+    "678bd248a566dce3cb9d28031ad267781190996d5c755d0881f5ac11dce08916": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/c77a5920-beb3-448c-9270-53a45c818656/providers-and-version-constraints-lab.zip",
+      "name": "providers-and-version-constraints-lab.zip",
+      "at": "2026-11-29T20:06:00.559Z"
+    },
+    "296e09b3332c501e8e2e09adf4472a7fec5af59fe4c77b1dec36ceed747dc3ee": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/9234456a-7965-4bd3-bd6d-412655ebc2d3/the-dependency-lock-file-lab.zip",
+      "name": "the-dependency-lock-file-lab.zip",
+      "at": "2026-11-29T20:06:01.717Z"
+    },
+    "bfb16bb35a79b08e2e849495d50c515731a4c018f22b684f406eafb006fb8ce5": {
+      "kind": "video",
+      "assetId": "092276b5-36f1-4ce1-95ec-f6f5e01916c2",
+      "name": "input-variables-types-and-tfvars-files.mp4",
+      "at": "2026-11-29T20:06:13.112Z"
+    },
+    "f07cc066dab50852e3ccf89258d1192ab8c8b00508ba7ad0313f284289e3a698": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/b51f762b-8c4b-4f3c-8d1f-238a0be01b71/input-variables-types-and-tfvars-files-slides.pdf",
+      "name": "input-variables-types-and-tfvars-files-slides.pdf",
+      "at": "2026-11-29T20:06:14.051Z"
+    },
+    "5ed94d336d250b4b919c6eda066b8022220b7136d9d0f7b14c7265c708bdbfb2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/6251d7e2-7f74-49a1-b50f-9d37c654a3c9/input-variables-types-and-tfvars-files-lab.zip",
+      "name": "input-variables-types-and-tfvars-files-lab.zip",
+      "at": "2026-11-29T20:06:14.324Z"
+    },
+    "82080efc023f93ffafff808b14956859ae085f1755ba2735d538fbcfc3121842": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/84bb91e1-273d-4dd1-90d4-c70b6c42f653/locals-name-an-expression-once-lab.zip",
+      "name": "locals-name-an-expression-once-lab.zip",
+      "at": "2026-11-29T20:06:15.478Z"
+    },
+    "aa830d889f2d886d2ee5f9f7bbee554ca737cce221530ff2b934b3c789d36c5f": {
+      "kind": "video",
+      "assetId": "b33b4922-46a6-4ce7-81d0-bac768d433c3",
+      "name": "string-number-and-bool-variables.mp4",
+      "at": "2026-11-29T20:06:24.136Z"
+    },
+    "71fed8b2c551a164be5b3b933bdb186adcfdc0368b35a174899ccdb15293d702": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/0d9b1fe2-5085-4e80-806c-40c70e56eb23/string-number-and-bool-variables-slides.pdf",
+      "name": "string-number-and-bool-variables-slides.pdf",
+      "at": "2026-11-29T20:06:24.964Z"
+    },
+    "e4c8e69b655431856a8ac318588343a96a9a053332d051156bca18222a737e88": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/41f3203c-86c5-40ee-8bce-d7b912b6a564/string-number-and-bool-variables-lab.zip",
+      "name": "string-number-and-bool-variables-lab.zip",
+      "at": "2026-11-29T20:06:25.232Z"
     }
   },
   "courseId": "133e7748-a408-4985-99f9-e4c2e1e39464",
@@ -312,27 +461,42 @@
     "c460f86c-f6f2-428f-a736-330d8e844b16": "154df0a3adca8ccf14207f590fbae7710db8215a01fb596f6e25227c61e4be8a",
     "1e28859e-97e9-4d6e-be62-cb59845687c0": "e2e0b5984f915019c525af4864fbde433d07b22270b43016192a7cfb4ead3826",
     "a39673a5-0646-4d74-b1e6-c1d54d7eeb9a": "28212ad9cf59c3b1af9dc8cc0911958c3490a12af6256528445c2f4399d97201",
-    "08933f75-1c27-4b84-ade1-2c78262685f0": "7e7a600d914f88785eaad456c673c4b88d11121e624206e3a014764be743e351"
+    "08933f75-1c27-4b84-ade1-2c78262685f0": "7e7a600d914f88785eaad456c673c4b88d11121e624206e3a014764be743e351",
+    "e26b0de0-325d-4471-be75-6798f65346d2": "4e09c2649938ca6589e71ce555fcdd06e2bb7af0bdc519db2b8cc3e82302b733",
+    "99968414-a228-452c-b807-7dc464c950c9": "27ca7223e27e1fb46573088363c4be00825e34e3b31e18259564a91e403f8f9a",
+    "84982754-1ba6-43ae-946f-d8fb82c83592": "779fcfb6dd5e912b6b20708d7e759cc1d3f3d6b23eb25200de181e3d4749cbc1",
+    "092276b5-36f1-4ce1-95ec-f6f5e01916c2": "94e6c7c2aca104893db3603bb88a98e4947874a3da055b14273ff5743b0c7632",
+    "b33b4922-46a6-4ce7-81d0-bac768d433c3": "4d59b1dde17233bbc1f725c31c0c200a3a6b7e18441e3b4d66ce5f5f99ffcc48"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
-    "27-terraform-shared/01-tf-click-ops-to-code#labs": "56854db9d06e16041f0625c790bbdb44246fe2d8288db5dd9fc59073f62a80f9",
+    "27-terraform-shared/01-tf-click-ops-to-code#labs": "5991f7c9b841b2a00d057bd34fa05a9d5e2dc187c460ca615821e854e87c5843",
     "27-terraform-shared/02-tf-what-is-iac#slides": "ac3da9e74fccd32dc918c797c3d349ce2397a76f85d603130662d42c398b2de8",
-    "27-terraform-shared/02-tf-what-is-iac#labs": "78104afdbb8e77926a8d05c20280a0435a565be63256551d86c72e4e5648f632",
+    "27-terraform-shared/02-tf-what-is-iac#labs": "405aeb8eceb2c93cb618b9b117d713ec59c7c8855c5e8c2ed30bfbe680435e18",
     "27-terraform-shared/03-tf-iac-tools-compared#slides": "7efadafa8eaa9e8f3c670f57fa06f2eee8c4d3dc6f558daff83b3c395d0cf328",
-    "27-terraform-shared/03-tf-iac-tools-compared#labs": "55605ec0a705bfbc0d78b1f54f08858f4d87fccf6b6075a56249ec00229c38bd",
+    "27-terraform-shared/03-tf-iac-tools-compared#labs": "6bbed63d75a8d053a79b227008ba0f255fc3da570f95071cd009003160d3037d",
     "27-terraform-shared/04-tf-vs-code-terraform-extensions#slides": "d5dd94c63132a8c6378c8258f5b429a118486a7a97725f876942c6a271464402",
-    "27-terraform-shared/04-tf-vs-code-terraform-extensions#labs": "1a3487db9b4b25ff687bb49fc7a4899d5e9ed3fe3b8322b608465737f42d00d2",
+    "27-terraform-shared/04-tf-vs-code-terraform-extensions#labs": "fe15b01bce4f5b13cbbdf47a1770347d941cedbaa31b38013fa1d2023817256c",
     "27-terraform-shared/05-tf-install-terraform-right-way#slides": "65fe3ab1502f3e09fdf25cc976057c11c7057d62073e75767c8bf15a078022a0",
-    "27-terraform-shared/05-tf-install-terraform-right-way#labs": "dc24c3060f83c7ad3bfe39412202c96c904df20bd17d8f737633bcc476fae002",
+    "27-terraform-shared/05-tf-install-terraform-right-way#labs": "e815a52fadefe875880ff69c862bb864b053ce50e335aa880d17da84cdcb1652",
     "27-terraform-shared/07-tf-core-workflow#slides": "02c1049bc7de432f77ea64c7331d6d4ee175b92be35d3e968b4de492f1144d17",
-    "27-terraform-shared/07-tf-core-workflow#labs": "828591b7a1935dc0e1842a0ea2de2fb5a6d6d5331cecb2e2cead165f6f2f1c01",
+    "27-terraform-shared/07-tf-core-workflow#labs": "d6f9b2a9a4c1c9331a36db7d907581b54fbe3e099ff33da2169919e0df258b94",
     "27-terraform-shared/09-tf-terraform-files-project-layout#slides": "96d7c1f09025c9faaf9164dbc4d56d9276c7b81f04599222b54ccbdf57f39eea",
-    "27-terraform-shared/09-tf-terraform-files-project-layout#labs": "327e09ec3ace758424ff418017a16dfc3d6783ef9271b9a112347b7f2644a187",
+    "27-terraform-shared/09-tf-terraform-files-project-layout#labs": "67449c1cc4f4f32e1bd3db10c2a80dad816379bb92d10d7e988c527617c08713",
     "27-terraform-shared/10-tf-dependency-lock-file#slides": "9f0732cc4e7ed0be30bef7927cdd736bb0e6fbd6ef03094e07cbf05e9ab264c7",
-    "27-terraform-shared/10-tf-dependency-lock-file#labs": "8d5b292a3805606a7849327bb08dd2d83b8d7f3f5d14a2fb71995fb47bba447e",
+    "27-terraform-shared/10-tf-dependency-lock-file#labs": "296e09b3332c501e8e2e09adf4472a7fec5af59fe4c77b1dec36ceed747dc3ee",
     "27-terraform-shared/13-tf-locals#slides": "bdab15d02e7f6ac0f134390688cceb95fd25a188febc00bac8052fb8bc006ef3",
-    "27-terraform-shared/13-tf-locals#labs": "4ce55d57ea7cd6b427bdd1ed9ef44c4c3762f286b63aa914697896ee199b51c4"
+    "27-terraform-shared/13-tf-locals#labs": "82080efc023f93ffafff808b14956859ae085f1755ba2735d538fbcfc3121842",
+    "27-terraform-shared/06-tf-hcl#slides": "75a74a7c2257820932faa23238e3c85048128e3f8c1c02b79482f59dbff7df5e",
+    "27-terraform-shared/06-tf-hcl#labs": "c3a13543449a243aa75059d92e33b7a6e202a7dd8ce4146e1d1b0155a1abc86e",
+    "27-terraform-shared/08-tf-comments-code-style#slides": "b0da96bb372f2d1d42db8d803d7bff884287cd9d939cf27894be4e37004a5223",
+    "27-terraform-shared/08-tf-comments-code-style#labs": "56fbe9dfc1cac12c9793cf3a312755a509978c51e234247771c34f89e5100fab",
+    "29-terraform-aws/03-tfa-providers-version-constraints#slides": "3a8a7281cfaf36488598049462006dc81577f7e67ba064260245d454d9ebf07a",
+    "29-terraform-aws/03-tfa-providers-version-constraints#labs": "678bd248a566dce3cb9d28031ad267781190996d5c755d0881f5ac11dce08916",
+    "27-terraform-shared/12-tf-input-variables-types-tfvars-files#slides": "f07cc066dab50852e3ccf89258d1192ab8c8b00508ba7ad0313f284289e3a698",
+    "27-terraform-shared/12-tf-input-variables-types-tfvars-files#labs": "5ed94d336d250b4b919c6eda066b8022220b7136d9d0f7b14c7265c708bdbfb2",
+    "27-terraform-shared/14-tf-string-number-bool-variables#slides": "71fed8b2c551a164be5b3b933bdb186adcfdc0368b35a174899ccdb15293d702",
+    "27-terraform-shared/14-tf-string-number-bool-variables#labs": "e4c8e69b655431856a8ac318588343a96a9a053332d051156bca18222a737e88"
   },
   "quizFiles": {
     "27-terraform-shared/01-tf-click-ops-to-code": "8c894d8b9cbd511531bf852959d12e091722034c361e781de09f6226a66c4b71",
@@ -343,6 +507,11 @@
     "27-terraform-shared/07-tf-core-workflow": "66c9f27ea28e3ac77451f9b2453170d29c9f51918dbda2f4400875dd4e326391",
     "27-terraform-shared/09-tf-terraform-files-project-layout": "19a77adfc73c24cda66009796e71619576faf1728425c652e852a413007d6a00",
     "27-terraform-shared/10-tf-dependency-lock-file": "6f3a8c39bafc263a08ed4dda089c96980dd0fa7bc82be49d6bd714e960f478ec",
-    "27-terraform-shared/13-tf-locals": "b5baafa4fb71523f4292b0a36c82ea7e96d225c6f720f482020618b5081a5b79"
+    "27-terraform-shared/13-tf-locals": "b5baafa4fb71523f4292b0a36c82ea7e96d225c6f720f482020618b5081a5b79",
+    "27-terraform-shared/06-tf-hcl": "52ad07768dbe042d75d2fbb3a123c89f860868690c073d778d0f1a9b4c8e030e",
+    "27-terraform-shared/08-tf-comments-code-style": "e9bed83e20f96387a3a3e8f25b03047ce0e81193e84a1512b01474c9eef03166",
+    "29-terraform-aws/03-tfa-providers-version-constraints": "3b1d13da17708c53c6ce48b6e5232e4ce929a3708cc54767866697d2a79f325a",
+    "27-terraform-shared/12-tf-input-variables-types-tfvars-files": "4fdfb1666dd2c0fa5fe32e5b8c2f5187839e03086c5f4e069dc68f1ed92904c2",
+    "27-terraform-shared/14-tf-string-number-bool-variables": "971e575a4d8fd267b553a547c95a50919b67ce02c8585f0ae659af5b247d138e"
   }
 }

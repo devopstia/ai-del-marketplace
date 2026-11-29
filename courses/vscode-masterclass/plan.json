@@ -34,6 +34,14 @@
       "title": "Start here",
       "lessons": [
         {
+          "folder": "22-vscode/00-vsc-00-course-intro",
+          "title": "Welcome: what you'll learn in the VS Code Masterclass",
+          "summary": "A tour of the VS Code window for DevOps and AI work, what each module covers, the materials you get, and who the course is for.",
+          "preview": true,
+          "short": "Course introduction",
+          "role": "intro"
+        },
+        {
           "folder": "22-vscode/01-vsc-01-why-vscode",
           "title": "Why VS Code is the DevOps engineer's editor",
           "short": "Why VS Code",

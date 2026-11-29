@@ -3037,7 +3037,8 @@
       "at": "2026-11-29T19:54:03.093Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "vscode-masterclass"
       ]
     },
     "8bf70102374379247b610c5a09b157c23c9b052764e5a7e1f91229e982b31922": {
@@ -3047,7 +3048,8 @@
       "at": "2026-11-29T19:54:10.767Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "intro-ai-for-devops"
       ]
     },
     "cab23c9699e1e06adf7ae566240894de8caba658c9d49595cde9d66cca9ba265": {
@@ -3057,7 +3059,11 @@
       "at": "2026-11-29T19:54:19.915Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure",
+        "devsecops-aws",
+        "devsecops-azure"
       ]
     },
     "dadf1c9aba80b0797901c783ebf5c9868b4b5576fef1fd5684ef98eda4d69245": {
@@ -3067,7 +3073,10 @@
       "at": "2026-11-29T19:54:28.268Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "n8n-automation",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "5dbb7fa95d62e5d6ee3920143b98f5d45c2e7a3811ed56756a745712edb8d280": {
@@ -3077,7 +3086,12 @@
       "at": "2026-11-29T19:55:16.319Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "n8n-automation",
+        "aiops-aws",
+        "aiops-azure",
+        "devsecops-aws",
+        "devsecops-azure"
       ],
       "status": "ready"
     },
@@ -3088,7 +3102,12 @@
       "at": "2026-11-29T19:55:18.466Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "n8n-automation",
+        "aiops-aws",
+        "aiops-azure",
+        "devsecops-aws",
+        "devsecops-azure"
       ]
     },
     "ba8a5b37879767e5445f59bf7b3c2d9e3a4f3765458761e202cdb1c516b80e4e": {
@@ -3098,7 +3117,12 @@
       "at": "2026-11-29T19:55:19.258Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "n8n-automation",
+        "aiops-aws",
+        "aiops-azure",
+        "devsecops-aws",
+        "devsecops-azure"
       ]
     },
     "083f8f2065941ac554e046bf6a81b4f4a1a15d8d02484efffa227c4a9fa44d71": {
@@ -3108,7 +3132,8 @@
       "at": "2026-11-29T19:55:59.082Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "n8n-automation"
       ],
       "status": "ready"
     },
@@ -3119,7 +3144,8 @@
       "at": "2026-11-29T19:56:00.890Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "n8n-automation"
       ]
     },
     "fbb7720f90314962d9dc607c24e203a483f7e25f51ea155b29cc3049bde0695b": {
@@ -3129,7 +3155,8 @@
       "at": "2026-11-29T19:56:01.956Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "n8n-automation"
       ]
     },
     "b5ba66bba4460df801e6334454aa6e6eeb5bea57c8e637287b157035786a919a": {
@@ -3139,7 +3166,8 @@
       "at": "2026-11-29T19:56:04.760Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "n8n-automation"
       ]
     },
     "dbf3fcdbef1da693d20c5fe8337ecdf155695a480448f9aea5e32f6d70d32f63": {
@@ -3149,7 +3177,10 @@
       "at": "2026-11-29T19:56:07.205Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "n8n-automation",
+        "devsecops-aws",
+        "devsecops-azure"
       ]
     },
     "49c340ce2f7f0183320280785bfb91e9221af4f5873a338f69a8d215b908c961": {
@@ -3159,7 +3190,9 @@
       "at": "2026-11-29T19:56:11.801Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "agents-cli",
+        "prep-aip-c01"
       ]
     },
     "335e49aa0ea3e2e9b55f130a4acbcf49628999dce9ab95dca9facc588babd7b2": {
@@ -3169,7 +3202,9 @@
       "at": "2026-11-29T19:56:14.596Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "133da56ff9c3d19996341053cfefbc0012b656112c21e519ad186449c26f2b98": {
@@ -3178,7 +3213,10 @@
       "name": "deploy-your-first-model-in-microsoft-foundry-lab.zip",
       "at": "2026-11-29T19:56:40.233Z",
       "courses": [
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "aiops-azure",
+        "devsecops-azure",
+        "prep-ai-901"
       ]
     },
     "564d39a99b7883f6a9a0a3a5dafd97fee01f6dcd57ceeccbe906616b560b39f3": {
@@ -3187,7 +3225,650 @@
       "name": "build-a-rag-system-on-azure-with-terraform-lab.zip",
       "at": "2026-11-29T19:56:48.228Z",
       "courses": [
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "prep-ai-103"
+      ]
+    },
+    "b648c562fe50ee561c812d0bc74fd1028d5ce0f6080f4b8cd3285341455efbc1": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/efecdcdd-361f-4357-91b5-21c98b746f8d/errors-retries-and-debugging-lab.zip",
+      "name": "deploy-n8n-and-mattermost-with-docker-compose-lab.zip",
+      "at": "2026-11-29T19:57:31.839Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "0a3c1fa96205cad49688bdd88afa5207349606a7b8dbdaec34f1fb5d5df774b9": {
+      "kind": "video",
+      "assetId": "cd026e7f-25e7-4dff-a207-27d7f261429b",
+      "name": "chat-assistant-or-ai-agent-the-info-desk-and-the-travel-agent.mp4",
+      "at": "2026-11-29T19:58:53.877Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "ready"
+    },
+    "f56de3f4306bc8d76ed155175b3f3d32978164a6150ed2045df370e95e28b579": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/965fc28c-5989-45ab-af72-20bdfd45e6cd/chat-assistant-or-ai-agent-the-info-desk-and-the-travel-agent-slides.pdf",
+      "name": "chat-assistant-or-ai-agent-the-info-desk-and-the-travel-agent-slides.pdf",
+      "at": "2026-11-29T19:58:54.677Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ]
+    },
+    "eef8f835bbe9327ce0a42f798160908b931df783fab2dfb2ba95aac1b23e80e4": {
+      "kind": "video",
+      "assetId": "ae6ad174-8688-4526-9ec0-e4b544b07bf4",
+      "name": "what-never-to-type-into-an-ai-id-numbers-passwords-bank-and-health-details.mp4",
+      "at": "2026-11-29T19:59:25.573Z",
+      "courses": [
+        "aie-2-safety"
+      ],
+      "status": "ready"
+    },
+    "712804f36bc456811b696aa00af5059d8c8ce0f28cb94aef263ff4a47719d67c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/95d3942b-c648-42e6-b4ee-d8e557d8826e/what-never-to-type-into-an-ai-id-numbers-passwords-bank-and-health-details-slides.pdf",
+      "name": "what-never-to-type-into-an-ai-id-numbers-passwords-bank-and-health-details-slides.pdf",
+      "at": "2026-11-29T19:59:26.392Z",
+      "courses": [
+        "aie-2-safety"
+      ]
+    },
+    "fbe28486797bb4aeecaa0fde561e947559f16625d810c070916167e667043e23": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/14995d80-4e97-407d-b7d3-de412bde8afb/what-never-to-type-into-an-ai-id-numbers-passwords-bank-and-health-details-ai-safety-checklist-pdf-a4.pdf",
+      "name": "what-never-to-type-into-an-ai-id-numbers-passwords-bank-and-health-details-ai-safety-checklist-pdf-a4.pdf",
+      "at": "2026-11-29T19:59:26.685Z",
+      "courses": [
+        "aie-2-safety"
+      ]
+    },
+    "642ce8eb689dc3724f934f2ffad1365939aa179b1af357d04b324f2a4bb2464f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/48a44c4b-5822-44d4-afc5-c33f5b9d306a/what-never-to-type-into-an-ai-id-numbers-passwords-bank-and-health-details-ai-safety-checklist-pdf-letter.pdf",
+      "name": "what-never-to-type-into-an-ai-id-numbers-passwords-bank-and-health-details-ai-safety-checklist-pdf-letter.pdf",
+      "at": "2026-11-29T19:59:27.030Z",
+      "courses": [
+        "aie-2-safety"
+      ]
+    },
+    "2979710394670a634c5c980f9919c0f08f29a7ba36fc645abbc5310cb37cea85": {
+      "kind": "video",
+      "assetId": "facbf903-e0b7-4ec2-9669-5885a683b18f",
+      "name": "checking-an-answer-when-youre-not-an-expert.mp4",
+      "at": "2026-11-29T19:59:49.282Z",
+      "courses": [
+        "aie-2-safety"
+      ],
+      "status": "ready"
+    },
+    "d111341e9499e30326d43d0a9136f681ac2b16029dd1f9b539046b7e776b9b8c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/de2302f4-4d56-4eb9-9da2-285356db7541/checking-an-answer-when-youre-not-an-expert-slides.pdf",
+      "name": "checking-an-answer-when-youre-not-an-expert-slides.pdf",
+      "at": "2026-11-29T19:59:50.181Z",
+      "courses": [
+        "aie-2-safety"
+      ]
+    },
+    "b541efae35fa867af179bb345be24d32c49efc4257809c7402b814f3675e4d85": {
+      "kind": "video",
+      "assetId": "f5c9893d-2b27-47cd-8d4d-220cd7d6e56a",
+      "name": "fake-voices-and-videos-how-to-spot-them-and-a-family-code-word.mp4",
+      "at": "2026-11-29T20:00:19.590Z",
+      "courses": [
+        "aie-2-safety"
+      ],
+      "status": "ready"
+    },
+    "9ba30ad31c6e951226bd05dca23ef4e1452e8f97940604120ed7eb79f76b4a07": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/d321c15d-206e-4874-bd36-dcc16380753d/fake-voices-and-videos-how-to-spot-them-and-a-family-code-word-slides.pdf",
+      "name": "fake-voices-and-videos-how-to-spot-them-and-a-family-code-word-slides.pdf",
+      "at": "2026-11-29T20:00:20.664Z",
+      "courses": [
+        "aie-2-safety"
+      ]
+    },
+    "4b78318776ff0e9df80858bec1bc8599335db77d72f83a1f18888ea73198e12f": {
+      "kind": "video",
+      "assetId": "412f3c9f-c321-4ce8-be26-1a9ee58a0eaa",
+      "name": "ai-scams-investment-bots-fake-support-urgent-messages.mp4",
+      "at": "2026-11-29T20:00:49.185Z",
+      "courses": [
+        "aie-2-safety"
+      ],
+      "status": "ready"
+    },
+    "ebe19fbbc9fa4a1e2b3828d938a478ac8240c4e41d618a944c9d618d8d48ea37": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/b9d5d34c-b597-48e9-9712-45ba3c187857/ai-scams-investment-bots-fake-support-urgent-messages-slides.pdf",
+      "name": "ai-scams-investment-bots-fake-support-urgent-messages-slides.pdf",
+      "at": "2026-11-29T20:00:50.324Z",
+      "courses": [
+        "aie-2-safety"
+      ]
+    },
+    "6e52d33ea122794377174808b31fead04c1f075b4c8bb71ecdb85a0a3990efd0": {
+      "kind": "video",
+      "assetId": "a595a5d7-6257-4117-8314-eff44f564b3a",
+      "name": "using-ai-honestly-at-school-and-at-work.mp4",
+      "at": "2026-11-29T20:01:16.023Z",
+      "courses": [
+        "aie-2-safety"
+      ],
+      "status": "ready"
+    },
+    "dee728c0a89e425899e54324a09a7f0654abd0d7dd8957237f08af6bd4628f2a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/4fa20a81-68db-4ca0-82e2-e5d4fd43de75/using-ai-honestly-at-school-and-at-work-slides.pdf",
+      "name": "using-ai-honestly-at-school-and-at-work-slides.pdf",
+      "at": "2026-11-29T20:01:16.971Z",
+      "courses": [
+        "aie-2-safety"
+      ]
+    },
+    "44798853f60bff11ca101358313271c9e39744a1d2e8bacab4d181d58d3f3620": {
+      "kind": "video",
+      "assetId": "e965539a-78a3-40bc-8beb-eb81b8213f9e",
+      "name": "children-and-family-a-few-simple-rules.mp4",
+      "at": "2026-11-29T20:01:41.737Z",
+      "courses": [
+        "aie-2-safety"
+      ],
+      "status": "ready"
+    },
+    "06ebb326dcf479381c4f6202dd061ce15c13b079e771816913ad180207053423": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/8f990803-0919-4fe1-934a-f324221a86ec/children-and-family-a-few-simple-rules-slides.pdf",
+      "name": "children-and-family-a-few-simple-rules-slides.pdf",
+      "at": "2026-11-29T20:01:42.900Z",
+      "courses": [
+        "aie-2-safety"
+      ]
+    },
+    "2ccbae6862bfe235e626823287f4440acaad5ed0ae93d31e7035bf85e01f23a0": {
+      "kind": "video",
+      "assetId": "0eed0b8c-bc5a-4ec9-9ad5-581e23ba12fd",
+      "name": "what-security-means-with-everyday-examples.mp4",
+      "at": "2026-11-29T20:02:16.837Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "a88a6cf29d58b6bd3cc71962e90b2e5a3b1ae8bbbe02d5d91d2d679445f84b75": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/cec1d30e-c3ed-4798-9fb0-19db3e21ddad/what-security-means-with-everyday-examples-slides.pdf",
+      "name": "what-security-means-with-everyday-examples-slides.pdf",
+      "at": "2026-11-29T20:02:17.935Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "5f84139d8bd30898b8cd6784d1ce8f67c68bea5cdbb49073ae23b2df0686c83f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/4a5eaf9d-8ab1-4f35-875e-0a58378aa7d3/what-security-means-with-everyday-examples-security-glossary-pdf-a4.pdf",
+      "name": "what-security-means-with-everyday-examples-security-glossary-pdf-a4.pdf",
+      "at": "2026-11-29T20:02:18.267Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "f72c784c03afe4fff130863386fe4b31579c4e4228239c5319c2d5b041dec3ac": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/9e3d2720-4c45-48c8-b79d-79ef032bed44/what-security-means-with-everyday-examples-security-glossary-pdf-letter.pdf",
+      "name": "what-security-means-with-everyday-examples-security-glossary-pdf-letter.pdf",
+      "at": "2026-11-29T20:02:18.608Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "57821b51e5ed56afada256adc3b2ce465dee291546dca9bc505b9874843eb9ab": {
+      "kind": "video",
+      "assetId": "a19d081c-8158-41be-9e4a-048c1cf1ba6d",
+      "name": "keep-it-private-correct-and-available.mp4",
+      "at": "2026-11-29T20:03:15.601Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "32ae5df483ef568b6c48bd9a108049b58773742dd82575f60b4d3aa04904539f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/fd2dc8ff-96f4-40e8-ad18-8cd020afc9b4/keep-it-private-correct-and-available-slides.pdf",
+      "name": "keep-it-private-correct-and-available-slides.pdf",
+      "at": "2026-11-29T20:03:17.465Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "3767f2832ce81270c1164868f1165dd6e6bdd22752236f2a8c974ff0ba22b58c": {
+      "kind": "video",
+      "assetId": "f5e4d245-b555-44fd-97db-5930ca31b3b0",
+      "name": "threats-weaknesses-and-risks-whats-the-difference.mp4",
+      "at": "2026-11-29T20:04:23.979Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "fc9c5f419f1eddc14953297376100ef0a37d6d7fcae0060108d7c72ddf12ea95": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/8b0b50e2-a9bf-4729-8b5d-90325a4742df/threats-weaknesses-and-risks-whats-the-difference-slides.pdf",
+      "name": "threats-weaknesses-and-risks-whats-the-difference-slides.pdf",
+      "at": "2026-11-29T20:04:25.075Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "c1b360443cd761d53b1908696a188793252087996e489e0db4cad74318c6bb3b": {
+      "kind": "video",
+      "assetId": "ad76f6cb-003d-4b0d-9c1a-2543d102b0f8",
+      "name": "from-idea-to-app-where-devsecops-adds-safety-at-every-step.mp4",
+      "at": "2026-11-29T20:04:52.193Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "064e496a1748c624c37490acfa024ae2b6faa0a6e022ec789f60e3aaa3385908": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/7761433e-e57c-41a1-8267-3dcda30559f3/from-idea-to-app-where-devsecops-adds-safety-at-every-step-slides.pdf",
+      "name": "from-idea-to-app-where-devsecops-adds-safety-at-every-step-slides.pdf",
+      "at": "2026-11-29T20:04:53.474Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "5991f7c9b841b2a00d057bd34fa05a9d5e2dc187c460ca615821e854e87c5843": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/737253bf-e22c-40e0-8a58-9b249220fbf8/from-click-ops-to-code-how-infrastructure-used-to-be-managed-lab.zip",
+      "name": "from-click-ops-to-code-how-infrastructure-used-to-be-managed-lab.zip",
+      "at": "2026-11-29T20:04:57.539Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "405aeb8eceb2c93cb618b9b117d713ec59c7c8855c5e8c2ed30bfbe680435e18": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/83ebd47f-e2f4-475c-b3e2-6b2c0ef0c2ea/what-infrastructure-as-code-is-and-why-it-pays-off-lab.zip",
+      "name": "what-infrastructure-as-code-is-and-why-it-pays-off-lab.zip",
+      "at": "2026-11-29T20:04:58.459Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "6bbed63d75a8d053a79b227008ba0f255fc3da570f95071cd009003160d3037d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/d13e5baf-4716-4b4a-9258-050576cf949c/iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi-lab.zip",
+      "name": "iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi-lab.zip",
+      "at": "2026-11-29T20:04:59.655Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "fe15b01bce4f5b13cbbdf47a1770347d941cedbaa31b38013fa1d2023817256c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/f81d4e4b-fc7d-4e68-a70d-f958c10cc598/vs-code-and-the-terraform-extensions-lab.zip",
+      "name": "vs-code-and-the-terraform-extensions-lab.zip",
+      "at": "2026-11-29T20:05:00.470Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "e815a52fadefe875880ff69c862bb864b053ce50e335aa880d17da84cdcb1652": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/6284d5d8-6901-4a36-8d24-bb460cc455cd/install-terraform-the-right-way-versions-tfenv-and-docker-lab.zip",
+      "name": "install-terraform-the-right-way-versions-tfenv-and-docker-lab.zip",
+      "at": "2026-11-29T20:05:01.246Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "10b35cffc22007b88d73575814aacc1edda10b1c6aa3ac687f47415fcb603eb9": {
+      "kind": "video",
+      "assetId": "e26b0de0-325d-4471-be75-6798f65346d2",
+      "name": "hcl-blocks-arguments-and-resources.mp4",
+      "at": "2026-11-29T20:05:21.700Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "75a74a7c2257820932faa23238e3c85048128e3f8c1c02b79482f59dbff7df5e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/4551002a-50f8-44eb-b6d5-5f16d973669f/hcl-blocks-arguments-and-resources-slides.pdf",
+      "name": "hcl-blocks-arguments-and-resources-slides.pdf",
+      "at": "2026-11-29T20:05:22.778Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "c3a13543449a243aa75059d92e33b7a6e202a7dd8ce4146e1d1b0155a1abc86e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/dde96d96-2c92-49b6-8859-f511ff4c6d29/hcl-blocks-arguments-and-resources-lab.zip",
+      "name": "hcl-blocks-arguments-and-resources-lab.zip",
+      "at": "2026-11-29T20:05:23.025Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "d6f9b2a9a4c1c9331a36db7d907581b54fbe3e099ff33da2169919e0df258b94": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/573d8689-6a10-4d73-87aa-af71d9d39aac/the-core-workflow-init-fmt-validate-plan-apply-destroy-lab.zip",
+      "name": "the-core-workflow-init-fmt-validate-plan-apply-destroy-lab.zip",
+      "at": "2026-11-29T20:05:24.452Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "7bc00ab85f13e88c83b888f116a6e50fbe2533bfc2c56047e51b669a5607d669": {
+      "kind": "video",
+      "assetId": "99968414-a228-452c-b807-7dc464c950c9",
+      "name": "comments-and-code-style.mp4",
+      "at": "2026-11-29T20:05:34.124Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "b0da96bb372f2d1d42db8d803d7bff884287cd9d939cf27894be4e37004a5223": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/e279eb76-cef6-4b53-8e5d-db50f5f0b223/comments-and-code-style-slides.pdf",
+      "name": "comments-and-code-style-slides.pdf",
+      "at": "2026-11-29T20:05:35.023Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "56fbe9dfc1cac12c9793cf3a312755a509978c51e234247771c34f89e5100fab": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/5549ed91-21e6-4af6-9731-fa49e830fac1/comments-and-code-style-lab.zip",
+      "name": "comments-and-code-style-lab.zip",
+      "at": "2026-11-29T20:05:35.300Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "67449c1cc4f4f32e1bd3db10c2a80dad816379bb92d10d7e988c527617c08713": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/2024e8d6-09df-484f-a646-1f79fcf8036c/terraform-files-and-project-layout-lab.zip",
+      "name": "terraform-files-and-project-layout-lab.zip",
+      "at": "2026-11-29T20:05:36.481Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "7ae2d15c96c49ea06fce136a279d816103c2c145f5418143bb9471f66c883c4c": {
+      "kind": "video",
+      "assetId": "84982754-1ba6-43ae-946f-d8fb82c83592",
+      "name": "providers-and-version-constraints.mp4",
+      "at": "2026-11-29T20:05:59.124Z",
+      "courses": [
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "3a8a7281cfaf36488598049462006dc81577f7e67ba064260245d454d9ebf07a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/af05cdad-4d0a-4d2b-bb5a-394cc9f39cab/providers-and-version-constraints-slides.pdf",
+      "name": "providers-and-version-constraints-slides.pdf",
+      "at": "2026-11-29T20:06:00.297Z",
+      "courses": [
+        "terraform-aws"
+      ]
+    },
+    "678bd248a566dce3cb9d28031ad267781190996d5c755d0881f5ac11dce08916": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/c77a5920-beb3-448c-9270-53a45c818656/providers-and-version-constraints-lab.zip",
+      "name": "providers-and-version-constraints-lab.zip",
+      "at": "2026-11-29T20:06:00.565Z",
+      "courses": [
+        "terraform-aws"
+      ]
+    },
+    "296e09b3332c501e8e2e09adf4472a7fec5af59fe4c77b1dec36ceed747dc3ee": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/9234456a-7965-4bd3-bd6d-412655ebc2d3/the-dependency-lock-file-lab.zip",
+      "name": "the-dependency-lock-file-lab.zip",
+      "at": "2026-11-29T20:06:01.720Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "bfb16bb35a79b08e2e849495d50c515731a4c018f22b684f406eafb006fb8ce5": {
+      "kind": "video",
+      "assetId": "092276b5-36f1-4ce1-95ec-f6f5e01916c2",
+      "name": "input-variables-types-and-tfvars-files.mp4",
+      "at": "2026-11-29T20:06:13.115Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "f07cc066dab50852e3ccf89258d1192ab8c8b00508ba7ad0313f284289e3a698": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/b51f762b-8c4b-4f3c-8d1f-238a0be01b71/input-variables-types-and-tfvars-files-slides.pdf",
+      "name": "input-variables-types-and-tfvars-files-slides.pdf",
+      "at": "2026-11-29T20:06:14.052Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "5ed94d336d250b4b919c6eda066b8022220b7136d9d0f7b14c7265c708bdbfb2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/6251d7e2-7f74-49a1-b50f-9d37c654a3c9/input-variables-types-and-tfvars-files-lab.zip",
+      "name": "input-variables-types-and-tfvars-files-lab.zip",
+      "at": "2026-11-29T20:06:14.325Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "82080efc023f93ffafff808b14956859ae085f1755ba2735d538fbcfc3121842": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/84bb91e1-273d-4dd1-90d4-c70b6c42f653/locals-name-an-expression-once-lab.zip",
+      "name": "locals-name-an-expression-once-lab.zip",
+      "at": "2026-11-29T20:06:15.480Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "aa830d889f2d886d2ee5f9f7bbee554ca737cce221530ff2b934b3c789d36c5f": {
+      "kind": "video",
+      "assetId": "b33b4922-46a6-4ce7-81d0-bac768d433c3",
+      "name": "string-number-and-bool-variables.mp4",
+      "at": "2026-11-29T20:06:24.138Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "71fed8b2c551a164be5b3b933bdb186adcfdc0368b35a174899ccdb15293d702": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/0d9b1fe2-5085-4e80-806c-40c70e56eb23/string-number-and-bool-variables-slides.pdf",
+      "name": "string-number-and-bool-variables-slides.pdf",
+      "at": "2026-11-29T20:06:24.967Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "e4c8e69b655431856a8ac318588343a96a9a053332d051156bca18222a737e88": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/41f3203c-86c5-40ee-8bce-d7b912b6a564/string-number-and-bool-variables-lab.zip",
+      "name": "string-number-and-bool-variables-lab.zip",
+      "at": "2026-11-29T20:06:25.234Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "f01aa88207aff8518536092ce0341a3c22d5a86034a81138e428ea3d51243f98": {
+      "kind": "video",
+      "assetId": "84d048a5-7f94-4700-9a8b-cda597a7e57e",
+      "name": "evaluate-a-rag-app-retrieval-and-faithfulness-with-ragas.mp4",
+      "at": "2026-11-29T20:07:15.966Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "2aad23ed04ad61ce103ecb06b54e295684257dc6c4d6618f41fc3fee3ebc526d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/77acdc20-bb59-421b-aa78-6dc332878154/evaluate-a-rag-app-retrieval-and-faithfulness-with-ragas-slides.pdf",
+      "name": "evaluate-a-rag-app-retrieval-and-faithfulness-with-ragas-slides.pdf",
+      "at": "2026-11-29T20:07:17.115Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "fcb94cec492a294014d1e04c7a954013b16ce328a7d557489878cae8fd5063be": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/8be0f68b-3e59-4791-a09f-63ee215a3b18/evaluate-a-rag-app-retrieval-and-faithfulness-with-ragas-lab.zip",
+      "name": "evaluate-a-rag-app-retrieval-and-faithfulness-with-ragas-lab.zip",
+      "at": "2026-11-29T20:07:17.388Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "2a80d36201ae9f6fb3e02ca771f1b4564272c49a3e25429200e5e9ae75ad1118": {
+      "kind": "video",
+      "assetId": "4d378cc0-b6f4-4daa-8157-6bb8c8f92b0a",
+      "name": "llm-observability-with-langfuse-and-opentelemetry-traces-tokens-latency-and-cost.mp4",
+      "at": "2026-11-29T20:07:41.587Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "ef021cda694b816b8b62f15058b35cef88a76374e4ae19d9225b8b1bafa7e796": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/68b5c696-fb9d-49e2-bfd1-395d1fce1d82/llm-observability-with-langfuse-and-opentelemetry-traces-tokens-latency-and-cost-slides.pdf",
+      "name": "llm-observability-with-langfuse-and-opentelemetry-traces-tokens-latency-and-cost-slides.pdf",
+      "at": "2026-11-29T20:07:43.303Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "79069cce6238f07e58ef22be9a565f82a131d013d70a8654612f6e5579e62895": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/b5f8a06c-6455-4991-bec2-77876806b5bd/llm-observability-with-langfuse-and-opentelemetry-traces-tokens-latency-and-cost-lab.zip",
+      "name": "llm-observability-with-langfuse-and-opentelemetry-traces-tokens-latency-and-cost-lab.zip",
+      "at": "2026-11-29T20:07:43.562Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "41bf3f867895b7f6af9643d2d6709876e79f5315ab6f85c6f2cf634c9878b283": {
+      "kind": "video",
+      "assetId": "7eb1e823-2cbd-44cb-8d0b-d0da7e254421",
+      "name": "control-llm-cost-and-keep-it-up-caching-rate-limits-retries-and-fallbacks.mp4",
+      "at": "2026-11-29T20:08:09.038Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "prep-aip-c01"
+      ],
+      "status": "ready"
+    },
+    "c5a9a1b9f7b685e7a97db28d0f73045c5464a5d6bc84bc6c0ec00df6e7362867": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/88b49bbb-0112-4d1f-ae27-060bab21dd85/control-llm-cost-and-keep-it-up-caching-rate-limits-retries-and-fallbacks-slides.pdf",
+      "name": "control-llm-cost-and-keep-it-up-caching-rate-limits-retries-and-fallbacks-slides.pdf",
+      "at": "2026-11-29T20:08:10.231Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "prep-aip-c01"
+      ]
+    },
+    "901e2f62f089e5c1e494198840edb84c89f5c5e8f96d4ebba45ac6d37f4fd609": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/a0c12e62-db80-4f84-8d39-c3a40c1402cc/control-llm-cost-and-keep-it-up-caching-rate-limits-retries-and-fallbacks-lab.zip",
+      "name": "control-llm-cost-and-keep-it-up-caching-rate-limits-retries-and-fallbacks-lab.zip",
+      "at": "2026-11-29T20:08:10.533Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "prep-aip-c01"
+      ]
+    },
+    "189bd1dd11b628a263f04709357a2b0393ce74b91c1805a8c873f1e88ba105f6": {
+      "kind": "video",
+      "assetId": "54779907-7e58-4f8a-9cb5-958f57b4a75b",
+      "name": "secure-an-llm-application-secrets-least-privilege-prompt-injection-pii-and-audit.mp4",
+      "at": "2026-11-29T20:08:47.208Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "8bd4930eba7978cb17c77a7de28a5e1663ab5f65be605be5334faa813ce0081e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/9b65a4ff-706c-498d-81a4-f09e64433739/secure-an-llm-application-secrets-least-privilege-prompt-injection-pii-and-audit-slides.pdf",
+      "name": "secure-an-llm-application-secrets-least-privilege-prompt-injection-pii-and-audit-slides.pdf",
+      "at": "2026-11-29T20:08:48.654Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "df257bbb9a9b4ddf5a593a5e7149dc8427888d395add508dc4181a2957fa75f9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/db7a1b2d-774c-47f0-83c3-c1350fa4b540/secure-an-llm-application-secrets-least-privilege-prompt-injection-pii-and-audit-lab.zip",
+      "name": "secure-an-llm-application-secrets-least-privilege-prompt-injection-pii-and-audit-lab.zip",
+      "at": "2026-11-29T20:08:48.908Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "e82355632dbdc52d4977bc348792785247f91b4473da9946a56c69e911cded64": {
+      "kind": "video",
+      "assetId": "206f13f1-1edf-4608-92d3-7442215b1ba0",
+      "name": "welcome-what-youll-learn-in-the-vs-code-masterclass.mp4",
+      "at": "2026-11-29T20:11:23.690Z",
+      "courses": [
+        "vscode-masterclass"
+      ],
+      "status": "ready"
+    },
+    "586610e9ed81da1d9065d02fd40ac611e405f839a43086fc477c5440a7ec9cb7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/c6d45976-d59a-436c-8a05-8b7802c4551c/resources/46dcb0aa-acc9-4b8c-86b5-6d9bb27d2d19/welcome-what-youll-learn-in-the-vs-code-masterclass-slides.pdf",
+      "name": "welcome-what-youll-learn-in-the-vs-code-masterclass-slides.pdf",
+      "at": "2026-11-29T20:11:24.872Z",
+      "courses": [
+        "vscode-masterclass"
       ]
     }
   }

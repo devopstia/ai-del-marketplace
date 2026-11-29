@@ -12,8 +12,126 @@
     "33-aie-2-safety/06-honest-use": "5ab2283e-8ce1-4270-8bfe-76a7ad57d70a",
     "33-aie-2-safety/07-family-rules": "6db0ebf3-ee89-4845-9cfa-bf673d157b20"
   },
-  "quizzes": {},
+  "quizzes": {
+    "33-aie-2-safety/01-never-type-this": "67e63100-4310-4805-b8ce-486adf49de0d",
+    "33-aie-2-safety/03-checking-answers": "81080881-5c7f-4873-8f13-b497a38e51ea",
+    "33-aie-2-safety/04-fake-voices-videos": "9e5af0ea-0aca-4f7b-acc9-eb54e2705785",
+    "33-aie-2-safety/05-ai-scams": "347bcfc7-3821-41ba-bdfe-0ad48f8ad0e5",
+    "33-aie-2-safety/06-honest-use": "580daaf2-0924-4fa8-a6d4-fe5d58a37824",
+    "33-aie-2-safety/07-family-rules": "78ea77f5-5432-4877-8f92-15b9cc525131"
+  },
   "articles": {},
-  "files": {},
-  "courseId": "4677adab-b2c2-4acf-b642-80cea30c7c4e"
+  "files": {
+    "eef8f835bbe9327ce0a42f798160908b931df783fab2dfb2ba95aac1b23e80e4": {
+      "kind": "video",
+      "assetId": "ae6ad174-8688-4526-9ec0-e4b544b07bf4",
+      "name": "what-never-to-type-into-an-ai-id-numbers-passwords-bank-and-health-details.mp4",
+      "at": "2026-11-29T19:59:25.572Z"
+    },
+    "712804f36bc456811b696aa00af5059d8c8ce0f28cb94aef263ff4a47719d67c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/95d3942b-c648-42e6-b4ee-d8e557d8826e/what-never-to-type-into-an-ai-id-numbers-passwords-bank-and-health-details-slides.pdf",
+      "name": "what-never-to-type-into-an-ai-id-numbers-passwords-bank-and-health-details-slides.pdf",
+      "at": "2026-11-29T19:59:26.390Z"
+    },
+    "fbe28486797bb4aeecaa0fde561e947559f16625d810c070916167e667043e23": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/14995d80-4e97-407d-b7d3-de412bde8afb/what-never-to-type-into-an-ai-id-numbers-passwords-bank-and-health-details-ai-safety-checklist-pdf-a4.pdf",
+      "name": "what-never-to-type-into-an-ai-id-numbers-passwords-bank-and-health-details-ai-safety-checklist-pdf-a4.pdf",
+      "at": "2026-11-29T19:59:26.683Z"
+    },
+    "642ce8eb689dc3724f934f2ffad1365939aa179b1af357d04b324f2a4bb2464f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/48a44c4b-5822-44d4-afc5-c33f5b9d306a/what-never-to-type-into-an-ai-id-numbers-passwords-bank-and-health-details-ai-safety-checklist-pdf-letter.pdf",
+      "name": "what-never-to-type-into-an-ai-id-numbers-passwords-bank-and-health-details-ai-safety-checklist-pdf-letter.pdf",
+      "at": "2026-11-29T19:59:27.028Z"
+    },
+    "2979710394670a634c5c980f9919c0f08f29a7ba36fc645abbc5310cb37cea85": {
+      "kind": "video",
+      "assetId": "facbf903-e0b7-4ec2-9669-5885a683b18f",
+      "name": "checking-an-answer-when-youre-not-an-expert.mp4",
+      "at": "2026-11-29T19:59:49.279Z"
+    },
+    "d111341e9499e30326d43d0a9136f681ac2b16029dd1f9b539046b7e776b9b8c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/de2302f4-4d56-4eb9-9da2-285356db7541/checking-an-answer-when-youre-not-an-expert-slides.pdf",
+      "name": "checking-an-answer-when-youre-not-an-expert-slides.pdf",
+      "at": "2026-11-29T19:59:50.180Z"
+    },
+    "b541efae35fa867af179bb345be24d32c49efc4257809c7402b814f3675e4d85": {
+      "kind": "video",
+      "assetId": "f5c9893d-2b27-47cd-8d4d-220cd7d6e56a",
+      "name": "fake-voices-and-videos-how-to-spot-them-and-a-family-code-word.mp4",
+      "at": "2026-11-29T20:00:19.587Z"
+    },
+    "9ba30ad31c6e951226bd05dca23ef4e1452e8f97940604120ed7eb79f76b4a07": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/d321c15d-206e-4874-bd36-dcc16380753d/fake-voices-and-videos-how-to-spot-them-and-a-family-code-word-slides.pdf",
+      "name": "fake-voices-and-videos-how-to-spot-them-and-a-family-code-word-slides.pdf",
+      "at": "2026-11-29T20:00:20.662Z"
+    },
+    "4b78318776ff0e9df80858bec1bc8599335db77d72f83a1f18888ea73198e12f": {
+      "kind": "video",
+      "assetId": "412f3c9f-c321-4ce8-be26-1a9ee58a0eaa",
+      "name": "ai-scams-investment-bots-fake-support-urgent-messages.mp4",
+      "at": "2026-11-29T20:00:49.182Z"
+    },
+    "ebe19fbbc9fa4a1e2b3828d938a478ac8240c4e41d618a944c9d618d8d48ea37": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/b9d5d34c-b597-48e9-9712-45ba3c187857/ai-scams-investment-bots-fake-support-urgent-messages-slides.pdf",
+      "name": "ai-scams-investment-bots-fake-support-urgent-messages-slides.pdf",
+      "at": "2026-11-29T20:00:50.320Z"
+    },
+    "6e52d33ea122794377174808b31fead04c1f075b4c8bb71ecdb85a0a3990efd0": {
+      "kind": "video",
+      "assetId": "a595a5d7-6257-4117-8314-eff44f564b3a",
+      "name": "using-ai-honestly-at-school-and-at-work.mp4",
+      "at": "2026-11-29T20:01:16.017Z"
+    },
+    "dee728c0a89e425899e54324a09a7f0654abd0d7dd8957237f08af6bd4628f2a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/4fa20a81-68db-4ca0-82e2-e5d4fd43de75/using-ai-honestly-at-school-and-at-work-slides.pdf",
+      "name": "using-ai-honestly-at-school-and-at-work-slides.pdf",
+      "at": "2026-11-29T20:01:16.969Z"
+    },
+    "44798853f60bff11ca101358313271c9e39744a1d2e8bacab4d181d58d3f3620": {
+      "kind": "video",
+      "assetId": "e965539a-78a3-40bc-8beb-eb81b8213f9e",
+      "name": "children-and-family-a-few-simple-rules.mp4",
+      "at": "2026-11-29T20:01:41.734Z"
+    },
+    "06ebb326dcf479381c4f6202dd061ce15c13b079e771816913ad180207053423": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/8f990803-0919-4fe1-934a-f324221a86ec/children-and-family-a-few-simple-rules-slides.pdf",
+      "name": "children-and-family-a-few-simple-rules-slides.pdf",
+      "at": "2026-11-29T20:01:42.895Z"
+    }
+  },
+  "courseId": "4677adab-b2c2-4acf-b642-80cea30c7c4e",
+  "captions": {
+    "ae6ad174-8688-4526-9ec0-e4b544b07bf4": "827e085c8180e7c46385b7c70d111f2bf4649e6c9ef543111bd4ddcf94a39a9d",
+    "facbf903-e0b7-4ec2-9669-5885a683b18f": "62e2e2246039c5b9f5226b98af5c32dd24f6d7706bd435bfbf03a4d216235b31",
+    "f5c9893d-2b27-47cd-8d4d-220cd7d6e56a": "60ea32b1523b1e9ddd71cce9dd58e39cffeea3669a4a897ba39705182d2bd9f0",
+    "412f3c9f-c321-4ce8-be26-1a9ee58a0eaa": "d99481c74b625c9ba20ffb7f079ff06998556943b2aac1dd5bbff592dacbbd61",
+    "a595a5d7-6257-4117-8314-eff44f564b3a": "3946561c7bb88d98304cee4d79b1da7629aadd308de5237de2e4cc1dd44f1ddf",
+    "e965539a-78a3-40bc-8beb-eb81b8213f9e": "f18f88063bec7ec6f1896c563fc442302db820c0e4f6fc94fb343c650b57167d"
+  },
+  "resources": {
+    "33-aie-2-safety/01-never-type-this#slides": "712804f36bc456811b696aa00af5059d8c8ce0f28cb94aef263ff4a47719d67c",
+    "33-aie-2-safety/01-never-type-this#extra:AI Safety Checklist (PDF, A4)": "fbe28486797bb4aeecaa0fde561e947559f16625d810c070916167e667043e23",
+    "33-aie-2-safety/01-never-type-this#extra:AI Safety Checklist (PDF, Letter)": "642ce8eb689dc3724f934f2ffad1365939aa179b1af357d04b324f2a4bb2464f",
+    "33-aie-2-safety/03-checking-answers#slides": "d111341e9499e30326d43d0a9136f681ac2b16029dd1f9b539046b7e776b9b8c",
+    "33-aie-2-safety/04-fake-voices-videos#slides": "9ba30ad31c6e951226bd05dca23ef4e1452e8f97940604120ed7eb79f76b4a07",
+    "33-aie-2-safety/05-ai-scams#slides": "ebe19fbbc9fa4a1e2b3828d938a478ac8240c4e41d618a944c9d618d8d48ea37",
+    "33-aie-2-safety/06-honest-use#slides": "dee728c0a89e425899e54324a09a7f0654abd0d7dd8957237f08af6bd4628f2a",
+    "33-aie-2-safety/07-family-rules#slides": "06ebb326dcf479381c4f6202dd061ce15c13b079e771816913ad180207053423"
+  },
+  "quizFiles": {
+    "33-aie-2-safety/01-never-type-this": "0483d93d15ecfadb64961faeac04e30f5ce5b30c56a7730d775399c218933384",
+    "33-aie-2-safety/03-checking-answers": "f38a2d6c584662f62e9fa5b4f2784cf833aa7f3ba47075581c4a844d9daaa21c",
+    "33-aie-2-safety/04-fake-voices-videos": "1e233547091ba8bdbeba708b68081771fef3f34270f6ef315a11b3c84f9d9bd3",
+    "33-aie-2-safety/05-ai-scams": "b6c644217aaa0340dfa5418cca6010b583b8825e36d5b83c2fed35bbbfea1cc7",
+    "33-aie-2-safety/06-honest-use": "748ce865537ebe548b8b362c782dbf9732ca2c468e3fc8d782099fd8c655e13f",
+    "33-aie-2-safety/07-family-rules": "3224a351b89ed1a6030737adca1d472fc860adada277ea8aee87d6e0f6a8ebdf"
+  }
 }

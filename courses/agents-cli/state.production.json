@@ -6,7 +6,8 @@
     "Instructions, skills, memory and quality": "67eddb6f-a9b3-4ca6-9999-0049090ac803",
     "Orchestration": "e8154d7b-581a-498e-b75d-a7f496d0c6db",
     "Safety and automation": "ab1d0021-4af1-45ba-a939-6fab1dd2c893",
-    "Projects": "72c2b95c-1397-43d9-a4db-0e6831f39ee1"
+    "Projects": "72c2b95c-1397-43d9-a4db-0e6831f39ee1",
+    "The files that control your agents: instructions, skills, memory and quality": "c7a8cd7a-66ad-40f3-8bdf-5a896cb4ee22"
   },
   "lessons": {
     "51-agents-cli/00-acl-intro": "66cf0cb4-f280-4c5f-be93-315fa957d5ed",
@@ -47,7 +48,12 @@
     "51-agents-cli/31-acl-agents-in-ci": "9d1605c1-0514-4cda-bf3b-787891b54252",
     "51-agents-cli/32-acl-project-website": "304385ea-4f50-4e2d-93b2-af1980c59fa7",
     "51-agents-cli/33-acl-project-devops-team": "a6b84c97-33b6-404f-b5d1-0c36b968d659",
-    "51-agents-cli/34-acl-final-cleanup": "334b8073-a86c-492c-b9e4-d83efd69f4d3"
+    "51-agents-cli/34-acl-final-cleanup": "334b8073-a86c-492c-b9e4-d83efd69f4d3",
+    "51-agents-cli/17b-acl-path-rules": "234b7295-67c3-4ff9-bf84-4d47b4b3e090",
+    "51-agents-cli/17c-acl-commands-prompts": "591c8509-cc5f-4cac-a3a4-d219cd5e7fe4",
+    "51-agents-cli/17d-acl-agent-definitions": "248f8ded-15d7-4f1a-a3b4-982d05d55a80",
+    "51-agents-cli/19a-acl-how-agents-remember": "2a40f5fd-cf63-43ad-9852-331d90dc568e",
+    "51-agents-cli/19b-acl-specs": "36e2782f-b1de-42ef-bdcb-ea907622a81e"
   },
   "quizzes": {
     "21-claude-code/01-cc1-claude-md-in-depth": "10e17d93-c5a4-45f4-8110-85d307e03824",
@@ -67,7 +73,7 @@
     "21-claude-code/03-cc2-claude-folder-live#slides": "9a4e6435370ddd31548563bfa0dbdc769953ecf91e464f8ecd78f028e6f9308d",
     "21-claude-code/03-cc2-claude-folder-live#labs": "af3f61053582393e0ff75343bc66275d5732968e4de558582dd97ad0171104cc",
     "20-mcp/03-m3-first-mcp-server-live#slides": "17589d2bba1a12439e16c6227ecac98896d5120fe589a3f18d3ebc8c45cb580b",
-    "20-mcp/03-m3-first-mcp-server-live#labs": "0214f9a6a215648919db05d6204af38f5e5b6afb51cd0e0640ddea541e542fd2"
+    "20-mcp/03-m3-first-mcp-server-live#labs": "49c340ce2f7f0183320280785bfb91e9221af4f5873a338f69a8d215b908c961"
   },
   "quizFiles": {
     "21-claude-code/01-cc1-claude-md-in-depth": "0d140b0c8f6bc7ebf6882fa8410f3b98bf4377ee4f525f9eeaf4516d33ddd810",

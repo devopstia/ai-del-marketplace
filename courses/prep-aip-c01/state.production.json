@@ -56,7 +56,8 @@
     "02-ai-foundations/08-tm8-rag-search-answer": "2bc0f609-d499-4a4b-8a22-2a374689cd81",
     "26-llmops/06-llmops-06-prompt-versions": "4c8f43a1-2295-4ed0-902f-c6f194ff5cd7",
     "20-mcp/03-m3-first-mcp-server-live": "1b41cb24-f5dc-483f-80da-f708614b19d5",
-    "26-llmops/07-llmops-07-evaluation-promptfoo": "6e9629c7-6cf7-4542-90b3-bafd2bb43d0e"
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "6e9629c7-6cf7-4542-90b3-bafd2bb43d0e",
+    "26-llmops/15-llmops-15-cost-reliability-litellm": "3f8c0f89-84d2-46e3-abdd-becda02c964e"
   },
   "articles": {},
   "files": {
@@ -85,7 +86,8 @@
     "a1cece0d-3b69-4e18-b755-d8bc44ecdb36": "71c817c5c5cab6badd5a11c5ef99f30144770bca13ff0051ab1e53b95fd50b00",
     "989e6720-9d13-4500-9977-196d5a261d16": "11778561b8e4ffa75d4096fbcad9c600eb824e493ecbb3d5b2e1470a34b78480",
     "9af0f2a8-077a-4f49-9c0f-dce318384572": "b88f9b8fa4fef26b696ed34786fc9e7b5d8f07eb33e5af4e61250f6b401522f6",
-    "f9729cff-7398-4a28-9eab-722f8b424d33": "957cbd4bbc91641a839d20da11d75d0ce14ab32a4bffd07f7f15ce1c8faed92d"
+    "f9729cff-7398-4a28-9eab-722f8b424d33": "957cbd4bbc91641a839d20da11d75d0ce14ab32a4bffd07f7f15ce1c8faed92d",
+    "7eb1e823-2cbd-44cb-8d0b-d0da7e254421": "79d428f7256722aecacf2fc667af63d745004df6bdbc966a7ebb52aed532075a"
   },
   "resources": {
     "16-cloud-labs/08-aws-rag-live#slides": "98dd564750a33d83b824ad49e75993b394f22a85e936d1144464d957ffcfd0e2",
@@ -94,15 +96,18 @@
     "26-llmops/06-llmops-06-prompt-versions#slides": "ea977d59ddea23b0aa245dd5b064aa64064df5f25252cac06249ffdf21a82bce",
     "26-llmops/06-llmops-06-prompt-versions#labs": "844bdeb552d3cb7b5b8a5aa7ac1bf12e89981249d57093d85b7cd75cfa11ccc2",
     "20-mcp/03-m3-first-mcp-server-live#slides": "17589d2bba1a12439e16c6227ecac98896d5120fe589a3f18d3ebc8c45cb580b",
-    "20-mcp/03-m3-first-mcp-server-live#labs": "0214f9a6a215648919db05d6204af38f5e5b6afb51cd0e0640ddea541e542fd2",
+    "20-mcp/03-m3-first-mcp-server-live#labs": "49c340ce2f7f0183320280785bfb91e9221af4f5873a338f69a8d215b908c961",
     "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "725846fae60b8a436c7842a62acb15b7e731af4c9071d82a037fcef385b80eac",
-    "26-llmops/07-llmops-07-evaluation-promptfoo#labs": "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986"
+    "26-llmops/07-llmops-07-evaluation-promptfoo#labs": "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986",
+    "26-llmops/15-llmops-15-cost-reliability-litellm#slides": "c5a9a1b9f7b685e7a97db28d0f73045c5464a5d6bc84bc6c0ec00df6e7362867",
+    "26-llmops/15-llmops-15-cost-reliability-litellm#labs": "901e2f62f089e5c1e494198840edb84c89f5c5e8f96d4ebba45ac6d37f4fd609"
   },
   "quizFiles": {
     "16-cloud-labs/08-aws-rag-live": "6116bbd8b53029ac64654c0c16d84d8fc77df0807c77352cfc0a4b2cd69a318d",
     "02-ai-foundations/08-tm8-rag-search-answer": "9a698c1a6a154d1033a4bb07bba4d2dce991c203b1087913ee52d112fcdd8802",
     "26-llmops/06-llmops-06-prompt-versions": "a08ffd42b6079f4c1da06bfe8de8d3ecdc94cc84042612c39e2d30eecbce082e",
     "20-mcp/03-m3-first-mcp-server-live": "5a730c17e7d7bd485b73e91c74dd839e0f87e2e4e1f04c7beeff6e8c6d938214",
-    "26-llmops/07-llmops-07-evaluation-promptfoo": "71d3e6ec13e3e1e7861faa09cd6bfe2f98e4db96e5b2b5ee47e95ba3a519a0e0"
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "71d3e6ec13e3e1e7861faa09cd6bfe2f98e4db96e5b2b5ee47e95ba3a519a0e0",
+    "26-llmops/15-llmops-15-cost-reliability-litellm": "a2c6a322e63811d83d0980022c5f0cb5de9d7e3312600f1a160697d87099f6a1"
   }
 }

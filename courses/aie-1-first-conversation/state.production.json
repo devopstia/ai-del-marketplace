@@ -20,7 +20,8 @@
     "32-aie-1-first-conversation/04-short-history": "fa27e1aa-2a8c-4470-af80-1f3f8f5232c9",
     "32-aie-1-first-conversation/02-before-ai": "e7aa14b5-2f2e-4e13-aa04-44eaa6593911",
     "32-aie-1-first-conversation/03-how-a-machine-learns": "a6398cd1-7f23-4011-8c85-90bf4d83b8b3",
-    "32-aie-1-first-conversation/05-ai-words": "32fb02e5-1ef7-4b57-b4c8-92f37b3d139f"
+    "32-aie-1-first-conversation/05-ai-words": "32fb02e5-1ef7-4b57-b4c8-92f37b3d139f",
+    "32-aie-1-first-conversation/09-assistant-or-agent": "2ef2ba48-3eac-4921-bbc4-34e7885dbc93"
   },
   "articles": {},
   "files": {
@@ -95,6 +96,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/5cf62dd3-e8a2-4777-b795-4a246a88299b/the-ai-words-youll-hear-in-plain-language-ai-words-glossary-pdf-letter.pdf",
       "name": "the-ai-words-youll-hear-in-plain-language-ai-words-glossary-pdf-letter.pdf",
       "at": "2026-11-28T18:12:51.955Z"
+    },
+    "0a3c1fa96205cad49688bdd88afa5207349606a7b8dbdaec34f1fb5d5df774b9": {
+      "kind": "video",
+      "assetId": "cd026e7f-25e7-4dff-a207-27d7f261429b",
+      "name": "chat-assistant-or-ai-agent-the-info-desk-and-the-travel-agent.mp4",
+      "at": "2026-11-29T19:58:53.875Z"
+    },
+    "f56de3f4306bc8d76ed155175b3f3d32978164a6150ed2045df370e95e28b579": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/965fc28c-5989-45ab-af72-20bdfd45e6cd/chat-assistant-or-ai-agent-the-info-desk-and-the-travel-agent-slides.pdf",
+      "name": "chat-assistant-or-ai-agent-the-info-desk-and-the-travel-agent-slides.pdf",
+      "at": "2026-11-29T19:58:54.675Z"
     }
   },
   "courseId": "7a760ba0-46d8-4049-9d80-47ab715c37d5",
@@ -103,7 +116,8 @@
     "38a8c258-17a2-4677-ac70-f537b7bb2fbd": "b7df2d5153836cb181aa53fbc22a9f0448d24626244dd13d2e0483ff5c4e7e26",
     "c75bf3f4-cb00-479e-8a4e-242eaa945607": "ec72cf6d132a41c0818e4410f08d982d5e27460ef95529914a2d7f2f2e7d1b94",
     "6c388110-062b-4965-92ac-a94e17b813d9": "bee2cfdd0c0562adec5d0551e0d83d6a5d497696123aa530284d1e6e7a56b587",
-    "746a56e1-4f59-4382-b2f5-a5828b86ca8d": "862a4d5e9b7d436359e672bada55e59948f17a908c99a9d87dbd2d73cbdf3af6"
+    "746a56e1-4f59-4382-b2f5-a5828b86ca8d": "862a4d5e9b7d436359e672bada55e59948f17a908c99a9d87dbd2d73cbdf3af6",
+    "cd026e7f-25e7-4dff-a207-27d7f261429b": "e316b901ecdcc923786f08f05c2a7398da9fbed3d79d94888966ec64e7e458ad"
   },
   "resources": {
     "32-aie-1-first-conversation/01-ai-in-your-day#slides": "4d227b924b5c8466b9f17e06fb793931ba0060070f3eee04b2b72a52e20d84d0",
@@ -112,13 +126,15 @@
     "32-aie-1-first-conversation/03-how-a-machine-learns#slides": "21c84f4dafd51d455b07fc5a667dbb90119ddd8829d860b56979a52ed0ad3fd9",
     "32-aie-1-first-conversation/05-ai-words#slides": "ce93f579ae837cb06d64b4b87f612affab1570b894185af514fdaa9f1a9b166f",
     "32-aie-1-first-conversation/05-ai-words#extra:AI Words Glossary (PDF, A4)": "6896a0b4fa5dd55f656f374ec22bcf92b8f270f3b24165986ce05159a71060f1",
-    "32-aie-1-first-conversation/05-ai-words#extra:AI Words Glossary (PDF, Letter)": "70c6fd9e08faba53037c85457f890b9ba3e4109b7ec0067d43a4a6153effff9d"
+    "32-aie-1-first-conversation/05-ai-words#extra:AI Words Glossary (PDF, Letter)": "70c6fd9e08faba53037c85457f890b9ba3e4109b7ec0067d43a4a6153effff9d",
+    "32-aie-1-first-conversation/09-assistant-or-agent#slides": "f56de3f4306bc8d76ed155175b3f3d32978164a6150ed2045df370e95e28b579"
   },
   "quizFiles": {
     "32-aie-1-first-conversation/01-ai-in-your-day": "14753ed3b5ebe33a97f311c3d3a684bb4a1163011962c2915c8021bc87982cdf",
-    "32-aie-1-first-conversation/04-short-history": "649740bfdcf7b492a3ea2baa0e5279e4426a0f0fd2572697e49eec9f9e2bb4af",
+    "32-aie-1-first-conversation/04-short-history": "5ff75a008bff9f4833044a9e5ff9fb762943dcc0b8ee83435893f33229fb45e1",
     "32-aie-1-first-conversation/02-before-ai": "d0138e897a7566a407b8d9b88e5166343b181b5e320ae28635804a137631cd4a",
     "32-aie-1-first-conversation/03-how-a-machine-learns": "ab8f07ee699b21353d394c38c6daa92a35bf40390fee2b7578bf70de7347417a",
-    "32-aie-1-first-conversation/05-ai-words": "25488f45f3448a794b48c48eba066fb424fb054dd81c066576c462428fe90b6b"
+    "32-aie-1-first-conversation/05-ai-words": "25488f45f3448a794b48c48eba066fb424fb054dd81c066576c462428fe90b6b",
+    "32-aie-1-first-conversation/09-assistant-or-agent": "0f038f28dae7b952c2e3e544b1f6214dcfdbb07bf6f05942fa4d4b96bef4ab2d"
   }
 }

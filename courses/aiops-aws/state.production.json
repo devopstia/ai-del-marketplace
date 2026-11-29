@@ -143,10 +143,87 @@
     "18-automation-n8n/21-n21-n8n-intelligent-alerting-live": "3e2cfeeb-0a9f-4910-ad72-66a86b33cff1",
     "18-automation-n8n/20-n20-n8n-ai-incident-triage-live": "59b7177a-5f24-46a6-a64c-bd1ecd994504",
     "26-llmops/07-llmops-07-evaluation-promptfoo": "5443d1cd-84c8-4886-828d-f1cfad52a1a4",
-    "26-llmops/08-llmops-08-eval-gate-github-actions": "94acb085-6f3d-41d5-8bcd-f59dda66de70"
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "94acb085-6f3d-41d5-8bcd-f59dda66de70",
+    "26-llmops/09-llmops-09-rag-evaluation-ragas": "15010fe7-8d86-41c2-87d6-5f3966187c8d",
+    "26-llmops/10-llmops-10-observability-langfuse-otel": "0a9bd400-a3d0-49b6-9b56-44e81346e39c",
+    "26-llmops/15-llmops-15-cost-reliability-litellm": "4c578b0e-44bc-44db-823c-32850d75f241",
+    "26-llmops/13-llmops-13-secure-llm-app": "56db9edd-c9a6-4f58-88ec-30a2d266da3a"
   },
   "articles": {},
-  "files": {},
+  "files": {
+    "f01aa88207aff8518536092ce0341a3c22d5a86034a81138e428ea3d51243f98": {
+      "kind": "video",
+      "assetId": "84d048a5-7f94-4700-9a8b-cda597a7e57e",
+      "name": "evaluate-a-rag-app-retrieval-and-faithfulness-with-ragas.mp4",
+      "at": "2026-11-29T20:07:15.965Z"
+    },
+    "2aad23ed04ad61ce103ecb06b54e295684257dc6c4d6618f41fc3fee3ebc526d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/77acdc20-bb59-421b-aa78-6dc332878154/evaluate-a-rag-app-retrieval-and-faithfulness-with-ragas-slides.pdf",
+      "name": "evaluate-a-rag-app-retrieval-and-faithfulness-with-ragas-slides.pdf",
+      "at": "2026-11-29T20:07:17.113Z"
+    },
+    "fcb94cec492a294014d1e04c7a954013b16ce328a7d557489878cae8fd5063be": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/8be0f68b-3e59-4791-a09f-63ee215a3b18/evaluate-a-rag-app-retrieval-and-faithfulness-with-ragas-lab.zip",
+      "name": "evaluate-a-rag-app-retrieval-and-faithfulness-with-ragas-lab.zip",
+      "at": "2026-11-29T20:07:17.387Z"
+    },
+    "2a80d36201ae9f6fb3e02ca771f1b4564272c49a3e25429200e5e9ae75ad1118": {
+      "kind": "video",
+      "assetId": "4d378cc0-b6f4-4daa-8157-6bb8c8f92b0a",
+      "name": "llm-observability-with-langfuse-and-opentelemetry-traces-tokens-latency-and-cost.mp4",
+      "at": "2026-11-29T20:07:41.585Z"
+    },
+    "ef021cda694b816b8b62f15058b35cef88a76374e4ae19d9225b8b1bafa7e796": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/68b5c696-fb9d-49e2-bfd1-395d1fce1d82/llm-observability-with-langfuse-and-opentelemetry-traces-tokens-latency-and-cost-slides.pdf",
+      "name": "llm-observability-with-langfuse-and-opentelemetry-traces-tokens-latency-and-cost-slides.pdf",
+      "at": "2026-11-29T20:07:43.302Z"
+    },
+    "79069cce6238f07e58ef22be9a565f82a131d013d70a8654612f6e5579e62895": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/b5f8a06c-6455-4991-bec2-77876806b5bd/llm-observability-with-langfuse-and-opentelemetry-traces-tokens-latency-and-cost-lab.zip",
+      "name": "llm-observability-with-langfuse-and-opentelemetry-traces-tokens-latency-and-cost-lab.zip",
+      "at": "2026-11-29T20:07:43.560Z"
+    },
+    "41bf3f867895b7f6af9643d2d6709876e79f5315ab6f85c6f2cf634c9878b283": {
+      "kind": "video",
+      "assetId": "7eb1e823-2cbd-44cb-8d0b-d0da7e254421",
+      "name": "control-llm-cost-and-keep-it-up-caching-rate-limits-retries-and-fallbacks.mp4",
+      "at": "2026-11-29T20:08:09.036Z"
+    },
+    "c5a9a1b9f7b685e7a97db28d0f73045c5464a5d6bc84bc6c0ec00df6e7362867": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/88b49bbb-0112-4d1f-ae27-060bab21dd85/control-llm-cost-and-keep-it-up-caching-rate-limits-retries-and-fallbacks-slides.pdf",
+      "name": "control-llm-cost-and-keep-it-up-caching-rate-limits-retries-and-fallbacks-slides.pdf",
+      "at": "2026-11-29T20:08:10.229Z"
+    },
+    "901e2f62f089e5c1e494198840edb84c89f5c5e8f96d4ebba45ac6d37f4fd609": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/a0c12e62-db80-4f84-8d39-c3a40c1402cc/control-llm-cost-and-keep-it-up-caching-rate-limits-retries-and-fallbacks-lab.zip",
+      "name": "control-llm-cost-and-keep-it-up-caching-rate-limits-retries-and-fallbacks-lab.zip",
+      "at": "2026-11-29T20:08:10.531Z"
+    },
+    "189bd1dd11b628a263f04709357a2b0393ce74b91c1805a8c873f1e88ba105f6": {
+      "kind": "video",
+      "assetId": "54779907-7e58-4f8a-9cb5-958f57b4a75b",
+      "name": "secure-an-llm-application-secrets-least-privilege-prompt-injection-pii-and-audit.mp4",
+      "at": "2026-11-29T20:08:47.207Z"
+    },
+    "8bd4930eba7978cb17c77a7de28a5e1663ab5f65be605be5334faa813ce0081e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/9b65a4ff-706c-498d-81a4-f09e64433739/secure-an-llm-application-secrets-least-privilege-prompt-injection-pii-and-audit-slides.pdf",
+      "name": "secure-an-llm-application-secrets-least-privilege-prompt-injection-pii-and-audit-slides.pdf",
+      "at": "2026-11-29T20:08:48.653Z"
+    },
+    "df257bbb9a9b4ddf5a593a5e7149dc8427888d395add508dc4181a2957fa75f9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/db7a1b2d-774c-47f0-83c3-c1350fa4b540/secure-an-llm-application-secrets-least-privilege-prompt-injection-pii-and-audit-lab.zip",
+      "name": "secure-an-llm-application-secrets-least-privilege-prompt-injection-pii-and-audit-lab.zip",
+      "at": "2026-11-29T20:08:48.906Z"
+    }
+  },
   "courseId": "467611f7-2202-4cc3-a8a5-af697b9acd4f",
   "captions": {
     "fc67c806-ae75-47d9-ab1a-3027f775f624": "68cde47120941ab29606b8ac1d5717083734700e4c27007bf999354ff89c6e2f",
@@ -167,7 +244,12 @@
     "bf9dfa13-2901-4d89-8a4a-aa813793e281": "8308a7c791509e6afe5726860ab7aa6738c57e20b48348e78861a39688310d19",
     "83fed391-7516-47e0-a4b2-348b32b304f6": "4ddcc0f654c65b57e41339a60ea1ab11b655c3b6d61aa6ca6ba036800088e645",
     "f9729cff-7398-4a28-9eab-722f8b424d33": "957cbd4bbc91641a839d20da11d75d0ce14ab32a4bffd07f7f15ce1c8faed92d",
-    "364c7ca1-df85-4294-942c-2ccd3b2beabc": "0bf685f47a77cac0489a16c26af3ff153af877c85114e99d7e2d6f2ebc034c41"
+    "364c7ca1-df85-4294-942c-2ccd3b2beabc": "0bf685f47a77cac0489a16c26af3ff153af877c85114e99d7e2d6f2ebc034c41",
+    "84d048a5-7f94-4700-9a8b-cda597a7e57e": "e276b6b60b4d619c76e41bbf06bc0988f36dfd3f4b65fedd8ff50fac0088cb1c",
+    "4d378cc0-b6f4-4daa-8157-6bb8c8f92b0a": "d1c15102d14b7be0d00575fc40037a7781af9a22d65b492fba06847cd3b51395",
+    "7eb1e823-2cbd-44cb-8d0b-d0da7e254421": "79d428f7256722aecacf2fc667af63d745004df6bdbc966a7ebb52aed532075a",
+    "54779907-7e58-4f8a-9cb5-958f57b4a75b": "365010e984a5bd91bb25892a81b62a4777de1add9b749fbc172cb0650e7fbef4",
+    "9b787281-3409-4cc5-83ae-aff0dfee3aba": "4560c14d1b515d7f6e2e7f9960921fce67b8c5443ca93da40b04385c84380785"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -178,7 +260,7 @@
     "08-ai-production/19-r1-llmops-day-to-day#slides": "ffedeb00f42f880a2bda737618023c1f489f47e67ac9ef133be313174fcebb66",
     "08-ai-production/20-r6-who-builds-who-runs#slides": "0ee32539219e6814f8124ba2cae784b8ce43e2377377fde3cec9375c8c214c7e",
     "26-llmops/04-llmops-04-project1-ollama-app#slides": "a34e2a79ae702b1be79f8a34096d1ee3530fa0f7e796020d58af3a919802dc95",
-    "26-llmops/04-llmops-04-project1-ollama-app#labs": "3784cf07de46bf38987a4f5a3d9720b4113f31253cadf04a3e8def26797526d9",
+    "26-llmops/04-llmops-04-project1-ollama-app#labs": "335e49aa0ea3e2e9b55f130a4acbcf49628999dce9ab95dca9facc588babd7b2",
     "26-llmops/05-llmops-05-project1b-production-ready#slides": "183afd8ff30ab96fc87c43c1c00d9a78c9a749398b3c126e4c960aa262ff50d9",
     "26-llmops/05-llmops-05-project1b-production-ready#labs": "326fac90a6bcc39a311fa43d4eb0dce45dce5ed56e6dc4525a95d3582257f05c",
     "26-llmops/06-llmops-06-prompt-versions#slides": "ea977d59ddea23b0aa245dd5b064aa64064df5f25252cac06249ffdf21a82bce",
@@ -191,15 +273,23 @@
     "05-agents-rag-ideas/20-s1-skill-based-agents#slides": "b4d99cf367a08b452e3b17c5d7e6997cceb5410eccf88c52b23d0c05e7c7602b",
     "20-mcp/01-m1-what-is-mcp#slides": "9aa8d3dec4d5fc9194f1be7de23d3aa0140c701b78625f23008662caebd73c6a",
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
-    "16-cloud-labs/09-k8s-doctor-live#labs": "7e41075ad120d9df0aad40f46bcaea31e25e658d9d38be9c02e64dd455bf1c8e",
+    "16-cloud-labs/09-k8s-doctor-live#labs": "cab23c9699e1e06adf7ae566240894de8caba658c9d49595cde9d66cca9ba265",
     "18-automation-n8n/21-n21-n8n-intelligent-alerting-live#slides": "a7d75de10dce63b5330670e0b68136144eba5f2744fef0983e8ecc1ccca34e01",
-    "18-automation-n8n/21-n21-n8n-intelligent-alerting-live#labs": "c18722517508fbe833872bc9a18cb14318e0a46cd9fc4782045b91eecc6dc5f7",
-    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live#slides": "d8bb9fa954fa6efac454a92c11c26ffd726cfddb5df78f089471ac8cfe801ee8",
-    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live#labs": "0598a5f0914ebdf1b66c988319fcf8722fd9724ac74f27a779b59be2b1978796",
+    "18-automation-n8n/21-n21-n8n-intelligent-alerting-live#labs": "dadf1c9aba80b0797901c783ebf5c9868b4b5576fef1fd5684ef98eda4d69245",
+    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live#slides": "903937302ce4ed54bbbaa2c3f96b80c6a2124070fadcd22b7d9c8350098d8227",
+    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live#labs": "ba8a5b37879767e5445f59bf7b3c2d9e3a4f3765458761e202cdb1c516b80e4e",
     "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "725846fae60b8a436c7842a62acb15b7e731af4c9071d82a037fcef385b80eac",
     "26-llmops/07-llmops-07-evaluation-promptfoo#labs": "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986",
     "26-llmops/08-llmops-08-eval-gate-github-actions#slides": "1432339f1d67916ee637b3a3fa4d9cd2367688370933b3c13b66fb2e109fee1a",
-    "26-llmops/08-llmops-08-eval-gate-github-actions#labs": "ae732ca6c1dcd7ce6a690b1652c209a84c11b71dc2aa60b5965e059da91402f9"
+    "26-llmops/08-llmops-08-eval-gate-github-actions#labs": "ae732ca6c1dcd7ce6a690b1652c209a84c11b71dc2aa60b5965e059da91402f9",
+    "26-llmops/09-llmops-09-rag-evaluation-ragas#slides": "2aad23ed04ad61ce103ecb06b54e295684257dc6c4d6618f41fc3fee3ebc526d",
+    "26-llmops/09-llmops-09-rag-evaluation-ragas#labs": "fcb94cec492a294014d1e04c7a954013b16ce328a7d557489878cae8fd5063be",
+    "26-llmops/10-llmops-10-observability-langfuse-otel#slides": "ef021cda694b816b8b62f15058b35cef88a76374e4ae19d9225b8b1bafa7e796",
+    "26-llmops/10-llmops-10-observability-langfuse-otel#labs": "79069cce6238f07e58ef22be9a565f82a131d013d70a8654612f6e5579e62895",
+    "26-llmops/15-llmops-15-cost-reliability-litellm#slides": "c5a9a1b9f7b685e7a97db28d0f73045c5464a5d6bc84bc6c0ec00df6e7362867",
+    "26-llmops/15-llmops-15-cost-reliability-litellm#labs": "901e2f62f089e5c1e494198840edb84c89f5c5e8f96d4ebba45ac6d37f4fd609",
+    "26-llmops/13-llmops-13-secure-llm-app#slides": "8bd4930eba7978cb17c77a7de28a5e1663ab5f65be605be5334faa813ce0081e",
+    "26-llmops/13-llmops-13-secure-llm-app#labs": "df257bbb9a9b4ddf5a593a5e7149dc8427888d395add508dc4181a2957fa75f9"
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -218,8 +308,12 @@
     "20-mcp/01-m1-what-is-mcp": "c903b9c394c6d91b37183ac865d5a55306bbf56218e54169b9830b6632d6c77b",
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
     "18-automation-n8n/21-n21-n8n-intelligent-alerting-live": "4ac4d7c79b2c986bf597f745558d23a77c3d596ee8996c656c5f41b6fbb6589f",
-    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live": "1f1cd4d9455b7602da52b585201bb2d2191392796209143377658de3ef61264a",
+    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live": "7c68de6e9c9969cd7b0eb72171dd3307715b8cb6ff8cb63e4bda329d4855acb2",
     "26-llmops/07-llmops-07-evaluation-promptfoo": "71d3e6ec13e3e1e7861faa09cd6bfe2f98e4db96e5b2b5ee47e95ba3a519a0e0",
-    "26-llmops/08-llmops-08-eval-gate-github-actions": "582af131dc2b622e773b28104c79860470649bdf95b2fc05aa6132fac198075f"
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "582af131dc2b622e773b28104c79860470649bdf95b2fc05aa6132fac198075f",
+    "26-llmops/09-llmops-09-rag-evaluation-ragas": "665ca3600a13752926805c248a67e33fc41da49f94dfd441e8cefe71d35aa796",
+    "26-llmops/10-llmops-10-observability-langfuse-otel": "1e6a665123ba03c159108c885ef19bc12c1d6e967831f0789aed629d1cea78f8",
+    "26-llmops/15-llmops-15-cost-reliability-litellm": "a2c6a322e63811d83d0980022c5f0cb5de9d7e3312600f1a160697d87099f6a1",
+    "26-llmops/13-llmops-13-secure-llm-app": "881aaebb790833775d8fdcfabe30ca1021be5847bab318181132bb2da02cf884"
   }
 }
