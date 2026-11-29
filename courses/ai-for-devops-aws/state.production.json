@@ -521,6 +521,102 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/4f1430ef-998d-4d06-9c82-02e78718946a/an-evaluation-gate-in-github-actions-that-blocks-a-bad-prompt-lab.zip",
       "name": "an-evaluation-gate-in-github-actions-that-blocks-a-bad-prompt-lab.zip",
       "at": "2026-11-28T17:49:01.189Z"
+    },
+    "cedc5c8fa0c7d5603c091c2928426a2e6acee5d4d361b0ab0ab888af83d30be0": {
+      "kind": "video",
+      "assetId": "22933264-6a43-479e-a24f-52e53c58ca53",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-aws.mp4",
+      "at": "2026-11-29T19:53:54.712Z"
+    },
+    "535e8d3b06fc4252b2aafedd0d3a7c6d288a690f49988f589f0dd82c420d0f0e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/a4fd0c7d-79d2-4955-a496-f2de73f736bc/welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
+      "at": "2026-11-29T19:53:56.346Z"
+    },
+    "0c50725558b3ee38fe843c15d566e9a6a5fcd66eb89f772b43201cd873a3952a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/085665d5-1262-4f14-a472-a718852c79c6/write-instruction-files-for-a-coding-agent-live-lab.zip",
+      "name": "write-instruction-files-for-a-coding-agent-live-lab.zip",
+      "at": "2026-11-29T19:54:03.092Z"
+    },
+    "8bf70102374379247b610c5a09b157c23c9b052764e5a7e1f91229e982b31922": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/4ef255f5-f132-476a-b511-61a16ad88402/the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock-lab.zip",
+      "name": "the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock-lab.zip",
+      "at": "2026-11-29T19:54:10.765Z"
+    },
+    "cab23c9699e1e06adf7ae566240894de8caba658c9d49595cde9d66cca9ba265": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/2133f75f-9c0c-41ee-b17b-796ce61633b7/three-skill-agents-fix-502s-crash-loops-and-full-disks-lab.zip",
+      "name": "three-skill-agents-fix-502s-crash-loops-and-full-disks-lab.zip",
+      "at": "2026-11-29T19:54:19.912Z"
+    },
+    "dadf1c9aba80b0797901c783ebf5c9868b4b5576fef1fd5684ef98eda4d69245": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/c05f5b21-fc5d-4aaa-be99-b776ff2525e8/intelligent-alerting-grouping-suppression-and-urgency-scoring-lab.zip",
+      "name": "intelligent-alerting-grouping-suppression-and-urgency-scoring-lab.zip",
+      "at": "2026-11-29T19:54:28.266Z"
+    },
+    "5dbb7fa95d62e5d6ee3920143b98f5d45c2e7a3811ed56756a745712edb8d280": {
+      "kind": "video",
+      "assetId": "9b787281-3409-4cc5-83ae-aff0dfee3aba",
+      "name": "ai-incident-triage-ranked-hypotheses-a-human-confirms.mp4",
+      "at": "2026-11-29T19:55:16.317Z"
+    },
+    "903937302ce4ed54bbbaa2c3f96b80c6a2124070fadcd22b7d9c8350098d8227": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/1765620b-9a41-4600-8ddf-151c3f1058de/ai-incident-triage-ranked-hypotheses-a-human-confirms-slides.pdf",
+      "name": "ai-incident-triage-ranked-hypotheses-a-human-confirms-slides.pdf",
+      "at": "2026-11-29T19:55:18.464Z"
+    },
+    "ba8a5b37879767e5445f59bf7b3c2d9e3a4f3765458761e202cdb1c516b80e4e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/27c14585-4de3-4c09-9829-516a2604e180/ai-incident-triage-ranked-hypotheses-a-human-confirms-lab.zip",
+      "name": "ai-incident-triage-ranked-hypotheses-a-human-confirms-lab.zip",
+      "at": "2026-11-29T19:55:19.256Z"
+    },
+    "083f8f2065941ac554e046bf6a81b4f4a1a15d8d02484efffa227c4a9fa44d71": {
+      "kind": "video",
+      "assetId": "bd2f5262-48e0-4974-a1f5-eccc177579c7",
+      "name": "build-an-ai-ops-agent-in-n8n-with-tools-memory-and-guardrails.mp4",
+      "at": "2026-11-29T19:55:59.081Z"
+    },
+    "2a806e2e6d6eb85c19f441ed906dbc7172f07f3fb639570a2bff341a7860e77d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/4de0e47c-f413-43e0-bc0e-c1e7f245a957/build-an-ai-ops-agent-in-n8n-with-tools-memory-and-guardrails-slides.pdf",
+      "name": "build-an-ai-ops-agent-in-n8n-with-tools-memory-and-guardrails-slides.pdf",
+      "at": "2026-11-29T19:56:00.888Z"
+    },
+    "fbb7720f90314962d9dc607c24e203a483f7e25f51ea155b29cc3049bde0695b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/708a1a26-645a-416b-a5de-f00d9b6b6da6/build-an-ai-ops-agent-in-n8n-with-tools-memory-and-guardrails-lab.zip",
+      "name": "build-an-ai-ops-agent-in-n8n-with-tools-memory-and-guardrails-lab.zip",
+      "at": "2026-11-29T19:56:01.954Z"
+    },
+    "b5ba66bba4460df801e6334454aa6e6eeb5bea57c8e637287b157035786a919a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/baf8c8fc-b691-4aff-87ad-2a435b4498ea/ai-in-cicd-explain-a-failed-pipeline-and-suggest-the-fix-lab.zip",
+      "name": "ai-in-cicd-explain-a-failed-pipeline-and-suggest-the-fix-lab.zip",
+      "at": "2026-11-29T19:56:04.758Z"
+    },
+    "dbf3fcdbef1da693d20c5fe8337ecdf155695a480448f9aea5e32f6d70d32f63": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/43232af6-4351-4b7b-a55b-7840304320e7/review-pull-requests-with-ai-a-human-still-decides-lab.zip",
+      "name": "review-pull-requests-with-ai-a-human-still-decides-lab.zip",
+      "at": "2026-11-29T19:56:07.203Z"
+    },
+    "49c340ce2f7f0183320280785bfb91e9221af4f5873a338f69a8d215b908c961": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/53058455-14ca-4d1a-9deb-e700d3293b02/build-your-first-mcp-server-and-connect-real-agents-lab.zip",
+      "name": "build-your-first-mcp-server-and-connect-real-agents-lab.zip",
+      "at": "2026-11-29T19:56:11.798Z"
+    },
+    "335e49aa0ea3e2e9b55f130a4acbcf49628999dce9ab95dca9facc588babd7b2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/f05c6755-8f65-4b09-aa8b-629cee90ce56/project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con-lab.zip",
+      "name": "project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con-lab.zip",
+      "at": "2026-11-29T19:56:14.595Z"
     }
   },
   "courseId": "b2375ce8-a6ef-480f-8ff2-8972362afb6e",
@@ -585,7 +681,10 @@
     "f7a2000a-8cad-493a-a4c7-a18f3e478826": "8ba95b767eb35ae060e9d410ad6930beca2dba9baea8b694c5249075c02d1276",
     "989e6720-9d13-4500-9977-196d5a261d16": "11778561b8e4ffa75d4096fbcad9c600eb824e493ecbb3d5b2e1470a34b78480",
     "f9729cff-7398-4a28-9eab-722f8b424d33": "957cbd4bbc91641a839d20da11d75d0ce14ab32a4bffd07f7f15ce1c8faed92d",
-    "364c7ca1-df85-4294-942c-2ccd3b2beabc": "0bf685f47a77cac0489a16c26af3ff153af877c85114e99d7e2d6f2ebc034c41"
+    "364c7ca1-df85-4294-942c-2ccd3b2beabc": "0bf685f47a77cac0489a16c26af3ff153af877c85114e99d7e2d6f2ebc034c41",
+    "22933264-6a43-479e-a24f-52e53c58ca53": "0e56ed9207aa1a1683e7870be106d06b91b596faaff469fed3369d28966cac51",
+    "9b787281-3409-4cc5-83ae-aff0dfee3aba": "4560c14d1b515d7f6e2e7f9960921fce67b8c5443ca93da40b04385c84380785",
+    "bd2f5262-48e0-4974-a1f5-eccc177579c7": "267d2f87231e8404aa9a17cfed70d2eaff5796d901d2396b7b1010638bb9bd87"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -599,7 +698,7 @@
     "02-ai-foundations/04-tm4-talking-to-a-model#slides": "d0f292fa1aa29c4b0ee9f5b0b4a847a739c3c25cb6bf2f7e0a075b5daf121853",
     "21-claude-code/01-cc1-claude-md-in-depth#slides": "f0780312ac823a619e1512fc2f14626a5fba9acda6631efbb12a97140dc8f3a1",
     "21-claude-code/02-cc1-claude-md-live#slides": "d8b5bea27ca3e65f872e51f466d437c89729a30f25d57179ac1ef8551effdbc5",
-    "21-claude-code/02-cc1-claude-md-live#labs": "c0198710f201711eb793dda1d2585246406a6f67cb1e646497709b52e06a8a2c",
+    "21-claude-code/02-cc1-claude-md-live#labs": "0c50725558b3ee38fe843c15d566e9a6a5fcd66eb89f772b43201cd873a3952a",
     "21-claude-code/03-cc2-claude-folder-live#slides": "9a4e6435370ddd31548563bfa0dbdc769953ecf91e464f8ecd78f028e6f9308d",
     "21-claude-code/03-cc2-claude-folder-live#labs": "af3f61053582393e0ff75343bc66275d5732968e4de558582dd97ad0171104cc",
     "17-cloud-ai/01-aws-ai-services-map#slides": "32a484a0c63793bbb4742431e2f6c0905ddda96bb6db4be028947dd6459cece2",
@@ -610,7 +709,7 @@
     "01-before-ai/02-devops-before-ai#slides": "6ae51ba70ddffcc72dc7bdd5835af763619c6198c1d82f9bba47d3f661786078",
     "01-before-ai/02-devops-before-ai#labs": "d21e23ce71a4aa5c54142f4c264a84d999c1801e9970b5421893e84d748c263e",
     "04-by-hand-vs-ai/01-devops-with-ai#slides": "85a096562d3f3acb97a0b3d79aea2c4d7901c58e56a9bea9254fedb6f0ca3d34",
-    "04-by-hand-vs-ai/01-devops-with-ai#labs": "48000586ebe3bf1ce32d9a56fe19a1f9023784db4375b0f18b32ba8626d81fc0",
+    "04-by-hand-vs-ai/01-devops-with-ai#labs": "8bf70102374379247b610c5a09b157c23c9b052764e5a7e1f91229e982b31922",
     "16-cloud-labs/02-s3-help-site-live#slides": "8b67d241825706273b945d5b649b51c4699c5f952a6f853dd1d1116e2f669435",
     "16-cloud-labs/02-s3-help-site-live#labs": "aa57d9c522c75f93593ad6988caae57244932df6feae49fdc81a2f8668e57d63",
     "02-ai-foundations/06-tm6-rag-words-preparing#slides": "00cdcbd30ca68a9395fc3e22b1296fc901aff5e43c00d5639c4cb14b008f0fc4",
@@ -627,9 +726,9 @@
     "05-agents-rag-ideas/19-agent-vs-chatbot#labs": "def0dad5315f77c3188561ac59eced56d91af0a297c728b4bbb505dbe6324484",
     "05-agents-rag-ideas/20-s1-skill-based-agents#slides": "b4d99cf367a08b452e3b17c5d7e6997cceb5410eccf88c52b23d0c05e7c7602b",
     "16-cloud-labs/10-s2-docker-skill-agents-live#slides": "7d79925a9443fca6ce751ec58601752e9da4f9a1aeae1ad9053e4137fce81043",
-    "16-cloud-labs/10-s2-docker-skill-agents-live#labs": "7e41075ad120d9df0aad40f46bcaea31e25e658d9d38be9c02e64dd455bf1c8e",
+    "16-cloud-labs/10-s2-docker-skill-agents-live#labs": "cab23c9699e1e06adf7ae566240894de8caba658c9d49595cde9d66cca9ba265",
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
-    "16-cloud-labs/09-k8s-doctor-live#labs": "7e41075ad120d9df0aad40f46bcaea31e25e658d9d38be9c02e64dd455bf1c8e",
+    "16-cloud-labs/09-k8s-doctor-live#labs": "cab23c9699e1e06adf7ae566240894de8caba658c9d49595cde9d66cca9ba265",
     "05-agents-rag-ideas/21-r10-kagent-explained#slides": "9dea588fc69ca436689058719162eee1b9621e1f132e1fcc99d072694eae9437",
     "19-ai-cicd/01-ci1-ai-in-cicd#slides": "2f6bd3b54e9fbb8c95c6346cb78e7b0c2a6f5a9b0ceb4f7cf6ffc6359d4f1e4d",
     "18-automation-n8n/06-n6-n8n-deploy-notifications-live#slides": "0141c8c90c7cca27a5d5b49b369531c5f68ffe75478c1648c00bc2662c5bd0b5",
@@ -639,31 +738,31 @@
     "18-automation-n8n/12-n12-n8n-incident-management-live#slides": "2569f238798f0f3ff705ddd714b051afb19be43e678fd71bec30f5267ce48f44",
     "18-automation-n8n/12-n12-n8n-incident-management-live#labs": "dfcb00ca81de79264f924d7570f00f10d706c9167f1ed2577c6b66fbbecd45e7",
     "18-automation-n8n/21-n21-n8n-intelligent-alerting-live#slides": "a7d75de10dce63b5330670e0b68136144eba5f2744fef0983e8ecc1ccca34e01",
-    "18-automation-n8n/21-n21-n8n-intelligent-alerting-live#labs": "c18722517508fbe833872bc9a18cb14318e0a46cd9fc4782045b91eecc6dc5f7",
+    "18-automation-n8n/21-n21-n8n-intelligent-alerting-live#labs": "dadf1c9aba80b0797901c783ebf5c9868b4b5576fef1fd5684ef98eda4d69245",
     "18-automation-n8n/17-n17-n8n-ai-assisted-live#slides": "f93087173c03973251bf2897e501dc27de9e428f5bcd1dd405d5536582a7c5cc",
     "18-automation-n8n/17-n17-n8n-ai-assisted-live#labs": "5a66b130b58263b67d993d2f3cd4498576725a8edfcb01057eb2ff53069da917",
-    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live#slides": "d8bb9fa954fa6efac454a92c11c26ffd726cfddb5df78f089471ac8cfe801ee8",
-    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live#labs": "0598a5f0914ebdf1b66c988319fcf8722fd9724ac74f27a779b59be2b1978796",
-    "18-automation-n8n/19-n19-n8n-ai-agent-live#slides": "3d2b5db430fee8ca7bc3bb550039a0a28bec42210f8e5e2b33f4567318374d56",
-    "18-automation-n8n/19-n19-n8n-ai-agent-live#labs": "44a04f4abefa12bf95c09fbd82402ad938ba835bec630d9d65e98ff217d5abed",
+    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live#slides": "903937302ce4ed54bbbaa2c3f96b80c6a2124070fadcd22b7d9c8350098d8227",
+    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live#labs": "ba8a5b37879767e5445f59bf7b3c2d9e3a4f3765458761e202cdb1c516b80e4e",
+    "18-automation-n8n/19-n19-n8n-ai-agent-live#slides": "2a806e2e6d6eb85c19f441ed906dbc7172f07f3fb639570a2bff341a7860e77d",
+    "18-automation-n8n/19-n19-n8n-ai-agent-live#labs": "fbb7720f90314962d9dc607c24e203a483f7e25f51ea155b29cc3049bde0695b",
     "18-automation-n8n/22-n22-n8n-ai-cicd-live#slides": "7bff994b633391a42b9ed2112a399c1094359d40b835a0bc628b3432510c3a8c",
-    "18-automation-n8n/22-n22-n8n-ai-cicd-live#labs": "6a7587d3a99d721948dcd39a8212e3423f8462257bd94b9696a6fe49ecd46536",
+    "18-automation-n8n/22-n22-n8n-ai-cicd-live#labs": "b5ba66bba4460df801e6334454aa6e6eeb5bea57c8e637287b157035786a919a",
     "18-automation-n8n/23-n23-n8n-ai-pr-review-live#slides": "cd958abf4036a7a5c296f6f21d489399efbeb0370489f5aa0510af4d4ac7fb5c",
-    "18-automation-n8n/23-n23-n8n-ai-pr-review-live#labs": "c1d1c1a7d616328b358d19cac3e7fc8439278d367dcc9dee5f907b980b663c41",
+    "18-automation-n8n/23-n23-n8n-ai-pr-review-live#labs": "dbf3fcdbef1da693d20c5fe8337ecdf155695a480448f9aea5e32f6d70d32f63",
     "20-mcp/01-m1-what-is-mcp#slides": "9aa8d3dec4d5fc9194f1be7de23d3aa0140c701b78625f23008662caebd73c6a",
     "20-mcp/02-m2-inside-mcp#slides": "681ec2822354a05234b45569547b3941c8ab310e0008046fb5423c8e688e0bea",
     "20-mcp/03-m3-first-mcp-server-live#slides": "17589d2bba1a12439e16c6227ecac98896d5120fe589a3f18d3ebc8c45cb580b",
-    "20-mcp/03-m3-first-mcp-server-live#labs": "0214f9a6a215648919db05d6204af38f5e5b6afb51cd0e0640ddea541e542fd2",
+    "20-mcp/03-m3-first-mcp-server-live#labs": "49c340ce2f7f0183320280785bfb91e9221af4f5873a338f69a8d215b908c961",
     "08-ai-production/19-r1-llmops-day-to-day#slides": "ffedeb00f42f880a2bda737618023c1f489f47e67ac9ef133be313174fcebb66",
     "08-ai-production/20-r6-who-builds-who-runs#slides": "0ee32539219e6814f8124ba2cae784b8ce43e2377377fde3cec9375c8c214c7e",
     "08-ai-production/21-r8-managed-or-self-hosted#slides": "e38d41a6ea21418d2b7a914ac0013be6ce15c1ff65abcb3c3cde45511e670f31",
     "02-ai-foundations/12-tm12-operating-securing#slides": "4f2de30a6b640a739ed1336f69d6fa0610d85e530adc49bbbae4f30d0f3e4993",
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
-    "24-ai-devops-aws/00-intro-ai-for-devops-aws#slides": "03c00dcc6e2b574b1c1c5daf8e7ae337a16622c7d21d52f700be8b7750e5c305",
+    "24-ai-devops-aws/00-intro-ai-for-devops-aws#slides": "535e8d3b06fc4252b2aafedd0d3a7c6d288a690f49988f589f0dd82c420d0f0e",
     "26-llmops/02-llmops-02-lifecycle#slides": "c138a6ab6d7b3be97434bdc1a3c911fcaa73867b267608f81c04c486073bb01d",
     "26-llmops/02-llmops-02-lifecycle#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503",
     "26-llmops/04-llmops-04-project1-ollama-app#slides": "a34e2a79ae702b1be79f8a34096d1ee3530fa0f7e796020d58af3a919802dc95",
-    "26-llmops/04-llmops-04-project1-ollama-app#labs": "3784cf07de46bf38987a4f5a3d9720b4113f31253cadf04a3e8def26797526d9",
+    "26-llmops/04-llmops-04-project1-ollama-app#labs": "335e49aa0ea3e2e9b55f130a4acbcf49628999dce9ab95dca9facc588babd7b2",
     "26-llmops/05-llmops-05-project1b-production-ready#slides": "183afd8ff30ab96fc87c43c1c00d9a78c9a749398b3c126e4c960aa262ff50d9",
     "26-llmops/05-llmops-05-project1b-production-ready#labs": "326fac90a6bcc39a311fa43d4eb0dce45dce5ed56e6dc4525a95d3582257f05c",
     "26-llmops/06-llmops-06-prompt-versions#slides": "ea977d59ddea23b0aa245dd5b064aa64064df5f25252cac06249ffdf21a82bce",
@@ -712,8 +811,8 @@
     "18-automation-n8n/12-n12-n8n-incident-management-live": "ef207f3db0e17b88097cd3644d4235016f45da76039129b01fe55edde04f4dfd",
     "18-automation-n8n/21-n21-n8n-intelligent-alerting-live": "4ac4d7c79b2c986bf597f745558d23a77c3d596ee8996c656c5f41b6fbb6589f",
     "18-automation-n8n/17-n17-n8n-ai-assisted-live": "002b057d03db574083f38bb41f5107e8537fe154a6a3c06b59a1a6e8e652b312",
-    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live": "1f1cd4d9455b7602da52b585201bb2d2191392796209143377658de3ef61264a",
-    "18-automation-n8n/19-n19-n8n-ai-agent-live": "69af0b44a6bde92f45ee0e9639478870d75d5c2f69e4f081590a48bbc637c81f",
+    "18-automation-n8n/20-n20-n8n-ai-incident-triage-live": "7c68de6e9c9969cd7b0eb72171dd3307715b8cb6ff8cb63e4bda329d4855acb2",
+    "18-automation-n8n/19-n19-n8n-ai-agent-live": "e193117981882e072bcd370d8512485b96c6c75af4aacf5d76a7e5a8255fdf48",
     "18-automation-n8n/22-n22-n8n-ai-cicd-live": "0c8b1cf89696519ecb0e39415a5d015e8c9a3905e9282501a0950119303b6506",
     "18-automation-n8n/23-n23-n8n-ai-pr-review-live": "32a3bb7322b60e660db461d57eeac74101fc3da6caf85aae78e172c2c90a7cf1",
     "20-mcp/01-m1-what-is-mcp": "c903b9c394c6d91b37183ac865d5a55306bbf56218e54169b9830b6632d6c77b",

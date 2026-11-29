@@ -3010,6 +3010,185 @@
       "courses": [
         "aie-1-first-conversation"
       ]
+    },
+    "cedc5c8fa0c7d5603c091c2928426a2e6acee5d4d361b0ab0ab888af83d30be0": {
+      "kind": "video",
+      "assetId": "22933264-6a43-479e-a24f-52e53c58ca53",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-aws.mp4",
+      "at": "2026-11-29T19:53:54.717Z",
+      "courses": [
+        "ai-for-devops-aws"
+      ],
+      "status": "ready"
+    },
+    "535e8d3b06fc4252b2aafedd0d3a7c6d288a690f49988f589f0dd82c420d0f0e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/a4fd0c7d-79d2-4955-a496-f2de73f736bc/welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
+      "at": "2026-11-29T19:53:56.348Z",
+      "courses": [
+        "ai-for-devops-aws"
+      ]
+    },
+    "0c50725558b3ee38fe843c15d566e9a6a5fcd66eb89f772b43201cd873a3952a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/085665d5-1262-4f14-a472-a718852c79c6/write-instruction-files-for-a-coding-agent-live-lab.zip",
+      "name": "write-instruction-files-for-a-coding-agent-live-lab.zip",
+      "at": "2026-11-29T19:54:03.093Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "8bf70102374379247b610c5a09b157c23c9b052764e5a7e1f91229e982b31922": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/4ef255f5-f132-476a-b511-61a16ad88402/the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock-lab.zip",
+      "name": "the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock-lab.zip",
+      "at": "2026-11-29T19:54:10.767Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "cab23c9699e1e06adf7ae566240894de8caba658c9d49595cde9d66cca9ba265": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/2133f75f-9c0c-41ee-b17b-796ce61633b7/three-skill-agents-fix-502s-crash-loops-and-full-disks-lab.zip",
+      "name": "three-skill-agents-fix-502s-crash-loops-and-full-disks-lab.zip",
+      "at": "2026-11-29T19:54:19.915Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "dadf1c9aba80b0797901c783ebf5c9868b4b5576fef1fd5684ef98eda4d69245": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/c05f5b21-fc5d-4aaa-be99-b776ff2525e8/intelligent-alerting-grouping-suppression-and-urgency-scoring-lab.zip",
+      "name": "intelligent-alerting-grouping-suppression-and-urgency-scoring-lab.zip",
+      "at": "2026-11-29T19:54:28.268Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "5dbb7fa95d62e5d6ee3920143b98f5d45c2e7a3811ed56756a745712edb8d280": {
+      "kind": "video",
+      "assetId": "9b787281-3409-4cc5-83ae-aff0dfee3aba",
+      "name": "ai-incident-triage-ranked-hypotheses-a-human-confirms.mp4",
+      "at": "2026-11-29T19:55:16.319Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "903937302ce4ed54bbbaa2c3f96b80c6a2124070fadcd22b7d9c8350098d8227": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/1765620b-9a41-4600-8ddf-151c3f1058de/ai-incident-triage-ranked-hypotheses-a-human-confirms-slides.pdf",
+      "name": "ai-incident-triage-ranked-hypotheses-a-human-confirms-slides.pdf",
+      "at": "2026-11-29T19:55:18.466Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "ba8a5b37879767e5445f59bf7b3c2d9e3a4f3765458761e202cdb1c516b80e4e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/27c14585-4de3-4c09-9829-516a2604e180/ai-incident-triage-ranked-hypotheses-a-human-confirms-lab.zip",
+      "name": "ai-incident-triage-ranked-hypotheses-a-human-confirms-lab.zip",
+      "at": "2026-11-29T19:55:19.258Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "083f8f2065941ac554e046bf6a81b4f4a1a15d8d02484efffa227c4a9fa44d71": {
+      "kind": "video",
+      "assetId": "bd2f5262-48e0-4974-a1f5-eccc177579c7",
+      "name": "build-an-ai-ops-agent-in-n8n-with-tools-memory-and-guardrails.mp4",
+      "at": "2026-11-29T19:55:59.082Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "2a806e2e6d6eb85c19f441ed906dbc7172f07f3fb639570a2bff341a7860e77d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/4de0e47c-f413-43e0-bc0e-c1e7f245a957/build-an-ai-ops-agent-in-n8n-with-tools-memory-and-guardrails-slides.pdf",
+      "name": "build-an-ai-ops-agent-in-n8n-with-tools-memory-and-guardrails-slides.pdf",
+      "at": "2026-11-29T19:56:00.890Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "fbb7720f90314962d9dc607c24e203a483f7e25f51ea155b29cc3049bde0695b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/708a1a26-645a-416b-a5de-f00d9b6b6da6/build-an-ai-ops-agent-in-n8n-with-tools-memory-and-guardrails-lab.zip",
+      "name": "build-an-ai-ops-agent-in-n8n-with-tools-memory-and-guardrails-lab.zip",
+      "at": "2026-11-29T19:56:01.956Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "b5ba66bba4460df801e6334454aa6e6eeb5bea57c8e637287b157035786a919a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/baf8c8fc-b691-4aff-87ad-2a435b4498ea/ai-in-cicd-explain-a-failed-pipeline-and-suggest-the-fix-lab.zip",
+      "name": "ai-in-cicd-explain-a-failed-pipeline-and-suggest-the-fix-lab.zip",
+      "at": "2026-11-29T19:56:04.760Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "dbf3fcdbef1da693d20c5fe8337ecdf155695a480448f9aea5e32f6d70d32f63": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/43232af6-4351-4b7b-a55b-7840304320e7/review-pull-requests-with-ai-a-human-still-decides-lab.zip",
+      "name": "review-pull-requests-with-ai-a-human-still-decides-lab.zip",
+      "at": "2026-11-29T19:56:07.205Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "49c340ce2f7f0183320280785bfb91e9221af4f5873a338f69a8d215b908c961": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/53058455-14ca-4d1a-9deb-e700d3293b02/build-your-first-mcp-server-and-connect-real-agents-lab.zip",
+      "name": "build-your-first-mcp-server-and-connect-real-agents-lab.zip",
+      "at": "2026-11-29T19:56:11.801Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "335e49aa0ea3e2e9b55f130a4acbcf49628999dce9ab95dca9facc588babd7b2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/f05c6755-8f65-4b09-aa8b-629cee90ce56/project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con-lab.zip",
+      "name": "project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con-lab.zip",
+      "at": "2026-11-29T19:56:14.596Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "133da56ff9c3d19996341053cfefbc0012b656112c21e519ad186449c26f2b98": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b9cb84d1-52e8-4188-a797-9488d0154b67/resources/728c0907-7481-4c59-a0c9-e4d7b5c471fa/deploy-your-first-model-in-microsoft-foundry-lab.zip",
+      "name": "deploy-your-first-model-in-microsoft-foundry-lab.zip",
+      "at": "2026-11-29T19:56:40.233Z",
+      "courses": [
+        "ai-for-devops-azure"
+      ]
+    },
+    "564d39a99b7883f6a9a0a3a5dafd97fee01f6dcd57ceeccbe906616b560b39f3": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b9cb84d1-52e8-4188-a797-9488d0154b67/resources/b67c83a0-638e-48e0-8a91-672aabcb36c2/build-a-rag-system-on-azure-with-terraform-lab.zip",
+      "name": "build-a-rag-system-on-azure-with-terraform-lab.zip",
+      "at": "2026-11-29T19:56:48.228Z",
+      "courses": [
+        "ai-for-devops-azure"
+      ]
     }
   }
 }
