@@ -1,6 +1,7 @@
 # K9s Masterclass lab
 
 > **Before you start:** every lesson needs the lab running. It is set up, step by step, in the lesson "Install K9s and start the lab" (`28-k9s/01-k9s-01-install-and-lab`).
+> Every command and K9s key used in the videos, in lesson order, with the expected result: **COMMANDS.md**.
 
 DevOps Easy Learning · K9s Masterclass: Master Kubernetes Navigation and Troubleshooting
 
