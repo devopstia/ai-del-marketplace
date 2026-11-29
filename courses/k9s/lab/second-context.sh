@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Lesson 5 (contexts) and lesson 10 (read-only mode): add a second kubeconfig context, "<profile>-prod-sim".
+# Lessons "Search, filter and sort; namespaces and contexts" and "Make K9s yours" (read-only mode): add a second kubeconfig context, "<profile>-prod-sim".
 # It points at the SAME lab cluster (nothing new to run), opens in namespace shop, and stands in for a production
 # cluster: switch to it with :ctx in K9s, and protect it with the read-only example in k9s/contexts-readonly.yaml.
 set -euo pipefail
