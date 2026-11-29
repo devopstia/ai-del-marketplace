@@ -147,8 +147,7 @@
         {
           "folder": "29-terraform-aws/03-tfa-providers-version-constraints",
           "title": "Providers and version constraints",
-          "summary": "Declare required_version and required_providers, use ~>, >= and exact constraints and explain the provider's role between Terraform and the API.",
-          "planned": true
+          "summary": "Declare required_version and required_providers, use ~>, >= and exact constraints and explain the provider's role between Terraform and the API."
         },
         {
           "folder": "27-terraform-shared/10-tf-dependency-lock-file",
