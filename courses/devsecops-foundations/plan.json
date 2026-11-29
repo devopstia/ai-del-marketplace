@@ -125,8 +125,7 @@
         {
           "folder": "39-devsecops-foundations/10-dsf-devsecops-lifecycle",
           "title": "From idea to app: where DevSecOps adds safety at every step",
-          "summary": "Describe the secure delivery lifecycle without technical setup. Animated assembly line with checks at each station.",
-          "planned": true
+          "summary": "Describe the secure delivery lifecycle without technical setup. Animated assembly line with checks at each station."
         },
         {
           "folder": "39-devsecops-foundations/11-dsf-ai-security-safe-use",
