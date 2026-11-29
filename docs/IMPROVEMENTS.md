@@ -17,3 +17,11 @@ features need the owner's approval before work starts. Newest first; mark items 
 | 9 | Catalog | LLMOps is growing inside the AWS and Azure masterclasses (CR-056–076) | A standalone premium course "LLMOps for DevOps Engineers: From Fundamentals to Production" (AWS, Azure, Kubernetes, observability, CI/CD, evaluation, security) | A focused product for a high-demand skill | large | Later: only when there is enough distinct content beyond the masterclasses (owner 2026-11-28) |
 | 11 | Recommendations | Courses didn't point learners to related courses | Related courses per course (course page, final lesson in the player, Student Studio), set in the studio or a plan's `related` field; built on `feat/related-courses`. Next: per-module "recommend after" markers if a course wants a recommendation mid-course, and short recommendation videos (content requests) | Learners discover the next course at the right moment, without ads | small | Built, awaiting owner review |
 | 10 | Growth | Free-course learners got no follow-up; completion had a small "Get your certificate" button | Free-course learning series (welcome, keep going, next courses) with one-click opt-out; completion email with certificate, LinkedIn and rating ask; "You earned your certificate" moment in the player | More learners finish, rate and continue to paid courses | small | **Done** 2026-11-28 (`feat/checkout-confirm-and-growth`; docs/EMAIL.md). Reaches real learners only after SES production access (#1) |
+
+## Queued (owner 2026-11-28: "just save that. it will go with other changes"): player keyboard improvements
+Ship with the next batch of front-end changes (staging first):
+1. Player shortcuts work anywhere on the lesson page, not only when the video has focus (never while typing in notes, search or quiz inputs).
+2. A brief on-screen hint when skipping ("+5 s", "-10 s"), respecting reduced motion.
+3. Up/Down arrows change the volume.
+4. "?" opens a small shortcut list (Space/K play-pause, arrows ±5 s, J/L ±10 s, F full screen, M mute, C captions, Shift+N/P next/previous lesson).
+Current behaviour: shortcuts already work once the player has focus (apps/web/src/components/VideoPlayer.tsx onKey).
