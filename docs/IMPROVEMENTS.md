@@ -25,3 +25,9 @@ Ship with the next batch of front-end changes (staging first):
 3. Up/Down arrows change the volume.
 4. "?" opens a small shortcut list (Space/K play-pause, arrows ±5 s, J/L ±10 s, F full screen, M mute, C captions, Shift+N/P next/previous lesson).
 Current behaviour: shortcuts already work once the player has focus (apps/web/src/components/VideoPlayer.tsx onKey).
+
+## Mock exam mode for certification prep courses (proposed 2026-11-30, awaiting owner)
+Needed by AGENTS rule 44 (timed mock exams matching the official exam). The quiz model has no timer, no multiple-answer questions, no per-domain results or estimated scaled score, and the publisher doesn't read mock files.
+Delivery format (video repo, schema `courses/certifications/mock-exam.schema.json`): `mock-exams/mock-1…4.json` + `pool.json` per prep course; header `kind: mock-exam, exam, durationMin, passingScore 700, scale 1–1000 (estimated), domainMix, randomizeQuestions, randomizeOptions`; questions `{id, domain, objective, type single|scenario|multiple, q, options, correct (int, or array ≥2 for multiple: exact set required, text says "Select TWO/THREE"), why, explanations[i] per option (correct ones start "Correct."), takeaway, difficulty}`. Shuffling options must move explanations and remap `correct`.
+Random practice: draw the mock's count with the same domain mix from the pool each attempt (AI-901: 50 = D1 21 + D2 29 from 80, 45 min; AIF-C01: 65 = 13/16/18/9/9 from 100, 90 min), avoid the previous attempt's questions where possible.
+Scope proposal: timer with auto-submit, single and multiple answers, per-domain results, estimated scaled score and pass/fail, full review with explanations, random practice from the pool; same mode for all four prep courses. Design page first, then screenshots.
