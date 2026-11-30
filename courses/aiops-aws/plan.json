@@ -313,8 +313,7 @@
           "folder": "26-llmops/10-llmops-10-observability-langfuse-otel",
           "title": "LLM observability with Langfuse and OpenTelemetry: traces, tokens, latency and cost",
           "summary": "Trace every call. AssistOps traces with tokens and cost per request.",
-          "short": "LLM observability with Langfuse and OpenTelemetr",
-          "planned": true
+          "short": "LLM observability with Langfuse and OpenTelemetr"
         },
         {
           "folder": "43-aiops-shared/12-aio-otel-genai",
