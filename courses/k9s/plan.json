@@ -60,14 +60,12 @@
           "folder": "28-k9s/01-k9s-01-install-and-lab",
           "title": "Install K9s and start the lab",
           "summary": "Install K9s, start Minikube, deploy every lab resource with one script, connect K9s and check that everything is running.",
-          "planned": true,
           "preview": true
         },
         {
           "folder": "28-k9s/02-k9s-02-interface",
           "title": "The K9s screen: command mode, help, status colours and essential keys",
-          "summary": "The layout of the K9s screen, command mode, the help menu, status colours and the keys you will use every day.",
-          "planned": true
+          "summary": "The layout of the K9s screen, command mode, the help menu, status colours and the keys you will use every day."
         }
       ]
     },
@@ -77,20 +75,17 @@
         {
           "folder": "28-k9s/03-k9s-03-navigation",
           "title": "Jump to any resource in a few keys",
-          "summary": "Move between pods, deployments, services, StatefulSets, DaemonSets, ConfigMaps, Secrets, Jobs, CronJobs, nodes, events and storage with K9s commands and aliases.",
-          "planned": true
+          "summary": "Move between pods, deployments, services, StatefulSets, DaemonSets, ConfigMaps, Secrets, Jobs, CronJobs, nodes, events and storage with K9s commands and aliases."
         },
         {
           "folder": "28-k9s/04-k9s-04-filter-namespaces-contexts",
           "title": "Search, filter and sort; namespaces and contexts",
-          "summary": "Find resources fast with search, filters and sorting, switch namespaces or view all of them, and change contexts on larger clusters.",
-          "planned": true
+          "summary": "Find resources fast with search, filters and sorting, switch namespaces or view all of them, and change contexts on larger clusters."
         },
         {
           "folder": "28-k9s/05-k9s-05-inspect-and-manage",
           "title": "Describe, YAML, edit, scale, restart and delete, safely",
-          "summary": "Inspect and change resources from K9s, follow related resources, and the precautions (read-only mode, contexts) that keep production safe.",
-          "planned": true
+          "summary": "Inspect and change resources from K9s, follow related resources, and the precautions (read-only mode, contexts) that keep production safe."
         }
       ]
     },
@@ -100,21 +95,18 @@
         {
           "folder": "28-k9s/06-k9s-06-logs-shell-portforward",
           "title": "Logs, shell and port-forward",
-          "summary": "Follow and filter logs, read previous container logs, pick a container, open a shell and port-forward an app, then check it in the browser.",
-          "planned": true
+          "summary": "Follow and filter logs, read previous container logs, pick a container, open a shell and port-forward an app, then check it in the browser."
         },
         {
           "folder": "28-k9s/07-k9s-07-troubleshooting",
           "title": "Troubleshoot Kubernetes with K9s",
           "summary": "Investigate CrashLoopBackOff, ImagePullBackOff, Pending pods, failing probes, a stuck rollout and a Service with no endpoints, then verify each fix.",
-          "planned": true,
           "preview": true
         },
         {
           "folder": "28-k9s/08-k9s-08-monitoring",
           "title": "CPU and memory in K9s",
-          "summary": "Read CPU and memory for pods and nodes and find the heaviest workloads with the metrics views.",
-          "planned": true
+          "summary": "Read CPU and memory for pods and nodes and find the heaviest workloads with the metrics views."
         }
       ]
     },

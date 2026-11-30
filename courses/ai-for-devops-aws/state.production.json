@@ -71,7 +71,8 @@
     "26-llmops/05-llmops-05-project1b-production-ready": "0d46a84e-ea29-49f1-babd-9ce1cc84538d",
     "26-llmops/06-llmops-06-prompt-versions": "627ac108-d6f2-42dd-9ac6-5b82b3777900",
     "26-llmops/07-llmops-07-evaluation-promptfoo": "9776e677-7058-41da-b495-2793d60292ea",
-    "26-llmops/08-llmops-08-eval-gate-github-actions": "c4fe5988-f2f6-4ab3-be5e-cef54465e2f4"
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "c4fe5988-f2f6-4ab3-be5e-cef54465e2f4",
+    "26-llmops/10-llmops-10-observability-langfuse-otel": "912b28cf-6f2e-4195-bde0-5cdad2f58447"
   },
   "quizzes": {
     "17-cloud-ai/01-aws-ai-services-map": "b80a8649-5a07-4487-964a-30f43ffb1c08",
@@ -129,7 +130,8 @@
     "26-llmops/05-llmops-05-project1b-production-ready": "eaad0175-e829-4b20-8ce6-34fb7f281786",
     "26-llmops/06-llmops-06-prompt-versions": "bc5c27e6-e74e-493a-a323-36e5b227851a",
     "26-llmops/07-llmops-07-evaluation-promptfoo": "1ad65489-163f-40bc-a4e3-5f8d63e7d89f",
-    "26-llmops/08-llmops-08-eval-gate-github-actions": "9e676135-da68-4726-a315-a03c25ebf70d"
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "9e676135-da68-4726-a315-a03c25ebf70d",
+    "26-llmops/10-llmops-10-observability-langfuse-otel": "993f2351-2a7c-4e68-bc50-3a60f289bedc"
   },
   "files": {
     "93b5668cfc2fcb517143d14aad42b900527403f3b1b39ff8ef2181574fb0fb92": {
@@ -684,7 +686,8 @@
     "364c7ca1-df85-4294-942c-2ccd3b2beabc": "0bf685f47a77cac0489a16c26af3ff153af877c85114e99d7e2d6f2ebc034c41",
     "22933264-6a43-479e-a24f-52e53c58ca53": "0e56ed9207aa1a1683e7870be106d06b91b596faaff469fed3369d28966cac51",
     "9b787281-3409-4cc5-83ae-aff0dfee3aba": "4560c14d1b515d7f6e2e7f9960921fce67b8c5443ca93da40b04385c84380785",
-    "bd2f5262-48e0-4974-a1f5-eccc177579c7": "267d2f87231e8404aa9a17cfed70d2eaff5796d901d2396b7b1010638bb9bd87"
+    "bd2f5262-48e0-4974-a1f5-eccc177579c7": "267d2f87231e8404aa9a17cfed70d2eaff5796d901d2396b7b1010638bb9bd87",
+    "4d378cc0-b6f4-4daa-8157-6bb8c8f92b0a": "d1c15102d14b7be0d00575fc40037a7781af9a22d65b492fba06847cd3b51395"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -770,7 +773,9 @@
     "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "725846fae60b8a436c7842a62acb15b7e731af4c9071d82a037fcef385b80eac",
     "26-llmops/07-llmops-07-evaluation-promptfoo#labs": "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986",
     "26-llmops/08-llmops-08-eval-gate-github-actions#slides": "1432339f1d67916ee637b3a3fa4d9cd2367688370933b3c13b66fb2e109fee1a",
-    "26-llmops/08-llmops-08-eval-gate-github-actions#labs": "ae732ca6c1dcd7ce6a690b1652c209a84c11b71dc2aa60b5965e059da91402f9"
+    "26-llmops/08-llmops-08-eval-gate-github-actions#labs": "ae732ca6c1dcd7ce6a690b1652c209a84c11b71dc2aa60b5965e059da91402f9",
+    "26-llmops/10-llmops-10-observability-langfuse-otel#slides": "ef021cda694b816b8b62f15058b35cef88a76374e4ae19d9225b8b1bafa7e796",
+    "26-llmops/10-llmops-10-observability-langfuse-otel#labs": "79069cce6238f07e58ef22be9a565f82a131d013d70a8654612f6e5579e62895"
   },
   "quizFiles": {
     "01-before-ai/01-computers-before-ai": "f8e05c94bc7905cbc0ceaa4d41b1c11941831aa4d9b8eff1d8cba6dfb6ff515f",
@@ -842,7 +847,8 @@
     "26-llmops/05-llmops-05-project1b-production-ready": "d21ab5f88187a1da424d98e9d5c473bd51d59e8e142162f2a804205f7a6cf625",
     "26-llmops/06-llmops-06-prompt-versions": "a08ffd42b6079f4c1da06bfe8de8d3ecdc94cc84042612c39e2d30eecbce082e",
     "26-llmops/07-llmops-07-evaluation-promptfoo": "71d3e6ec13e3e1e7861faa09cd6bfe2f98e4db96e5b2b5ee47e95ba3a519a0e0",
-    "26-llmops/08-llmops-08-eval-gate-github-actions": "582af131dc2b622e773b28104c79860470649bdf95b2fc05aa6132fac198075f"
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "582af131dc2b622e773b28104c79860470649bdf95b2fc05aa6132fac198075f",
+    "26-llmops/10-llmops-10-observability-langfuse-otel": "1e6a665123ba03c159108c885ef19bc12c1d6e967831f0789aed629d1cea78f8"
   },
   "assessments": {
     "module-1": "78d3a5f9-6311-4091-a98a-8d6f4ff59b08",

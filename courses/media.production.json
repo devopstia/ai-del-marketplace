@@ -3763,7 +3763,9 @@
       "at": "2026-11-29T20:07:41.587Z",
       "courses": [
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
       ],
       "status": "ready"
     },
@@ -3774,7 +3776,9 @@
       "at": "2026-11-29T20:07:43.303Z",
       "courses": [
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
       ]
     },
     "79069cce6238f07e58ef22be9a565f82a131d013d70a8654612f6e5579e62895": {
@@ -3784,7 +3788,9 @@
       "at": "2026-11-29T20:07:43.562Z",
       "courses": [
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
       ]
     },
     "41bf3f867895b7f6af9643d2d6709876e79f5315ab6f85c6f2cf634c9878b283": {
