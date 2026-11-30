@@ -80,7 +80,6 @@
           "folder": "40-devsecops-shared/01-dso-meet-shopstack",
           "title": "Meet ShopStack: the insecure app you will secure",
           "summary": "Run the deliberately insecure ShopStack locally and list what is wrong with it. docker compose up; tour web, API, worker, Postgres, Redis; spot a leaked key and a root container.",
-          "planned": true,
           "preview": true
         },
         {
