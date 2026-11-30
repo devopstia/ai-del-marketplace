@@ -68,6 +68,9 @@ export interface CoursePlan {
     share?: SharePlan;
     /** Folder with the course's assessments, relative to `sourceDir` unless absolute (same as the top-level `assessments`). */
     assessmentsDir?: string;
+    /** Number of the first module in assessment file names: 1 (default, module-1 = first section) or 0 for courses whose
+     *  first section is module 0 (certification prep: module 0 = the official exam), so module-1 = the second section. */
+    assessmentModuleBase?: 0 | 1;
     /** Coming soon (owner 2026-11-28, docs/COMING_SOON.md): every planned course is listed on /courses as "Coming soon ·
      *  being recorded" with its `roadmap` until launch. Session mode only (a super admin action). Never launches it. */
     comingSoon?: boolean;
@@ -608,7 +611,7 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
       r.errors.forEach((e) => issues.push(`assessments/${basename(a.path)}: ${e}`));
       r.warnings.forEach((w) => warnings.push(`assessments/${basename(a.path)}: ${w}`));
       const last = plan.sections.length - 1;
-      const section = a.kind === 'module' ? a.section! - 1 : a.kind === 'scenario' && r.file.section ? r.file.section - 1 : last;
+      const section = a.kind === 'module' ? a.section! - (plan.course.assessmentModuleBase ?? 1) : a.kind === 'scenario' && r.file.section ? r.file.section - 1 : last;
       if (section < 0 || section > last) { issues.push(`assessments/${basename(a.path)}: module ${section + 1} is not in the plan`); continue; }
       if (r.errors.length) continue;
       const settings: BankSettings = { ...(r.file.settings ?? {}), kind: a.kind };
@@ -697,7 +700,7 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
   } else log(`Using existing course ${courseId}`);
   state.courseId = courseId;
   await saveState();
-  const { cover: _cover, categorySlug: _slug, quizzes: _quizzes, share: _share, assessmentsDir: _assess, comingSoon: _soon, ...fields } = plan.course;
+  const { cover: _cover, categorySlug: _slug, quizzes: _quizzes, share: _share, assessmentsDir: _assess, assessmentModuleBase: _abase, comingSoon: _soon, ...fields } = plan.course;
   issues.push(...warnings);
   await del.call('PATCH', `/courses/${courseId}`, { ...fields, ...(categoryId ? { categoryId } : {}) });
 

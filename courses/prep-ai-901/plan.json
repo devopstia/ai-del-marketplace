@@ -43,7 +43,9 @@
     "share": {
       "template": "prep-ai-901",
       "headline": "Microsoft Azure AI Fundamentals"
-    }
+    },
+    "assessmentsDir": "47-prep-ai-901/assessments",
+    "assessmentModuleBase": 0
   },
   "related": [],
   "notes": [

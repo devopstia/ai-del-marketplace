@@ -63,6 +63,8 @@ export function checkQuizFile(raw: unknown, opts: CheckOpts = {}): Checked {
   for (const [i, x] of qs.entries()) {
     const n = `question ${i + 1}`;
     const q = { ...((x && typeof x === 'object' ? x : {}) as Record<string, unknown>) };
+    // Certification prep files tag each question with its exam objective (e.g. "1.1.1"): shown as the topic.
+    if (typeof q.objective === 'string' && q.objective.trim()) { if (q.topic === undefined) q.topic = `Objective ${q.objective.trim()}`; delete q.objective; }
     for (const k of Object.keys(q)) if (!QUESTION_KEYS.has(k)) errors.push(`${n}: unknown field "${k}"`);
     const text = typeof q.q === 'string' ? q.q.trim() : '';
     const options = Array.isArray(q.options) ? q.options.map((v) => (typeof v === 'string' ? v.trim() : '')) : [];

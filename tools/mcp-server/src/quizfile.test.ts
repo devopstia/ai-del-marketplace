@@ -257,3 +257,11 @@ test('question types written with hyphens map like the spaced ones', async () =>
   const { TYPE_ALIASES } = await import('./quizfile.js');
   assert.equal(TYPE_ALIASES['code analysis'], 'code');
 });
+
+test('quiz.json checks: a certification objective tag becomes the topic', () => {
+  const r = checkQuizFile({ questions: [good(1, { objective: '1.1.1', topic: undefined }), good(2, { objective: '2.3', topic: 'Kept' }), good(3), good(4), good(5)] });
+  assert.deepEqual(r.errors, []);
+  assert.equal(r.file.questions[0]!.topic, 'Objective 1.1.1');
+  assert.equal(r.file.questions[1]!.topic, 'Kept');
+  assert.equal('objective' in (r.file.questions[0] as object), false);
+});
