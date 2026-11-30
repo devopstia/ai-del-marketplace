@@ -4029,6 +4029,25 @@
       "courses": [
         "k9s"
       ]
+    },
+    "7a79624d8d5ce8bd945991621ac73dbd546202df2fb0f128813ce45a9915098a": {
+      "kind": "video",
+      "assetId": "025902f4-46ff-4ab0-807c-a012c6d7ab2d",
+      "name": "install-k9s-and-start-the-lab.mp4",
+      "at": "2026-11-30T01:32:01.455Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "a51f0525afb637f6394ffca119e5a3381acc15e8d00766bfd8cccd16c90fc144": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/c99cf18d-e8e7-49d6-8722-b55338050b7a/install-k9s-and-start-the-lab-slides.pdf",
+      "name": "install-k9s-and-start-the-lab-slides.pdf",
+      "at": "2026-11-30T01:32:02.813Z",
+      "courses": [
+        "k9s"
+      ]
     }
   }
 }

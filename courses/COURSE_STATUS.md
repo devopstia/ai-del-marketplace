@@ -108,6 +108,7 @@ changes need a production sync (session) to go live.
 | Waiting | owner: recording order, training domain (11.6) | same |
 
 ## K9s Masterclass (owner 2026-11-28)
+**LAUNCHED on production 2026-11-29 (owner "Launch K9s now")**: published, free, 12 lessons + quizzes, 63 min of video, 3 previews, captions, lab fbb72304. Follow-ups: description still shows the old "Coming soon" paragraph on the live page (fixed in plan.json; re-sync at the next production sign-in); minor fixes R-K9S-SYS-1/SYS-4, R-505-1, R-507-1, R-500-1/2 replace videos in place when QA passes.
 Free, ~87 min, 12 lessons in 4 modules, K9s v0.51.0 on Minikube. **A K9s course, not a Kubernetes course** (scope rules in
 `courses/k9s/K9S_CURRICULUM.md`). Status: planning done; CR-500–CR-518 sent to GEN; lab package, covers and the course
 page in progress (UPLOAD). Nothing published.

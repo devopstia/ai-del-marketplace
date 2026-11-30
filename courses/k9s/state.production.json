@@ -292,6 +292,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/15d35669-875d-4edd-b465-5bb5fd68b046/final-challenge-cheat-sheets-and-cleanup-k9s-reference-guide-pdf-letter.pdf",
       "name": "final-challenge-cheat-sheets-and-cleanup-k9s-reference-guide-pdf-letter.pdf",
       "at": "2026-11-30T01:24:09.852Z"
+    },
+    "7a79624d8d5ce8bd945991621ac73dbd546202df2fb0f128813ce45a9915098a": {
+      "kind": "video",
+      "assetId": "025902f4-46ff-4ab0-807c-a012c6d7ab2d",
+      "name": "install-k9s-and-start-the-lab.mp4",
+      "at": "2026-11-30T01:32:01.453Z"
+    },
+    "a51f0525afb637f6394ffca119e5a3381acc15e8d00766bfd8cccd16c90fc144": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/c99cf18d-e8e7-49d6-8722-b55338050b7a/install-k9s-and-start-the-lab-slides.pdf",
+      "name": "install-k9s-and-start-the-lab-slides.pdf",
+      "at": "2026-11-30T01:32:02.811Z"
     }
   },
   "courseId": "31dfccb2-606b-492c-8e7a-81b197b3826e",
@@ -310,10 +322,11 @@
     "d90b9313-bfcb-42aa-a8a3-ffc721faa8f1": "7ca2680c194b487c4b291d50928d3c9f728786b55c664c78601d2a1174353f28",
     "8a376d95-8b00-4105-852f-4311b6253008": "6d83d64281b90ba75c0674884c8f58546c1085a238f39a60b71f19688eec2f02",
     "afd624dc-6ebc-4279-af76-8e25a8371cac": "2d70d7b7a27642d6694329ed2c8bd824ec20417301ac26274322b8379431dc4f",
-    "d49bf1d3-5c04-4058-9add-cc27197ee1f8": "db2d7e6acde7e30e93a06f9dc2d3946679433ca3127c678f08a032448d9879f6"
+    "d49bf1d3-5c04-4058-9add-cc27197ee1f8": "db2d7e6acde7e30e93a06f9dc2d3946679433ca3127c678f08a032448d9879f6",
+    "025902f4-46ff-4ab0-807c-a012c6d7ab2d": "37de06560658b73dd5b529903e6cbb21de49ea72414f63bb7999474989d9232d"
   },
   "resources": {
-    "28-k9s/01-k9s-01-install-and-lab#slides": "d19c7ba3ee40399252cd79d4154e3a3e906b985fb6f5dfcf4e2fedae2677ca5e",
+    "28-k9s/01-k9s-01-install-and-lab#slides": "a51f0525afb637f6394ffca119e5a3381acc15e8d00766bfd8cccd16c90fc144",
     "28-k9s/01-k9s-01-install-and-lab#labs": "fbb7230448b79efb0f188feb01ed8c259c4b5635c7123644fe1df27410b69746",
     "28-k9s/02-k9s-02-interface#slides": "3c8cb2503d26346cdcca9c8e9068e5750bb9867fe62eb8a7ec52ab545fe6a435",
     "28-k9s/02-k9s-02-interface#labs": "fbb7230448b79efb0f188feb01ed8c259c4b5635c7123644fe1df27410b69746",
@@ -355,7 +368,7 @@
     "28-k9s/11-k9s-11-challenge-and-cleanup#extra:K9s Reference Guide (PDF, Letter)": "b0d168dcdacedf2a57367e8e2b07e835a877bb85c51ff56b6f60904d490025f3"
   },
   "quizFiles": {
-    "28-k9s/01-k9s-01-install-and-lab": "e1ea75a90dcfa9f55aa4a0c0baf20470a6667eaadea6074b7a31268353ec7adc",
+    "28-k9s/01-k9s-01-install-and-lab": "f2df754ae2cdb11dcc80e546e0b962ce424ac20527b9436093b9429180d5ce45",
     "28-k9s/02-k9s-02-interface": "88e8d2aa263c0f7303c638504b7d2b92095470e46855881dd5784ab2620442d1",
     "28-k9s/03-k9s-03-navigation": "3fa538b794336559caadc29b47414a41f5f5353c980edd62eb7c7c6a4f5351dc",
     "28-k9s/04-k9s-04-filter-namespaces-contexts": "66442a8ea03fe4856bcefa66c6f0decbadc517bf9f46eff22f1e9c2ccb0ee5e2",
