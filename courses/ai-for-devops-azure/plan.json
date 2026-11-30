@@ -160,6 +160,12 @@
       "title": "Getting started with Microsoft Foundry",
       "lessons": [
         {
+          "folder": "16-cloud-labs/01-cloud-cli-setup-live",
+          "title": "Set up the AWS and Azure CLI for the labs",
+          "summary": "Before the cloud labs: a least-privilege AWS user and access key, the AWS CLI with the key saved safely, and the Azure CLI signed in to your subscription, with budget alerts and clean-up. Two parts: watch the one for your cloud.",
+          "short": "Set up the AWS and Azure CLI"
+        },
+        {
           "folder": "16-cloud-labs/03-azure-foundry-model-live",
           "title": "Deploy your first model in Microsoft Foundry",
           "summary": "Give an AI ops assistant its brain on Azure: create the resources in the portal, deploy and test a model, call it from code, keep keys out of the code, then delete the resource group. Microsoft has since renamed it Microsoft Foundry.",

@@ -4206,6 +4206,140 @@
       "courses": [
         "devsecops-foundations"
       ]
+    },
+    "bc91883ac23b4c75e4ba183d48c78c53bd2035db23f6dbd7836476b7e9750684": {
+      "kind": "video",
+      "assetId": "c2a2e60e-dfd1-4146-91c5-471493987a44",
+      "name": "build-a-rag-system-on-aws-with-bedrock-knowledge-bases.mp4",
+      "at": "2026-11-30T22:26:56.414Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "prep-aif-c01",
+        "prep-aip-c01"
+      ],
+      "status": "ready"
+    },
+    "488102177dcbdf0c7e07acb38ccc82589efe56d544dda6c60bed945fba403c43": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/18ce2dc3-fae8-4041-a858-2bfe764fc0ad/build-a-rag-system-on-aws-with-bedrock-knowledge-bases-slides.pdf",
+      "name": "build-a-rag-system-on-aws-with-bedrock-knowledge-bases-slides.pdf",
+      "at": "2026-11-30T22:26:58.508Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "prep-aif-c01",
+        "prep-aip-c01"
+      ]
+    },
+    "413979ff1e7aef5dd636846d5f7037d2fac2ea053fc6608c54afba4c5d88ade8": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/698bd345-dc43-498f-8857-1aa2527acfe6/build-a-rag-system-on-aws-with-bedrock-knowledge-bases-lab.zip",
+      "name": "build-a-rag-system-on-aws-with-bedrock-knowledge-bases-lab.zip",
+      "at": "2026-11-30T22:27:00.064Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "prep-aif-c01",
+        "prep-aip-c01"
+      ]
+    },
+    "ba9d59e795745bb26d118d6b6ae174e4d2e32a3e5b2401b0bb8c826bddf1bbb4": {
+      "kind": "video",
+      "assetId": "8a967627-85cc-47bf-a5a2-78a9d026d03d",
+      "name": "the-certification-and-who-it-is-for-on-the-official-certification-page.mp4",
+      "at": "2026-11-30T22:28:06.820Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "9b9344cc5012af2f8cc04528daad450c3792654d674d67eb30507f47b9835d59": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/7f105495-c3d3-471b-a744-58053d6d66f9/the-certification-and-who-it-is-for-on-the-official-certification-page-slides.pdf",
+      "name": "the-certification-and-who-it-is-for-on-the-official-certification-page-slides.pdf",
+      "at": "2026-11-30T22:28:08.301Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "117348dd6a9a640f79441f1ae98eba95b2feebbdc3418f16d8663c72a6fd46a5": {
+      "kind": "video",
+      "assetId": "568945d4-51cb-41ee-be60-a53773140711",
+      "name": "exam-format-scoring-registration-and-the-official-preparation-resources.mp4",
+      "at": "2026-11-30T22:28:42.935Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "3aae9e4ffedc956f340c7f945cca94a816de9c4e36637e2e8a53c03a79d7798a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/19776622-6534-4733-beea-663d31267f75/exam-format-scoring-registration-and-the-official-preparation-resources-slides.pdf",
+      "name": "exam-format-scoring-registration-and-the-official-preparation-resources-slides.pdf",
+      "at": "2026-11-30T22:28:43.808Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "17e3925df76fcdd7de7d8e7bd399fda3499e22a133e2b75afbeae90484529aa3": {
+      "kind": "video",
+      "assetId": "ec4336b3-eb3b-446d-864c-33587b6f1751",
+      "name": "meet-shopstack-the-insecure-app-you-will-secure.mp4",
+      "at": "2026-11-30T22:29:12.350Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "1f82f99a12a7489a916d0c7cf89041ffd861e9221f0bca398c2b540165f8ebec": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/77f76a4c-5d16-4130-8448-6a99bb232d2d/meet-shopstack-the-insecure-app-you-will-secure-slides.pdf",
+      "name": "meet-shopstack-the-insecure-app-you-will-secure-slides.pdf",
+      "at": "2026-11-30T22:29:13.711Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "e5ccbb45d03adae14158dc325ba5bdb07b1fa2cd1997d0d7aa04fad2b9a3663f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/0dca67b8-e972-448a-b1c2-e5871dbdb72d/meet-shopstack-the-insecure-app-you-will-secure-lab.zip",
+      "name": "meet-shopstack-the-insecure-app-you-will-secure-lab.zip",
+      "at": "2026-11-30T22:29:13.981Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "d11cd58159bf33779fbc3cb47d005f6a9580d17445bf5f65765ea17e54cf515e": {
+      "kind": "video",
+      "assetId": "6fb57767-c76e-4bda-8beb-13364bb7dc32",
+      "name": "set-up-the-aws-and-azure-cli-for-the-labs.mp4",
+      "at": "2026-11-30T22:31:00.210Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "e0648f0af003ca367b2dff5a622331e709526b6aeef6abee882532a8626e8c32": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/a204de6c-c333-4eac-8f80-5d3c695817c4/set-up-the-aws-and-azure-cli-for-the-labs-slides.pdf",
+      "name": "set-up-the-aws-and-azure-cli-for-the-labs-slides.pdf",
+      "at": "2026-11-30T22:31:02.296Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
+    },
+    "b5af6d6adcfe151fd3b837c94197cfb6ea7b74520ab27fe659037b2b8c98a547": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/bc22ca1d-2b8a-465c-b8b6-8f22b987f385/set-up-the-aws-and-azure-cli-for-the-labs-lab.zip",
+      "name": "set-up-the-aws-and-azure-cli-for-the-labs-lab.zip",
+      "at": "2026-11-30T22:31:02.770Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
     }
   }
 }

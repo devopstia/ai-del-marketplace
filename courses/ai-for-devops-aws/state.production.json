@@ -72,7 +72,8 @@
     "26-llmops/06-llmops-06-prompt-versions": "627ac108-d6f2-42dd-9ac6-5b82b3777900",
     "26-llmops/07-llmops-07-evaluation-promptfoo": "9776e677-7058-41da-b495-2793d60292ea",
     "26-llmops/08-llmops-08-eval-gate-github-actions": "c4fe5988-f2f6-4ab3-be5e-cef54465e2f4",
-    "26-llmops/10-llmops-10-observability-langfuse-otel": "912b28cf-6f2e-4195-bde0-5cdad2f58447"
+    "26-llmops/10-llmops-10-observability-langfuse-otel": "912b28cf-6f2e-4195-bde0-5cdad2f58447",
+    "16-cloud-labs/01-cloud-cli-setup-live": "f1c5b886-6a0c-46f4-9a14-463a33a0beaf"
   },
   "quizzes": {
     "17-cloud-ai/01-aws-ai-services-map": "b80a8649-5a07-4487-964a-30f43ffb1c08",
@@ -131,7 +132,8 @@
     "26-llmops/06-llmops-06-prompt-versions": "bc5c27e6-e74e-493a-a323-36e5b227851a",
     "26-llmops/07-llmops-07-evaluation-promptfoo": "1ad65489-163f-40bc-a4e3-5f8d63e7d89f",
     "26-llmops/08-llmops-08-eval-gate-github-actions": "9e676135-da68-4726-a315-a03c25ebf70d",
-    "26-llmops/10-llmops-10-observability-langfuse-otel": "993f2351-2a7c-4e68-bc50-3a60f289bedc"
+    "26-llmops/10-llmops-10-observability-langfuse-otel": "993f2351-2a7c-4e68-bc50-3a60f289bedc",
+    "16-cloud-labs/01-cloud-cli-setup-live": "2e109a6e-0342-4707-837d-6abefadc312a"
   },
   "files": {
     "93b5668cfc2fcb517143d14aad42b900527403f3b1b39ff8ef2181574fb0fb92": {
@@ -619,6 +621,42 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/f05c6755-8f65-4b09-aa8b-629cee90ce56/project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con-lab.zip",
       "name": "project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con-lab.zip",
       "at": "2026-11-29T19:56:14.595Z"
+    },
+    "bc91883ac23b4c75e4ba183d48c78c53bd2035db23f6dbd7836476b7e9750684": {
+      "kind": "video",
+      "assetId": "c2a2e60e-dfd1-4146-91c5-471493987a44",
+      "name": "build-a-rag-system-on-aws-with-bedrock-knowledge-bases.mp4",
+      "at": "2026-11-30T22:26:56.412Z"
+    },
+    "488102177dcbdf0c7e07acb38ccc82589efe56d544dda6c60bed945fba403c43": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/18ce2dc3-fae8-4041-a858-2bfe764fc0ad/build-a-rag-system-on-aws-with-bedrock-knowledge-bases-slides.pdf",
+      "name": "build-a-rag-system-on-aws-with-bedrock-knowledge-bases-slides.pdf",
+      "at": "2026-11-30T22:26:58.504Z"
+    },
+    "413979ff1e7aef5dd636846d5f7037d2fac2ea053fc6608c54afba4c5d88ade8": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/698bd345-dc43-498f-8857-1aa2527acfe6/build-a-rag-system-on-aws-with-bedrock-knowledge-bases-lab.zip",
+      "name": "build-a-rag-system-on-aws-with-bedrock-knowledge-bases-lab.zip",
+      "at": "2026-11-30T22:27:00.063Z"
+    },
+    "d11cd58159bf33779fbc3cb47d005f6a9580d17445bf5f65765ea17e54cf515e": {
+      "kind": "video",
+      "assetId": "6fb57767-c76e-4bda-8beb-13364bb7dc32",
+      "name": "set-up-the-aws-and-azure-cli-for-the-labs.mp4",
+      "at": "2026-11-30T22:31:00.208Z"
+    },
+    "e0648f0af003ca367b2dff5a622331e709526b6aeef6abee882532a8626e8c32": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/a204de6c-c333-4eac-8f80-5d3c695817c4/set-up-the-aws-and-azure-cli-for-the-labs-slides.pdf",
+      "name": "set-up-the-aws-and-azure-cli-for-the-labs-slides.pdf",
+      "at": "2026-11-30T22:31:02.292Z"
+    },
+    "b5af6d6adcfe151fd3b837c94197cfb6ea7b74520ab27fe659037b2b8c98a547": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/bc22ca1d-2b8a-465c-b8b6-8f22b987f385/set-up-the-aws-and-azure-cli-for-the-labs-lab.zip",
+      "name": "set-up-the-aws-and-azure-cli-for-the-labs-lab.zip",
+      "at": "2026-11-30T22:31:02.764Z"
     }
   },
   "courseId": "b2375ce8-a6ef-480f-8ff2-8972362afb6e",
@@ -687,7 +725,9 @@
     "22933264-6a43-479e-a24f-52e53c58ca53": "0e56ed9207aa1a1683e7870be106d06b91b596faaff469fed3369d28966cac51",
     "9b787281-3409-4cc5-83ae-aff0dfee3aba": "4560c14d1b515d7f6e2e7f9960921fce67b8c5443ca93da40b04385c84380785",
     "bd2f5262-48e0-4974-a1f5-eccc177579c7": "267d2f87231e8404aa9a17cfed70d2eaff5796d901d2396b7b1010638bb9bd87",
-    "4d378cc0-b6f4-4daa-8157-6bb8c8f92b0a": "d1c15102d14b7be0d00575fc40037a7781af9a22d65b492fba06847cd3b51395"
+    "4d378cc0-b6f4-4daa-8157-6bb8c8f92b0a": "d1c15102d14b7be0d00575fc40037a7781af9a22d65b492fba06847cd3b51395",
+    "c2a2e60e-dfd1-4146-91c5-471493987a44": "4ca790382a3b1531801aba4d1b1b5d985d92572306bdc812b0c24bf7150b2659",
+    "6fb57767-c76e-4bda-8beb-13364bb7dc32": "1af40884cb0b027ee5e74d671ec136355d80bbda1d4b0a33ae1faeea5b890457"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -722,8 +762,8 @@
     "07-building-rag/20-r7-one-architecture-three-implementations#slides": "2ae8f4b4d8b19a88601d8595bf59a6a374616992b3ebf0db2e43756f258714e2",
     "16-cloud-labs/06-rag-stack-live#slides": "47e9a3567789e44f7bd52fa1cc425253ef53bc0f528ee576c58a84565dc1992d",
     "16-cloud-labs/06-rag-stack-live#labs": "c232cfb36ee901418b9437b92d2d6a922b6875cc44994216b19bd2c2e0717833",
-    "16-cloud-labs/08-aws-rag-live#slides": "98dd564750a33d83b824ad49e75993b394f22a85e936d1144464d957ffcfd0e2",
-    "16-cloud-labs/08-aws-rag-live#labs": "893f735ddd951a5a6a78395633b2ee3d9cb340019d6daefb16d8de87cd632733",
+    "16-cloud-labs/08-aws-rag-live#slides": "488102177dcbdf0c7e07acb38ccc82589efe56d544dda6c60bed945fba403c43",
+    "16-cloud-labs/08-aws-rag-live#labs": "413979ff1e7aef5dd636846d5f7037d2fac2ea053fc6608c54afba4c5d88ade8",
     "02-ai-foundations/10-tm10-agent-words#slides": "8d59395c83d17bc058992db030e6d7fcfc62071ffb1f2aae4cd965970af7f2cc",
     "05-agents-rag-ideas/19-agent-vs-chatbot#slides": "72ab4e70f4d2b15290a1bbc53915a55ac8673f139dc6374a34487edb4aa16c27",
     "05-agents-rag-ideas/19-agent-vs-chatbot#labs": "def0dad5315f77c3188561ac59eced56d91af0a297c728b4bbb505dbe6324484",
@@ -775,7 +815,9 @@
     "26-llmops/08-llmops-08-eval-gate-github-actions#slides": "1432339f1d67916ee637b3a3fa4d9cd2367688370933b3c13b66fb2e109fee1a",
     "26-llmops/08-llmops-08-eval-gate-github-actions#labs": "ae732ca6c1dcd7ce6a690b1652c209a84c11b71dc2aa60b5965e059da91402f9",
     "26-llmops/10-llmops-10-observability-langfuse-otel#slides": "ef021cda694b816b8b62f15058b35cef88a76374e4ae19d9225b8b1bafa7e796",
-    "26-llmops/10-llmops-10-observability-langfuse-otel#labs": "79069cce6238f07e58ef22be9a565f82a131d013d70a8654612f6e5579e62895"
+    "26-llmops/10-llmops-10-observability-langfuse-otel#labs": "79069cce6238f07e58ef22be9a565f82a131d013d70a8654612f6e5579e62895",
+    "16-cloud-labs/01-cloud-cli-setup-live#slides": "e0648f0af003ca367b2dff5a622331e709526b6aeef6abee882532a8626e8c32",
+    "16-cloud-labs/01-cloud-cli-setup-live#labs": "b5af6d6adcfe151fd3b837c94197cfb6ea7b74520ab27fe659037b2b8c98a547"
   },
   "quizFiles": {
     "01-before-ai/01-computers-before-ai": "f8e05c94bc7905cbc0ceaa4d41b1c11941831aa4d9b8eff1d8cba6dfb6ff515f",
@@ -803,7 +845,7 @@
     "02-ai-foundations/09-tm9-where-data-lives": "9591680962cd20a44c8f7699219df42093311a4a817696f274f652c3c11f9e27",
     "07-building-rag/20-r7-one-architecture-three-implementations": "72efaaefe9f822dd0cb4ee018ff4e67b370220b13d3af5266b1dbbfedd888c68",
     "16-cloud-labs/06-rag-stack-live": "fea21d74e0d7bbd35311ee222e9497dd0dd805ff71af13d2c4b1a4ea3e6986cf",
-    "16-cloud-labs/08-aws-rag-live": "6116bbd8b53029ac64654c0c16d84d8fc77df0807c77352cfc0a4b2cd69a318d",
+    "16-cloud-labs/08-aws-rag-live": "9111f5e31878f22cebf3aa1c2118f60fc237a4cd32b479b7f0755ae113175763",
     "02-ai-foundations/10-tm10-agent-words": "1783ff9859d4c1842cdb45c8d897009b57f385b0303270b0228e430573aef778",
     "05-agents-rag-ideas/19-agent-vs-chatbot": "4b9a6012747c8f7d38a3b2bf610a66adb98840e68dc3e4cdf52c196866fe3b38",
     "05-agents-rag-ideas/20-s1-skill-based-agents": "04f1dcb0f1aa88b5b9b24b4257aeada1432020ba03d0a5c6e1a4b7c6964b37a5",
@@ -848,7 +890,8 @@
     "26-llmops/06-llmops-06-prompt-versions": "a08ffd42b6079f4c1da06bfe8de8d3ecdc94cc84042612c39e2d30eecbce082e",
     "26-llmops/07-llmops-07-evaluation-promptfoo": "71d3e6ec13e3e1e7861faa09cd6bfe2f98e4db96e5b2b5ee47e95ba3a519a0e0",
     "26-llmops/08-llmops-08-eval-gate-github-actions": "582af131dc2b622e773b28104c79860470649bdf95b2fc05aa6132fac198075f",
-    "26-llmops/10-llmops-10-observability-langfuse-otel": "1e6a665123ba03c159108c885ef19bc12c1d6e967831f0789aed629d1cea78f8"
+    "26-llmops/10-llmops-10-observability-langfuse-otel": "1e6a665123ba03c159108c885ef19bc12c1d6e967831f0789aed629d1cea78f8",
+    "16-cloud-labs/01-cloud-cli-setup-live": "fe5014322e7fab1bd9de8c696936f23e5d22c5372d0e2dc1a391f3a02eb712cc"
   },
   "assessments": {
     "module-1": "78d3a5f9-6311-4091-a98a-8d6f4ff59b08",

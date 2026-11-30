@@ -38,17 +38,32 @@
     "02-ai-foundations/03-tm3-model-words": "ec50e8a9-335c-4da1-8771-66e93f3b2f22",
     "17-cloud-ai/03-choosing-ai-service": "c0af5586-5707-4c74-acc1-f6739a1998f9",
     "16-cloud-labs/03-azure-foundry-model-live": "a937eca0-9efb-43c2-aca2-35890460af1a",
-    "02-ai-foundations/04-tm4-talking-to-a-model": "ad5bc78a-93ef-4378-91e5-cc9031c41a44"
+    "02-ai-foundations/04-tm4-talking-to-a-model": "ad5bc78a-93ef-4378-91e5-cc9031c41a44",
+    "47-prep-ai-901/02-p901-format-registration-resources": "5686002c-7c41-4fd3-b686-936456528061"
   },
   "articles": {},
-  "files": {},
+  "files": {
+    "117348dd6a9a640f79441f1ae98eba95b2feebbdc3418f16d8663c72a6fd46a5": {
+      "kind": "video",
+      "assetId": "568945d4-51cb-41ee-be60-a53773140711",
+      "name": "exam-format-scoring-registration-and-the-official-preparation-resources.mp4",
+      "at": "2026-11-30T22:28:42.931Z"
+    },
+    "3aae9e4ffedc956f340c7f945cca94a816de9c4e36637e2e8a53c03a79d7798a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/19776622-6534-4733-beea-663d31267f75/exam-format-scoring-registration-and-the-official-preparation-resources-slides.pdf",
+      "name": "exam-format-scoring-registration-and-the-official-preparation-resources-slides.pdf",
+      "at": "2026-11-30T22:28:43.807Z"
+    }
+  },
   "courseId": "b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6",
   "captions": {
     "81debf00-70b0-4c3a-85ff-9751d6651681": "c23792b22dd6b99c0e4737b17f1eb9ddf2420eb4d1a17b55eb5a9bdb2312d5bd",
     "a66a915d-6938-49c1-bafa-ce5156323e4f": "9e8c619b7f4aa7821c9d37bed21ee6ff7266c3e8a63d3a6396a3be7feb798ae3",
     "a81d0abd-4e95-4745-a588-23c043f83d84": "6fd68038921c9d50250d3b4878d92d601d2de0970608e9485d845ed823fb43ae",
     "5830c066-fdc9-4fe7-9d8b-846c45c82d49": "85bc372b2029cb85f0189427ce0e4da380baea1ea1bdcea25ac04cf73ba6a573",
-    "8e78cb0d-be51-466d-8fbe-0d399d0f9e97": "fdd16d0aad87ac54ffdd93843bdfa0eb31ddbc1578399d54f1908fdf1d16256e"
+    "8e78cb0d-be51-466d-8fbe-0d399d0f9e97": "fdd16d0aad87ac54ffdd93843bdfa0eb31ddbc1578399d54f1908fdf1d16256e",
+    "568945d4-51cb-41ee-be60-a53773140711": "fd7887bb4c8532eca85f3ce5e4f97d301a1e7d9d244a3fcd359f3ccb6fc2d958"
   },
   "resources": {
     "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
@@ -56,13 +71,26 @@
     "17-cloud-ai/03-choosing-ai-service#slides": "0f9c47dc31969bf8eaec479bba5f994a86c088b21cfffbf124f8f31bf07d7f2b",
     "16-cloud-labs/03-azure-foundry-model-live#slides": "82595dbc226820a053fe73aff899e9cb8e509c3b998d69cff83488a3968e7334",
     "16-cloud-labs/03-azure-foundry-model-live#labs": "133da56ff9c3d19996341053cfefbc0012b656112c21e519ad186449c26f2b98",
-    "02-ai-foundations/04-tm4-talking-to-a-model#slides": "d0f292fa1aa29c4b0ee9f5b0b4a847a739c3c25cb6bf2f7e0a075b5daf121853"
+    "02-ai-foundations/04-tm4-talking-to-a-model#slides": "d0f292fa1aa29c4b0ee9f5b0b4a847a739c3c25cb6bf2f7e0a075b5daf121853",
+    "47-prep-ai-901/02-p901-format-registration-resources#slides": "3aae9e4ffedc956f340c7f945cca94a816de9c4e36637e2e8a53c03a79d7798a"
   },
   "quizFiles": {
     "02-ai-foundations/01-tm1-big-words": "e1152cbc5183bb6a9c4695c8d7cc4a7ef9b0bbc167243dedaa0ab85174fbe65c",
     "02-ai-foundations/03-tm3-model-words": "897c21f8322a0caae0342b880478ad7bf693318c1b1111cdb2a0632a2746d62a",
     "17-cloud-ai/03-choosing-ai-service": "90f0eed183d0b1e8c1d2e47ae68e987bb2133452e9c1346f5387bab9fb86b662",
     "16-cloud-labs/03-azure-foundry-model-live": "575eb76578a22184c0e875c2c8833b89d067cb8c43fc84ba64e111e39bbc2927",
-    "02-ai-foundations/04-tm4-talking-to-a-model": "1a9738ce0994b3d5c389ae3376090aff527c81f42ce79cc422279831b17ef6b1"
+    "02-ai-foundations/04-tm4-talking-to-a-model": "1a9738ce0994b3d5c389ae3376090aff527c81f42ce79cc422279831b17ef6b1",
+    "47-prep-ai-901/02-p901-format-registration-resources": "39a07079ac6bf62bc2759dfa2ff5bbb48c9f5d75d25b8c8da72b6f59995c0809",
+    "47-prep-ai-901/mock-exams/mock-1": "af8ae7de941de1af403fb7a4a43fca650a7c686fe04183eb184c4f2cbe1e4f25",
+    "47-prep-ai-901/mock-exams/mock-2": "80cbd834fe4ccb4743267ad7af0eefd2d56168ec3069a7f82cf1c25349b72443",
+    "47-prep-ai-901/mock-exams/mock-3": "a102900711932d6b15959a153d494d732eec80b2c4fa735b7a6e0da7bbb3798e",
+    "47-prep-ai-901/mock-exams/mock-4": "7e0d11a20f78b026eb54fae404685c6f2f5ea0b882df9f88d78b3bec242b379e",
+    "47-prep-ai-901/mock-exams/random-practice": "88c259a7d58c06325811424da641c089921ca95370a8eef0fae8b50fbfdcf202",
+    "assessment:module-1": "33364d5ee2324cba90d7f3a5d78964c9eb0fcef3a2172a1ba020bac8fe03664e",
+    "assessment:module-2": "b8089025e2ad642aeb7a343cc7a03cd640c393c3c1db51aa514e4de0596123ea"
+  },
+  "assessments": {
+    "module-1": "deaadc67-912d-4800-9a65-835c3e63b7e3",
+    "module-2": "a390bc7b-fafc-40b2-be4e-401e18c704c0"
   }
 }

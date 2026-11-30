@@ -160,6 +160,12 @@
       "title": "Getting started with Amazon Bedrock",
       "lessons": [
         {
+          "folder": "16-cloud-labs/01-cloud-cli-setup-live",
+          "title": "Set up the AWS and Azure CLI for the labs",
+          "summary": "Before the cloud labs: a least-privilege AWS user and access key, the AWS CLI with the key saved safely, and the Azure CLI signed in to your subscription, with budget alerts and clean-up. Two parts: watch the one for your cloud.",
+          "short": "Set up the AWS and Azure CLI"
+        },
+        {
           "folder": "16-cloud-labs/04-bedrock-chatbot-live",
           "title": "Build an AI chatbot on Amazon Bedrock, the DevOps way",
           "summary": "A chatbot on Amazon Bedrock with permission to call exactly one model, no long-lived keys, a container and a live browser test, then the same with Terraform and a clean exit.",

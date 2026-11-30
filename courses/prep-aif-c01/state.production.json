@@ -69,10 +69,24 @@
     "17-cloud-ai/04-amazon-bedrock-explained": "b0b84112-5dde-4796-b40d-70a4714c140e",
     "17-cloud-ai/03-choosing-ai-service": "ee95cf58-1ce0-4b9e-8d20-8d9f95a1e2c7",
     "16-cloud-labs/08-aws-rag-live": "440fc6a7-789d-4934-8193-eeba4092ff29",
-    "05-agents-rag-ideas/19-agent-vs-chatbot": "990295f3-0692-4cba-b3f5-9e4652c0ea45"
+    "05-agents-rag-ideas/19-agent-vs-chatbot": "990295f3-0692-4cba-b3f5-9e4652c0ea45",
+    "46-prep-aif-c01/00-paif-cert-and-audience": "a7f75e74-a7bb-45d6-9087-50b933dee415"
   },
   "articles": {},
-  "files": {},
+  "files": {
+    "ba9d59e795745bb26d118d6b6ae174e4d2e32a3e5b2401b0bb8c826bddf1bbb4": {
+      "kind": "video",
+      "assetId": "8a967627-85cc-47bf-a5a2-78a9d026d03d",
+      "name": "the-certification-and-who-it-is-for-on-the-official-certification-page.mp4",
+      "at": "2026-11-30T22:28:06.818Z"
+    },
+    "9b9344cc5012af2f8cc04528daad450c3792654d674d67eb30507f47b9835d59": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/7f105495-c3d3-471b-a744-58053d6d66f9/the-certification-and-who-it-is-for-on-the-official-certification-page-slides.pdf",
+      "name": "the-certification-and-who-it-is-for-on-the-official-certification-page-slides.pdf",
+      "at": "2026-11-30T22:28:08.300Z"
+    }
+  },
   "courseId": "22949dd4-2f14-406c-89af-ecab785cc42d",
   "captions": {
     "81debf00-70b0-4c3a-85ff-9751d6651681": "c23792b22dd6b99c0e4737b17f1eb9ddf2420eb4d1a17b55eb5a9bdb2312d5bd",
@@ -87,7 +101,9 @@
     "71772f4d-a52e-42bc-bf2c-9b3024d20e82": "7786a747fe378637c7a9396f6aeb506cda8c447c851ef8301af97443ed48decd",
     "a81d0abd-4e95-4745-a588-23c043f83d84": "6fd68038921c9d50250d3b4878d92d601d2de0970608e9485d845ed823fb43ae",
     "55e1844e-cba4-4a3a-814b-3c833ad4b64a": "a18ab9b0cd551de311887009c54f26ba5cc4774264d007aed28701996bb486bd",
-    "cc7bb0a6-7cf1-4f46-bb2a-b0540aa25c3a": "41eb397a395a66bca3c1bfb2715c82be17725b496b4b1b8fe2feffd3623a5ef6"
+    "cc7bb0a6-7cf1-4f46-bb2a-b0540aa25c3a": "41eb397a395a66bca3c1bfb2715c82be17725b496b4b1b8fe2feffd3623a5ef6",
+    "8a967627-85cc-47bf-a5a2-78a9d026d03d": "a8f2f3f28ee20b662508119b86774258f09db9d3edd7a9370d589fe5cd77f7f1",
+    "c2a2e60e-dfd1-4146-91c5-471493987a44": "4ca790382a3b1531801aba4d1b1b5d985d92572306bdc812b0c24bf7150b2659"
   },
   "resources": {
     "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
@@ -101,10 +117,11 @@
     "02-ai-foundations/05-tm5-answer-quality#slides": "dc174e86fd53665693fdbd6af4ac9b297be3ca855aa50f001a57ceddae77624e",
     "17-cloud-ai/04-amazon-bedrock-explained#slides": "6fba676ae5eab915078115193dae54130141dc91b4c1b25d2e003a5aeda6f96f",
     "17-cloud-ai/03-choosing-ai-service#slides": "0f9c47dc31969bf8eaec479bba5f994a86c088b21cfffbf124f8f31bf07d7f2b",
-    "16-cloud-labs/08-aws-rag-live#slides": "98dd564750a33d83b824ad49e75993b394f22a85e936d1144464d957ffcfd0e2",
-    "16-cloud-labs/08-aws-rag-live#labs": "893f735ddd951a5a6a78395633b2ee3d9cb340019d6daefb16d8de87cd632733",
+    "16-cloud-labs/08-aws-rag-live#slides": "488102177dcbdf0c7e07acb38ccc82589efe56d544dda6c60bed945fba403c43",
+    "16-cloud-labs/08-aws-rag-live#labs": "413979ff1e7aef5dd636846d5f7037d2fac2ea053fc6608c54afba4c5d88ade8",
     "05-agents-rag-ideas/19-agent-vs-chatbot#slides": "72ab4e70f4d2b15290a1bbc53915a55ac8673f139dc6374a34487edb4aa16c27",
-    "05-agents-rag-ideas/19-agent-vs-chatbot#labs": "def0dad5315f77c3188561ac59eced56d91af0a297c728b4bbb505dbe6324484"
+    "05-agents-rag-ideas/19-agent-vs-chatbot#labs": "def0dad5315f77c3188561ac59eced56d91af0a297c728b4bbb505dbe6324484",
+    "46-prep-aif-c01/00-paif-cert-and-audience#slides": "9b9344cc5012af2f8cc04528daad450c3792654d674d67eb30507f47b9835d59"
   },
   "quizFiles": {
     "02-ai-foundations/01-tm1-big-words": "e1152cbc5183bb6a9c4695c8d7cc4a7ef9b0bbc167243dedaa0ab85174fbe65c",
@@ -118,7 +135,13 @@
     "02-ai-foundations/05-tm5-answer-quality": "2702711e1093157415ec36d61f91c226bca117fa61b89647dca315163a9f34ea",
     "17-cloud-ai/04-amazon-bedrock-explained": "43eb2badf53597b8966b8de8da92e388cda1003bccb146998b1e0db59b714a21",
     "17-cloud-ai/03-choosing-ai-service": "90f0eed183d0b1e8c1d2e47ae68e987bb2133452e9c1346f5387bab9fb86b662",
-    "16-cloud-labs/08-aws-rag-live": "6116bbd8b53029ac64654c0c16d84d8fc77df0807c77352cfc0a4b2cd69a318d",
-    "05-agents-rag-ideas/19-agent-vs-chatbot": "4b9a6012747c8f7d38a3b2bf610a66adb98840e68dc3e4cdf52c196866fe3b38"
+    "16-cloud-labs/08-aws-rag-live": "9111f5e31878f22cebf3aa1c2118f60fc237a4cd32b479b7f0755ae113175763",
+    "05-agents-rag-ideas/19-agent-vs-chatbot": "4b9a6012747c8f7d38a3b2bf610a66adb98840e68dc3e4cdf52c196866fe3b38",
+    "46-prep-aif-c01/00-paif-cert-and-audience": "3388f842bd085a1b04f72a25ffbccb18c5cec457c117ce446afbba27fa86e6f4",
+    "46-prep-aif-c01/mock-exams/mock-1": "35d80e5e0bfc6ffae2dc4e836d3fa8faccfaa158a0cdcd1ccaf9ffeb931a94b2",
+    "46-prep-aif-c01/mock-exams/mock-2": "2c74aa9926caa78e002b19b9e9ea6bae61f44d47e65f97248b213860177115fb",
+    "46-prep-aif-c01/mock-exams/mock-3": "feba7ce2f99c9dc8494f0e4944362be8f09622ce3e59ed6d50ce3573a3527ee8",
+    "46-prep-aif-c01/mock-exams/mock-4": "94b73849a022d8203dedd40fa59ca4ad431eda800d17f1f29e640a92da3dced9",
+    "46-prep-aif-c01/mock-exams/random-practice": "0621d37a8c4bbdc0577dded60cfe95a710e7db309828f43ccdf8b16a8a4cb18f"
   }
 }

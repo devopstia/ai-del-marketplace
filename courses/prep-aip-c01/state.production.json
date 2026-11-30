@@ -87,11 +87,12 @@
     "989e6720-9d13-4500-9977-196d5a261d16": "11778561b8e4ffa75d4096fbcad9c600eb824e493ecbb3d5b2e1470a34b78480",
     "9af0f2a8-077a-4f49-9c0f-dce318384572": "b88f9b8fa4fef26b696ed34786fc9e7b5d8f07eb33e5af4e61250f6b401522f6",
     "f9729cff-7398-4a28-9eab-722f8b424d33": "957cbd4bbc91641a839d20da11d75d0ce14ab32a4bffd07f7f15ce1c8faed92d",
-    "7eb1e823-2cbd-44cb-8d0b-d0da7e254421": "79d428f7256722aecacf2fc667af63d745004df6bdbc966a7ebb52aed532075a"
+    "7eb1e823-2cbd-44cb-8d0b-d0da7e254421": "79d428f7256722aecacf2fc667af63d745004df6bdbc966a7ebb52aed532075a",
+    "c2a2e60e-dfd1-4146-91c5-471493987a44": "4ca790382a3b1531801aba4d1b1b5d985d92572306bdc812b0c24bf7150b2659"
   },
   "resources": {
-    "16-cloud-labs/08-aws-rag-live#slides": "98dd564750a33d83b824ad49e75993b394f22a85e936d1144464d957ffcfd0e2",
-    "16-cloud-labs/08-aws-rag-live#labs": "893f735ddd951a5a6a78395633b2ee3d9cb340019d6daefb16d8de87cd632733",
+    "16-cloud-labs/08-aws-rag-live#slides": "488102177dcbdf0c7e07acb38ccc82589efe56d544dda6c60bed945fba403c43",
+    "16-cloud-labs/08-aws-rag-live#labs": "413979ff1e7aef5dd636846d5f7037d2fac2ea053fc6608c54afba4c5d88ade8",
     "02-ai-foundations/08-tm8-rag-search-answer#slides": "c0060c665d6ff40d1ed610d0edf87332006336001a3f22cd2c84e75a4e88623d",
     "26-llmops/06-llmops-06-prompt-versions#slides": "ea977d59ddea23b0aa245dd5b064aa64064df5f25252cac06249ffdf21a82bce",
     "26-llmops/06-llmops-06-prompt-versions#labs": "844bdeb552d3cb7b5b8a5aa7ac1bf12e89981249d57093d85b7cd75cfa11ccc2",
@@ -103,7 +104,7 @@
     "26-llmops/15-llmops-15-cost-reliability-litellm#labs": "901e2f62f089e5c1e494198840edb84c89f5c5e8f96d4ebba45ac6d37f4fd609"
   },
   "quizFiles": {
-    "16-cloud-labs/08-aws-rag-live": "6116bbd8b53029ac64654c0c16d84d8fc77df0807c77352cfc0a4b2cd69a318d",
+    "16-cloud-labs/08-aws-rag-live": "9111f5e31878f22cebf3aa1c2118f60fc237a4cd32b479b7f0755ae113175763",
     "02-ai-foundations/08-tm8-rag-search-answer": "9a698c1a6a154d1033a4bb07bba4d2dce991c203b1087913ee52d112fcdd8802",
     "26-llmops/06-llmops-06-prompt-versions": "a08ffd42b6079f4c1da06bfe8de8d3ecdc94cc84042612c39e2d30eecbce082e",
     "20-mcp/03-m3-first-mcp-server-live": "5a730c17e7d7bd485b73e91c74dd839e0f87e2e4e1f04c7beeff6e8c6d938214",
