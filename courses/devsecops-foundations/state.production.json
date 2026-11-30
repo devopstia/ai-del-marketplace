@@ -23,7 +23,8 @@
     "39-devsecops-foundations/01-dsf-what-security-means": "89f55bb8-edb7-4fc9-98f6-c70abcb89baf",
     "39-devsecops-foundations/02-dsf-cia": "15fd6ff7-015b-4fb6-98ae-c5e7687e227b",
     "39-devsecops-foundations/03-dsf-threats-risks": "3309a3dd-de28-4d1a-851b-a58ef99fd7bd",
-    "39-devsecops-foundations/10-dsf-devsecops-lifecycle": "fac5879b-0316-4ce2-98c8-dfaa9b918c29"
+    "39-devsecops-foundations/10-dsf-devsecops-lifecycle": "fac5879b-0316-4ce2-98c8-dfaa9b918c29",
+    "39-devsecops-foundations/04-dsf-identity-mfa": "9d27150b-d25c-47fc-b2e5-1e050ddf27f5"
   },
   "articles": {},
   "files": {
@@ -86,6 +87,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/7761433e-e57c-41a1-8267-3dcda30559f3/from-idea-to-app-where-devsecops-adds-safety-at-every-step-slides.pdf",
       "name": "from-idea-to-app-where-devsecops-adds-safety-at-every-step-slides.pdf",
       "at": "2026-11-29T20:04:53.473Z"
+    },
+    "04555a704a5c2191d1527fd0378080308f75414e9381123d2c15949fc58c87b9": {
+      "kind": "video",
+      "assetId": "bc66fb82-23eb-4aa8-bf03-b7036485ee66",
+      "name": "proving-who-you-are-passwords-codes-on-your-phone-and-mfa.mp4",
+      "at": "2026-11-30T11:59:35.775Z"
+    },
+    "52a2fa0b0a1cc0cd6103cc930f297e2e978bdf4b33e03756fdf3ff0fb394f5a7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/a3e3d52c-dd00-41d2-8702-7868a7ff447b/proving-who-you-are-passwords-codes-on-your-phone-and-mfa-slides.pdf",
+      "name": "proving-who-you-are-passwords-codes-on-your-phone-and-mfa-slides.pdf",
+      "at": "2026-11-30T11:59:36.709Z"
     }
   },
   "courseId": "b47b2aea-9aa8-462f-843e-b71a640eaa4c",
@@ -93,7 +106,8 @@
     "0eed0b8c-bc5a-4ec9-9ad5-581e23ba12fd": "93322a8a796355ebf6d9e2dbf97cf31fabfa422a5eb4fe1609c847abe5cfb403",
     "a19d081c-8158-41be-9e4a-048c1cf1ba6d": "d06dc0d2a0869468a722a78ef7559d0912259ab08f79acdeebb51e768514c02b",
     "f5e4d245-b555-44fd-97db-5930ca31b3b0": "9d88571a0a0bbbeb737fcb2b003ab25382b401bd0d453439889b337186f3c15b",
-    "ad76f6cb-003d-4b0d-9c1a-2543d102b0f8": "40b54fa87203d736c15a74105f989f1f27206135d254802ea5fe44d565f46104"
+    "ad76f6cb-003d-4b0d-9c1a-2543d102b0f8": "40b54fa87203d736c15a74105f989f1f27206135d254802ea5fe44d565f46104",
+    "bc66fb82-23eb-4aa8-bf03-b7036485ee66": "cf7390312ca9c664d878888b8439a8d6da1ffe48847cfa7ad85f54146c2b220a"
   },
   "resources": {
     "39-devsecops-foundations/01-dsf-what-security-means#slides": "a88a6cf29d58b6bd3cc71962e90b2e5a3b1ae8bbbe02d5d91d2d679445f84b75",
@@ -101,12 +115,14 @@
     "39-devsecops-foundations/01-dsf-what-security-means#extra:Security Glossary (PDF, Letter)": "f72c784c03afe4fff130863386fe4b31579c4e4228239c5319c2d5b041dec3ac",
     "39-devsecops-foundations/02-dsf-cia#slides": "32ae5df483ef568b6c48bd9a108049b58773742dd82575f60b4d3aa04904539f",
     "39-devsecops-foundations/03-dsf-threats-risks#slides": "fc9c5f419f1eddc14953297376100ef0a37d6d7fcae0060108d7c72ddf12ea95",
-    "39-devsecops-foundations/10-dsf-devsecops-lifecycle#slides": "064e496a1748c624c37490acfa024ae2b6faa0a6e022ec789f60e3aaa3385908"
+    "39-devsecops-foundations/10-dsf-devsecops-lifecycle#slides": "064e496a1748c624c37490acfa024ae2b6faa0a6e022ec789f60e3aaa3385908",
+    "39-devsecops-foundations/04-dsf-identity-mfa#slides": "52a2fa0b0a1cc0cd6103cc930f297e2e978bdf4b33e03756fdf3ff0fb394f5a7"
   },
   "quizFiles": {
     "39-devsecops-foundations/01-dsf-what-security-means": "d68ecaff8c7742b31654d2b3333b4be41455500075bf76523c3b935bd8c086ae",
     "39-devsecops-foundations/02-dsf-cia": "b15802f7328661a8095dafc4ab08f4ff0ce07b13dd7244e61b7de99b33d7223a",
     "39-devsecops-foundations/03-dsf-threats-risks": "5937dca04e19fedeced520e09264e4c8d85eeba5a12a157688a53129b39d63a7",
-    "39-devsecops-foundations/10-dsf-devsecops-lifecycle": "ed0b88abaf06e1e9454c7d203dad358eb35fb919f709781d0fb1a96c4e76dcb8"
+    "39-devsecops-foundations/10-dsf-devsecops-lifecycle": "ed0b88abaf06e1e9454c7d203dad358eb35fb919f709781d0fb1a96c4e76dcb8",
+    "39-devsecops-foundations/04-dsf-identity-mfa": "a4adc0badf5ff079859bda5a17c3374cb851c87925ba94748c2c77038025049d"
   }
 }

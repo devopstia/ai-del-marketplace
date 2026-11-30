@@ -4054,6 +4054,158 @@
       "courses": [
         "k9s"
       ]
+    },
+    "d60151cb613a612417c49035e7c8ae6ebce4766437018ac9394595c22420d63f": {
+      "kind": "video",
+      "assetId": "c2f2bc99-e9b4-4ec5-b1e1-75eda33ba7c1",
+      "name": "welcome-k9s-in-4-minutes-and-why-kubernetes-engineers-live-in-it.mp4",
+      "at": "2026-11-30T11:57:35.405Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "e42c13454e8e0e4804e4d2618394a7bd055fa6fd2b3e2c002975b93e5a5bdf0d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/515e5cdb-cae8-465a-a3bb-0fb9f54db6d4/welcome-k9s-in-4-minutes-and-why-kubernetes-engineers-live-in-it-slides.pdf",
+      "name": "welcome-k9s-in-4-minutes-and-why-kubernetes-engineers-live-in-it-slides.pdf",
+      "at": "2026-11-30T11:57:36.262Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "5fdcc7395abf831de8535d601636c33b9e095ec8195a0ac42ea5d9a5998e8097": {
+      "kind": "video",
+      "assetId": "cbaad22f-23ce-40d1-9d55-7a7eef3e6e46",
+      "name": "the-k9s-screen-command-mode-help-status-colours-and-essential-keys.mp4",
+      "at": "2026-11-30T11:57:47.101Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "505dc77c1230edd8de565b63533871a57f609abe29dd28bf919858c9df9b977d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/d5ba7edf-b666-414b-a0f5-f87ce4fd87da/the-k9s-screen-command-mode-help-status-colours-and-essential-keys-slides.pdf",
+      "name": "the-k9s-screen-command-mode-help-status-colours-and-essential-keys-slides.pdf",
+      "at": "2026-11-30T11:57:48.094Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "740a34f9c6e95ce765a2dfc6739eac95826c5364cd858b1fffb18b4c0e38d480": {
+      "kind": "video",
+      "assetId": "539daf69-c0e4-49d5-89c9-175141050523",
+      "name": "jump-to-any-resource-in-a-few-keys.mp4",
+      "at": "2026-11-30T11:57:58.909Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "576fe26d51e82e1b773e459258d7335d662b232406ded16ef6218d01cb185a8a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/5ea676e4-3b41-478f-94a6-efdb42b3568a/jump-to-any-resource-in-a-few-keys-slides.pdf",
+      "name": "jump-to-any-resource-in-a-few-keys-slides.pdf",
+      "at": "2026-11-30T11:57:59.842Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "bb4637dc80cce5f3d064f9c8488395204d8cac0739c956789d138fe09bd5331e": {
+      "kind": "video",
+      "assetId": "1c817b5c-2ec8-42d6-874b-f8a349565d96",
+      "name": "describe-yaml-edit-scale-restart-and-delete-safely.mp4",
+      "at": "2026-11-30T11:58:12.631Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "d68bb88be7799d7dec9929532a70b1647d8f391508916d9e6b74a3df0ed61e82": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/9648f335-d825-409d-b503-1ed2ff51850a/describe-yaml-edit-scale-restart-and-delete-safely-slides.pdf",
+      "name": "describe-yaml-edit-scale-restart-and-delete-safely-slides.pdf",
+      "at": "2026-11-30T11:58:13.722Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "7e6df2d373eaaddfc1f3a44a8f73149dff217e18cef7d30757743384a8af55b4": {
+      "kind": "video",
+      "assetId": "f3726277-fd6a-455b-89e7-943d6ab7555a",
+      "name": "logs-shell-and-port-forward.mp4",
+      "at": "2026-11-30T11:58:25.032Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "ca4ae42acd4590e48cd2114591527d993e8cd12a3d28fe793d6d2772a07fcd05": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/5c18f1d6-652d-4952-9529-d0a13114f747/logs-shell-and-port-forward-slides.pdf",
+      "name": "logs-shell-and-port-forward-slides.pdf",
+      "at": "2026-11-30T11:58:26.167Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "924c2ae0755f98906b07a1b789e98038bbfeb86e7bcc4815546dee3416765d50": {
+      "kind": "video",
+      "assetId": "0a40c06b-3d37-4f65-bff6-42f470f582ac",
+      "name": "troubleshoot-kubernetes-with-k9s.mp4",
+      "at": "2026-11-30T11:58:44.095Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "a036d7966c7b185141d4771d9f14ac8e72dc72883a8768f8d70e8e1e1298103f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/8c644a04-0779-4c4f-93d4-5670b5de0f98/troubleshoot-kubernetes-with-k9s-slides.pdf",
+      "name": "troubleshoot-kubernetes-with-k9s-slides.pdf",
+      "at": "2026-11-30T11:58:45.347Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "44f87a9394c20912ef33def99de21e1acee5a2c4118d499529b25b8c7bb5ef78": {
+      "kind": "video",
+      "assetId": "dcde24e8-ec75-497d-affb-33875633ba90",
+      "name": "cpu-and-memory-in-k9s.mp4",
+      "at": "2026-11-30T11:58:58.337Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "66c7353638fbf4c4685b8265b8be63f33570cf3b7d1ed3217788b3d3b49edef3": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/f2806b1b-a88c-408f-8f10-44cb827104e3/cpu-and-memory-in-k9s-slides.pdf",
+      "name": "cpu-and-memory-in-k9s-slides.pdf",
+      "at": "2026-11-30T11:58:59.360Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "04555a704a5c2191d1527fd0378080308f75414e9381123d2c15949fc58c87b9": {
+      "kind": "video",
+      "assetId": "bc66fb82-23eb-4aa8-bf03-b7036485ee66",
+      "name": "proving-who-you-are-passwords-codes-on-your-phone-and-mfa.mp4",
+      "at": "2026-11-30T11:59:35.777Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "52a2fa0b0a1cc0cd6103cc930f297e2e978bdf4b33e03756fdf3ff0fb394f5a7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/a3e3d52c-dd00-41d2-8702-7868a7ff447b/proving-who-you-are-passwords-codes-on-your-phone-and-mfa-slides.pdf",
+      "name": "proving-who-you-are-passwords-codes-on-your-phone-and-mfa-slides.pdf",
+      "at": "2026-11-30T11:59:36.711Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
     }
   }
 }
