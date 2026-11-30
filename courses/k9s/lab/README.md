@@ -19,7 +19,7 @@ real to show.
 | Docker | 27 or newer (Docker Desktop on macOS/Windows) | https://docs.docker.com/get-docker/ |
 | Minikube | v1.39 (any recent version works) | https://minikube.sigs.k8s.io/docs/start/ |
 | K9s | **v0.51.0** | https://k9scli.io/topics/install/ (e.g. `brew install derailed/k9s/k9s`, `winget install k9s`, or the release binary from https://github.com/derailed/k9s/releases/tag/v0.51.0) |
-| kubectl | 1.26 or newer (only for the kubectl comparisons and the example plugins) | https://kubernetes.io/docs/tasks/tools/ |
+| kubectl | 1.26 or newer (for the context check, the kubectl comparisons and the example plugins) | https://kubernetes.io/docs/tasks/tools/ |
 
 About 4 GB of free memory and 2 CPU cores. No cloud account, nothing costs money.
 **Windows:** run everything inside WSL2 (Ubuntu) with Docker Desktop's WSL integration turned on.
