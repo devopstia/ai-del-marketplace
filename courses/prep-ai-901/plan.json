@@ -215,37 +215,32 @@
         {
           "folder": "47-prep-ai-901/mock-exams/mock-1",
           "title": "Mock exam 1: 50 questions, 45 minutes, timed",
-          "summary": "Full-length timed mock, a distinct question set (D1 21, D2 29); pass mark 700 on a 1-1000 scale (estimate).",
-          "short": "Mock exam 1",
-          "planned": true
+          "summary": "A full-length timed practice exam with its own questions, spread across the exam's skill areas like the real one. Pass mark 700 on an estimated 1–1,000 scale.",
+          "short": "Mock exam 1"
         },
         {
           "folder": "47-prep-ai-901/mock-exams/mock-2",
           "title": "Mock exam 2: 50 questions, 45 minutes, timed",
-          "summary": "Full-length timed mock, a distinct question set (D1 21, D2 29); pass mark 700 on a 1-1000 scale (estimate).",
-          "short": "Mock exam 2",
-          "planned": true
+          "summary": "A full-length timed practice exam with its own questions, spread across the exam's skill areas like the real one. Pass mark 700 on an estimated 1–1,000 scale.",
+          "short": "Mock exam 2"
         },
         {
           "folder": "47-prep-ai-901/mock-exams/mock-3",
           "title": "Mock exam 3: 50 questions, 45 minutes, timed",
-          "summary": "Full-length timed mock, a distinct question set (D1 21, D2 29); pass mark 700 on a 1-1000 scale (estimate).",
-          "short": "Mock exam 3",
-          "planned": true
+          "summary": "A full-length timed practice exam with its own questions, spread across the exam's skill areas like the real one. Pass mark 700 on an estimated 1–1,000 scale.",
+          "short": "Mock exam 3"
         },
         {
           "folder": "47-prep-ai-901/mock-exams/mock-4",
           "title": "Mock exam 4: 50 questions, 45 minutes, timed",
-          "summary": "Full-length timed mock, a distinct question set (D1 21, D2 29); pass mark 700 on a 1-1000 scale (estimate).",
-          "short": "Mock exam 4",
-          "planned": true
+          "summary": "A full-length timed practice exam with its own questions, spread across the exam's skill areas like the real one. Pass mark 700 on an estimated 1–1,000 scale.",
+          "short": "Mock exam 4"
         },
         {
           "folder": "47-prep-ai-901/mock-exams/random-practice",
           "title": "Random practice exam from the question pool",
-          "summary": "Draws a fresh 50-question exam with the same domain mix from the 80-question practice pool.",
-          "short": "Random practice exam from the question p",
-          "planned": true
+          "summary": "Quick practice (20 questions) or a full 50-question exam, drawn fresh each time from a 80-question pool with the real exam's mix of skill areas.",
+          "short": "Random practice exam from the question p"
         },
         {
           "folder": "47-prep-ai-901/15-p901-readiness-review",

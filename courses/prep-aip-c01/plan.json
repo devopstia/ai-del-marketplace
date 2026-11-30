@@ -334,35 +334,35 @@
         {
           "folder": "48-prep-aip-c01/mock-exams/mock-1",
           "title": "Mock exam 1: 75 questions, 180 minutes, timed",
-          "summary": "Full-length timed mock, a distinct question set (D1 23, D2 20, D3 15, D4 9, D5 8); pass mark 750 on a 100-1000 scale (estimate).",
+          "summary": "A full-length timed practice exam with its own questions, spread across the exam's skill areas like the real one. Pass mark 750 on an estimated 100–1,000 scale.",
           "short": "Mock exam 1",
           "planned": true
         },
         {
           "folder": "48-prep-aip-c01/mock-exams/mock-2",
           "title": "Mock exam 2: 75 questions, 180 minutes, timed",
-          "summary": "Full-length timed mock, a distinct question set (D1 23, D2 20, D3 15, D4 9, D5 8); pass mark 750 on a 100-1000 scale (estimate).",
+          "summary": "A full-length timed practice exam with its own questions, spread across the exam's skill areas like the real one. Pass mark 750 on an estimated 100–1,000 scale.",
           "short": "Mock exam 2",
           "planned": true
         },
         {
           "folder": "48-prep-aip-c01/mock-exams/mock-3",
           "title": "Mock exam 3: 75 questions, 180 minutes, timed",
-          "summary": "Full-length timed mock, a distinct question set (D1 23, D2 20, D3 15, D4 9, D5 8); pass mark 750 on a 100-1000 scale (estimate).",
+          "summary": "A full-length timed practice exam with its own questions, spread across the exam's skill areas like the real one. Pass mark 750 on an estimated 100–1,000 scale.",
           "short": "Mock exam 3",
           "planned": true
         },
         {
           "folder": "48-prep-aip-c01/mock-exams/mock-4",
           "title": "Mock exam 4: 75 questions, 180 minutes, timed",
-          "summary": "Full-length timed mock, a distinct question set (D1 23, D2 20, D3 15, D4 9, D5 8); pass mark 750 on a 100-1000 scale (estimate).",
+          "summary": "A full-length timed practice exam with its own questions, spread across the exam's skill areas like the real one. Pass mark 750 on an estimated 100–1,000 scale.",
           "short": "Mock exam 4",
           "planned": true
         },
         {
           "folder": "48-prep-aip-c01/mock-exams/random-practice",
           "title": "Random practice exam from the question pool",
-          "summary": "Draws a fresh 75-question exam with the same domain mix from the 100-question practice pool.",
+          "summary": "Quick practice (20 questions) or a full 75-question exam, drawn fresh each time from a 100-question pool with the real exam's mix of skill areas.",
           "short": "Random practice exam from the question p",
           "planned": true
         },
