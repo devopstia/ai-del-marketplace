@@ -79,7 +79,8 @@
           "folder": "47-prep-ai-901/02-p901-format-registration-resources",
           "title": "Exam format, scoring, registration and the official preparation resources",
           "summary": "Format, duration, scoring and passing score, Pearson VUE / online proctoring, retake policy, official study resources.",
-          "short": "Exam format"
+          "short": "Exam format",
+          "planned": true
         },
         {
           "folder": "47-prep-ai-901/03-p901-course-map",
