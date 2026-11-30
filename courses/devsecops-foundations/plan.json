@@ -84,8 +84,7 @@
         {
           "folder": "39-devsecops-foundations/04-dsf-identity-mfa",
           "title": "Proving who you are: passwords, codes on your phone and MFA",
-          "summary": "Explain authentication, authorization and multi-factor sign-in. Browser demo: switching on two-step sign-in for a free account (synthetic account).",
-          "planned": true
+          "summary": "Explain authentication, authorization and multi-factor sign-in. Browser demo: switching on two-step sign-in for a free account (synthetic account)."
         },
         {
           "folder": "39-devsecops-foundations/05-dsf-encryption-hashing",
