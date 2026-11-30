@@ -345,8 +345,7 @@
           "folder": "26-llmops/15-llmops-15-cost-reliability-litellm",
           "title": "Control LLM cost and keep it up: caching, rate limits, retries and fallbacks",
           "summary": "Make the app cheaper and sturdier. LiteLLM gateway: cache hits, rate limits, fallback model.",
-          "short": "Control LLM cost and keep it",
-          "planned": true
+          "short": "Control LLM cost and keep it"
         },
         {
           "folder": "43-aiops-shared/15-aio-token-budgets",

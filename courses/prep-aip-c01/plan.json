@@ -269,8 +269,7 @@
           "folder": "26-llmops/15-llmops-15-cost-reliability-litellm",
           "title": "Control LLM cost and keep it up: caching, rate limits, retries and fallbacks",
           "summary": "Covers official objectives 4.1.2, 4.1.4.",
-          "short": "Control LLM cost and keep it up",
-          "planned": true
+          "short": "Control LLM cost and keep it up"
         },
         {
           "folder": "48-prep-aip-c01/21-paip-cost-throughput",
