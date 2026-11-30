@@ -3870,6 +3870,165 @@
       "courses": [
         "vscode-masterclass"
       ]
+    },
+    "7fcdce9c6b20162a9e000e022c4830f267a040f151d9cfb81aad2462aed2f14c": {
+      "kind": "video",
+      "assetId": "26c2b0ae-8eb4-474b-9275-9552c9fe3ec8",
+      "name": "welcome-k9s-in-4-minutes-and-why-kubernetes-engineers-live-in-it.mp4",
+      "at": "2026-11-30T01:22:59.476Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "50cd64cef58b3ad661a0c62773b651f19b68d4fb637dd38fa435140d6400d63f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/be77f43a-298b-407a-a96d-5921ba9d1f42/welcome-k9s-in-4-minutes-and-why-kubernetes-engineers-live-in-it-slides.pdf",
+      "name": "welcome-k9s-in-4-minutes-and-why-kubernetes-engineers-live-in-it-slides.pdf",
+      "at": "2026-11-30T01:23:00.259Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "fbb7230448b79efb0f188feb01ed8c259c4b5635c7123644fe1df27410b69746": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/977f6962-42d7-4056-969f-c7470b361772/welcome-k9s-in-4-minutes-and-why-kubernetes-engineers-live-in-it-lab.zip",
+      "name": "welcome-k9s-in-4-minutes-and-why-kubernetes-engineers-live-in-it-lab.zip",
+      "at": "2026-11-30T01:23:00.566Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "5d629d6ca9ef4370570d5989f1e64e22b4bb89ba533527b6cc48b6539698d416": {
+      "kind": "video",
+      "assetId": "d3519b61-e204-4f93-aff2-5ad23b8d01ab",
+      "name": "install-k9s-and-start-the-lab.mp4",
+      "at": "2026-11-30T01:23:12.568Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "d19c7ba3ee40399252cd79d4154e3a3e906b985fb6f5dfcf4e2fedae2677ca5e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/6d9d9e09-414d-4c51-942b-40a3a0db9269/install-k9s-and-start-the-lab-slides.pdf",
+      "name": "install-k9s-and-start-the-lab-slides.pdf",
+      "at": "2026-11-30T01:23:13.528Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "f61754cf7facf4d9df94ae6ae9cedfec3197bcd17cf8815867efc661f0a3d535": {
+      "kind": "video",
+      "assetId": "d90b9313-bfcb-42aa-a8a3-ffc721faa8f1",
+      "name": "search-filter-and-sort-namespaces-and-contexts.mp4",
+      "at": "2026-11-30T01:23:28.761Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "2c47a1b04101ddaf4820a96ca0a647dfb2473b7ec926af9e744fcb122e0211a7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/d87a6856-82f5-4030-bc1a-5fff1ea1592d/search-filter-and-sort-namespaces-and-contexts-slides.pdf",
+      "name": "search-filter-and-sort-namespaces-and-contexts-slides.pdf",
+      "at": "2026-11-30T01:23:29.852Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "0a34cf69dc2669dbfadce91f53499db0b9118f0bf996849c50ba0a30ee13caab": {
+      "kind": "video",
+      "assetId": "8a376d95-8b00-4105-852f-4311b6253008",
+      "name": "make-k9s-yours-config-aliases-views-plugins-and-skins.mp4",
+      "at": "2026-11-30T01:23:46.728Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "626b074292cd7837182a5a05bd697daf2e880dd03da39da478566dc763fdd263": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/bfc840aa-600d-4810-8abe-92b31afaef63/make-k9s-yours-config-aliases-views-plugins-and-skins-slides.pdf",
+      "name": "make-k9s-yours-config-aliases-views-plugins-and-skins-slides.pdf",
+      "at": "2026-11-30T01:23:47.946Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "7ea848b83bd5c59cc22719fd5496d545bcd261b7619a6a6e326d67be92b492f5": {
+      "kind": "video",
+      "assetId": "afd624dc-6ebc-4279-af76-8e25a8371cac",
+      "name": "a-day-with-k9s-and-the-same-steps-in-kubectl.mp4",
+      "at": "2026-11-30T01:23:57.752Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "0db932a6cff5c1b018a63cfbdabfa060b9727b8ee4ef819c0c98e4951487a201": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/bae73c55-b627-4346-add5-59317d09e8d8/a-day-with-k9s-and-the-same-steps-in-kubectl-slides.pdf",
+      "name": "a-day-with-k9s-and-the-same-steps-in-kubectl-slides.pdf",
+      "at": "2026-11-30T01:23:58.635Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "b57cf93e9f8298f9bd3a82e18aef55e8691f407fb34ca0d820de3b766afe02c3": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/c13d737b-b56a-4ca3-b101-3150d51d5d32/a-day-with-k9s-and-the-same-steps-in-kubectl-k9s-vs-kubectl-pdf-a4.pdf",
+      "name": "a-day-with-k9s-and-the-same-steps-in-kubectl-k9s-vs-kubectl-pdf-a4.pdf",
+      "at": "2026-11-30T01:23:59.140Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "8a84a0b15c001f8a09053f247be6fa972f03dc5f71b2c716775e527a04fd2f93": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/0a5089a5-d8a2-4735-9e44-a884273f83b9/a-day-with-k9s-and-the-same-steps-in-kubectl-k9s-vs-kubectl-pdf-letter.pdf",
+      "name": "a-day-with-k9s-and-the-same-steps-in-kubectl-k9s-vs-kubectl-pdf-letter.pdf",
+      "at": "2026-11-30T01:23:59.538Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "6ca2646e8986709e632bee931bf468c3139e92ec42e043aea5868a9e38772bdb": {
+      "kind": "video",
+      "assetId": "d49bf1d3-5c04-4058-9add-cc27197ee1f8",
+      "name": "final-challenge-cheat-sheets-and-cleanup.mp4",
+      "at": "2026-11-30T01:24:07.498Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "94b1adba6dc742a42ac648176b47ad46e737988b98b65d628cc40ebe01fcba37": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/75b2f672-185c-4c7a-82d1-b245fcd995be/final-challenge-cheat-sheets-and-cleanup-slides.pdf",
+      "name": "final-challenge-cheat-sheets-and-cleanup-slides.pdf",
+      "at": "2026-11-30T01:24:08.356Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "217fd9d62baffd2852e0c2cc2b44d29d3339a6642cffa66a9aa0a21a07b240a3": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/4bfadddd-87d8-4030-a707-7465c861732e/final-challenge-cheat-sheets-and-cleanup-k9s-reference-guide-pdf-a4.pdf",
+      "name": "final-challenge-cheat-sheets-and-cleanup-k9s-reference-guide-pdf-a4.pdf",
+      "at": "2026-11-30T01:24:09.377Z",
+      "courses": [
+        "k9s"
+      ]
+    },
+    "b0d168dcdacedf2a57367e8e2b07e835a877bb85c51ff56b6f60904d490025f3": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/31dfccb2-606b-492c-8e7a-81b197b3826e/resources/15d35669-875d-4edd-b465-5bb5fd68b046/final-challenge-cheat-sheets-and-cleanup-k9s-reference-guide-pdf-letter.pdf",
+      "name": "final-challenge-cheat-sheets-and-cleanup-k9s-reference-guide-pdf-letter.pdf",
+      "at": "2026-11-30T01:24:09.854Z",
+      "courses": [
+        "k9s"
+      ]
     }
   }
 }
