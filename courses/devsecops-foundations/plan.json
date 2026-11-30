@@ -89,8 +89,7 @@
         {
           "folder": "39-devsecops-foundations/05-dsf-encryption-hashing",
           "title": "Encryption, hashing and encoding: three different things",
-          "summary": "Know which one hides, which one fingerprints and which one only translates. Browser demo with safe sample text: Base64 is not secret; a hash changes with one letter.",
-          "planned": true
+          "summary": "Know which one hides, which one fingerprints and which one only translates. Browser demo with safe sample text: Base64 is not secret; a hash changes with one letter."
         },
         {
           "folder": "39-devsecops-foundations/06-dsf-https-certificates",
@@ -112,14 +111,12 @@
         {
           "folder": "39-devsecops-foundations/08-dsf-least-privilege-zero-trust",
           "title": "Only the keys you need: least privilege, layers and Zero Trust",
-          "summary": "Explain least privilege, defence in depth and Zero Trust with a building. Animated office building: badges, locked floors and checks at every door.",
-          "planned": true
+          "summary": "Explain least privilege, defence in depth and Zero Trust with a building. Animated office building: badges, locked floors and checks at every door."
         },
         {
           "folder": "39-devsecops-foundations/09-dsf-vulnerabilities-updates",
           "title": "Security updates, CVEs and why 'update now' matters",
-          "summary": "Explain what a CVE is and why updates fix weaknesses. Browser demo: read one public CVE entry in plain words.",
-          "planned": true
+          "summary": "Explain what a CVE is and why updates fix weaknesses. Browser demo: read one public CVE entry in plain words."
         },
         {
           "folder": "39-devsecops-foundations/10-dsf-devsecops-lifecycle",
