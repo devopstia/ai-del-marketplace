@@ -43,7 +43,8 @@
     "share": {
       "template": "prep-aif-c01",
       "headline": "AWS Certified AI Practitioner"
-    }
+    },
+    "assessmentModuleBase": 0
   },
   "related": [],
   "notes": [

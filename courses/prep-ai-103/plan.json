@@ -43,7 +43,8 @@
     "share": {
       "template": "prep-ai-103",
       "headline": "Microsoft Azure AI Apps and Agents Developer Associate"
-    }
+    },
+    "assessmentModuleBase": 0
   },
   "related": [],
   "notes": [

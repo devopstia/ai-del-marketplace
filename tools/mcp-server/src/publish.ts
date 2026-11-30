@@ -16,6 +16,7 @@ import { mkdir, readdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { basename, dirname, extname, join, resolve } from 'node:path';
 import { ApiError, DelClient, isVideo, SessionClient, type FileRecord, type FileStore, type PublisherClient, type UploadResult } from './client.js';
 import { assessmentFiles, probeSeconds, readQuizFile, sha256Text, type BankSettings } from './quizfile.js';
+import { isMockLesson, mockSource, readMockFile, type MockRead } from './mockfile.js';
 
 // ---------- plan ----------
 export type LessonRole = 'intro' | 'lesson' | 'vocabulary' | 'project' | 'conclusion';
@@ -557,6 +558,8 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
     const f = await discover(join(plan.sourceDir, l.folder));
     // A planned lesson without its video yet is expected, not a problem: it is created as a planned lesson.
     if (l.planned && !f.video) f.problems = f.problems.filter((p) => p !== 'no video' && !p.startsWith('folder not found'));
+    // Mock exam lessons (certification prep) are quiz-only: their content is mock-exams/<name>.json (mockfile.ts).
+    if (isMockLesson(l.folder)) f.problems = f.problems.filter((p) => p !== 'no video' && !p.startsWith('folder not found') && !p.startsWith('no '));
     inventory.set(l.folder, f);
     f.problems.forEach((p) => issues.push(`${l.folder}: ${p}`));
   }
@@ -570,7 +573,9 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
   // Catalogue plans pick lessons from shared groups on purpose: only their `watchGroups` are reported as unplanned.
   const nestedPlan = [...planned].some((f) => f.includes('/'));
   const unplanned = (nestedPlan ? (plan.watchGroups?.length ? await lessonFolders({ sourceDir: plan.sourceDir, sections: [], watchGroups: plan.watchGroups }) : []) : await lessonFolders(plan)).filter((f) => !planned.has(f));
-  unplanned.forEach((d) => issues.push(`folder not in the plan (not uploaded): ${d}`));
+  // The mock exam files and the assessments folder are used by the plan, not lessons of their own.
+  const usedFolders = (f: string) => (/(^|\/)mock-exams$/.test(f) && [...planned].some(isMockLesson)) || f === (plan.assessments ?? plan.course.assessmentsDir);
+  unplanned.filter((f) => !usedFolders(f)).forEach((d) => issues.push(`folder not in the plan (not uploaded): ${d}`));
   const articleCount = plan.sections.reduce((n, s) => n + (s.articles?.length ?? 0), 0);
   log(`Inventory: ${planned.size} lessons${articleCount ? ` + ${articleCount} article(s)` : ''} in ${plan.sections.length} sections; ${issues.length} issue(s).`);
   for (const [k, f] of inventory) log(`  ${k}: video ${f.video ? 'yes' : plannedFolders.has(k) ? 'planned' : 'NO'}, captions ${f.captions ? 'yes' : 'no'}, slides ${f.slides ? 'yes' : 'no'}, lab ${f.lab ? 'yes' : 'no'}${f.extras?.length ? `, extras ${f.extras.map((x) => x.title).join(' · ')}` : ''}${f.skipped.length ? `; skipped ${f.skipped.map((x) => x.file.replace(k, '…')).join(', ')}` : ''}`);
@@ -587,6 +592,20 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
     if (r.errors.length) continue;
     quizzes.set(k, { questions: r.file.questions, skipped: [], settings: r.file.settings, sha: sha256Text(await readFile(f.quiz, 'utf8')), source: 'file' });
     log(`  ${k}: quiz ${r.file.questions.length} question(s) from quiz.json`);
+  }
+  // Mock exams (owner 2026-11-30): mock-exams/mock-N.json and pool.json for the plan's mock lessons (quiz-bank API only).
+  const mocks = new Map<string, MockRead>();
+  for (const sp of plan.sections) for (const l of sp.lessons) {
+    const path = mockSource(plan.sourceDir, l.folder);
+    if (!path) continue;
+    if (!existsSync(path)) { if (!l.planned) issues.push(`${l.folder}: ${basename(path)} not delivered (not marked planned)`); continue; }
+    if (!banks) { warnings.push(`${l.folder}: mock exams need the quiz-bank API ("quizBanks": true): not uploaded yet`); continue; }
+    const r = await readMockFile(path, { sections: plan.sections.map((x) => x.title), base: plan.course.assessmentModuleBase, practice: basename(path) === 'pool.json' });
+    r.errors.forEach((e) => issues.push(`${l.folder} (${basename(path)}): ${e}`));
+    r.warnings.forEach((w) => warnings.push(`${l.folder} (${basename(path)}): ${w}`));
+    if (r.errors.length) continue;
+    mocks.set(l.folder, r);
+    log(`  ${l.folder}: mock exam ${r.questions.length} question(s), ${r.settings.durationMin} min${r.settings.practice ? `, practice ${r.settings.practice.quick.count} / ${r.settings.practice.full.count}` : ''}`);
   }
   // Assessments (module, final, scenario) from the plan's assessments folder.
   const assessRel = plan.assessments ?? plan.course.assessmentsDir;
@@ -739,6 +758,41 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
       const files = inventory.get(lp.folder)!;
       const all = c.sections.flatMap((s) => s.lectures);
       let lec = all.find((l) => l.id === state.lessons[lp.folder]) ?? all.find((l) => l.title === lp.title);
+      const mock = mocks.get(lp.folder);
+      if (mock) {
+        // A quiz lesson holding the mock exam. A lesson created earlier as a planned video lesson keeps its id and
+        // becomes a quiz lesson (it never had a video).
+        if (!lec) {
+          const made = await del.call<{ id: string }>('POST', `/courses/${courseId}/sections/${sec.id}/lectures`, { title: lp.title, type: 'quiz', summary: lp.summary ?? '' });
+          c = await detail();
+          lec = c.sections.flatMap((s) => s.lectures).find((l) => l.id === made.id)!;
+          log(`+ mock exam ${lp.title}`);
+        }
+        state.lessons[lp.folder] = lec.id;
+        counts.lessons++;
+        const mpatch: Record<string, unknown> = {};
+        if ((lec.type ?? 'video') !== 'quiz') {
+          if (lec.videoAssetId) { issues.push(`${lp.folder}: the lesson has a video; a mock exam lesson must be a quiz lesson`); continue; }
+          mpatch.type = 'quiz';
+        }
+        if (lec.title !== lp.title) mpatch.title = lp.title;
+        if ((lec.summary ?? '') !== (lp.summary ?? '')) mpatch.summary = lp.summary ?? '';
+        if (lec.isPreview) mpatch.isPreview = false;
+        if (Object.keys(mpatch).length) { await del.call('PATCH', `/courses/${courseId}/lectures/${lec.id}`, mpatch); log(`~ ${lp.title}: ${Object.keys(mpatch).join(', ')}`); }
+        state.quizFiles ??= {};
+        const fresh = state.quizFiles[lp.folder] === mock.sha && (lec.quiz?.questions?.length ?? 0) === mock.questions.length;
+        try {
+          if (!fresh) {
+            await del.call('PUT', `/courses/${courseId}/lectures/${lec.id}/quiz`, { questions: mock.questions, settings: mock.settings });
+            state.quizFiles[lp.folder] = mock.sha;
+            log(`  ✓ mock exam: ${lp.title} (${mock.questions.length} questions)`);
+          }
+          counts.quizzes++;
+          counts.quizQuestions += mock.questions.length;
+        } catch (e) { if (e instanceof ApiError && e.code === 'session_ended') throw e; issues.push(`${lp.folder}: mock exam failed: ${(e as Error).message}`); }
+        await saveState();
+        continue;
+      }
       if (!lec) {
         const made = await del.call<{ id: string }>('POST', `/courses/${courseId}/sections/${sec.id}/lectures`, { title: lp.title, type: 'video', summary: lp.summary ?? '', isPreview: !!lp.preview && !!files.video });
         c = await detail();

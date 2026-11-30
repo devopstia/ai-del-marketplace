@@ -43,7 +43,8 @@
     "share": {
       "template": "prep-aip-c01",
       "headline": "AWS Certified Generative AI Developer – Professional"
-    }
+    },
+    "assessmentModuleBase": 0
   },
   "related": [],
   "notes": [
