@@ -94,8 +94,7 @@
         {
           "folder": "39-devsecops-foundations/06-dsf-https-certificates",
           "title": "The padlock in your browser: HTTPS and certificates",
-          "summary": "Read a website's certificate and know what the padlock does and doesn't promise. Browser demo: open the certificate of a real site, spot an expired test certificate on a training page.",
-          "planned": true
+          "summary": "Read a website's certificate and know what the padlock does and doesn't promise. Browser demo: open the certificate of a real site, spot an expired test certificate on a training page."
         },
         {
           "folder": "39-devsecops-foundations/07-dsf-secrets-keys",
