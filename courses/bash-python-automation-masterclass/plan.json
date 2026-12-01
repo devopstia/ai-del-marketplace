@@ -45,7 +45,7 @@
       "Optional: an AWS or Azure sandbox account with a budget alert for the read-only cloud labs",
       "Optional: an AI coding assistant or model API key; every AI lab also runs with a free local mock"
     ],
-    "priceCents": null,
+    "priceCents": 7999,
     "comingSoon": true,
     "assessmentsDir": "59-bash-python/assessments"
   },

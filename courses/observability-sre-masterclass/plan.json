@@ -4,11 +4,11 @@
   "environments": {
     "staging": {
       "apiUrl": "https://staging.ai-devopseasylearning.com/api",
-      "priceCents": null
+      "priceCents": 9999
     },
     "production": {
       "apiUrl": "https://ai-devopseasylearning.com/api",
-      "priceCents": null
+      "priceCents": 9999
     }
   },
   "provider": "DevOps Easy Learning",
@@ -48,7 +48,7 @@
       "Optional: an AI assistant; every AI step has a free mock-model or manual alternative",
       "No previous monitoring experience needed"
     ],
-    "priceCents": null,
+    "priceCents": 9999,
     "comingSoon": true,
     "assessmentsDir": "55-observability-sre/assessments"
   },
