@@ -122,7 +122,7 @@ Approved: 8 free courses, 67 lessons (60 new, 7 re-cuts of existing videos), abo
 ## DevSecOps (owner 2026-11-28): planning only
 | Course | Level | Price | Lessons | Length | Status |
 |---|---|---|---|---|---|
-| Security Fundamentals for DevSecOps and AI | absolute beginner | Free | 13 | ~1 h 13 min | planned, awaiting approval |
+| Security Fundamentals for DevSecOps and AI | absolute beginner | Free | 13 | ~1 h 20 min | Coming soon on production: 11/13 videos live (63 min); F11 + F12 delivered, waiting for QA; intro F00 (CR-700) not started (first next week). Launch checklist below |
 | AI-Powered DevSecOps on AWS | technical beginner → advanced | $99.99 | 217 (161 shared) | ~34 h | planned, awaiting approval |
 | AI-Powered DevSecOps on Azure | technical beginner → advanced | $99.99 | 217 (161 shared) | ~34 h | planned, awaiting approval |
 Plan: `courses/devsecops/DEVSECOPS_MASTERCLASS_PLAN.md`; requests CR-700–CR-987; not on the site yet.
@@ -145,3 +145,8 @@ Hands-on lessons are uploaded only when they pass the video repository's `docs/V
 §7 independent reproducibility test (Video QA agent, recorded in `docs/VIDEO_REVIEW_REPORT.md` there). Corrected videos replace the published ones (owner 2026-11-28) once the gate row shows §6 PASS + §7 PASS or "N/A: concept"; same lesson id, progress kept. Before uploading a hands-on lesson, confirm: QA verdict PASS with the reproducibility test,
 lifecycle shown (intro → prerequisites → setup → implementation → verification → clean-up), secrets/webhooks shown masked, lab ZIP
 with code + README + `.env.example`, slides, quiz.
+
+### Security Fundamentals launch checklist (prepared 2026-12-01)
+Checked now: page text matches the curriculum (all 7 "What you'll learn" points have a lesson; glossary PDF in F01, checklist PDF in F12, HTTPS card in F06; "about 80 minutes" = 63 min live + F11 6:41 + F12 6:04 + ~3 min intro); 3 free previews; 3 related courses; sharing banner set; F11 captions free of links to unreleased AIE lessons.
+At launch (only after the owner's OK): F11 + F12 + intro pass QA and are uploaded; intro scored ≥90/100 (INTRO_VIDEOS.md); remove the "**Coming soon.** …" paragraph from the description and set `course.comingSoon: false`; sync; submit + approve; check the page, a preview and the sharing card as a visitor; "Notify me" sends one launch email.
+
