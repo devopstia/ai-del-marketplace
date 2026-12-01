@@ -272,8 +272,7 @@
           "folder": "46-prep-aif-c01/17-paif-fine-tuning",
           "title": "Training and fine-tuning foundation models, and preparing the data",
           "summary": "Covers official objectives 3.3.1, 3.3.2, 3.3.3.",
-          "short": "Training and fine-tuning foundation mode",
-          "planned": true
+          "short": "Training and fine-tuning foundation mode"
         },
         {
           "folder": "46-prep-aif-c01/18-paif-evaluating-fms",
