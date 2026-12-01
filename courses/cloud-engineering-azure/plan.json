@@ -36,7 +36,6 @@
     "language": "en",
     "categorySlug": "cloud-engineering",
     "cover": "blueprint-cloud-azure",
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Set up a safe Azure training subscription with budgets, MFA, resource groups and tagging",

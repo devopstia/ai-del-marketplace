@@ -12,7 +12,6 @@
     "language": "en",
     "categorySlug": "developer-tools",
     "cover": "blueprint-vscode",
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Explain why VS Code suits DevOps work and how extensions and language servers understand your files",

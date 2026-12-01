@@ -26,7 +26,6 @@
     "level": "intermediate",
     "language": "en",
     "categorySlug": "cloud-ai",
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Version prompts and models and release them with evaluation gates, canaries and rollback",

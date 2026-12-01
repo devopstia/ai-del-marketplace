@@ -27,7 +27,6 @@
     "language": "en",
     "categorySlug": "cicd-gitops",
     "cover": "blueprint-cicd-gitops",
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Explain continuous integration, delivery and deployment and design pipelines that fail fast and build each artifact once",

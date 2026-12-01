@@ -27,7 +27,6 @@
     "language": "en",
     "categorySlug": "infrastructure-as-code",
     "cover": "blueprint-terraform-aws-bold",
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Write, plan, apply and destroy AWS infrastructure with Terraform 1.17 and the AWS provider 6",

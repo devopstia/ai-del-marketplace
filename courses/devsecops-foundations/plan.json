@@ -26,7 +26,6 @@
     "level": "beginner",
     "language": "en",
     "categorySlug": "security",
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Explain confidentiality, integrity and availability with everyday examples",

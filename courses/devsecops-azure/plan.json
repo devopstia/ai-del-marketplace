@@ -26,7 +26,6 @@
     "level": "beginner",
     "language": "en",
     "categorySlug": "security",
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Threat-model an application and turn threats into tests and backlog items",

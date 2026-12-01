@@ -31,7 +31,6 @@
       "AI lesson: your own OpenAI API key with a monthly budget limit",
       "Optional cloud lesson: an AWS account, the AWS CLI and Terraform 1.5 or newer"
     ],
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "assessmentsDir": "assessments",
     "priceCents": 4999

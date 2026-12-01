@@ -31,7 +31,6 @@
       "template": "agents-cli-intro",
       "headline": "Start using AI coding agents"
     },
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Explain the difference between an AI chatbot and an AI agent",

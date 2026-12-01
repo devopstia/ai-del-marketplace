@@ -25,7 +25,6 @@
     "language": "en",
     "categorySlug": "containers",
     "cover": "blueprint-containers",
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Explain what containers, images and layers are, and how Docker uses namespaces, cgroups, containerd and runc",

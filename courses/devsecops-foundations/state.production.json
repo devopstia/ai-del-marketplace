@@ -30,7 +30,8 @@
     "39-devsecops-foundations/07-dsf-secrets-keys": "59bb852a-6e18-42dd-9e0d-1c42dceb7c0f",
     "39-devsecops-foundations/08-dsf-least-privilege-zero-trust": "847d094d-0f64-45e4-ba3f-b9dd2263eaba",
     "39-devsecops-foundations/09-dsf-vulnerabilities-updates": "aea42c9e-6733-4ea3-8f8a-400a37bf7633",
-    "39-devsecops-foundations/11-dsf-ai-security-safe-use": "9c1ef24b-5b52-4cd8-b9c8-c4252c2a8620"
+    "39-devsecops-foundations/11-dsf-ai-security-safe-use": "9c1ef24b-5b52-4cd8-b9c8-c4252c2a8620",
+    "39-devsecops-foundations/12-dsf-checklist-next-steps": "2b108143-8a6e-4e9a-895c-d4312420dcf0"
   },
   "articles": {},
   "files": {
@@ -189,6 +190,42 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/40a8fa00-6726-495a-82e7-42f7e0093533/ai-for-security-and-using-ai-safely-slides.pdf",
       "name": "ai-for-security-and-using-ai-safely-slides.pdf",
       "at": "2026-12-01T02:50:21.249Z"
+    },
+    "b8f88477429ef33fa77fade00f86e71fc3c153935605aa2ea9ba0f06a6ba498c": {
+      "kind": "video",
+      "assetId": "6e3b4549-24c5-46bc-9763-d692405af9a9",
+      "name": "ai-for-security-and-using-ai-safely.mp4",
+      "at": "2026-12-01T22:30:33.292Z"
+    },
+    "da6b12b4301dbfad58d11235edd9c053d512edf477b004bdd23cc43dfdade3c7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/5251d6aa-daee-4977-8fad-29b3fcae541d/ai-for-security-and-using-ai-safely-slides.pdf",
+      "name": "ai-for-security-and-using-ai-safely-slides.pdf",
+      "at": "2026-12-01T22:30:34.542Z"
+    },
+    "6595f57dd9d5b74acc720fbd66dab0dc3cd710b3ec68472b5bf892401c16f0cc": {
+      "kind": "video",
+      "assetId": "3fe8955e-b491-43d4-92b8-35ecf2ddd995",
+      "name": "your-everyday-security-checklist-final-quiz-and-next-steps.mp4",
+      "at": "2026-12-01T22:31:24.839Z"
+    },
+    "fdbddf378ea05a58c8a07aa2bef84e4f6988018747a9cfb78a448935db448d30": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/287a590c-11ae-4257-a751-92ba106f8ab8/your-everyday-security-checklist-final-quiz-and-next-steps-slides.pdf",
+      "name": "your-everyday-security-checklist-final-quiz-and-next-steps-slides.pdf",
+      "at": "2026-12-01T22:31:25.916Z"
+    },
+    "7998278f8ea97c6f2a42e498b122ae1be6b3d8024e9f665dec7f65419d6f7006": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/f633f658-057d-4af6-beff-5e7b44b31fab/your-everyday-security-checklist-final-quiz-and-next-steps-everyday-security-checklist-pdf-a4.pdf",
+      "name": "your-everyday-security-checklist-final-quiz-and-next-steps-everyday-security-checklist-pdf-a4.pdf",
+      "at": "2026-12-01T22:31:26.275Z"
+    },
+    "dfb421c98af91cca9d324951d424d856bb6506e727dfef5a196529aff7dac364": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/7504d9da-1d77-4e83-b2e4-0ac5437a96fa/your-everyday-security-checklist-final-quiz-and-next-steps-everyday-security-checklist-pdf-letter.pdf",
+      "name": "your-everyday-security-checklist-final-quiz-and-next-steps-everyday-security-checklist-pdf-letter.pdf",
+      "at": "2026-12-01T22:31:26.726Z"
     }
   },
   "courseId": "b47b2aea-9aa8-462f-843e-b71a640eaa4c",
@@ -203,7 +240,9 @@
     "852344ae-f398-45bb-9126-f442b30ad240": "311aeba6abdccad30c9657dae07310e76f5abb909af73045be6fbd2947f14564",
     "25c0a383-43f0-4e9e-a5f1-d0700db9cbf0": "536071ed9a79a0d15bc974ec5fd1e60eb42fbdfb761f64d18ed4698c1aaa3c1e",
     "cf701a5b-d22a-4a1d-998d-f1a47d7c6d3f": "fc15359b582bd94d69f08be6fbb408b760e38541af5efa2dcb50baae8c737a28",
-    "3705232b-9873-4668-b972-9d298acbf755": "5f2015f09468c4cba7aba269eb11d555a6a0837c9f3bc4558ee0109da5f28952"
+    "3705232b-9873-4668-b972-9d298acbf755": "5f2015f09468c4cba7aba269eb11d555a6a0837c9f3bc4558ee0109da5f28952",
+    "6e3b4549-24c5-46bc-9763-d692405af9a9": "760210604c06a93b30d46c00434920775f5806615ce15a2676253c9b42e5ef6e",
+    "3fe8955e-b491-43d4-92b8-35ecf2ddd995": "8486cbb9756b13692e05cb5d078dd415b63b39f6cdfccdb28403569c84b63d22"
   },
   "resources": {
     "39-devsecops-foundations/01-dsf-what-security-means#slides": "a88a6cf29d58b6bd3cc71962e90b2e5a3b1ae8bbbe02d5d91d2d679445f84b75",
@@ -220,7 +259,10 @@
     "39-devsecops-foundations/07-dsf-secrets-keys#slides": "20bf19863f243a58259bd28c1ae58422a42b2917ebc232e3ff3f584f82f46126",
     "39-devsecops-foundations/08-dsf-least-privilege-zero-trust#slides": "3b12062ed137d8c142a8b1c3aa5a06849850897ff4feecf6dc58e962c5bc9736",
     "39-devsecops-foundations/09-dsf-vulnerabilities-updates#slides": "fe9c124fec779bc46d9490984cbf204dbd5f30e4455bd5413ae9c961e20818bf",
-    "39-devsecops-foundations/11-dsf-ai-security-safe-use#slides": "374c8007527fdc353ad4a082de55aaafc8208d6fc2bc008d2e2b17115572f384"
+    "39-devsecops-foundations/11-dsf-ai-security-safe-use#slides": "da6b12b4301dbfad58d11235edd9c053d512edf477b004bdd23cc43dfdade3c7",
+    "39-devsecops-foundations/12-dsf-checklist-next-steps#slides": "fdbddf378ea05a58c8a07aa2bef84e4f6988018747a9cfb78a448935db448d30",
+    "39-devsecops-foundations/12-dsf-checklist-next-steps#extra:Everyday Security Checklist (PDF, A4)": "7998278f8ea97c6f2a42e498b122ae1be6b3d8024e9f665dec7f65419d6f7006",
+    "39-devsecops-foundations/12-dsf-checklist-next-steps#extra:Everyday Security Checklist (PDF, Letter)": "dfb421c98af91cca9d324951d424d856bb6506e727dfef5a196529aff7dac364"
   },
   "quizFiles": {
     "39-devsecops-foundations/01-dsf-what-security-means": "d68ecaff8c7742b31654d2b3333b4be41455500075bf76523c3b935bd8c086ae",
@@ -233,6 +275,7 @@
     "39-devsecops-foundations/07-dsf-secrets-keys": "36ab046095f4608aa20ef6e587910bc68d2665026b9aace97bf7e3329370b6b7",
     "39-devsecops-foundations/08-dsf-least-privilege-zero-trust": "a1e246cfbbcca957096a6e06d8f3ff743da90c20ec5d2707b8a69fd2fa36cbf8",
     "39-devsecops-foundations/09-dsf-vulnerabilities-updates": "528ff33b2415b04ed95a8cbe0c5b0b1620e0fc6eec8da32760a8e2b65bdb8910",
-    "39-devsecops-foundations/11-dsf-ai-security-safe-use": "7a263943702746c1f5ab752802e62588f23766ee04bc7a7bdfe2b789c01ad48e"
+    "39-devsecops-foundations/11-dsf-ai-security-safe-use": "ab66ad60262e33366979054c2264159874c7a981c326bc42d4356013c31ea2a2",
+    "39-devsecops-foundations/12-dsf-checklist-next-steps": "53948a5258fcb1f475d24e2559714dbedadff9acc923646eab13dd8c8513ff54"
   }
 }

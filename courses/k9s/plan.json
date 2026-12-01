@@ -27,7 +27,6 @@
     "language": "en",
     "categorySlug": "kubernetes",
     "cover": "blueprint-k9s-orange",
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Move between any Kubernetes resource, namespace and context in K9s in a few keystrokes",

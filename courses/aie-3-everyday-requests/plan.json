@@ -30,7 +30,6 @@
     "share": {
       "template": "aie-3"
     },
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Write a clear four-part request that gets a good answer the first time",

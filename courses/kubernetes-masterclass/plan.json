@@ -27,7 +27,6 @@
     "language": "en",
     "categorySlug": "kubernetes",
     "cover": "blueprint-kubernetes",
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "assessmentsDir": "52-kubernetes/assessments",
     "objectives": [

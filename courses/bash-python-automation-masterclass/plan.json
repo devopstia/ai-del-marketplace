@@ -25,7 +25,6 @@
     "language": "en",
     "categorySlug": "scripting-automation",
     "cover": "blueprint-scripting",
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Write Bash scripts with variables, arguments, conditions, loops, functions, traps and strict mode, checked by ShellCheck",

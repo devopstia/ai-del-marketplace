@@ -27,7 +27,6 @@
     "language": "en",
     "categorySlug": "infrastructure-as-code",
     "cover": "blueprint-terraform-azure-bold",
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Write, plan, apply and destroy Azure infrastructure with Terraform 1.17 and azurerm 5",

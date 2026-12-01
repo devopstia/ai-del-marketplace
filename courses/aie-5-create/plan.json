@@ -30,7 +30,6 @@
     "share": {
       "template": "aie-5"
     },
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Make and improve an image from a description",

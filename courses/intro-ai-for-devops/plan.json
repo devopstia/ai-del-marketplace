@@ -12,7 +12,6 @@
     "language": "en",
     "categorySlug": "ai-foundations",
     "cover": "blueprint-ai",
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Explain AI, machine learning, deep learning and generative AI, and how they differ from rule-based software",

@@ -27,7 +27,6 @@
     "language": "en",
     "categorySlug": "observability-sre",
     "cover": "blueprint-observability-sre",
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Instrument an application with Prometheus metrics and OpenTelemetry traces, and collect logs with Loki and Grafana Alloy",

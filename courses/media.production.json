@@ -487,7 +487,8 @@
         "devsecops-azure",
         "aiops-aws",
         "aiops-azure",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "cicd-gitops-masterclass"
       ],
       "status": "ready"
     },
@@ -504,7 +505,8 @@
         "devsecops-azure",
         "aiops-aws",
         "aiops-azure",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "cicd-gitops-masterclass"
       ]
     },
     "2cf31ba3c4218f969f6a46de3f8437c5433290edac14f2dbff0c6d8139932ea8": {
@@ -571,7 +573,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "cicd-gitops-masterclass"
       ],
       "status": "ready"
     },
@@ -583,7 +586,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "cicd-gitops-masterclass"
       ]
     },
     "5803743814000ec999f6694f3cfda2f8646be3832a5d996c5a818974f07c8f17": {
@@ -642,7 +646,8 @@
       "name": "why-vs-code-is-the-devops-engineers-editor-lab.zip",
       "at": "2026-11-27T06:49:10.185Z",
       "courses": [
-        "vscode-masterclass"
+        "vscode-masterclass",
+        "bash-python-automation-masterclass"
       ]
     },
     "c8e0e8fc59729799de4c5edb19b470f00621a4a0064c60a60e90c0034dc0b6b0": {
@@ -670,7 +675,8 @@
       "name": "a-complete-tour-of-the-vs-code-interface.mp4",
       "at": "2026-11-27T06:50:46.378Z",
       "courses": [
-        "vscode-masterclass"
+        "vscode-masterclass",
+        "bash-python-automation-masterclass"
       ],
       "status": "ready"
     },
@@ -680,7 +686,8 @@
       "name": "a-complete-tour-of-the-vs-code-interface-slides.pdf",
       "at": "2026-11-27T06:50:49.103Z",
       "courses": [
-        "vscode-masterclass"
+        "vscode-masterclass",
+        "bash-python-automation-masterclass"
       ]
     },
     "a21a2457af1686ebee707a44712493b4196b3e6c22996d6db84ff8766afe0f81": {
@@ -692,7 +699,8 @@
         "vscode-masterclass",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "agents-cli"
+        "agents-cli",
+        "bash-python-automation-masterclass"
       ],
       "status": "ready"
     },
@@ -705,7 +713,8 @@
         "vscode-masterclass",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "agents-cli"
+        "agents-cli",
+        "bash-python-automation-masterclass"
       ]
     },
     "bbe8ccf0d19672d25d780568daa34ef4f54c0a3ee7166665db475ef58a87caff": {
@@ -751,7 +760,9 @@
         "vscode-masterclass",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "agents-cli"
+        "agents-cli",
+        "kubernetes-masterclass",
+        "bash-python-automation-masterclass"
       ],
       "status": "ready"
     },
@@ -764,7 +775,9 @@
         "vscode-masterclass",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "agents-cli"
+        "agents-cli",
+        "kubernetes-masterclass",
+        "bash-python-automation-masterclass"
       ]
     },
     "af3f61053582393e0ff75343bc66275d5732968e4de558582dd97ad0171104cc": {
@@ -776,7 +789,9 @@
         "vscode-masterclass",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "agents-cli"
+        "agents-cli",
+        "kubernetes-masterclass",
+        "bash-python-automation-masterclass"
       ]
     },
     "93b5668cfc2fcb517143d14aad42b900527403f3b1b39ff8ef2181574fb0fb92": {
@@ -807,7 +822,8 @@
       "at": "2026-11-27T06:53:52.430Z",
       "courses": [
         "ai-for-devops-aws",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "cloud-engineering-aws"
       ],
       "status": "ready"
     },
@@ -818,7 +834,8 @@
       "at": "2026-11-27T06:53:54.330Z",
       "courses": [
         "ai-for-devops-aws",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "cloud-engineering-aws"
       ]
     },
     "da4ebfdd6b9f1905edfa2b7f968f1a36f3af10cec90ab65cb1ea806003bb0c51": {
@@ -857,7 +874,8 @@
       "courses": [
         "ai-for-devops-aws",
         "devsecops-aws",
-        "aiops-aws"
+        "aiops-aws",
+        "cloud-engineering-aws"
       ],
       "status": "ready"
     },
@@ -869,7 +887,8 @@
       "courses": [
         "ai-for-devops-aws",
         "devsecops-aws",
-        "aiops-aws"
+        "aiops-aws",
+        "cloud-engineering-aws"
       ]
     },
     "871bac1694932b57dcd1a88918ada2d0d79429313926ce34d7af6f8c3c2e12e6": {
@@ -880,7 +899,8 @@
       "courses": [
         "ai-for-devops-aws",
         "devsecops-aws",
-        "aiops-aws"
+        "aiops-aws",
+        "cloud-engineering-aws"
       ]
     },
     "99cb778d22e858d5badcde698e3e671a4dc76359951fa891d4008d7d2ece3bd0": {
@@ -915,7 +935,9 @@
       "at": "2026-11-27T06:55:45.437Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "docker-masterclass",
+        "observability-sre-masterclass"
       ],
       "status": "ready"
     },
@@ -926,7 +948,9 @@
       "at": "2026-11-27T06:55:46.945Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "docker-masterclass",
+        "observability-sre-masterclass"
       ]
     },
     "c232cfb36ee901418b9437b92d2d6a922b6875cc44994216b19bd2c2e0717833": {
@@ -936,7 +960,9 @@
       "at": "2026-11-27T06:55:47.445Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "docker-masterclass",
+        "observability-sre-masterclass"
       ]
     },
     "b6a27007f8667fd32783d30183da5cfe3e74b36ed98ca135b2ca817e35e891e0": {
@@ -980,7 +1006,8 @@
       "at": "2026-11-27T06:56:28.554Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "docker-masterclass"
       ],
       "status": "ready"
     },
@@ -991,7 +1018,8 @@
       "at": "2026-11-27T06:56:30.492Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "docker-masterclass"
       ]
     },
     "7e41075ad120d9df0aad40f46bcaea31e25e658d9d38be9c02e64dd455bf1c8e": {
@@ -1019,7 +1047,8 @@
         "devsecops-aws",
         "devsecops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "kubernetes-masterclass"
       ],
       "status": "ready"
     },
@@ -1034,7 +1063,8 @@
         "devsecops-aws",
         "devsecops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "kubernetes-masterclass"
       ]
     },
     "1feba0c631d2dca2fd573a0594a2f82acfe966ac7cee556ec8a285f2a17360da": {
@@ -1044,7 +1074,8 @@
       "at": "2026-11-27T06:57:24.606Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "kubernetes-masterclass"
       ],
       "status": "ready"
     },
@@ -1055,7 +1086,8 @@
       "at": "2026-11-27T06:57:25.707Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "kubernetes-masterclass"
       ]
     },
     "c0fd399ce3fd3206e23409cccb70edac173b932b85b15bffb587c79e326f36ce": {
@@ -1224,7 +1256,8 @@
       "at": "2026-11-27T06:59:46.848Z",
       "courses": [
         "ai-for-devops-azure",
-        "prep-ai-103"
+        "prep-ai-103",
+        "cloud-engineering-azure"
       ],
       "status": "ready"
     },
@@ -1235,7 +1268,8 @@
       "at": "2026-11-27T06:59:47.671Z",
       "courses": [
         "ai-for-devops-azure",
-        "prep-ai-103"
+        "prep-ai-103",
+        "cloud-engineering-azure"
       ]
     },
     "ec933e97731251ab86c0158fcd7382888faafba6c88fa4d78926a8df329791e5": {
@@ -1247,7 +1281,8 @@
         "ai-for-devops-azure",
         "devsecops-azure",
         "aiops-azure",
-        "prep-ai-901"
+        "prep-ai-901",
+        "cloud-engineering-azure"
       ],
       "status": "ready"
     },
@@ -1260,7 +1295,8 @@
         "ai-for-devops-azure",
         "devsecops-azure",
         "aiops-azure",
-        "prep-ai-901"
+        "prep-ai-901",
+        "cloud-engineering-azure"
       ]
     },
     "4ad00e1b1382faef1e7051c1505ceec44fbd3cca09ae2fa4a86905f4e50677b6": {
@@ -1313,7 +1349,8 @@
       "at": "2026-11-27T07:01:17.326Z",
       "courses": [
         "ai-for-devops-azure",
-        "prep-ai-103"
+        "prep-ai-103",
+        "cloud-engineering-azure"
       ],
       "status": "ready"
     },
@@ -1324,7 +1361,8 @@
       "at": "2026-11-27T07:01:19.300Z",
       "courses": [
         "ai-for-devops-azure",
-        "prep-ai-103"
+        "prep-ai-103",
+        "cloud-engineering-azure"
       ]
     },
     "a699139ff1fe0f40e21cbb1e2d22afaccbdd5cdd05735f01d83932b756506373": {
@@ -1345,7 +1383,8 @@
       "courses": [
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "n8n-automation"
+        "n8n-automation",
+        "cicd-gitops-masterclass"
       ],
       "status": "ready"
     },
@@ -1356,7 +1395,8 @@
       "at": "2026-11-27T12:03:53.886Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "cicd-gitops-masterclass"
       ]
     },
     "a9c3c7a1fcaf2f7b55a45fe1b0e6b1bda1cb1cbb0ebe4c79d36f21776c74cc1d": {
@@ -1366,7 +1406,8 @@
       "at": "2026-11-27T12:03:54.195Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "cicd-gitops-masterclass"
       ]
     },
     "1f039ba260ae64545e02b0bb4e4f8b391fad92edca877be9b895f60cb72187cf": {
@@ -1411,7 +1452,8 @@
       "courses": [
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "n8n-automation"
+        "n8n-automation",
+        "observability-sre-masterclass"
       ],
       "status": "ready"
     },
@@ -1422,7 +1464,8 @@
       "at": "2026-11-27T12:05:07.683Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "observability-sre-masterclass"
       ]
     },
     "dfcb00ca81de79264f924d7570f00f10d706c9167f1ed2577c6b66fbbecd45e7": {
@@ -1432,7 +1475,8 @@
       "at": "2026-11-27T12:05:07.974Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "observability-sre-masterclass"
       ]
     },
     "85327b1463f6bd7ccf712939b22a54f3e519b6b7dd61006588a57ed5ff771afc": {
@@ -1662,7 +1706,8 @@
       "courses": [
         "n8n-automation",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "cicd-gitops-masterclass"
       ],
       "status": "ready"
     },
@@ -1674,7 +1719,8 @@
       "courses": [
         "n8n-automation",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "cicd-gitops-masterclass"
       ]
     },
     "6a7587d3a99d721948dcd39a8212e3423f8462257bd94b9696a6fe49ecd46536": {
@@ -1762,7 +1808,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "observability-sre-masterclass"
       ],
       "status": "ready"
     },
@@ -1776,7 +1823,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "observability-sre-masterclass"
       ]
     },
     "c18722517508fbe833872bc9a18cb14318e0a46cd9fc4782045b91eecc6dc5f7": {
@@ -1802,7 +1850,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "cicd-gitops-masterclass"
       ],
       "status": "ready"
     },
@@ -1816,7 +1865,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "cicd-gitops-masterclass"
       ]
     },
     "c1d1c1a7d616328b358d19cac3e7fc8439278d367dcc9dee5f907b980b663c41": {
@@ -1971,7 +2021,9 @@
       "at": "2026-11-28T03:03:15.110Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "cloud-engineering-aws",
+        "cloud-engineering-azure"
       ],
       "status": "ready"
     },
@@ -1982,7 +2034,9 @@
       "at": "2026-11-28T03:03:16.924Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "cloud-engineering-aws",
+        "cloud-engineering-azure"
       ]
     },
     "78104afdbb8e77926a8d05c20280a0435a565be63256551d86c72e4e5648f632": {
@@ -2212,7 +2266,8 @@
       "name": "the-k9s-screen-command-mode-help-status-colours-and-essential-keys-k9s-essential-shortcuts-pdf-a4.pdf",
       "at": "2026-11-28T13:04:44.076Z",
       "courses": [
-        "k9s"
+        "k9s",
+        "kubernetes-masterclass"
       ]
     },
     "4bd6c6e881feaa1405942d81a72a806d5cc881bfd1d114c020583c8d982e02ac": {
@@ -2221,7 +2276,8 @@
       "name": "the-k9s-screen-command-mode-help-status-colours-and-essential-keys-k9s-essential-shortcuts-pdf-letter.pdf",
       "at": "2026-11-28T13:04:44.405Z",
       "courses": [
-        "k9s"
+        "k9s",
+        "kubernetes-masterclass"
       ]
     },
     "0a2e4ae35a10822fce59c7e16e47f6ae4285f89f7e53fb08d8bab5ce7c56b33e": {
@@ -2249,7 +2305,8 @@
       "name": "jump-to-any-resource-in-a-few-keys-k9s-resource-navigation-pdf-a4.pdf",
       "at": "2026-11-28T13:04:55.645Z",
       "courses": [
-        "k9s"
+        "k9s",
+        "kubernetes-masterclass"
       ]
     },
     "be2103939ccf8223f5e79a66e95ebbb4ac62a2b6b4d4bbf0e8864b1c602101b4": {
@@ -2258,7 +2315,8 @@
       "name": "jump-to-any-resource-in-a-few-keys-k9s-resource-navigation-pdf-letter.pdf",
       "at": "2026-11-28T13:04:56.028Z",
       "courses": [
-        "k9s"
+        "k9s",
+        "kubernetes-masterclass"
       ]
     },
     "d47cb92dff04420954f0e9e6f357f865b09822be1c8ae93e1c2413301ef90549": {
@@ -2343,7 +2401,8 @@
       "name": "troubleshoot-kubernetes-with-k9s-k9s-troubleshooting-pdf-a4.pdf",
       "at": "2026-11-28T13:05:54.957Z",
       "courses": [
-        "k9s"
+        "k9s",
+        "kubernetes-masterclass"
       ]
     },
     "9fa36949966ee186dc39547ff6d7b2c8f2c46168694853159b42b2eade2e89a9": {
@@ -2352,7 +2411,8 @@
       "name": "troubleshoot-kubernetes-with-k9s-k9s-troubleshooting-pdf-letter.pdf",
       "at": "2026-11-28T13:05:55.443Z",
       "courses": [
-        "k9s"
+        "k9s",
+        "kubernetes-masterclass"
       ]
     },
     "3510d6c0b6104662925193be565ffa6b36ee13730baa4bc8fd8b1c50c1c7a731": {
@@ -2552,7 +2612,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "kubernetes-masterclass",
+        "docker-masterclass"
       ],
       "status": "ready"
     },
@@ -2565,7 +2627,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "kubernetes-masterclass",
+        "docker-masterclass"
       ]
     },
     "3784cf07de46bf38987a4f5a3d9720b4113f31253cadf04a3e8def26797526d9": {
@@ -2908,7 +2972,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "cicd-gitops-masterclass"
       ],
       "status": "ready"
     },
@@ -2921,7 +2986,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "cicd-gitops-masterclass"
       ]
     },
     "ae732ca6c1dcd7ce6a690b1652c209a84c11b71dc2aa60b5965e059da91402f9": {
@@ -2933,7 +2999,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "cicd-gitops-masterclass"
       ]
     },
     "343065bd28b3215317297e0e306cb5430ad0d87f87f5d037ebaf1481297f4056": {
@@ -3063,7 +3130,9 @@
         "aiops-aws",
         "aiops-azure",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "kubernetes-masterclass",
+        "docker-masterclass"
       ]
     },
     "dadf1c9aba80b0797901c783ebf5c9868b4b5576fef1fd5684ef98eda4d69245": {
@@ -3076,7 +3145,8 @@
         "ai-for-devops-azure",
         "n8n-automation",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "observability-sre-masterclass"
       ]
     },
     "5dbb7fa95d62e5d6ee3920143b98f5d45c2e7a3811ed56756a745712edb8d280": {
@@ -3091,7 +3161,8 @@
         "aiops-aws",
         "aiops-azure",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "observability-sre-masterclass"
       ],
       "status": "ready"
     },
@@ -3107,7 +3178,8 @@
         "aiops-aws",
         "aiops-azure",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "observability-sre-masterclass"
       ]
     },
     "ba8a5b37879767e5445f59bf7b3c2d9e3a4f3765458761e202cdb1c516b80e4e": {
@@ -3122,7 +3194,8 @@
         "aiops-aws",
         "aiops-azure",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "observability-sre-masterclass"
       ]
     },
     "083f8f2065941ac554e046bf6a81b4f4a1a15d8d02484efffa227c4a9fa44d71": {
@@ -3167,7 +3240,8 @@
       "courses": [
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "n8n-automation"
+        "n8n-automation",
+        "cicd-gitops-masterclass"
       ]
     },
     "dbf3fcdbef1da693d20c5fe8337ecdf155695a480448f9aea5e32f6d70d32f63": {
@@ -3180,7 +3254,8 @@
         "ai-for-devops-azure",
         "n8n-automation",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "cicd-gitops-masterclass"
       ]
     },
     "49c340ce2f7f0183320280785bfb91e9221af4f5873a338f69a8d215b908c961": {
@@ -3204,7 +3279,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "kubernetes-masterclass",
+        "docker-masterclass"
       ]
     },
     "133da56ff9c3d19996341053cfefbc0012b656112c21e519ad186449c26f2b98": {
@@ -3216,7 +3293,8 @@
         "ai-for-devops-azure",
         "aiops-azure",
         "devsecops-azure",
-        "prep-ai-901"
+        "prep-ai-901",
+        "cloud-engineering-azure"
       ]
     },
     "564d39a99b7883f6a9a0a3a5dafd97fee01f6dcd57ceeccbe906616b560b39f3": {
@@ -3226,7 +3304,8 @@
       "at": "2026-11-29T19:56:48.228Z",
       "courses": [
         "ai-for-devops-azure",
-        "prep-ai-103"
+        "prep-ai-103",
+        "cloud-engineering-azure"
       ]
     },
     "b648c562fe50ee561c812d0bc74fd1028d5ce0f6080f4b8cd3285341455efbc1": {
@@ -3500,7 +3579,9 @@
       "at": "2026-11-29T20:04:58.459Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "cloud-engineering-aws",
+        "cloud-engineering-azure"
       ]
     },
     "6bbed63d75a8d053a79b227008ba0f255fc3da570f95071cd009003160d3037d": {
@@ -3765,7 +3846,8 @@
         "aiops-aws",
         "aiops-azure",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "observability-sre-masterclass"
       ],
       "status": "ready"
     },
@@ -3778,7 +3860,8 @@
         "aiops-aws",
         "aiops-azure",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "observability-sre-masterclass"
       ]
     },
     "79069cce6238f07e58ef22be9a565f82a131d013d70a8654612f6e5579e62895": {
@@ -3790,7 +3873,8 @@
         "aiops-aws",
         "aiops-azure",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "observability-sre-masterclass"
       ]
     },
     "41bf3f867895b7f6af9643d2d6709876e79f5315ab6f85c6f2cf634c9878b283": {
@@ -3902,7 +3986,8 @@
       "name": "welcome-k9s-in-4-minutes-and-why-kubernetes-engineers-live-in-it-lab.zip",
       "at": "2026-11-30T01:23:00.566Z",
       "courses": [
-        "k9s"
+        "k9s",
+        "kubernetes-masterclass"
       ]
     },
     "5d629d6ca9ef4370570d5989f1e64e22b4bb89ba533527b6cc48b6539698d416": {
@@ -4080,7 +4165,8 @@
       "name": "the-k9s-screen-command-mode-help-status-colours-and-essential-keys.mp4",
       "at": "2026-11-30T11:57:47.101Z",
       "courses": [
-        "k9s"
+        "k9s",
+        "kubernetes-masterclass"
       ],
       "status": "ready"
     },
@@ -4090,7 +4176,8 @@
       "name": "the-k9s-screen-command-mode-help-status-colours-and-essential-keys-slides.pdf",
       "at": "2026-11-30T11:57:48.094Z",
       "courses": [
-        "k9s"
+        "k9s",
+        "kubernetes-masterclass"
       ]
     },
     "740a34f9c6e95ce765a2dfc6739eac95826c5364cd858b1fffb18b4c0e38d480": {
@@ -4099,7 +4186,8 @@
       "name": "jump-to-any-resource-in-a-few-keys.mp4",
       "at": "2026-11-30T11:57:58.909Z",
       "courses": [
-        "k9s"
+        "k9s",
+        "kubernetes-masterclass"
       ],
       "status": "ready"
     },
@@ -4109,7 +4197,8 @@
       "name": "jump-to-any-resource-in-a-few-keys-slides.pdf",
       "at": "2026-11-30T11:57:59.842Z",
       "courses": [
-        "k9s"
+        "k9s",
+        "kubernetes-masterclass"
       ]
     },
     "bb4637dc80cce5f3d064f9c8488395204d8cac0739c956789d138fe09bd5331e": {
@@ -4156,7 +4245,8 @@
       "name": "troubleshoot-kubernetes-with-k9s.mp4",
       "at": "2026-11-30T11:58:44.095Z",
       "courses": [
-        "k9s"
+        "k9s",
+        "kubernetes-masterclass"
       ],
       "status": "ready"
     },
@@ -4166,7 +4256,8 @@
       "name": "troubleshoot-kubernetes-with-k9s-slides.pdf",
       "at": "2026-11-30T11:58:45.347Z",
       "courses": [
-        "k9s"
+        "k9s",
+        "kubernetes-masterclass"
       ]
     },
     "44f87a9394c20912ef33def99de21e1acee5a2c4118d499529b25b8c7bb5ef78": {
@@ -4215,7 +4306,8 @@
       "courses": [
         "ai-for-devops-aws",
         "prep-aif-c01",
-        "prep-aip-c01"
+        "prep-aip-c01",
+        "cloud-engineering-aws"
       ],
       "status": "ready"
     },
@@ -4227,7 +4319,8 @@
       "courses": [
         "ai-for-devops-aws",
         "prep-aif-c01",
-        "prep-aip-c01"
+        "prep-aip-c01",
+        "cloud-engineering-aws"
       ]
     },
     "413979ff1e7aef5dd636846d5f7037d2fac2ea053fc6608c54afba4c5d88ade8": {
@@ -4238,7 +4331,8 @@
       "courses": [
         "ai-for-devops-aws",
         "prep-aif-c01",
-        "prep-aip-c01"
+        "prep-aip-c01",
+        "cloud-engineering-aws"
       ]
     },
     "ba9d59e795745bb26d118d6b6ae174e4d2e32a3e5b2401b0bb8c826bddf1bbb4": {
@@ -4317,7 +4411,13 @@
       "at": "2026-11-30T22:31:00.210Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "kubernetes-masterclass",
+        "docker-masterclass",
+        "observability-sre-masterclass",
+        "cloud-engineering-aws",
+        "cloud-engineering-azure",
+        "bash-python-automation-masterclass"
       ],
       "status": "ready"
     },
@@ -4328,7 +4428,13 @@
       "at": "2026-11-30T22:31:02.296Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "kubernetes-masterclass",
+        "docker-masterclass",
+        "observability-sre-masterclass",
+        "cloud-engineering-aws",
+        "cloud-engineering-azure",
+        "bash-python-automation-masterclass"
       ]
     },
     "b5af6d6adcfe151fd3b837c94197cfb6ea7b74520ab27fe659037b2b8c98a547": {
@@ -4338,7 +4444,13 @@
       "at": "2026-11-30T22:31:02.770Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "kubernetes-masterclass",
+        "docker-masterclass",
+        "observability-sre-masterclass",
+        "cloud-engineering-aws",
+        "cloud-engineering-azure",
+        "bash-python-automation-masterclass"
       ]
     },
     "d84bbc4736cf58e49eed995c56a2116cb9cd6cad237ef3058bdc5ad0c369b89c": {
@@ -4348,7 +4460,9 @@
       "at": "2026-12-01T02:44:38.510Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "cloud-engineering-aws",
+        "cloud-engineering-azure"
       ],
       "status": "ready"
     },
@@ -4359,7 +4473,9 @@
       "at": "2026-12-01T02:44:39.516Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "cloud-engineering-aws",
+        "cloud-engineering-azure"
       ]
     },
     "f553a4b55d3fa55e6f4b6a0dd009b702615cbcbf5f705d97c079134585e1cfc8": {
@@ -4369,7 +4485,9 @@
       "at": "2026-12-01T02:44:39.998Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "cloud-engineering-aws",
+        "cloud-engineering-azure"
       ]
     },
     "80c9737d5c18ba63146dac9b6ffac6b2c28f57c75eb9efc84ff80aa24a877d2a": {
@@ -4575,6 +4693,62 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/40a8fa00-6726-495a-82e7-42f7e0093533/ai-for-security-and-using-ai-safely-slides.pdf",
       "name": "ai-for-security-and-using-ai-safely-slides.pdf",
       "at": "2026-12-01T02:50:21.253Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "b8f88477429ef33fa77fade00f86e71fc3c153935605aa2ea9ba0f06a6ba498c": {
+      "kind": "video",
+      "assetId": "6e3b4549-24c5-46bc-9763-d692405af9a9",
+      "name": "ai-for-security-and-using-ai-safely.mp4",
+      "at": "2026-12-01T22:30:33.294Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "da6b12b4301dbfad58d11235edd9c053d512edf477b004bdd23cc43dfdade3c7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/5251d6aa-daee-4977-8fad-29b3fcae541d/ai-for-security-and-using-ai-safely-slides.pdf",
+      "name": "ai-for-security-and-using-ai-safely-slides.pdf",
+      "at": "2026-12-01T22:30:34.544Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "6595f57dd9d5b74acc720fbd66dab0dc3cd710b3ec68472b5bf892401c16f0cc": {
+      "kind": "video",
+      "assetId": "3fe8955e-b491-43d4-92b8-35ecf2ddd995",
+      "name": "your-everyday-security-checklist-final-quiz-and-next-steps.mp4",
+      "at": "2026-12-01T22:31:24.841Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "fdbddf378ea05a58c8a07aa2bef84e4f6988018747a9cfb78a448935db448d30": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/287a590c-11ae-4257-a751-92ba106f8ab8/your-everyday-security-checklist-final-quiz-and-next-steps-slides.pdf",
+      "name": "your-everyday-security-checklist-final-quiz-and-next-steps-slides.pdf",
+      "at": "2026-12-01T22:31:25.918Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "7998278f8ea97c6f2a42e498b122ae1be6b3d8024e9f665dec7f65419d6f7006": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/f633f658-057d-4af6-beff-5e7b44b31fab/your-everyday-security-checklist-final-quiz-and-next-steps-everyday-security-checklist-pdf-a4.pdf",
+      "name": "your-everyday-security-checklist-final-quiz-and-next-steps-everyday-security-checklist-pdf-a4.pdf",
+      "at": "2026-12-01T22:31:26.277Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "dfb421c98af91cca9d324951d424d856bb6506e727dfef5a196529aff7dac364": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/7504d9da-1d77-4e83-b2e4-0ac5437a96fa/your-everyday-security-checklist-final-quiz-and-next-steps-everyday-security-checklist-pdf-letter.pdf",
+      "name": "your-everyday-security-checklist-final-quiz-and-next-steps-everyday-security-checklist-pdf-letter.pdf",
+      "at": "2026-12-01T22:31:26.728Z",
       "courses": [
         "devsecops-foundations"
       ]

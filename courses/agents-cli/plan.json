@@ -31,7 +31,6 @@
       "template": "agents-cli",
       "headline": "Lead a team of AI agents"
     },
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Install, configure and use Claude Code, Codex CLI, Gemini CLI, Copilot CLI, Kiro CLI, OpenCode, Aider and Ollama on real tickets",

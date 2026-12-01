@@ -12,7 +12,6 @@
     "language": "en",
     "categorySlug": "cloud-ai",
     "cover": "blueprint-azure",
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Explain models, tokens, context windows, hallucinations and agents well enough to design AI features",

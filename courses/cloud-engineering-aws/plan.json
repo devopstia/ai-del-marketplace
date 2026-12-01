@@ -36,7 +36,6 @@
     "language": "en",
     "categorySlug": "cloud-engineering",
     "cover": "blueprint-cloud-aws",
-    "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
       "Set up a safe AWS training account with budgets, MFA, IAM Identity Center and tagging",
