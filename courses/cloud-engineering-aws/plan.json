@@ -1,0 +1,920 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api"
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api"
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "notes": [
+    "Owner 2026-12-01 (courses/devops-masterclasses/BRIEF.md): plan only, Coming soon. No videos, content requests or uploads until the owner's go-ahead; price and cover decided by the owner.",
+    "Source spec: /home/tia/work/devops-master-class/05_Cloud_Engineering_AWS_Masterclass_README.md; what was kept, removed and reused: courses/cloud-engineering-aws/CURRICULUM.md.",
+    "Shared lessons (56-cloud-shared) are one recording used by both cloud courses (§8d); progress, quizzes and certificates stay per course. Reused lessons from other courses keep their folder and lesson.",
+    "Every module closes with a module assessment (assessments/module-<n>-assessment.json, GEN); the final assessment is a lesson of its own.",
+    "Category cloud-engineering (\"Cloud Engineering\") does not exist yet: created on the site at upload. priceCents null until the owner sets the price; cover and share not chosen (AGENTS rules 17/35)."
+  ],
+  "watchGroups": [
+    "56-cloud-shared",
+    "57-cloud-aws"
+  ],
+  "course": {
+    "title": "AI-Powered Cloud Engineering on AWS: From Beginner to Production",
+    "subtitle": "Build, secure, observe and pay for real AWS systems: networking, identity, compute, data, serverless, containers, Kubernetes, CI/CD and cost, with AI that drafts and engineers who verify.",
+    "description": "Cloud engineers build, secure, observe and pay for the systems everyone else relies on. In this course you take one small application, CloudNotes (a notes API, a PostgreSQL database and a static page), from your laptop to a secure, monitored, recoverable deployment on AWS. You build each part by hand first so you understand it, then as code, and you use AI the way a careful engineer does: it drafts and explains, and you prove every answer before anything changes.\n\n**Coming soon.** You can read the full plan below and press \"Notify me\" to get one email when the course opens for enrolment. Until then it can't be bought, and nothing is charged.\n\n## What you'll learn\n- **Foundations that last:** regions and zones, shared responsibility, naming and tagging, and a training account with a budget alert from lesson one.\n- **Identity and networking:** IAM roles and policies, STS and IAM Identity Center; VPCs, subnets, route tables, NAT, security groups, endpoints and Reachability Analyzer.\n- **Core services:** EC2, Auto Scaling, Application Load Balancer, S3, EBS, RDS PostgreSQL and DynamoDB, each with its cost and a tested restore.\n- **Serverless, containers and Kubernetes:** Lambda, API Gateway, SQS and EventBridge; ECR and ECS on Fargate; EKS.\n- **Operations:** CloudTrail, Config, KMS, Secrets Manager, CloudWatch, OpenTelemetry, AWS Backup and Fault Injection Service.\n- **Delivery and cost:** infrastructure as code with Terraform, pipelines with CodeBuild and CodePipeline that promote one immutable image, and cost control with Pricing Calculator, Cost Explorer and Compute Optimizer.\n- **AI throughout, safely:** architecture, permission, log and cost reviews by AI, checked against real evidence (every module catches at least one wrong AI answer), plus Amazon Bedrock operated like any other service.\n- **Four capstones:** a three-tier app, a container platform with a pipeline, an event-driven system and an observable AI-enabled app.\n\n## Who it's for\nDevelopers, system administrators and DevOps engineers starting with AWS, and anyone who has clicked through the console and wants to understand what they built. You need the command line, Git and Docker basics; Kubernetes basics help for one module. You don't need the Azure course or account.\n\n## How you learn\n- Every lesson has a video, PDF slides, a lab ZIP with a README and COMMANDS.md, and a quiz.\n- Labs run in your own AWS account: each one states its cost up front and ends with a cleanup you verify.\n- Module assessments, a final assessment with a practical scenario, four capstones and a certificate of completion.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "cloud-engineering",
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Set up a safe AWS training account with budgets, MFA, IAM Identity Center and tagging",
+      "Design and troubleshoot VPC networks: subnets, route tables, NAT, security groups, endpoints and Route 53 DNS",
+      "Grant least privilege with IAM roles and policies, STS and the policy simulator",
+      "Run and scale CloudNotes on EC2, Auto Scaling and an Application Load Balancer with HTTPS from ACM",
+      "Store and recover data with S3, EBS, RDS PostgreSQL, DynamoDB and AWS Backup",
+      "Build event-driven systems with Lambda, API Gateway, SQS and EventBridge",
+      "Run containers on ECR, ECS Fargate and EKS, and deliver them with CodeBuild and CodePipeline",
+      "Secure and observe workloads with CloudTrail, Config, KMS, Secrets Manager, CloudWatch and OpenTelemetry",
+      "Control cost with the Pricing Calculator, Cost Explorer and Compute Optimizer, and prove every cleanup",
+      "Use AI to review architecture, permissions, logs and cost on AWS, and verify every answer"
+    ],
+    "requirements": [
+      "Comfortable with the command line, Git and basic Docker (build and run an image)",
+      "Kubernetes basics help for the managed Kubernetes module",
+      "A computer that runs VS Code, Docker and the cloud CLI (Windows with WSL2, macOS or Linux)",
+      "Your own AWS account for the labs, with a budget alert (set up in the first lesson); labs state their cost and end with cleanup",
+      "An AI assistant is optional: every AI step has a manual path"
+    ],
+    "priceCents": null,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Course introduction and your training account",
+      "lessons": [
+        {
+          "folder": "57-cloud-aws/00-intro-cloud-engineering-aws",
+          "title": "Course introduction: AI-Powered Cloud Engineering on AWS",
+          "summary": "See every module, the CloudNotes app and the four capstones. Premium intro (§4a) with real footage of the labs.",
+          "short": "Course introduction",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "41-devsecops-aws/01-dsa-training-account",
+          "title": "Your AWS training account, safely: budgets, MFA and cleanup",
+          "summary": "Set a budget alert, MFA and the cleanup habit before any cloud lab. Existing lesson, reused unchanged. Recording shared with DevSecOps and AIOps on AWS.",
+          "short": "Your AWS training account, safely",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Cloud foundations",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/01-ce-what-cloud-engineers-do",
+          "title": "What a cloud engineer actually does",
+          "summary": "The daily work: build, secure, observe, recover and pay for cloud systems. A tour of a real environment and the skills map of this course.",
+          "short": "What a cloud engineer actually does",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "56-cloud-shared/02-ce-meet-cloudnotes",
+          "title": "Meet CloudNotes: the small app you take to production",
+          "summary": "Run CloudNotes (a tiny notes API, a PostgreSQL database and a static page) locally with Docker. Application code is labelled and explained at a high level; everything around it is your job.",
+          "short": "Meet CloudNotes",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "56-cloud-shared/03-ce-shared-responsibility",
+          "title": "The shared responsibility model in practice",
+          "summary": "Who patches, encrypts, backs up and monitors what, for VMs, managed databases, containers and functions. A responsibility sheet for CloudNotes.",
+          "short": "The shared responsibility model in practice",
+          "planned": true
+        },
+        {
+          "folder": "56-cloud-shared/04-ce-regions-zones",
+          "title": "Regions, availability zones and why placement matters",
+          "summary": "Latency, data residency, outages and price differences between regions and zones. Measure latency to two regions and choose one with reasons.",
+          "short": "Regions, availability zones and why placement",
+          "planned": true
+        },
+        {
+          "folder": "16-cloud-labs/01-cloud-cli-setup-live",
+          "title": "Set up the AWS and Azure CLI for the labs",
+          "summary": "Install and verify the cloud CLI. Existing lesson, reused unchanged.",
+          "short": "Set up the AWS and Azure CLI for the labs"
+        },
+        {
+          "folder": "57-cloud-aws/01-cea-cli-profiles-sso",
+          "title": "CLI profiles, IAM Identity Center sign-in and short-lived credentials",
+          "summary": "Sign in with IAM Identity Center, use named profiles, enable only the regions you use, and see why long-lived access keys are avoided. AI check: an assistant invents a region name; the CLI proves it wrong.",
+          "short": "CLI profiles, IAM Identity Center sign-in and",
+          "planned": true
+        },
+        {
+          "folder": "56-cloud-shared/05-ce-naming-tagging",
+          "title": "Naming, tagging and the cleanup habit",
+          "summary": "A naming and tagging standard (owner, environment, course, expiry) and a cleanup checklist you will use in every lab.",
+          "short": "Naming, tagging and the cleanup habit",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Identity and access management",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/06-ce-identity-concepts",
+          "title": "Identity in the cloud: people, workloads, roles and least privilege",
+          "summary": "Humans vs workloads, authentication vs authorisation, roles and scopes, how a permission is evaluated (allow, explicit deny, conditions), and why least privilege is a process, not a setting.",
+          "short": "Identity in the cloud",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/02-cea-iam-scoped-role",
+          "title": "IAM users, groups and roles: create a scoped role",
+          "summary": "Create a role CloudNotes can use with only the actions it needs; explain every line of the policy.",
+          "short": "IAM users, groups and roles",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/03-cea-policy-simulator",
+          "title": "Test permissions with the IAM policy simulator and Access Analyzer",
+          "summary": "Prove what a role can and cannot do before using it; find unused and external access.",
+          "short": "Test permissions with the IAM policy simulator",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/04-cea-temporary-credentials",
+          "title": "Temporary credentials: assume a role with STS",
+          "summary": "Assume a role from the CLI, read the session expiry and see the call in CloudTrail.",
+          "short": "Temporary credentials",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/05-cea-ai-policy-review",
+          "title": "AI reviews an IAM policy; you prove the denied action",
+          "summary": "Ask AI to tighten a policy, then test its suggestion. AI check: the AI drops a required action; the simulator and a real call catch it.",
+          "short": "AI reviews an IAM policy",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Networking: VPC from the ground up",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/07-ce-ip-cidr-subnets",
+          "title": "IP addresses, CIDR and subnet planning",
+          "summary": "Plan an address space for three environments without overlap, with a subnet calculator and a simple rule of thumb.",
+          "short": "IP addresses, CIDR and subnet planning",
+          "planned": true
+        },
+        {
+          "folder": "56-cloud-shared/08-ce-routing-nat",
+          "title": "Routes, internet access and NAT: how packets leave a private network",
+          "summary": "Public vs private subnets, default routes, NAT and why private workloads still need a way out.",
+          "short": "Routes, internet access and NAT",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/06-cea-vpc-subnets",
+          "title": "Build a VPC with public and private subnets across two zones",
+          "summary": "Create the CloudNotes network by hand in the console, then the same with the CLI, and compare.",
+          "short": "Build a VPC with public and private subnets",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/07-cea-route-tables-nat",
+          "title": "Route tables, internet gateway and NAT gateway",
+          "summary": "Give public subnets internet access and private subnets outbound-only access; know what the NAT gateway costs per hour.",
+          "short": "Route tables, internet gateway and NAT gateway",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/08-cea-sg-nacl",
+          "title": "Security groups and network ACLs",
+          "summary": "Allow only what CloudNotes needs, tier by tier; stateful security groups vs stateless network ACLs and the order rules apply.",
+          "short": "Security groups and network ACLs",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/09-cea-vpc-endpoints",
+          "title": "VPC endpoints: reach S3 and other services privately",
+          "summary": "Add gateway and interface endpoints and prove traffic no longer needs the internet.",
+          "short": "VPC endpoints",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/10-cea-diagnose-connectivity",
+          "title": "Diagnose connectivity with Reachability Analyzer and flow logs",
+          "summary": "Find a broken route and a blocked port from evidence. AI check: the AI blames DNS; flow logs show a rejected packet.",
+          "short": "Diagnose connectivity with Reachability",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Compute, load balancing and scaling on EC2",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/09-ce-vm-sizing",
+          "title": "Virtual machines: families, sizes and images",
+          "summary": "Choose a family and size from CPU, memory and price; when a VM is the right tool and when it is not.",
+          "short": "Virtual machines",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/11-cea-launch-ec2",
+          "title": "Launch a small EC2 instance the right way",
+          "summary": "Launch into a private subnet with a role, IMDSv2 and tags; check the hourly cost.",
+          "short": "Launch a small EC2 instance the right way",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/12-cea-session-manager",
+          "title": "Connect without SSH keys: Session Manager",
+          "summary": "Open a shell through Systems Manager with no open port and see the session in the logs.",
+          "short": "Connect without SSH keys",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/13-cea-user-data-web",
+          "title": "Bootstrap a web server with user data",
+          "summary": "Install and start CloudNotes on boot; read cloud-init logs when it fails.",
+          "short": "Bootstrap a web server with user data",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/14-cea-ami-restore",
+          "title": "Create an AMI and restore a server from it",
+          "summary": "Bake an image, launch from it and prove the app works. AI check: the AI says snapshots are instant backups of a running database; you test it.",
+          "short": "Create an AMI and restore a server from it",
+          "planned": true
+        },
+        {
+          "folder": "56-cloud-shared/10-ce-load-balancing-concepts",
+          "title": "Load balancers, health checks and scaling explained",
+          "summary": "Layer 4 vs layer 7, health checks, draining and the difference between scaling up and scaling out.",
+          "short": "Load balancers, health checks and scaling",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/15-cea-alb",
+          "title": "An Application Load Balancer in front of CloudNotes",
+          "summary": "Listeners, rules and target groups across two zones; break a health check on purpose and read the reason codes.",
+          "short": "An Application Load Balancer in front of",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/16-cea-auto-scaling-group",
+          "title": "An Auto Scaling group with safe limits",
+          "summary": "A launch template, minimum, maximum and a target-tracking policy, proved with a load test that scales out and back in. AI check: the AI proposes a maximum of 50 instances; you size it from the budget.",
+          "short": "An Auto Scaling group with safe limits",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Storage: S3 and EBS",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/11-ce-storage-types",
+          "title": "Object, block and file storage: which one when",
+          "summary": "Durability, latency, access patterns and price of the three storage types, mapped to CloudNotes.",
+          "short": "Object, block and file storage",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/17-cea-s3-secure-bucket",
+          "title": "A private, encrypted S3 bucket",
+          "summary": "Block public access, default encryption and a bucket policy that only CloudNotes' role can use.",
+          "short": "A private, encrypted S3 bucket",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/18-cea-s3-versioning-lifecycle",
+          "title": "S3 versioning, lifecycle rules and recovering deleted data",
+          "summary": "Keep old versions, move them to cheaper classes, expire them on a schedule, and restore an object deleted by mistake. AI check: the AI suggests a lifecycle rule that would delete the versions you need.",
+          "short": "S3 versioning, lifecycle rules and recovering",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/19-cea-ebs-volumes",
+          "title": "EBS volumes: attach, format and snapshot",
+          "summary": "Add a data volume to the VM, mount it and snapshot it.",
+          "short": "EBS volumes",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "DNS and TLS",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/12-ce-how-dns-works",
+          "title": "How DNS really works: records, TTLs and resolution",
+          "summary": "Follow a name from the browser to the authoritative server with dig; A, CNAME, alias, TXT and why TTLs matter during changes.",
+          "short": "How DNS really works",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/67-dso-tls-mtls",
+          "title": "TLS, HTTPS and mutual TLS",
+          "summary": "What a certificate proves and how HTTPS is negotiated. Existing lesson, reused unchanged. Recording shared with the DevSecOps masterclasses.",
+          "short": "TLS, HTTPS and mutual TLS",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/20-cea-route53",
+          "title": "Route 53 hosted zones and records",
+          "summary": "Create a zone for a domain you own (or a sandbox subdomain), alias records to the load balancer and a health check.",
+          "short": "Route 53 hosted zones and records",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/16-dsa-acm-dns",
+          "title": "ACM public certificates with Route 53 DNS validation",
+          "summary": "Issue a certificate that renews itself. Existing lesson, reused unchanged.",
+          "short": "ACM public certificates with Route 53 DNS",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/17-dsa-alb-cloudfront",
+          "title": "TLS on ALB and HTTPS on CloudFront",
+          "summary": "Serve CloudNotes over HTTPS only. Existing lesson, reused unchanged.",
+          "short": "TLS on ALB and HTTPS on CloudFront",
+          "planned": true
+        },
+        {
+          "folder": "56-cloud-shared/13-ce-diagnose-dns",
+          "title": "Diagnose DNS and certificate problems",
+          "summary": "dig, nslookup, curl -v and openssl s_client against five planted faults: stale TTL, wrong record, missing private zone, expired and mismatched certificates. AI check: the AI guesses; the commands decide.",
+          "short": "Diagnose DNS and certificate problems",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Databases: RDS and DynamoDB",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/14-ce-database-choices",
+          "title": "Relational, key-value and document databases: choose by access pattern",
+          "summary": "Write down how CloudNotes reads and writes data, then choose the database from that, not from fashion.",
+          "short": "Relational, key-value and document databases",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/21-cea-rds-postgres",
+          "title": "A small RDS PostgreSQL database for CloudNotes",
+          "summary": "A small instance in private subnets with encryption, a parameter group and a known cost.",
+          "short": "A small RDS PostgreSQL database for CloudNotes",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/22-cea-rds-private-access",
+          "title": "Private database access: subnet groups, security groups and IAM authentication",
+          "summary": "Only the app tier can connect; sign in with IAM authentication instead of a stored password.",
+          "short": "Private database access",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/23-cea-rds-backup-restore",
+          "title": "Automated backups and point-in-time restore",
+          "summary": "Restore the database to the minute before a bad delete and point the app at it.",
+          "short": "Automated backups and point-in-time restore",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/24-cea-dynamodb",
+          "title": "DynamoDB: design a table for your access patterns",
+          "summary": "Partition and sort keys, on-demand capacity and one query that is fast and one that is not. AI check: the AI designs a table that needs a full scan; you prove it with the access pattern.",
+          "short": "DynamoDB",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Serverless and event-driven systems",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/15-ce-serverless-events",
+          "title": "Serverless and event-driven design: functions, queues and events",
+          "summary": "When a function beats a server, how queues absorb load, retries, idempotency and dead letters.",
+          "short": "Serverless and event-driven design",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/25-cea-lambda",
+          "title": "Your first Lambda function, packaged, logged and permissioned",
+          "summary": "Deploy a small function with its own role and read its logs and metrics.",
+          "short": "Your first Lambda function, packaged, logged",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/26-cea-api-gateway",
+          "title": "An HTTP API with API Gateway",
+          "summary": "Put a route in front of the function with throttling and a custom domain option.",
+          "short": "An HTTP API with API Gateway",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/27-cea-sqs-dlq",
+          "title": "Queues with SQS: retries and dead-letter queues",
+          "summary": "Process a test message, break the consumer on purpose and recover messages from the dead-letter queue.",
+          "short": "Queues with SQS",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/28-cea-eventbridge",
+          "title": "Route events with EventBridge",
+          "summary": "A rule that sends \"note created\" events to a function and a queue. AI check: the AI writes an event pattern that never matches; a test event proves it.",
+          "short": "Route events with EventBridge",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Containers on ECS and Fargate",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/16-ce-container-services-map",
+          "title": "Where containers run in the cloud: choosing a service",
+          "summary": "Managed container services vs Kubernetes vs functions: control, cost and effort. Docker itself is a prerequisite and is not re-taught.",
+          "short": "Where containers run in the cloud",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/29-cea-ecr",
+          "title": "Push the CloudNotes image to ECR",
+          "summary": "Create a private repository, sign in with short-lived credentials, push and enable scanning on push.",
+          "short": "Push the CloudNotes image to ECR",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/30-cea-ecs-fargate",
+          "title": "Run CloudNotes on ECS with Fargate",
+          "summary": "Task definition, service and load balancer target; a known hourly cost.",
+          "short": "Run CloudNotes on ECS with Fargate",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/31-cea-ecs-task-roles",
+          "title": "Task roles, execution roles and secrets for containers",
+          "summary": "Give the task only the permissions it needs and inject the database secret at start.",
+          "short": "Task roles, execution roles and secrets for",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/32-cea-ecs-troubleshoot",
+          "title": "Diagnose an unhealthy ECS service",
+          "summary": "A failing health check, a missing permission and an image that won't pull, found from events and logs. AI check: the AI suggests raising memory; the stopped-task reason says otherwise.",
+          "short": "Diagnose an unhealthy ECS service",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Managed Kubernetes on EKS",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/17-ce-managed-kubernetes",
+          "title": "Managed Kubernetes: what the cloud runs and what you run",
+          "summary": "Control plane, node pools, add-ons, upgrades and their costs. Kubernetes fundamentals are a prerequisite (see the Kubernetes masterclass).",
+          "short": "Managed Kubernetes",
+          "planned": true
+        },
+        {
+          "folder": "29-terraform-aws/52-tfa-managed-kubernetes-control-plane-module",
+          "title": "A managed Kubernetes control plane module",
+          "summary": "Provision the training cluster from the reusable Terraform module. Existing lesson, reused unchanged.",
+          "short": "A managed Kubernetes control plane module",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/22-dsa-pod-identity-irsa",
+          "title": "EKS Pod Identity vs IRSA",
+          "summary": "Give a pod cloud permissions without keys. Existing lesson, reused unchanged.",
+          "short": "EKS Pod Identity vs IRSA",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/33-cea-eks-deploy",
+          "title": "Deploy CloudNotes to EKS behind a load balancer",
+          "summary": "Deployment, service and ingress with the AWS Load Balancer Controller; check it in the browser.",
+          "short": "Deploy CloudNotes to EKS behind a load balancer",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/34-cea-eks-storage-cleanup",
+          "title": "Persistent storage on EKS and a clean teardown",
+          "summary": "An EBS-backed volume, then delete everything and prove no load balancer or volume is left. AI check: the AI's teardown order leaves an orphaned load balancer; the bill would have caught it.",
+          "short": "Persistent storage on EKS and a clean teardown",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Infrastructure as code for cloud engineers",
+      "lessons": [
+        {
+          "folder": "27-terraform-shared/02-tf-what-is-iac",
+          "title": "What Infrastructure as Code is and why it pays off",
+          "summary": "Why everything you built by hand becomes code. Existing lesson, reused unchanged. From the Terraform masterclasses.",
+          "short": "What Infrastructure as Code is and why it pays"
+        },
+        {
+          "folder": "27-terraform-shared/03-tf-iac-tools-compared",
+          "title": "IaC tools compared: Terraform, OpenTofu, CloudFormation, Bicep and Pulumi",
+          "summary": "Where each tool fits. Existing lesson, reused unchanged. From the Terraform masterclasses.",
+          "short": "IaC tools compared"
+        },
+        {
+          "folder": "56-cloud-shared/18-ce-iac-where-to-learn",
+          "title": "Terraform in this course: what you need and where to learn the rest",
+          "summary": "The few Terraform commands this course uses, and where the Terraform masterclass teaches the language in depth. This course does not re-teach Terraform.",
+          "short": "Terraform in this course",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/35-cea-foundation-as-code",
+          "title": "Rebuild the CloudNotes foundation on AWS with Terraform",
+          "summary": "Apply the ready-made modules for the network, database and app you built by hand, and compare the result with your console work.",
+          "short": "Rebuild the CloudNotes foundation on AWS with",
+          "planned": true
+        },
+        {
+          "folder": "29-terraform-aws/15-tfa-remote-state-locking",
+          "title": "Remote state with locking",
+          "summary": "What state is, why it matters, and keeping it in S3 with locking. Existing lesson, reused unchanged.",
+          "short": "Remote state with locking",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/36-cea-drift-cleanup",
+          "title": "Detect drift from console changes, then destroy cleanly",
+          "summary": "Change a security group by hand, see the drift in a plan, decide which side wins, then destroy and verify. AI check: the AI says to delete the state file; you explain why not.",
+          "short": "Detect drift from console changes, then destroy",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "CI/CD on AWS",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/19-ce-cloud-cicd",
+          "title": "Cloud delivery pipelines: build once, promote the same artifact",
+          "summary": "Stages, environments, approvals and why you promote an immutable image digest instead of rebuilding. GitOps with Argo CD is taught in the CI/CD & GitOps masterclass.",
+          "short": "Cloud delivery pipelines",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/37-cea-pipeline-identity",
+          "title": "Pipeline identity: GitHub to AWS without stored keys",
+          "summary": "Connect the repository through AWS CodeConnections and give the pipeline a scoped role.",
+          "short": "Pipeline identity",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/38-cea-codebuild",
+          "title": "Build, test and push the image with CodeBuild",
+          "summary": "A buildspec that tests, builds and pushes to ECR with the digest as output.",
+          "short": "Build, test and push the image with CodeBuild",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/39-cea-codepipeline",
+          "title": "A CodePipeline from commit to ECS",
+          "summary": "Source, build, approval and deploy stages, with a manual approval before production.",
+          "short": "A CodePipeline from commit to ECS",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/40-cea-promote-digest-rollback",
+          "title": "Promote an immutable digest and roll back",
+          "summary": "Deploy the same digest to dev and prod, then roll back a bad release. AI check: the AI suggests the latest tag; you show why a digest is safer.",
+          "short": "Promote an immutable digest and roll back",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Security operations on AWS",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/20-ce-security-baseline",
+          "title": "A cloud security baseline: logs, encryption, secrets and guardrails",
+          "summary": "The ten things to switch on in every account or subscription and why. Deep security is taught in the DevSecOps masterclass.",
+          "short": "A cloud security baseline",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/06-dsa-cloudtrail-config",
+          "title": "CloudTrail and AWS Config",
+          "summary": "Who did what, and which resources break the rules. Existing lesson, reused unchanged.",
+          "short": "CloudTrail and AWS Config",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/04-dsa-kms",
+          "title": "KMS keys and encryption",
+          "summary": "Encrypt with keys you control. Existing lesson, reused unchanged.",
+          "short": "KMS keys and encryption",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/12-dsa-sm-vs-ps",
+          "title": "Secrets Manager vs Parameter Store",
+          "summary": "Where secrets and configuration belong. Existing lesson, reused unchanged.",
+          "short": "Secrets Manager vs Parameter Store",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/41-cea-cloudnotes-secrets",
+          "title": "Move CloudNotes' database password into Secrets Manager",
+          "summary": "Rotate the password, read it from the app with its role and prove it no longer exists in code or environment files. AI check: the AI hard-codes a fallback secret; the review catches it.",
+          "short": "Move CloudNotes' database password into Secrets",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Observability with CloudWatch",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/21-ce-observability-signals",
+          "title": "Logs, metrics, traces and alerts: what to watch in the cloud",
+          "summary": "The golden signals for CloudNotes, what to alert on and what only to graph.",
+          "short": "Logs, metrics, traces and alerts",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/42-cea-cloudwatch-dashboard",
+          "title": "A CloudWatch dashboard for CloudNotes",
+          "summary": "Load balancer, container, database and function metrics on one page.",
+          "short": "A CloudWatch dashboard for CloudNotes",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/43-cea-cloudwatch-alarms",
+          "title": "Alarms that reach the right person: CloudWatch alarms and SNS",
+          "summary": "Error-rate and latency alarms with an email notification and no alert storm.",
+          "short": "Alarms that reach the right person",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/44-cea-otel-tracing",
+          "title": "Trace a request end to end with OpenTelemetry",
+          "summary": "Instrument CloudNotes with the AWS Distro for OpenTelemetry and follow one slow request.",
+          "short": "Trace a request end to end with OpenTelemetry",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/45-cea-logs-insights",
+          "title": "Find a planted failure with CloudWatch Logs Insights",
+          "summary": "Query the logs to find the error, the first occurrence and the affected users. AI check: the AI writes a query with the wrong field; the result count exposes it.",
+          "short": "Find a planted failure with CloudWatch Logs",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Resilience and recovery",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/22-ce-rto-rpo",
+          "title": "RTO, RPO and designing for failure",
+          "summary": "How much data and time the business can lose, and what each answer costs.",
+          "short": "RTO, RPO and designing for failure",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/46-cea-aws-backup",
+          "title": "Backup plans with AWS Backup and a tested restore",
+          "summary": "One plan for the database, volume and bucket; restore and verify, because an untested backup is a hope.",
+          "short": "Backup plans with AWS Backup and a tested",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/47-cea-multi-az-designs",
+          "title": "Multi-AZ designs compared: what fails over and what doesn't",
+          "summary": "Stop one zone's instances and watch what survives; compare single-AZ, multi-AZ and multi-region cost.",
+          "short": "Multi-AZ designs compared",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/48-cea-fault-injection",
+          "title": "Break a dependency on purpose with AWS Fault Injection Service",
+          "summary": "A small, time-limited experiment with a stop condition, in the sandbox only. AI check: the AI proposes an experiment without a stop condition; you add one.",
+          "short": "Break a dependency on purpose with AWS Fault",
+          "planned": true
+        },
+        {
+          "folder": "56-cloud-shared/23-ce-recovery-runbook",
+          "title": "Write a recovery runbook people can follow",
+          "summary": "Turn what you just did into a runbook: trigger, checks, steps, verification and who to call; test it with a colleague (or AI playing one).",
+          "short": "Write a recovery runbook people can follow",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Cost optimisation on AWS",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/24-ce-cloud-cost-model",
+          "title": "How cloud bills work: the costs that surprise people",
+          "summary": "Hourly, per-request, storage, data transfer and idle resources; the five line items behind most surprise bills.",
+          "short": "How cloud bills work",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/49-cea-pricing-calculator",
+          "title": "Estimate CloudNotes with the AWS Pricing Calculator",
+          "summary": "Price the three designs (VMs, containers, serverless) before building them.",
+          "short": "Estimate CloudNotes with the AWS Pricing",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/50-cea-cost-explorer",
+          "title": "Find where the money goes: Cost Explorer and cost allocation tags",
+          "summary": "Group spend by tag and service, and spot the NAT gateway and idle load balancer.",
+          "short": "Find where the money goes",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/51-cea-rightsizing",
+          "title": "Right-size with Compute Optimizer and choose a savings option",
+          "summary": "Read recommendations critically; Savings Plans vs Spot vs simply turning things off. AI check: the AI recommends a three-year commitment for a sandbox; you reject it.",
+          "short": "Right-size with Compute Optimizer and choose a",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/52-cea-verify-cleanup",
+          "title": "Prove nothing is left: find and delete orphaned resources",
+          "summary": "Tag Editor, resource search and the bill the next day; snapshots, IPs and volumes people forget.",
+          "short": "Prove nothing is left",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI-assisted cloud engineering and AI services on AWS",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/25-ce-ai-rules",
+          "title": "AI in cloud engineering: what to share, what to verify",
+          "summary": "Sanitise before you prompt, never paste credentials or real logs, read-only tools, and a person approves every change. The manual baseline always comes first.",
+          "short": "AI in cloud engineering",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/53-cea-ai-architecture-review",
+          "title": "AI reviews the CloudNotes architecture against the Well-Architected pillars",
+          "summary": "Give the AI a diagram and a description, then check each finding against the AWS Well-Architected guidance; accept two, reject one with evidence.",
+          "short": "AI reviews the CloudNotes architecture against",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/54-cea-ai-log-analysis",
+          "title": "AI explains sanitised CloudWatch logs; you confirm the cause",
+          "summary": "Redact a log extract, ask for hypotheses, then prove or disprove each one with queries.",
+          "short": "AI explains sanitised CloudWatch logs",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/55-cea-ai-cost-review",
+          "title": "AI cost recommendations checked against the bill",
+          "summary": "Feed the cost export (no account IDs) and test each saving claim against real prices.",
+          "short": "AI cost recommendations checked against the bill",
+          "planned": true
+        },
+        {
+          "folder": "17-cloud-ai/04-amazon-bedrock-explained",
+          "title": "Amazon Bedrock explained",
+          "summary": "Existing lesson, reused unchanged.",
+          "short": "Amazon Bedrock explained"
+        },
+        {
+          "folder": "16-cloud-labs/04-bedrock-chatbot-live",
+          "title": "Build an AI chatbot on Amazon Bedrock, the DevOps way",
+          "summary": "Existing lesson, reused unchanged.",
+          "short": "Build an AI chatbot on Amazon Bedrock, the"
+        },
+        {
+          "folder": "16-cloud-labs/08-aws-rag-live",
+          "title": "Build a RAG system on AWS with Bedrock Knowledge Bases",
+          "summary": "Existing lesson, reused unchanged. Synthetic documents only.",
+          "short": "Build a RAG system on AWS with Bedrock"
+        },
+        {
+          "folder": "57-cloud-aws/56-cea-monitor-model-calls",
+          "title": "Operate model calls: quotas, invocation logs, metrics and cost",
+          "summary": "Turn on invocation logging, alarm on throttling and errors, and see the token cost per day. AI check: the AI quotes an old price; the pricing page decides.",
+          "short": "Operate model calls",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Capstone projects and final assessment",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/26-ce-capstone-brief",
+          "title": "The four capstones: briefs, rules and how they are assessed",
+          "summary": "Requirements, milestones, the evidence you submit and the rubric (function, reproducibility, security, troubleshooting, AI validation, documentation and cleanup).",
+          "short": "The four capstones",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/57-cea-capstone-three-tier",
+          "title": "Capstone 1: a secure three-tier CloudNotes on AWS",
+          "summary": "Load balancer, auto scaling app tier and private RDS, HTTPS, backups, alarms and a recovery drill.",
+          "short": "Capstone 1",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/58-cea-capstone-containers",
+          "title": "Capstone 2: a container platform with a pipeline",
+          "summary": "ECS or EKS, ECR, CodePipeline promoting a digest, secrets and rollback.",
+          "short": "Capstone 2",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/59-cea-capstone-serverless",
+          "title": "Capstone 3: an event-driven serverless system",
+          "summary": "API Gateway, Lambda, SQS with a dead-letter queue, EventBridge and DynamoDB, with tracing.",
+          "short": "Capstone 3",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/60-cea-capstone-ai-app",
+          "title": "Capstone 4: an observable AI-enabled application",
+          "summary": "CloudNotes with a Bedrock-backed summary feature, guarded cost, monitoring and a fallback.",
+          "short": "Capstone 4",
+          "planned": true
+        },
+        {
+          "folder": "56-cloud-shared/27-ce-capstone-present-cleanup",
+          "title": "Present your capstone, clean up to zero and plan what is next",
+          "summary": "Explain your decisions with evidence, destroy everything and show the cost view the next day; then turn the capstones into a portfolio and choose your next course.",
+          "short": "Present your capstone, clean up to zero and",
+          "planned": true
+        },
+        {
+          "folder": "57-cloud-aws/61-cea-final-assessment",
+          "title": "Final assessment",
+          "summary": "Prove your knowledge. Final assessment (40–60 questions) plus a practical scenario on an unseen fault.",
+          "short": "Final assessment",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "cloud-engineering-azure",
+      "label": "other-cloud",
+      "reason": "The same course on Azure, for multi-cloud work"
+    },
+    {
+      "course": "terraform-aws",
+      "label": "next",
+      "reason": "Terraform in depth for the infrastructure you build here by hand"
+    },
+    {
+      "course": "devsecops-aws",
+      "label": "next",
+      "reason": "Security on AWS in depth, beyond the baseline taught here"
+    },
+    {
+      "course": "ai-for-devops-aws",
+      "label": "complements",
+      "reason": "Build AI applications on Amazon Bedrock, used in the AI services module"
+    },
+    {
+      "course": "k9s",
+      "label": "tools",
+      "reason": "Navigate and troubleshoot the EKS cluster from the terminal"
+    }
+  ]
+}

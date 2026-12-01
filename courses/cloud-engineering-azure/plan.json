@@ -1,0 +1,927 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api"
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api"
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "notes": [
+    "Owner 2026-12-01 (courses/devops-masterclasses/BRIEF.md): plan only, Coming soon. No videos, content requests or uploads until the owner's go-ahead; price and cover decided by the owner.",
+    "Source spec: /home/tia/work/devops-master-class/06_Cloud_Engineering_Azure_Masterclass_README.md; what was kept, removed and reused: courses/cloud-engineering-aws/CURRICULUM.md.",
+    "Shared lessons (56-cloud-shared) are one recording used by both cloud courses (§8d); progress, quizzes and certificates stay per course. Reused lessons from other courses keep their folder and lesson.",
+    "Every module closes with a module assessment (assessments/module-<n>-assessment.json, GEN); the final assessment is a lesson of its own.",
+    "Category cloud-engineering (\"Cloud Engineering\") does not exist yet: created on the site at upload. priceCents null until the owner sets the price; cover and share not chosen (AGENTS rules 17/35)."
+  ],
+  "watchGroups": [
+    "56-cloud-shared",
+    "58-cloud-azure"
+  ],
+  "course": {
+    "title": "AI-Powered Cloud Engineering on Azure: From Beginner to Production",
+    "subtitle": "Build, secure, observe and pay for real Azure systems: networking, identity, compute, data, serverless, containers, Kubernetes, CI/CD and cost, with AI that drafts and engineers who verify.",
+    "description": "Cloud engineers build, secure, observe and pay for the systems everyone else relies on. In this course you take one small application, CloudNotes (a notes API, a PostgreSQL database and a static page), from your laptop to a secure, monitored, recoverable deployment on Azure. You build each part by hand first so you understand it, then as code, and you use AI the way a careful engineer does: it drafts and explains, and you prove every answer before anything changes.\n\n**Coming soon.** You can read the full plan below and press \"Notify me\" to get one email when the course opens for enrolment. Until then it can't be bought, and nothing is charged.\n\n## What you'll learn\n- **Foundations that last:** regions and zones, shared responsibility, naming and tagging, and a training account with a budget alert from lesson one.\n- **Identity and networking:** Entra ID, Azure RBAC and managed identities; virtual networks, NSGs, routes, NAT Gateway, private endpoints and Network Watcher.\n- **Core services:** virtual machines, scale sets, Load Balancer, Application Gateway, Blob Storage, Azure Database for PostgreSQL and Cosmos DB, each with its cost and a tested restore.\n- **Serverless, containers and Kubernetes:** Azure Functions, queues and Event Grid; ACR and Container Apps; AKS.\n- **Operations:** Activity logs, Azure Policy, Key Vault, Azure Monitor, Log Analytics, Application Insights, Azure Backup and Chaos Studio.\n- **Delivery and cost:** infrastructure as code with Terraform, pipelines with Azure Pipelines that promote one immutable image, and cost control with the pricing calculator, Cost Management and Azure Advisor.\n- **AI throughout, safely:** architecture, permission, log and cost reviews by AI, checked against real evidence (every module catches at least one wrong AI answer), plus Microsoft Foundry operated like any other service.\n- **Four capstones:** a three-tier app, a container platform with a pipeline, an event-driven system and an observable AI-enabled app.\n\n## Who it's for\nDevelopers, system administrators and DevOps engineers starting with Azure, and anyone who has clicked through the console and wants to understand what they built. You need the command line, Git and Docker basics; Kubernetes basics help for one module. You don't need the AWS course or account.\n\n## How you learn\n- Every lesson has a video, PDF slides, a lab ZIP with a README and COMMANDS.md, and a quiz.\n- Labs run in your own Azure subscription: each one states its cost up front and ends with a cleanup you verify.\n- Module assessments, a final assessment with a practical scenario, four capstones and a certificate of completion.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "cloud-engineering",
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Set up a safe Azure training subscription with budgets, MFA, resource groups and tagging",
+      "Design and troubleshoot virtual networks: subnets, NSGs, routes, NAT Gateway, private endpoints and Azure DNS",
+      "Grant least privilege with Entra ID, Azure RBAC and managed identities",
+      "Run and scale CloudNotes on Azure virtual machines, scale sets, Load Balancer and Application Gateway with HTTPS",
+      "Store and recover data with Blob Storage, managed disks, Azure Database for PostgreSQL, Cosmos DB and Azure Backup",
+      "Build event-driven systems with Azure Functions, queues, Event Grid and Logic Apps",
+      "Run containers on ACR, Azure Container Apps and AKS, and deliver them with Azure Pipelines",
+      "Secure and observe workloads with Activity logs, Azure Policy, Key Vault, Azure Monitor, Log Analytics and Application Insights",
+      "Control cost with the pricing calculator, Cost Management and Azure Advisor, and prove every cleanup",
+      "Use AI to review architecture, permissions, logs and cost on Azure, and verify every answer"
+    ],
+    "requirements": [
+      "Comfortable with the command line, Git and basic Docker (build and run an image)",
+      "Kubernetes basics help for the managed Kubernetes module",
+      "A computer that runs VS Code, Docker and the cloud CLI (Windows with WSL2, macOS or Linux)",
+      "Your own Azure subscription for the labs, with a budget alert (set up in the first lesson); labs state their cost and end with cleanup",
+      "An AI assistant is optional: every AI step has a manual path"
+    ],
+    "priceCents": null,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Course introduction and your training account",
+      "lessons": [
+        {
+          "folder": "58-cloud-azure/00-intro-cloud-engineering-azure",
+          "title": "Course introduction: AI-Powered Cloud Engineering on Azure",
+          "summary": "See every module, the CloudNotes app and the four capstones. Premium intro (§4a) with real footage of the labs.",
+          "short": "Course introduction",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "42-devsecops-azure/01-dsz-training-account",
+          "title": "Your Azure training account, safely: budgets, MFA and cleanup",
+          "summary": "Set a budget alert, MFA and the cleanup habit before any cloud lab. Existing lesson, reused unchanged. Recording shared with DevSecOps and AIOps on Azure.",
+          "short": "Your Azure training account, safely",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Cloud foundations",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/01-ce-what-cloud-engineers-do",
+          "title": "What a cloud engineer actually does",
+          "summary": "The daily work: build, secure, observe, recover and pay for cloud systems. A tour of a real environment and the skills map of this course.",
+          "short": "What a cloud engineer actually does",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "56-cloud-shared/02-ce-meet-cloudnotes",
+          "title": "Meet CloudNotes: the small app you take to production",
+          "summary": "Run CloudNotes (a tiny notes API, a PostgreSQL database and a static page) locally with Docker. Application code is labelled and explained at a high level; everything around it is your job.",
+          "short": "Meet CloudNotes",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "56-cloud-shared/03-ce-shared-responsibility",
+          "title": "The shared responsibility model in practice",
+          "summary": "Who patches, encrypts, backs up and monitors what, for VMs, managed databases, containers and functions. A responsibility sheet for CloudNotes.",
+          "short": "The shared responsibility model in practice",
+          "planned": true
+        },
+        {
+          "folder": "56-cloud-shared/04-ce-regions-zones",
+          "title": "Regions, availability zones and why placement matters",
+          "summary": "Latency, data residency, outages and price differences between regions and zones. Measure latency to two regions and choose one with reasons.",
+          "short": "Regions, availability zones and why placement",
+          "planned": true
+        },
+        {
+          "folder": "16-cloud-labs/01-cloud-cli-setup-live",
+          "title": "Set up the AWS and Azure CLI for the labs",
+          "summary": "Install and verify the cloud CLI. Existing lesson, reused unchanged.",
+          "short": "Set up the AWS and Azure CLI for the labs"
+        },
+        {
+          "folder": "58-cloud-azure/01-cez-cli-context",
+          "title": "Azure CLI sign-in, subscriptions and resource groups",
+          "summary": "Sign in, pick the right tenant and subscription, create the course resource group with tags, and check what the CLI will act on before every lab. AI check: an assistant invents a region name; az account list-locations proves it wrong.",
+          "short": "Azure CLI sign-in, subscriptions and resource",
+          "planned": true
+        },
+        {
+          "folder": "56-cloud-shared/05-ce-naming-tagging",
+          "title": "Naming, tagging and the cleanup habit",
+          "summary": "A naming and tagging standard (owner, environment, course, expiry) and a cleanup checklist you will use in every lab.",
+          "short": "Naming, tagging and the cleanup habit",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Identity and access with Entra ID and Azure RBAC",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/06-ce-identity-concepts",
+          "title": "Identity in the cloud: people, workloads, roles and least privilege",
+          "summary": "Humans vs workloads, authentication vs authorisation, roles and scopes, how a permission is evaluated (allow, explicit deny, conditions), and why least privilege is a process, not a setting.",
+          "short": "Identity in the cloud",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/02-cez-entra-identities",
+          "title": "Entra ID: users, groups, service principals and managed identities",
+          "summary": "Inspect the identities in your tenant and when each type is used.",
+          "short": "Entra ID",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/03-cez-rbac-scoped-role",
+          "title": "Azure RBAC: assign a scoped role at the right scope",
+          "summary": "Assign a built-in role at resource-group scope, then a custom role with only the actions CloudNotes needs.",
+          "short": "Azure RBAC",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/04-cez-managed-identity",
+          "title": "Managed identities: no secrets in your app",
+          "summary": "Give a resource a managed identity and use it to read storage without a key.",
+          "short": "Managed identities",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/05-cez-ai-rbac-review",
+          "title": "AI reviews a role assignment; you prove the denied action",
+          "summary": "Ask AI to reduce a role assignment, then test it. AI check: the AI suggests Owner at subscription scope; you show why that fails least privilege.",
+          "short": "AI reviews a role assignment",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Networking: virtual networks from the ground up",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/07-ce-ip-cidr-subnets",
+          "title": "IP addresses, CIDR and subnet planning",
+          "summary": "Plan an address space for three environments without overlap, with a subnet calculator and a simple rule of thumb.",
+          "short": "IP addresses, CIDR and subnet planning",
+          "planned": true
+        },
+        {
+          "folder": "56-cloud-shared/08-ce-routing-nat",
+          "title": "Routes, internet access and NAT: how packets leave a private network",
+          "summary": "Public vs private subnets, default routes, NAT and why private workloads still need a way out.",
+          "short": "Routes, internet access and NAT",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/06-cez-vnet-subnets",
+          "title": "Build a virtual network with subnets",
+          "summary": "Create the CloudNotes VNet and subnets in the portal, then the same with the CLI, and compare.",
+          "short": "Build a virtual network with subnets",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/07-cez-nsg-asg",
+          "title": "Network security groups and application security groups",
+          "summary": "Allow only what CloudNotes needs, tier by tier; rule priority, stateful rules and effective security rules.",
+          "short": "Network security groups and application",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/08-cez-routes-nat-gateway",
+          "title": "Effective routes, user-defined routes and NAT Gateway",
+          "summary": "Outbound access for private VMs now that default outbound access is retired for new networks (verify at recording), and what NAT Gateway costs.",
+          "short": "Effective routes, user-defined routes and NAT",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/09-cez-private-endpoints",
+          "title": "Private endpoints and service endpoints",
+          "summary": "Reach a storage account privately and prove the public endpoint is closed.",
+          "short": "Private endpoints and service endpoints",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/10-cez-diagnose-connectivity",
+          "title": "Diagnose connectivity with Network Watcher",
+          "summary": "Find a broken route and a blocked port with IP flow verify, next hop and connection troubleshoot. AI check: the AI blames DNS; the evidence says otherwise.",
+          "short": "Diagnose connectivity with Network Watcher",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Compute, load balancing and scaling on Azure virtual machines",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/09-ce-vm-sizing",
+          "title": "Virtual machines: families, sizes and images",
+          "summary": "Choose a family and size from CPU, memory and price; when a VM is the right tool and when it is not.",
+          "short": "Virtual machines",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/11-cez-linux-vm",
+          "title": "Deploy a small Linux VM the right way",
+          "summary": "Deploy into a private subnet with a managed identity and tags; check the hourly cost.",
+          "short": "Deploy a small Linux VM the right way",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/12-cez-bastion-entra-login",
+          "title": "Connect safely: Azure Bastion and Entra ID sign-in",
+          "summary": "Reach the VM with no public IP; compare Bastion tiers and their cost (verify at recording).",
+          "short": "Connect safely",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/13-cez-cloud-init-web",
+          "title": "Bootstrap a web server with cloud-init",
+          "summary": "Install and start CloudNotes on boot; read cloud-init logs when it fails.",
+          "short": "Bootstrap a web server with cloud-init",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/14-cez-disk-snapshot",
+          "title": "Snapshot a disk and restore a VM",
+          "summary": "Snapshot the OS disk, build a VM from it and prove the app works. AI check: the AI says a snapshot is a consistent database backup; you test it.",
+          "short": "Snapshot a disk and restore a VM",
+          "planned": true
+        },
+        {
+          "folder": "56-cloud-shared/10-ce-load-balancing-concepts",
+          "title": "Load balancers, health checks and scaling explained",
+          "summary": "Layer 4 vs layer 7, health checks, draining and the difference between scaling up and scaling out.",
+          "short": "Load balancers, health checks and scaling",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/15-cez-load-balancer",
+          "title": "Azure Load Balancer and health probes",
+          "summary": "A Standard Load Balancer with health probes in front of two VMs.",
+          "short": "Azure Load Balancer and health probes",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/16-cez-application-gateway",
+          "title": "Application Gateway in front of CloudNotes",
+          "summary": "Path-based routing and health probes at layer 7; its hourly cost and when Front Door or Container Apps ingress is the cheaper answer.",
+          "short": "Application Gateway in front of CloudNotes",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/17-cez-vmss",
+          "title": "Virtual Machine Scale Sets with safe limits",
+          "summary": "Autoscale rules with a minimum, a maximum and a cool-down, proved with a load test that scales out and back in. AI check: the AI proposes a maximum of 50 instances; you size it from the budget.",
+          "short": "Virtual Machine Scale Sets with safe limits",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Storage: storage accounts, blobs and disks",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/11-ce-storage-types",
+          "title": "Object, block and file storage: which one when",
+          "summary": "Durability, latency, access patterns and price of the three storage types, mapped to CloudNotes.",
+          "short": "Object, block and file storage",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/18-cez-storage-account",
+          "title": "A storage account with secure defaults",
+          "summary": "Disable anonymous access and shared keys, require TLS 1.2 and enable encryption.",
+          "short": "A storage account with secure defaults",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/19-cez-blob-access",
+          "title": "Blobs and containers without account keys",
+          "summary": "Upload synthetic files with your Entra identity and a managed identity; when a SAS is acceptable.",
+          "short": "Blobs and containers without account keys",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/20-cez-lifecycle-tiers",
+          "title": "Access tiers, lifecycle rules and recovering deleted data",
+          "summary": "Hot, cool, cold and archive tiers, rules that move or delete blobs on a schedule, and soft delete and versioning to restore a blob deleted by mistake. AI check: the AI suggests a rule that would remove the versions you need.",
+          "short": "Access tiers, lifecycle rules and recovering",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "DNS and TLS",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/12-ce-how-dns-works",
+          "title": "How DNS really works: records, TTLs and resolution",
+          "summary": "Follow a name from the browser to the authoritative server with dig; A, CNAME, alias, TXT and why TTLs matter during changes.",
+          "short": "How DNS really works",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/67-dso-tls-mtls",
+          "title": "TLS, HTTPS and mutual TLS",
+          "summary": "What a certificate proves and how HTTPS is negotiated. Existing lesson, reused unchanged. Recording shared with the DevSecOps masterclasses.",
+          "short": "TLS, HTTPS and mutual TLS",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/21-cez-azure-dns",
+          "title": "Azure DNS zones and records",
+          "summary": "Create a zone for a domain you own (or a sandbox subdomain) and records pointing to the gateway.",
+          "short": "Azure DNS zones and records",
+          "planned": true
+        },
+        {
+          "folder": "42-devsecops-azure/16-dsz-kv-certificates",
+          "title": "Key Vault certificates and issuers",
+          "summary": "Issue and renew certificates from Key Vault. Existing lesson, reused unchanged.",
+          "short": "Key Vault certificates and issuers",
+          "planned": true
+        },
+        {
+          "folder": "42-devsecops-azure/17-dsz-appgw-frontdoor",
+          "title": "TLS on Application Gateway and HTTPS on Front Door",
+          "summary": "Serve CloudNotes over HTTPS only. Existing lesson, reused unchanged.",
+          "short": "TLS on Application Gateway and HTTPS on Front",
+          "planned": true
+        },
+        {
+          "folder": "56-cloud-shared/13-ce-diagnose-dns",
+          "title": "Diagnose DNS and certificate problems",
+          "summary": "dig, nslookup, curl -v and openssl s_client against five planted faults: stale TTL, wrong record, missing private zone, expired and mismatched certificates. AI check: the AI guesses; the commands decide.",
+          "short": "Diagnose DNS and certificate problems",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Databases: Azure Database for PostgreSQL and Cosmos DB",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/14-ce-database-choices",
+          "title": "Relational, key-value and document databases: choose by access pattern",
+          "summary": "Write down how CloudNotes reads and writes data, then choose the database from that, not from fashion.",
+          "short": "Relational, key-value and document databases",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/22-cez-postgres-flexible",
+          "title": "Azure Database for PostgreSQL flexible server for CloudNotes",
+          "summary": "A small server with private access, encryption and a known cost.",
+          "short": "Azure Database for PostgreSQL flexible server",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/23-cez-db-private-access",
+          "title": "Private database access with VNet integration and Entra ID sign-in",
+          "summary": "Only the app tier can connect; sign in with Entra ID instead of a stored password.",
+          "short": "Private database access with VNet integration",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/24-cez-db-restore",
+          "title": "Backups and point-in-time restore",
+          "summary": "Restore the server to the minute before a bad delete and point the app at it.",
+          "short": "Backups and point-in-time restore",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/25-cez-cosmos-db",
+          "title": "Cosmos DB: choose a partition key from your access patterns",
+          "summary": "Partition keys, request units and one query that is cheap and one that is not. AI check: the AI picks a partition key that creates a hot partition; you show why.",
+          "short": "Cosmos DB",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Serverless and event-driven systems",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/15-ce-serverless-events",
+          "title": "Serverless and event-driven design: functions, queues and events",
+          "summary": "When a function beats a server, how queues absorb load, retries, idempotency and dead letters.",
+          "short": "Serverless and event-driven design",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/26-cez-functions",
+          "title": "Your first Azure Function, deployed and logged",
+          "summary": "Deploy a small HTTP function on the current recommended hosting plan (verify Flex Consumption at recording) with a managed identity.",
+          "short": "Your first Azure Function, deployed and logged",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/27-cez-queue-trigger",
+          "title": "Queue triggers: retries and poison messages",
+          "summary": "Process a test message, break the consumer on purpose and recover the poison message.",
+          "short": "Queue triggers",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/28-cez-event-grid",
+          "title": "Route events with Event Grid",
+          "summary": "Send \"note created\" events to a function and a queue. AI check: the AI writes a filter that never matches; a test event proves it.",
+          "short": "Route events with Event Grid",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/29-cez-logic-apps",
+          "title": "When a Logic App beats writing code",
+          "summary": "Build the same small workflow as a Logic App and as a function, and compare effort, cost and testability.",
+          "short": "When a Logic App beats writing code",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Containers on Azure Container Apps",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/16-ce-container-services-map",
+          "title": "Where containers run in the cloud: choosing a service",
+          "summary": "Managed container services vs Kubernetes vs functions: control, cost and effort. Docker itself is a prerequisite and is not re-taught.",
+          "short": "Where containers run in the cloud",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/30-cez-acr",
+          "title": "Push the CloudNotes image to ACR",
+          "summary": "Create a registry, sign in with your Entra identity, push and check the image.",
+          "short": "Push the CloudNotes image to ACR",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/31-cez-container-apps",
+          "title": "Run CloudNotes on Azure Container Apps",
+          "summary": "Environment, app, ingress and scale rules; a known cost.",
+          "short": "Run CloudNotes on Azure Container Apps",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/32-cez-aca-identity-secrets",
+          "title": "Managed identity and secrets for Container Apps",
+          "summary": "Pull from ACR with a managed identity and read the database secret from Key Vault.",
+          "short": "Managed identity and secrets for Container Apps",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/33-cez-aca-revisions",
+          "title": "Revisions: diagnose a failing revision and roll back",
+          "summary": "A failing probe, a missing permission and an image that won't pull, found from revision state and logs. AI check: the AI suggests raising CPU; the logs say otherwise.",
+          "short": "Revisions",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Managed Kubernetes on AKS",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/17-ce-managed-kubernetes",
+          "title": "Managed Kubernetes: what the cloud runs and what you run",
+          "summary": "Control plane, node pools, add-ons, upgrades and their costs. Kubernetes fundamentals are a prerequisite (see the Kubernetes masterclass).",
+          "short": "Managed Kubernetes",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/52-tfz-managed-kubernetes-control-plane-module",
+          "title": "A managed Kubernetes control plane module",
+          "summary": "Provision the training cluster from the reusable Terraform module. Existing lesson, reused unchanged.",
+          "short": "A managed Kubernetes control plane module",
+          "planned": true
+        },
+        {
+          "folder": "42-devsecops-azure/22-dsz-workload-identity",
+          "title": "Azure Workload Identity",
+          "summary": "Give a pod cloud permissions without keys. Existing lesson, reused unchanged.",
+          "short": "Azure Workload Identity",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/34-cez-aks-deploy",
+          "title": "Deploy CloudNotes to AKS behind a load balancer",
+          "summary": "Deployment, service and ingress (application routing add-on); check it in the browser.",
+          "short": "Deploy CloudNotes to AKS behind a load balancer",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/35-cez-aks-storage-cleanup",
+          "title": "Persistent storage on AKS and a clean teardown",
+          "summary": "An Azure Disk volume, then delete the resource groups and prove nothing is left. AI check: the AI forgets the node resource group; the cost view catches it.",
+          "short": "Persistent storage on AKS and a clean teardown",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Infrastructure as code for cloud engineers",
+      "lessons": [
+        {
+          "folder": "27-terraform-shared/02-tf-what-is-iac",
+          "title": "What Infrastructure as Code is and why it pays off",
+          "summary": "Why everything you built by hand becomes code. Existing lesson, reused unchanged. From the Terraform masterclasses.",
+          "short": "What Infrastructure as Code is and why it pays"
+        },
+        {
+          "folder": "27-terraform-shared/03-tf-iac-tools-compared",
+          "title": "IaC tools compared: Terraform, OpenTofu, CloudFormation, Bicep and Pulumi",
+          "summary": "Where each tool fits. Existing lesson, reused unchanged. From the Terraform masterclasses.",
+          "short": "IaC tools compared"
+        },
+        {
+          "folder": "56-cloud-shared/18-ce-iac-where-to-learn",
+          "title": "Terraform in this course: what you need and where to learn the rest",
+          "summary": "The few Terraform commands this course uses, and where the Terraform masterclass teaches the language in depth. This course does not re-teach Terraform.",
+          "short": "Terraform in this course",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/36-cez-foundation-as-code",
+          "title": "Rebuild the CloudNotes foundation on Azure with Terraform",
+          "summary": "Apply the ready-made modules for the network, database and app you built by hand, and compare the result with your portal work.",
+          "short": "Rebuild the CloudNotes foundation on Azure with",
+          "planned": true
+        },
+        {
+          "folder": "30-terraform-azure/15-tfz-remote-state-locking",
+          "title": "Remote state with locking",
+          "summary": "What state is, why it matters, and keeping it in a storage account with locking. Existing lesson, reused unchanged.",
+          "short": "Remote state with locking",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/37-cez-drift-cleanup",
+          "title": "Detect drift from portal changes, then destroy cleanly",
+          "summary": "Change an NSG rule by hand, see the drift in a plan, decide which side wins, then destroy and verify. AI check: the AI says to delete the state file; you explain why not.",
+          "short": "Detect drift from portal changes, then destroy",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "CI/CD on Azure",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/19-ce-cloud-cicd",
+          "title": "Cloud delivery pipelines: build once, promote the same artifact",
+          "summary": "Stages, environments, approvals and why you promote an immutable image digest instead of rebuilding. GitOps with Argo CD is taught in the CI/CD & GitOps masterclass.",
+          "short": "Cloud delivery pipelines",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/38-cez-service-connection",
+          "title": "A scoped service connection with workload identity federation",
+          "summary": "Connect Azure Pipelines to Azure without a stored secret, limited to one resource group.",
+          "short": "A scoped service connection with workload",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/39-cez-azure-pipelines-build",
+          "title": "Build, test and push the image with Azure Pipelines",
+          "summary": "A YAML pipeline that tests, builds and pushes to ACR with the digest as output.",
+          "short": "Build, test and push the image with Azure",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/40-cez-environments-approvals",
+          "title": "Environments and approvals from commit to Container Apps",
+          "summary": "Stages with an approval check before production.",
+          "short": "Environments and approvals from commit to",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/41-cez-promote-digest-rollback",
+          "title": "Promote an immutable digest and roll back",
+          "summary": "Deploy the same digest to dev and prod, then roll back to the previous revision. AI check: the AI suggests the latest tag; you show why a digest is safer.",
+          "short": "Promote an immutable digest and roll back",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Security operations on Azure",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/20-ce-security-baseline",
+          "title": "A cloud security baseline: logs, encryption, secrets and guardrails",
+          "summary": "The ten things to switch on in every account or subscription and why. Deep security is taught in the DevSecOps masterclass.",
+          "short": "A cloud security baseline",
+          "planned": true
+        },
+        {
+          "folder": "42-devsecops-azure/06-dsz-activity-logs-policy",
+          "title": "Activity logs and Azure Policy",
+          "summary": "Who did what, and which resources break the rules. Existing lesson, reused unchanged.",
+          "short": "Activity logs and Azure Policy",
+          "planned": true
+        },
+        {
+          "folder": "42-devsecops-azure/12-dsz-key-vault-basics",
+          "title": "Key Vault: secrets, keys and certificates",
+          "summary": "One place for secrets and keys. Existing lesson, reused unchanged.",
+          "short": "Key Vault",
+          "planned": true
+        },
+        {
+          "folder": "42-devsecops-azure/13-dsz-access-rbac",
+          "title": "Key Vault access with RBAC and managed identities",
+          "summary": "Only the app's identity can read its secret. Existing lesson, reused unchanged.",
+          "short": "Key Vault access with RBAC and managed",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/42-cez-cloudnotes-secrets",
+          "title": "Move CloudNotes' database password into Key Vault",
+          "summary": "Rotate the password, read it from the app with its managed identity and prove it no longer exists in code or settings. AI check: the AI hard-codes a fallback secret; the review catches it.",
+          "short": "Move CloudNotes' database password into Key",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Observability with Azure Monitor",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/21-ce-observability-signals",
+          "title": "Logs, metrics, traces and alerts: what to watch in the cloud",
+          "summary": "The golden signals for CloudNotes, what to alert on and what only to graph.",
+          "short": "Logs, metrics, traces and alerts",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/43-cez-azure-monitor",
+          "title": "Azure Monitor metrics, dashboards and workbooks",
+          "summary": "Gateway, container, database and function metrics on one workbook.",
+          "short": "Azure Monitor metrics, dashboards and workbooks",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/44-cez-alerts-action-groups",
+          "title": "Alerts and action groups that reach the right person",
+          "summary": "Error-rate and latency alerts with an email action and no alert storm.",
+          "short": "Alerts and action groups that reach the right",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/45-cez-app-insights-otel",
+          "title": "Trace a request end to end with Application Insights and OpenTelemetry",
+          "summary": "Instrument CloudNotes with the Azure Monitor OpenTelemetry distro and follow one slow request.",
+          "short": "Trace a request end to end with Application",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/46-cez-kql",
+          "title": "Find a planted failure with KQL in Log Analytics",
+          "summary": "Query the logs to find the error, the first occurrence and the affected users. AI check: the AI writes a query with the wrong column; the result count exposes it.",
+          "short": "Find a planted failure with KQL in Log Analytics",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Resilience and recovery",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/22-ce-rto-rpo",
+          "title": "RTO, RPO and designing for failure",
+          "summary": "How much data and time the business can lose, and what each answer costs.",
+          "short": "RTO, RPO and designing for failure",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/47-cez-azure-backup",
+          "title": "Azure Backup and a tested restore",
+          "summary": "Back up the VM and database; restore and verify, because an untested backup is a hope.",
+          "short": "Azure Backup and a tested restore",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/48-cez-zone-redundant-designs",
+          "title": "Zone-redundant designs compared: what fails over and what doesn't",
+          "summary": "Compare zonal, zone-redundant and multi-region options and their cost.",
+          "short": "Zone-redundant designs compared",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/49-cez-chaos-studio",
+          "title": "Break a dependency on purpose with Azure Chaos Studio",
+          "summary": "A small, time-limited experiment in the sandbox only. AI check: the AI proposes an experiment without a stop condition; you add one.",
+          "short": "Break a dependency on purpose with Azure Chaos",
+          "planned": true
+        },
+        {
+          "folder": "56-cloud-shared/23-ce-recovery-runbook",
+          "title": "Write a recovery runbook people can follow",
+          "summary": "Turn what you just did into a runbook: trigger, checks, steps, verification and who to call; test it with a colleague (or AI playing one).",
+          "short": "Write a recovery runbook people can follow",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Cost optimisation on Azure",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/24-ce-cloud-cost-model",
+          "title": "How cloud bills work: the costs that surprise people",
+          "summary": "Hourly, per-request, storage, data transfer and idle resources; the five line items behind most surprise bills.",
+          "short": "How cloud bills work",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/50-cez-pricing-calculator",
+          "title": "Estimate CloudNotes with the Azure pricing calculator",
+          "summary": "Price the three designs (VMs, containers, serverless) before building them.",
+          "short": "Estimate CloudNotes with the Azure pricing",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/51-cez-cost-management",
+          "title": "Find where the money goes: Cost Management and tags",
+          "summary": "Group spend by tag and service, and spot the idle gateway and forgotten disks.",
+          "short": "Find where the money goes",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/52-cez-advisor-rightsizing",
+          "title": "Right-size with Azure Advisor and choose a savings option",
+          "summary": "Read recommendations critically; reservations vs savings plans vs Spot vs turning things off. AI check: the AI recommends a three-year reservation for a sandbox; you reject it.",
+          "short": "Right-size with Azure Advisor and choose a",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/53-cez-verify-cleanup",
+          "title": "Prove nothing is left: resource group cleanup and orphaned resources",
+          "summary": "Resource Graph queries and the bill the next day; disks, IPs and snapshots people forget.",
+          "short": "Prove nothing is left",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI-assisted cloud engineering and AI services on Azure",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/25-ce-ai-rules",
+          "title": "AI in cloud engineering: what to share, what to verify",
+          "summary": "Sanitise before you prompt, never paste credentials or real logs, read-only tools, and a person approves every change. The manual baseline always comes first.",
+          "short": "AI in cloud engineering",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/54-cez-ai-architecture-review",
+          "title": "AI reviews the CloudNotes architecture against the Well-Architected pillars",
+          "summary": "Give the AI a diagram and a description, then check each finding against the Azure Well-Architected Framework; accept two, reject one with evidence.",
+          "short": "AI reviews the CloudNotes architecture against",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/55-cez-ai-log-analysis",
+          "title": "AI explains sanitised Log Analytics results; you confirm the cause",
+          "summary": "Redact a log extract, ask for hypotheses, then prove or disprove each one with KQL.",
+          "short": "AI explains sanitised Log Analytics results",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/56-cez-ai-cost-review",
+          "title": "AI cost recommendations checked against the bill",
+          "summary": "Feed the cost export (no subscription IDs) and test each saving claim against real prices.",
+          "short": "AI cost recommendations checked against the bill",
+          "planned": true
+        },
+        {
+          "folder": "17-cloud-ai/11-azure-ai-foundry-explained",
+          "title": "Microsoft Foundry explained",
+          "summary": "Existing lesson, reused unchanged.",
+          "short": "Microsoft Foundry explained"
+        },
+        {
+          "folder": "16-cloud-labs/03-azure-foundry-model-live",
+          "title": "Deploy your first model in Microsoft Foundry",
+          "summary": "Existing lesson, reused unchanged.",
+          "short": "Deploy your first model in Microsoft Foundry"
+        },
+        {
+          "folder": "16-cloud-labs/07-azure-rag-live",
+          "title": "Build a RAG system on Azure with Terraform",
+          "summary": "Existing lesson, reused unchanged. Synthetic documents only.",
+          "short": "Build a RAG system on Azure with Terraform"
+        },
+        {
+          "folder": "58-cloud-azure/57-cez-monitor-model-calls",
+          "title": "Operate model deployments: quotas, diagnostics, metrics and cost",
+          "summary": "Turn on diagnostics, alert on throttling and errors, and see the token cost per day. AI check: the AI quotes an old quota; the portal decides.",
+          "short": "Operate model deployments",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Capstone projects and final assessment",
+      "lessons": [
+        {
+          "folder": "56-cloud-shared/26-ce-capstone-brief",
+          "title": "The four capstones: briefs, rules and how they are assessed",
+          "summary": "Requirements, milestones, the evidence you submit and the rubric (function, reproducibility, security, troubleshooting, AI validation, documentation and cleanup).",
+          "short": "The four capstones",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/58-cez-capstone-three-tier",
+          "title": "Capstone 1: a secure three-tier CloudNotes on Azure",
+          "summary": "Application Gateway, a scale set app tier and private PostgreSQL, HTTPS, backups, alerts and a recovery drill.",
+          "short": "Capstone 1",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/59-cez-capstone-containers",
+          "title": "Capstone 2: a container platform with a pipeline",
+          "summary": "Container Apps or AKS, ACR, Azure Pipelines promoting a digest, Key Vault and rollback.",
+          "short": "Capstone 2",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/60-cez-capstone-serverless",
+          "title": "Capstone 3: an event-driven serverless system",
+          "summary": "Functions, queues with poison handling, Event Grid and Cosmos DB, with tracing.",
+          "short": "Capstone 3",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/61-cez-capstone-ai-app",
+          "title": "Capstone 4: an observable AI-enabled application",
+          "summary": "CloudNotes with a Foundry-backed summary feature, guarded cost, monitoring and a fallback.",
+          "short": "Capstone 4",
+          "planned": true
+        },
+        {
+          "folder": "56-cloud-shared/27-ce-capstone-present-cleanup",
+          "title": "Present your capstone, clean up to zero and plan what is next",
+          "summary": "Explain your decisions with evidence, destroy everything and show the cost view the next day; then turn the capstones into a portfolio and choose your next course.",
+          "short": "Present your capstone, clean up to zero and",
+          "planned": true
+        },
+        {
+          "folder": "58-cloud-azure/62-cez-final-assessment",
+          "title": "Final assessment",
+          "summary": "Prove your knowledge. Final assessment (40–60 questions) plus a practical scenario on an unseen fault.",
+          "short": "Final assessment",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "cloud-engineering-aws",
+      "label": "other-cloud",
+      "reason": "The same course on AWS, for multi-cloud work"
+    },
+    {
+      "course": "terraform-azure",
+      "label": "next",
+      "reason": "Terraform in depth for the infrastructure you build here by hand"
+    },
+    {
+      "course": "devsecops-azure",
+      "label": "next",
+      "reason": "Security on Azure in depth, beyond the baseline taught here"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "label": "complements",
+      "reason": "Build AI applications on Microsoft Foundry, used in the AI services module"
+    },
+    {
+      "course": "k9s",
+      "label": "tools",
+      "reason": "Navigate and troubleshoot the AKS cluster from the terminal"
+    }
+  ]
+}
