@@ -336,7 +336,7 @@
         },
         {
           "folder": "46-prep-aif-c01/25-paif-governance-services",
-          "title": "Governance and compliance on AWS: Config, Inspector, Audit Manager, Artifact, CloudTrail",
+          "title": "Governance and compliance on AWS: Config, Inspector, Artifact and CloudTrail",
           "summary": "Covers official objectives 5.2.1.",
           "short": "Governance and compliance on AWS",
           "planned": true
