@@ -139,8 +139,7 @@
         {
           "folder": "27-terraform-shared/09-tf-terraform-files-project-layout",
           "title": "Terraform files and project layout",
-          "summary": "Split a configuration into main, variables, outputs and versions files, explain terraform.tfvars and the .terraform folder and write a .gitignore for Terraform.",
-          "planned": true
+          "summary": "Split a configuration into main, variables, outputs and versions files, explain terraform.tfvars and the .terraform folder and write a .gitignore for Terraform."
         },
         {
           "folder": "30-terraform-azure/03-tfz-providers-version-constraints",
@@ -150,8 +149,7 @@
         {
           "folder": "27-terraform-shared/10-tf-dependency-lock-file",
           "title": "The dependency lock file",
-          "summary": "Explain what .terraform.lock.hcl records, commit it and upgrade providers with init -upgrade.",
-          "planned": true
+          "summary": "Explain what .terraform.lock.hcl records, commit it and upgrade providers with init -upgrade."
         },
         {
           "folder": "30-terraform-azure/04-tfz-first-resources-cloud",
