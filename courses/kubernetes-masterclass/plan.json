@@ -1,0 +1,966 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": null
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": null
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "AI-Powered Kubernetes Masterclass: From Beginner to Advanced",
+    "subtitle": "Run real applications on Kubernetes, from your first Pod to production clusters on EKS and AKS, with AI that drafts and explains while you verify every answer.",
+    "description": "Kubernetes is where many teams run their production software, and more and more of them now ask AI to help write and debug what runs on it. This course teaches both the way a working DevOps engineer needs them: Kubernetes from your first Pod on a laptop to clusters on Amazon EKS and Azure AKS, with AI used as a careful assistant that drafts and explains, while you check every answer against the cluster.\n\n**Coming soon.** You can read the full plan below and press \"Notify me\" to get one email when the course opens for enrolment. Until then it can't be bought, and nothing is charged.\n\n## What you'll learn\n- **Kubernetes from the ground up:** the architecture, kubectl, manifests, Pods, Deployments, Services, configuration, storage and the workload controllers, on one small app, QuickNotes (a website, an API and PostgreSQL).\n- **Real clusters:** kind and Minikube for learning, a multi-node cluster built with kubeadm, upgrades, etcd backups and Velero recovery.\n- **Networking that you can debug:** CNI, CoreDNS, NetworkPolicies, Ingress, Gateway API, TLS with cert-manager and a service mesh when you actually need one.\n- **Production habits:** scheduling, requests and limits, autoscaling with HPA, KEDA and Karpenter, probes, disruption budgets, RBAC, Pod Security, Kyverno and external secrets.\n- **Delivery:** Helm charts, Kustomize overlays, Argo CD, promotion of one image digest across environments, and canary releases with Argo Rollouts.\n- **Observability:** Prometheus, Grafana, Alertmanager, Loki and OpenTelemetry, used to find the cause of an incident.\n- **EKS and AKS:** the same app on both clouds with Terraform, workload identity, managed storage and load balancing, and a teardown that leaves nothing billing.\n- **AI on and for Kubernetes:** deploy, size and observe a small AI chatbot, and use AI for read-only diagnosis and runbooks, catching the answers it gets wrong.\n\n## How you learn\n- Every lesson has a video, PDF slides, a lab ZIP with a README and the commands in order, and a quiz. Each module ends with an assessment.\n- Local labs run on your own computer at no cost; cloud labs say their cost up front and end with a cleanup you can verify.\n- A troubleshooting module and a downloadable bank of broken-cluster scenarios let you practise diagnosis on your own, then three capstone projects bring it together.\n\n## Who it's for\nDevOps, cloud and platform engineers, developers and system administrators who want to run applications on Kubernetes, from the basics to production practice. No Kubernetes experience needed; you should be comfortable with a terminal and know what a container image is.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "kubernetes",
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "assessmentsDir": "52-kubernetes/assessments",
+    "objectives": [
+      "Explain the Kubernetes architecture and trace what happens from kubectl apply to a running Pod",
+      "Deploy, scale, update and roll back apps with Deployments, Services, ConfigMaps, Secrets and persistent storage",
+      "Build a multi-node cluster with kubeadm, upgrade it and recover it from etcd and Velero backups",
+      "Route traffic with Services, Ingress and Gateway API, secure it with NetworkPolicies and TLS from cert-manager",
+      "Size and scale workloads with requests, limits, HPA, KEDA and node autoscaling, and keep them available with probes and PDBs",
+      "Apply least privilege with ServiceAccounts, RBAC, Pod Security Standards, Kyverno and External Secrets",
+      "Package with Helm and Kustomize and deliver through Argo CD with promotion and canary releases",
+      "Monitor and diagnose apps with Prometheus, Grafana, Loki and OpenTelemetry",
+      "Run the same app on Amazon EKS and Azure AKS with Terraform and workload identity, then tear it down cleanly",
+      "Use AI to draft, explain and diagnose Kubernetes work, and verify every answer against the cluster"
+    ],
+    "requirements": [
+      "A computer with 16 GB RAM recommended (8 GB works for most labs; the kubeadm labs need three small VMs)",
+      "Comfortable with a terminal and basic Linux commands",
+      "Know what a container image is (the Docker masterclass covers containers in depth)",
+      "Optional: an AWS or Azure account for the EKS and AKS modules, with a budget alert",
+      "Optional: an AI assistant account; a free or local model works for every lab",
+      "No previous Kubernetes experience needed"
+    ],
+    "priceCents": null,
+    "comingSoon": true
+  },
+  "related": [
+    {
+      "course": "k9s",
+      "label": "tools",
+      "reason": "The free K9s course: navigate and troubleshoot the clusters you build here faster"
+    },
+    {
+      "course": "terraform-aws",
+      "label": "complements",
+      "reason": "Build the AWS infrastructure around EKS as code, in depth"
+    },
+    {
+      "course": "terraform-azure",
+      "label": "complements",
+      "reason": "Build the Azure infrastructure around AKS as code, in depth"
+    },
+    {
+      "course": "devsecops-aws",
+      "label": "next",
+      "reason": "Take Kubernetes security further: supply chain, policies and runtime detection on EKS"
+    },
+    {
+      "course": "aiops-aws",
+      "label": "next",
+      "reason": "Run AI systems in production on Kubernetes with evaluations, tracing and safe agents"
+    },
+    {
+      "course": "vscode-masterclass",
+      "label": "tools",
+      "reason": "The free editor set-up used for every manifest in this course"
+    }
+  ],
+  "notes": [
+    "Owner 2026-12-01: DevOps masterclasses as Coming soon only (courses/devops-masterclasses/BRIEF.md). No videos until the owner gives the go-ahead. Curriculum and decisions: courses/kubernetes-masterclass/CURRICULUM.md.",
+    "Price: not set (priceCents null). The source spec proposed $149.99 with a $99.99 launch price: owner decision.",
+    "Cover and sharing banner: not chosen yet (AGENTS rules 17 and 35); add course.cover and course.share before upload.",
+    "Assessments: one module assessment per section after the welcome (assessments/module-<n>-assessment.json), scenario assessments after Pods, Deployments and Services, Networking, Scheduling, resources and scaling, Troubleshooting (scenario-<name>.json), and final-assessment.json (40-60 questions) attached to the \"Final assessment\" lesson. Quizzes need the quiz-bank API.",
+    "Reused lessons keep their existing folder (one recording, several courses, COURSE_STANDARD 8d). Recorded ones (28-k9s, 16-cloud-labs, 26-llmops/04, 21-claude-code/03, 05-agents-rag-ideas/21) have no \"planned\"; reused lessons still planned in their own course (40-devsecops-shared, 41-devsecops-aws/01 and 22, 42-devsecops-azure/01) stay planned.",
+    "Every lesson has a unique \"short\" so quiz titles never collide."
+  ],
+  "watchGroups": [
+    "52-kubernetes"
+  ],
+  "sections": [
+    {
+      "title": "Welcome and your Kubernetes lab",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/00-k8s-intro",
+          "title": "Welcome: the Kubernetes Masterclass, from first Pod to production",
+          "short": "Course introduction",
+          "summary": "What you will build, from a first Pod on your laptop to clusters on EKS and AKS, how the labs, quizzes and AI strand fit together, and how to study so the skills stick.",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "52-kubernetes/01-k8s-working-safely",
+          "title": "Working safely: disposable clusters, costs and AI ground rules",
+          "short": "Working safely",
+          "summary": "Why every lab runs on a cluster you can throw away, which labs cost money and how to stop them, and what never goes to an AI model: kubeconfigs, tokens, Secrets and private logs.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/02-k8s-workstation-setup",
+          "title": "Set up your workstation: VS Code, Docker, kubectl, kind and Minikube",
+          "short": "Set up your workstation",
+          "summary": "Install and check every tool the local labs use on Windows (WSL), macOS or Linux, with the tested versions, the VM alternative and the hardware each lab profile needs.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/03-k8s-ai-assistants",
+          "title": "Your AI assistants for the labs: chat, VS Code and a CLI agent",
+          "short": "Your AI assistants",
+          "summary": "Set up the AI tools the course uses, with a free or local option, read-only defaults and a first prompt that gives context and constraints. AI drafts; you check and decide.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Kubernetes foundations",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/04-k8s-why-kubernetes",
+          "title": "From containers to orchestration: the problems Kubernetes solves",
+          "short": "Why Kubernetes",
+          "summary": "What breaks when you run containers by hand on several servers, and how desired state, scheduling and self-healing answer it. Includes an AI analogy that is wrong, and why.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/05-k8s-container-recap",
+          "title": "Container recap for Kubernetes: images, processes, logs and exit codes",
+          "short": "Container recap",
+          "summary": "The container ideas Kubernetes relies on, in one short recap: images and tags, a process per container, logs and exit codes. The Docker masterclass covers containers in depth.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/06-k8s-first-website",
+          "title": "Your first cluster: run a website on Kubernetes and open it in the browser",
+          "short": "Your first cluster",
+          "summary": "Create a local cluster, deploy the QuickNotes website, expose it and open it in the browser, then read what Kubernetes created for you.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "52-kubernetes/07-k8s-reconciliation",
+          "title": "Self-healing in action: delete a Pod and watch Kubernetes replace it",
+          "short": "Self-healing in action",
+          "summary": "Remove a running Pod, watch the controller replace it and follow the events that explain each step. Your first look at desired state against actual state.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/08-k8s-architecture",
+          "title": "Inside a cluster: API server, etcd, scheduler, controllers and kubelet",
+          "short": "Inside a cluster",
+          "summary": "Tour the control plane and the nodes on a live cluster, see each component running and what happens to your apps when one of them stops.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/09-k8s-request-lifecycle",
+          "title": "Follow one request: what happens when you apply a Deployment",
+          "short": "Follow one request",
+          "summary": "Trace kubectl apply through authentication, admission, etcd, the controllers, the scheduler and the kubelet, then check an AI-drawn diagram against the real events.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Work with clusters: kubectl, K9s and manifests",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/10-k8s-kubeconfig-contexts",
+          "title": "kubeconfig, contexts and namespaces: always know where you are",
+          "short": "kubeconfig and contexts",
+          "summary": "Read a kubeconfig, switch clusters and namespaces safely and set up your prompt so a command never lands on the wrong cluster.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/11-k8s-read-a-cluster",
+          "title": "Read a cluster with get, describe, logs and events",
+          "short": "Read a cluster",
+          "summary": "The four commands you use every day, what each output means, and a plain-language question turned into read-only kubectl by AI, checked flag by flag.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/12-k8s-jsonpath-selectors",
+          "title": "Output formats, JSONPath, labels and selectors",
+          "short": "JSONPath and selectors",
+          "summary": "Get exactly the field you need with -o wide, YAML, JSONPath and custom columns, and select resources by label.",
+          "planned": true
+        },
+        {
+          "folder": "28-k9s/02-k9s-02-interface",
+          "title": "The K9s screen: command mode, help, status colours and essential keys",
+          "short": "The K9s screen",
+          "summary": "The layout of the K9s screen, command mode, the help menu, status colours and the keys you will use every day. From the free K9s Masterclass."
+        },
+        {
+          "folder": "28-k9s/03-k9s-03-navigation",
+          "title": "Jump to any resource in K9s in a few keys",
+          "short": "K9s navigation",
+          "summary": "Move between pods, deployments, services, StatefulSets, DaemonSets, ConfigMaps, Secrets, Jobs, nodes and events with K9s commands and aliases. From the free K9s Masterclass."
+        },
+        {
+          "folder": "52-kubernetes/13-k8s-yaml-manifests",
+          "title": "Anatomy of a manifest: apiVersion, kind, metadata, spec; labels and annotations",
+          "short": "Anatomy of a manifest",
+          "summary": "Write a Pod manifest from an empty file in VS Code, add labels, annotations and a namespace, and use kubectl explain instead of guessing fields.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/14-k8s-spec-status-validate",
+          "title": "spec versus status, dry-run and diff: catch AI-invented fields before they apply",
+          "short": "spec, status and validation",
+          "summary": "Compare what you asked for with what the cluster reports, preview changes with server-side dry-run and diff, and reject an AI manifest that uses a field that does not exist.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Build clusters: local, kubeadm and versions",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/15-k8s-local-clusters",
+          "title": "kind and Minikube: multi-node local clusters and when to use which",
+          "short": "kind and Minikube",
+          "summary": "Create single and multi-node clusters with kind and Minikube, load local images, and pick the right one for each lab.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/16-k8s-kubeadm-prepare",
+          "title": "Prepare three VMs for kubeadm: containerd, swap, kernel settings and ports",
+          "short": "Prepare VMs for kubeadm",
+          "summary": "Set up the nodes a real cluster needs on local VMs: container runtime, kernel modules, swap, firewall ports and the package versions to pin.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/17-k8s-kubeadm-build",
+          "title": "Build a multi-node cluster with kubeadm, a CNI and joined workers",
+          "short": "Build with kubeadm",
+          "summary": "Initialise the control plane, install a CNI, join two workers and prove the cluster is healthy. AI reviews your checklist; the version-skew table decides.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/18-k8s-versions-plugins",
+          "title": "Versions, API deprecations and the plug-in points: CRI, CNI and CSI",
+          "short": "Versions and plug-in points",
+          "summary": "Read the support window, find deprecated APIs before an upgrade, and inspect the container runtime, network and storage plug-ins on a node.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Pods",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/19-k8s-pods",
+          "title": "Pods: single and multi-container, and why you rarely create them directly",
+          "short": "Pods",
+          "summary": "Run single and multi-container Pods, share a volume and the network between containers, and see why Deployments create Pods for you.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/20-k8s-init-sidecars",
+          "title": "Init containers and native sidecars",
+          "short": "Init containers and sidecars",
+          "summary": "Wait for a dependency with an init container and run a log shipper as a native sidecar. Then repair an init container that blocks the app from starting.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/21-k8s-pod-lifecycle",
+          "title": "Pod lifecycle: phases, restart policy, exit codes and termination",
+          "short": "Pod lifecycle",
+          "summary": "Follow a Pod from Pending to Succeeded or Failed, read restart counts and exit codes, and predict what each restart policy will do.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/22-k8s-debug-pods",
+          "title": "Debug a running Pod with kubectl debug and ephemeral containers",
+          "short": "Debug a running Pod",
+          "summary": "Attach a debug container to a minimal image, inspect processes and the network, and copy a Pod to test a fix without touching the original.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Deployments and Services",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/23-k8s-deployments",
+          "title": "Deployments and ReplicaSets: declare the app, let the controller run it",
+          "short": "Deployments",
+          "summary": "Create a Deployment for QuickNotes, read the ReplicaSet it manages and scale it up and down.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/24-k8s-rolling-updates",
+          "title": "Rolling updates, rollout history and rollback",
+          "short": "Rolling updates and rollback",
+          "summary": "Release a new version with maxSurge and maxUnavailable, read the rollout history, and roll back a release that fails. AI proposes a rollback plan; you test it.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/25-k8s-services-clusterip",
+          "title": "Services, ClusterIP and EndpointSlices: how traffic finds your Pods",
+          "short": "Services and ClusterIP",
+          "summary": "Connect the QuickNotes website to its API through a Service, see how selectors, ports and EndpointSlices fit together, and when a headless or ExternalName Service is the right tool.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/26-k8s-nodeport-loadbalancer",
+          "title": "NodePort and LoadBalancer Services on a local cluster",
+          "short": "NodePort and LoadBalancer",
+          "summary": "Expose an app outside the cluster with NodePort and with a local LoadBalancer, and learn what a cloud load balancer adds.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/27-k8s-service-no-endpoints",
+          "title": "Fix a Service with no endpoints, with AI as a checked second opinion",
+          "short": "Fix a Service with no endpoints",
+          "summary": "The website stops answering. Inspect labels, selectors and EndpointSlices, ask AI for a hypothesis from sanitised evidence, reject its unrelated change, fix the selector and prove it in the browser.",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Configuration and storage",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/28-k8s-configmaps",
+          "title": "ConfigMaps as environment variables and mounted files",
+          "short": "ConfigMaps",
+          "summary": "Move QuickNotes settings out of the image into a ConfigMap, as variables and as files, and see which changes reach a running Pod and which need a restart.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/87-dso-k8s-secrets-reality",
+          "title": "Kubernetes Secrets: Base64, etcd encryption and RBAC",
+          "short": "Kubernetes Secrets",
+          "summary": "What native Secrets protect and what they do not. Read a Secret with the wrong permissions, then fix it.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/29-k8s-config-without-credentials",
+          "title": "Configure the app without credentials in Git: Secret references and placeholders",
+          "short": "No credentials in Git",
+          "summary": "Connect QuickNotes to PostgreSQL with a Secret reference, keep only placeholders in Git, and reject an AI template that embeds a password.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/30-k8s-pv-pvc",
+          "title": "Volumes, PersistentVolumes and PersistentVolumeClaims",
+          "short": "PersistentVolumes and claims",
+          "summary": "Give the database storage that survives a Pod restart, bind a claim to a volume and see what happens when the claim is deleted.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/31-k8s-storageclasses-csi",
+          "title": "StorageClasses, dynamic provisioning, CSI and access modes",
+          "short": "StorageClasses and CSI",
+          "summary": "Provision volumes on demand, compare access modes and reclaim policies, and diagnose a claim stuck in Pending.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/32-k8s-snapshots-persistence",
+          "title": "Volume snapshots and proving that data survives",
+          "short": "Snapshots and persistence",
+          "summary": "Snapshot a volume, recreate the workload from it and prove with a test that the notes are still there.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Stateful apps, node agents and batch jobs",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/33-k8s-statefulsets",
+          "title": "StatefulSets: run PostgreSQL with stable names and storage",
+          "short": "StatefulSets",
+          "summary": "Run the QuickNotes database as a StatefulSet, see stable identities and per-replica volumes, and learn when a managed database is the better choice.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/34-k8s-daemonsets",
+          "title": "DaemonSets: one agent on every node",
+          "short": "DaemonSets",
+          "summary": "Run a log or monitoring agent on every node, limit it to some nodes and update it safely.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/35-k8s-jobs-cronjobs",
+          "title": "Jobs and CronJobs: run a task once or on a schedule",
+          "short": "Jobs and CronJobs",
+          "summary": "Run a database backup as a Job and as a CronJob, handle retries and concurrency, and check an AI-written schedule before it runs at 3 a.m. on the wrong day.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Networking, Ingress and Gateway API",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/36-k8s-pod-networking-cni",
+          "title": "Pod networking and the CNI: how every Pod gets an address",
+          "short": "Pod networking and the CNI",
+          "summary": "Follow traffic between Pods on the same and on different nodes, and compare what Flannel, Calico and Cilium each add.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/37-k8s-coredns",
+          "title": "CoreDNS and service discovery across namespaces",
+          "short": "CoreDNS and service discovery",
+          "summary": "Resolve Services by short and full names, test DNS from inside a Pod and diagnose a cross-namespace name error.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/82-dso-network-policies",
+          "title": "NetworkPolicies and default deny",
+          "short": "NetworkPolicies",
+          "summary": "Apply default-deny and allow only the flows the app needs, with a connectivity matrix before and after.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/38-k8s-ingress",
+          "title": "Ingress: host and path routing to two services",
+          "short": "Ingress",
+          "summary": "Install a maintained Ingress controller and route two hostnames and two paths to the website and the API, verified in the browser.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/39-k8s-gateway-api",
+          "title": "Gateway API: Gateways and HTTPRoutes, the successor to Ingress",
+          "short": "Gateway API",
+          "summary": "Route the same traffic with Gateway API, split it between two versions, and see why roles for platform and app teams are built in.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/71-dso-acme-cert-manager",
+          "title": "Let's Encrypt, ACME and cert-manager",
+          "short": "cert-manager",
+          "summary": "Issue certificates automatically with an Issuer, a ClusterIssuer and a Certificate, using the staging ACME server.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/40-k8s-service-mesh",
+          "title": "Service mesh essentials: when you need one, with mTLS and a traffic split",
+          "short": "Service mesh essentials",
+          "summary": "What a mesh adds and what it costs, then Istio on a training cluster: mutual TLS between services, a 90/10 canary split, retries and timeouts.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Scheduling, resources and scaling",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/41-k8s-affinity",
+          "title": "Node selectors and affinity: choose where Pods run",
+          "short": "Node selectors and affinity",
+          "summary": "Pin workloads to labelled nodes, prefer or require placement, and keep replicas apart with anti-affinity. Predict placement before you apply.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/42-k8s-taints-topology",
+          "title": "Taints, tolerations, topology spread and priority",
+          "short": "Taints and topology spread",
+          "summary": "Reserve nodes with taints, spread replicas across zones, and let important workloads pre-empt others with priority classes.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/43-k8s-requests-limits-qos",
+          "title": "Requests, limits and QoS: diagnose OOMKilled and size from evidence",
+          "short": "Requests, limits and QoS",
+          "summary": "Set CPU and memory requests and limits, read QoS classes, reproduce an OOMKilled container and choose values from measured usage, not from an AI guess.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/44-k8s-quotas-limitrange",
+          "title": "ResourceQuota and LimitRange: share a cluster fairly between teams",
+          "short": "Quotas and LimitRange",
+          "summary": "Cap what a team namespace can use, set defaults for containers that forget their limits, and see how namespaces, quotas, RBAC and policies make a cluster safe to share.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/45-k8s-hpa",
+          "title": "Horizontal Pod Autoscaler with metrics-server and a bounded load test",
+          "short": "Horizontal Pod Autoscaler",
+          "summary": "Scale QuickNotes on CPU, run a load test with a fixed ceiling and explain each scaling decision from the HPA events.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/46-k8s-vpa-keda",
+          "title": "VPA recommendations and KEDA event-driven scaling",
+          "short": "VPA and KEDA",
+          "summary": "Read VPA right-sizing advice without letting it restart Pods, then scale a worker on queue length with KEDA, down to zero.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/47-k8s-probes-shutdown",
+          "title": "Startup, readiness and liveness probes, and graceful shutdown",
+          "short": "Probes and graceful shutdown",
+          "summary": "Add the three probes to QuickNotes, see the wrong probe restart a healthy app, and stop Pods without dropping requests.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/48-k8s-pdb-drain",
+          "title": "PodDisruptionBudgets: keep the app available through a node drain",
+          "short": "Disruption budgets and drains",
+          "summary": "Drain a node during a test, watch a PodDisruptionBudget hold the line and prove with a request loop that users saw no outage.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Security: identity, policy and secrets",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/49-k8s-serviceaccounts",
+          "title": "ServiceAccounts and tokens: identities for workloads",
+          "short": "ServiceAccounts",
+          "summary": "Give each workload its own identity, see short-lived projected tokens and turn off token mounting where it is not needed.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/76-dso-rbac",
+          "title": "Authentication, authorization and RBAC",
+          "short": "RBAC",
+          "summary": "Write least-privilege Roles and bindings and check them with kubectl auth can-i before and after.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/50-k8s-securitycontext",
+          "title": "SecurityContext: non-root, read-only filesystems, capabilities and seccomp",
+          "short": "SecurityContext",
+          "summary": "Harden the QuickNotes containers step by step, and see which settings break the app and how to fix it properly.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/78-dso-pod-security",
+          "title": "Pod Security Standards and Admission",
+          "short": "Pod Security Standards",
+          "summary": "Enforce the baseline and restricted profiles per namespace and watch a privileged Pod being rejected.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/94-dso-kyverno-first",
+          "title": "Kyverno: install and your first validate policy",
+          "short": "Kyverno",
+          "summary": "Install Kyverno and enforce a validate policy: an unlabelled Deployment is rejected.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/90-dso-externalsecret-openbao",
+          "title": "ExternalSecret with OpenBao: sync, refresh and rotation",
+          "short": "External Secrets",
+          "summary": "Sync a secret from OpenBao into the cluster with External Secrets Operator, rotate it and watch the Pod pick it up.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Package and deliver: Helm, Kustomize and GitOps",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/51-k8s-helm-use",
+          "title": "Helm: install a chart, read its values and upgrade safely",
+          "short": "Using Helm",
+          "summary": "Install a public chart, find and override values, upgrade, roll back and see what Helm stores in the cluster.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/52-k8s-helm-create",
+          "title": "Write your own Helm chart: templates, helpers and values",
+          "short": "Your own Helm chart",
+          "summary": "Turn the QuickNotes manifests into a chart, use helpers and conditionals, and lint and render an AI-drafted template before it goes near a cluster.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/53-k8s-helm-oci",
+          "title": "Helm dependencies, OCI registries and chart versioning",
+          "short": "Helm dependencies and OCI",
+          "summary": "Add PostgreSQL as a dependency, push the chart to an OCI registry and version chart and app separately.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/54-k8s-kustomize",
+          "title": "Kustomize: one base, dev, staging and production overlays",
+          "short": "Kustomize overlays",
+          "summary": "Promote a configuration change through three environments without copying manifests, and compare the rendered output of each overlay.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/55-k8s-argocd-first-app",
+          "title": "Argo CD: install it and deploy the app from Git",
+          "short": "Argo CD first app",
+          "summary": "Install Argo CD, connect the repository and deploy QuickNotes from Git, then change the app with a pull request instead of kubectl.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/56-k8s-argocd-sync-drift",
+          "title": "Argo CD sync, drift and self-heal",
+          "short": "Sync, drift and self-heal",
+          "summary": "Make a manual change in the cluster, watch Argo CD report OutOfSync, and choose between alerting and self-healing. AI reviews the GitOps diff; you approve it.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/57-k8s-applicationsets-promotion",
+          "title": "ApplicationSets and promoting the same image digest across environments",
+          "short": "ApplicationSets and promotion",
+          "summary": "Generate one Application per environment and promote one immutable image digest from dev to staging to production through pull requests.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/58-k8s-argo-rollouts",
+          "title": "Progressive delivery with Argo Rollouts: canary and automatic rollback",
+          "short": "Argo Rollouts canary",
+          "summary": "Release a new version to 10% of traffic, check it against metrics, and watch a bad version roll back on its own.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Observability on Kubernetes",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/59-k8s-prometheus",
+          "title": "Prometheus on Kubernetes: cluster and application metrics",
+          "short": "Prometheus metrics",
+          "summary": "Install the Prometheus stack, scrape QuickNotes with a ServiceMonitor and query CPU, memory, restarts and request rates.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/60-k8s-grafana-alerts",
+          "title": "Grafana dashboards and Alertmanager alerts that mean something",
+          "short": "Dashboards and alerts",
+          "summary": "Build a dashboard for the app, write an alert on a real symptom and route it, then silence it properly during maintenance.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/61-k8s-logs-traces",
+          "title": "Logs with Fluent Bit and Loki, traces with OpenTelemetry",
+          "short": "Logs and traces",
+          "summary": "Collect container logs, query them by label, and follow one slow request across the website, the API and the database.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/62-k8s-diagnose-with-evidence",
+          "title": "Diagnose an incident from metrics, logs and traces, with AI hypotheses checked",
+          "short": "Diagnose with evidence",
+          "summary": "A latency spike in a training cluster: collect evidence, let AI summarise sanitised data and propose causes, then confirm or reject each one against the signals.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Cluster operations: upgrades, backup and extensions",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/63-k8s-kubeadm-upgrade",
+          "title": "Upgrade a kubeadm cluster one minor version, node by node",
+          "short": "Upgrade with kubeadm",
+          "summary": "Check deprecated APIs, upgrade the control plane, then drain, upgrade and return each worker. An AI-drafted runbook is tested on a disposable cluster first.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/64-k8s-etcd-backup",
+          "title": "etcd backup and restore, and control-plane certificates",
+          "short": "etcd backup and certificates",
+          "summary": "Snapshot etcd, restore it to recover deleted resources, renew certificates before they expire, and what a highly available control plane changes.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/65-k8s-velero",
+          "title": "Back up and restore namespaces and volumes with Velero",
+          "short": "Velero",
+          "summary": "Back up a namespace with its volumes, delete it and restore it, and measure how long recovery really takes.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/66-k8s-crds-operators",
+          "title": "Custom resources and operators: extend the API, watch a controller reconcile",
+          "short": "CRDs and operators",
+          "summary": "Create a CustomResourceDefinition, run a small controller that reconciles it and see why operators run databases and certificates for you.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/67-k8s-admission-policies",
+          "title": "Admission control: ValidatingAdmissionPolicy and webhooks",
+          "short": "Admission control",
+          "summary": "Reject a bad configuration with a built-in CEL policy, see where webhooks fit, and repair a resource the policy turned away.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Kubernetes on AWS: Amazon EKS",
+      "lessons": [
+        {
+          "folder": "41-devsecops-aws/01-dsa-training-account",
+          "title": "Your AWS training account, safely: budgets, MFA and cleanup",
+          "short": "Your AWS training account",
+          "summary": "Set budgets, MFA and a cleanup habit before any cloud lab.",
+          "planned": true
+        },
+        {
+          "folder": "16-cloud-labs/01-cloud-cli-setup-live",
+          "title": "Set up the AWS and Azure CLI for the labs",
+          "short": "AWS and Azure CLI",
+          "summary": "A least-privilege user, the AWS CLI with the key stored safely, and the Azure CLI signed in, with budget alerts and clean-up. Watch the part for your cloud."
+        },
+        {
+          "folder": "52-kubernetes/68-k8s-eks-terraform",
+          "title": "Create an EKS cluster with Terraform: VPC, node group and kubectl access",
+          "short": "EKS with Terraform",
+          "summary": "Build a small EKS cluster from readable Terraform, review the plan for cost and identity with AI, connect kubectl with an access entry and check the hourly cost.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/69-k8s-eks-ecr-deploy",
+          "title": "Push to ECR and deploy the app on EKS behind a load balancer",
+          "short": "ECR and deploy on EKS",
+          "summary": "Push the QuickNotes image to ECR, deploy it with the same chart, expose it with the AWS Load Balancer Controller and open it in the browser.",
+          "planned": true
+        },
+        {
+          "folder": "41-devsecops-aws/22-dsa-pod-identity-irsa",
+          "title": "EKS Pod Identity vs IRSA",
+          "short": "EKS Pod Identity",
+          "summary": "Give Pods least-privilege AWS access: a Pod reads one S3 prefix only.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/70-k8s-eks-storage-karpenter",
+          "title": "EBS CSI storage, Karpenter nodes and a complete teardown",
+          "short": "EBS, Karpenter and teardown",
+          "summary": "Give the database an EBS volume, let Karpenter add and remove nodes as load changes (and how it differs from the Cluster Autoscaler), then destroy everything and prove nothing is left billing.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Kubernetes on Azure: AKS",
+      "lessons": [
+        {
+          "folder": "42-devsecops-azure/01-dsz-training-account",
+          "title": "Your Azure training account, safely: budgets, MFA and cleanup",
+          "short": "Your Azure training account",
+          "summary": "Set budgets, MFA and a cleanup habit before any cloud lab.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/71-k8s-aks-terraform",
+          "title": "Create an AKS cluster with Terraform: network, node pool and kubectl access",
+          "short": "AKS with Terraform",
+          "summary": "Build a small AKS cluster from readable Terraform, review the plan with AI, connect kubectl with Entra ID and check the hourly cost.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/72-k8s-aks-acr-deploy",
+          "title": "Push to ACR and deploy the app on AKS with managed ingress",
+          "short": "ACR and deploy on AKS",
+          "summary": "Push the image to Azure Container Registry, attach it to the cluster, deploy with the same chart and expose it through managed ingress.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/73-k8s-aks-workload-identity",
+          "title": "Workload Identity and Key Vault secrets on AKS",
+          "short": "Workload Identity and Key Vault",
+          "summary": "Let the app read a Key Vault secret through Workload Identity with no stored credentials, and check the assumptions an AI review made.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/74-k8s-aks-storage-teardown",
+          "title": "Azure Disk storage, cluster autoscaler and a complete teardown",
+          "short": "Azure Disk and teardown",
+          "summary": "Give the database an Azure Disk, scale nodes with the cluster autoscaler, then delete the resource group and prove nothing is left billing.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI workloads on Kubernetes",
+      "lessons": [
+        {
+          "folder": "26-llmops/04-llmops-04-project1-ollama-app",
+          "title": "Recap: a local LLM chatbot with Ollama, switched to the cloud by config",
+          "short": "The starter chatbot",
+          "summary": "The small chatbot this module runs on Kubernetes: Docker Compose, a local model in Ollama, and a cloud model by changing only configuration."
+        },
+        {
+          "folder": "52-kubernetes/75-k8s-deploy-chatbot",
+          "title": "Deploy the chatbot on Kubernetes: model endpoint, Secrets and a rollback",
+          "short": "Deploy the chatbot",
+          "summary": "Run the chatbot as a Deployment, keep the model endpoint and key in configuration and a Secret, verify it in the browser, release version 2 and roll it back.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/76-k8s-ollama-in-cluster",
+          "title": "Serve a small model in the cluster with Ollama: storage and resource sizing",
+          "short": "Ollama in the cluster",
+          "summary": "Run a small CPU model in the cluster, cache it on a volume, size requests from measured usage and compare latency with the hosted endpoint.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/77-k8s-gpu-scheduling",
+          "title": "GPUs on Kubernetes: device plugins, scheduling and cost (optional)",
+          "short": "GPUs on Kubernetes",
+          "summary": "How GPU nodes are exposed and scheduled, how to keep other Pods off them and what they cost. Watch-only unless you choose a paid cloud GPU; a CPU path is provided.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/78-k8s-observe-ai-app",
+          "title": "Observe and scale the AI app: latency, errors, tokens and a fallback",
+          "short": "Observe and scale the AI app",
+          "summary": "Dashboard latency, errors and token use, scale within a fixed ceiling, then break the model endpoint and watch the fallback keep users answered.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI-assisted Kubernetes operations",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/79-k8s-ai-diagnostics",
+          "title": "A read-only diagnostics assistant fed with sanitised events and logs",
+          "short": "Read-only diagnostics assistant",
+          "summary": "Collect events and logs, remove names and secrets, and ask AI for evidence-based hypotheses. Compare with your own diagnosis and catch the answer it gets wrong.",
+          "planned": true
+        },
+        {
+          "folder": "21-claude-code/03-cc2-claude-folder-live",
+          "title": "Set an AI coding agent's permissions and project settings",
+          "short": "Agent permissions",
+          "summary": "Global and project settings for a coding agent, what goes into Git, and a live proof that a deny rule blocks a command. The basis for safe cluster access."
+        },
+        {
+          "folder": "16-cloud-labs/09-k8s-doctor-live",
+          "title": "Example: an AI agent that fixes Kubernetes workloads with your approval",
+          "short": "Kubernetes doctor agent",
+          "summary": "An agent scans a namespace, finds broken workloads and fixes them one at a time only after you approve, then verifies and writes a report."
+        },
+        {
+          "folder": "05-agents-rag-ideas/21-r10-kagent-explained",
+          "title": "AI agents inside Kubernetes with kagent",
+          "short": "kagent",
+          "summary": "kagent runs AI agents as Kubernetes resources, deployed with kubectl and Helm, limited by RBAC and approvals."
+        },
+        {
+          "folder": "52-kubernetes/80-k8s-ai-runbooks-gitops",
+          "title": "AI incident summaries, runbooks and review-only GitOps fixes",
+          "short": "AI runbooks and GitOps fixes",
+          "summary": "Let AI draft an incident summary and a runbook, test the runbook on a disposable cluster, and reject an unsafe remediation pull request before it merges.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Troubleshooting Kubernetes",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/81-k8s-troubleshooting-method",
+          "title": "A troubleshooting method, then the four common Pod failures",
+          "short": "Troubleshooting method and Pods",
+          "summary": "Work from symptom to evidence to cause, then fix the four Pod failures you will meet most: crash loops, pull errors, Pending and OOMKilled.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/82-k8s-troubleshoot-network",
+          "title": "Troubleshoot networking: endpoints, ports, DNS, policies, Ingress and TLS",
+          "short": "Troubleshoot networking",
+          "summary": "Find the broken link between user and Pod: wrong targetPort, DNS failure, a blocking NetworkPolicy, a 502 or 503 at the gateway and an expired training certificate.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/83-k8s-troubleshoot-storage-scheduling",
+          "title": "Troubleshoot storage and scheduling: pending claims, mounts, taints and capacity",
+          "short": "Troubleshoot storage and scheduling",
+          "summary": "Fix a claim stuck in Pending, a failed mount, a wrong StorageClass or access mode, and Pods that cannot be placed for CPU, taints or affinity.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/84-k8s-troubleshoot-security-delivery",
+          "title": "Troubleshoot RBAC, Secrets, admission, Helm and Argo CD failures",
+          "short": "Troubleshoot security and delivery",
+          "summary": "Diagnose a forbidden error, a missing Secret, an admission rejection, a Helm template failure, an OutOfSync application and a registry permission error.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/85-k8s-troubleshoot-nodes",
+          "title": "Troubleshoot nodes and the control plane: NotReady, pressure, kubelet and etcd",
+          "short": "Troubleshoot nodes",
+          "summary": "Recover a NotReady node, disk and memory pressure, a stopped kubelet, an unreachable API server and an unhealthy etcd member on a disposable kubeadm cluster.",
+          "planned": true
+        },
+        {
+          "folder": "28-k9s/07-k9s-07-troubleshooting",
+          "title": "Troubleshoot Kubernetes with K9s",
+          "short": "Troubleshoot with K9s",
+          "summary": "Investigate crash loops, image pull errors, Pending Pods, failing probes, a stuck rollout and a Service with no endpoints in K9s, and verify each fix. From the free K9s Masterclass."
+        },
+        {
+          "folder": "52-kubernetes/86-k8s-challenge-bank",
+          "title": "The broken-cluster challenge bank: practise on your own",
+          "short": "Challenge bank",
+          "summary": "How to use the downloadable set of broken-cluster scenarios: reset a scenario, solve it with hints only when needed, check your fix with the tests and compare with the solution.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Capstone projects and final assessment",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/87-k8s-capstone-self-managed",
+          "title": "Capstone 1: a self-managed platform with kubeadm, recovery and an upgrade",
+          "short": "Capstone: self-managed platform",
+          "summary": "Build a multi-node cluster with networking, storage, RBAC and backups, deploy the app, upgrade the cluster and prove the workload recovers from a failure.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/88-k8s-capstone-cloud-gitops",
+          "title": "Capstone 2: a GitOps platform on EKS or AKS with policy, monitoring and teardown",
+          "short": "Capstone: cloud GitOps platform",
+          "summary": "On the cloud of your choice: Terraform cluster, workload identity, ingress with TLS, Argo CD promotion, policies, alerts, an injected failure and a full teardown.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/89-k8s-capstone-ai-platform",
+          "title": "Capstone 3: an AI app on Kubernetes with GitOps, limits and recovery",
+          "short": "Capstone: AI platform",
+          "summary": "Deploy the chatbot with GitOps, scoped identity, monitoring, bounded scaling and cost limits, diagnose a simulated failure and document where AI helped and how you verified it.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/90-k8s-final-assessment",
+          "title": "Final assessment",
+          "short": "Final assessment",
+          "summary": "Check your knowledge across the whole course, with an explanation for every answer, and a practical scenario to solve on a broken cluster.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/91-k8s-interview-next-steps",
+          "title": "Kubernetes interview preparation and your next courses",
+          "short": "Interview prep and next steps",
+          "summary": "Practise explaining your capstones and common interview scenarios, plan continued practice, and see which DEL courses build on this one.",
+          "planned": true
+        }
+      ]
+    }
+  ]
+}
