@@ -4,11 +4,11 @@
   "environments": {
     "staging": {
       "apiUrl": "https://staging.ai-devopseasylearning.com/api",
-      "priceCents": 14999
+      "priceCents": 9999
     },
     "production": {
       "apiUrl": "https://ai-devopseasylearning.com/api",
-      "priceCents": 14999
+      "priceCents": 9999
     }
   },
   "provider": "DevOps Easy Learning",
@@ -49,7 +49,7 @@
       "Optional: an AI assistant account; a free or local model works for every lab",
       "No previous Kubernetes experience needed"
     ],
-    "priceCents": 14999,
+    "priceCents": 9999,
     "comingSoon": true,
     "share": {
       "template": "kubernetes"
