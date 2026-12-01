@@ -35,6 +35,7 @@
     "level": "beginner",
     "language": "en",
     "categorySlug": "cloud-engineering",
+    "cover": "blueprint-cloud-aws",
     "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
@@ -57,7 +58,10 @@
       "An AI assistant is optional: every AI step has a manual path"
     ],
     "priceCents": 9999,
-    "comingSoon": true
+    "comingSoon": true,
+    "share": {
+      "template": "aws"
+    }
   },
   "sections": [
     {

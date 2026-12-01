@@ -52,3 +52,4 @@ prices and covers). Never touch other courses' plans. Commit only your own new f
   Cloud Engineering on AWS, Cloud Engineering on Azure $99.99 (9999) each; Bash & Python Automation $79.99 (7999).
   Applied by the coordinator after the plans are written (agents leave priceCents null).
 - No videos, scripts or content requests until the owner's go-ahead (video coordinator told 2026-12-01).
+- 2026-12-01 owner approved the review page https://claude.ai/artifact/WoPW1SGPerFzWCVSFvrVqT ("looks good"): covers (night-blueprint, branch feat/masterclass-covers), the five new topics, reuse of planned shared lessons (courses launch only after those are recorded), one small lab app per course, CKA/CKAD/CKS as separate prep courses later.

@@ -26,6 +26,7 @@
     "level": "beginner",
     "language": "en",
     "categorySlug": "cicd-gitops",
+    "cover": "blueprint-cicd-gitops",
     "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
@@ -46,7 +47,10 @@
       "Optional: an AI assistant; every AI step has a manual path"
     ],
     "priceCents": 9999,
-    "comingSoon": true
+    "comingSoon": true,
+    "share": {
+      "template": "devops"
+    }
   },
   "sections": [
     {

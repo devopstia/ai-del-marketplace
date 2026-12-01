@@ -26,6 +26,7 @@
     "level": "beginner",
     "language": "en",
     "categorySlug": "kubernetes",
+    "cover": "blueprint-kubernetes",
     "taughtBy": "Tia",
     "quizzes": "from-captions",
     "assessmentsDir": "52-kubernetes/assessments",
@@ -50,7 +51,10 @@
       "No previous Kubernetes experience needed"
     ],
     "priceCents": 14999,
-    "comingSoon": true
+    "comingSoon": true,
+    "share": {
+      "template": "kubernetes"
+    }
   },
   "related": [
     {

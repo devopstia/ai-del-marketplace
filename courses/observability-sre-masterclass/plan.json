@@ -26,6 +26,7 @@
     "level": "beginner",
     "language": "en",
     "categorySlug": "observability-sre",
+    "cover": "blueprint-observability-sre",
     "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
@@ -50,7 +51,10 @@
     ],
     "priceCents": 9999,
     "comingSoon": true,
-    "assessmentsDir": "55-observability-sre/assessments"
+    "assessmentsDir": "55-observability-sre/assessments",
+    "share": {
+      "template": "devops"
+    }
   },
   "sections": [
     {

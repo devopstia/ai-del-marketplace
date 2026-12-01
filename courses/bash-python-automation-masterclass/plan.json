@@ -24,6 +24,7 @@
     "level": "beginner",
     "language": "en",
     "categorySlug": "scripting-automation",
+    "cover": "blueprint-scripting",
     "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
@@ -47,7 +48,10 @@
     ],
     "priceCents": 7999,
     "comingSoon": true,
-    "assessmentsDir": "59-bash-python/assessments"
+    "assessmentsDir": "59-bash-python/assessments",
+    "share": {
+      "template": "automation"
+    }
   },
   "sections": [
     {

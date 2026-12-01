@@ -24,6 +24,7 @@
     "level": "beginner",
     "language": "en",
     "categorySlug": "containers",
+    "cover": "blueprint-containers",
     "taughtBy": "Tia",
     "quizzes": "from-captions",
     "objectives": [
@@ -45,7 +46,10 @@
     ],
     "priceCents": 9999,
     "comingSoon": true,
-    "assessmentsDir": "53-docker/assessments"
+    "assessmentsDir": "53-docker/assessments",
+    "share": {
+      "template": "devops"
+    }
   },
   "sections": [
     {
