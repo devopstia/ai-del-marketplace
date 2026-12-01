@@ -39,7 +39,9 @@
     "17-cloud-ai/03-choosing-ai-service": "c0af5586-5707-4c74-acc1-f6739a1998f9",
     "16-cloud-labs/03-azure-foundry-model-live": "a937eca0-9efb-43c2-aca2-35890460af1a",
     "02-ai-foundations/04-tm4-talking-to-a-model": "ad5bc78a-93ef-4378-91e5-cc9031c41a44",
-    "47-prep-ai-901/02-p901-format-registration-resources": "5686002c-7c41-4fd3-b686-936456528061"
+    "47-prep-ai-901/02-p901-format-registration-resources": "5686002c-7c41-4fd3-b686-936456528061",
+    "47-prep-ai-901/00-p901-cert-and-audience": "b82f6372-9014-419f-b6e5-afa07fae2802",
+    "47-prep-ai-901/03-p901-course-map": "f79a24c9-a4b8-42dd-9bca-818156b6bda3"
   },
   "articles": {},
   "files": {
@@ -54,6 +56,54 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/19776622-6534-4733-beea-663d31267f75/exam-format-scoring-registration-and-the-official-preparation-resources-slides.pdf",
       "name": "exam-format-scoring-registration-and-the-official-preparation-resources-slides.pdf",
       "at": "2026-11-30T22:28:43.807Z"
+    },
+    "80c9737d5c18ba63146dac9b6ffac6b2c28f57c75eb9efc84ff80aa24a877d2a": {
+      "kind": "video",
+      "assetId": "f88ae110-cc67-4172-9027-eaee5e1f694c",
+      "name": "the-certification-and-who-it-is-for-on-the-official-certification-page.mp4",
+      "at": "2026-12-01T02:45:26.518Z"
+    },
+    "ca0a96a92d8889be7ad6d7fc6df6f0ebe65ce8c72f9999cd554b3bcc0657693b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/fa7996eb-f1d0-4ad8-aea4-1bfee59fe687/the-certification-and-who-it-is-for-on-the-official-certification-page-slides.pdf",
+      "name": "the-certification-and-who-it-is-for-on-the-official-certification-page-slides.pdf",
+      "at": "2026-12-01T02:45:27.382Z"
+    },
+    "70a113182292363150533f27fc304cb90b1e3e59c4df269d54029096a70f0092": {
+      "kind": "video",
+      "assetId": "34e71ea2-decb-4a42-89e4-c5a80042c962",
+      "name": "exam-format-scoring-registration-and-the-official-preparation-resources.mp4",
+      "at": "2026-12-01T02:45:47.823Z"
+    },
+    "e0a9e392cf14c2cdcd5c367e90e97381afbeba325eb1b8645a6a072b30b2940f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/ad90e05b-2c34-48c4-8245-6bebf318539d/exam-format-scoring-registration-and-the-official-preparation-resources-slides.pdf",
+      "name": "exam-format-scoring-registration-and-the-official-preparation-resources-slides.pdf",
+      "at": "2026-12-01T02:45:48.924Z"
+    },
+    "fc44258a5171835790a9ae2d0a96730434f6fc6e171b33afcf7a89bf7c645a38": {
+      "kind": "video",
+      "assetId": "f3ca2b2c-0da8-479d-bb28-e9c089af3134",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist.mp4",
+      "at": "2026-12-01T02:46:11.086Z"
+    },
+    "e13e85a59ea4bfcbc77808e7540b1207d599cedc51fab9e43954c02b835bd07a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/588b0b2f-caac-4b2e-a27d-5153eb680a5c/how-this-course-maps-to-every-official-objective-your-checklist-slides.pdf",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist-slides.pdf",
+      "at": "2026-12-01T02:46:12.081Z"
+    },
+    "d3002b882f2a8ca2b1e980c5737790500ff05236f979d6fdb30f6e94505e136a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/2008df60-8bf0-4c7a-a051-19d9802801d0/how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-a4.pdf",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-a4.pdf",
+      "at": "2026-12-01T02:46:12.349Z"
+    },
+    "b8283a727c565dc0e7baf7b56a2888c6d8107a24aca8123d9f7ff3ba3e7e58e7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/41604d49-2c6a-4332-a929-e817ee9e051f/how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-letter.pdf",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-letter.pdf",
+      "at": "2026-12-01T02:46:12.623Z"
     }
   },
   "courseId": "b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6",
@@ -63,7 +113,10 @@
     "a81d0abd-4e95-4745-a588-23c043f83d84": "6fd68038921c9d50250d3b4878d92d601d2de0970608e9485d845ed823fb43ae",
     "5830c066-fdc9-4fe7-9d8b-846c45c82d49": "85bc372b2029cb85f0189427ce0e4da380baea1ea1bdcea25ac04cf73ba6a573",
     "8e78cb0d-be51-466d-8fbe-0d399d0f9e97": "fdd16d0aad87ac54ffdd93843bdfa0eb31ddbc1578399d54f1908fdf1d16256e",
-    "568945d4-51cb-41ee-be60-a53773140711": "fd7887bb4c8532eca85f3ce5e4f97d301a1e7d9d244a3fcd359f3ccb6fc2d958"
+    "568945d4-51cb-41ee-be60-a53773140711": "fd7887bb4c8532eca85f3ce5e4f97d301a1e7d9d244a3fcd359f3ccb6fc2d958",
+    "f88ae110-cc67-4172-9027-eaee5e1f694c": "e85de05004f3b60fba26f32f74f0ff33071418da11923dbd6951944f3067675a",
+    "34e71ea2-decb-4a42-89e4-c5a80042c962": "7b6735fa75197237fe7f2e19396c8ee4bfb3f1db3b6d0939c1b7ec1736f605c3",
+    "f3ca2b2c-0da8-479d-bb28-e9c089af3134": "97445ea3bdb915b0c965f94e21c3886803164ffd25875d88c613a4f3976ef07a"
   },
   "resources": {
     "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
@@ -72,7 +125,11 @@
     "16-cloud-labs/03-azure-foundry-model-live#slides": "82595dbc226820a053fe73aff899e9cb8e509c3b998d69cff83488a3968e7334",
     "16-cloud-labs/03-azure-foundry-model-live#labs": "133da56ff9c3d19996341053cfefbc0012b656112c21e519ad186449c26f2b98",
     "02-ai-foundations/04-tm4-talking-to-a-model#slides": "d0f292fa1aa29c4b0ee9f5b0b4a847a739c3c25cb6bf2f7e0a075b5daf121853",
-    "47-prep-ai-901/02-p901-format-registration-resources#slides": "3aae9e4ffedc956f340c7f945cca94a816de9c4e36637e2e8a53c03a79d7798a"
+    "47-prep-ai-901/02-p901-format-registration-resources#slides": "e0a9e392cf14c2cdcd5c367e90e97381afbeba325eb1b8645a6a072b30b2940f",
+    "47-prep-ai-901/00-p901-cert-and-audience#slides": "ca0a96a92d8889be7ad6d7fc6df6f0ebe65ce8c72f9999cd554b3bcc0657693b",
+    "47-prep-ai-901/03-p901-course-map#slides": "e13e85a59ea4bfcbc77808e7540b1207d599cedc51fab9e43954c02b835bd07a",
+    "47-prep-ai-901/03-p901-course-map#extra:Objective Checklist (PDF, A4)": "d3002b882f2a8ca2b1e980c5737790500ff05236f979d6fdb30f6e94505e136a",
+    "47-prep-ai-901/03-p901-course-map#extra:Objective Checklist (PDF, Letter)": "b8283a727c565dc0e7baf7b56a2888c6d8107a24aca8123d9f7ff3ba3e7e58e7"
   },
   "quizFiles": {
     "02-ai-foundations/01-tm1-big-words": "e1152cbc5183bb6a9c4695c8d7cc4a7ef9b0bbc167243dedaa0ab85174fbe65c",
@@ -80,14 +137,16 @@
     "17-cloud-ai/03-choosing-ai-service": "90f0eed183d0b1e8c1d2e47ae68e987bb2133452e9c1346f5387bab9fb86b662",
     "16-cloud-labs/03-azure-foundry-model-live": "575eb76578a22184c0e875c2c8833b89d067cb8c43fc84ba64e111e39bbc2927",
     "02-ai-foundations/04-tm4-talking-to-a-model": "1a9738ce0994b3d5c389ae3376090aff527c81f42ce79cc422279831b17ef6b1",
-    "47-prep-ai-901/02-p901-format-registration-resources": "39a07079ac6bf62bc2759dfa2ff5bbb48c9f5d75d25b8c8da72b6f59995c0809",
+    "47-prep-ai-901/02-p901-format-registration-resources": "fd4da1e4336d7657dec0c3bb6aeaecc40d91217abcbce9cf7994bf2839c1a54b",
     "47-prep-ai-901/mock-exams/mock-1": "af8ae7de941de1af403fb7a4a43fca650a7c686fe04183eb184c4f2cbe1e4f25",
     "47-prep-ai-901/mock-exams/mock-2": "80cbd834fe4ccb4743267ad7af0eefd2d56168ec3069a7f82cf1c25349b72443",
     "47-prep-ai-901/mock-exams/mock-3": "a102900711932d6b15959a153d494d732eec80b2c4fa735b7a6e0da7bbb3798e",
     "47-prep-ai-901/mock-exams/mock-4": "7e0d11a20f78b026eb54fae404685c6f2f5ea0b882df9f88d78b3bec242b379e",
     "47-prep-ai-901/mock-exams/random-practice": "88c259a7d58c06325811424da641c089921ca95370a8eef0fae8b50fbfdcf202",
     "assessment:module-1": "33364d5ee2324cba90d7f3a5d78964c9eb0fcef3a2172a1ba020bac8fe03664e",
-    "assessment:module-2": "b8089025e2ad642aeb7a343cc7a03cd640c393c3c1db51aa514e4de0596123ea"
+    "assessment:module-2": "b8089025e2ad642aeb7a343cc7a03cd640c393c3c1db51aa514e4de0596123ea",
+    "47-prep-ai-901/00-p901-cert-and-audience": "3f92a8edcad8fb20014c083b3e9c643b5640cb4cd50832a031c057f187a54112",
+    "47-prep-ai-901/03-p901-course-map": "a5be6522354ab342879040ba7a720a108f220645c277eb1b7ddf2d52aef76bc3"
   },
   "assessments": {
     "module-1": "deaadc67-912d-4800-9a65-835c3e63b7e3",

@@ -157,15 +157,16 @@
     "e26b0de0-325d-4471-be75-6798f65346d2": "4e09c2649938ca6589e71ce555fcdd06e2bb7af0bdc519db2b8cc3e82302b733",
     "99968414-a228-452c-b807-7dc464c950c9": "27ca7223e27e1fb46573088363c4be00825e34e3b31e18259564a91e403f8f9a",
     "092276b5-36f1-4ce1-95ec-f6f5e01916c2": "94e6c7c2aca104893db3603bb88a98e4947874a3da055b14273ff5743b0c7632",
-    "b33b4922-46a6-4ce7-81d0-bac768d433c3": "4d59b1dde17233bbc1f725c31c0c200a3a6b7e18441e3b4d66ce5f5f99ffcc48"
+    "b33b4922-46a6-4ce7-81d0-bac768d433c3": "4d59b1dde17233bbc1f725c31c0c200a3a6b7e18441e3b4d66ce5f5f99ffcc48",
+    "a843652d-c0c6-4fe7-84fc-83e1c56bcf0a": "9cfba9edcc94ff1f8f8f3f69e9b77cefea556f861e635349e9fe6cacb4445923"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
     "27-terraform-shared/01-tf-click-ops-to-code#labs": "5991f7c9b841b2a00d057bd34fa05a9d5e2dc187c460ca615821e854e87c5843",
     "27-terraform-shared/02-tf-what-is-iac#slides": "ac3da9e74fccd32dc918c797c3d349ce2397a76f85d603130662d42c398b2de8",
     "27-terraform-shared/02-tf-what-is-iac#labs": "405aeb8eceb2c93cb618b9b117d713ec59c7c8855c5e8c2ed30bfbe680435e18",
-    "27-terraform-shared/03-tf-iac-tools-compared#slides": "7efadafa8eaa9e8f3c670f57fa06f2eee8c4d3dc6f558daff83b3c395d0cf328",
-    "27-terraform-shared/03-tf-iac-tools-compared#labs": "6bbed63d75a8d053a79b227008ba0f255fc3da570f95071cd009003160d3037d",
+    "27-terraform-shared/03-tf-iac-tools-compared#slides": "ac9bbb5c814b4ffecfdd82bd3ddd5f4a7ee5ef9622906dbf8c42f542a277943f",
+    "27-terraform-shared/03-tf-iac-tools-compared#labs": "f553a4b55d3fa55e6f4b6a0dd009b702615cbcbf5f705d97c079134585e1cfc8",
     "27-terraform-shared/04-tf-vs-code-terraform-extensions#slides": "d5dd94c63132a8c6378c8258f5b429a118486a7a97725f876942c6a271464402",
     "27-terraform-shared/04-tf-vs-code-terraform-extensions#labs": "fe15b01bce4f5b13cbbdf47a1770347d941cedbaa31b38013fa1d2023817256c",
     "27-terraform-shared/05-tf-install-terraform-right-way#slides": "65fe3ab1502f3e09fdf25cc976057c11c7057d62073e75767c8bf15a078022a0",

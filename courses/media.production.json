@@ -4340,6 +4340,244 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure"
       ]
+    },
+    "d84bbc4736cf58e49eed995c56a2116cb9cd6cad237ef3058bdc5ad0c369b89c": {
+      "kind": "video",
+      "assetId": "a843652d-c0c6-4fe7-84fc-83e1c56bcf0a",
+      "name": "iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi.mp4",
+      "at": "2026-12-01T02:44:38.510Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "ac9bbb5c814b4ffecfdd82bd3ddd5f4a7ee5ef9622906dbf8c42f542a277943f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/afb4a50c-70b2-4095-8320-63f1fd90d178/iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi-slides.pdf",
+      "name": "iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi-slides.pdf",
+      "at": "2026-12-01T02:44:39.516Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "f553a4b55d3fa55e6f4b6a0dd009b702615cbcbf5f705d97c079134585e1cfc8": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/b63616f0-cad1-4fa1-9efe-66d6ef5d1305/iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi-lab.zip",
+      "name": "iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi-lab.zip",
+      "at": "2026-12-01T02:44:39.998Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "80c9737d5c18ba63146dac9b6ffac6b2c28f57c75eb9efc84ff80aa24a877d2a": {
+      "kind": "video",
+      "assetId": "f88ae110-cc67-4172-9027-eaee5e1f694c",
+      "name": "the-certification-and-who-it-is-for-on-the-official-certification-page.mp4",
+      "at": "2026-12-01T02:45:26.521Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "ca0a96a92d8889be7ad6d7fc6df6f0ebe65ce8c72f9999cd554b3bcc0657693b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/fa7996eb-f1d0-4ad8-aea4-1bfee59fe687/the-certification-and-who-it-is-for-on-the-official-certification-page-slides.pdf",
+      "name": "the-certification-and-who-it-is-for-on-the-official-certification-page-slides.pdf",
+      "at": "2026-12-01T02:45:27.385Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "70a113182292363150533f27fc304cb90b1e3e59c4df269d54029096a70f0092": {
+      "kind": "video",
+      "assetId": "34e71ea2-decb-4a42-89e4-c5a80042c962",
+      "name": "exam-format-scoring-registration-and-the-official-preparation-resources.mp4",
+      "at": "2026-12-01T02:45:47.825Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "e0a9e392cf14c2cdcd5c367e90e97381afbeba325eb1b8645a6a072b30b2940f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/ad90e05b-2c34-48c4-8245-6bebf318539d/exam-format-scoring-registration-and-the-official-preparation-resources-slides.pdf",
+      "name": "exam-format-scoring-registration-and-the-official-preparation-resources-slides.pdf",
+      "at": "2026-12-01T02:45:48.939Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "fc44258a5171835790a9ae2d0a96730434f6fc6e171b33afcf7a89bf7c645a38": {
+      "kind": "video",
+      "assetId": "f3ca2b2c-0da8-479d-bb28-e9c089af3134",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist.mp4",
+      "at": "2026-12-01T02:46:11.089Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "e13e85a59ea4bfcbc77808e7540b1207d599cedc51fab9e43954c02b835bd07a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/588b0b2f-caac-4b2e-a27d-5153eb680a5c/how-this-course-maps-to-every-official-objective-your-checklist-slides.pdf",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist-slides.pdf",
+      "at": "2026-12-01T02:46:12.083Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "d3002b882f2a8ca2b1e980c5737790500ff05236f979d6fdb30f6e94505e136a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/2008df60-8bf0-4c7a-a051-19d9802801d0/how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-a4.pdf",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-a4.pdf",
+      "at": "2026-12-01T02:46:12.351Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "b8283a727c565dc0e7baf7b56a2888c6d8107a24aca8123d9f7ff3ba3e7e58e7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/41604d49-2c6a-4332-a929-e817ee9e051f/how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-letter.pdf",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-letter.pdf",
+      "at": "2026-12-01T02:46:12.624Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "9046e2e63c7a34a95d76a73eb99d3a9db8b4566944ef3809b0313fb8de38c1c0": {
+      "kind": "video",
+      "assetId": "d359d35d-aaec-4821-b3a6-451368a96316",
+      "name": "encryption-hashing-and-encoding-three-different-things.mp4",
+      "at": "2026-12-01T02:46:53.096Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "47669ad29ce15413cc72b616c9101d807dc4b4a02bb0ec2a747838cdc2abf766": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/1a57fe78-8065-4be9-8944-1e22311233a9/encryption-hashing-and-encoding-three-different-things-slides.pdf",
+      "name": "encryption-hashing-and-encoding-three-different-things-slides.pdf",
+      "at": "2026-12-01T02:46:54.241Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "eee008a5610b96783699b4d3483372aaeddc4a90471685d87273018f38077de6": {
+      "kind": "video",
+      "assetId": "ac4749ec-e048-434d-9c59-5e41b14fe13f",
+      "name": "the-padlock-in-your-browser-https-and-certificates.mp4",
+      "at": "2026-12-01T02:47:41.873Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "c6f28e162db480094af92c13dee0db873e23682211e7d5313a8734f6a6d64723": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/8e5738d3-f7be-427d-b7c8-74919d850e49/the-padlock-in-your-browser-https-and-certificates-slides.pdf",
+      "name": "the-padlock-in-your-browser-https-and-certificates-slides.pdf",
+      "at": "2026-12-01T02:47:43.039Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "e4cc0b8a8198face2a26e1a728e510b63d0d51f3fdaf816fcac6fe7f6b98638f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/fcf11e3b-9f14-4e30-83e5-fbb3454bee61/the-padlock-in-your-browser-https-and-certificates-https-reference-card-pdf-a4.pdf",
+      "name": "the-padlock-in-your-browser-https-and-certificates-https-reference-card-pdf-a4.pdf",
+      "at": "2026-12-01T02:47:43.373Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "81a559bfbc4962cfda8b325e4e1c0dfa6cc48af9d984a3aafcd9d586d8afe59d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/7715cc18-3ba2-4f9a-a8f4-378abdeb800d/the-padlock-in-your-browser-https-and-certificates-https-reference-card-pdf-letter.pdf",
+      "name": "the-padlock-in-your-browser-https-and-certificates-https-reference-card-pdf-letter.pdf",
+      "at": "2026-12-01T02:47:43.651Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "ea0c38f7a022f8953d4c4c55bd36ff6f7b89bc7e6f6803ebf9f67983d7db6621": {
+      "kind": "video",
+      "assetId": "852344ae-f398-45bb-9126-f442b30ad240",
+      "name": "passwords-secret-keys-and-tokens-why-they-must-never-be-shared.mp4",
+      "at": "2026-12-01T02:48:33.208Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "20bf19863f243a58259bd28c1ae58422a42b2917ebc232e3ff3f584f82f46126": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/8be81292-5b14-4b6c-ad59-c6cae9e37b00/passwords-secret-keys-and-tokens-why-they-must-never-be-shared-slides.pdf",
+      "name": "passwords-secret-keys-and-tokens-why-they-must-never-be-shared-slides.pdf",
+      "at": "2026-12-01T02:48:34.826Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "21e911a595d2bb169fddd1aba97bedf7bcffba48bb95c3f32c5d4e65fbd08a1c": {
+      "kind": "video",
+      "assetId": "25c0a383-43f0-4e9e-a5f1-d0700db9cbf0",
+      "name": "only-the-keys-you-need-least-privilege-layers-and-zero-trust.mp4",
+      "at": "2026-12-01T02:49:05.061Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "3b12062ed137d8c142a8b1c3aa5a06849850897ff4feecf6dc58e962c5bc9736": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/7dd9748c-5b2e-454a-b46e-7da56625a82c/only-the-keys-you-need-least-privilege-layers-and-zero-trust-slides.pdf",
+      "name": "only-the-keys-you-need-least-privilege-layers-and-zero-trust-slides.pdf",
+      "at": "2026-12-01T02:49:06.097Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "28fe0e2c243b0c522e74a1aa4f4eb0810242a46a1442629732c5f51bf1f1b4c7": {
+      "kind": "video",
+      "assetId": "cf701a5b-d22a-4a1d-998d-f1a47d7c6d3f",
+      "name": "security-updates-cves-and-why-update-now-matters.mp4",
+      "at": "2026-12-01T02:49:42.312Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "fe9c124fec779bc46d9490984cbf204dbd5f30e4455bd5413ae9c961e20818bf": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/ddb3c43f-51c1-48d5-8ba6-ccc97735a47e/security-updates-cves-and-why-update-now-matters-slides.pdf",
+      "name": "security-updates-cves-and-why-update-now-matters-slides.pdf",
+      "at": "2026-12-01T02:49:43.702Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "b507b516fff09eff1e40e8a7a84bbf2f80dc6061478ff1e77e5a17a7502a9750": {
+      "kind": "video",
+      "assetId": "3705232b-9873-4668-b972-9d298acbf755",
+      "name": "ai-for-security-and-using-ai-safely.mp4",
+      "at": "2026-12-01T02:50:20.163Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "374c8007527fdc353ad4a082de55aaafc8208d6fc2bc008d2e2b17115572f384": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/40a8fa00-6726-495a-82e7-42f7e0093533/ai-for-security-and-using-ai-safely-slides.pdf",
+      "name": "ai-for-security-and-using-ai-safely-slides.pdf",
+      "at": "2026-12-01T02:50:21.253Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
     }
   }
 }

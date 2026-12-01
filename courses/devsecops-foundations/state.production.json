@@ -24,7 +24,13 @@
     "39-devsecops-foundations/02-dsf-cia": "15fd6ff7-015b-4fb6-98ae-c5e7687e227b",
     "39-devsecops-foundations/03-dsf-threats-risks": "3309a3dd-de28-4d1a-851b-a58ef99fd7bd",
     "39-devsecops-foundations/10-dsf-devsecops-lifecycle": "fac5879b-0316-4ce2-98c8-dfaa9b918c29",
-    "39-devsecops-foundations/04-dsf-identity-mfa": "9d27150b-d25c-47fc-b2e5-1e050ddf27f5"
+    "39-devsecops-foundations/04-dsf-identity-mfa": "9d27150b-d25c-47fc-b2e5-1e050ddf27f5",
+    "39-devsecops-foundations/05-dsf-encryption-hashing": "d335fd01-d3d1-4311-bf10-d3907daceedb",
+    "39-devsecops-foundations/06-dsf-https-certificates": "598c34de-83b6-4c4b-b159-55fc90a21d65",
+    "39-devsecops-foundations/07-dsf-secrets-keys": "59bb852a-6e18-42dd-9e0d-1c42dceb7c0f",
+    "39-devsecops-foundations/08-dsf-least-privilege-zero-trust": "847d094d-0f64-45e4-ba3f-b9dd2263eaba",
+    "39-devsecops-foundations/09-dsf-vulnerabilities-updates": "aea42c9e-6733-4ea3-8f8a-400a37bf7633",
+    "39-devsecops-foundations/11-dsf-ai-security-safe-use": "9c1ef24b-5b52-4cd8-b9c8-c4252c2a8620"
   },
   "articles": {},
   "files": {
@@ -99,6 +105,90 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/a3e3d52c-dd00-41d2-8702-7868a7ff447b/proving-who-you-are-passwords-codes-on-your-phone-and-mfa-slides.pdf",
       "name": "proving-who-you-are-passwords-codes-on-your-phone-and-mfa-slides.pdf",
       "at": "2026-11-30T11:59:36.709Z"
+    },
+    "9046e2e63c7a34a95d76a73eb99d3a9db8b4566944ef3809b0313fb8de38c1c0": {
+      "kind": "video",
+      "assetId": "d359d35d-aaec-4821-b3a6-451368a96316",
+      "name": "encryption-hashing-and-encoding-three-different-things.mp4",
+      "at": "2026-12-01T02:46:53.094Z"
+    },
+    "47669ad29ce15413cc72b616c9101d807dc4b4a02bb0ec2a747838cdc2abf766": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/1a57fe78-8065-4be9-8944-1e22311233a9/encryption-hashing-and-encoding-three-different-things-slides.pdf",
+      "name": "encryption-hashing-and-encoding-three-different-things-slides.pdf",
+      "at": "2026-12-01T02:46:54.239Z"
+    },
+    "eee008a5610b96783699b4d3483372aaeddc4a90471685d87273018f38077de6": {
+      "kind": "video",
+      "assetId": "ac4749ec-e048-434d-9c59-5e41b14fe13f",
+      "name": "the-padlock-in-your-browser-https-and-certificates.mp4",
+      "at": "2026-12-01T02:47:41.869Z"
+    },
+    "c6f28e162db480094af92c13dee0db873e23682211e7d5313a8734f6a6d64723": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/8e5738d3-f7be-427d-b7c8-74919d850e49/the-padlock-in-your-browser-https-and-certificates-slides.pdf",
+      "name": "the-padlock-in-your-browser-https-and-certificates-slides.pdf",
+      "at": "2026-12-01T02:47:43.026Z"
+    },
+    "e4cc0b8a8198face2a26e1a728e510b63d0d51f3fdaf816fcac6fe7f6b98638f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/fcf11e3b-9f14-4e30-83e5-fbb3454bee61/the-padlock-in-your-browser-https-and-certificates-https-reference-card-pdf-a4.pdf",
+      "name": "the-padlock-in-your-browser-https-and-certificates-https-reference-card-pdf-a4.pdf",
+      "at": "2026-12-01T02:47:43.371Z"
+    },
+    "81a559bfbc4962cfda8b325e4e1c0dfa6cc48af9d984a3aafcd9d586d8afe59d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/7715cc18-3ba2-4f9a-a8f4-378abdeb800d/the-padlock-in-your-browser-https-and-certificates-https-reference-card-pdf-letter.pdf",
+      "name": "the-padlock-in-your-browser-https-and-certificates-https-reference-card-pdf-letter.pdf",
+      "at": "2026-12-01T02:47:43.647Z"
+    },
+    "ea0c38f7a022f8953d4c4c55bd36ff6f7b89bc7e6f6803ebf9f67983d7db6621": {
+      "kind": "video",
+      "assetId": "852344ae-f398-45bb-9126-f442b30ad240",
+      "name": "passwords-secret-keys-and-tokens-why-they-must-never-be-shared.mp4",
+      "at": "2026-12-01T02:48:33.200Z"
+    },
+    "20bf19863f243a58259bd28c1ae58422a42b2917ebc232e3ff3f584f82f46126": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/8be81292-5b14-4b6c-ad59-c6cae9e37b00/passwords-secret-keys-and-tokens-why-they-must-never-be-shared-slides.pdf",
+      "name": "passwords-secret-keys-and-tokens-why-they-must-never-be-shared-slides.pdf",
+      "at": "2026-12-01T02:48:34.823Z"
+    },
+    "21e911a595d2bb169fddd1aba97bedf7bcffba48bb95c3f32c5d4e65fbd08a1c": {
+      "kind": "video",
+      "assetId": "25c0a383-43f0-4e9e-a5f1-d0700db9cbf0",
+      "name": "only-the-keys-you-need-least-privilege-layers-and-zero-trust.mp4",
+      "at": "2026-12-01T02:49:05.058Z"
+    },
+    "3b12062ed137d8c142a8b1c3aa5a06849850897ff4feecf6dc58e962c5bc9736": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/7dd9748c-5b2e-454a-b46e-7da56625a82c/only-the-keys-you-need-least-privilege-layers-and-zero-trust-slides.pdf",
+      "name": "only-the-keys-you-need-least-privilege-layers-and-zero-trust-slides.pdf",
+      "at": "2026-12-01T02:49:06.066Z"
+    },
+    "28fe0e2c243b0c522e74a1aa4f4eb0810242a46a1442629732c5f51bf1f1b4c7": {
+      "kind": "video",
+      "assetId": "cf701a5b-d22a-4a1d-998d-f1a47d7c6d3f",
+      "name": "security-updates-cves-and-why-update-now-matters.mp4",
+      "at": "2026-12-01T02:49:42.308Z"
+    },
+    "fe9c124fec779bc46d9490984cbf204dbd5f30e4455bd5413ae9c961e20818bf": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/ddb3c43f-51c1-48d5-8ba6-ccc97735a47e/security-updates-cves-and-why-update-now-matters-slides.pdf",
+      "name": "security-updates-cves-and-why-update-now-matters-slides.pdf",
+      "at": "2026-12-01T02:49:43.699Z"
+    },
+    "b507b516fff09eff1e40e8a7a84bbf2f80dc6061478ff1e77e5a17a7502a9750": {
+      "kind": "video",
+      "assetId": "3705232b-9873-4668-b972-9d298acbf755",
+      "name": "ai-for-security-and-using-ai-safely.mp4",
+      "at": "2026-12-01T02:50:20.160Z"
+    },
+    "374c8007527fdc353ad4a082de55aaafc8208d6fc2bc008d2e2b17115572f384": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/40a8fa00-6726-495a-82e7-42f7e0093533/ai-for-security-and-using-ai-safely-slides.pdf",
+      "name": "ai-for-security-and-using-ai-safely-slides.pdf",
+      "at": "2026-12-01T02:50:21.249Z"
     }
   },
   "courseId": "b47b2aea-9aa8-462f-843e-b71a640eaa4c",
@@ -107,7 +197,13 @@
     "a19d081c-8158-41be-9e4a-048c1cf1ba6d": "d06dc0d2a0869468a722a78ef7559d0912259ab08f79acdeebb51e768514c02b",
     "f5e4d245-b555-44fd-97db-5930ca31b3b0": "9d88571a0a0bbbeb737fcb2b003ab25382b401bd0d453439889b337186f3c15b",
     "ad76f6cb-003d-4b0d-9c1a-2543d102b0f8": "40b54fa87203d736c15a74105f989f1f27206135d254802ea5fe44d565f46104",
-    "bc66fb82-23eb-4aa8-bf03-b7036485ee66": "cf7390312ca9c664d878888b8439a8d6da1ffe48847cfa7ad85f54146c2b220a"
+    "bc66fb82-23eb-4aa8-bf03-b7036485ee66": "cf7390312ca9c664d878888b8439a8d6da1ffe48847cfa7ad85f54146c2b220a",
+    "d359d35d-aaec-4821-b3a6-451368a96316": "3a27426d44448b9b662f652bcc006eae3612eb2c108cf75aaf8e3998f966ff61",
+    "ac4749ec-e048-434d-9c59-5e41b14fe13f": "f6406c05f9087b99c80bb93f15d370e0475bad4330cc19de052a979ae323d4a6",
+    "852344ae-f398-45bb-9126-f442b30ad240": "311aeba6abdccad30c9657dae07310e76f5abb909af73045be6fbd2947f14564",
+    "25c0a383-43f0-4e9e-a5f1-d0700db9cbf0": "536071ed9a79a0d15bc974ec5fd1e60eb42fbdfb761f64d18ed4698c1aaa3c1e",
+    "cf701a5b-d22a-4a1d-998d-f1a47d7c6d3f": "fc15359b582bd94d69f08be6fbb408b760e38541af5efa2dcb50baae8c737a28",
+    "3705232b-9873-4668-b972-9d298acbf755": "5f2015f09468c4cba7aba269eb11d555a6a0837c9f3bc4558ee0109da5f28952"
   },
   "resources": {
     "39-devsecops-foundations/01-dsf-what-security-means#slides": "a88a6cf29d58b6bd3cc71962e90b2e5a3b1ae8bbbe02d5d91d2d679445f84b75",
@@ -116,13 +212,27 @@
     "39-devsecops-foundations/02-dsf-cia#slides": "32ae5df483ef568b6c48bd9a108049b58773742dd82575f60b4d3aa04904539f",
     "39-devsecops-foundations/03-dsf-threats-risks#slides": "fc9c5f419f1eddc14953297376100ef0a37d6d7fcae0060108d7c72ddf12ea95",
     "39-devsecops-foundations/10-dsf-devsecops-lifecycle#slides": "064e496a1748c624c37490acfa024ae2b6faa0a6e022ec789f60e3aaa3385908",
-    "39-devsecops-foundations/04-dsf-identity-mfa#slides": "52a2fa0b0a1cc0cd6103cc930f297e2e978bdf4b33e03756fdf3ff0fb394f5a7"
+    "39-devsecops-foundations/04-dsf-identity-mfa#slides": "52a2fa0b0a1cc0cd6103cc930f297e2e978bdf4b33e03756fdf3ff0fb394f5a7",
+    "39-devsecops-foundations/05-dsf-encryption-hashing#slides": "47669ad29ce15413cc72b616c9101d807dc4b4a02bb0ec2a747838cdc2abf766",
+    "39-devsecops-foundations/06-dsf-https-certificates#slides": "c6f28e162db480094af92c13dee0db873e23682211e7d5313a8734f6a6d64723",
+    "39-devsecops-foundations/06-dsf-https-certificates#extra:Https Reference Card (PDF, A4)": "e4cc0b8a8198face2a26e1a728e510b63d0d51f3fdaf816fcac6fe7f6b98638f",
+    "39-devsecops-foundations/06-dsf-https-certificates#extra:Https Reference Card (PDF, Letter)": "81a559bfbc4962cfda8b325e4e1c0dfa6cc48af9d984a3aafcd9d586d8afe59d",
+    "39-devsecops-foundations/07-dsf-secrets-keys#slides": "20bf19863f243a58259bd28c1ae58422a42b2917ebc232e3ff3f584f82f46126",
+    "39-devsecops-foundations/08-dsf-least-privilege-zero-trust#slides": "3b12062ed137d8c142a8b1c3aa5a06849850897ff4feecf6dc58e962c5bc9736",
+    "39-devsecops-foundations/09-dsf-vulnerabilities-updates#slides": "fe9c124fec779bc46d9490984cbf204dbd5f30e4455bd5413ae9c961e20818bf",
+    "39-devsecops-foundations/11-dsf-ai-security-safe-use#slides": "374c8007527fdc353ad4a082de55aaafc8208d6fc2bc008d2e2b17115572f384"
   },
   "quizFiles": {
     "39-devsecops-foundations/01-dsf-what-security-means": "d68ecaff8c7742b31654d2b3333b4be41455500075bf76523c3b935bd8c086ae",
     "39-devsecops-foundations/02-dsf-cia": "b15802f7328661a8095dafc4ab08f4ff0ce07b13dd7244e61b7de99b33d7223a",
     "39-devsecops-foundations/03-dsf-threats-risks": "5937dca04e19fedeced520e09264e4c8d85eeba5a12a157688a53129b39d63a7",
     "39-devsecops-foundations/10-dsf-devsecops-lifecycle": "ed0b88abaf06e1e9454c7d203dad358eb35fb919f709781d0fb1a96c4e76dcb8",
-    "39-devsecops-foundations/04-dsf-identity-mfa": "a4adc0badf5ff079859bda5a17c3374cb851c87925ba94748c2c77038025049d"
+    "39-devsecops-foundations/04-dsf-identity-mfa": "a4adc0badf5ff079859bda5a17c3374cb851c87925ba94748c2c77038025049d",
+    "39-devsecops-foundations/05-dsf-encryption-hashing": "604a23e3aaf2a6868bc37e3e973d825aa0702ad486af699e321e7f91161855bf",
+    "39-devsecops-foundations/06-dsf-https-certificates": "6ce5edef0afd73bec44d10beb83dfaa52506baceb053a25105d7d43585454a5f",
+    "39-devsecops-foundations/07-dsf-secrets-keys": "36ab046095f4608aa20ef6e587910bc68d2665026b9aace97bf7e3329370b6b7",
+    "39-devsecops-foundations/08-dsf-least-privilege-zero-trust": "a1e246cfbbcca957096a6e06d8f3ff743da90c20ec5d2707b8a69fd2fa36cbf8",
+    "39-devsecops-foundations/09-dsf-vulnerabilities-updates": "528ff33b2415b04ed95a8cbe0c5b0b1620e0fc6eec8da32760a8e2b65bdb8910",
+    "39-devsecops-foundations/11-dsf-ai-security-safe-use": "7a263943702746c1f5ab752802e62588f23766ee04bc7a7bdfe2b789c01ad48e"
   }
 }
