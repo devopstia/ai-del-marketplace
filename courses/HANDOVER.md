@@ -125,3 +125,5 @@ Code labelled application (developers, high level) / DevOps (step by step) / sha
 
 ## 2026-11-28: corrections paused, new production first (owner, in the video session)
 Owner: "Let move on with other videos and we will correct those later." Corrections of existing (published) videos under rules 53/54/55 are paused; the video repo's VIDEO_REVIEW_REPORT.md stays the to-do list. New production: LLMOps CR-070, 066, 067, 069, 071–074; Terraform CR-140 then week T1; AI for Everyone; Security Fundamentals; the AWS/Azure CLI setup lesson then AIF-C01 prep (module 0 first); DevSecOps wave 1 (ShopStack lab, S00, S01, S24, S02, S25, S03–S06). New videos follow rules 53/54/55 and pass the QA gate before upload. Held new lessons (CR-064, CR-065, CR-142/156/158, K9s) stay held until their gate rows pass.
+
+**Course page byline (owner 2026-12-01): no "Designed by" on any course.** Plans never set `course.taughtBy`; every course shows "Created by DevOps Easy Learning" only. Cleared on all 34 courses on production the same day.
