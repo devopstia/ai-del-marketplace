@@ -69,22 +69,19 @@
           "title": "Objectives, domains and weights, walked through on the official exam guide",
           "summary": "Official exam guide / study guide: every domain, weight and objective; in- and out-of-scope.",
           "short": "Objectives",
-          "planned": true,
           "preview": true
         },
         {
           "folder": "46-prep-aif-c01/02-paif-format-registration-resources",
           "title": "Exam format, scoring, registration and the official preparation resources",
           "summary": "Format, duration, scoring and passing score, Pearson VUE / online proctoring, retake policy, official study resources.",
-          "short": "Exam format",
-          "planned": true
+          "short": "Exam format"
         },
         {
           "folder": "46-prep-aif-c01/03-paif-course-map",
           "title": "How this course maps to every official objective (your checklist)",
           "summary": "Objective checklist PDF with the official objective ids.",
           "short": "How this course maps to every official o",
-          "planned": true,
           "preview": true
         }
       ]
