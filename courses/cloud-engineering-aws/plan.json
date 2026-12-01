@@ -56,7 +56,7 @@
       "Your own AWS account for the labs, with a budget alert (set up in the first lesson); labs state their cost and end with cleanup",
       "An AI assistant is optional: every AI step has a manual path"
     ],
-    "priceCents": null,
+    "priceCents": 9999,
     "comingSoon": true
   },
   "sections": [
