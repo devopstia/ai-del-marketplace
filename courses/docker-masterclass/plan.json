@@ -1,0 +1,881 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api"
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api"
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "AI-Powered Docker and Container Engineering: From Beginner to Production",
+    "subtitle": "Build, secure, ship and run containers with Docker, from your first container to signed images, CI/CD and production operations, with AI that drafts and you verify.",
+    "description": "Containers are how modern software is built, shipped and run, and almost every DevOps job expects you to be fluent in them. This course takes you from your first container to a signed, scanned, monitored application running in production, using one small app all the way through, with AI used as a careful assistant that drafts while you verify.\n\n**Coming soon.** You can read the full plan below and press \"Notify me\" to get one email when the course opens for enrolment. Until then it can't be bought, and nothing is charged.\n\n## What you'll learn\n- **Container foundations:** what a container really is, how it differs from a process and a virtual machine, and the lifecycle and exit codes you'll read every day.\n- **Images and Dockerfiles:** layers, tags and digests, base images, non-root users, health checks and a build cache that makes rebuilds take seconds.\n- **BuildKit:** multi-stage builds, cache mounts, build secrets that never reach a layer, reproducible builds and amd64 + arm64 images.\n- **Networking, storage and Compose:** service discovery, isolated networks, volumes, backup and restore, and multi-service stacks with health-based start-up and scaling.\n- **Under the hood:** the daemon and its socket, containerd and runc, namespaces, cgroups, capabilities and rootless Docker.\n- **Registries and security:** a local registry, Amazon ECR or Azure Container Registry with scoped access, Hadolint, Trivy, SBOMs, Cosign signatures and runtime hardening.\n- **Delivery and operations:** GitHub Actions that build, test and publish immutable images, promotion and rollback by digest, restart policies, log rotation, HTTPS on a VM, metrics and alerts.\n- **AI where it helps:** AI drafts Dockerfiles, Compose files and diagnoses; you test them, and every module shows at least one AI answer that was wrong and how you caught it. You also containerize AI workloads, from a mock model to a local LLM and a RAG stack.\n\n## How you learn\n- Every lesson has a video, PDF slides, a lab ZIP with a README and COMMANDS.md, and a quiz; every module ends with an assessment.\n- Labs run on your own computer or a free local VM; the optional cloud registry and VM lessons state their cost up front and end with a clean-up check.\n- Three capstone projects and a practical exam on a stack you haven't seen.\n\n## Who it's for\nDevelopers, system administrators and aspiring DevOps engineers who can use a terminal and want to work with containers properly, from beginner to production. No previous Docker experience is needed.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "containers",
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain what containers, images and layers are, and how Docker uses namespaces, cgroups, containerd and runc",
+      "Write production-quality Dockerfiles: multi-stage, non-root, health-checked, cached and reproducible, with BuildKit secrets",
+      "Connect and persist multi-service applications with Docker networks, volumes and Docker Compose",
+      "Push, pull and pin images by digest in a local registry, Amazon ECR or Azure Container Registry",
+      "Secure images with Hadolint, Trivy, Syft SBOMs, Cosign signatures and runtime hardening",
+      "Build, publish, promote and roll back images with GitHub Actions, and run them in production with limits, logs, HTTPS and monitoring",
+      "Containerize AI workloads with a mock model, Ollama and a RAG stack, and use AI assistants safely with every answer verified",
+      "Troubleshoot builds, networking, storage and resource failures from evidence, and move images to Podman and Kubernetes"
+    ],
+    "requirements": [
+      "A computer that can run Docker (Windows with WSL2, macOS or Linux), or a free local Linux VM; 4 CPU cores and 8 GB RAM recommended",
+      "Basic command-line use (cd, ls, editing a file)",
+      "A free GitHub account for the CI/CD module",
+      "Optional: an AWS or Azure account with a budget alert for the cloud registry and VM lessons",
+      "No previous Docker experience needed; no paid AI subscription needed"
+    ],
+    "priceCents": null,
+    "comingSoon": true,
+    "assessmentsDir": "53-docker/assessments"
+  },
+  "sections": [
+    {
+      "title": "Welcome and your Docker lab",
+      "lessons": [
+        {
+          "folder": "53-docker/00-intro-docker-masterclass",
+          "title": "Welcome: what you'll build in AI-Powered Docker and Container Engineering",
+          "short": "Course introduction",
+          "summary": "See the whole path from your first container to a signed, monitored production deployment, the course app, the AI strand and the three capstones.",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "53-docker/01-dk-lab-setup",
+          "title": "Set up your Docker lab: Docker Engine on Linux, Docker Desktop or WSL2",
+          "short": "Set up your Docker lab",
+          "summary": "Install a supported Docker Engine on a clean Linux VM (or Docker Desktop / WSL2), check the versions and run hello-world; the VM alternative for every lab.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "53-docker/02-dk-course-app",
+          "title": "Meet the course app: a tiny HTTP API and its database",
+          "short": "Meet the course app",
+          "summary": "Tour the small API and PostgreSQL database used in every module; which part is application code (developers) and which is container configuration (you).",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/03-dk-ai-safely",
+          "title": "Using AI in this course: it drafts, you verify, secrets never leave",
+          "short": "Using AI safely in this course",
+          "summary": "How every module uses an AI assistant (Claude Code, Codex or a free mock): sanitized inputs, no credentials, every answer tested, and the manual fallback.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Container foundations",
+      "lessons": [
+        {
+          "folder": "53-docker/04-dk-why-containers",
+          "title": "Why containers: the 'works on my machine' problem, solved",
+          "short": "Why containers",
+          "summary": "The packaging and environment problems containers solve, shown by running the same app on two machines with and without a container.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "53-docker/05-dk-process-vs-container",
+          "title": "A process vs a container: what isolation really means",
+          "short": "Process vs container",
+          "summary": "Run the app as a plain process and as a container, then compare what each can see: processes, files, network and hostname.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/06-dk-containers-vs-vms",
+          "title": "Containers vs virtual machines: measure the difference",
+          "short": "Containers vs VMs",
+          "summary": "Start the same service in a VM and a container and measure start time, memory and disk; when a VM is still the right tool.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/07-dk-first-container",
+          "title": "Run your first container: a pinned web server",
+          "short": "Run your first container",
+          "summary": "Pull and run a web server pinned to a version, publish its port, open it in the browser and stop it cleanly.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/08-dk-lifecycle-exit-codes",
+          "title": "The container lifecycle: create, start, stop, kill and exit codes",
+          "short": "Lifecycle and exit codes",
+          "summary": "Walk a container through every state, read exit codes 0, 1, 137 and 143 and explain what each tells you.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "The Docker CLI, day to day",
+      "lessons": [
+        {
+          "folder": "53-docker/09-dk-cli-contexts",
+          "title": "The Docker CLI: commands, help and contexts",
+          "short": "The Docker CLI and contexts",
+          "summary": "Find any command with --help, understand the management-command layout and switch between engines with docker context.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/10-dk-manage-containers",
+          "title": "Manage containers: names, labels, filters, restart and remove",
+          "short": "Manage containers",
+          "summary": "Name and label containers, filter docker ps, restart and remove them, and format output for scripts.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/11-dk-logs-exec-inspect",
+          "title": "Logs, exec and inspect: look inside a running container",
+          "short": "Logs, exec and inspect",
+          "summary": "Follow logs, open a shell with exec, read docker inspect with --format and copy files in and out.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/12-dk-cleanup-disk",
+          "title": "Keep your machine clean: disk usage, prune and what's safe to delete",
+          "short": "Clean up safely",
+          "summary": "Read docker system df, prune stopped containers, dangling images and build cache, and keep the volumes you need.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Images and layers",
+      "lessons": [
+        {
+          "folder": "53-docker/13-dk-what-is-an-image",
+          "title": "What an image is: layers, config and history",
+          "short": "What an image is",
+          "summary": "Inspect an image's layers and config with docker image inspect and history, and see how containers share read-only layers.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/14-dk-tags-digests",
+          "title": "Tags vs digests: why 'latest' bites, and how to pin",
+          "short": "Tags vs digests",
+          "summary": "Watch a tag move under you, pull the same image by digest and decide when to pin tags and when to pin digests.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/15-dk-base-images",
+          "title": "Choosing a base image: official, slim, Alpine and distroless",
+          "short": "Choosing a base image",
+          "summary": "Compare the same app on four base images for size, tools, libc and vulnerabilities, and pick one for development and production.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Writing Dockerfiles",
+      "lessons": [
+        {
+          "folder": "53-docker/16-dk-first-dockerfile",
+          "title": "Containerize a tiny web app: your first Dockerfile",
+          "short": "Your first Dockerfile",
+          "summary": "Write a Dockerfile for the course API, build it, run it and test it in the browser.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/17-dk-dockerfile-instructions",
+          "title": "Dockerfile instructions explained: FROM, RUN, COPY, ENV, WORKDIR, EXPOSE, ARG",
+          "short": "Dockerfile instructions",
+          "summary": "Every common instruction, what it changes in the image and the mistakes each one invites.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/18-dk-entrypoint-cmd-signals",
+          "title": "ENTRYPOINT vs CMD, shell vs exec form, and stopping cleanly",
+          "short": "ENTRYPOINT, CMD and signals",
+          "summary": "Combine ENTRYPOINT and CMD, see why shell form ignores SIGTERM, and make the app stop in seconds instead of ten.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/19-dk-build-context",
+          "title": "Build context and .dockerignore: faster builds, no leaked files",
+          "short": "Build context and .dockerignore",
+          "summary": "Measure the context sent to the builder, find the .env and .git that slipped in, and fix it with .dockerignore.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/20-dk-nonroot-healthcheck",
+          "title": "Run as a non-root user and add a HEALTHCHECK",
+          "short": "Non-root user and HEALTHCHECK",
+          "summary": "Create a user, fix file ownership, add a health check and watch docker ps report healthy and unhealthy.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/21-dk-build-cache",
+          "title": "The build cache: order instructions so rebuilds take seconds",
+          "short": "The build cache",
+          "summary": "Break the cache on purpose, read which step invalidated it and reorder the Dockerfile so code changes rebuild fast.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/22-dk-ai-review-dockerfile",
+          "title": "AI drafts a Dockerfile: review it line by line and catch what's wrong",
+          "short": "AI-drafted Dockerfile review",
+          "summary": "Ask an AI assistant for a Dockerfile, then check it against the build, a scan and this module's rules; find and fix the wrong recommendation.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "BuildKit and multi-stage builds",
+      "lessons": [
+        {
+          "folder": "53-docker/23-dk-multi-stage",
+          "title": "Multi-stage builds: build tools out, small image in",
+          "short": "Multi-stage builds",
+          "summary": "Split build and runtime stages, copy only the result and compare image size and contents before and after.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/24-dk-cache-mounts",
+          "title": "BuildKit cache mounts for package managers",
+          "short": "BuildKit cache mounts",
+          "summary": "Use RUN --mount=type=cache for npm or pip and measure the rebuild time it saves.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/45-dso-build-secrets",
+          "title": "Build-time secrets without leaking them into layers",
+          "short": "Build-time secrets",
+          "summary": "Use BuildKit secrets instead of ARG/ENV. docker history shows the old leak, the new build is clean. Shared with the DevSecOps courses.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/25-dk-reproducible-builds",
+          "title": "Reproducible builds: pin base images, packages and versions",
+          "short": "Reproducible builds",
+          "summary": "Build the same Dockerfile twice a week apart, see what drifted and pin the base digest and package versions.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/26-dk-buildx-multiarch",
+          "title": "Multi-architecture images with buildx: amd64 and arm64",
+          "short": "Multi-architecture images",
+          "summary": "Build one image for amd64 and arm64, inspect the manifest list and test the arm64 variant with emulation.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/27-dk-ai-optimize-measure",
+          "title": "AI says 'this will make it smaller': measure before you believe",
+          "short": "Measure AI optimisation advice",
+          "summary": "Take an AI optimisation proposal, measure size and build time before and after, and keep only what the numbers support.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Container networking",
+      "lessons": [
+        {
+          "folder": "53-docker/28-dk-network-drivers",
+          "title": "How container networking works: bridge, host and none",
+          "short": "Network drivers",
+          "summary": "See the default bridge, host and none networks from inside and outside a container, and what each is for.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/29-dk-user-networks-dns",
+          "title": "Connect two services on a user-defined network with DNS",
+          "short": "User-defined networks and DNS",
+          "summary": "Create a network, let the API reach the database by name and see why the default bridge has no DNS.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/30-dk-port-publishing",
+          "title": "Publishing ports: host ports, bind addresses and conflicts",
+          "short": "Publishing ports",
+          "summary": "Publish to all interfaces vs 127.0.0.1 only, resolve a port conflict and check what is really listening.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/31-dk-isolate-backend",
+          "title": "Isolate a backend network: only the API reaches the database",
+          "short": "Isolate a backend network",
+          "summary": "Put the database on an internal network and prove the web tier and the host can't reach it.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/32-dk-diagnose-network",
+          "title": "Diagnose a wrong port and a wrong hostname",
+          "short": "Diagnose network faults",
+          "summary": "Two broken stacks: find the wrong port and the wrong service name from evidence, then compare with an AI diagnosis.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Storage and data",
+      "lessons": [
+        {
+          "folder": "53-docker/33-dk-storage-options",
+          "title": "Where container data lives: writable layer, volumes, bind mounts and tmpfs",
+          "short": "Storage options",
+          "summary": "Lose data with the writable layer, then compare the three ways to keep or isolate it.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/34-dk-volume-database",
+          "title": "Persist a database with a named volume",
+          "short": "Persist a database",
+          "summary": "Run PostgreSQL on a named volume, remove and recreate the container and show the data survived.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/35-dk-bind-vs-volume",
+          "title": "Bind mounts vs volumes: development vs production",
+          "short": "Bind mounts vs volumes",
+          "summary": "Live-edit code through a bind mount, then see why production data belongs in volumes.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/36-dk-backup-restore",
+          "title": "Back up and restore a volume",
+          "short": "Back up and restore a volume",
+          "summary": "Back up the database volume to a file, destroy it, restore it and verify the rows are back.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/37-dk-permissions-ownership",
+          "title": "File permissions and ownership: UID and GID problems fixed",
+          "short": "Permissions and ownership",
+          "summary": "Reproduce 'permission denied' with a non-root container on a bind mount and fix it the right way.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Docker Compose",
+      "lessons": [
+        {
+          "folder": "53-docker/38-dk-compose-first",
+          "title": "Your first Compose file: web, API and database",
+          "short": "Your first Compose file",
+          "summary": "Describe the three-service stack in compose.yaml, bring it up, read the logs and tear it down.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/39-dk-compose-env-profiles",
+          "title": "Environment variables, .env files and profiles",
+          "short": "Compose variables and profiles",
+          "summary": "Move settings into .env with a committed .env.example, and switch optional services on with profiles.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/40-dk-compose-health-deps",
+          "title": "Health checks and depends_on: start in the right order",
+          "short": "Health-based dependencies",
+          "summary": "Make the API wait for a healthy database and see the race condition it prevents.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/41-dk-compose-scale-proxy",
+          "title": "Scale a stateless service behind a reverse proxy",
+          "short": "Scale behind a proxy",
+          "summary": "Run three API replicas behind a proxy, watch requests spread and stop one without downtime.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/42-dk-compose-dev-watch",
+          "title": "Compose for development: overrides and compose watch",
+          "short": "Compose for development",
+          "summary": "Use an override file and compose watch for fast local development without changing the production file.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/43-dk-ai-compose",
+          "title": "AI writes a Compose file: test it before you trust it",
+          "short": "Test an AI-written Compose file",
+          "summary": "Ask an AI assistant for a Compose file from requirements, validate it with docker compose config and tests, and correct what it got wrong.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "How Docker works under the hood",
+      "lessons": [
+        {
+          "folder": "53-docker/44-dk-engine-architecture",
+          "title": "Client, daemon and socket: who does what",
+          "short": "Client, daemon and socket",
+          "summary": "Follow a docker run from the CLI through the API socket to the daemon, and why access to the socket equals root.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/45-dk-containerd-runc-oci",
+          "title": "containerd, runc and the OCI standards",
+          "short": "containerd, runc and OCI",
+          "summary": "See containerd and runc at work, and what the OCI image and runtime specifications guarantee across engines.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/46-dk-namespaces",
+          "title": "Namespaces: what a container can see",
+          "short": "Namespaces",
+          "summary": "Inspect the PID, network, mount, UTS and user namespaces of a running container from the host.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/47-dk-cgroups",
+          "title": "cgroups: what a container can use",
+          "short": "cgroups",
+          "summary": "Find a container's cgroup, read its CPU and memory limits and watch them enforced.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/48-dk-capabilities-root",
+          "title": "Linux capabilities and the root user inside containers",
+          "short": "Capabilities and root",
+          "summary": "Compare default capabilities with a dropped set, and show what root inside a container can and can't do.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/49-dk-rootless-docker",
+          "title": "Rootless Docker: run the daemon without root",
+          "short": "Rootless Docker",
+          "summary": "Install rootless mode, run the course stack in it and note what changes for ports, networking and storage.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/50-dk-daemon-troubleshooting",
+          "title": "When the daemon won't start: daemon.json and the logs",
+          "short": "Daemon troubleshooting",
+          "summary": "Break daemon.json on purpose, read journalctl and the daemon log, and recover the service.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Registries",
+      "lessons": [
+        {
+          "folder": "53-docker/51-dk-registry-basics",
+          "title": "Registries and repositories: push, pull and pull by digest",
+          "short": "Registry basics",
+          "summary": "Run a local registry, tag and push the course image, then pull it by digest on a clean machine.",
+          "planned": true
+        },
+        {
+          "folder": "16-cloud-labs/01-cloud-cli-setup-live",
+          "title": "Set up the AWS and Azure CLI for the labs",
+          "short": "Set up the AWS and Azure CLI",
+          "summary": "Before the cloud labs: a least-privilege AWS user and access key, the AWS CLI with the key saved safely, and the Azure CLI signed in to your subscription, with budget alerts and clean-up. Two parts: watch the one for your cloud."
+        },
+        {
+          "folder": "53-docker/52-dk-ecr",
+          "title": "Push to Amazon ECR with a scoped identity",
+          "short": "Push to Amazon ECR",
+          "summary": "Create a repository, an identity that can push only to it, log in, push, pull by digest and clean up.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/53-dk-acr",
+          "title": "Push to Azure Container Registry with a scoped identity",
+          "short": "Push to Azure Container Registry",
+          "summary": "Create a Basic registry, a scoped token or role assignment, push and pull by digest and delete the registry.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/54-dk-retention-immutability",
+          "title": "Immutable tags, retention rules and cleanup in ECR and ACR",
+          "short": "Retention and immutable tags",
+          "summary": "Turn on immutable tags, add a retention rule, verify the image you deploy is never deleted and check the bill.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Container security",
+      "lessons": [
+        {
+          "folder": "53-docker/55-dk-security-model",
+          "title": "The container security model: what isolation does and doesn't protect",
+          "short": "The container security model",
+          "summary": "Where the boundaries are (kernel, socket, privileged mode, mounts) and the short list of habits that matter most.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/44-dso-hadolint",
+          "title": "Lint Dockerfiles with Hadolint",
+          "short": "Lint Dockerfiles with Hadolint",
+          "summary": "Add Hadolint locally and in CI. Hadolint rules failing then passing. Shared with the DevSecOps courses.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/47-dso-trivy-image",
+          "title": "Scan images with Trivy and fix what matters",
+          "short": "Scan images with Trivy",
+          "summary": "Scan, fix and rescan images. Base image swap removes most CVEs. Shared with the DevSecOps courses.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/107-dso-sbom-syft",
+          "title": "Generate SBOMs with Syft: CycloneDX and SPDX",
+          "short": "Generate SBOMs with Syft",
+          "summary": "Generate SBOMs in both formats and read what's inside an image. Shared with the DevSecOps courses.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/109-dso-cosign-keyless",
+          "title": "Sign images with Cosign and Sigstore (keyless)",
+          "short": "Sign images with Cosign",
+          "summary": "Sign and verify images. cosign sign and verify. Shared with the DevSecOps courses.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/46-dso-runtime-hardening",
+          "title": "Runtime hardening: read-only, capabilities, limits and the Docker socket",
+          "short": "Runtime hardening",
+          "summary": "Run containers with least privilege. compose hardened: read_only, cap_drop, no-new-privileges, limits. Shared with the DevSecOps courses.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Resources and performance",
+      "lessons": [
+        {
+          "folder": "53-docker/56-dk-measure-stats",
+          "title": "Measure CPU and memory with docker stats",
+          "short": "Measure CPU and memory",
+          "summary": "Load the API and read docker stats, then confirm the numbers from the cgroup files.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/57-dk-resource-limits",
+          "title": "Set CPU and memory limits",
+          "short": "Set resource limits",
+          "summary": "Apply --cpus and --memory in the CLI and in Compose, and see throttling under load.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/58-dk-oom-investigation",
+          "title": "Investigate an out-of-memory kill",
+          "short": "Investigate an OOM kill",
+          "summary": "Trigger an OOM in a bounded container, find exit code 137 and OOMKilled in inspect, and size the limit from evidence.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/59-dk-size-startup",
+          "title": "Image size vs startup time: measure your optimisations",
+          "short": "Image size vs startup time",
+          "summary": "Time pull and start for the course image before and after the module 5–6 optimisations and report the real gain.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "CI/CD for container images",
+      "lessons": [
+        {
+          "folder": "53-docker/60-dk-gha-build-test",
+          "title": "Build and test an image in GitHub Actions",
+          "short": "Build and test in GitHub Actions",
+          "summary": "A workflow that builds with cache, runs the tests inside the image and fails on a broken build.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/61-dk-publish-immutable",
+          "title": "Publish an immutable image: tags, digests and labels",
+          "short": "Publish an immutable image",
+          "summary": "Push to GitHub Container Registry with commit-SHA tags and OCI labels, using the workflow's token, never a personal one.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/62-dk-promote-digest",
+          "title": "Promote the same digest from dev to prod",
+          "short": "Promote the same digest",
+          "summary": "Deploy by digest to two environments with an approval between them, and prove prod runs exactly what dev tested.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/63-dk-rollback-digest",
+          "title": "Roll back to the previous digest",
+          "short": "Roll back by digest",
+          "summary": "Ship a bad release, roll back to the recorded previous digest in one step and verify the service.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Running containers in production",
+      "lessons": [
+        {
+          "folder": "53-docker/64-dk-restart-policies",
+          "title": "Restart policies and what happens on reboot",
+          "short": "Restart policies",
+          "summary": "Compare no, on-failure, always and unless-stopped by crashing the app and rebooting the VM.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/65-dk-logging-rotation",
+          "title": "Logging drivers and log rotation",
+          "short": "Logging and log rotation",
+          "summary": "Fill a disk with logs on purpose, then set the local driver with size limits and verify rotation.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/66-dk-deploy-vm-tls",
+          "title": "Deploy a Compose app on a disposable VM with HTTPS",
+          "short": "Deploy on a VM with HTTPS",
+          "summary": "Deploy the stack to a small cloud VM behind a reverse proxy with an automatic certificate, then destroy the VM.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/67-dk-monitor-compose",
+          "title": "Health, metrics and alerts for a Compose app",
+          "short": "Monitor a Compose app",
+          "summary": "Add cAdvisor, Prometheus and Grafana to the stack, read container metrics and alert on an unhealthy service.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/68-dk-updates-recovery",
+          "title": "Update safely and recover after a restart",
+          "short": "Update and recover",
+          "summary": "Pull a new version with minimal downtime, restart the host and confirm every service, volume and certificate came back.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/69-dk-ai-diagnose-logs",
+          "title": "AI reads sanitized logs: a diagnosis you verify",
+          "short": "AI log diagnosis, verified",
+          "summary": "Redact a failing stack's logs, ask an AI for the cause, test its hypothesis and reject the one that doesn't hold.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Containers for AI workloads",
+      "lessons": [
+        {
+          "folder": "53-docker/70-dk-ai-mock-chatbot",
+          "title": "Containerize a tiny chatbot with a mock model",
+          "short": "Containerize a chatbot",
+          "summary": "Package a small chatbot that talks to a mock model, so it runs free and offline with predictable answers.",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/04-llmops-04-project1-ollama-app",
+          "title": "Project 1: run an LLM chatbot locally with Ollama, then switch to the cloud by configuration",
+          "short": "Project 1: local LLM app",
+          "summary": "Build a small chatbot with Docker Compose and a local model in Ollama, then point the same image at a cloud model by changing only the .env file."
+        },
+        {
+          "folder": "53-docker/71-dk-model-endpoint-health",
+          "title": "Model endpoints in containers: configuration, health checks and timeouts",
+          "short": "Model endpoints and health",
+          "summary": "Make the model URL configuration, add a health check that tests the model, and set timeouts and retries.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/72-dk-ai-latency-errors",
+          "title": "Measure latency and errors of an AI service",
+          "short": "AI service latency and errors",
+          "summary": "Load the chatbot, record latency percentiles and error rates, and compare the mock model with a local CPU model.",
+          "planned": true
+        },
+        {
+          "folder": "16-cloud-labs/06-rag-stack-live",
+          "title": "Run a production-style RAG chatbot with Docker Compose",
+          "short": "Self-hosted RAG stack",
+          "summary": "Twenty-one containers answering from a company's own documents with sources, per-user document permissions and full observability in Grafana, on your computer or a VM."
+        }
+      ]
+    },
+    {
+      "title": "Portability: Podman, OCI and the road to Kubernetes",
+      "lessons": [
+        {
+          "folder": "53-docker/73-dk-docker-podman",
+          "title": "Docker and Podman: the same image, two engines",
+          "short": "Docker and Podman",
+          "summary": "Run the course image with Podman, compare rootless defaults, pods and Compose support, and note the differences.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/74-dk-oci-metadata",
+          "title": "OCI image labels and annotations: images that describe themselves",
+          "short": "OCI labels and annotations",
+          "summary": "Add source, version and licence labels, read them with skopeo and see them in the registry.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/75-dk-kubernetes-ready",
+          "title": "Make an image Kubernetes-ready: config, signals, probes and non-root",
+          "short": "Kubernetes-ready images",
+          "summary": "Check the image against what Kubernetes expects and run it once in a local kind cluster; the Kubernetes course takes it from there.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Troubleshooting containers",
+      "lessons": [
+        {
+          "folder": "53-docker/76-dk-troubleshooting-method",
+          "title": "A troubleshooting method for containers: evidence first",
+          "short": "Troubleshooting method",
+          "summary": "The order to check things (state, logs, inspect, network, storage, resources) and how to write down evidence.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/77-dk-fix-build-context",
+          "title": "Fix a broken build: missing files and a wrong context",
+          "short": "Fix a broken build",
+          "summary": "Diagnose 'file not found' and slow builds caused by the context and .dockerignore.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/78-dk-fix-dns",
+          "title": "Restore failed DNS resolution between services",
+          "short": "Fix DNS between services",
+          "summary": "Find why the API can't resolve the database and fix it without restarting everything.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/79-dk-fix-unhealthy-dependency",
+          "title": "Resolve an unhealthy dependency",
+          "short": "Fix an unhealthy dependency",
+          "summary": "A health check that never passes holds the stack back: find the cause and fix it.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/80-dk-recover-volume",
+          "title": "Recover a database volume from backup",
+          "short": "Recover a database volume",
+          "summary": "A corrupted volume and a failed restore attempt: recover from the backup and verify the data.",
+          "planned": true
+        },
+        {
+          "folder": "16-cloud-labs/10-s2-docker-skill-agents-live",
+          "title": "Three skill agents fix 502s, crash loops and full disks",
+          "short": "Docker skill agents",
+          "summary": "Three single-skill agents investigate, propose a fix, wait for your yes, apply it, verify and report: a 502 Bad Gateway, a container crash loop and a full disk."
+        }
+      ]
+    },
+    {
+      "title": "Capstone projects",
+      "lessons": [
+        {
+          "folder": "53-docker/81-dk-capstone-brief",
+          "title": "Capstone brief: three projects and how they're assessed",
+          "short": "Capstone brief",
+          "summary": "Requirements, starter repositories, milestones and the assessment rubric for the three projects.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/82-dk-cap1-build-verify",
+          "title": "Capstone 1: a secure image pipeline, part 1: build, lint, scan, SBOM and sign",
+          "short": "Capstone 1: build and verify",
+          "summary": "Build the pipeline that produces a scanned, signed image with an SBOM and fails on critical findings.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/83-dk-cap1-promote-rollback",
+          "title": "Capstone 1, part 2: promote by digest and roll back",
+          "short": "Capstone 1: promote and roll back",
+          "summary": "Verify the signature before deploy, promote the digest to prod and rehearse a rollback.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/84-dk-cap2-observable-app",
+          "title": "Capstone 2: an observable production Compose app",
+          "short": "Capstone 2: observable app",
+          "summary": "Deploy the full stack on a VM with HTTPS, health checks, limits, log rotation, metrics and alerts.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/85-dk-cap2-failure-drill",
+          "title": "Capstone 2, part 2: failure drill, recovery and rollback",
+          "short": "Capstone 2: failure drill",
+          "summary": "Break the app in three planned ways, recover each from evidence, restore data from backup and write the runbook.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/86-dk-cap3-portable-ai",
+          "title": "Capstone 3: a portable AI service on amd64 and arm64",
+          "short": "Capstone 3: portable AI service",
+          "summary": "Ship the chatbot as a multi-architecture, non-root, signed image that runs with a mock or local model, measured and documented.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Final assessment and next steps",
+      "lessons": [
+        {
+          "folder": "53-docker/87-dk-final-assessment",
+          "title": "Final assessment",
+          "short": "Final assessment",
+          "summary": "Prove your knowledge across the course. Final assessment (40–60 questions).",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/88-dk-practical-exam",
+          "title": "Practical exam: fix a stack you haven't seen",
+          "short": "Practical exam",
+          "summary": "An unseen broken stack: diagnose and fix it from evidence, with AI allowed only as a verified assistant.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/89-dk-next-steps",
+          "title": "Your container checklist and what to learn next",
+          "short": "Checklist and next steps",
+          "summary": "A printable production checklist for containers and where to go next: Kubernetes, CI/CD and DevSecOps.",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "devsecops-aws",
+      "label": "next",
+      "reason": "Go deeper on container, Kubernetes and supply-chain security on AWS"
+    },
+    {
+      "course": "terraform-aws",
+      "label": "complements",
+      "reason": "Create the registries and servers your containers run on as code"
+    },
+    {
+      "course": "k9s",
+      "label": "explore",
+      "reason": "Free: navigate the Kubernetes clusters your images end up on"
+    },
+    {
+      "course": "vscode-masterclass",
+      "label": "tools",
+      "reason": "The free editor setup and AI coding-agent skills used in every lab"
+    }
+  ],
+  "notes": [
+    "Owner 2026-12-01: planned from /home/tia/work/devops-master-class/02_Docker_Container_Engineering_Masterclass_README.md; Coming soon only, no videos until the owner gives the go-ahead (courses/devops-masterclasses/BRIEF.md). Curriculum, removals and open questions: courses/docker-masterclass/CURRICULUM.md.",
+    "This course owns container fundamentals: other masterclasses (Kubernetes, CI/CD, Observability) reference these lessons instead of re-teaching them.",
+    "Price not decided (priceCents null; the owner sets it). Cover and share banner left out until designed (AGENTS rules 17/35). Category `containers` (Docker & Containers) is created on the site at upload.",
+    "Reused published lessons (same recording): 16-cloud-labs/01-cloud-cli-setup-live, 26-llmops/04-llmops-04-project1-ollama-app, 16-cloud-labs/06-rag-stack-live, 16-cloud-labs/10-s2-docker-skill-agents-live. Reused planned DevSecOps shared lessons (40-devsecops-shared/44, 45, 46, 47, 107, 109) stay planned until recorded there.",
+    "Module assessments: 53-docker/assessments/module-<n>-assessment.json (module-1 = first section) and final-assessment.json."
+  ]
+}
