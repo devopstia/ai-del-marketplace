@@ -1,0 +1,888 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api"
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api"
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "AI-Powered DevOps Automation with Bash and Python",
+    "subtitle": "Write Bash and Python scripts that are safe, tested and reusable, from your first script to cloud, Kubernetes and CI/CD automation, with AI that drafts and tests that decide.",
+    "description": "Most DevOps work still runs on scripts: health checks, clean-ups, reports, inventories and the glue between tools. This course teaches you to write those scripts in Bash and Python so they are safe to run twice, tested, and clear to the next person, and to use AI to draft and review them while you stay the one who decides.\n\n**Coming soon.** You can read the full plan below and press \"Notify me\" to get one email when the course opens for enrolment. Until then it can't be bought, and nothing is charged.\n\n## What you'll build\n- **OpsKit**, your own command-line toolkit, grown lesson by lesson from a first Bash script to a packaged, tested Python CLI.\n- **Bash tools** for health checks, disk thresholds, diagnostics bundles and deployment reports, with strict mode, traps, dry-run and Bats tests.\n- **Python automation** that reads JSON, YAML, CSV and logs, calls HTTP APIs with timeouts, retries and pagination, and runs work in parallel.\n- **Read-only cloud and Kubernetes reports**: AWS and Azure inventories, tag compliance, a cost report and Pod health on a local cluster.\n- **CI/CD helpers** in GitHub Actions: test summaries, release notes, digest checks and chat notifications.\n- **Four capstone tools**, including an AI-assisted diagnostics report that redacts secrets, respects a budget and leaves the decision to a person.\n\n## Why this course\n- Bash and Python in one path, with a clear rule for when to switch from one to the other.\n- Every script is linted, tested and run in CI: ShellCheck, Bats, Ruff, mypy and pytest.\n- Safety first: dry runs, path guards, backups, least-privilege credentials and read-only cloud access.\n- AI is used where it helps, and in every module you see it give a wrong answer and catch it with a test or the documentation.\n\n## Who it's for\nDevOps, cloud and platform engineers, system administrators and developers who want to automate their daily work reliably. No scripting experience needed; you should be comfortable using a computer and installing software.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "scripting-automation",
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Write Bash scripts with variables, arguments, conditions, loops, functions, traps and strict mode, checked by ShellCheck",
+      "Process logs and JSON on the command line with grep, awk, sed, sort, uniq and jq",
+      "Schedule, lock and safely re-run maintenance jobs with cron, systemd timers and flock",
+      "Build Python automation with pathlib, subprocess, virtual environments, pyproject.toml, Ruff and mypy",
+      "Parse JSON, YAML, CSV and logs in Python and validate configuration against a schema",
+      "Call HTTP APIs with requests: authentication, pagination, timeouts, retries and rate limits",
+      "Build, package and test a command-line tool with argparse, logging, pytest, Bats and GitHub Actions",
+      "Automate read-only AWS, Azure and Kubernetes reports with the AWS and Azure CLIs, boto3, the Azure SDK and the Kubernetes client",
+      "Use AI coding assistants and model APIs safely: constraints, redaction, budgets, schema checks and human review"
+    ],
+    "requirements": [
+      "A computer with Windows (WSL 2), macOS or Linux and about 8 GB of memory",
+      "VS Code, Git, Bash and Python 3 (installation shown in module 1)",
+      "Comfortable using a computer; no scripting experience needed",
+      "Free GitHub account for the CI lessons",
+      "Optional: an AWS or Azure sandbox account with a budget alert for the read-only cloud labs",
+      "Optional: an AI coding assistant or model API key; every AI lab also runs with a free local mock"
+    ],
+    "priceCents": null,
+    "comingSoon": true,
+    "assessmentsDir": "59-bash-python/assessments"
+  },
+  "sections": [
+    {
+      "title": "Welcome and your automation workstation",
+      "lessons": [
+        {
+          "folder": "59-bash-python/00-bpa-intro",
+          "title": "Welcome: what you'll automate in this course",
+          "summary": "The OpsKit project you build, the path from your first Bash script to four capstone tools, how lessons, labs, quizzes and the AI checks fit together, and what you need on your computer.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "59-bash-python/01-bpa-manual-vs-scripted",
+          "title": "Manual versus scripted: the same server check done twice",
+          "summary": "Check a service by hand, then with a 15-line script: time taken, mistakes made and what the script can do that you can't. When automation pays off and when it doesn't.",
+          "short": "Manual versus scripted",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "59-bash-python/02-bpa-linux-workstation",
+          "title": "Your Linux workstation: WSL 2, macOS or a Linux VM",
+          "summary": "Install WSL 2 on Windows (or use macOS or a small Linux VM), open a terminal, check the Bash and Python versions the labs use and install jq, curl and Git.",
+          "short": "Linux workstation",
+          "planned": true
+        },
+        {
+          "folder": "22-vscode/03-vsc-03-interface-tour",
+          "title": "A complete tour of the VS Code interface",
+          "summary": "Every area of the VS Code window, what it is called and when a DevOps engineer uses it. From our VS Code Masterclass.",
+          "short": "VS Code interface tour"
+        },
+        {
+          "folder": "59-bash-python/03-bpa-vscode-bash-python",
+          "title": "VS Code for Bash and Python: extensions, linting and the terminal",
+          "summary": "Add the Python, ShellCheck and Bash extensions, pick the interpreter, run scripts in the integrated terminal and see lint warnings as you type.",
+          "short": "VS Code for Bash and Python",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/04-bpa-opskit-repo",
+          "title": "The OpsKit repository: Git, the lab layout and the mock services",
+          "summary": "Clone the OpsKit starter, commit your first change, start the local mock API and synthetic log generator that every lab uses, and stop them cleanly.",
+          "short": "The OpsKit repository",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Bash basics",
+      "lessons": [
+        {
+          "folder": "59-bash-python/05-bpa-first-script",
+          "title": "Your first Bash script: shebang, permissions and PATH",
+          "summary": "Write a script, make it executable, run it three ways and see how Bash finds commands through PATH.",
+          "short": "First Bash script",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/06-bpa-variables-quoting",
+          "title": "Variables, quoting and expansion: why \"$var\" matters",
+          "summary": "Assign and expand variables, see a file name with a space break an unquoted script, fix it with quotes and use command substitution.",
+          "short": "Variables and quoting",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "59-bash-python/07-bpa-arguments-getopts",
+          "title": "Arguments and options: $1, $@, shift and getopts",
+          "summary": "Read positional arguments, loop over \"$@\", parse -e and -v options with getopts and print a usage message.",
+          "short": "Arguments and options",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/08-bpa-conditions",
+          "title": "Conditions: [[ ]], case and exit-code thinking",
+          "summary": "Test strings, numbers and files with [[ ]], branch with if and case, and use a command's exit code as the condition.",
+          "short": "Conditions",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/09-bpa-loops",
+          "title": "Loops: for, while read and looping over files safely",
+          "summary": "Loop over lists and ranges, read a file line by line with while read, and handle file names with spaces without breaking.",
+          "short": "Loops",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/10-bpa-arrays-strings",
+          "title": "Arrays and string handling with parameter expansion",
+          "summary": "Use indexed and associative arrays, then trim, replace and default values with parameter expansion instead of extra commands.",
+          "short": "Arrays and strings",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Text pipelines on the command line",
+      "lessons": [
+        {
+          "folder": "59-bash-python/11-bpa-pipes-redirection",
+          "title": "Pipes and redirection: stdin, stdout, stderr and here-docs",
+          "summary": "Send output to files and other commands, keep errors apart from data, and write multi-line input with a here-doc.",
+          "short": "Pipes and redirection",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/12-bpa-grep-logs",
+          "title": "Search logs with grep: patterns, counts and context",
+          "summary": "Find errors in the synthetic web logs with grep and extended regular expressions, count them and show the lines around each one.",
+          "short": "grep on logs",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/13-bpa-awk-sed",
+          "title": "awk and sed: extract fields and rewrite text",
+          "summary": "Pull status codes and response times out of log lines with awk, sum and average them, and edit config text in place with sed (backup first).",
+          "short": "awk and sed",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/14-bpa-top-errors-report",
+          "title": "sort, uniq, cut and xargs: a top-10 errors report",
+          "summary": "Chain small tools into a one-line report of the ten most frequent errors, then turn it into a reusable script.",
+          "short": "Top-10 errors report",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/15-bpa-jq",
+          "title": "jq: filter and reshape JSON from APIs and CLIs",
+          "summary": "Read JSON from the mock API with curl and jq: select fields, filter arrays, build new objects and output CSV.",
+          "short": "jq",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Robust Bash",
+      "lessons": [
+        {
+          "folder": "59-bash-python/16-bpa-exit-codes-strict-mode",
+          "title": "Exit codes and strict mode: set -euo pipefail, honestly",
+          "summary": "What -e, -u and pipefail really do, the cases where -e does not stop a script, and how to check exit codes on purpose.",
+          "short": "Exit codes and strict mode",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/17-bpa-functions-library",
+          "title": "Functions, local variables and a shared library file",
+          "summary": "Split a script into functions with local variables and return codes, and source a small lib.sh used by every OpsKit script.",
+          "short": "Functions",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/18-bpa-trap-cleanup",
+          "title": "trap and clean-up: temp files, signals and mktemp",
+          "summary": "Create temp files safely with mktemp, remove them with a trap on EXIT, and handle Ctrl-C without leaving a mess.",
+          "short": "trap and clean-up",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/19-bpa-validate-input",
+          "title": "Validate input and fail with helpful messages",
+          "summary": "Check required arguments, allowed values and file paths before doing anything, and print errors that tell the user what to fix.",
+          "short": "Validate input",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/20-bpa-dry-run-logging",
+          "title": "Dry-run mode and logging to stderr",
+          "summary": "Add a --dry-run flag that prints every change instead of making it, and log with timestamps and levels to stderr.",
+          "short": "Dry-run and logging",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/21-bpa-shellcheck-shfmt",
+          "title": "ShellCheck and shfmt: let the tools find the bugs",
+          "summary": "Run ShellCheck on a script with five hidden bugs, fix each warning with its reason, and format the code with shfmt. AI's explanation of one warning gets checked against the wiki.",
+          "short": "ShellCheck and shfmt",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/22-bpa-bats-tests",
+          "title": "Test Bash scripts with Bats",
+          "summary": "Write Bats tests for the OpsKit health script: success, failure and bad input, run them locally and read the failures.",
+          "short": "Bats tests",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Files, processes and scheduling",
+      "lessons": [
+        {
+          "folder": "59-bash-python/23-bpa-find-inventory",
+          "title": "find and stat: inventory files safely",
+          "summary": "Find large, old and recently changed files in a synthetic tree, print their details and act on them safely with -print0 and xargs -0.",
+          "short": "find and stat",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/24-bpa-tar-rsync",
+          "title": "Archive, verify and restore a directory with tar and rsync",
+          "summary": "Create a dated tar archive, verify it with a checksum, restore it to a new place and sync changes with rsync --dry-run first.",
+          "short": "tar and rsync",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/25-bpa-processes-signals",
+          "title": "Processes and signals: ps, pgrep, kill and background jobs",
+          "summary": "Find a runaway process, read its details, stop it with the right signal and run jobs in the background with wait.",
+          "short": "Processes and signals",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/26-bpa-cron-systemd-timers",
+          "title": "Schedule maintenance with cron and systemd timers",
+          "summary": "Schedule a log clean-up with cron, then with a systemd timer, and read the logs that prove each run happened.",
+          "short": "cron and systemd timers",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/27-bpa-flock-overlap",
+          "title": "Never run twice: lock files and overlapping jobs",
+          "summary": "Watch two copies of a slow job collide, prevent it with flock, and make a re-run safe when the last one failed halfway.",
+          "short": "Lock files",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Bash for everyday DevOps tasks",
+      "lessons": [
+        {
+          "folder": "59-bash-python/28-bpa-http-health",
+          "title": "HTTP health checks with curl: status, timing and retries",
+          "summary": "Check the mock API's health endpoint, read status codes and timings with curl -w, retry with backoff and exit with a code monitoring can use.",
+          "short": "HTTP health checks",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/29-bpa-disk-thresholds",
+          "title": "Disk and memory thresholds that alert at the right time",
+          "summary": "Read df and free output, compare against warning and critical thresholds and return exit codes in the Nagios style.",
+          "short": "Disk and memory thresholds",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/30-bpa-diagnostics-bundle",
+          "title": "Collect a sanitized diagnostics bundle",
+          "summary": "Gather logs, versions and system facts into one archive, and strip tokens, passwords and IP addresses before anyone sees it.",
+          "short": "Diagnostics bundle",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/31-bpa-deployment-report",
+          "title": "Generate a deployment report in Markdown",
+          "summary": "Turn Git history, version files and health results into a Markdown report a team can read in a pull request.",
+          "short": "Deployment report",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/32-bpa-bash-or-python",
+          "title": "When to switch from Bash to Python",
+          "summary": "The same task written in both: where Bash stays short and clear, where it breaks (JSON, errors, tests), and the signals that tell you to switch.",
+          "short": "Bash or Python",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Python fundamentals for operations",
+      "lessons": [
+        {
+          "folder": "59-bash-python/33-bpa-python-scripts",
+          "title": "Python for DevOps: the REPL, scripts and python3 -m",
+          "summary": "Try ideas in the REPL, write a script with a main function, run modules with -m and read a traceback from the bottom up.",
+          "short": "Python scripts",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/34-bpa-types-collections",
+          "title": "Strings, f-strings, lists, dicts and sets",
+          "summary": "Model a server inventory with lists and dictionaries, format output with f-strings and remove duplicates with sets.",
+          "short": "Strings and collections",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/35-bpa-control-flow-functions",
+          "title": "Control flow and functions with type hints",
+          "summary": "Write if, for and while logic and small functions with type hints and default arguments, then call them from main.",
+          "short": "Control flow and functions",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/36-bpa-pathlib-files",
+          "title": "Files and paths with pathlib",
+          "summary": "Read and write text files, walk directories and build paths that work on Linux, macOS and Windows with pathlib.",
+          "short": "Files and paths",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/37-bpa-exceptions",
+          "title": "Exceptions: handle what you can, report the rest",
+          "summary": "Catch specific exceptions, add context, clean up with finally and with, and never hide an error behind a bare except.",
+          "short": "Exceptions",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/38-bpa-subprocess",
+          "title": "Run commands from Python safely with subprocess",
+          "summary": "Call system commands with subprocess.run, capture output, check return codes and set timeouts, without shell=True or injection risks.",
+          "short": "subprocess",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Python projects done properly",
+      "lessons": [
+        {
+          "folder": "59-bash-python/39-bpa-venv-pip",
+          "title": "Virtual environments and pip: an isolated project",
+          "summary": "Create a virtual environment, install packages into it, see why the system Python stays clean and recreate the environment from scratch.",
+          "short": "Virtual environments",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/40-bpa-pyproject-locks",
+          "title": "pyproject.toml, pinned dependencies and lock files",
+          "summary": "Declare the project in pyproject.toml, pin versions with a lock file and compare pip with uv for the same install.",
+          "short": "pyproject and locks",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/41-bpa-modules-packages",
+          "title": "Modules and packages: organise the OpsKit code",
+          "summary": "Move a long script into an opskit package with modules, imports and a clear layout that tests can reach.",
+          "short": "Modules and packages",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/42-bpa-ruff-mypy",
+          "title": "Ruff and mypy: formatting, linting and type checks",
+          "summary": "Format and lint with Ruff, check types with mypy, fix the real bugs they find and run both before every commit.",
+          "short": "Ruff and mypy",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/43-bpa-config-env",
+          "title": "Configuration and secrets: environment variables, files and .env.example",
+          "summary": "Read settings from environment variables and a config file in a clear order, ship a .env.example and keep real secrets out of Git.",
+          "short": "Configuration and secrets",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Data formats: JSON, YAML, CSV and logs",
+      "lessons": [
+        {
+          "folder": "59-bash-python/44-bpa-json",
+          "title": "JSON in Python: load, transform and write",
+          "summary": "Load JSON from files and APIs, change it with comprehensions and write it back with stable formatting.",
+          "short": "JSON in Python",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/45-bpa-yaml-safe",
+          "title": "YAML safely: safe_load and the traps in YAML files",
+          "summary": "Parse Kubernetes-style YAML with yaml.safe_load, see why yaml.load is unsafe, and catch the 'no' and 'on' surprises.",
+          "short": "YAML safely",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/46-bpa-csv-inventory",
+          "title": "CSV inventories: read, filter and report",
+          "summary": "Read a server inventory CSV with csv.DictReader, filter by tag and owner and write a summary CSV.",
+          "short": "CSV inventories",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/47-bpa-regex-logs",
+          "title": "Parse logs with regular expressions",
+          "summary": "Turn raw web log lines into structured records with named groups, and count errors by endpoint and hour.",
+          "short": "Regex log parsing",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/48-bpa-config-schema",
+          "title": "Validate configuration files against a schema",
+          "summary": "Reject a bad config before it causes damage: required keys, types and allowed values checked with a schema, with clear error messages.",
+          "short": "Config schema validation",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Automating HTTP APIs",
+      "lessons": [
+        {
+          "folder": "59-bash-python/49-bpa-http-basics",
+          "title": "HTTP for automation: methods, status codes, headers and tokens",
+          "summary": "Read real requests and responses from the mock API: methods, status codes, headers and bearer tokens, with curl and Python side by side.",
+          "short": "HTTP basics",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/50-bpa-requests",
+          "title": "Call an API with requests: GET, POST and authentication",
+          "summary": "Use a requests Session with a token from the environment, send JSON, and read responses and errors.",
+          "short": "requests",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/51-bpa-pagination",
+          "title": "Pagination: get every page, not only the first",
+          "summary": "Follow page numbers, cursors and Link headers until the last page, and test that no record is missed or repeated.",
+          "short": "Pagination",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/52-bpa-timeouts-retries",
+          "title": "Timeouts, retries with backoff and idempotency",
+          "summary": "Always set a timeout, retry only safe requests with exponential backoff and jitter, and avoid creating a resource twice.",
+          "short": "Timeouts and retries",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/53-bpa-errors-rate-limits",
+          "title": "Validate responses and handle errors and rate limits",
+          "summary": "Check status and shape before using a response, handle 429 with Retry-After, and turn API errors into clear messages.",
+          "short": "API errors and rate limits",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Build command-line tools",
+      "lessons": [
+        {
+          "folder": "59-bash-python/54-bpa-argparse",
+          "title": "argparse: subcommands, options and help",
+          "summary": "Turn OpsKit into one command with subcommands, typed options, defaults and help text users can read.",
+          "short": "argparse",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/55-bpa-logging",
+          "title": "Logging: levels, JSON logs, stdout versus stderr",
+          "summary": "Replace print with logging, add a --verbose flag, and emit JSON logs that a log system can search.",
+          "short": "Logging",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/56-bpa-dry-run-confirm",
+          "title": "Dry-run and confirmation for commands that change things",
+          "summary": "Plan, show and only then apply: a --dry-run mode, a confirmation prompt and a --yes flag for CI.",
+          "short": "Dry-run and confirmation",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/57-bpa-packaging",
+          "title": "Package and install your CLI",
+          "summary": "Add an entry point, build a wheel, install it with pipx and check the version and help on a clean machine.",
+          "short": "Packaging",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Testing your automation",
+      "lessons": [
+        {
+          "folder": "59-bash-python/58-bpa-pytest",
+          "title": "pytest: first tests, fixtures and parametrize",
+          "summary": "Write tests for the OpsKit parsers, share setup with fixtures and cover many inputs with parametrize.",
+          "short": "pytest",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/59-bpa-mocking",
+          "title": "Mock HTTP calls and commands in tests",
+          "summary": "Test API and subprocess code without a network: mock responses, timeouts and failures, and assert what was called.",
+          "short": "Mocking",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/60-bpa-error-paths-coverage",
+          "title": "Test error paths and measure coverage",
+          "summary": "Test bad input, missing files and API failures with tmp_path and pytest.raises, then read a coverage report and what it does not prove.",
+          "short": "Error paths and coverage",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/61-bpa-ci-github-actions",
+          "title": "Run ShellCheck, Bats, Ruff and pytest in GitHub Actions",
+          "summary": "A workflow that lints and tests every pull request, caches dependencies and blocks a merge when a check fails.",
+          "short": "CI with GitHub Actions",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Concurrency and performance",
+      "lessons": [
+        {
+          "folder": "59-bash-python/62-bpa-sequential-vs-parallel",
+          "title": "Sequential versus parallel: when it helps and when it doesn't",
+          "summary": "Time 50 health checks one by one, then in parallel; see why I/O-bound work speeds up and CPU-bound work does not.",
+          "short": "Sequential versus parallel",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/63-bpa-thread-pool",
+          "title": "Bounded parallel requests with ThreadPoolExecutor",
+          "summary": "Check many endpoints with a limited worker pool, collect results as they finish and keep the API within its rate limit.",
+          "short": "ThreadPoolExecutor",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/64-bpa-partial-failures",
+          "title": "Timeouts, cancellation and partial failures",
+          "summary": "Give each task a timeout, keep going when some fail, and report what succeeded, what failed and why.",
+          "short": "Partial failures",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/65-bpa-measure-profile",
+          "title": "Measure before you optimise: timing and cProfile",
+          "summary": "Measure a slow report with time and cProfile, find the real bottleneck and prove the fix with numbers.",
+          "short": "Measure and profile",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Cloud automation on AWS and Azure, read-only",
+      "lessons": [
+        {
+          "folder": "16-cloud-labs/01-cloud-cli-setup-live",
+          "title": "Set up the AWS and Azure CLI for the labs",
+          "summary": "A least-privilege AWS user, the AWS CLI with the key saved safely, and the Azure CLI signed in to your subscription, with budget alerts and clean-up. From our AI for DevOps courses.",
+          "short": "Set up the AWS and Azure CLI"
+        },
+        {
+          "folder": "59-bash-python/66-bpa-cloud-cli-scripting",
+          "title": "Script the AWS and Azure CLIs: --query, JSON output and jq",
+          "summary": "Use --query and --output json to get exactly the fields you need, then combine them with jq in a read-only inventory script.",
+          "short": "Cloud CLI scripting",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/67-bpa-boto3-inventory",
+          "title": "boto3: a read-only inventory of an AWS sandbox account",
+          "summary": "List EC2 instances, S3 buckets and IAM roles across regions with paginators, using a read-only role and no stored keys.",
+          "short": "boto3 inventory",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/68-bpa-azure-sdk-inventory",
+          "title": "Azure SDK for Python: a read-only inventory of a sandbox subscription",
+          "summary": "Sign in with DefaultAzureCredential, list resource groups, VMs and storage accounts with a Reader role, and export the result.",
+          "short": "Azure SDK inventory",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/69-bpa-tag-compliance",
+          "title": "Tag compliance checks without changing anything",
+          "summary": "Check every resource for required tags, report the gaps in one table for both clouds, and exit non-zero in CI when rules fail.",
+          "short": "Tag compliance",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/70-bpa-cost-report",
+          "title": "A cost report from billing data",
+          "summary": "Group a synthetic AWS and Azure billing export by service, team and environment and flag the week's biggest increase.",
+          "short": "Cost report",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Kubernetes automation",
+      "lessons": [
+        {
+          "folder": "59-bash-python/71-bpa-kubectl-scripts",
+          "title": "kubectl in scripts: JSON output, jsonpath and wait",
+          "summary": "On a local kind cluster: read Pod status with -o json and jsonpath, wait for a rollout and use kubectl's exit codes in Bash.",
+          "short": "kubectl in scripts",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/72-bpa-k8s-python-client",
+          "title": "Summarise Pod health with the Kubernetes Python client",
+          "summary": "Read Pods, restarts and events with the official client and print a health summary per namespace.",
+          "short": "Kubernetes Python client",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/73-bpa-validate-manifests",
+          "title": "Validate manifests before they reach the cluster",
+          "summary": "Check manifests for schema errors, missing limits and the latest tag before apply, in a script CI can run.",
+          "short": "Validate manifests",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/74-bpa-remediation-proposal",
+          "title": "A remediation proposal a person reviews",
+          "summary": "Turn findings into a proposed patch and a plain-language explanation; a person reviews and applies it, the script never does.",
+          "short": "Remediation proposal",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "CI/CD automation",
+      "lessons": [
+        {
+          "folder": "59-bash-python/75-bpa-build-results",
+          "title": "Parse build and test results",
+          "summary": "Read JUnit XML and pipeline JSON, find failed and slow tests, and post a short summary.",
+          "short": "Build results",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/76-bpa-release-notes",
+          "title": "Generate release notes from Git history",
+          "summary": "Group commits since the last tag by type, link the pull requests and write release notes a person edits before publishing.",
+          "short": "Release notes",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/77-bpa-webhook-notification",
+          "title": "Send a notification to a chat webhook",
+          "summary": "Post a build result to a test webhook with the URL from a secret, handle failures and never print the URL in logs.",
+          "short": "Webhook notification",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/78-bpa-artifact-digest",
+          "title": "Verify artifact checksums and image digests",
+          "summary": "Compute and verify SHA-256 checksums, compare a container image digest before deploying and fail the job on a mismatch.",
+          "short": "Artifact digests",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI-assisted scripting",
+      "lessons": [
+        {
+          "folder": "21-claude-code/01-cc1-claude-md-in-depth",
+          "title": "Agent instruction files in depth: how CLAUDE.md tells a coding agent your rules",
+          "summary": "Where instruction files live, the order they load, imports and rules that keep an AI coding agent inside your project's conventions. From our VS Code Masterclass.",
+          "short": "Agent instruction files"
+        },
+        {
+          "folder": "21-claude-code/03-cc2-claude-folder-live",
+          "title": "Set an AI coding agent's permissions and project settings",
+          "summary": "The global and project settings of Claude Code: permissions, deny rules and what goes in Git, so the agent can read but not run anything risky. From our VS Code Masterclass.",
+          "short": "Agent permissions"
+        },
+        {
+          "folder": "59-bash-python/79-bpa-prompt-for-scripts",
+          "title": "Prompting for scripts: constraints, context and acceptance tests",
+          "summary": "Ask an AI assistant for a Bash script with clear constraints and sanitized context, compare it with the manual version and test it before trusting it.",
+          "short": "Prompting for scripts",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/80-bpa-review-ai-bash",
+          "title": "Review an AI-written script: the bug it hid",
+          "summary": "Run ShellCheck, Bats and a dry run on an AI-written clean-up script and catch the unquoted path that would delete the wrong folder.",
+          "short": "Review AI-written scripts",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/81-bpa-ai-tests",
+          "title": "AI-generated tests: keep the useful ones, reject the fake ones",
+          "summary": "Let AI propose edge-case tests, keep those that find real bugs and delete the ones that only test the mock.",
+          "short": "AI-generated tests",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/82-bpa-ai-refactor",
+          "title": "Refactor with AI, measured with tests and timings",
+          "summary": "Refactor a slow report with an AI assistant, prove behaviour did not change with the existing tests and measure the speed-up.",
+          "short": "AI refactor",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Calling AI models from your automation",
+      "lessons": [
+        {
+          "folder": "59-bash-python/83-bpa-mock-model",
+          "title": "A mock model API first: build and test without paying",
+          "summary": "Build the AI step against a local mock model so the whole pipeline runs and tests for free, then swap in a real provider with one setting.",
+          "short": "Mock model API",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/84-bpa-structured-output",
+          "title": "Validate the model's JSON before acting on it",
+          "summary": "Ask for structured output, validate it against a schema, and handle the answer that is missing a field or invents one.",
+          "short": "Structured output",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/85-bpa-budget-guard",
+          "title": "Timeouts, token budgets and fallbacks",
+          "summary": "Cap tokens and cost per run, time out slow calls and fall back to the plain report when the model is unavailable.",
+          "short": "Budgets and fallbacks",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/86-bpa-redaction",
+          "title": "Redact secrets and personal data before anything leaves",
+          "summary": "Strip keys, tokens, emails and IP addresses from logs before they reach a model, and test the redaction with planted secrets.",
+          "short": "Redaction",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Operational safety",
+      "lessons": [
+        {
+          "folder": "59-bash-python/87-bpa-path-safety",
+          "title": "Path safety: never delete the wrong directory",
+          "summary": "Guard destructive commands with path checks, an allowed base directory and a dry run, in Bash and Python.",
+          "short": "Path safety",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/88-bpa-scoped-credentials",
+          "title": "Least-privilege credentials for scripts",
+          "summary": "Give each script its own scoped, short-lived credentials, prove it cannot do more than its job and rotate a token.",
+          "short": "Scoped credentials",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/89-bpa-idempotent-backup",
+          "title": "Idempotent changes with a backup first",
+          "summary": "Update config files so a second run changes nothing, take a backup before every change and show the diff.",
+          "short": "Idempotent changes",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/90-bpa-audit-restore",
+          "title": "Audit logs and restoring from backup",
+          "summary": "Record who ran what and what changed, then restore a broken config from the backup and verify it.",
+          "short": "Audit and restore",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Capstone projects and final assessment",
+      "lessons": [
+        {
+          "folder": "59-bash-python/91-bpa-capstone-health-cli",
+          "title": "Capstone 1: an infrastructure health CLI",
+          "summary": "Build opskit health: HTTP, disk, process and certificate checks in one tested, packaged command with JSON output and exit codes.",
+          "short": "Capstone 1: health CLI",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/92-bpa-capstone-cloud-inventory",
+          "title": "Capstone 2: a multi-cloud inventory reporter",
+          "summary": "Build a read-only AWS and Azure inventory with tag compliance and a cost summary, tested with mocks and run against your sandbox.",
+          "short": "Capstone 2: cloud inventory",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/93-bpa-capstone-cicd-reporting",
+          "title": "Capstone 3: CI/CD reporting automation",
+          "summary": "A GitHub Actions job that parses results, writes release notes, verifies digests and posts a summary to a webhook.",
+          "short": "Capstone 3: CI/CD reporting",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/94-bpa-capstone-ai-diagnostics",
+          "title": "Capstone 4: AI-assisted read-only diagnostics",
+          "summary": "Collect redacted diagnostics, ask a model for ranked hypotheses within a budget, validate the answer and hand a person the report.",
+          "short": "Capstone 4: AI diagnostics",
+          "planned": true
+        },
+        {
+          "folder": "59-bash-python/95-bpa-final-assessment",
+          "title": "Final assessment, clean-up and next steps",
+          "summary": "Take the final assessment, remove every lab resource and cloud credential, and choose your next course.",
+          "short": "Final assessment",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "vscode-masterclass",
+      "label": "warm-up",
+      "reason": "The free editor setup used in every lab of this course"
+    },
+    {
+      "course": "agents-cli",
+      "label": "tools",
+      "reason": "Go further with AI coding agents on a real project"
+    },
+    {
+      "course": "n8n-automation",
+      "label": "complements",
+      "reason": "Visual workflow automation for the alerts and reports your scripts produce"
+    },
+    {
+      "course": "terraform-aws",
+      "label": "next",
+      "reason": "Move from scripting cloud reads to building cloud infrastructure as code"
+    },
+    {
+      "course": "k9s",
+      "label": "tools",
+      "reason": "Navigate the Kubernetes clusters your scripts report on"
+    }
+  ],
+  "notes": [
+    "Owner 2026-12-01 (courses/devops-masterclasses/BRIEF.md): planned from /home/tia/work/devops-master-class/07_Bash_Python_Automation_Masterclass_README.md; Coming soon only, no videos until the owner's go-ahead. Curriculum, removals and open questions: CURRICULUM.md.",
+    "Price not set (priceCents null): the owner decides. Cover and share banner are designed separately (AGENTS rules 17 and 35).",
+    "Category scripting-automation (\"Scripting & Automation\") does not exist yet; it is created at upload.",
+    "Module assessments (module-<n>-assessment.json) and final-assessment.json go in 59-bash-python/assessments; module 1 = the first section.",
+    "Reused published lessons (no planned flag): 22-vscode/03, 16-cloud-labs/01, 21-claude-code/01 and /03. Every lesson has a unique short so quiz titles never collide."
+  ]
+}
