@@ -63,7 +63,6 @@
           "title": "The certification and who it is for, on the official certification page",
           "summary": "Official page: purpose, target candidate, recommended knowledge and prerequisites.",
           "short": "The certification and who it is for",
-          "planned": true,
           "role": "intro",
           "preview": true
         },
@@ -79,8 +78,7 @@
           "folder": "47-prep-ai-901/02-p901-format-registration-resources",
           "title": "Exam format, scoring, registration and the official preparation resources",
           "summary": "Format, duration, scoring and passing score, Pearson VUE / online proctoring, retake policy, official study resources.",
-          "short": "Exam format",
-          "planned": true
+          "short": "Exam format"
         },
         {
           "folder": "47-prep-ai-901/03-p901-course-map",
