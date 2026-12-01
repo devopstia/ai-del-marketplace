@@ -99,8 +99,7 @@
         {
           "folder": "39-devsecops-foundations/07-dsf-secrets-keys",
           "title": "Passwords, secret keys and tokens: why they must never be shared",
-          "summary": "Explain why secret keys leak and how teams keep them out of messages and files. Story of a key pasted in a chat; a password manager shown with sample entries.",
-          "planned": true
+          "summary": "Explain why secret keys leak and how teams keep them out of messages and files. Story of a key pasted in a chat; a password manager shown with sample entries."
         }
       ]
     },
