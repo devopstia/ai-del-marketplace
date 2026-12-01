@@ -1,0 +1,912 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": null
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": null
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "AI-Powered CI/CD and GitOps: From Beginner to Advanced",
+    "subtitle": "Build pipelines in GitHub Actions, Jenkins and GitLab, deploy to Kubernetes with Argo CD and Flux, and release safely with canaries, with AI that drafts and tests that decide.",
+    "description": "A change that takes ten minutes to write can take days to reach users, and a bad release can take hours to undo. This course teaches you to build the delivery system that fixes both: pipelines that test and package every change, and GitOps that deploys it safely, with AI used as a careful assistant, never as the one who decides.\n\n**Coming soon.** You can read the full plan below and press \"Notify me\" to get one email when the course opens for enrolment. Until then it can't be bought, and nothing is charged.\n\n## What you'll build\n- **One small web app delivered four ways:** GitHub Actions, Jenkins, GitLab CI/CD, and Azure Pipelines or AWS CodePipeline, so you can work in whichever tool your team uses.\n- **Pipelines you can trust:** fast feedback, test reports, caching, reusable workflows, environments and approvals, and an image built once and promoted by digest.\n- **Security gates:** secret, code, infrastructure and image scanning, an SBOM and a signed image checked before deploy.\n- **GitOps on Kubernetes:** Helm, Argo CD and Flux, with drift corrected from Git and every promotion a reviewed pull request.\n- **Safer releases:** blue-green and canary releases with Argo Rollouts and Flagger that roll back on bad metrics.\n- **AI where it helps:** AI-drafted pipelines validated with linters and tests, failed builds explained, pull requests reviewed, and a read-only agent connected through MCP. In every module you catch at least one wrong AI answer.\n- **Three capstones** that bring it together, plus a comparison of the platforms to guide your team's choice.\n\n## Why this course\n- You do every step on screen yourself: tools installed, secrets and webhooks created with masked values, failures broken on purpose and fixed.\n- Labs run on your own computer for free; the few cloud lessons state their cost and end with a clean-up.\n- You learn the principles once and see them in several tools, so you aren't tied to one vendor.\n\n## Who it's for\nDevelopers, system administrators and junior DevOps engineers who want to automate delivery, and engineers who already use one CI tool and want GitOps, progressive delivery and safe AI on top. No CI/CD experience needed; you should be comfortable with a computer, the command line and basic Git.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "cicd-gitops",
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain continuous integration, delivery and deployment and design pipelines that fail fast and build each artifact once",
+      "Build, test and publish container images with GitHub Actions, Jenkins and GitLab CI/CD",
+      "Run Azure Pipelines and AWS CodeBuild/CodePipeline with federated or scoped identities instead of stored keys",
+      "Protect releases with environments, approvals, OIDC, secret and image scanning, SBOMs and signed images",
+      "Deploy to Kubernetes with Helm and run GitOps with Argo CD and Flux, including drift, self-heal and secrets",
+      "Release safely with blue-green and canary deployments using Argo Rollouts and Flagger, and roll back fast",
+      "Diagnose failed pipelines and rollouts from evidence, and measure delivery with the DORA metrics",
+      "Use AI and MCP agents to draft, explain and review pipeline changes, with validation and a person approving"
+    ],
+    "requirements": [
+      "A computer with 16 GB RAM that runs Docker, VS Code and a local Kubernetes cluster (Windows with WSL, macOS or Linux)",
+      "Basic command-line and Git use",
+      "Free GitHub and GitLab accounts",
+      "Optional: AWS and Azure accounts with a budget alert for the cloud pipeline lessons",
+      "Optional: an AI assistant; every AI step has a manual path"
+    ],
+    "priceCents": null,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Welcome and your delivery lab",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/00-intro-cicd-gitops",
+          "title": "Course introduction: AI-Powered CI/CD and GitOps",
+          "short": "Course introduction",
+          "summary": "See the whole route from one commit to a GitOps-managed canary release: the course app, every module, the capstones and how AI drafts while tests and people decide. Premium intro (§4a).",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "54-cicd-gitops/01-cig-lab-setup",
+          "title": "Set up your delivery lab: Git, Docker, VS Code, kind and accounts",
+          "short": "Lab setup",
+          "summary": "Install and check every tool the labs use, create free GitHub and GitLab accounts, start a local Kubernetes cluster and run the course app and its tests once.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/02-cig-working-safely",
+          "title": "Working safely: sandboxes, secrets and AI with sanitized input",
+          "short": "Working safely",
+          "summary": "Disposable environments, budgets for the cloud modules, masked secrets and .env.example, and the rule for AI: synthetic or sanitized input only, output treated as untrusted until a test passes.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Delivery fundamentals: from commit to production",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/03-cig-ci-cd-cd",
+          "title": "Continuous integration, delivery and deployment: what each really means",
+          "short": "CI, delivery and deployment",
+          "summary": "Three terms people mix up, shown on one pipeline: where integration ends, where a release becomes deployable and what changes when deployment is automatic.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "54-cicd-gitops/04-cig-commit-to-prod",
+          "title": "Follow one commit from your laptop to production",
+          "short": "Commit to production",
+          "summary": "Trace a real change through commit, build, test, artifact, deploy and verify, and see what each stage proves and what it costs when a stage is missing.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/05-cig-build-by-hand",
+          "title": "Build and test the course app by hand first",
+          "short": "Build by hand",
+          "summary": "Run the build, the tests and the container build manually in the terminal, so every later pipeline step is something you already understand.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/06-cig-artifacts-build-once",
+          "title": "Artifacts, versions and the build-once rule",
+          "short": "Build once",
+          "summary": "Why you build one artifact and promote it unchanged: version numbers, image digests and the promotion contract every later module relies on.",
+          "planned": true
+        },
+        {
+          "folder": "19-ai-cicd/01-ci1-ai-in-cicd",
+          "title": "Where AI fits in a CI/CD pipeline",
+          "short": "AI in CI/CD",
+          "summary": "Where AI helps in a pipeline and where it must not decide. Existing lesson, reused unchanged."
+        }
+      ]
+    },
+    {
+      "title": "Git workflows for delivery teams",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/07-cig-branching",
+          "title": "Branching strategies: trunk-based development and GitFlow compared",
+          "short": "Branching strategies",
+          "summary": "Run both models on the same repository and see why short-lived branches and small pull requests make delivery faster and safer.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/08-cig-feature-pr",
+          "title": "Feature branch, pull request and code review",
+          "short": "Pull requests",
+          "summary": "Open a branch, push, open a pull request, review it with comments and suggestions, and merge it with a clean history.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/09-cig-merge-conflict",
+          "title": "Resolve a merge conflict, and check AI's suggested resolution",
+          "short": "Merge conflicts",
+          "summary": "Create and resolve a real conflict by hand, then ask an AI assistant for a resolution and catch the line it silently drops before the tests do.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/10-cig-protected-branches",
+          "title": "Protected branches, required checks and CODEOWNERS",
+          "short": "Protected branches",
+          "summary": "Block direct pushes to main, require passing checks and an owner's review, and see a pull request refused until the rules are met.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/11-cig-tags-releases-revert",
+          "title": "Tags, semantic versions and undoing a bad release",
+          "short": "Tags and revert",
+          "summary": "Tag releases with semantic versions, write release notes and undo a bad change with git revert, and know when a rollback is the better move.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Pipeline design that gives fast, trustworthy feedback",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/12-cig-pipeline-anatomy",
+          "title": "Anatomy of a pipeline: triggers, stages, jobs and steps",
+          "short": "Pipeline anatomy",
+          "summary": "The building blocks every CI/CD tool shares, drawn once and then mapped to GitHub Actions, Jenkins and GitLab so later modules feel familiar.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/13-cig-fail-fast",
+          "title": "Fast feedback: order the stages and fail early",
+          "short": "Fail fast",
+          "summary": "Put the cheap checks first, run independent jobs in parallel and measure how many minutes the change saves on every push.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/14-cig-test-strategy",
+          "title": "A test strategy for pipelines: unit, integration and matrix",
+          "short": "Test strategy",
+          "summary": "Decide which tests run on every push, on pull requests and before release, and run them across versions with a matrix.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/15-cig-reports-artifacts",
+          "title": "Test reports, coverage and artifacts people can read",
+          "short": "Test reports",
+          "summary": "Publish test results and coverage so a failed pull request shows which test broke and why, without digging through raw logs.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "GitHub Actions: your first pipelines",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/16-cig-gha-first-workflow",
+          "title": "Your first GitHub Actions workflow: triggers, jobs and runners",
+          "short": "First workflow",
+          "summary": "Write a workflow that builds and tests the course app on every push and pull request, and read every line of its log.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "54-cicd-gitops/17-cig-gha-secrets-vars",
+          "title": "Secrets, variables and contexts in GitHub Actions",
+          "short": "Actions secrets",
+          "summary": "Create a repository secret and variables on screen, use them in a job with masked values and see why secrets never reach forked pull requests.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/18-cig-gha-matrix-cache",
+          "title": "Matrix builds and dependency caching in GitHub Actions",
+          "short": "Actions matrix and cache",
+          "summary": "Test on several runtime versions in parallel and add a cache keyed on the lock file; then break the key and see why the cache must never hide a change.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/19-cig-gha-image-ghcr",
+          "title": "Build and push a container image to GitHub Container Registry",
+          "short": "Image to GHCR",
+          "summary": "Build the course app image in the pipeline, tag it with the commit and push it to GHCR, recording the digest for later promotion.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/20-cig-gha-reusable",
+          "title": "Reusable workflows and composite actions",
+          "short": "Reusable workflows",
+          "summary": "Move the build into a reusable workflow called by two repositories, so a fix is made once and every pipeline picks it up.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/21-cig-gha-debug",
+          "title": "Read a failed GitHub Actions run: logs, re-runs and debug logging",
+          "short": "Debug Actions",
+          "summary": "Diagnose three real failures from their logs, re-run only the failed jobs and turn on step debug logging when the log isn't enough.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "GitHub Actions for production",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/22-cig-gha-environments",
+          "title": "Environments, protection rules and manual approvals",
+          "short": "Actions environments",
+          "summary": "Create staging and production environments, require a reviewer for production and watch a deployment wait until a person approves.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/114-dso-actions-least-privilege",
+          "title": "GitHub Actions: permissions, pinned actions and OIDC",
+          "short": "Actions least privilege",
+          "summary": "Least-privilege tokens, actions pinned by commit and short-lived cloud credentials through OIDC. Shared lesson from the DevSecOps courses.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/23-cig-gha-concurrency-filters",
+          "title": "Concurrency, path filters and saving runner minutes",
+          "short": "Concurrency and filters",
+          "summary": "Cancel outdated runs, skip jobs when only docs changed and stop two deployments from racing each other.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/24-cig-gha-self-hosted",
+          "title": "Self-hosted runners: when to use them and how to run them safely",
+          "short": "Self-hosted runners",
+          "summary": "Register an ephemeral self-hosted runner in a container, see why it must never run untrusted pull requests and remove it cleanly.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Jenkins: pipelines as code",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/25-cig-jenkins-install",
+          "title": "Run Jenkins in Docker: install, unlock and a minimal plugin set",
+          "short": "Jenkins install",
+          "summary": "Start Jenkins in a container with a persistent volume, unlock it, install only the plugins the course needs and create a non-admin user.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/26-cig-jenkins-agents",
+          "title": "Controller and agents: run builds on a Docker agent",
+          "short": "Jenkins agents",
+          "summary": "Keep builds off the controller, connect a Docker-based agent with a label and run the first job on it.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/27-cig-jenkins-credentials",
+          "title": "Jenkins credentials done safely",
+          "short": "Jenkins credentials",
+          "summary": "Store a token as a Jenkins credential, use it with withCredentials, prove it is masked in the log and scope it to one folder.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/28-cig-jenkinsfile",
+          "title": "Your first declarative Jenkinsfile",
+          "short": "Declarative Jenkinsfile",
+          "summary": "Write a Jenkinsfile for the course app with build, test and package stages, post actions and archived test results.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/29-cig-jenkins-multibranch",
+          "title": "Multibranch pipelines and pull request builds",
+          "short": "Multibranch pipelines",
+          "summary": "Connect the repository so every branch and pull request gets its own pipeline and reports its status back to GitHub.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/30-cig-jenkins-shared-library",
+          "title": "Parallel stages and a Jenkins shared library",
+          "short": "Shared library",
+          "summary": "Run tests in parallel stages and move common steps into a versioned shared library used by two Jenkinsfiles.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/31-cig-jenkins-promote",
+          "title": "Promote an immutable image with a Jenkins approval step",
+          "short": "Jenkins promotion",
+          "summary": "Build the image once, record its digest and promote it to staging and production through an input step a named person must approve.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/118-dso-jenkins",
+          "title": "Jenkins security considerations",
+          "short": "Jenkins security",
+          "summary": "Controller isolation, plugin hygiene, credentials and script approval. Shared lesson from the DevSecOps courses.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "GitLab CI/CD",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/32-cig-gitlab-runner",
+          "title": "GitLab CI/CD: project, runner and your first .gitlab-ci.yml",
+          "short": "First GitLab pipeline",
+          "summary": "Create a project, register a Docker runner of your own and run the course app's build and tests from a first .gitlab-ci.yml.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/33-cig-gitlab-rules-needs",
+          "title": "Stages, rules and needs: control what runs and when",
+          "short": "GitLab rules",
+          "summary": "Run jobs only on merge requests or the default branch, build a DAG with needs and find out why a job didn't start.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/34-cig-gitlab-artifacts-registry",
+          "title": "Artifacts, test reports and the GitLab container registry",
+          "short": "GitLab artifacts",
+          "summary": "Publish JUnit reports into the merge request, keep artifacts between jobs and push the image to the project registry by digest.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/35-cig-gitlab-variables-envs",
+          "title": "Protected variables, environments and deployment approvals",
+          "short": "GitLab environments",
+          "summary": "Mask and protect variables, define environments and require an approval before the production job runs.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/36-cig-gitlab-child-pipelines",
+          "title": "Includes and parent-child pipelines",
+          "short": "Child pipelines",
+          "summary": "Share templates with include and split a monorepo pipeline into child pipelines that run only for the part that changed.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/37-cig-gitlab-troubleshoot",
+          "title": "Diagnose GitLab runner and rules failures",
+          "short": "GitLab troubleshooting",
+          "summary": "Fix a stuck job, a runner with the wrong tags and a rule that never matches, from the evidence in the UI and the runner logs.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Cloud-native pipelines on Azure and AWS",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/38-cig-azure-pipelines-yaml",
+          "title": "Azure Pipelines: a YAML pipeline, agents and stages",
+          "short": "Azure Pipelines",
+          "summary": "Build and test the course app in an Azure DevOps pipeline with stages and a Microsoft-hosted agent, and read the run summary.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/39-cig-azure-pipelines-deploy",
+          "title": "Service connections and approvals in Azure Pipelines",
+          "short": "Azure service connections",
+          "summary": "Connect to Azure with workload identity federation instead of a secret, and promote through an environment with an approval check.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/40-cig-aws-codebuild",
+          "title": "AWS CodeBuild: a buildspec and a scoped role",
+          "short": "CodeBuild",
+          "summary": "Build the image with CodeBuild, push it to ECR and give the build role only the permissions it needs, with the cost shown up front.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/41-cig-aws-codepipeline",
+          "title": "AWS CodePipeline: source, build, approval and deploy",
+          "short": "CodePipeline",
+          "summary": "Chain source, build, a manual approval and a deployment into one pipeline, verify the result and delete everything at the end.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/42-cig-choose-platform",
+          "title": "Choosing a CI/CD platform for your team",
+          "short": "Choosing a platform",
+          "summary": "Compare GitHub Actions, Jenkins, GitLab, Azure Pipelines and AWS CodePipeline on hosting, cost, security and skills, and see where CircleCI, Bitbucket Pipelines and TeamCity fit.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Artifacts and registries",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/43-cig-tags-vs-digests",
+          "title": "Tags and digests: why digests make releases repeatable",
+          "short": "Tags and digests",
+          "summary": "Overwrite a tag, watch two environments run different code under the same name and fix it by deploying by digest.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/44-cig-cloud-registries",
+          "title": "Push by digest to Amazon ECR and Azure Container Registry",
+          "short": "ECR and ACR",
+          "summary": "Push the same image to ECR and ACR from a pipeline with short-lived credentials, turn on tag immutability and compare the two.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/45-cig-nexus",
+          "title": "Package repositories with Sonatype Nexus",
+          "short": "Nexus repositories",
+          "summary": "Run Nexus Repository locally, publish a versioned package and a raw artifact from the pipeline and consume them in another build.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/46-cig-retention-cleanup",
+          "title": "Retention, immutability and cleanup policies",
+          "short": "Registry retention",
+          "summary": "Keep what releases need and delete the rest: lifecycle rules for images and packages, and how to check nothing deployed is removed.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Security gates in the pipeline",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/113-dso-pipeline-threats",
+          "title": "The pipeline as a target: threats and runner security",
+          "short": "Pipeline threats",
+          "summary": "Why attackers target pipelines and runners, and the controls that stop them. Shared lesson from the DevSecOps courses.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/115-dso-security-stages",
+          "title": "The security stages: secrets, SAST, IaC and image scanning",
+          "short": "Security stages",
+          "summary": "Gitleaks, Semgrep, Checkov and Trivy as pipeline stages. Shared lesson from the DevSecOps courses.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/116-dso-sbom-signing-pipeline",
+          "title": "SBOM and signing in the pipeline",
+          "short": "SBOM and signing",
+          "summary": "Generate an SBOM and sign the image in CI. Shared lesson from the DevSecOps courses.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/112-dso-verify-before-deploy",
+          "title": "Verify before deploy, and the AI supply-chain report",
+          "short": "Verify before deploy",
+          "summary": "Refuse to deploy an unsigned or unverified image. Shared lesson from the DevSecOps courses.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/117-dso-gates-approvals",
+          "title": "Gates, exceptions and environment approvals",
+          "short": "Gates and exceptions",
+          "summary": "Which findings block a release, how exceptions are recorded and who approves. Shared lesson from the DevSecOps courses.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Delivering infrastructure",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/47-cig-app-vs-infra",
+          "title": "Application and infrastructure pipelines: what differs",
+          "short": "App vs infra pipelines",
+          "summary": "Why infrastructure changes need a plan, a review and a separate gate, and how the two pipelines hand over to each other.",
+          "planned": true
+        },
+        {
+          "folder": "29-terraform-aws/33-tfa-github-actions-oidc",
+          "title": "GitHub Actions with OIDC: plan on pull request, apply on approval",
+          "short": "Terraform plan and apply",
+          "summary": "Terraform fmt, validate and plan on every pull request, apply only after approval. Shared lesson from AI-Powered Terraform on AWS.",
+          "planned": true
+        },
+        {
+          "folder": "29-terraform-aws/41-tfa-ai-review-pull-requests-plan",
+          "title": "AI review of a pull request's plan in GitHub Actions",
+          "short": "AI plan review",
+          "summary": "An AI comment that explains the plan, checked by a person before apply. Shared lesson from AI-Powered Terraform on AWS.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Deploying to Kubernetes",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/48-cig-kind-cluster",
+          "title": "A local Kubernetes cluster for the delivery labs",
+          "short": "Delivery cluster",
+          "summary": "Create the kind cluster with an ingress and a local registry, deploy the course app by hand once and check it in the browser.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/49-cig-helm-chart",
+          "title": "Package the course app as a Helm chart",
+          "short": "Helm chart",
+          "summary": "Write a small chart, lint and render it, and see exactly what Kubernetes will receive before anything is installed.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/50-cig-deploy-verify",
+          "title": "Deploy from the pipeline and verify the rollout",
+          "short": "Deploy and verify",
+          "summary": "Deploy the chart from the pipeline, wait for the rollout, check readiness and a smoke test, and fail the job when the app isn't healthy.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/51-cig-helm-rollback",
+          "title": "Roll back a failed Helm release",
+          "short": "Helm rollback",
+          "summary": "Ship a broken release on purpose, watch the probes catch it and roll back to the last good revision from the pipeline and by hand.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "GitOps with Argo CD",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/52-cig-gitops-principles",
+          "title": "GitOps principles: Git as the source of truth",
+          "short": "GitOps principles",
+          "summary": "Push-based and pull-based delivery side by side, and the four GitOps principles shown with a cluster that corrects a manual change.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/53-cig-argocd-install",
+          "title": "Install Argo CD and deploy your first application",
+          "short": "Argo CD first app",
+          "summary": "Install Argo CD, connect a Git repository with the course app's manifests and sync it, then follow the change from commit to running pod.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/54-cig-argocd-sync",
+          "title": "Sync policies, self-heal and pruning",
+          "short": "Sync policies",
+          "summary": "Turn on automated sync, self-heal and prune, make a manual change in the cluster and watch Argo CD put it back.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/55-cig-argocd-drift-health",
+          "title": "Diagnose drift, health and sync failures in Argo CD",
+          "short": "Argo CD troubleshooting",
+          "summary": "Read OutOfSync, Degraded and failed sync states, find the cause from events and diffs and fix it in Git, not in the cluster.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/56-cig-argocd-appsets",
+          "title": "Many environments with app-of-apps and ApplicationSets",
+          "short": "ApplicationSets",
+          "summary": "Generate one application per environment from a single ApplicationSet and add a new environment with one pull request.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/120-dso-argocd-security",
+          "title": "Argo CD security: projects, RBAC, repo credentials and cluster limits",
+          "short": "Argo CD security",
+          "summary": "Restrict what each team can deploy where. Shared lesson from the DevSecOps courses.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "GitOps with Flux",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/57-cig-flux-bootstrap",
+          "title": "Bootstrap Flux on your cluster",
+          "short": "Flux bootstrap",
+          "summary": "Bootstrap Flux into a Git repository, see the controllers it installs and deploy the course app from a Kustomization.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/58-cig-flux-reconcile",
+          "title": "Sources, Kustomizations and reconciliation in Flux",
+          "short": "Flux reconciliation",
+          "summary": "Control intervals, dependencies and health checks, force a reconcile and read the status of every object.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/59-cig-flux-image-automation",
+          "title": "Promote a new image through a reviewed pull request with Flux",
+          "short": "Flux image automation",
+          "summary": "Let Flux detect a new image and open a pull request with the change, so a person still reviews every promotion.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/60-cig-flux-troubleshoot",
+          "title": "Diagnose a Flux reconciliation failure, and choose between Flux and Argo CD",
+          "short": "Flux troubleshooting",
+          "summary": "Fix a broken source and a failing Kustomization from the events and logs, then compare Flux and Argo CD for your team.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/121-dso-gitops-secrets",
+          "title": "Secrets in GitOps: SOPS, Sealed Secrets and ESO",
+          "short": "GitOps secrets",
+          "summary": "Keep secrets out of plain Git while still using GitOps. Shared lesson from the DevSecOps courses.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Progressive delivery",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/61-cig-rolling-updates",
+          "title": "Rolling updates and their limits",
+          "short": "Rolling updates",
+          "summary": "Tune maxSurge and maxUnavailable, watch a rolling update under load and see why it can't stop a bad version reaching every user.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/62-cig-blue-green",
+          "title": "Blue-green releases with Argo Rollouts",
+          "short": "Blue-green",
+          "summary": "Run two versions side by side, preview the new one, switch traffic in one step and switch back just as fast.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/63-cig-canary-analysis",
+          "title": "Canary releases with automated analysis",
+          "short": "Canary analysis",
+          "summary": "Send a small share of traffic to the new version, let an analysis on Prometheus metrics decide and watch a bad canary roll back by itself.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/64-cig-flagger",
+          "title": "Canary releases with Flagger and Flux",
+          "short": "Flagger",
+          "summary": "Do the same canary with Flagger in a Flux setup, compare it with Argo Rollouts and choose one for your stack.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Environments, promotion and notifications",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/65-cig-env-strategy",
+          "title": "Environment strategy: dev, staging and production in Git",
+          "short": "Environment strategy",
+          "summary": "Folders, branches or repositories for environments: what each costs, and why this course uses folders with Kustomize overlays.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/66-cig-kustomize-promotion",
+          "title": "Promote a release from dev to staging to production with pull requests",
+          "short": "Promotion with PRs",
+          "summary": "Change only the image digest in an overlay, open one pull request per environment and keep a reviewed record of every promotion.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/123-dso-multi-env",
+          "title": "Multi-environment promotion with approvals",
+          "short": "Approved promotion",
+          "summary": "Approvals and checks between environments. Shared lesson from the DevSecOps courses.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/67-cig-audit-rollback",
+          "title": "Who deployed what: the audit trail and rollback from Git",
+          "short": "Audit and rollback",
+          "summary": "Answer what is running, who approved it and when from Git, the pipeline and the cluster, then roll production back with a revert.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/68-cig-notifications",
+          "title": "Pipeline notifications in Slack, Microsoft Teams and Mattermost",
+          "short": "Notifications",
+          "summary": "Create incoming webhooks on screen, store them as secrets and send failure and success messages to the right channel without noise.",
+          "planned": true
+        },
+        {
+          "folder": "18-automation-n8n/06-n6-n8n-deploy-notifications-live",
+          "title": "Deployment notifications from CI with n8n",
+          "short": "n8n notifications",
+          "summary": "Route deployment events through an n8n workflow. Existing lesson from the n8n course, reused unchanged."
+        }
+      ]
+    },
+    {
+      "title": "Troubleshooting and measuring delivery",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/69-cig-ts-missing-artifact",
+          "title": "Troubleshooting: the artifact that isn't there",
+          "short": "Missing artifact",
+          "summary": "A deploy job that can't find its artifact: trace it to the producing job, the retention rule and the path, and fix it for good.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/70-cig-ts-cache",
+          "title": "Troubleshooting: a cache that hides a broken build",
+          "short": "Cache mismatch",
+          "summary": "Tests pass in CI and fail locally: find the stale cache, fix the key and add a check so it can't happen silently again.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/71-cig-ts-expired-credential",
+          "title": "Troubleshooting: an expired or revoked credential",
+          "short": "Expired credential",
+          "summary": "A deploy fails with an authorization error: read the evidence, rotate the credential safely and move the job to short-lived OIDC credentials.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/72-cig-ts-failed-rollout",
+          "title": "Troubleshooting: recover a failed rollout",
+          "short": "Failed rollout",
+          "summary": "A release stuck at half its pods: diagnose it with events, logs and rollout status, roll back and write a short incident note.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/73-cig-dora-metrics",
+          "title": "Measure delivery with the DORA metrics",
+          "short": "DORA metrics",
+          "summary": "Compute deployment frequency, lead time, change failure rate and recovery time from your own pipeline and Git history, and decide what to improve first.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI and agents in your pipelines",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/74-cig-ai-generate-pipeline",
+          "title": "Generate a pipeline with AI, then prove it is right",
+          "short": "AI-drafted pipeline",
+          "summary": "Give an AI assistant written requirements, get a workflow, then validate it with actionlint, a dry run and a permissions review that catches what the AI got wrong.",
+          "planned": true
+        },
+        {
+          "folder": "18-automation-n8n/22-n22-n8n-ai-cicd-live",
+          "title": "AI in CI/CD: explain a failed pipeline and suggest the fix",
+          "short": "AI explains failures",
+          "summary": "An AI summary of a failed run with a suggested fix that a person checks. Existing lesson, reused unchanged."
+        },
+        {
+          "folder": "18-automation-n8n/23-n23-n8n-ai-pr-review-live",
+          "title": "Review pull requests with AI, a human still decides",
+          "short": "AI PR review",
+          "summary": "An AI review comment on every pull request; the merge stays a human decision. Existing lesson, reused unchanged."
+        },
+        {
+          "folder": "26-llmops/08-llmops-08-eval-gate-github-actions",
+          "title": "An evaluation gate in GitHub Actions that blocks a bad prompt",
+          "short": "AI eval gate",
+          "summary": "When the change is an AI prompt, an evaluation suite becomes the gate. Existing lesson from the LLMOps strand, reused unchanged."
+        },
+        {
+          "folder": "20-mcp/01-m1-what-is-mcp",
+          "title": "What MCP is and why every platform adopted it",
+          "short": "What MCP is",
+          "summary": "The protocol that lets AI agents use tools. Existing lesson, reused unchanged."
+        },
+        {
+          "folder": "54-cicd-gitops/75-cig-mcp-ci-readonly",
+          "title": "A read-only MCP connection to your CI: build status and logs",
+          "short": "Read-only CI agent",
+          "summary": "Connect an agent to the pipeline through a read-only MCP server with a scoped token, ask about a failed build and check its answer against the log.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/76-cig-agent-pipeline-patch",
+          "title": "An agent proposes a pipeline fix as a pull request, a person merges",
+          "short": "Agent proposes a fix",
+          "summary": "Let the agent draft a fix on a branch, run the pipeline on it, review the diff and reject one change that would have widened permissions.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/77-cig-prompt-injection-logs",
+          "title": "Prompt injection through build logs, tested with synthetic data",
+          "short": "Prompt injection in logs",
+          "summary": "Plant a malicious instruction in a synthetic log, see how an unguarded agent reacts and add the limits that keep it read-only.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Capstone projects",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/78-cig-capstone-jenkins",
+          "title": "Capstone 1: a Jenkins delivery chain to Kubernetes",
+          "short": "Capstone: Jenkins",
+          "summary": "Build, scan, sign and promote the course app with Jenkins to a Kubernetes cluster with approvals, a failure drill and a clean-up.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/79-cig-capstone-gha-argocd",
+          "title": "Capstone 2: GitHub Actions and Argo CD with a canary release",
+          "short": "Capstone: Actions and Argo CD",
+          "summary": "Deliver the course app from pull request to a canary in production with GitHub Actions, Argo CD and Argo Rollouts, AI review included.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/80-cig-capstone-gitlab-flux",
+          "title": "Capstone 3: GitLab CI/CD and Flux with image automation",
+          "short": "Capstone: GitLab and Flux",
+          "summary": "Run the same delivery with GitLab CI/CD and Flux, promotion by reviewed merge requests and a rollback drill.",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/81-cig-capstone-compare",
+          "title": "Capstone review: one app, three platforms, your recommendation",
+          "short": "Capstone review",
+          "summary": "Compare the three capstones on speed, cost, security and effort, and write the recommendation you would give your own team.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Final assessment and next steps",
+      "lessons": [
+        {
+          "folder": "54-cicd-gitops/82-cig-final-assessment",
+          "title": "Final assessment",
+          "short": "Final assessment",
+          "summary": "Prove your knowledge. Final assessment (40–60 questions).",
+          "planned": true
+        },
+        {
+          "folder": "54-cicd-gitops/83-cig-whats-next",
+          "title": "What to learn next",
+          "short": "What next",
+          "summary": "Review the skills you built, keep your pipelines as a portfolio and choose the next course.",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "devsecops-aws",
+      "label": "complements",
+      "reason": "Security for the same pipelines in depth: scanners, signing, policy and runtime"
+    },
+    {
+      "course": "terraform-aws",
+      "label": "complements",
+      "reason": "Deliver infrastructure through the same pipelines with Terraform"
+    },
+    {
+      "course": "k9s",
+      "label": "tools",
+      "reason": "Inspect and troubleshoot the clusters your pipelines deploy to"
+    },
+    {
+      "course": "n8n-automation",
+      "label": "complements",
+      "reason": "The automation behind the deployment notifications and AI reviews"
+    },
+    {
+      "course": "vscode-masterclass",
+      "label": "warm-up",
+      "reason": "The free editor setup used in every lab"
+    },
+    {
+      "course": "aiops-aws",
+      "label": "next",
+      "reason": "Apply the same delivery skills to AI systems: evaluation gates, canaries and rollback for prompts and models"
+    }
+  ],
+  "notes": [
+    "Owner 2026-12-01 (courses/devops-masterclasses/BRIEF.md): PLANNING ONLY. Coming soon, every new lesson planned; no videos until the owner gives the go-ahead. Source spec: /home/tia/work/devops-master-class/03_CICD_GitOps_Masterclass_README.md, trimmed (see CURRICULUM.md).",
+    "Price not set (priceCents null): owner decision. Cover and share banner not chosen (AGENTS rules 17/35).",
+    "Category `cicd-gitops` (\"CI/CD & GitOps\") does not exist yet: created on the site at upload, or the owner picks an existing one.",
+    "Module assessments: one per module (15–30 questions, COURSE_STANDARD §8a) from the module's lessons, delivered later as assessment files in 54-cicd-gitops/assessments (plan field `assessments` added once the files exist); final assessment is the planned lesson in the last section.",
+    "Reused lessons: existing folders with a published video are not `planned`; shared lessons from 40-devsecops-shared and 29-terraform-aws are planned in their own courses too (one recording, §8d). Every lesson has a unique `short`."
+  ],
+  "watchGroups": [
+    "54-cicd-gitops"
+  ]
+}
