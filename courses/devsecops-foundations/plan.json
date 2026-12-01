@@ -124,14 +124,12 @@
         {
           "folder": "39-devsecops-foundations/11-dsf-ai-security-safe-use",
           "title": "AI for security, and using AI safely",
-          "summary": "Use AI to explain a warning, and know what never to paste into it. Browser demo with ChatGPT (free plan): explain a sample security warning; privacy settings.",
-          "planned": true
+          "summary": "Use AI to explain a warning, and know what never to paste into it. Browser demo with ChatGPT (free plan): explain a sample security warning; privacy settings."
         },
         {
           "folder": "39-devsecops-foundations/12-dsf-checklist-next-steps",
           "title": "Your everyday security checklist, final quiz and next steps",
-          "summary": "Apply a 10-point checklist at home and at work and choose a next course. Walk through the printable checklist; where the DevSecOps masterclasses start.",
-          "planned": true
+          "summary": "Apply a 10-point checklist at home and at work and choose a next course. Walk through the printable checklist; where the DevSecOps masterclasses start."
         }
       ]
     }
