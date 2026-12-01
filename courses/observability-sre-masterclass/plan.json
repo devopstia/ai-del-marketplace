@@ -1,0 +1,956 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": null
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": null
+    }
+  },
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true
+  },
+  "course": {
+    "title": "AI-Powered Monitoring, Observability and SRE",
+    "subtitle": "See problems before your users do: metrics, logs, traces, alerts and SLOs on one real app, with AI that drafts and evidence that decides.",
+    "description": "Most teams find out about problems from their users. This course teaches you to see problems first: what your systems are doing, why a request is slow, and whether you are keeping the reliability you promised. You instrument one small application, Orderly, and grow its monitoring from a single metric to dashboards, alerts, logs, traces and SLOs, on your laptop, on Kubernetes and in the cloud.\n\n**Coming soon.** You can read the full plan below and press \"Notify me\" to get one email when the course opens for enrolment. Until then it can't be bought, and nothing is charged.\n\n## What you'll build\n- **A complete open-source observability stack** for Orderly: Prometheus, Grafana, Alertmanager, Loki with Grafana Alloy, OpenTelemetry with Tempo and Jaeger, and Pyroscope.\n- **Dashboards and alerts people trust:** a RED dashboard, symptom-based alerts routed to Mattermost and email, unit-tested with promtool.\n- **SLOs with error budgets** and multi-window burn-rate alerts, generated as code and used to decide whether a release ships.\n- **Kubernetes monitoring** with kube-prometheus-stack on a local kind cluster, and three broken workloads diagnosed from the evidence.\n- **Incident practice:** a synthetic outage triaged, a blameless postmortem and corrective actions proven with telemetry.\n- **Cloud monitoring on AWS and Azure:** CloudWatch, Azure Monitor, Log Analytics and Application Insights, with budgets and clean-up.\n- **AI-assisted operations with a person in charge:** AI summaries, hypotheses and runbook drafts checked against the data, and monitoring for AI applications themselves.\n\n## Why this course\n- One application from the first lesson to the four capstones, so every new tool answers a question you already had.\n- Fundamentals first, AI second: every module shows an AI answer that is wrong and how the evidence catches it.\n- Labs run free on your own computer with synthetic traffic; the cloud lessons state their cost up front and end with a verified clean-up.\n- Reliability as engineering practice, not only tooling: SLOs, error budgets, incident roles, postmortems, load tests and failure experiments.\n\n## Who it's for\nDevOps, cloud and platform engineers, developers and system administrators who run or support applications and want to see what they are doing. You need the Linux command line and Docker basics; no previous monitoring experience is needed.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "observability-sre",
+    "taughtBy": "Tia",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Instrument an application with Prometheus metrics and OpenTelemetry traces, and collect logs with Loki and Grafana Alloy",
+      "Query metrics with PromQL for request rate, error ratio and latency percentiles, and logs with LogQL",
+      "Build Grafana dashboards as code and route tested Alertmanager alerts that page only for real user impact",
+      "Define SLIs, SLOs and error budgets, and alert on burn rate with rules generated as code",
+      "Monitor Kubernetes workloads with kube-prometheus-stack and diagnose CrashLoopBackOff, OOMKilled and throttling",
+      "Run incidents, write blameless postmortems and prove corrective actions with telemetry",
+      "Find and prove performance fixes with k6 load tests, traces and Pyroscope profiles",
+      "Monitor workloads on AWS with CloudWatch and on Azure with Azure Monitor and Application Insights",
+      "Use AI to summarise, hypothesise and draft runbooks safely, rejecting answers the evidence does not support",
+      "Monitor AI applications for latency, errors, token use and cost"
+    ],
+    "requirements": [
+      "A computer with 16 GB RAM that runs Docker and VS Code (an 8 GB profile is provided; Windows, macOS or Linux)",
+      "The Linux command line and Docker basics",
+      "Kubernetes basics help for the Kubernetes module",
+      "Optional: an AWS or Azure account for the cloud lessons, with a budget alert (set up in the course)",
+      "Optional: an AI assistant; every AI step has a free mock-model or manual alternative",
+      "No previous monitoring experience needed"
+    ],
+    "priceCents": null,
+    "comingSoon": true,
+    "assessmentsDir": "55-observability-sre/assessments"
+  },
+  "sections": [
+    {
+      "title": "Course introduction and your observability lab",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/00-intro-observability-sre",
+          "title": "Course introduction: AI-Powered Monitoring, Observability and SRE",
+          "summary": "See the whole course: the Orderly app, every module, the four capstone projects and how AI is used with a person checking every answer.",
+          "short": "Course introduction",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "55-observability-sre/01-obs-meet-orderly",
+          "title": "Meet Orderly: the small app you will monitor all course",
+          "summary": "Run Orderly, a tiny orders API with a database and a slow payment dependency, and see why nobody can tell what goes wrong inside it yet.",
+          "short": "Meet Orderly",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/02-obs-lab-setup",
+          "title": "Set up the lab: Docker Compose, VS Code and the observability stack",
+          "summary": "Install and start the local lab on Windows, macOS or Linux, check every container, and learn the 8 GB profile and the clean-up command.",
+          "short": "Lab setup",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/03-obs-ai-safely",
+          "title": "Working with AI on telemetry: sanitised data, read-only tools, human review",
+          "summary": "The rules for every AI step in the course: no secrets or customer data, synthetic logs, read-only access, a mock model when you have no AI account.",
+          "short": "Working with AI safely",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Observability foundations",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/04-obs-monitoring-vs-observability",
+          "title": "Monitoring and observability: known questions and new ones",
+          "summary": "What monitoring answers, what observability adds, and where each one fails, shown on a real Orderly slowdown.",
+          "short": "Monitoring vs observability",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/05-obs-three-signals",
+          "title": "Metrics, logs and traces on one failed request",
+          "summary": "Follow one failing checkout through a metric, a log line and a trace, and see which question each signal answers best.",
+          "short": "Metrics, logs and traces",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "55-observability-sre/06-obs-golden-signals",
+          "title": "Golden signals, RED and USE: what to measure first",
+          "summary": "Latency, traffic, errors and saturation for services; rate, errors, duration; utilisation, saturation, errors for resources. Applied to Orderly.",
+          "short": "Golden signals",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/07-obs-request-path",
+          "title": "Map a request path from the browser to the database",
+          "summary": "Draw Orderly's request path, mark where each signal is produced, and find the blind spot before an incident finds it for you.",
+          "short": "Map a request path",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/08-obs-first-metrics",
+          "title": "Instrument a tiny HTTP app: your first /metrics endpoint",
+          "summary": "Add a counter and a latency histogram to Orderly with the Prometheus client library and read the raw /metrics output. AI drafts it, you check it.",
+          "short": "Your first metrics",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Linux and container signals",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/09-obs-linux-signals",
+          "title": "Read CPU, memory, disk and network on Linux",
+          "summary": "top, vmstat, free, iostat, df and ss: what each number means, which ones matter, and which ones mislead.",
+          "short": "Linux signals",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/10-obs-node-exporter",
+          "title": "Export host metrics with node_exporter",
+          "summary": "Run node_exporter, explore its metrics and connect them to the Linux commands from the previous lesson.",
+          "short": "node_exporter",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/11-obs-container-metrics",
+          "title": "Container metrics with docker stats and cAdvisor",
+          "summary": "Per-container CPU, memory and restarts with docker stats and cAdvisor, and why container limits change the numbers.",
+          "short": "Container metrics",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/12-obs-saturation",
+          "title": "Diagnose resource saturation: a memory leak and a full disk",
+          "summary": "Two planted problems found from the signals alone, fixed and verified. The AI's first guess is checked against the evidence.",
+          "short": "Diagnose saturation",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Prometheus: collect and store metrics",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/13-obs-how-prometheus-works",
+          "title": "How Prometheus works: pull model, time series, labels and storage",
+          "summary": "Scrapes, targets, samples, labels and the TSDB, explained with the Prometheus web UI open.",
+          "short": "How Prometheus works",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/14-obs-install-scrape",
+          "title": "Install Prometheus and configure scrape targets",
+          "summary": "Run Prometheus in the lab, scrape Orderly, node_exporter and cAdvisor with static and Docker service discovery, relabel the targets and check every one is up.",
+          "short": "Install and scrape",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/15-obs-metric-types",
+          "title": "Counters, gauges, histograms and summaries: pick the right type",
+          "summary": "Each metric type on Orderly's code, the mistakes people make with them, and why histograms are usually the right choice for latency.",
+          "short": "Metric types",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/16-obs-missing-target",
+          "title": "Troubleshoot a missing target: the up metric and the targets page",
+          "summary": "A target disappears. Find out why from the up metric, the targets page and the scrape error, then fix it.",
+          "short": "Missing target",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "PromQL: ask your metrics questions",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/17-obs-promql-basics",
+          "title": "PromQL basics: selectors, instant and range vectors",
+          "summary": "Label matchers, instant and range vectors, and the query browser, on Orderly's real metrics.",
+          "short": "PromQL basics",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/18-obs-request-rate",
+          "title": "Request rate with rate() and increase()",
+          "summary": "Turn ever-growing counters into requests per second, and see why rate() needs a range at least four scrapes long.",
+          "short": "Request rate",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/19-obs-error-ratio",
+          "title": "Error ratio and availability",
+          "summary": "Divide failed requests by all requests, per route and overall, and handle the division-by-zero cases.",
+          "short": "Error ratio",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/20-obs-latency-percentiles",
+          "title": "Latency percentiles with histogram_quantile",
+          "summary": "p50, p95 and p99 from histogram buckets, what bucket boundaries do to accuracy, and why averages hide slow users.",
+          "short": "Latency percentiles",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/21-obs-aggregation-cardinality",
+          "title": "Aggregation, by and without, and the cost of high cardinality",
+          "summary": "sum, avg, topk and by/without, then a label that explodes the series count, measured and removed.",
+          "short": "Aggregation and cardinality",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/22-obs-ai-promql",
+          "title": "AI writes PromQL, you prove it",
+          "summary": "Ask an AI assistant for five queries, test each against known data, and catch the one that looks right and returns the wrong answer.",
+          "short": "Validate AI PromQL",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Grafana: dashboards that answer questions",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/23-obs-grafana-first-dashboard",
+          "title": "Grafana: data sources and your first dashboard",
+          "summary": "Connect Grafana to Prometheus, build your first panels and learn the query editor.",
+          "short": "First Grafana dashboard",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/24-obs-red-dashboard",
+          "title": "A RED dashboard for Orderly: what to show and what to leave out",
+          "summary": "Rate, errors and duration per route, with units, thresholds and a layout that reads in five seconds during an incident.",
+          "short": "RED dashboard",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/25-obs-variables-annotations",
+          "title": "Variables, annotations and links between dashboards",
+          "summary": "One dashboard for every service and environment, deploy annotations on the graphs, and drill-down links.",
+          "short": "Variables and annotations",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/26-obs-dashboards-as-code",
+          "title": "Dashboards as code: provisioning and JSON in Git",
+          "summary": "Export a dashboard, provision it from files, review a change in a pull request and restore it after a bad edit.",
+          "short": "Dashboards as code",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Alerting that people trust",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/27-obs-recording-rules",
+          "title": "Recording rules: fast, reusable queries",
+          "summary": "Precompute the expensive queries, follow the naming convention and check the rules with promtool.",
+          "short": "Recording rules",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/28-obs-alert-rules",
+          "title": "Alert on symptoms, not causes",
+          "summary": "Write alert rules for user-facing symptoms with for durations, labels and annotations that tell the on-call engineer what to do.",
+          "short": "Alert rules",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/29-obs-alertmanager-routing",
+          "title": "Route alerts with Alertmanager to Mattermost and email",
+          "summary": "Routes, receivers and a test notification to a Mattermost channel and to Mailpit, with the webhook URL kept out of Git.",
+          "short": "Alertmanager routing",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/30-obs-grouping-silences",
+          "title": "Grouping, inhibition and silences: stop alert floods",
+          "summary": "Turn twenty alerts about one outage into one notification, inhibit the noise and silence a maintenance window.",
+          "short": "Grouping and silences",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/31-obs-alert-tests",
+          "title": "Test alerts before they page: promtool unit tests",
+          "summary": "Unit-test alert rules with synthetic series so a broken rule fails in CI, not at 3 a.m.",
+          "short": "Alert unit tests",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Logs with Loki",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/32-obs-structured-logs",
+          "title": "Structured logs: JSON, levels and correlation IDs",
+          "summary": "Change Orderly's logs from free text to JSON with a request ID, and see what that changes for searching.",
+          "short": "Structured logs",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/33-obs-loki-alloy",
+          "title": "Deploy Loki and ship logs with Grafana Alloy",
+          "summary": "Run Loki, configure Grafana Alloy to collect container logs, and see them in Grafana Explore.",
+          "short": "Loki and Alloy",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/34-obs-logql",
+          "title": "LogQL: filter, parse, turn logs into metrics and alert on them",
+          "summary": "Line filters, the json parser, unwrap and rate over logs, then a log-based alert routed like the others.",
+          "short": "LogQL",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/35-obs-log-labels",
+          "title": "Labels done right: diagnose missing labels and runaway streams",
+          "summary": "Find why a service's logs have no labels, fix the pipeline, and avoid the high-cardinality labels that slow Loki down.",
+          "short": "Log labels",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Distributed tracing with OpenTelemetry",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/36-obs-tracing-explained",
+          "title": "Distributed tracing explained: traces, spans and context propagation",
+          "summary": "How a trace follows a request across services, what a span holds and how the trace context travels in headers.",
+          "short": "Tracing explained",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/37-obs-otel-instrument",
+          "title": "Instrument Orderly with OpenTelemetry: automatic and manual spans",
+          "summary": "Zero-code instrumentation first, then a manual span around the payment call with useful attributes.",
+          "short": "OpenTelemetry instrumentation",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/38-obs-otel-collector",
+          "title": "The OpenTelemetry Collector: receivers, processors and exporters",
+          "summary": "Run the Collector between the app and the back ends, batch and enrich the data, and debug a pipeline that drops spans.",
+          "short": "OpenTelemetry Collector",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/39-obs-tempo-jaeger",
+          "title": "Find a slow request in Grafana Tempo and Jaeger",
+          "summary": "Search traces by duration and status in Tempo, open the same trace in Jaeger, and read the waterfall to find the slow span.",
+          "short": "Tempo and Jaeger",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/40-obs-correlate-signals",
+          "title": "Connect the signals: trace IDs in logs and exemplars on metrics",
+          "summary": "Jump from a latency spike to the exact trace and from the trace to its log lines, all inside Grafana.",
+          "short": "Correlate signals",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/41-obs-sampling",
+          "title": "Sampling: head and tail sampling and what they cost",
+          "summary": "Keep every error and slow trace while dropping most of the healthy ones, with tail sampling in the Collector.",
+          "short": "Sampling",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Kubernetes observability",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/42-obs-kube-prometheus-stack",
+          "title": "Install kube-prometheus-stack on a local kind cluster",
+          "summary": "Install the stack with Helm, tour the default dashboards and alerts, see control plane and node health, and keep the cluster within a laptop's memory.",
+          "short": "kube-prometheus-stack",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/43-obs-workload-metrics",
+          "title": "Workload metrics: pods, deployments, restarts and resource use",
+          "summary": "kube-state-metrics and cAdvisor queries for restarts, unavailable replicas, CPU throttling and memory against limits.",
+          "short": "Workload metrics",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/44-obs-servicemonitors",
+          "title": "Scrape your own app with ServiceMonitors and PodMonitors",
+          "summary": "Deploy Orderly to the cluster and have the Prometheus Operator find it, then debug a ServiceMonitor that matches nothing.",
+          "short": "ServiceMonitors",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/45-obs-unhealthy-workload",
+          "title": "Diagnose an unhealthy workload: CrashLoopBackOff, OOMKilled and throttling",
+          "summary": "Three planted failures diagnosed from metrics, events and logs, fixed and verified. One AI suggestion is rejected because the evidence disagrees.",
+          "short": "Unhealthy workload",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/46-obs-k8s-logs-traces",
+          "title": "Logs and traces on Kubernetes with Alloy and the Collector",
+          "summary": "Collect pod logs with Alloy and traces with the Collector on the cluster, with Kubernetes metadata attached.",
+          "short": "Kubernetes logs and traces",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "SRE fundamentals: SLIs, SLOs and error budgets",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/47-obs-what-is-sre",
+          "title": "What SRE is: reliability as a feature, toil and trade-offs",
+          "summary": "Where SRE comes from, how it relates to DevOps, what toil is, and why 100 percent reliability is the wrong target.",
+          "short": "What SRE is",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/48-obs-slis-slos",
+          "title": "SLIs and SLOs: measure what users feel",
+          "summary": "Choose availability and latency SLIs for Orderly, write the SLO document and turn it into PromQL.",
+          "short": "SLIs and SLOs",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "55-observability-sre/49-obs-error-budgets",
+          "title": "Error budgets: calculate them and decide how to spend them",
+          "summary": "Compute the budget for a 30-day window, see how fast an outage consumes it, and agree an error budget policy.",
+          "short": "Error budgets",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/50-obs-burn-rate",
+          "title": "Multi-window burn-rate alerts",
+          "summary": "Replace threshold alerts with fast and slow burn-rate alerts that page for real budget loss and stay quiet otherwise.",
+          "short": "Burn-rate alerts",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/51-obs-slo-as-code",
+          "title": "SLOs as code: generate rules and dashboards with Sloth",
+          "summary": "Write the SLO once in YAML, generate the recording and alert rules, and review them in Git.",
+          "short": "SLOs as code",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/52-obs-release-decisions",
+          "title": "Release decisions from the error budget: ship, slow down or freeze",
+          "summary": "Use synthetic incident data to decide whether a release goes out, and check an AI's recommendation against the policy.",
+          "short": "Release decisions",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Incident management",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/53-obs-incident-roles",
+          "title": "Incident roles, severities and on-call",
+          "summary": "Incident commander, communications and operations roles, severity levels and a humane on-call rotation.",
+          "short": "Incident roles",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/54-obs-triage-outage",
+          "title": "Triage an outage: from alert to mitigation",
+          "summary": "A synthetic outage on Orderly handled step by step: confirm impact, stop the bleeding, then look for the cause.",
+          "short": "Triage an outage",
+          "planned": true
+        },
+        {
+          "folder": "18-automation-n8n/12-n12-n8n-incident-management-live",
+          "title": "Example: incident management with n8n: severity, escalation, resolution",
+          "summary": "Turn repeated alerts into one incident with a severity, escalate when nobody acknowledges, and post the resolution.",
+          "short": "Incident management with n8n"
+        },
+        {
+          "folder": "55-observability-sre/55-obs-incident-timeline",
+          "title": "Incident timeline and status updates people trust",
+          "summary": "Keep a timeline as it happens and write clear status updates for engineers, managers and customers.",
+          "short": "Incident timeline",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/56-obs-postmortem",
+          "title": "Write a blameless postmortem",
+          "summary": "Turn the timeline into a postmortem with impact, contributing factors and owned action items. AI drafts, you correct it.",
+          "short": "Blameless postmortem",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/57-obs-verify-actions",
+          "title": "Verify corrective actions with telemetry and tests",
+          "summary": "Prove each postmortem action worked: a new alert fires in a replay, a test fails before the fix and passes after.",
+          "short": "Verify corrective actions",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/58-obs-runbooks",
+          "title": "Runbooks that work at 3 a.m.",
+          "summary": "Write a runbook linked from the alert, test it with someone who didn't write it, and keep it current.",
+          "short": "Runbooks",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Performance: measure, find the bottleneck, prove the fix",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/59-obs-k6-load-test",
+          "title": "A bounded local load test with k6 and a baseline",
+          "summary": "Write a k6 script with thresholds, run it against Orderly only, and record the baseline you will compare against.",
+          "short": "Load test with k6",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/60-obs-latency-distributions",
+          "title": "Read latency distributions: averages lie, heatmaps don't",
+          "summary": "Histograms, heatmaps and percentiles under load, and how to spot two populations of users hiding in one average.",
+          "short": "Latency distributions",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/61-obs-database-bottleneck",
+          "title": "Find a database bottleneck: slow queries and connection pools",
+          "summary": "postgres_exporter, slow query logs and a trace show a missing index and an exhausted pool. Fix both.",
+          "short": "Database bottleneck",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/62-obs-profiling",
+          "title": "Continuous profiling with Grafana Pyroscope",
+          "summary": "Profiles as the fourth signal: find the function that burns the CPU in a flame graph.",
+          "short": "Continuous profiling",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/63-obs-prove-improvement",
+          "title": "Prove an improvement against the baseline",
+          "summary": "Re-run the same load test, compare percentiles and error rates, and decide whether the change really helped.",
+          "short": "Prove the improvement",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Reliability engineering",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/64-obs-timeouts-retries",
+          "title": "Timeouts and retries with backoff, tested",
+          "summary": "Add timeouts and retries with jitter to the payment call and watch retries turn a slowdown into an outage when done wrong.",
+          "short": "Timeouts and retries",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/65-obs-circuit-breakers",
+          "title": "Circuit breakers and fallbacks",
+          "summary": "Stop calling a failing dependency, serve a fallback and see the breaker states on the dashboard.",
+          "short": "Circuit breakers",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/66-obs-graceful-shutdown",
+          "title": "Graceful shutdown and health probes",
+          "summary": "Liveness, readiness and startup probes done right, and a rolling deploy that drops no requests.",
+          "short": "Graceful shutdown",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/67-obs-dependency-recovery",
+          "title": "Recovery after a dependency restart: a small chaos experiment",
+          "summary": "Restart the database on purpose with a hypothesis, measure the impact, and verify the app recovers by itself.",
+          "short": "Dependency recovery",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/68-obs-capacity-planning",
+          "title": "Capacity planning from metrics",
+          "summary": "Forecast disk and traffic growth with predict_linear, set saturation alerts and plan headroom.",
+          "short": "Capacity planning",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Cloud observability on AWS and Azure",
+      "lessons": [
+        {
+          "folder": "16-cloud-labs/01-cloud-cli-setup-live",
+          "title": "Set up the AWS and Azure CLI for the labs",
+          "summary": "Install and sign in to the AWS and Azure command-line tools safely, ready for the cloud labs.",
+          "short": "Cloud CLI setup"
+        },
+        {
+          "folder": "41-devsecops-aws/01-dsa-training-account",
+          "title": "Your AWS training account, safely: budgets, MFA and cleanup",
+          "summary": "Set budgets, MFA and cleanup before any cloud lab. Budget alert and tagging policy.",
+          "short": "Your AWS training account, safely",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/69-obs-cloudwatch-metrics",
+          "title": "Amazon CloudWatch metrics and dashboards for a small workload",
+          "summary": "Deploy a tiny Orderly workload, read its CloudWatch metrics, publish a custom metric and build a dashboard.",
+          "short": "CloudWatch metrics",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/70-obs-cloudwatch-logs",
+          "title": "Query logs with CloudWatch Logs Insights",
+          "summary": "Send the app's JSON logs to CloudWatch Logs and answer incident questions with Logs Insights queries.",
+          "short": "CloudWatch Logs Insights",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/71-obs-cloudwatch-alarms",
+          "title": "CloudWatch alarms and notifications, then clean up",
+          "summary": "A test alarm on errors with an SNS email, triggered on purpose, then every resource removed and checked.",
+          "short": "CloudWatch alarms",
+          "planned": true
+        },
+        {
+          "folder": "42-devsecops-azure/01-dsz-training-account",
+          "title": "Your Azure training account, safely: budgets, MFA and cleanup",
+          "summary": "Set budgets, MFA and cleanup before any cloud lab. Budget alert and tagging policy.",
+          "short": "Your Azure training account, safely",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/72-obs-azure-monitor",
+          "title": "Azure Monitor: metrics, diagnostic settings and Log Analytics",
+          "summary": "Deploy the same workload on Azure, route its metrics and logs into a Log Analytics workspace.",
+          "short": "Azure Monitor",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/73-obs-kql",
+          "title": "Query logs with KQL in Log Analytics",
+          "summary": "The KQL you need for incidents: where, summarize, bin and render, on the app's logs.",
+          "short": "KQL queries",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/74-obs-app-insights",
+          "title": "Application Insights with OpenTelemetry",
+          "summary": "Send Orderly's traces and metrics to Application Insights with the Azure Monitor OpenTelemetry distro and read the application map.",
+          "short": "Application Insights",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/75-obs-azure-alerts",
+          "title": "Azure Monitor alerts and action groups, then clean up",
+          "summary": "A test alert with an action group email, triggered on purpose, then the resource group deleted and checked.",
+          "short": "Azure alerts",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/76-obs-managed-vs-self-hosted",
+          "title": "Managed or self-hosted monitoring: the cost and control trade-off",
+          "summary": "Managed Prometheus and Grafana on AWS and Azure against the stack you ran yourself: cost, effort and lock-in, with real price calculations.",
+          "short": "Managed or self-hosted",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI-assisted observability and AIOps",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/77-obs-ai-log-summary",
+          "title": "Summarise sanitised incident logs with AI, then check every claim",
+          "summary": "Redact a log extract, ask for a summary, and verify each statement against the raw lines. One invented detail is caught.",
+          "short": "AI log summaries",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/78-obs-ai-hypotheses",
+          "title": "Correlate metrics with AI hypotheses: evidence or rejection",
+          "summary": "Give the AI metrics and a deploy timeline, get ranked hypotheses, and test each one with a query before you believe it.",
+          "short": "AI hypotheses",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/79-obs-reject-root-cause",
+          "title": "Reject an unsupported root cause",
+          "summary": "The AI names a confident root cause. The traces prove it wrong. Learn the questions that expose a guess.",
+          "short": "Reject a root cause",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/80-obs-read-only-assistant",
+          "title": "A read-only diagnostic assistant with scoped tools",
+          "summary": "Give an AI coding assistant read-only access to Prometheus and Loki through scoped tools, and see what it can't do.",
+          "short": "Read-only assistant",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/32-aio-anomaly-detection",
+          "title": "Anomaly detection on metrics and logs",
+          "summary": "Detect unusual patterns without static thresholds.",
+          "short": "Anomaly detection on metrics and logs",
+          "planned": true
+        },
+        {
+          "folder": "18-automation-n8n/21-n21-n8n-intelligent-alerting-live",
+          "title": "Example: intelligent alerting with n8n (200 alerts into 3 messages)",
+          "summary": "Group and de-duplicate, mute known noise, score urgency with rules first and AI only for unclear cases.",
+          "short": "Intelligent alerting"
+        },
+        {
+          "folder": "18-automation-n8n/20-n20-n8n-ai-incident-triage-live",
+          "title": "Example: AI incident triage with n8n and human approval",
+          "summary": "An AI drafts ranked hypotheses with evidence lines; the on-call engineer rejects a wrong guess and confirms the cause.",
+          "short": "AI incident triage"
+        },
+        {
+          "folder": "55-observability-sre/81-obs-ai-runbook-drafts",
+          "title": "Draft runbooks with AI from past incidents, reviewed by people",
+          "summary": "Generate a runbook draft from a postmortem, then test every step and remove the ones that would make things worse.",
+          "short": "AI runbook drafts",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/35-aio-runbook-automation",
+          "title": "Runbook automation with human approval",
+          "summary": "Automate the safe steps, approve the risky ones.",
+          "short": "Runbook automation with human approval",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Monitoring AI workloads",
+      "lessons": [
+        {
+          "folder": "43-aiops-shared/05-aio-ai-sre",
+          "title": "SRE for AI systems: SLIs and SLOs for quality, latency and cost",
+          "summary": "Define what good looks like for an AI app.",
+          "short": "SRE for AI systems",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/82-obs-model-endpoint",
+          "title": "Monitor a model endpoint: latency, errors and timeouts",
+          "summary": "Instrument calls to a local or mock model, measure time to first token and errors, and alert on them.",
+          "short": "Model endpoint monitoring",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/83-obs-token-usage",
+          "title": "Track token usage and cost per request in Prometheus",
+          "summary": "Count input and output tokens per route as metrics, convert them to cost, and catch a prompt change that doubles the bill.",
+          "short": "Token usage",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/10-llmops-10-observability-langfuse-otel",
+          "title": "LLM observability with Langfuse and OpenTelemetry: trace every answer",
+          "summary": "Run Langfuse locally, send OpenTelemetry spans from a chatbot and an ops agent, and use the trace to explain a wrong answer.",
+          "short": "Observability with Langfuse"
+        },
+        {
+          "folder": "43-aiops-shared/13-aio-ai-dashboards",
+          "title": "Dashboards and SLOs for AI apps in Grafana",
+          "summary": "Latency, cost and quality on one dashboard.",
+          "short": "Dashboards and SLOs for AI apps in Grafana",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/11-llmops-11-bedrock-cloudwatch",
+          "title": "Monitor Bedrock apps with CloudWatch: tokens, latency and cost",
+          "summary": "Bedrock's CloudWatch metrics and invocation logging, a dashboard, an alarm on errors and token spikes, and cleanup.",
+          "short": "Bedrock and CloudWatch",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/12-llmops-12-foundry-azure-monitor",
+          "title": "Monitor Foundry apps with Azure Monitor and Application Insights",
+          "summary": "Foundry tracing to Application Insights, the observability dashboard, an alert on errors and token spikes, and cleanup.",
+          "short": "Foundry and Azure Monitor",
+          "planned": true
+        },
+        {
+          "folder": "16-cloud-labs/06-rag-stack-live",
+          "title": "Example: full observability for a production-style RAG chatbot",
+          "summary": "Twenty-one containers answering from a company's own documents, with full observability in Grafana, on your computer or a VM.",
+          "short": "Self-hosted RAG stack"
+        }
+      ]
+    },
+    {
+      "title": "Telemetry security and cost",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/84-obs-redact-telemetry",
+          "title": "Redact sensitive data in logs, traces and metrics",
+          "summary": "Find personal data and secrets in telemetry and remove them in the app, the Collector and the log pipeline.",
+          "short": "Redact telemetry",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/85-obs-dashboard-access",
+          "title": "Access control for dashboards and data sources",
+          "summary": "Grafana teams, folders and data source permissions so each group sees only what it needs.",
+          "short": "Dashboard access",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/86-obs-limit-cardinality",
+          "title": "Control metric cardinality and log volume",
+          "summary": "Find the series and streams that cost the most, drop or aggregate them, and set limits that protect the back end.",
+          "short": "Limit cardinality",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/87-obs-retention-cost",
+          "title": "Retention, downsampling and estimating the bill",
+          "summary": "Choose retention per signal, estimate storage and cloud cost from your own numbers, and set a telemetry budget.",
+          "short": "Retention and cost",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Capstone projects",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/88-obs-capstone-full-stack",
+          "title": "Capstone 1: full-stack telemetry for a new service",
+          "summary": "Add metrics, logs and traces to a service you haven't seen, with dashboards and alerts, and prove it with a fault drill.",
+          "short": "Capstone: full-stack telemetry",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/89-obs-capstone-slo-drill",
+          "title": "Capstone 2: SLOs, burn-rate alerts and an incident drill",
+          "summary": "Define SLOs, generate the alerts, run a planted incident to the end and write the postmortem.",
+          "short": "Capstone: SLO and incident drill",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/90-obs-capstone-cloud",
+          "title": "Capstone 3: monitor a cloud workload on AWS or Azure",
+          "summary": "Monitor a small cloud workload end to end on the cloud you choose, within a budget, then clean up and prove it.",
+          "short": "Capstone: cloud workload",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/91-obs-capstone-ai-incident",
+          "title": "Capstone 4: an AI-assisted incident workflow with human approval",
+          "summary": "Alert, read-only AI investigation, ranked hypotheses, a person approving the fix, and a decision log of what the AI got wrong.",
+          "short": "Capstone: AI-assisted incident",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Final assessment and next steps",
+      "lessons": [
+        {
+          "folder": "55-observability-sre/92-obs-final-assessment",
+          "title": "Final assessment",
+          "summary": "Prove your knowledge across the course: scenario, query and AI-validation questions (40–60 questions).",
+          "short": "Final assessment",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/93-obs-stack-challenge",
+          "title": "Troubleshooting challenge: fix a broken observability stack",
+          "summary": "Eight planted faults across scraping, alerting, logs and traces. Find and fix them from the evidence.",
+          "short": "Troubleshooting challenge",
+          "planned": true
+        },
+        {
+          "folder": "55-observability-sre/94-obs-checklist-next",
+          "title": "Your observability checklist and next courses",
+          "summary": "A printable checklist for any new service and the courses that build on this one.",
+          "short": "Checklist and next steps",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "k9s",
+      "label": "tools",
+      "reason": "Navigate and troubleshoot the Kubernetes clusters you monitor, from the terminal"
+    },
+    {
+      "course": "n8n-automation",
+      "label": "complements",
+      "reason": "The automation behind the incident and alerting workflows in the AIOps module"
+    },
+    {
+      "course": "aiops-aws",
+      "label": "next",
+      "reason": "Run AI systems in production on AWS: evaluations, AI observability, AgentOps and AIOps in depth"
+    },
+    {
+      "course": "aiops-azure",
+      "label": "next",
+      "reason": "The same AI operations deep-dive on Azure"
+    },
+    {
+      "course": "terraform-aws",
+      "label": "complements",
+      "reason": "Build the cloud infrastructure you monitor as code"
+    }
+  ],
+  "notes": [
+    "Owner 2026-12-01: DevOps masterclass from /home/tia/work/devops-master-class/04_Monitoring_Observability_SRE_Masterclass_README.md, created as Coming soon only; no videos until the owner gives the go-ahead. Curriculum, removals and open questions: courses/observability-sre-masterclass/CURRICULUM.md.",
+    "Every new lesson is `planned: true` in its reserved folder under 55-observability-sre/. Reused lessons keep their existing folder; those without `planned` are already published elsewhere.",
+    "Price not set (`priceCents: null`): owner decision. Cover and sharing banner not chosen yet (AGENTS rules 17/35).",
+    "Category observability-sre (\"Observability & SRE\") is new: create it on the site before upload.",
+    "Module assessments (one per module, 15–30 questions) arrive as 55-observability-sre/assessments/module-<n>-assessment.json; the final assessment is the planned lesson in the last module.",
+    "Add the Kubernetes, Docker and CI/CD masterclasses to `related` once their plans exist on the site."
+  ],
+  "watchGroups": [
+    "55-observability-sre"
+  ]
+}
