@@ -82,3 +82,6 @@ versions at the next sign-in. CR-301, CR-303 and CR-304 pass the check.
 - 2026-11-28: CR-300 redelivered (8:13, sha256 cedc5c8f…): certificate scene re-recorded inside the safe area, "YOUR CERTIFICATE" fully clear, sample band kept; extended layout-check covers all media. VALIDATED, score 92; uploads at the next production sign-in with CR-304 and CR-064.
 
 - 2026-11-28: CR-500 K9s intro (3:33): hook on real lesson footage, why K9s, animated 4-module roadmap with a real clip per lesson, how lessons work, materials (lab, 5 cheat sheets, quizzes, clean-up), audience + prerequisites ("a K9s course, not a Kubernetes course"), outcomes, free CTA. Facts verified: 11 lessons + intro in 4 modules, about an hour (60.2 min total). Score 91/100 (short course band; -4 no music, -3 roadmap pace dense, -2 no learner-facing project framing). Validated; waiting for its QA gate row.
+
+### Security Fundamentals: CR-700, `39-devsecops-foundations/00-intro-devsecops-foundations`, 3:30: **92/100, Video QA PASS 2026-12-02**
+Counts on screen match the course (12 lessons, 61 quiz questions, 3 printables, sample certificate labelled). Placement: first lesson (role intro, free preview); uploads at the next sign-in, then the owner's launch.

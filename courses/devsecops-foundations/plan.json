@@ -54,7 +54,6 @@
           "folder": "39-devsecops-foundations/00-intro-devsecops-foundations",
           "title": "Welcome: what security is about, and what you'll be able to do",
           "summary": "See the whole course and why security matters to everyone. Animated tour of the 12 lessons and the free certificate.",
-          "planned": true,
           "role": "intro",
           "preview": true
         },
