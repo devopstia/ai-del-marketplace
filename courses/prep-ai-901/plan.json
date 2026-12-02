@@ -94,8 +94,7 @@
           "folder": "47-prep-ai-901/04-p901-responsible-ai-principles",
           "title": "Microsoft's six responsible AI principles, with examples",
           "summary": "Covers official objectives 1.1.1, 1.1.2, 1.1.3, 1.1.4, 1.1.5, 1.1.6.",
-          "short": "Microsoft's six responsible AI principle",
-          "planned": true
+          "short": "Microsoft's six responsible AI principle"
         },
         {
           "folder": "02-ai-foundations/01-tm1-big-words",
@@ -125,15 +124,13 @@
           "folder": "47-prep-ai-901/05-p901-ai-workloads",
           "title": "AI workloads on Azure: generative and agentic AI, text, speech, vision and extraction",
           "summary": "Covers official objectives 1.3.1, 1.3.2, 1.3.3.",
-          "short": "AI workloads on Azure",
-          "planned": true
+          "short": "AI workloads on Azure"
         },
         {
           "folder": "47-prep-ai-901/06-p901-vision-extraction-concepts",
           "title": "Computer vision, image generation and information extraction, explained",
           "summary": "Covers official objectives 1.3.4, 1.3.5.",
-          "short": "Computer vision",
-          "planned": true
+          "short": "Computer vision"
         }
       ]
     },
