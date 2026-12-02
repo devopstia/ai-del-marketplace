@@ -296,8 +296,7 @@
           "folder": "46-prep-aif-c01/21-paif-responsible-ai-tools",
           "title": "Responsible AI tools on AWS: Guardrails, Clarify, A2I and model cards",
           "summary": "Covers official objectives 4.1.2, 4.1.7, 4.2.2.",
-          "short": "Responsible AI tools on AWS",
-          "planned": true
+          "short": "Responsible AI tools on AWS"
         },
         {
           "folder": "46-prep-aif-c01/22-paif-transparency-explainability",
