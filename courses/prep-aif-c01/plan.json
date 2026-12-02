@@ -228,6 +228,12 @@
           "short": "Selecting a foundation model and tuning "
         },
         {
+          "folder": "46-prep-aif-c01/12a-paif-bedrock-playground-lab",
+          "title": "Hands-on: compare models and inference parameters in the Amazon Bedrock playground",
+          "summary": "Lab: compare two models on one prompt, change temperature, top-p and max tokens, read token counts and estimate the cost per call; a least-privilege policy limits which models you can use.",
+          "short": "Bedrock playground lab"
+        },
+        {
           "folder": "16-cloud-labs/08-aws-rag-live",
           "title": "Build a RAG system on AWS with Bedrock Knowledge Bases",
           "summary": "Covers official objectives 3.1.3.",
