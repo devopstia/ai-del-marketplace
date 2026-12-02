@@ -202,8 +202,7 @@
           "folder": "46-prep-aif-c01/11-paif-aws-genai-services-cost",
           "title": "AWS generative AI services, infrastructure and cost trade-offs",
           "summary": "Covers official objectives 2.3.1, 2.3.3, 2.3.4.",
-          "short": "AWS generative AI services",
-          "planned": true
+          "short": "AWS generative AI services"
         }
       ]
     },
