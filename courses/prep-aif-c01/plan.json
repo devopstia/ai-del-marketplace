@@ -190,8 +190,7 @@
           "folder": "46-prep-aif-c01/10-paif-genai-business-value",
           "title": "Business value and success metrics for generative AI",
           "summary": "Covers official objectives 2.2.3, 2.2.4, 3.4.5.",
-          "short": "Business value and success metrics for g",
-          "planned": true
+          "short": "Business value and success metrics for g"
         },
         {
           "folder": "17-cloud-ai/04-amazon-bedrock-explained",
