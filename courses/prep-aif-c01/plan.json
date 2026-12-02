@@ -310,8 +310,7 @@
           "folder": "46-prep-aif-c01/23-paif-securing-ai-on-aws",
           "title": "Securing AI systems on AWS: IAM, encryption, Macie and PrivateLink",
           "summary": "Covers official objectives 5.1.1, 5.1.4.",
-          "short": "Securing AI systems on AWS",
-          "planned": true
+          "short": "Securing AI systems on AWS"
         },
         {
           "folder": "46-prep-aif-c01/24-paif-data-lineage-privacy",
