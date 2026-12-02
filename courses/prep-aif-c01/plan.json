@@ -293,6 +293,12 @@
           "short": "Datasets"
         },
         {
+          "folder": "46-prep-aif-c01/20a-paif-clarify-bias-lab",
+          "title": "Hands-on: measure dataset bias with the metrics SageMaker Clarify reports (CI and DPL)",
+          "summary": "Lab: compute class imbalance and label-proportion differences on a small synthetic dataset, read the result, fix the data and check again. Runs locally in Docker, free; explains what Clarify does for the exam.",
+          "short": "Bias metrics lab"
+        },
+        {
           "folder": "46-prep-aif-c01/21-paif-responsible-ai-tools",
           "title": "Responsible AI tools on AWS: Guardrails, Clarify, A2I and model cards",
           "summary": "Covers official objectives 4.1.2, 4.1.7, 4.2.2.",
