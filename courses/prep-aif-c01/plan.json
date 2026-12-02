@@ -253,8 +253,7 @@
           "folder": "46-prep-aif-c01/16-paif-prompt-risks-management",
           "title": "Prompt risks and Amazon Bedrock Prompt Management",
           "summary": "Covers official objectives 3.2.4, 3.2.5.",
-          "short": "Prompt risks and Amazon Bedrock Prompt M",
-          "planned": true
+          "short": "Prompt risks and Amazon Bedrock Prompt M"
         },
         {
           "folder": "46-prep-aif-c01/17-paif-fine-tuning",
