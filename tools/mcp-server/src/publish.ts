@@ -47,8 +47,10 @@ export interface CoursePlan {
   apiUrl: string;
   environments?: Partial<Record<Env, EnvProfile>>;
   /** The course introduction video: a folder matching `folderPattern` (or role "intro") goes first in `sections[section]`;
-   *  `promo` also makes it the course page's promo video. No empty placeholder lesson is ever created. */
-  intro?: { folderPattern?: string; section?: number; promo?: boolean };
+   *  `promo` also makes it the course page's promo video. No empty placeholder lesson is ever created.
+   *  `promoFolder` (owner 2026-12-02): a separate public trailer (folder relative to `sourceDir`, not a lesson) becomes the
+   *  course page's promo video instead, so enrolled students never see "Enroll now" inside the course; it wins over `promo`. */
+  intro?: { folderPattern?: string; section?: number; promo?: boolean; promoFolder?: string };
   provider: string;
   /** Name of the account the agent token belongs to (checked with whoami before anything is written). */
   instructorName: string;
@@ -990,8 +992,16 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
     for (let i = issues.length - 1; i >= 0; i--) if (/^(lesson|section) on the site but not in the plan/.test(issues[i]!)) issues.splice(i, 1);
   }
 
-  // Intro video as the course page's promo video (only when the plan asks for it and the video exists).
-  const introLesson = plan.intro?.promo ? plan.sections.flatMap((x) => x.lessons).find((l) => isIntro(plan, l)) : undefined;
+  // A separate public trailer (intro.promoFolder) is the course page's promo video; it never becomes a lesson.
+  const promoDir = plan.intro?.promoFolder ? join(plan.sourceDir, plan.intro.promoFolder) : undefined;
+  const promoFile = promoDir && existsSync(promoDir) ? (await readdir(promoDir)).filter((n) => isVideo(n)).sort()[0] : undefined;
+  if (promoDir && !promoFile) issues.push(`intro.promoFolder ${plan.intro!.promoFolder}: no video yet; the promo video was left as it is`);
+  if (promoFile) {
+    const v = await uploadShared(del, media.map, media.save, courseSlug, join(promoDir!, promoFile), { courseId, name: `course-trailer${extname(promoFile)}` });
+    if (v.assetId && c.promoVideo?.id !== v.assetId) { await del.call('PATCH', `/courses/${courseId}`, { promoVideoAssetId: v.assetId }); log('Promo video: the public trailer'); }
+  }
+  // Otherwise the intro video as the course page's promo video (only when the plan asks for it and the video exists).
+  const introLesson = !promoFile && plan.intro?.promo ? plan.sections.flatMap((x) => x.lessons).find((l) => isIntro(plan, l)) : undefined;
   if (introLesson) {
     const vid = c.sections.flatMap((x) => x.lectures).find((l) => l.id === state.lessons[introLesson.folder])?.videoAssetId;
     if (vid && c.promoVideo?.id !== vid) { await del.call('PATCH', `/courses/${courseId}`, { promoVideoAssetId: vid }); log('Promo video: the introduction'); }

@@ -137,6 +137,18 @@ projects, direct links). Paid courses stay self-contained: they include every fo
   and may use it as the course promo video.
 
 ### 4a. Premium introduction videos (owner 2026-11-28, permanent, every existing and future course)
+
+**Two versions: public trailer and in-course welcome (owner 2026-12-02, permanent, every existing and future course).**
+Promotional messages are for prospective students only; inside the course the video serves the learning experience.
+One production gives two videos:
+- **Public trailer** (everything below, including the call to action "Enroll now" / "Start learning for free" and the
+  site address). It is the course page's promo video only, never a lesson: delivered to `<prefix>/promo-trailer/`
+  and published through the plan's `intro.promoFolder`.
+- **Welcome lesson** (lesson 1, role intro, free preview, same lesson id): the same roadmap and clips, plus how to
+  use the course (lessons, labs, quizzes, assessments or mock exams, checklists, certificate) and what to do first.
+  It ends with "Let's begin with lesson 1". **No enrol or buy wording, no price, no site address, no sign-up call.**
+  2–4 min (masterclasses up to 6). Same accuracy and quality bar; scored with the rubric below where the call-to-action
+  points go to a clear start-learning ending.
 The introduction is public and is our strongest selling point: a **course trailer plus a full educational overview**,
 held to a higher visual and marketing standard than ordinary lessons. Never a static, slide-by-slide welcome.
 - **Study the whole course first**: every module, lesson, lab, project, assessment and objective. The intro represents
