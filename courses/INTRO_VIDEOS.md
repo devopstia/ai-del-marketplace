@@ -22,6 +22,7 @@ The held intros stay out of the plans until their premium version passes; nothin
 CR-300–CR-305 in `courses/CONTENT_REQUESTS.md`.
 CR-1218 (2026-12-02, owner "ask for it"): AWS Certified AI Practitioner (AIF-C01) prep trailer, 3–5 min, `46-prep-aif-c01/00a-paif-course-trailer`; first lesson of module 0; launch waits for it (≥90/100).
 CR-1223 (2026-12-02, owner): AI-901 prep trailer, 3–5 min, `47-prep-ai-901/00a-p901-course-trailer`, same brief.
+CR-700 (Security Fundamentals intro) and CR-1228 (Use AI Safely intro, `33-aie-2-safety/00-intro-use-ai-safely`): priority 2026-12-02 for same-day launch.
 
 ## Approved
 
