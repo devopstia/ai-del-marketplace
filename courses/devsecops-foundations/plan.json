@@ -22,7 +22,7 @@
   "course": {
     "title": "Security Fundamentals for DevSecOps and AI",
     "subtitle": "What security really means, from passwords and padlocks to how teams build safe software and use AI safely. For complete beginners, free.",
-    "description": "What does \"secure\" really mean? In about 80 minutes, with everyday examples and no technical background needed, you'll learn how passwords, codes on your phone, padlocks in your browser, secret keys, updates and safe AI use protect people and companies, and how teams build software that stays safe.\n\n**Coming soon.** You can read the full curriculum below and press \"Notify me\" to get one email when it opens. Until then it can't be bought and nothing is charged.\n\n## What you'll learn\n- What security means: keeping things private, correct and available\n- Threats, weaknesses and risks, and why updates matter\n- Passwords, multi-factor sign-in and why secret keys must never be shared\n- Encryption, hashing and the padlock in your browser\n- Least privilege and Zero Trust, explained with a building\n- How DevSecOps adds safety at every step of building software\n- Using AI to understand security warnings, and what never to paste into it\n\n## Who it's for\nComplete beginners: no IT, coding or cloud experience needed. Everything happens in a web browser. If you later want a career in security engineering, the AI-Powered DevSecOps masterclasses on AWS and Azure are the next step.\n\n## Free, with a certificate\nShort lessons, simple quizzes, a printable glossary and checklist, and a certificate when you finish.",
+    "description": "What does \"secure\" really mean? In about 80 minutes, with everyday examples and no technical background needed, you'll learn how passwords, codes on your phone, padlocks in your browser, secret keys, updates and safe AI use protect people and companies, and how teams build software that stays safe.\n\n## What you'll learn\n- What security means: keeping things private, correct and available\n- Threats, weaknesses and risks, and why updates matter\n- Passwords, multi-factor sign-in and why secret keys must never be shared\n- Encryption, hashing and the padlock in your browser\n- Least privilege and Zero Trust, explained with a building\n- How DevSecOps adds safety at every step of building software\n- Using AI to understand security warnings, and what never to paste into it\n\n## Who it's for\nComplete beginners: no IT, coding or cloud experience needed. Everything happens in a web browser. If you later want a career in security engineering, the AI-Powered DevSecOps masterclasses on AWS and Azure are the next step.\n\n## Free, with a certificate\nShort lessons, simple quizzes, a printable glossary and checklist, and a certificate when you finish.",
     "level": "beginner",
     "language": "en",
     "categorySlug": "security",
@@ -40,7 +40,7 @@
       "A phone or computer with internet. Nothing else."
     ],
     "priceCents": 0,
-    "comingSoon": true,
+    "comingSoon": false,
     "cover": "blueprint-devsecops-foundations",
     "share": {
       "template": "devsecops-foundations"
