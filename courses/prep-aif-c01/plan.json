@@ -136,8 +136,7 @@
           "folder": "46-prep-aif-c01/07-paif-model-metrics",
           "title": "Model metrics and business metrics: accuracy, precision, recall, F1",
           "summary": "Covers official objectives 1.3.6.",
-          "short": "Model metrics and business metrics",
-          "planned": true
+          "short": "Model metrics and business metrics"
         }
       ]
     },
