@@ -167,7 +167,8 @@
   "intro": {
     "folderPattern": "(^|/)00-",
     "section": 0,
-    "promo": true
+    "promo": true,
+    "promoFolder": "23-intro-ai-devops/promo-trailer"
   },
   "related": [
     {
