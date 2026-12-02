@@ -111,8 +111,7 @@
           "folder": "46-prep-aif-c01/05-paif-ml-techniques-use-cases",
           "title": "Choosing an ML technique, and when not to use AI",
           "summary": "Covers official objectives 1.2.2, 1.2.3, 1.2.4, 1.2.6.",
-          "short": "Choosing an ML technique",
-          "planned": true
+          "short": "Choosing an ML technique"
         },
         {
           "folder": "17-cloud-ai/01-aws-ai-services-map",
