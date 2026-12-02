@@ -55,7 +55,11 @@
     "46-prep-aif-c01/mock-exams/mock-4": "04090cab-4544-4b2b-9092-480c3dcb19ab",
     "46-prep-aif-c01/mock-exams/random-practice": "c443d154-531e-4c80-9c71-8bed5e32a08a",
     "46-prep-aif-c01/27-paif-readiness-review": "0d8f5bd8-1aa8-4aa9-8116-4d84e64144a4",
-    "46-prep-aif-c01/00a-paif-course-trailer": "92dc35a5-d4b6-4ffd-a378-4bef9ac6c9c0"
+    "46-prep-aif-c01/00a-paif-course-trailer": "92dc35a5-d4b6-4ffd-a378-4bef9ac6c9c0",
+    "46-prep-aif-c01/12a-paif-bedrock-playground-lab": "9217b287-bd91-462a-9ede-397eee1dc855",
+    "46-prep-aif-c01/16a-paif-prompt-management-lab": "c773981b-4e62-4fed-8091-b0017dae07d2",
+    "46-prep-aif-c01/20a-paif-clarify-bias-lab": "c5fedeb9-6f9a-4853-b444-3b596b3de591",
+    "46-prep-aif-c01/21a-paif-guardrails-lab": "bf56c403-af98-400c-98d2-bff899714c53"
   },
   "quizzes": {
     "02-ai-foundations/01-tm1-big-words": "ff63a125-23b2-4403-a5d3-833cc04ae043",
@@ -98,7 +102,11 @@
     "46-prep-aif-c01/24-paif-data-lineage-privacy": "0c0a81a5-c3a9-4cab-afd4-987b5ff8ecf1",
     "46-prep-aif-c01/25-paif-governance-services": "fb89492e-3edd-4e5e-90e5-2861ea58bcc3",
     "46-prep-aif-c01/26-paif-governance-protocols": "355ccf35-43ce-4c6f-bde0-d91f57a225ec",
-    "46-prep-aif-c01/27-paif-readiness-review": "0cf56c9e-4876-4f53-823e-cd492e30dd3a"
+    "46-prep-aif-c01/27-paif-readiness-review": "0cf56c9e-4876-4f53-823e-cd492e30dd3a",
+    "46-prep-aif-c01/12a-paif-bedrock-playground-lab": "69b2ae5c-9d40-49dd-8de4-6110e7c1d391",
+    "46-prep-aif-c01/16a-paif-prompt-management-lab": "f355963f-baeb-41cd-b5a2-95d2240d01e4",
+    "46-prep-aif-c01/20a-paif-clarify-bias-lab": "5c6d6d72-df4d-4aa7-93cb-8812465c0cdc",
+    "46-prep-aif-c01/21a-paif-guardrails-lab": "75d776fe-a95a-48b4-a6cf-741a0f667ed0"
   },
   "articles": {},
   "files": {
@@ -473,6 +481,108 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/975ecf26-675e-452a-8401-996e002f32ac/readiness-review-weak-domains-last-week-plan-and-exam-day-checklist-slides.pdf",
       "name": "readiness-review-weak-domains-last-week-plan-and-exam-day-checklist-slides.pdf",
       "at": "2026-12-02T13:13:46.518Z"
+    },
+    "9ddd2cb5775a757b6e080d7f7fd5bbca862c48866332ac0b951062d4ad875d1f": {
+      "kind": "video",
+      "assetId": "9a8cd64a-4d6a-44e5-a756-8bfda99f2b2c",
+      "name": "welcome-what-this-course-covers-and-how-it-gets-you-ready-for-aif-c01.mp4",
+      "at": "2026-12-02T21:23:56.085Z"
+    },
+    "7dd36d4b9a289b88d48aaabba29bd383e0691427cdb82c1797d44c4092217b36": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/20fc3b51-86c0-4ccd-8fdc-181b9645b3a2/welcome-what-this-course-covers-and-how-it-gets-you-ready-for-aif-c01-slides.pdf",
+      "name": "welcome-what-this-course-covers-and-how-it-gets-you-ready-for-aif-c01-slides.pdf",
+      "at": "2026-12-02T21:23:56.949Z"
+    },
+    "ae8bff1696deca86d9d12e2f0a239f7dbd5f2eaaf08174e0d24636aa6d796e63": {
+      "kind": "video",
+      "assetId": "7cf357de-cb73-49b6-8bd9-101438c1da37",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist.mp4",
+      "at": "2026-12-02T21:24:24.258Z"
+    },
+    "c936c2a8f5797e2febad6565872014256f05dc1dd54e7574818d0aa73b335ee4": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/a4b3cd77-ddc5-43d5-9df1-ab0fae49a990/how-this-course-maps-to-every-official-objective-your-checklist-slides.pdf",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist-slides.pdf",
+      "at": "2026-12-02T21:24:25.175Z"
+    },
+    "c33d2c3a929925bbe9aaf8c1571b6c5fd7b2f68eec172ef57291d9f6b65e91e5": {
+      "kind": "video",
+      "assetId": "b68c18a9-7a25-4c97-a145-4a0a961a76ed",
+      "name": "hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun.mp4",
+      "at": "2026-12-02T21:25:28.860Z"
+    },
+    "9625ff9affd45d06b5a12080b419d8e3d4f6344fa83ced36271d7ed936349fb2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/359afadf-02d5-4e03-a800-6cbf0d383d82/hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-slides.pdf",
+      "name": "hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-slides.pdf",
+      "at": "2026-12-02T21:25:30.056Z"
+    },
+    "815d16fd4a7941f6a24d779677a1e75308b85be18316a67b03d4afe5e38254bb": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/835b0676-2e9d-48b1-937c-ee3dce0b4bdb/hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-lab.zip",
+      "name": "hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-lab.zip",
+      "at": "2026-12-02T21:25:30.321Z"
+    },
+    "3d78c6751cf1b91ce3e5e3ddf6ced0ee2fdca934a65f23e4e2df6366b5cf4d28": {
+      "kind": "video",
+      "assetId": "42623c4c-b9b3-45b3-b9b3-0120352aef5b",
+      "name": "hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management.mp4",
+      "at": "2026-12-02T21:26:18.174Z"
+    },
+    "29ce98fa0037875bbfecfcdce485cce7ccbde3665088a797bfbcdaac658fd7e5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/7714a30e-c248-471e-b20a-b9f21e7a8210/hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-slides.pdf",
+      "name": "hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-slides.pdf",
+      "at": "2026-12-02T21:26:20.419Z"
+    },
+    "d20aa0e47fa31c75ae7b0c1f61a61d538e02d40bf202e3a728621eaf935edae3": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/2f47be68-1f7a-46eb-89b1-3886656ec5c9/hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-lab.zip",
+      "name": "hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-lab.zip",
+      "at": "2026-12-02T21:26:20.689Z"
+    },
+    "82804d455e5c2c1487f32668a400f4fa381ef6afb2c919ca106de64ac4417a36": {
+      "kind": "video",
+      "assetId": "c2ee7f85-e4a1-4d3f-913b-dd28fb236f37",
+      "name": "hands-on-measure-dataset-bias-with-the-metrics-sagemaker-clarify-reports-ci-and-.mp4",
+      "at": "2026-12-02T21:26:59.162Z"
+    },
+    "7a43cbdb442ecef58685b3b62eece444cc92c7d3bbcddc88a8594bef653c62bc": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/c133864a-6dbb-48eb-a0f2-2087ca2ba833/hands-on-measure-dataset-bias-with-the-metrics-sagemaker-clarify-reports-ci-and--slides.pdf",
+      "name": "hands-on-measure-dataset-bias-with-the-metrics-sagemaker-clarify-reports-ci-and--slides.pdf",
+      "at": "2026-12-02T21:27:01.185Z"
+    },
+    "613206ee98223b1dabd0334c62c4c310324435feb05811ba1f0b5b3a04421162": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/4d3ac772-5d8b-410d-afb3-98d40e017708/hands-on-measure-dataset-bias-with-the-metrics-sagemaker-clarify-reports-ci-and--lab.zip",
+      "name": "hands-on-measure-dataset-bias-with-the-metrics-sagemaker-clarify-reports-ci-and--lab.zip",
+      "at": "2026-12-02T21:27:01.528Z"
+    },
+    "17d5aafd442a36b7a16b70e113bf3a75147ef438c55faf6d973ea666de79c5ee": {
+      "kind": "video",
+      "assetId": "d8121e92-3343-4911-82cf-7090bdc35caf",
+      "name": "hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr.mp4",
+      "at": "2026-12-02T21:27:56.759Z"
+    },
+    "bb172c3a6365f3f7e37f9501dd58517dd9866ef89447fabb6464e451786cacb8": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/bc5693f1-9079-4720-afaa-6320155bfd22/hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr-slides.pdf",
+      "name": "hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr-slides.pdf",
+      "at": "2026-12-02T21:27:58.413Z"
+    },
+    "6d9dccf238cf34048692dcccf5ec37ccaa8fa68bdebe9b094adb19b7f818f3c1": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/412f6136-12b8-45c3-8fd2-76d3d2f14555/hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr-lab.zip",
+      "name": "hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr-lab.zip",
+      "at": "2026-12-02T21:27:58.694Z"
+    },
+    "ea2f62ab5f875d98a34febb49da77fbfe1d3f2d397127e1b297abd15214f7ab7": {
+      "kind": "video",
+      "assetId": "6f14a14d-03a4-41d5-8e68-8cca5bb7ebdf",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-02T21:28:35.571Z"
     }
   },
   "courseId": "22949dd4-2f14-406c-89af-ecab785cc42d",
@@ -520,7 +630,13 @@
     "075fbd84-dbb1-4124-ac67-63a4ab184ad1": "774e3c99f0b64af548cdd5fb25a928b0c805edfe6590d653bf4e45c315a84594",
     "d88b5c18-edc6-4aeb-a54f-5708206bac13": "61573f780f1b3c67a94317889565f224d64eeb91a22258ec6c053c9c95060fbd",
     "f68e0a8c-275c-4fc2-8c2e-388b02ad8c09": "48b9e5aa9c5517e6835d0d7e0e2697857d8fcb242850b2ddc1e8dfb1162bb517",
-    "5e18af58-eca4-40c4-8a69-1b0161dce871": "eead5e842b6fac83b584e98591e1de8c0350e4049b0597e3a85d593f4ecefd47"
+    "5e18af58-eca4-40c4-8a69-1b0161dce871": "eead5e842b6fac83b584e98591e1de8c0350e4049b0597e3a85d593f4ecefd47",
+    "9a8cd64a-4d6a-44e5-a756-8bfda99f2b2c": "66fc04738dc317cf2c3f2625b0a067ea1c18afbfa28def1841d901454b998db4",
+    "7cf357de-cb73-49b6-8bd9-101438c1da37": "22c17f4a67f63078b380ab2aa391fdcccf84bf05be3ec355cf3032fdaa37a6c7",
+    "b68c18a9-7a25-4c97-a145-4a0a961a76ed": "ce6b78984dda39e56c9169b19d1076b0552a33748888f34602dd82e9f1e82d5f",
+    "42623c4c-b9b3-45b3-b9b3-0120352aef5b": "e2cba6bc46e54fa2f980973af24dcc01235ee20584c42bae913cbb9342e4126f",
+    "c2ee7f85-e4a1-4d3f-913b-dd28fb236f37": "0b7fcb6dda80aa9c857d281c435b032bdc5307220def575ca3c57fdb98914770",
+    "d8121e92-3343-4911-82cf-7090bdc35caf": "a794099afeb4d7491a3f8db0185a0e3b1be921c72e59283cbef2d8750c9a9871"
   },
   "resources": {
     "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
@@ -541,7 +657,7 @@
     "46-prep-aif-c01/00-paif-cert-and-audience#slides": "9b9344cc5012af2f8cc04528daad450c3792654d674d67eb30507f47b9835d59",
     "46-prep-aif-c01/01-paif-objectives-domains#slides": "2530cbd98c63dd1972b4400981a162f18605ad20d23addf1476e8218149bb4e6",
     "46-prep-aif-c01/02-paif-format-registration-resources#slides": "8d367c7b86f0c41bbf0739f878264b622dbc5431bb1920012fb6427da6aa5d61",
-    "46-prep-aif-c01/03-paif-course-map#slides": "197f3458426a35e21b35d18295c2a6b65b57d23e19290856938a93072dd99f3a",
+    "46-prep-aif-c01/03-paif-course-map#slides": "c936c2a8f5797e2febad6565872014256f05dc1dd54e7574818d0aa73b335ee4",
     "46-prep-aif-c01/03-paif-course-map#extra:Objective Checklist (PDF, A4)": "395ff616e740b87385489b5378645608ca7c6c035ef0773a70b5bbdf5cb9557c",
     "46-prep-aif-c01/03-paif-course-map#extra:Objective Checklist (PDF, Letter)": "05e16fa76ceaeaa81eb966d913bc59022b763be8dcf06ad4b134769d99ae40df",
     "46-prep-aif-c01/04-paif-learning-data-inference#slides": "d966a42fc5d84a1624c5b2de2db8dfee085783bcc2602effd28cbbf5b576df66",
@@ -558,7 +674,7 @@
     "46-prep-aif-c01/21-paif-responsible-ai-tools#slides": "08ac6c142ca69052d7f30473c46bacb7135a58f6f14d49ce206d7e3d4bff2eba",
     "46-prep-aif-c01/22-paif-transparency-explainability#slides": "e47481b65796c922d3bcd5173664b473ebfcdd3d226ee2594d4378632933c9c7",
     "46-prep-aif-c01/12-paif-inference-parameters#slides": "f4b5b984db2964dbdae5880176a3e2b43b8b03554bd08b33ecc7accdb762fd88",
-    "46-prep-aif-c01/00a-paif-course-trailer#slides": "77246cd682f293b08c58ba3f79e2cffb0068b256bebeb3eb04b6757555b5339f",
+    "46-prep-aif-c01/00a-paif-course-trailer#slides": "7dd36d4b9a289b88d48aaabba29bd383e0691427cdb82c1797d44c4092217b36",
     "46-prep-aif-c01/07-paif-model-metrics#slides": "ad5251c60cd6b47ecac3434b8dd935e2f7d0ac065ed312e9095d723f260bc598",
     "46-prep-aif-c01/13-paif-aws-vector-stores#slides": "33d9594cb3b43c1bc820f60f004bd77f02868993239c27998d3f3113cb1b01fe",
     "46-prep-aif-c01/14-paif-customization-costs#slides": "affa7fcc08cda59723e44aee2665933a2db27405c4d267b9f092424ae2ef732c",
@@ -568,7 +684,15 @@
     "46-prep-aif-c01/24-paif-data-lineage-privacy#slides": "aaabb9453fc72576443f6a58c793475993aacfe11496e7bbf98813f860e3bbb1",
     "46-prep-aif-c01/25-paif-governance-services#slides": "1614d4cd2fc61e09543d08022682f312d3eabe6721d655eee48098355a7bba9f",
     "46-prep-aif-c01/26-paif-governance-protocols#slides": "f7533433027c8a5d4400ad5b8d44a9f80a6522803da415b66adede4e1e535e87",
-    "46-prep-aif-c01/27-paif-readiness-review#slides": "2647806230fd41a912d3760ac9cfac4e6d4ba069ef85a13c8e10816e304a08c0"
+    "46-prep-aif-c01/27-paif-readiness-review#slides": "2647806230fd41a912d3760ac9cfac4e6d4ba069ef85a13c8e10816e304a08c0",
+    "46-prep-aif-c01/12a-paif-bedrock-playground-lab#slides": "9625ff9affd45d06b5a12080b419d8e3d4f6344fa83ced36271d7ed936349fb2",
+    "46-prep-aif-c01/12a-paif-bedrock-playground-lab#labs": "815d16fd4a7941f6a24d779677a1e75308b85be18316a67b03d4afe5e38254bb",
+    "46-prep-aif-c01/16a-paif-prompt-management-lab#slides": "29ce98fa0037875bbfecfcdce485cce7ccbde3665088a797bfbcdaac658fd7e5",
+    "46-prep-aif-c01/16a-paif-prompt-management-lab#labs": "d20aa0e47fa31c75ae7b0c1f61a61d538e02d40bf202e3a728621eaf935edae3",
+    "46-prep-aif-c01/20a-paif-clarify-bias-lab#slides": "7a43cbdb442ecef58685b3b62eece444cc92c7d3bbcddc88a8594bef653c62bc",
+    "46-prep-aif-c01/20a-paif-clarify-bias-lab#labs": "613206ee98223b1dabd0334c62c4c310324435feb05811ba1f0b5b3a04421162",
+    "46-prep-aif-c01/21a-paif-guardrails-lab#slides": "bb172c3a6365f3f7e37f9501dd58517dd9866ef89447fabb6464e451786cacb8",
+    "46-prep-aif-c01/21a-paif-guardrails-lab#labs": "6d9dccf238cf34048692dcccf5ec37ccaa8fa68bdebe9b094adb19b7f818f3c1"
   },
   "quizFiles": {
     "02-ai-foundations/01-tm1-big-words": "e1152cbc5183bb6a9c4695c8d7cc4a7ef9b0bbc167243dedaa0ab85174fbe65c",
@@ -592,7 +716,7 @@
     "46-prep-aif-c01/mock-exams/random-practice": "0621d37a8c4bbdc0577dded60cfe95a710e7db309828f43ccdf8b16a8a4cb18f",
     "46-prep-aif-c01/01-paif-objectives-domains": "8aa909c6bc585e94d0b6b5f7e0ffcd7ef83d03939a560cdf288edd600b186319",
     "46-prep-aif-c01/02-paif-format-registration-resources": "b2402f58d422aad53070bb33395837b69795290f9bcd69759a25d826fa138545",
-    "46-prep-aif-c01/03-paif-course-map": "1d4baec57dc9df6140a8e7196186f6716c5ae9a7cc81f11b23b58d17ca765ce0",
+    "46-prep-aif-c01/03-paif-course-map": "a5ee97802de3c725b81cea06e3529f53466bbd4a5eff627ed8864e0ae1aa7f84",
     "46-prep-aif-c01/04-paif-learning-data-inference": "c89667af353bccc1a7d7c11c738d76e8cb7b0359ac0c229edb21b26727fab7d4",
     "46-prep-aif-c01/05-paif-ml-techniques-use-cases": "4a89d5bb0c54671f1a501c9c9fca0f77859e01301d788384835de52a1eb4a493",
     "46-prep-aif-c01/06-paif-ml-pipeline-mlops": "520400c86effa762199bc6d3fba745544f648b35a55bb77b1bfced4e7c940418",
@@ -616,6 +740,11 @@
     "46-prep-aif-c01/24-paif-data-lineage-privacy": "57117203411d521a38d2360dcd1651ad4bdd1cd6c0590dd85909405b4302a1e0",
     "46-prep-aif-c01/25-paif-governance-services": "3ef2a79c19421dc4646d7fd8438620f7ce0d4444c1f6f4108bbc7e4c060a0e0e",
     "46-prep-aif-c01/26-paif-governance-protocols": "69a0d98f8a8ef9155e9830be8bae41f361f98704f901ce3795cfb0e0a30f0e95",
-    "46-prep-aif-c01/27-paif-readiness-review": "55647ee6beee904df0b42aaa2949412c9624c53e627a93d2610fb2cc674b5b88"
-  }
+    "46-prep-aif-c01/27-paif-readiness-review": "55647ee6beee904df0b42aaa2949412c9624c53e627a93d2610fb2cc674b5b88",
+    "46-prep-aif-c01/12a-paif-bedrock-playground-lab": "f8308b080d8828b9b090bfba52f1993bdaafeea19ec1e042404e8a30a3eb7f95",
+    "46-prep-aif-c01/16a-paif-prompt-management-lab": "18876b4f2b894effc98694f4027ed2387d98ccafdb8f3c8b54b57e9696f82ddb",
+    "46-prep-aif-c01/20a-paif-clarify-bias-lab": "300767f5eea2abbb16a5d5b8b0d2522d75208ddd79ccb4037b60b5931ce588f8",
+    "46-prep-aif-c01/21a-paif-guardrails-lab": "17430b45424e258447b591044c0e9f061fbfe68a8f68a704a3bce0c70d5e45d8"
+  },
+  "assessments": {}
 }
