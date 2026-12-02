@@ -111,7 +111,8 @@
   "intro": {
     "folderPattern": "(^|/)00-",
     "section": 0,
-    "promo": true
+    "promo": true,
+    "promoFolder": "22-vscode/promo-trailer"
   },
   "related": [
     {
