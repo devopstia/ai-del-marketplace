@@ -301,8 +301,7 @@
           "folder": "46-prep-aif-c01/22-paif-transparency-explainability",
           "title": "Transparent and explainable models, trade-offs and human-centred design",
           "summary": "Covers official objectives 4.2.1, 4.2.3, 4.2.4.",
-          "short": "Transparent and explainable models",
-          "planned": true
+          "short": "Transparent and explainable models"
         }
       ]
     },
