@@ -160,8 +160,7 @@
           "folder": "46-prep-aif-c01/08-paif-genai-concepts",
           "title": "Transformers, diffusion and multimodal models, and what GenAI is used for",
           "summary": "Covers official objectives 2.1.1, 2.1.2.",
-          "short": "Transformers",
-          "planned": true
+          "short": "Transformers"
         },
         {
           "folder": "46-prep-aif-c01/09-paif-fm-lifecycle-tokens",
