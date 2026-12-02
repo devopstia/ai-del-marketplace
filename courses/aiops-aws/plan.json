@@ -4,11 +4,11 @@
   "environments": {
     "staging": {
       "apiUrl": "https://staging.ai-devopseasylearning.com/api",
-      "priceCents": 9999
+      "priceCents": 4999
     },
     "production": {
       "apiUrl": "https://ai-devopseasylearning.com/api",
-      "priceCents": 9999
+      "priceCents": 4999
     }
   },
   "provider": "DevOps Easy Learning",
@@ -44,7 +44,7 @@
       "A computer with 16 GB RAM for the full local lab (8 GB profile available)",
       "Your own cloud account for the cloud modules, with a budget alert (set up in the first lesson)"
     ],
-    "priceCents": 9999,
+    "priceCents": 4999,
     "comingSoon": true,
     "cover": "blueprint-aiops-aws",
     "share": {

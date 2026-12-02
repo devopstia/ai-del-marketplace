@@ -43,7 +43,7 @@
       "Optional: an AWS or Azure account with a budget alert for the cloud registry and VM lessons",
       "No previous Docker experience needed; no paid AI subscription needed"
     ],
-    "priceCents": 9999,
+    "priceCents": 4999,
     "comingSoon": true,
     "assessmentsDir": "53-docker/assessments",
     "share": {

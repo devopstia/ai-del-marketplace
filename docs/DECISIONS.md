@@ -321,3 +321,9 @@ Checkpoint `checkpoint-2026-11-28-rotation` + branch `backup/pre-rotation-2026-1
 `feat/home-rotation`. Root cause: featured places came from the rating sort, which ties at 0 without reviews and falls
 back to course id order. Decision: one public endpoint returns three disjoint, fairly shuffled queues per page view
 (cached pool, no new tables, settings in platform_settings); the browser cycles them with the existing designs.
+
+## 2026-12-02 · New-platform price reduction (owner)
+Owner approved lower prices for every paid course, with no course shortened: $99.99 → $49.99, $79.99 → $39.99,
+$49.99 → $29.99, $29.99 → $19.99 (21 courses; the 13 free courses unchanged). Applied on production through the audited
+Super Admin course edit (`PATCH /api/admin/courses/:id`, reason recorded); existing purchases are untouched. Plans updated
+so publisher syncs keep the new prices. Membership pricing (docs/pricing/) must be re-checked against these prices.

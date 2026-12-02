@@ -4,11 +4,11 @@
   "environments": {
     "staging": {
       "apiUrl": "https://staging.ai-devopseasylearning.com/api",
-      "priceCents": 9999
+      "priceCents": 4999
     },
     "production": {
       "apiUrl": "https://ai-devopseasylearning.com/api",
-      "priceCents": 9999
+      "priceCents": 4999
     }
   },
   "provider": "DevOps Easy Learning",
@@ -45,7 +45,7 @@
       "Optional: AWS and Azure accounts with a budget alert for the cloud pipeline lessons",
       "Optional: an AI assistant; every AI step has a manual path"
     ],
-    "priceCents": 9999,
+    "priceCents": 4999,
     "comingSoon": true,
     "share": {
       "template": "devops"

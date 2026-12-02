@@ -4,11 +4,11 @@
   "environments": {
     "staging": {
       "apiUrl": "https://staging.ai-devopseasylearning.com/api",
-      "priceCents": 4999
+      "priceCents": 2999
     },
     "production": {
       "apiUrl": "https://ai-devopseasylearning.com/api",
-      "priceCents": 4999
+      "priceCents": 2999
     }
   },
   "provider": "DevOps Easy Learning",
@@ -42,7 +42,7 @@
       "Basic command-line use",
       "No previous Terraform experience needed"
     ],
-    "priceCents": 4999,
+    "priceCents": 2999,
     "comingSoon": true,
     "share": {
       "template": "terraform-azure"

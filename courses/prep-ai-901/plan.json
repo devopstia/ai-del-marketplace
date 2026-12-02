@@ -4,11 +4,11 @@
   "environments": {
     "staging": {
       "apiUrl": "https://staging.ai-devopseasylearning.com/api",
-      "priceCents": 2999
+      "priceCents": 1999
     },
     "production": {
       "apiUrl": "https://ai-devopseasylearning.com/api",
-      "priceCents": 2999
+      "priceCents": 1999
     }
   },
   "provider": "DevOps Easy Learning",
@@ -36,7 +36,7 @@
     "requirements": [
       "Technical beginners level. A free Azure account with a budget alert for the labs."
     ],
-    "priceCents": 2999,
+    "priceCents": 1999,
     "comingSoon": true,
     "cover": "blueprint-prep-ai-901",
     "share": {

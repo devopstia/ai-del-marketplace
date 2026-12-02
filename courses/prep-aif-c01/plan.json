@@ -4,11 +4,11 @@
   "environments": {
     "staging": {
       "apiUrl": "https://staging.ai-devopseasylearning.com/api",
-      "priceCents": 2999
+      "priceCents": 1999
     },
     "production": {
       "apiUrl": "https://ai-devopseasylearning.com/api",
-      "priceCents": 2999
+      "priceCents": 1999
     }
   },
   "provider": "DevOps Easy Learning",
@@ -37,7 +37,7 @@
     "requirements": [
       "Technical beginners level. A free AWS account with a budget alert for the labs."
     ],
-    "priceCents": 2999,
+    "priceCents": 1999,
     "comingSoon": false,
     "cover": "blueprint-prep-aif-c01",
     "share": {

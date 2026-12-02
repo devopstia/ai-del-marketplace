@@ -12,11 +12,11 @@
   "environments": {
     "staging": {
       "apiUrl": "https://staging.ai-devopseasylearning.com/api",
-      "priceCents": 4999
+      "priceCents": 2999
     },
     "production": {
       "apiUrl": "https://ai-devopseasylearning.com/api",
-      "priceCents": 4999
+      "priceCents": 2999
     }
   },
   "course": {
@@ -48,7 +48,7 @@
       "Accounts for the AI tools you choose; at least one is required (several have free tiers; costs are shown per lesson)",
       "Optional: an AWS or Azure account with a budget alert for the cloud VM lesson (one cloud is enough)"
     ],
-    "priceCents": 4999,
+    "priceCents": 2999,
     "comingSoon": true
   },
   "sections": [
@@ -422,7 +422,7 @@
   ],
   "notes": [
     "Owner 2026-11-28: plan from /home/tia/work/agent.md, improved with the StatusDesk project and a real ticket per lesson. PLANNING ONLY until approved.",
-    "Price: $49.99 list; proposed $29.99 launch price as a time-limited course SALE (Super Admin › Promotions supports per-course sale prices with an end date) — owner decision.",
+    "Price: $29.99 (owner 2026-12-02 platform-wide price reduction; replaces the earlier $49.99 list + $29.99 launch sale idea)",
     "Reused lessons: 21-claude-code/01, 21-claude-code/03, 20-mcp/03 (checked from captions). Cross-referenced, not re-recorded: DevSecOps S19 (AI coding agents safely), AI Ops AgentOps modules."
   ],
   "watchGroups": [

@@ -29,7 +29,7 @@
       "Basic Terraform and command-line experience",
       "Python or JavaScript reading skills for the labs (no ML background needed)"
     ],
-    "priceCents": 7999,
+    "priceCents": 3999,
     "share": {
       "template": "azure"
     },
@@ -486,11 +486,11 @@
   "environments": {
     "staging": {
       "apiUrl": "https://staging.ai-devopseasylearning.com/api",
-      "priceCents": 9999
+      "priceCents": 4999
     },
     "production": {
       "apiUrl": "https://ai-devopseasylearning.com/api",
-      "priceCents": 7999
+      "priceCents": 3999
     }
   },
   "intro": {

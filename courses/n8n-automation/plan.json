@@ -33,7 +33,7 @@
     ],
     "quizzes": "from-captions",
     "assessmentsDir": "assessments",
-    "priceCents": 4999
+    "priceCents": 2999
   },
   "sections": [
     {
@@ -228,7 +228,7 @@
     },
     "production": {
       "apiUrl": "https://ai-devopseasylearning.com/api",
-      "priceCents": 4999
+      "priceCents": 2999
     }
   },
   "intro": {
