@@ -10,7 +10,8 @@
     "33-aie-2-safety/04-fake-voices-videos": "15195c1d-1b43-4c78-8811-fb1203517e65",
     "33-aie-2-safety/05-ai-scams": "b41a3fa8-a76b-41a1-afee-6dc0e527d426",
     "33-aie-2-safety/06-honest-use": "5ab2283e-8ce1-4270-8bfe-76a7ad57d70a",
-    "33-aie-2-safety/07-family-rules": "6db0ebf3-ee89-4845-9cfa-bf673d157b20"
+    "33-aie-2-safety/07-family-rules": "6db0ebf3-ee89-4845-9cfa-bf673d157b20",
+    "33-aie-2-safety/00-intro-use-ai-safely": "8ef7ad0b-42ab-4a7b-9ced-082d8e46b568"
   },
   "quizzes": {
     "33-aie-2-safety/01-never-type-this": "67e63100-4310-4805-b8ce-486adf49de0d",
@@ -18,7 +19,8 @@
     "33-aie-2-safety/04-fake-voices-videos": "9e5af0ea-0aca-4f7b-acc9-eb54e2705785",
     "33-aie-2-safety/05-ai-scams": "347bcfc7-3821-41ba-bdfe-0ad48f8ad0e5",
     "33-aie-2-safety/06-honest-use": "580daaf2-0924-4fa8-a6d4-fe5d58a37824",
-    "33-aie-2-safety/07-family-rules": "78ea77f5-5432-4877-8f92-15b9cc525131"
+    "33-aie-2-safety/07-family-rules": "78ea77f5-5432-4877-8f92-15b9cc525131",
+    "33-aie-2-safety/02-privacy-settings": "c085f140-ba77-41db-a70b-d15f21e28e1c"
   },
   "articles": {},
   "files": {
@@ -105,6 +107,36 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/8f990803-0919-4fe1-934a-f324221a86ec/children-and-family-a-few-simple-rules-slides.pdf",
       "name": "children-and-family-a-few-simple-rules-slides.pdf",
       "at": "2026-11-29T20:01:42.895Z"
+    },
+    "800696e2b22157352405b14d3f67fb165aa6cfe7406b9ca134c0ef095162a728": {
+      "kind": "video",
+      "assetId": "4f1687dd-ef88-4f42-a8b7-b4585743a7b7",
+      "name": "welcome-how-to-stay-safe-with-ai-and-how-this-course-works.mp4",
+      "at": "2026-12-02T13:07:16.187Z"
+    },
+    "52854df23195ab1455cdf239675a2925301d404ffd563f871f93df9f5b524c6f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/cd45af84-884d-4db6-af06-423e8246f87a/welcome-how-to-stay-safe-with-ai-and-how-this-course-works-slides.pdf",
+      "name": "welcome-how-to-stay-safe-with-ai-and-how-this-course-works-slides.pdf",
+      "at": "2026-12-02T13:07:17.500Z"
+    },
+    "f0efad0ee1d74144b3e8133f690ffaa5b5cc48395b4d802a1d0f611a721b8ff9": {
+      "kind": "video",
+      "assetId": "52539c38-af53-47aa-90f7-a3739f17226b",
+      "name": "privacy-settings-in-the-free-assistants-step-by-step.mp4",
+      "at": "2026-12-02T13:08:03.917Z"
+    },
+    "9e83a4d836a787fdf8d1079ffd60103e59792b76ff55fd10309f74cd5f71f896": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/fe0a1546-5e95-4e97-95ce-b5b49fcc2533/privacy-settings-in-the-free-assistants-step-by-step-slides.pdf",
+      "name": "privacy-settings-in-the-free-assistants-step-by-step-slides.pdf",
+      "at": "2026-12-02T13:08:06.994Z"
+    },
+    "078ee9490cdaab79f65e0f6ba4b94596f5b938a4f7421b1c1ab72696818dd61b": {
+      "kind": "video",
+      "assetId": "8a34aff2-43d4-4349-9aed-267e9074ae6b",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-02T13:08:29.239Z"
     }
   },
   "courseId": "4677adab-b2c2-4acf-b642-80cea30c7c4e",
@@ -114,7 +146,9 @@
     "f5c9893d-2b27-47cd-8d4d-220cd7d6e56a": "60ea32b1523b1e9ddd71cce9dd58e39cffeea3669a4a897ba39705182d2bd9f0",
     "412f3c9f-c321-4ce8-be26-1a9ee58a0eaa": "d99481c74b625c9ba20ffb7f079ff06998556943b2aac1dd5bbff592dacbbd61",
     "a595a5d7-6257-4117-8314-eff44f564b3a": "3946561c7bb88d98304cee4d79b1da7629aadd308de5237de2e4cc1dd44f1ddf",
-    "e965539a-78a3-40bc-8beb-eb81b8213f9e": "f18f88063bec7ec6f1896c563fc442302db820c0e4f6fc94fb343c650b57167d"
+    "e965539a-78a3-40bc-8beb-eb81b8213f9e": "f18f88063bec7ec6f1896c563fc442302db820c0e4f6fc94fb343c650b57167d",
+    "4f1687dd-ef88-4f42-a8b7-b4585743a7b7": "a53958f1f3fdba9cc6ee90162dc3c224b24c4a815914fc0deac9598796f331be",
+    "52539c38-af53-47aa-90f7-a3739f17226b": "0ece7b52a5c099c3b0d0f007a4ca9173100f5c2d590cb3612f80dc5d2f154dde"
   },
   "resources": {
     "33-aie-2-safety/01-never-type-this#slides": "712804f36bc456811b696aa00af5059d8c8ce0f28cb94aef263ff4a47719d67c",
@@ -124,7 +158,9 @@
     "33-aie-2-safety/04-fake-voices-videos#slides": "9ba30ad31c6e951226bd05dca23ef4e1452e8f97940604120ed7eb79f76b4a07",
     "33-aie-2-safety/05-ai-scams#slides": "ebe19fbbc9fa4a1e2b3828d938a478ac8240c4e41d618a944c9d618d8d48ea37",
     "33-aie-2-safety/06-honest-use#slides": "dee728c0a89e425899e54324a09a7f0654abd0d7dd8957237f08af6bd4628f2a",
-    "33-aie-2-safety/07-family-rules#slides": "06ebb326dcf479381c4f6202dd061ce15c13b079e771816913ad180207053423"
+    "33-aie-2-safety/07-family-rules#slides": "06ebb326dcf479381c4f6202dd061ce15c13b079e771816913ad180207053423",
+    "33-aie-2-safety/00-intro-use-ai-safely#slides": "52854df23195ab1455cdf239675a2925301d404ffd563f871f93df9f5b524c6f",
+    "33-aie-2-safety/02-privacy-settings#slides": "9e83a4d836a787fdf8d1079ffd60103e59792b76ff55fd10309f74cd5f71f896"
   },
   "quizFiles": {
     "33-aie-2-safety/01-never-type-this": "0483d93d15ecfadb64961faeac04e30f5ce5b30c56a7730d775399c218933384",
@@ -132,6 +168,8 @@
     "33-aie-2-safety/04-fake-voices-videos": "1e233547091ba8bdbeba708b68081771fef3f34270f6ef315a11b3c84f9d9bd3",
     "33-aie-2-safety/05-ai-scams": "b6c644217aaa0340dfa5418cca6010b583b8825e36d5b83c2fed35bbbfea1cc7",
     "33-aie-2-safety/06-honest-use": "748ce865537ebe548b8b362c782dbf9732ca2c468e3fc8d782099fd8c655e13f",
-    "33-aie-2-safety/07-family-rules": "3224a351b89ed1a6030737adca1d472fc860adada277ea8aee87d6e0f6a8ebdf"
-  }
+    "33-aie-2-safety/07-family-rules": "3224a351b89ed1a6030737adca1d472fc860adada277ea8aee87d6e0f6a8ebdf",
+    "33-aie-2-safety/02-privacy-settings": "0736887266811c2e90549c2e21393a63ffa0a282debbd9f264efd524e25660cc"
+  },
+  "assessments": {}
 }

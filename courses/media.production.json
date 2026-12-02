@@ -5259,6 +5259,301 @@
       "courses": [
         "prep-aif-c01"
       ]
+    },
+    "ae1506dfc2101a82ae63dfd76a57093a8b2da446000017c248a18392a733744a": {
+      "kind": "video",
+      "assetId": "4101e5eb-f5d5-496b-8a6a-ab045a5ad85e",
+      "name": "welcome-what-security-is-about-and-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-02T13:06:24.130Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "389567fcd44b2a7bdcc758d72b64d1f5c5fa34d5634626b3d8e5cad64aaa4777": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/6e237166-25f2-4847-afc1-8cba1558ead3/welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-02T13:06:25.123Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "800696e2b22157352405b14d3f67fb165aa6cfe7406b9ca134c0ef095162a728": {
+      "kind": "video",
+      "assetId": "4f1687dd-ef88-4f42-a8b7-b4585743a7b7",
+      "name": "welcome-how-to-stay-safe-with-ai-and-how-this-course-works.mp4",
+      "at": "2026-12-02T13:07:16.192Z",
+      "courses": [
+        "aie-2-safety"
+      ],
+      "status": "ready"
+    },
+    "52854df23195ab1455cdf239675a2925301d404ffd563f871f93df9f5b524c6f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/cd45af84-884d-4db6-af06-423e8246f87a/welcome-how-to-stay-safe-with-ai-and-how-this-course-works-slides.pdf",
+      "name": "welcome-how-to-stay-safe-with-ai-and-how-this-course-works-slides.pdf",
+      "at": "2026-12-02T13:07:17.504Z",
+      "courses": [
+        "aie-2-safety"
+      ]
+    },
+    "f0efad0ee1d74144b3e8133f690ffaa5b5cc48395b4d802a1d0f611a721b8ff9": {
+      "kind": "video",
+      "assetId": "52539c38-af53-47aa-90f7-a3739f17226b",
+      "name": "privacy-settings-in-the-free-assistants-step-by-step.mp4",
+      "at": "2026-12-02T13:08:03.920Z",
+      "courses": [
+        "aie-2-safety"
+      ],
+      "status": "ready"
+    },
+    "9e83a4d836a787fdf8d1079ffd60103e59792b76ff55fd10309f74cd5f71f896": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/fe0a1546-5e95-4e97-95ce-b5b49fcc2533/privacy-settings-in-the-free-assistants-step-by-step-slides.pdf",
+      "name": "privacy-settings-in-the-free-assistants-step-by-step-slides.pdf",
+      "at": "2026-12-02T13:08:06.997Z",
+      "courses": [
+        "aie-2-safety"
+      ]
+    },
+    "078ee9490cdaab79f65e0f6ba4b94596f5b938a4f7421b1c1ab72696818dd61b": {
+      "kind": "video",
+      "assetId": "8a34aff2-43d4-4349-9aed-267e9074ae6b",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-02T13:08:29.241Z",
+      "courses": [
+        "aie-2-safety"
+      ],
+      "status": "processing"
+    },
+    "982e97a816f98b5fc9afc3cd7a39e735077a1b53283a69d33bbce52a30fbb99c": {
+      "kind": "video",
+      "assetId": "c5846343-b1c5-4ef3-a6c5-4b7a3d0a0411",
+      "name": "welcome-what-this-course-covers-and-how-it-gets-you-ready-for-aif-c01.mp4",
+      "at": "2026-12-02T13:09:08.665Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "77246cd682f293b08c58ba3f79e2cffb0068b256bebeb3eb04b6757555b5339f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/40e44fc9-fd72-4588-93b2-7a704b247d08/welcome-what-this-course-covers-and-how-it-gets-you-ready-for-aif-c01-slides.pdf",
+      "name": "welcome-what-this-course-covers-and-how-it-gets-you-ready-for-aif-c01-slides.pdf",
+      "at": "2026-12-02T13:09:09.713Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "19ac3224845c6f80857a480274ba593305fa9abd4f1ac3240ba82dee40c56af8": {
+      "kind": "video",
+      "assetId": "b75f987a-1552-471b-8235-9c3d198baf74",
+      "name": "the-ml-pipeline-and-mlops-on-aws-stage-by-stage.mp4",
+      "at": "2026-12-02T13:09:39.724Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "f4e396b9a80855fb8130712541a33c9fb365bb78c3ff6817c8227ed1ac560d59": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/7d6a06db-5517-4445-9599-471b226f0e5e/the-ml-pipeline-and-mlops-on-aws-stage-by-stage-slides.pdf",
+      "name": "the-ml-pipeline-and-mlops-on-aws-stage-by-stage-slides.pdf",
+      "at": "2026-12-02T13:09:40.893Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "adc04cf08184c73d2e621797723e96469b5e5366e6addbcdc345a5e228c8af71": {
+      "kind": "video",
+      "assetId": "38239a23-07bf-48c4-b943-74f4d86c5089",
+      "name": "model-metrics-and-business-metrics-accuracy-precision-recall-f1.mp4",
+      "at": "2026-12-02T13:10:00.441Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "ad5251c60cd6b47ecac3434b8dd935e2f7d0ac065ed312e9095d723f260bc598": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/c6c1d1b7-d867-4ff6-acb6-a8e1a320d60f/model-metrics-and-business-metrics-accuracy-precision-recall-f1-slides.pdf",
+      "name": "model-metrics-and-business-metrics-accuracy-precision-recall-f1-slides.pdf",
+      "at": "2026-12-02T13:10:01.770Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "9c88f563835d27159a9da034cb93bce9fe0ee9890a5ea732cb3af46f53cfa3d2": {
+      "kind": "video",
+      "assetId": "8241c679-6537-43de-a42a-9b3d291b7ee2",
+      "name": "vector-stores-on-aws-for-embeddings.mp4",
+      "at": "2026-12-02T13:10:39.027Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "33d9594cb3b43c1bc820f60f004bd77f02868993239c27998d3f3113cb1b01fe": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/5f334893-bcbf-44f3-8301-b7bb6a956002/vector-stores-on-aws-for-embeddings-slides.pdf",
+      "name": "vector-stores-on-aws-for-embeddings-slides.pdf",
+      "at": "2026-12-02T13:10:40.650Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "064196f268c9602ba8f810cbe997028943c7cc098d79309daa84da918c8b9d4c": {
+      "kind": "video",
+      "assetId": "800d43ad-e507-4ff3-bfd5-e0810ed4d7ef",
+      "name": "prompting-rag-fine-tuning-or-pre-training-what-each-costs.mp4",
+      "at": "2026-12-02T13:11:00.256Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "affa7fcc08cda59723e44aee2665933a2db27405c4d267b9f092424ae2ef732c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/f57097e6-9cfa-48c9-8994-ba3b3065ccce/prompting-rag-fine-tuning-or-pre-training-what-each-costs-slides.pdf",
+      "name": "prompting-rag-fine-tuning-or-pre-training-what-each-costs-slides.pdf",
+      "at": "2026-12-02T13:11:01.378Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "40bf039f5e50947e844ff2cdd9677d59ec593159ef18d9a403dea7ce4b33a384": {
+      "kind": "video",
+      "assetId": "9f665f58-0291-4725-8c07-57aad46ffadf",
+      "name": "prompt-engineering-for-the-exam-constructs-techniques-and-best-practices.mp4",
+      "at": "2026-12-02T13:11:19.805Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "d0cd9c8bb50b93a796ed47f7b2e7fd3759d389f7b4146d75fcc7d836e689c692": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/ba0872a2-c186-4756-835f-78fb0eab2267/prompt-engineering-for-the-exam-constructs-techniques-and-best-practices-slides.pdf",
+      "name": "prompt-engineering-for-the-exam-constructs-techniques-and-best-practices-slides.pdf",
+      "at": "2026-12-02T13:11:20.967Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "cda458f6a3da21bc58d7bd6824208115bc3fd64e3d32ed7420fef36593cd0c29": {
+      "kind": "video",
+      "assetId": "3af4f934-cbc8-4b28-bf31-a4251c2e9784",
+      "name": "prompt-risks-and-amazon-bedrock-prompt-management.mp4",
+      "at": "2026-12-02T13:11:47.153Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "82d48360fedff089cc4aa5def8ff881a89fb787ea1f203861ebbd0a8f4776e49": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/bfc65eaa-d601-42ad-9612-236d8bde7272/prompt-risks-and-amazon-bedrock-prompt-management-slides.pdf",
+      "name": "prompt-risks-and-amazon-bedrock-prompt-management-slides.pdf",
+      "at": "2026-12-02T13:11:48.837Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "a213074fcd58c7795f37ba720ec0fcf2007a3390c04717af5cdb5c24fba8120e": {
+      "kind": "video",
+      "assetId": "928a3b5b-6f46-4a2b-8898-645abe793781",
+      "name": "securing-ai-systems-on-aws-iam-encryption-macie-and-privatelink.mp4",
+      "at": "2026-12-02T13:12:19.061Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "e434814295a90a005c2ffb4ae33f6e0575baf5da5b08df975359867acc6b301f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/35f63450-df41-402a-b27e-84e258674832/securing-ai-systems-on-aws-iam-encryption-macie-and-privatelink-slides.pdf",
+      "name": "securing-ai-systems-on-aws-iam-encryption-macie-and-privatelink-slides.pdf",
+      "at": "2026-12-02T13:12:20.418Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "abd545e70f43e0e3283d73b7c47cfb70a0c25a5863f07c2e41a71aeda342d398": {
+      "kind": "video",
+      "assetId": "075fbd84-dbb1-4124-ac67-63a4ab184ad1",
+      "name": "data-lineage-secure-data-engineering-and-grounding.mp4",
+      "at": "2026-12-02T13:12:41.875Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "aaabb9453fc72576443f6a58c793475993aacfe11496e7bbf98813f860e3bbb1": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/c07cccc0-e446-471c-ad6b-912e2f1850e4/data-lineage-secure-data-engineering-and-grounding-slides.pdf",
+      "name": "data-lineage-secure-data-engineering-and-grounding-slides.pdf",
+      "at": "2026-12-02T13:12:42.957Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "69baf9f7dfdae413601464f1f6b5ccc0abd75d4654b9791f393fafc6dd4bc34b": {
+      "kind": "video",
+      "assetId": "d88b5c18-edc6-4aeb-a54f-5708206bac13",
+      "name": "governance-and-compliance-on-aws-config-inspector-artifact-and-cloudtrail.mp4",
+      "at": "2026-12-02T13:13:01.190Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "1614d4cd2fc61e09543d08022682f312d3eabe6721d655eee48098355a7bba9f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/f5878420-4698-415a-a4d2-bdd32f505513/governance-and-compliance-on-aws-config-inspector-artifact-and-cloudtrail-slides.pdf",
+      "name": "governance-and-compliance-on-aws-config-inspector-artifact-and-cloudtrail-slides.pdf",
+      "at": "2026-12-02T13:13:02.397Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "7b05592f1f292d91e40e56faae7b92a928c6d2ceb3267d25db06013c1e0eb650": {
+      "kind": "video",
+      "assetId": "f68e0a8c-275c-4fc2-8c2e-388b02ad8c09",
+      "name": "data-governance-strategies-and-governance-protocols.mp4",
+      "at": "2026-12-02T13:13:24.960Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "f7533433027c8a5d4400ad5b8d44a9f80a6522803da415b66adede4e1e535e87": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/38872fc1-aa6f-4c64-95d0-d70cd2554e3b/data-governance-strategies-and-governance-protocols-slides.pdf",
+      "name": "data-governance-strategies-and-governance-protocols-slides.pdf",
+      "at": "2026-12-02T13:13:26.255Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "25e59ca6badd172961aa7502347cef449f896b2ddce3552aa9978b7a0f34cac4": {
+      "kind": "video",
+      "assetId": "5e18af58-eca4-40c4-8a69-1b0161dce871",
+      "name": "readiness-review-weak-domains-last-week-plan-and-exam-day-checklist.mp4",
+      "at": "2026-12-02T13:13:45.580Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "2647806230fd41a912d3760ac9cfac4e6d4ba069ef85a13c8e10816e304a08c0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/975ecf26-675e-452a-8401-996e002f32ac/readiness-review-weak-domains-last-week-plan-and-exam-day-checklist-slides.pdf",
+      "name": "readiness-review-weak-domains-last-week-plan-and-exam-day-checklist-slides.pdf",
+      "at": "2026-12-02T13:13:46.521Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
     }
   }
 }
