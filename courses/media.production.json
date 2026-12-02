@@ -4752,6 +4752,513 @@
       "courses": [
         "devsecops-foundations"
       ]
+    },
+    "1d270a539950fac5f859230f9c6ac0c5255242b3169dd08bbac1ba0e9f33553f": {
+      "kind": "video",
+      "assetId": "7cc36edd-5b67-4dd8-b02a-2db5289c1798",
+      "name": "objectives-domains-and-weights-walked-through-on-the-official-exam-guide.mp4",
+      "at": "2026-12-02T03:18:01.161Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "7935df6d6f55aaadc3938e5457f018909adf0051252478d0e89287a2362168c7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/efcbafca-352f-4712-8851-8c47268eb687/objectives-domains-and-weights-walked-through-on-the-official-exam-guide-slides.pdf",
+      "name": "objectives-domains-and-weights-walked-through-on-the-official-exam-guide-slides.pdf",
+      "at": "2026-12-02T03:18:02.737Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "001f7488feacd8dab4053f2529dc33aef447ea561d75016709b33f117a6077ae": {
+      "kind": "video",
+      "assetId": "9f90c5b3-0ef4-449c-b428-5b3d6e6816a0",
+      "name": "microsofts-six-responsible-ai-principles-with-examples.mp4",
+      "at": "2026-12-02T03:18:22.463Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "d2a6a6aaaef363ab610b45ce205711ba461439d6dfba07fdb1953c99ebd5560f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/0482bdb4-4f6e-43c0-b124-991c2aa3fa5a/microsofts-six-responsible-ai-principles-with-examples-slides.pdf",
+      "name": "microsofts-six-responsible-ai-principles-with-examples-slides.pdf",
+      "at": "2026-12-02T03:18:23.429Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "b7c9878753cf9a6cc1b57cc6805a745827cf9106cc0b89f40050e41d5ee68f5c": {
+      "kind": "video",
+      "assetId": "e4c6795a-81cd-404f-b96a-63b43f2217f6",
+      "name": "ai-workloads-on-azure-generative-and-agentic-ai-text-speech-vision-and-extractio.mp4",
+      "at": "2026-12-02T03:18:39.116Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "81e00fbf8f0db9f1b0de22af96ad07d1e527a11143f24dd3308538593b07167c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/a1fabd23-107d-412d-b5d1-c26286b1081b/ai-workloads-on-azure-generative-and-agentic-ai-text-speech-vision-and-extractio-slides.pdf",
+      "name": "ai-workloads-on-azure-generative-and-agentic-ai-text-speech-vision-and-extractio-slides.pdf",
+      "at": "2026-12-02T03:18:40.091Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "7febd8772a2b89e217d597a093d8152d190bbb0dd8aee96f029c5b46cfd831b3": {
+      "kind": "video",
+      "assetId": "fa96f87f-d403-490c-8c77-d354697cea8d",
+      "name": "computer-vision-image-generation-and-information-extraction-explained.mp4",
+      "at": "2026-12-02T03:18:52.401Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "e6d7427181cfcc1c2ccf29dd5060d112a442858c3e5d02397ecf3d7aa77c952d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/1069586c-9de6-413e-a1de-97eb9503cbd8/computer-vision-image-generation-and-information-extraction-explained-slides.pdf",
+      "name": "computer-vision-image-generation-and-information-extraction-explained-slides.pdf",
+      "at": "2026-12-02T03:18:53.374Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "1d2bb50191342ebd06cf73caddc92d8fa6aa3674af931f63b28fddb36887573a": {
+      "kind": "video",
+      "assetId": "0e7bb7fb-f822-4465-9f7b-a2871c2f3c76",
+      "name": "terraform-files-and-project-layout.mp4",
+      "at": "2026-12-02T03:19:24.966Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "88eeda38892d70d106a7efd416f4d25f563f9e51eb4856d581c77214d77a4d0e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/1f6ff955-f6d0-4673-9e15-7b8bede66810/terraform-files-and-project-layout-slides.pdf",
+      "name": "terraform-files-and-project-layout-slides.pdf",
+      "at": "2026-12-02T03:19:26.085Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "dc0e12e4a67cc3898aac46076c529829a3a773df73453a4033a375892016aefe": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/99a8748a-ed79-4aad-8924-8d65b8c59de7/terraform-files-and-project-layout-lab.zip",
+      "name": "terraform-files-and-project-layout-lab.zip",
+      "at": "2026-12-02T03:19:26.571Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "72640c0225257c7d9c9a4a534def541f57f037cfb792d4ee9f9b77b04a3f597b": {
+      "kind": "video",
+      "assetId": "6e0df79a-014c-46bf-a095-858cb1ddf6bc",
+      "name": "the-dependency-lock-file.mp4",
+      "at": "2026-12-02T03:19:42.690Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "3b7e557593644603776386b3003dbc16ca2cc085394cffd38a79efb574bb2f8b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/aa3bcc14-5b2a-410d-98d5-dc466cbeb858/the-dependency-lock-file-slides.pdf",
+      "name": "the-dependency-lock-file-slides.pdf",
+      "at": "2026-12-02T03:19:43.830Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "80edd3d13b9c1e3b108698a8e9eb06b0d5c2ba40c4c7ff2b32cb9df51d6e1cb3": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/b42d899f-2b5b-450f-94df-bca660e900e5/the-dependency-lock-file-lab.zip",
+      "name": "the-dependency-lock-file-lab.zip",
+      "at": "2026-12-02T03:19:44.887Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "a7fde72f33b51f5a68cbd49ffd9f70a9fe76f0a7cc4ea227c146ec6022b2ca78": {
+      "kind": "video",
+      "assetId": "ac0856d6-0dd3-4546-a6ca-66c52b2fc165",
+      "name": "objectives-domains-and-weights-walked-through-on-the-official-exam-guide.mp4",
+      "at": "2026-12-02T03:20:53.094Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "2530cbd98c63dd1972b4400981a162f18605ad20d23addf1476e8218149bb4e6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/55fe400a-f9ad-452e-b90b-4e83f1df5e11/objectives-domains-and-weights-walked-through-on-the-official-exam-guide-slides.pdf",
+      "name": "objectives-domains-and-weights-walked-through-on-the-official-exam-guide-slides.pdf",
+      "at": "2026-12-02T03:20:54.290Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "fcd6e73c42d7e91589b76fcacda70c37ceae4f1d2a43b8a1ccd071a89306ec3e": {
+      "kind": "video",
+      "assetId": "5a12f109-8b19-4e1d-adad-f3d67e29d372",
+      "name": "exam-format-scoring-registration-and-the-official-preparation-resources.mp4",
+      "at": "2026-12-02T03:21:16.580Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "8d367c7b86f0c41bbf0739f878264b622dbc5431bb1920012fb6427da6aa5d61": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/afb03665-94f4-484f-ba08-0d74205ef6ee/exam-format-scoring-registration-and-the-official-preparation-resources-slides.pdf",
+      "name": "exam-format-scoring-registration-and-the-official-preparation-resources-slides.pdf",
+      "at": "2026-12-02T03:21:17.632Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "23b6a1c03a8327c9fe95baf7d0068513eaaf24aee09c72fff7b2485b824b8dbd": {
+      "kind": "video",
+      "assetId": "6be723ad-8a14-4f3d-86f8-0e329992e35d",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist.mp4",
+      "at": "2026-12-02T03:21:35.842Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "197f3458426a35e21b35d18295c2a6b65b57d23e19290856938a93072dd99f3a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/41a8b0bd-d19a-4c27-abbb-789a2239bff0/how-this-course-maps-to-every-official-objective-your-checklist-slides.pdf",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist-slides.pdf",
+      "at": "2026-12-02T03:21:36.873Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "395ff616e740b87385489b5378645608ca7c6c035ef0773a70b5bbdf5cb9557c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/58afb24f-d7dc-4746-ac20-b0c389b47e38/how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-a4.pdf",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-a4.pdf",
+      "at": "2026-12-02T03:21:37.174Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "05e16fa76ceaeaa81eb966d913bc59022b763be8dcf06ad4b134769d99ae40df": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/14831c84-1a53-41c8-984f-a956446c202d/how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-letter.pdf",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-letter.pdf",
+      "at": "2026-12-02T03:21:37.507Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "4a8f2e595c8eb7f802591558eadff1616803ea9de89f3893ba904b3b30107c96": {
+      "kind": "video",
+      "assetId": "218f0bba-a54a-4c4e-b5cc-32557edf485e",
+      "name": "learning-types-data-types-and-inference-options.mp4",
+      "at": "2026-12-02T03:21:56.528Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "d966a42fc5d84a1624c5b2de2db8dfee085783bcc2602effd28cbbf5b576df66": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/2a5a105d-7da0-4c7d-bd02-e837a228adf2/learning-types-data-types-and-inference-options-slides.pdf",
+      "name": "learning-types-data-types-and-inference-options-slides.pdf",
+      "at": "2026-12-02T03:21:57.634Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "9e13f36acf12a7dcf4f56869d31dc0d433847c0592f5a13b7f7cf935efe84e49": {
+      "kind": "video",
+      "assetId": "4bd59d43-c037-4303-b2a8-20b4fd0a76fb",
+      "name": "choosing-an-ml-technique-and-when-not-to-use-ai.mp4",
+      "at": "2026-12-02T03:22:15.597Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "a044a190b0bd5717fc3130d59cc3d70b75ff1e024414f98b2199569ed93542c5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/aa1fc3d8-2fbd-411b-9039-14dd0a3dee9b/choosing-an-ml-technique-and-when-not-to-use-ai-slides.pdf",
+      "name": "choosing-an-ml-technique-and-when-not-to-use-ai-slides.pdf",
+      "at": "2026-12-02T03:22:16.663Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "bf2ff9b3c5583f5a002a40e99db75c768a2903430b4d64e5abb932a0454822de": {
+      "kind": "video",
+      "assetId": "96785399-fea3-4d17-8ce9-87a242b592f7",
+      "name": "the-ml-pipeline-and-mlops-on-aws-stage-by-stage.mp4",
+      "at": "2026-12-02T03:22:45.489Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "9a2fa8b07059a1da624c5fbf0c3175902716b6ccb722715f129c022338b2a352": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/118102ba-b0ad-4d5d-b3b7-4e4d7acbb04f/the-ml-pipeline-and-mlops-on-aws-stage-by-stage-slides.pdf",
+      "name": "the-ml-pipeline-and-mlops-on-aws-stage-by-stage-slides.pdf",
+      "at": "2026-12-02T03:22:46.413Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "ef4b0ca26e1bb23337dd1efb41bc2980f7739f77008685d35450edc9d669b48e": {
+      "kind": "video",
+      "assetId": "0d041ddf-92e5-4aa1-b064-2162878e54ee",
+      "name": "transformers-diffusion-and-multimodal-models-and-what-genai-is-used-for.mp4",
+      "at": "2026-12-02T03:23:09.458Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "3c9ccd942875872017854b51515e201cc523d5066f76c846626736dd5fb8fce5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/7d175185-7329-40fe-a68e-e22058f57f76/transformers-diffusion-and-multimodal-models-and-what-genai-is-used-for-slides.pdf",
+      "name": "transformers-diffusion-and-multimodal-models-and-what-genai-is-used-for-slides.pdf",
+      "at": "2026-12-02T03:23:10.507Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "8c66811301e2da8cddfb7ac4d0727120249fab01b71a8cc2084d13492b0b4321": {
+      "kind": "video",
+      "assetId": "2ddc8c5c-df29-444a-906d-aa663d0b60f4",
+      "name": "the-foundation-model-lifecycle-token-pricing-and-context-engineering.mp4",
+      "at": "2026-12-02T03:23:29.413Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "07aade34bac5e70eb325009d741026ce0c39d84dee72d145cacbcf94d791e9bb": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/a23da544-e2d5-4d47-8858-d5c374949088/the-foundation-model-lifecycle-token-pricing-and-context-engineering-slides.pdf",
+      "name": "the-foundation-model-lifecycle-token-pricing-and-context-engineering-slides.pdf",
+      "at": "2026-12-02T03:23:30.738Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "794147eb406fcead88b6a77cdd6825bf2967f54d57c7bbb2719c43af8a51f817": {
+      "kind": "video",
+      "assetId": "a392c97f-fddb-4de1-a8f3-bb32d2a2278e",
+      "name": "business-value-and-success-metrics-for-generative-ai.mp4",
+      "at": "2026-12-02T03:23:50.307Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "f7888337001b11442e12a72b0517e8af622618f4b1793169b011524ad43375d2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/cc3d2906-05d6-4c42-969f-b9db5e3f52a9/business-value-and-success-metrics-for-generative-ai-slides.pdf",
+      "name": "business-value-and-success-metrics-for-generative-ai-slides.pdf",
+      "at": "2026-12-02T03:23:51.257Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "37a5239b344cc75499fcbaac958b8c2f91040784978441383780f71c85046f9e": {
+      "kind": "video",
+      "assetId": "52b60643-c465-4816-9054-642c9e690ba3",
+      "name": "aws-generative-ai-services-infrastructure-and-cost-trade-offs.mp4",
+      "at": "2026-12-02T03:24:27.560Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "42384b818ac35b8e04650fed481622d8d5e557e27ed1ed5e055990c40be7c282": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/8613c470-ba98-4a18-835d-6696cd69487a/aws-generative-ai-services-infrastructure-and-cost-trade-offs-slides.pdf",
+      "name": "aws-generative-ai-services-infrastructure-and-cost-trade-offs-slides.pdf",
+      "at": "2026-12-02T03:24:28.615Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "01eeade6cc1aaea6d67d02e7ade780315b70d4703667861afc3371318f5cee73": {
+      "kind": "video",
+      "assetId": "f8f185de-d3e5-4466-9a8d-8c598a5a9603",
+      "name": "training-and-fine-tuning-foundation-models-and-preparing-the-data.mp4",
+      "at": "2026-12-02T03:25:13.547Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "15b274ad9c7e759e9da7cb8412303f6a673692404ae3c35f80db24082660ad19": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/82636da8-7e6f-4a91-874c-b55a5d6a05df/training-and-fine-tuning-foundation-models-and-preparing-the-data-slides.pdf",
+      "name": "training-and-fine-tuning-foundation-models-and-preparing-the-data-slides.pdf",
+      "at": "2026-12-02T03:25:14.783Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "eba0a5c240530a71ab0302ecc57314a2aa02c5dc5575aad39866f3d892392cbf": {
+      "kind": "video",
+      "assetId": "1edc6ead-8b3b-4169-9b35-ebfdc20ab9ff",
+      "name": "evaluating-foundation-models-and-fm-applications-methods-and-metrics.mp4",
+      "at": "2026-12-02T03:25:38.622Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "5bc63039fe3f6de63692c5533baaa2d401ae235cede6553215c8d8648f180863": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/1d604d78-3736-461f-af0d-9a5b7289c6b1/evaluating-foundation-models-and-fm-applications-methods-and-metrics-slides.pdf",
+      "name": "evaluating-foundation-models-and-fm-applications-methods-and-metrics-slides.pdf",
+      "at": "2026-12-02T03:25:39.993Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "76336a993f4b8388fcee7880837b7b1cd60f8426b1bab79f76f18845336d4867": {
+      "kind": "video",
+      "assetId": "cf078f08-8064-48b7-992f-32b8b1057658",
+      "name": "responsible-ai-features-legal-risks-and-sustainable-model-choices.mp4",
+      "at": "2026-12-02T03:25:56.814Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "d61a210e3f09a918d7c55d15e8bbd9227d7159c95cb9303bbd8ec9670aabc9ab": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/cecccf55-8a19-4d71-99b0-06a96522de42/responsible-ai-features-legal-risks-and-sustainable-model-choices-slides.pdf",
+      "name": "responsible-ai-features-legal-risks-and-sustainable-model-choices-slides.pdf",
+      "at": "2026-12-02T03:25:57.943Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "e94fa86d8350e8b6825c07801ec5470a486747ae6d03d40fb8b7eeec55635b79": {
+      "kind": "video",
+      "assetId": "ec5e0746-67c4-4675-8b96-e616ad5c94c5",
+      "name": "datasets-bias-and-variance-overfitting-and-underfitting.mp4",
+      "at": "2026-12-02T03:26:14.933Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "e1725d84c4cbe29b6c6aa7c421039b2ef873e0c525a651fde065b3309b0ed52c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/b8ccfd9b-eccb-4a26-a2ba-95d4240d0e73/datasets-bias-and-variance-overfitting-and-underfitting-slides.pdf",
+      "name": "datasets-bias-and-variance-overfitting-and-underfitting-slides.pdf",
+      "at": "2026-12-02T03:26:16.047Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "ff9b93d4304e05d2f89c19a5b87dd2e6fa59b44b67d84f1e3f3c3c2c25f83d01": {
+      "kind": "video",
+      "assetId": "f5611beb-da9e-4fd3-b84d-b8b39021faac",
+      "name": "responsible-ai-tools-on-aws-guardrails-clarify-a2i-and-model-cards.mp4",
+      "at": "2026-12-02T03:26:42.330Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "08ac6c142ca69052d7f30473c46bacb7135a58f6f14d49ce206d7e3d4bff2eba": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/a190c5ef-acec-4112-9fff-1c6285644b5d/responsible-ai-tools-on-aws-guardrails-clarify-a2i-and-model-cards-slides.pdf",
+      "name": "responsible-ai-tools-on-aws-guardrails-clarify-a2i-and-model-cards-slides.pdf",
+      "at": "2026-12-02T03:26:43.471Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "2176f4b39de48fe5890dcf46c973318b2d0a0848735db272610435014cac9d92": {
+      "kind": "video",
+      "assetId": "9859ddef-0f19-429a-b672-85e9621a5b6e",
+      "name": "transparent-and-explainable-models-trade-offs-and-human-centred-design.mp4",
+      "at": "2026-12-02T03:27:03.284Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "e47481b65796c922d3bcd5173664b473ebfcdd3d226ee2594d4378632933c9c7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/9ab18808-0304-4bc0-a11d-2c300ecd70a5/transparent-and-explainable-models-trade-offs-and-human-centred-design-slides.pdf",
+      "name": "transparent-and-explainable-models-trade-offs-and-human-centred-design-slides.pdf",
+      "at": "2026-12-02T03:27:04.461Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "728907a974bafa393734888ef516645856fdf912e59b843afc2b6a17f2e55f21": {
+      "kind": "video",
+      "assetId": "ddd8a1f9-fa6c-4b86-aa05-2d4df689b2ae",
+      "name": "providers-and-version-constraints.mp4",
+      "at": "2026-12-02T03:27:36.850Z",
+      "courses": [
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "bf0335601d94cdbdc67f139e31608705210b2213b33bd1bf4ec35b83bbeef1a1": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/020fb3ef-7848-4b8e-8b14-cdadbbfb1c6b/resources/10e7afbc-7d7d-4cde-a6ee-699f567e487a/providers-and-version-constraints-slides.pdf",
+      "name": "providers-and-version-constraints-slides.pdf",
+      "at": "2026-12-02T03:27:38.096Z",
+      "courses": [
+        "terraform-azure"
+      ]
+    },
+    "8537786be79ef09ceb008221c38c22252270c0229b384237ba0949b49ee43627": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/020fb3ef-7848-4b8e-8b14-cdadbbfb1c6b/resources/c8925c15-678e-46c8-921a-dba1d0ccc636/providers-and-version-constraints-lab.zip",
+      "name": "providers-and-version-constraints-lab.zip",
+      "at": "2026-12-02T03:27:38.362Z",
+      "courses": [
+        "terraform-azure"
+      ]
+    },
+    "db4725aeb00956426aa8027b16d51532b0ceb57eda243dff92fe965abafcb1fc": {
+      "kind": "video",
+      "assetId": "91bf55f5-b9e5-45c5-abee-57dce08b3fdd",
+      "name": "selecting-a-foundation-model-and-tuning-inference-parameters.mp4",
+      "at": "2026-12-02T03:28:25.736Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "f4b5b984db2964dbdae5880176a3e2b43b8b03554bd08b33ecc7accdb762fd88": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/6a446c89-6008-4261-96cf-8d7b813d9a34/selecting-a-foundation-model-and-tuning-inference-parameters-slides.pdf",
+      "name": "selecting-a-foundation-model-and-tuning-inference-parameters-slides.pdf",
+      "at": "2026-12-02T03:28:26.703Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
     }
   }
 }

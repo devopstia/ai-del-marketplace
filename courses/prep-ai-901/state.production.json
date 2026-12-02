@@ -41,7 +41,11 @@
     "02-ai-foundations/04-tm4-talking-to-a-model": "ad5bc78a-93ef-4378-91e5-cc9031c41a44",
     "47-prep-ai-901/02-p901-format-registration-resources": "5686002c-7c41-4fd3-b686-936456528061",
     "47-prep-ai-901/00-p901-cert-and-audience": "b82f6372-9014-419f-b6e5-afa07fae2802",
-    "47-prep-ai-901/03-p901-course-map": "f79a24c9-a4b8-42dd-9bca-818156b6bda3"
+    "47-prep-ai-901/03-p901-course-map": "f79a24c9-a4b8-42dd-9bca-818156b6bda3",
+    "47-prep-ai-901/01-p901-objectives-domains": "83e45139-cfef-4110-80a5-f244c5616acf",
+    "47-prep-ai-901/04-p901-responsible-ai-principles": "61cface5-d8c2-4237-b8bd-00eaba25ad00",
+    "47-prep-ai-901/05-p901-ai-workloads": "dad3cffa-7e3c-4a6a-ae30-f6556ca12ce5",
+    "47-prep-ai-901/06-p901-vision-extraction-concepts": "2501c096-5b3a-4656-89d6-00b47e02f85b"
   },
   "articles": {},
   "files": {
@@ -104,6 +108,54 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/41604d49-2c6a-4332-a929-e817ee9e051f/how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-letter.pdf",
       "name": "how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-letter.pdf",
       "at": "2026-12-01T02:46:12.623Z"
+    },
+    "1d270a539950fac5f859230f9c6ac0c5255242b3169dd08bbac1ba0e9f33553f": {
+      "kind": "video",
+      "assetId": "7cc36edd-5b67-4dd8-b02a-2db5289c1798",
+      "name": "objectives-domains-and-weights-walked-through-on-the-official-exam-guide.mp4",
+      "at": "2026-12-02T03:18:01.158Z"
+    },
+    "7935df6d6f55aaadc3938e5457f018909adf0051252478d0e89287a2362168c7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/efcbafca-352f-4712-8851-8c47268eb687/objectives-domains-and-weights-walked-through-on-the-official-exam-guide-slides.pdf",
+      "name": "objectives-domains-and-weights-walked-through-on-the-official-exam-guide-slides.pdf",
+      "at": "2026-12-02T03:18:02.734Z"
+    },
+    "001f7488feacd8dab4053f2529dc33aef447ea561d75016709b33f117a6077ae": {
+      "kind": "video",
+      "assetId": "9f90c5b3-0ef4-449c-b428-5b3d6e6816a0",
+      "name": "microsofts-six-responsible-ai-principles-with-examples.mp4",
+      "at": "2026-12-02T03:18:22.461Z"
+    },
+    "d2a6a6aaaef363ab610b45ce205711ba461439d6dfba07fdb1953c99ebd5560f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/0482bdb4-4f6e-43c0-b124-991c2aa3fa5a/microsofts-six-responsible-ai-principles-with-examples-slides.pdf",
+      "name": "microsofts-six-responsible-ai-principles-with-examples-slides.pdf",
+      "at": "2026-12-02T03:18:23.427Z"
+    },
+    "b7c9878753cf9a6cc1b57cc6805a745827cf9106cc0b89f40050e41d5ee68f5c": {
+      "kind": "video",
+      "assetId": "e4c6795a-81cd-404f-b96a-63b43f2217f6",
+      "name": "ai-workloads-on-azure-generative-and-agentic-ai-text-speech-vision-and-extractio.mp4",
+      "at": "2026-12-02T03:18:39.114Z"
+    },
+    "81e00fbf8f0db9f1b0de22af96ad07d1e527a11143f24dd3308538593b07167c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/a1fabd23-107d-412d-b5d1-c26286b1081b/ai-workloads-on-azure-generative-and-agentic-ai-text-speech-vision-and-extractio-slides.pdf",
+      "name": "ai-workloads-on-azure-generative-and-agentic-ai-text-speech-vision-and-extractio-slides.pdf",
+      "at": "2026-12-02T03:18:40.088Z"
+    },
+    "7febd8772a2b89e217d597a093d8152d190bbb0dd8aee96f029c5b46cfd831b3": {
+      "kind": "video",
+      "assetId": "fa96f87f-d403-490c-8c77-d354697cea8d",
+      "name": "computer-vision-image-generation-and-information-extraction-explained.mp4",
+      "at": "2026-12-02T03:18:52.396Z"
+    },
+    "e6d7427181cfcc1c2ccf29dd5060d112a442858c3e5d02397ecf3d7aa77c952d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/1069586c-9de6-413e-a1de-97eb9503cbd8/computer-vision-image-generation-and-information-extraction-explained-slides.pdf",
+      "name": "computer-vision-image-generation-and-information-extraction-explained-slides.pdf",
+      "at": "2026-12-02T03:18:53.372Z"
     }
   },
   "courseId": "b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6",
@@ -116,7 +168,11 @@
     "568945d4-51cb-41ee-be60-a53773140711": "fd7887bb4c8532eca85f3ce5e4f97d301a1e7d9d244a3fcd359f3ccb6fc2d958",
     "f88ae110-cc67-4172-9027-eaee5e1f694c": "e85de05004f3b60fba26f32f74f0ff33071418da11923dbd6951944f3067675a",
     "34e71ea2-decb-4a42-89e4-c5a80042c962": "7b6735fa75197237fe7f2e19396c8ee4bfb3f1db3b6d0939c1b7ec1736f605c3",
-    "f3ca2b2c-0da8-479d-bb28-e9c089af3134": "97445ea3bdb915b0c965f94e21c3886803164ffd25875d88c613a4f3976ef07a"
+    "f3ca2b2c-0da8-479d-bb28-e9c089af3134": "97445ea3bdb915b0c965f94e21c3886803164ffd25875d88c613a4f3976ef07a",
+    "7cc36edd-5b67-4dd8-b02a-2db5289c1798": "1488cd185e4b40ac42bb01194c271894df33c1b53851253479d882d9c56b13de",
+    "9f90c5b3-0ef4-449c-b428-5b3d6e6816a0": "d081484eb3135d169b40bda200ed87b71adda47e616f8f89093fcda59d065d29",
+    "e4c6795a-81cd-404f-b96a-63b43f2217f6": "040e9a2edcb4b77396b4767cb70a9784ef3eb04f59c2bc28b4d98659c81aa0d0",
+    "fa96f87f-d403-490c-8c77-d354697cea8d": "a53f590901e86e95a0087731dd4fd8b7d6cdc1c7803c567fd22481ecd4ca7fba"
   },
   "resources": {
     "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
@@ -129,7 +185,11 @@
     "47-prep-ai-901/00-p901-cert-and-audience#slides": "ca0a96a92d8889be7ad6d7fc6df6f0ebe65ce8c72f9999cd554b3bcc0657693b",
     "47-prep-ai-901/03-p901-course-map#slides": "e13e85a59ea4bfcbc77808e7540b1207d599cedc51fab9e43954c02b835bd07a",
     "47-prep-ai-901/03-p901-course-map#extra:Objective Checklist (PDF, A4)": "d3002b882f2a8ca2b1e980c5737790500ff05236f979d6fdb30f6e94505e136a",
-    "47-prep-ai-901/03-p901-course-map#extra:Objective Checklist (PDF, Letter)": "b8283a727c565dc0e7baf7b56a2888c6d8107a24aca8123d9f7ff3ba3e7e58e7"
+    "47-prep-ai-901/03-p901-course-map#extra:Objective Checklist (PDF, Letter)": "b8283a727c565dc0e7baf7b56a2888c6d8107a24aca8123d9f7ff3ba3e7e58e7",
+    "47-prep-ai-901/01-p901-objectives-domains#slides": "7935df6d6f55aaadc3938e5457f018909adf0051252478d0e89287a2362168c7",
+    "47-prep-ai-901/04-p901-responsible-ai-principles#slides": "d2a6a6aaaef363ab610b45ce205711ba461439d6dfba07fdb1953c99ebd5560f",
+    "47-prep-ai-901/05-p901-ai-workloads#slides": "81e00fbf8f0db9f1b0de22af96ad07d1e527a11143f24dd3308538593b07167c",
+    "47-prep-ai-901/06-p901-vision-extraction-concepts#slides": "e6d7427181cfcc1c2ccf29dd5060d112a442858c3e5d02397ecf3d7aa77c952d"
   },
   "quizFiles": {
     "02-ai-foundations/01-tm1-big-words": "e1152cbc5183bb6a9c4695c8d7cc4a7ef9b0bbc167243dedaa0ab85174fbe65c",
@@ -146,7 +206,11 @@
     "assessment:module-1": "33364d5ee2324cba90d7f3a5d78964c9eb0fcef3a2172a1ba020bac8fe03664e",
     "assessment:module-2": "b8089025e2ad642aeb7a343cc7a03cd640c393c3c1db51aa514e4de0596123ea",
     "47-prep-ai-901/00-p901-cert-and-audience": "3f92a8edcad8fb20014c083b3e9c643b5640cb4cd50832a031c057f187a54112",
-    "47-prep-ai-901/03-p901-course-map": "a5be6522354ab342879040ba7a720a108f220645c277eb1b7ddf2d52aef76bc3"
+    "47-prep-ai-901/03-p901-course-map": "a5be6522354ab342879040ba7a720a108f220645c277eb1b7ddf2d52aef76bc3",
+    "47-prep-ai-901/01-p901-objectives-domains": "f19159d7214183bce0805fe5427a4daece4e42cb9a77522912b38e63ff75849d",
+    "47-prep-ai-901/04-p901-responsible-ai-principles": "3f928290796c8412c03dcf8c6fd1d8f25b8d959befdd1d67ef2de2f344bf49ed",
+    "47-prep-ai-901/05-p901-ai-workloads": "ad6867af37b4198fbb987decf586b73e37e4ffcf2a057e1cc192cfd294b8c6de",
+    "47-prep-ai-901/06-p901-vision-extraction-concepts": "889cd5e656f92ad621660b001b8f7906f78ab388bc6bdaff0ea02e33d7cd86c5"
   },
   "assessments": {
     "module-1": "deaadc67-912d-4800-9a65-835c3e63b7e3",

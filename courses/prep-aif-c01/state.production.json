@@ -70,7 +70,24 @@
     "17-cloud-ai/03-choosing-ai-service": "ee95cf58-1ce0-4b9e-8d20-8d9f95a1e2c7",
     "16-cloud-labs/08-aws-rag-live": "440fc6a7-789d-4934-8193-eeba4092ff29",
     "05-agents-rag-ideas/19-agent-vs-chatbot": "990295f3-0692-4cba-b3f5-9e4652c0ea45",
-    "46-prep-aif-c01/00-paif-cert-and-audience": "a7f75e74-a7bb-45d6-9087-50b933dee415"
+    "46-prep-aif-c01/00-paif-cert-and-audience": "a7f75e74-a7bb-45d6-9087-50b933dee415",
+    "46-prep-aif-c01/01-paif-objectives-domains": "de33e627-43bd-43ad-a78f-ded979aced4a",
+    "46-prep-aif-c01/02-paif-format-registration-resources": "3ccaf0c3-593a-4c28-b32b-1c5c84250e3e",
+    "46-prep-aif-c01/03-paif-course-map": "4ee38814-717c-472e-bb1d-03a16ae2eff2",
+    "46-prep-aif-c01/04-paif-learning-data-inference": "b523fb70-1d95-4902-99bd-e69496f83997",
+    "46-prep-aif-c01/05-paif-ml-techniques-use-cases": "f72d3285-7b29-4391-81a8-46017f0d1d68",
+    "46-prep-aif-c01/06-paif-ml-pipeline-mlops": "7f52618c-f9c8-436e-89fd-4b748deed221",
+    "46-prep-aif-c01/08-paif-genai-concepts": "9139f34b-1372-43ae-af08-f4a855a0b48f",
+    "46-prep-aif-c01/09-paif-fm-lifecycle-tokens": "9959c10e-5688-41ad-a58f-dfd2d3907875",
+    "46-prep-aif-c01/10-paif-genai-business-value": "9cf41aa2-40ac-41d7-92ef-2178c12da051",
+    "46-prep-aif-c01/11-paif-aws-genai-services-cost": "e0791d8e-54ce-4a5a-8923-413c17e4b53a",
+    "46-prep-aif-c01/17-paif-fine-tuning": "dd91aa85-45d6-4df9-bc52-b7db16be4676",
+    "46-prep-aif-c01/18-paif-evaluating-fms": "cdd605c0-7cb6-49a4-83ec-3db8e9fdde32",
+    "46-prep-aif-c01/19-paif-responsible-ai-features": "0986e8e5-4cd0-49f8-afde-6506045e6473",
+    "46-prep-aif-c01/20-paif-datasets-bias": "54753501-0366-424a-851e-99ef7fe8ee2d",
+    "46-prep-aif-c01/21-paif-responsible-ai-tools": "e3e415c3-0677-43ba-ba6e-5b2909275d6d",
+    "46-prep-aif-c01/22-paif-transparency-explainability": "ac0236ea-ac0a-4c47-abf8-5ce2f71dfebe",
+    "46-prep-aif-c01/12-paif-inference-parameters": "6df90aec-c344-492a-9d34-d3fac01fff41"
   },
   "articles": {},
   "files": {
@@ -85,6 +102,222 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/7f105495-c3d3-471b-a744-58053d6d66f9/the-certification-and-who-it-is-for-on-the-official-certification-page-slides.pdf",
       "name": "the-certification-and-who-it-is-for-on-the-official-certification-page-slides.pdf",
       "at": "2026-11-30T22:28:08.300Z"
+    },
+    "a7fde72f33b51f5a68cbd49ffd9f70a9fe76f0a7cc4ea227c146ec6022b2ca78": {
+      "kind": "video",
+      "assetId": "ac0856d6-0dd3-4546-a6ca-66c52b2fc165",
+      "name": "objectives-domains-and-weights-walked-through-on-the-official-exam-guide.mp4",
+      "at": "2026-12-02T03:20:53.092Z"
+    },
+    "2530cbd98c63dd1972b4400981a162f18605ad20d23addf1476e8218149bb4e6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/55fe400a-f9ad-452e-b90b-4e83f1df5e11/objectives-domains-and-weights-walked-through-on-the-official-exam-guide-slides.pdf",
+      "name": "objectives-domains-and-weights-walked-through-on-the-official-exam-guide-slides.pdf",
+      "at": "2026-12-02T03:20:54.287Z"
+    },
+    "fcd6e73c42d7e91589b76fcacda70c37ceae4f1d2a43b8a1ccd071a89306ec3e": {
+      "kind": "video",
+      "assetId": "5a12f109-8b19-4e1d-adad-f3d67e29d372",
+      "name": "exam-format-scoring-registration-and-the-official-preparation-resources.mp4",
+      "at": "2026-12-02T03:21:16.576Z"
+    },
+    "8d367c7b86f0c41bbf0739f878264b622dbc5431bb1920012fb6427da6aa5d61": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/afb03665-94f4-484f-ba08-0d74205ef6ee/exam-format-scoring-registration-and-the-official-preparation-resources-slides.pdf",
+      "name": "exam-format-scoring-registration-and-the-official-preparation-resources-slides.pdf",
+      "at": "2026-12-02T03:21:17.629Z"
+    },
+    "23b6a1c03a8327c9fe95baf7d0068513eaaf24aee09c72fff7b2485b824b8dbd": {
+      "kind": "video",
+      "assetId": "6be723ad-8a14-4f3d-86f8-0e329992e35d",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist.mp4",
+      "at": "2026-12-02T03:21:35.832Z"
+    },
+    "197f3458426a35e21b35d18295c2a6b65b57d23e19290856938a93072dd99f3a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/41a8b0bd-d19a-4c27-abbb-789a2239bff0/how-this-course-maps-to-every-official-objective-your-checklist-slides.pdf",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist-slides.pdf",
+      "at": "2026-12-02T03:21:36.870Z"
+    },
+    "395ff616e740b87385489b5378645608ca7c6c035ef0773a70b5bbdf5cb9557c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/58afb24f-d7dc-4746-ac20-b0c389b47e38/how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-a4.pdf",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-a4.pdf",
+      "at": "2026-12-02T03:21:37.167Z"
+    },
+    "05e16fa76ceaeaa81eb966d913bc59022b763be8dcf06ad4b134769d99ae40df": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/14831c84-1a53-41c8-984f-a956446c202d/how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-letter.pdf",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist-objective-checklist-pdf-letter.pdf",
+      "at": "2026-12-02T03:21:37.502Z"
+    },
+    "4a8f2e595c8eb7f802591558eadff1616803ea9de89f3893ba904b3b30107c96": {
+      "kind": "video",
+      "assetId": "218f0bba-a54a-4c4e-b5cc-32557edf485e",
+      "name": "learning-types-data-types-and-inference-options.mp4",
+      "at": "2026-12-02T03:21:56.525Z"
+    },
+    "d966a42fc5d84a1624c5b2de2db8dfee085783bcc2602effd28cbbf5b576df66": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/2a5a105d-7da0-4c7d-bd02-e837a228adf2/learning-types-data-types-and-inference-options-slides.pdf",
+      "name": "learning-types-data-types-and-inference-options-slides.pdf",
+      "at": "2026-12-02T03:21:57.629Z"
+    },
+    "9e13f36acf12a7dcf4f56869d31dc0d433847c0592f5a13b7f7cf935efe84e49": {
+      "kind": "video",
+      "assetId": "4bd59d43-c037-4303-b2a8-20b4fd0a76fb",
+      "name": "choosing-an-ml-technique-and-when-not-to-use-ai.mp4",
+      "at": "2026-12-02T03:22:15.594Z"
+    },
+    "a044a190b0bd5717fc3130d59cc3d70b75ff1e024414f98b2199569ed93542c5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/aa1fc3d8-2fbd-411b-9039-14dd0a3dee9b/choosing-an-ml-technique-and-when-not-to-use-ai-slides.pdf",
+      "name": "choosing-an-ml-technique-and-when-not-to-use-ai-slides.pdf",
+      "at": "2026-12-02T03:22:16.659Z"
+    },
+    "bf2ff9b3c5583f5a002a40e99db75c768a2903430b4d64e5abb932a0454822de": {
+      "kind": "video",
+      "assetId": "96785399-fea3-4d17-8ce9-87a242b592f7",
+      "name": "the-ml-pipeline-and-mlops-on-aws-stage-by-stage.mp4",
+      "at": "2026-12-02T03:22:45.484Z"
+    },
+    "9a2fa8b07059a1da624c5fbf0c3175902716b6ccb722715f129c022338b2a352": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/118102ba-b0ad-4d5d-b3b7-4e4d7acbb04f/the-ml-pipeline-and-mlops-on-aws-stage-by-stage-slides.pdf",
+      "name": "the-ml-pipeline-and-mlops-on-aws-stage-by-stage-slides.pdf",
+      "at": "2026-12-02T03:22:46.407Z"
+    },
+    "ef4b0ca26e1bb23337dd1efb41bc2980f7739f77008685d35450edc9d669b48e": {
+      "kind": "video",
+      "assetId": "0d041ddf-92e5-4aa1-b064-2162878e54ee",
+      "name": "transformers-diffusion-and-multimodal-models-and-what-genai-is-used-for.mp4",
+      "at": "2026-12-02T03:23:09.455Z"
+    },
+    "3c9ccd942875872017854b51515e201cc523d5066f76c846626736dd5fb8fce5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/7d175185-7329-40fe-a68e-e22058f57f76/transformers-diffusion-and-multimodal-models-and-what-genai-is-used-for-slides.pdf",
+      "name": "transformers-diffusion-and-multimodal-models-and-what-genai-is-used-for-slides.pdf",
+      "at": "2026-12-02T03:23:10.505Z"
+    },
+    "8c66811301e2da8cddfb7ac4d0727120249fab01b71a8cc2084d13492b0b4321": {
+      "kind": "video",
+      "assetId": "2ddc8c5c-df29-444a-906d-aa663d0b60f4",
+      "name": "the-foundation-model-lifecycle-token-pricing-and-context-engineering.mp4",
+      "at": "2026-12-02T03:23:29.401Z"
+    },
+    "07aade34bac5e70eb325009d741026ce0c39d84dee72d145cacbcf94d791e9bb": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/a23da544-e2d5-4d47-8858-d5c374949088/the-foundation-model-lifecycle-token-pricing-and-context-engineering-slides.pdf",
+      "name": "the-foundation-model-lifecycle-token-pricing-and-context-engineering-slides.pdf",
+      "at": "2026-12-02T03:23:30.731Z"
+    },
+    "794147eb406fcead88b6a77cdd6825bf2967f54d57c7bbb2719c43af8a51f817": {
+      "kind": "video",
+      "assetId": "a392c97f-fddb-4de1-a8f3-bb32d2a2278e",
+      "name": "business-value-and-success-metrics-for-generative-ai.mp4",
+      "at": "2026-12-02T03:23:50.304Z"
+    },
+    "f7888337001b11442e12a72b0517e8af622618f4b1793169b011524ad43375d2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/cc3d2906-05d6-4c42-969f-b9db5e3f52a9/business-value-and-success-metrics-for-generative-ai-slides.pdf",
+      "name": "business-value-and-success-metrics-for-generative-ai-slides.pdf",
+      "at": "2026-12-02T03:23:51.253Z"
+    },
+    "37a5239b344cc75499fcbaac958b8c2f91040784978441383780f71c85046f9e": {
+      "kind": "video",
+      "assetId": "52b60643-c465-4816-9054-642c9e690ba3",
+      "name": "aws-generative-ai-services-infrastructure-and-cost-trade-offs.mp4",
+      "at": "2026-12-02T03:24:27.558Z"
+    },
+    "42384b818ac35b8e04650fed481622d8d5e557e27ed1ed5e055990c40be7c282": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/8613c470-ba98-4a18-835d-6696cd69487a/aws-generative-ai-services-infrastructure-and-cost-trade-offs-slides.pdf",
+      "name": "aws-generative-ai-services-infrastructure-and-cost-trade-offs-slides.pdf",
+      "at": "2026-12-02T03:24:28.613Z"
+    },
+    "01eeade6cc1aaea6d67d02e7ade780315b70d4703667861afc3371318f5cee73": {
+      "kind": "video",
+      "assetId": "f8f185de-d3e5-4466-9a8d-8c598a5a9603",
+      "name": "training-and-fine-tuning-foundation-models-and-preparing-the-data.mp4",
+      "at": "2026-12-02T03:25:13.543Z"
+    },
+    "15b274ad9c7e759e9da7cb8412303f6a673692404ae3c35f80db24082660ad19": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/82636da8-7e6f-4a91-874c-b55a5d6a05df/training-and-fine-tuning-foundation-models-and-preparing-the-data-slides.pdf",
+      "name": "training-and-fine-tuning-foundation-models-and-preparing-the-data-slides.pdf",
+      "at": "2026-12-02T03:25:14.779Z"
+    },
+    "eba0a5c240530a71ab0302ecc57314a2aa02c5dc5575aad39866f3d892392cbf": {
+      "kind": "video",
+      "assetId": "1edc6ead-8b3b-4169-9b35-ebfdc20ab9ff",
+      "name": "evaluating-foundation-models-and-fm-applications-methods-and-metrics.mp4",
+      "at": "2026-12-02T03:25:38.619Z"
+    },
+    "5bc63039fe3f6de63692c5533baaa2d401ae235cede6553215c8d8648f180863": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/1d604d78-3736-461f-af0d-9a5b7289c6b1/evaluating-foundation-models-and-fm-applications-methods-and-metrics-slides.pdf",
+      "name": "evaluating-foundation-models-and-fm-applications-methods-and-metrics-slides.pdf",
+      "at": "2026-12-02T03:25:39.991Z"
+    },
+    "76336a993f4b8388fcee7880837b7b1cd60f8426b1bab79f76f18845336d4867": {
+      "kind": "video",
+      "assetId": "cf078f08-8064-48b7-992f-32b8b1057658",
+      "name": "responsible-ai-features-legal-risks-and-sustainable-model-choices.mp4",
+      "at": "2026-12-02T03:25:56.812Z"
+    },
+    "d61a210e3f09a918d7c55d15e8bbd9227d7159c95cb9303bbd8ec9670aabc9ab": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/cecccf55-8a19-4d71-99b0-06a96522de42/responsible-ai-features-legal-risks-and-sustainable-model-choices-slides.pdf",
+      "name": "responsible-ai-features-legal-risks-and-sustainable-model-choices-slides.pdf",
+      "at": "2026-12-02T03:25:57.941Z"
+    },
+    "e94fa86d8350e8b6825c07801ec5470a486747ae6d03d40fb8b7eeec55635b79": {
+      "kind": "video",
+      "assetId": "ec5e0746-67c4-4675-8b96-e616ad5c94c5",
+      "name": "datasets-bias-and-variance-overfitting-and-underfitting.mp4",
+      "at": "2026-12-02T03:26:14.930Z"
+    },
+    "e1725d84c4cbe29b6c6aa7c421039b2ef873e0c525a651fde065b3309b0ed52c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/b8ccfd9b-eccb-4a26-a2ba-95d4240d0e73/datasets-bias-and-variance-overfitting-and-underfitting-slides.pdf",
+      "name": "datasets-bias-and-variance-overfitting-and-underfitting-slides.pdf",
+      "at": "2026-12-02T03:26:16.045Z"
+    },
+    "ff9b93d4304e05d2f89c19a5b87dd2e6fa59b44b67d84f1e3f3c3c2c25f83d01": {
+      "kind": "video",
+      "assetId": "f5611beb-da9e-4fd3-b84d-b8b39021faac",
+      "name": "responsible-ai-tools-on-aws-guardrails-clarify-a2i-and-model-cards.mp4",
+      "at": "2026-12-02T03:26:42.328Z"
+    },
+    "08ac6c142ca69052d7f30473c46bacb7135a58f6f14d49ce206d7e3d4bff2eba": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/a190c5ef-acec-4112-9fff-1c6285644b5d/responsible-ai-tools-on-aws-guardrails-clarify-a2i-and-model-cards-slides.pdf",
+      "name": "responsible-ai-tools-on-aws-guardrails-clarify-a2i-and-model-cards-slides.pdf",
+      "at": "2026-12-02T03:26:43.469Z"
+    },
+    "2176f4b39de48fe5890dcf46c973318b2d0a0848735db272610435014cac9d92": {
+      "kind": "video",
+      "assetId": "9859ddef-0f19-429a-b672-85e9621a5b6e",
+      "name": "transparent-and-explainable-models-trade-offs-and-human-centred-design.mp4",
+      "at": "2026-12-02T03:27:03.283Z"
+    },
+    "e47481b65796c922d3bcd5173664b473ebfcdd3d226ee2594d4378632933c9c7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/9ab18808-0304-4bc0-a11d-2c300ecd70a5/transparent-and-explainable-models-trade-offs-and-human-centred-design-slides.pdf",
+      "name": "transparent-and-explainable-models-trade-offs-and-human-centred-design-slides.pdf",
+      "at": "2026-12-02T03:27:04.457Z"
+    },
+    "db4725aeb00956426aa8027b16d51532b0ceb57eda243dff92fe965abafcb1fc": {
+      "kind": "video",
+      "assetId": "91bf55f5-b9e5-45c5-abee-57dce08b3fdd",
+      "name": "selecting-a-foundation-model-and-tuning-inference-parameters.mp4",
+      "at": "2026-12-02T03:28:25.735Z"
+    },
+    "f4b5b984db2964dbdae5880176a3e2b43b8b03554bd08b33ecc7accdb762fd88": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/6a446c89-6008-4261-96cf-8d7b813d9a34/selecting-a-foundation-model-and-tuning-inference-parameters-slides.pdf",
+      "name": "selecting-a-foundation-model-and-tuning-inference-parameters-slides.pdf",
+      "at": "2026-12-02T03:28:26.700Z"
     }
   },
   "courseId": "22949dd4-2f14-406c-89af-ecab785cc42d",
@@ -103,7 +336,24 @@
     "55e1844e-cba4-4a3a-814b-3c833ad4b64a": "a18ab9b0cd551de311887009c54f26ba5cc4774264d007aed28701996bb486bd",
     "cc7bb0a6-7cf1-4f46-bb2a-b0540aa25c3a": "41eb397a395a66bca3c1bfb2715c82be17725b496b4b1b8fe2feffd3623a5ef6",
     "8a967627-85cc-47bf-a5a2-78a9d026d03d": "a8f2f3f28ee20b662508119b86774258f09db9d3edd7a9370d589fe5cd77f7f1",
-    "c2a2e60e-dfd1-4146-91c5-471493987a44": "4ca790382a3b1531801aba4d1b1b5d985d92572306bdc812b0c24bf7150b2659"
+    "c2a2e60e-dfd1-4146-91c5-471493987a44": "4ca790382a3b1531801aba4d1b1b5d985d92572306bdc812b0c24bf7150b2659",
+    "ac0856d6-0dd3-4546-a6ca-66c52b2fc165": "35ec69a7353fbb557e07e8d37c7a67dee02f9f26209c4897458fd34d391f8a44",
+    "5a12f109-8b19-4e1d-adad-f3d67e29d372": "030be735745e9331f25f181403426721b3f6a9b1782c6f386bae601ace4e2d25",
+    "6be723ad-8a14-4f3d-86f8-0e329992e35d": "27b639e3a61a1b4c3d7084f915c039134c1ae8b848f0eebb23b12a41c79fc4bb",
+    "218f0bba-a54a-4c4e-b5cc-32557edf485e": "c36528b631a6c98e8639b3f2da31fb954b9cbc41a247b393ac0e2b2fad44c682",
+    "4bd59d43-c037-4303-b2a8-20b4fd0a76fb": "5ef05c90ef8080f31714fa5ceb8f64988f83e880290b01d8bbb9841a65e60148",
+    "96785399-fea3-4d17-8ce9-87a242b592f7": "3a335056286b21852d4712aa462932d9250c2c1f167420df8de17cbb924fa878",
+    "0d041ddf-92e5-4aa1-b064-2162878e54ee": "df664abd00250bb34163c3d6a4b97cf92f1835cb36674e4b99cbfff46f4eaf12",
+    "2ddc8c5c-df29-444a-906d-aa663d0b60f4": "3650e72451523c00960ab22b2b47750d15ac46c8a9bb1af205080886ce8929f9",
+    "a392c97f-fddb-4de1-a8f3-bb32d2a2278e": "b068aad73bc4f7d6f93418f8a26b4c41f5678633af426c7006d8a33962dcb3e2",
+    "52b60643-c465-4816-9054-642c9e690ba3": "ee28cd4e58664e0f79244316d022f21c4cfd072eb66edac814b4d0e4882c3f0f",
+    "f8f185de-d3e5-4466-9a8d-8c598a5a9603": "ab7ca654ac451bc3212478e720bd32ff5e598d9c6ac7554efe5b85b6c588da51",
+    "1edc6ead-8b3b-4169-9b35-ebfdc20ab9ff": "ba4c023547a150b78d2182b605fd9729e4d872dea2bcec9c53d1334e424e01a9",
+    "cf078f08-8064-48b7-992f-32b8b1057658": "dabaece2774d4389f90170382f16cd7e2b96b761b2c1a8ad56d991644a4eb417",
+    "ec5e0746-67c4-4675-8b96-e616ad5c94c5": "2a6c9f787cb323098c96d044624b701594c1d3231a286e67751b1ca98c49ba28",
+    "f5611beb-da9e-4fd3-b84d-b8b39021faac": "c661099820a1eef29dd74fe1037b7ec46f419e64a83ebea491b6976f7de8847d",
+    "9859ddef-0f19-429a-b672-85e9621a5b6e": "bfb88703d3ca4b941e8b1c22742eff2d7b903de217b4a60a2e9e497c59f484d7",
+    "91bf55f5-b9e5-45c5-abee-57dce08b3fdd": "c2fd015950775762a398bbeeafa55257727700aba08af2c0d322d1636c8787d1"
   },
   "resources": {
     "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
@@ -121,7 +371,26 @@
     "16-cloud-labs/08-aws-rag-live#labs": "413979ff1e7aef5dd636846d5f7037d2fac2ea053fc6608c54afba4c5d88ade8",
     "05-agents-rag-ideas/19-agent-vs-chatbot#slides": "72ab4e70f4d2b15290a1bbc53915a55ac8673f139dc6374a34487edb4aa16c27",
     "05-agents-rag-ideas/19-agent-vs-chatbot#labs": "def0dad5315f77c3188561ac59eced56d91af0a297c728b4bbb505dbe6324484",
-    "46-prep-aif-c01/00-paif-cert-and-audience#slides": "9b9344cc5012af2f8cc04528daad450c3792654d674d67eb30507f47b9835d59"
+    "46-prep-aif-c01/00-paif-cert-and-audience#slides": "9b9344cc5012af2f8cc04528daad450c3792654d674d67eb30507f47b9835d59",
+    "46-prep-aif-c01/01-paif-objectives-domains#slides": "2530cbd98c63dd1972b4400981a162f18605ad20d23addf1476e8218149bb4e6",
+    "46-prep-aif-c01/02-paif-format-registration-resources#slides": "8d367c7b86f0c41bbf0739f878264b622dbc5431bb1920012fb6427da6aa5d61",
+    "46-prep-aif-c01/03-paif-course-map#slides": "197f3458426a35e21b35d18295c2a6b65b57d23e19290856938a93072dd99f3a",
+    "46-prep-aif-c01/03-paif-course-map#extra:Objective Checklist (PDF, A4)": "395ff616e740b87385489b5378645608ca7c6c035ef0773a70b5bbdf5cb9557c",
+    "46-prep-aif-c01/03-paif-course-map#extra:Objective Checklist (PDF, Letter)": "05e16fa76ceaeaa81eb966d913bc59022b763be8dcf06ad4b134769d99ae40df",
+    "46-prep-aif-c01/04-paif-learning-data-inference#slides": "d966a42fc5d84a1624c5b2de2db8dfee085783bcc2602effd28cbbf5b576df66",
+    "46-prep-aif-c01/05-paif-ml-techniques-use-cases#slides": "a044a190b0bd5717fc3130d59cc3d70b75ff1e024414f98b2199569ed93542c5",
+    "46-prep-aif-c01/06-paif-ml-pipeline-mlops#slides": "9a2fa8b07059a1da624c5fbf0c3175902716b6ccb722715f129c022338b2a352",
+    "46-prep-aif-c01/08-paif-genai-concepts#slides": "3c9ccd942875872017854b51515e201cc523d5066f76c846626736dd5fb8fce5",
+    "46-prep-aif-c01/09-paif-fm-lifecycle-tokens#slides": "07aade34bac5e70eb325009d741026ce0c39d84dee72d145cacbcf94d791e9bb",
+    "46-prep-aif-c01/10-paif-genai-business-value#slides": "f7888337001b11442e12a72b0517e8af622618f4b1793169b011524ad43375d2",
+    "46-prep-aif-c01/11-paif-aws-genai-services-cost#slides": "42384b818ac35b8e04650fed481622d8d5e557e27ed1ed5e055990c40be7c282",
+    "46-prep-aif-c01/17-paif-fine-tuning#slides": "15b274ad9c7e759e9da7cb8412303f6a673692404ae3c35f80db24082660ad19",
+    "46-prep-aif-c01/18-paif-evaluating-fms#slides": "5bc63039fe3f6de63692c5533baaa2d401ae235cede6553215c8d8648f180863",
+    "46-prep-aif-c01/19-paif-responsible-ai-features#slides": "d61a210e3f09a918d7c55d15e8bbd9227d7159c95cb9303bbd8ec9670aabc9ab",
+    "46-prep-aif-c01/20-paif-datasets-bias#slides": "e1725d84c4cbe29b6c6aa7c421039b2ef873e0c525a651fde065b3309b0ed52c",
+    "46-prep-aif-c01/21-paif-responsible-ai-tools#slides": "08ac6c142ca69052d7f30473c46bacb7135a58f6f14d49ce206d7e3d4bff2eba",
+    "46-prep-aif-c01/22-paif-transparency-explainability#slides": "e47481b65796c922d3bcd5173664b473ebfcdd3d226ee2594d4378632933c9c7",
+    "46-prep-aif-c01/12-paif-inference-parameters#slides": "f4b5b984db2964dbdae5880176a3e2b43b8b03554bd08b33ecc7accdb762fd88"
   },
   "quizFiles": {
     "02-ai-foundations/01-tm1-big-words": "e1152cbc5183bb6a9c4695c8d7cc4a7ef9b0bbc167243dedaa0ab85174fbe65c",
@@ -142,6 +411,23 @@
     "46-prep-aif-c01/mock-exams/mock-2": "2c74aa9926caa78e002b19b9e9ea6bae61f44d47e65f97248b213860177115fb",
     "46-prep-aif-c01/mock-exams/mock-3": "feba7ce2f99c9dc8494f0e4944362be8f09622ce3e59ed6d50ce3573a3527ee8",
     "46-prep-aif-c01/mock-exams/mock-4": "94b73849a022d8203dedd40fa59ca4ad431eda800d17f1f29e640a92da3dced9",
-    "46-prep-aif-c01/mock-exams/random-practice": "0621d37a8c4bbdc0577dded60cfe95a710e7db309828f43ccdf8b16a8a4cb18f"
+    "46-prep-aif-c01/mock-exams/random-practice": "0621d37a8c4bbdc0577dded60cfe95a710e7db309828f43ccdf8b16a8a4cb18f",
+    "46-prep-aif-c01/01-paif-objectives-domains": "8aa909c6bc585e94d0b6b5f7e0ffcd7ef83d03939a560cdf288edd600b186319",
+    "46-prep-aif-c01/02-paif-format-registration-resources": "b2402f58d422aad53070bb33395837b69795290f9bcd69759a25d826fa138545",
+    "46-prep-aif-c01/03-paif-course-map": "1d4baec57dc9df6140a8e7196186f6716c5ae9a7cc81f11b23b58d17ca765ce0",
+    "46-prep-aif-c01/04-paif-learning-data-inference": "c89667af353bccc1a7d7c11c738d76e8cb7b0359ac0c229edb21b26727fab7d4",
+    "46-prep-aif-c01/05-paif-ml-techniques-use-cases": "4a89d5bb0c54671f1a501c9c9fca0f77859e01301d788384835de52a1eb4a493",
+    "46-prep-aif-c01/06-paif-ml-pipeline-mlops": "be63dc00235425487de4c638d832c7e8ee63e847faf5639acb8f9af79f7794dc",
+    "46-prep-aif-c01/08-paif-genai-concepts": "b0988d411a219a78382d64cf50ae9a093a7bc4609738e23ef787082b82c3d9c3",
+    "46-prep-aif-c01/09-paif-fm-lifecycle-tokens": "8399ac2315d05d4986ad087d76874832d0b56bbfa70678f40c9f79ddcb8c4a16",
+    "46-prep-aif-c01/10-paif-genai-business-value": "f94a24b46ad13e46fadc7f224d21c6d361301fca01e16596bd5763aa0f565d15",
+    "46-prep-aif-c01/11-paif-aws-genai-services-cost": "39c16befd42af8349a77739f4c651c9c7e16f04ff9a6a103343ff122f7374695",
+    "46-prep-aif-c01/17-paif-fine-tuning": "c4e98ec1a50209dfdc6f6eb9c3ff9809bf8909064607f4e7c35468aa622f8763",
+    "46-prep-aif-c01/18-paif-evaluating-fms": "2b661aaacbff2cdedd0a801258933f1ea128958210254d3b6685bf18e47d835d",
+    "46-prep-aif-c01/19-paif-responsible-ai-features": "26d642b042e6081461c8b400102d1c5a26825bb5c64dd50cc5b398cc0f0d6804",
+    "46-prep-aif-c01/20-paif-datasets-bias": "ccc002d926c8d77b7f0f634f788bd0245c34bbfeb101e2a090c5cb4659436de8",
+    "46-prep-aif-c01/21-paif-responsible-ai-tools": "fefa4fac9783d45eb0e5aba6321f08dfcb3c1cb77707329effd20e9edd7cafaf",
+    "46-prep-aif-c01/22-paif-transparency-explainability": "e9c5d72f81f577142e124d1ff125144cb794a1eca1b15ef775a7a958621fb656",
+    "46-prep-aif-c01/12-paif-inference-parameters": "31ae00d92788335375c148e7b485adcf2e6cc20ee0e86fb0b9813ea662609e61"
   }
 }
