@@ -17,7 +17,8 @@
   "intro": {
     "folderPattern": "(^|/)00-",
     "section": 0,
-    "promo": true
+    "promo": true,
+    "promoFolder": "39-devsecops-foundations/promo-trailer"
   },
   "course": {
     "title": "Security Fundamentals for DevSecOps and AI",
