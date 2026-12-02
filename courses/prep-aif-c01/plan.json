@@ -235,8 +235,7 @@
           "folder": "46-prep-aif-c01/14-paif-customization-costs",
           "title": "Prompting, RAG, fine-tuning or pre-training: what each costs",
           "summary": "Covers official objectives 3.1.5.",
-          "short": "Prompting",
-          "planned": true
+          "short": "Prompting"
         },
         {
           "folder": "05-agents-rag-ideas/19-agent-vs-chatbot",
