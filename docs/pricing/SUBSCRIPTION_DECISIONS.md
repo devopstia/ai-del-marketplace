@@ -82,3 +82,20 @@ The DEL All-Access receipt sample (annual $249.99 and monthly $29.99, official "
 Second checkbox, its own unticked box, separate from the Terms box, on membership (monthly/annual) and course checkout:
 > **Start my access now.** I understand I can't use the legal 14-day cancellation right once my access begins. DEL's refund policy still applies.
 Owner chose the short version (over "where the law gives me a 14-day right … (for example in the EU or UK)"). Building it means bumping TERMS_VERSION in web and API; the receipt / welcome email should confirm the consent in writing (EU/UK). Legal adviser review recommended. Checkout window design (A/B/C): awaiting the owner's pick.
+
+## 2026-12-02: owner decisions (replace the 2026-11-28 price proposals)
+- **Course prices lowered** for a new platform, no course shortened (applied on production, docs/DECISIONS.md):
+  $99.99 → $49.99, $79.99 → $39.99, $49.99 → $29.99, $29.99 → $19.99. Rule of thumb for new courses: about $4–5 per hour
+  of hands-on video, floor $19.99, ceiling ≈ $59.99; masterclasses launch only when complete (15–25 h).
+- **Membership price grows with the catalogue** (owner: "keep the subscription as the courses will grow"). It replaces
+  $29.99/month and $249.99/year, which cost more than buying the paid catalogue ($129.96 on 2026-12-02):
+
+  | Stage | Published paid courses | Monthly | Annual |
+  |---|---|---|---|
+  | Launch (threshold) | ≈ 8 | $14.99 | $119.99 (founding members: $79.99 first year) |
+  | Middle | ≈ 14 | $19.99 | $159.99 |
+  | Full plan | 21 (buy-all ≈ $839.79) | $24.99 | $199.99 |
+
+  Each step is announced in advance; members keep the price they joined at while they stay subscribed. Monthly must stay
+  below the price of a typical single course and annual below about four courses. The launch threshold (≈ 8 paid
+  published courses) is unchanged; membership stays OFF until then. Re-run financial_model.py with these prices before launch.
