@@ -247,8 +247,7 @@
           "folder": "46-prep-aif-c01/15-paif-prompt-techniques",
           "title": "Prompt engineering for the exam: constructs, techniques and best practices",
           "summary": "Covers official objectives 3.2.1, 3.2.2, 3.2.3.",
-          "short": "Prompt engineering for the exam",
-          "planned": true
+          "short": "Prompt engineering for the exam"
         },
         {
           "folder": "46-prep-aif-c01/16-paif-prompt-risks-management",
