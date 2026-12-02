@@ -317,6 +317,12 @@
           "short": "Responsible AI tools on AWS"
         },
         {
+          "folder": "46-prep-aif-c01/21a-paif-guardrails-lab",
+          "title": "Hands-on: block harmful prompts and mask personal data with Amazon Bedrock Guardrails",
+          "summary": "Lab: create a guardrail with a denied topic, prompt-attack filter and PII masking, test it in the console and from the CLI, then remove it with Terraform. Costs under a cent.",
+          "short": "Guardrails lab"
+        },
+        {
           "folder": "46-prep-aif-c01/22-paif-transparency-explainability",
           "title": "Transparent and explainable models, trade-offs and human-centred design",
           "summary": "Covers official objectives 4.2.1, 4.2.3, 4.2.4.",
