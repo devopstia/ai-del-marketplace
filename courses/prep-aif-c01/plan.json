@@ -315,8 +315,7 @@
           "folder": "46-prep-aif-c01/24-paif-data-lineage-privacy",
           "title": "Data lineage, secure data engineering and grounding",
           "summary": "Covers official objectives 5.1.2, 5.1.3, 5.1.5.",
-          "short": "Data lineage",
-          "planned": true
+          "short": "Data lineage"
         },
         {
           "folder": "46-prep-aif-c01/25-paif-governance-services",
