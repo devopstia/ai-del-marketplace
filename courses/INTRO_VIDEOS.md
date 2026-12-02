@@ -85,3 +85,6 @@ versions at the next sign-in. CR-301, CR-303 and CR-304 pass the check.
 
 ### Security Fundamentals: CR-700, `39-devsecops-foundations/00-intro-devsecops-foundations`, 3:30: **92/100, Video QA PASS 2026-12-02**
 Counts on screen match the course (12 lessons, 61 quiz questions, 3 printables, sample certificate labelled). Placement: first lesson (role intro, free preview); uploads at the next sign-in, then the owner's launch.
+
+### AWS Certified AI Practitioner (AIF-C01) prep: CR-1218, `46-prep-aif-c01/00a-paif-course-trailer`, 4:46: **91/100, Video QA PASS 2026-12-02** (video repo 183024f)
+Coverage 19 · visuals 17 · marketing 14 · projects 13 · audio 9 · engagement 9 · branding 5 · CTA 5. Disclaimer spoken and on screen; no AWS logos, price or pass guarantee; mock screen labelled "Illustration". Placed first in module 0 (role intro, preview; plan `intro.folderPattern`); the official-page lesson 00 stays second, same id. Follow-up: re-record the "41 video lessons" line once labs CR-1219–1222 join (45 lessons).

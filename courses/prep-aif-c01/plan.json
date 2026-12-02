@@ -15,7 +15,7 @@
   "instructorName": "DevOps Easy Learning",
   "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
   "intro": {
-    "folderPattern": "(^|/)00-",
+    "folderPattern": "/00a-paif-course-trailer$",
     "section": 0,
     "promo": true
   },
@@ -57,12 +57,20 @@
       "title": "Inside the official exam",
       "lessons": [
         {
+          "folder": "46-prep-aif-c01/00a-paif-course-trailer",
+          "title": "Welcome: what this course covers and how it gets you ready for AIF-C01",
+          "summary": "Course trailer: the official exam, the five domains, the timed mock exams and what you'll be able to do.",
+          "short": "Course trailer",
+          "role": "intro",
+          "preview": true
+        },
+        {
           "folder": "46-prep-aif-c01/00-paif-cert-and-audience",
           "title": "The certification and who it is for, on the official certification page",
           "summary": "Official page: purpose, target candidate, recommended knowledge and prerequisites.",
           "short": "The certification and who it is for",
-          "role": "intro",
-          "preview": true
+          "preview": true,
+          "role": "lesson"
         },
         {
           "folder": "46-prep-aif-c01/01-paif-objectives-domains",
