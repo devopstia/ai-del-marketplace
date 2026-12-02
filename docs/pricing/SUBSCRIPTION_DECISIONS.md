@@ -99,3 +99,6 @@ Owner chose the short version (over "where the law gives me a 14-day right … (
   Each step is announced in advance; members keep the price they joined at while they stay subscribed. Monthly must stay
   below the price of a typical single course and annual below about four courses. The launch threshold (≈ 8 paid
   published courses) is unchanged; membership stays OFF until then. Re-run financial_model.py with these prices before launch.
+- **Don't modify /pricing now** (owner 2026-12-02: "We should not modify this … as the courses will grow"). The live page
+  still shows the earlier All-Access figures ($249.99/yr, $29.99/mo) and its own comparison tells visitors that buying
+  separately is cheaper. Leave it as it is; the staged membership prices go on the page only when membership is switched on.
