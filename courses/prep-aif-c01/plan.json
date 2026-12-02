@@ -230,8 +230,7 @@
           "folder": "46-prep-aif-c01/13-paif-aws-vector-stores",
           "title": "Vector stores on AWS for embeddings",
           "summary": "Covers official objectives 3.1.4.",
-          "short": "Vector stores on AWS for embeddings",
-          "planned": true
+          "short": "Vector stores on AWS for embeddings"
         },
         {
           "folder": "46-prep-aif-c01/14-paif-customization-costs",
