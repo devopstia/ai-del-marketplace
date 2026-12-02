@@ -291,7 +291,8 @@
           "folder": "46-prep-aif-c01/20-paif-datasets-bias",
           "title": "Datasets, bias and variance, overfitting and underfitting",
           "summary": "Covers official objectives 4.1.5, 4.1.6.",
-          "short": "Datasets"
+          "short": "Datasets",
+          "planned": true
         },
         {
           "folder": "46-prep-aif-c01/21-paif-responsible-ai-tools",
