@@ -23,7 +23,7 @@
   "course": {
     "title": "Prepare for the AWS Certified AI Practitioner (AIF-C01) Exam",
     "subtitle": "Every official exam objective, taught with real AWS examples, domain practice sets and four timed mock exams",
-    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nThis course prepares you for the **AWS Certified AI Practitioner (AIF-C01)** exam. It starts where the exam starts: we open the official certification page and exam guide together, then teach **every published exam objective**, domain by domain, with real demonstrations, a practice set after each domain and four timed mock exams written by us.\n\n**Who it's for:** Technical beginners: you use AI tools at work and want the AWS AI fundamentals certification. No machine-learning background needed.\n\n**The exam (official facts, checked 2026-11-28):** 90 minutes · 65 questions (50 scored, 15 unscored) · multiple choice and multiple response · scaled score 100–1,000, pass 700 · 100 USD. Always confirm on the official page before you book.\n\n*Independent course by DevOps Easy Learning. Not affiliated with, sponsored or endorsed by Amazon Web Services or Microsoft. AWS and Microsoft names are used only to identify the exams. No pass guarantee; all practice questions are written by us, never taken from real exams.*",
+    "description": "This course prepares you for the **AWS Certified AI Practitioner (AIF-C01)** exam. It starts where the exam starts: we open the official certification page and exam guide together, then teach **every published exam objective**, domain by domain, with real demonstrations, a practice set after each domain and four timed mock exams written by us.\n\n**Who it's for:** Technical beginners: you use AI tools at work and want the AWS AI fundamentals certification. No machine-learning background needed.\n\n**The exam (official facts, checked 2026-11-28):** 90 minutes · 65 questions (50 scored, 15 unscored) · multiple choice and multiple response · scaled score 100–1,000, pass 700 · 100 USD. Always confirm on the official page before you book.\n\n*Independent course by DevOps Easy Learning. Not affiliated with, sponsored or endorsed by Amazon Web Services or Microsoft. AWS and Microsoft names are used only to identify the exams. No pass guarantee; all practice questions are written by us, never taken from real exams.*",
     "level": "beginner",
     "language": "en",
     "categorySlug": "certification-prep",
@@ -38,7 +38,7 @@
       "Technical beginners level. A free AWS account with a budget alert for the labs."
     ],
     "priceCents": 2999,
-    "comingSoon": true,
+    "comingSoon": false,
     "cover": "blueprint-prep-aif-c01",
     "share": {
       "template": "prep-aif-c01",

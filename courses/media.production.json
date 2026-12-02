@@ -5573,6 +5573,166 @@
       "courses": [
         "aie-2-safety"
       ]
+    },
+    "9ddd2cb5775a757b6e080d7f7fd5bbca862c48866332ac0b951062d4ad875d1f": {
+      "kind": "video",
+      "assetId": "9a8cd64a-4d6a-44e5-a756-8bfda99f2b2c",
+      "name": "welcome-what-this-course-covers-and-how-it-gets-you-ready-for-aif-c01.mp4",
+      "at": "2026-12-02T21:23:56.089Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "7dd36d4b9a289b88d48aaabba29bd383e0691427cdb82c1797d44c4092217b36": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/20fc3b51-86c0-4ccd-8fdc-181b9645b3a2/welcome-what-this-course-covers-and-how-it-gets-you-ready-for-aif-c01-slides.pdf",
+      "name": "welcome-what-this-course-covers-and-how-it-gets-you-ready-for-aif-c01-slides.pdf",
+      "at": "2026-12-02T21:23:56.951Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "ae8bff1696deca86d9d12e2f0a239f7dbd5f2eaaf08174e0d24636aa6d796e63": {
+      "kind": "video",
+      "assetId": "7cf357de-cb73-49b6-8bd9-101438c1da37",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist.mp4",
+      "at": "2026-12-02T21:24:24.262Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "c936c2a8f5797e2febad6565872014256f05dc1dd54e7574818d0aa73b335ee4": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/a4b3cd77-ddc5-43d5-9df1-ab0fae49a990/how-this-course-maps-to-every-official-objective-your-checklist-slides.pdf",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist-slides.pdf",
+      "at": "2026-12-02T21:24:25.178Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "c33d2c3a929925bbe9aaf8c1571b6c5fd7b2f68eec172ef57291d9f6b65e91e5": {
+      "kind": "video",
+      "assetId": "b68c18a9-7a25-4c97-a145-4a0a961a76ed",
+      "name": "hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun.mp4",
+      "at": "2026-12-02T21:25:28.862Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "9625ff9affd45d06b5a12080b419d8e3d4f6344fa83ced36271d7ed936349fb2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/359afadf-02d5-4e03-a800-6cbf0d383d82/hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-slides.pdf",
+      "name": "hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-slides.pdf",
+      "at": "2026-12-02T21:25:30.060Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "815d16fd4a7941f6a24d779677a1e75308b85be18316a67b03d4afe5e38254bb": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/835b0676-2e9d-48b1-937c-ee3dce0b4bdb/hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-lab.zip",
+      "name": "hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-lab.zip",
+      "at": "2026-12-02T21:25:30.329Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "3d78c6751cf1b91ce3e5e3ddf6ced0ee2fdca934a65f23e4e2df6366b5cf4d28": {
+      "kind": "video",
+      "assetId": "42623c4c-b9b3-45b3-b9b3-0120352aef5b",
+      "name": "hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management.mp4",
+      "at": "2026-12-02T21:26:18.176Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "29ce98fa0037875bbfecfcdce485cce7ccbde3665088a797bfbcdaac658fd7e5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/7714a30e-c248-471e-b20a-b9f21e7a8210/hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-slides.pdf",
+      "name": "hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-slides.pdf",
+      "at": "2026-12-02T21:26:20.422Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "d20aa0e47fa31c75ae7b0c1f61a61d538e02d40bf202e3a728621eaf935edae3": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/2f47be68-1f7a-46eb-89b1-3886656ec5c9/hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-lab.zip",
+      "name": "hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-lab.zip",
+      "at": "2026-12-02T21:26:20.691Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "82804d455e5c2c1487f32668a400f4fa381ef6afb2c919ca106de64ac4417a36": {
+      "kind": "video",
+      "assetId": "c2ee7f85-e4a1-4d3f-913b-dd28fb236f37",
+      "name": "hands-on-measure-dataset-bias-with-the-metrics-sagemaker-clarify-reports-ci-and-.mp4",
+      "at": "2026-12-02T21:26:59.164Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "7a43cbdb442ecef58685b3b62eece444cc92c7d3bbcddc88a8594bef653c62bc": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/c133864a-6dbb-48eb-a0f2-2087ca2ba833/hands-on-measure-dataset-bias-with-the-metrics-sagemaker-clarify-reports-ci-and--slides.pdf",
+      "name": "hands-on-measure-dataset-bias-with-the-metrics-sagemaker-clarify-reports-ci-and--slides.pdf",
+      "at": "2026-12-02T21:27:01.188Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "613206ee98223b1dabd0334c62c4c310324435feb05811ba1f0b5b3a04421162": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/4d3ac772-5d8b-410d-afb3-98d40e017708/hands-on-measure-dataset-bias-with-the-metrics-sagemaker-clarify-reports-ci-and--lab.zip",
+      "name": "hands-on-measure-dataset-bias-with-the-metrics-sagemaker-clarify-reports-ci-and--lab.zip",
+      "at": "2026-12-02T21:27:01.530Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "17d5aafd442a36b7a16b70e113bf3a75147ef438c55faf6d973ea666de79c5ee": {
+      "kind": "video",
+      "assetId": "d8121e92-3343-4911-82cf-7090bdc35caf",
+      "name": "hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr.mp4",
+      "at": "2026-12-02T21:27:56.760Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "bb172c3a6365f3f7e37f9501dd58517dd9866ef89447fabb6464e451786cacb8": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/bc5693f1-9079-4720-afaa-6320155bfd22/hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr-slides.pdf",
+      "name": "hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr-slides.pdf",
+      "at": "2026-12-02T21:27:58.419Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "6d9dccf238cf34048692dcccf5ec37ccaa8fa68bdebe9b094adb19b7f818f3c1": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/412f6136-12b8-45c3-8fd2-76d3d2f14555/hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr-lab.zip",
+      "name": "hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr-lab.zip",
+      "at": "2026-12-02T21:27:58.697Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "ea2f62ab5f875d98a34febb49da77fbfe1d3f2d397127e1b297abd15214f7ab7": {
+      "kind": "video",
+      "assetId": "6f14a14d-03a4-41d5-8e68-8cca5bb7ebdf",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-02T21:28:35.573Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "processing"
     }
   }
 }
