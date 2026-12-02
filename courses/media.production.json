@@ -5554,6 +5554,25 @@
       "courses": [
         "prep-aif-c01"
       ]
+    },
+    "93f1d0c56fe7fae342a102b67c6097c596517f636e43e1a12d0a3ad0e564fb69": {
+      "kind": "video",
+      "assetId": "c98929d3-a713-4b0e-8cea-6767fa9d822d",
+      "name": "privacy-settings-in-the-free-assistants-step-by-step.mp4",
+      "at": "2026-12-02T13:22:53.075Z",
+      "courses": [
+        "aie-2-safety"
+      ],
+      "status": "ready"
+    },
+    "a5dcfa449e333b33e8250c459391a9aa2f0d01d2a34f52c73141a682df5d4d26": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/1b133169-bdc0-4f1d-97f9-d5e7f239273d/privacy-settings-in-the-free-assistants-step-by-step-slides.pdf",
+      "name": "privacy-settings-in-the-free-assistants-step-by-step-slides.pdf",
+      "at": "2026-12-02T13:22:54.638Z",
+      "courses": [
+        "aie-2-safety"
+      ]
     }
   }
 }
