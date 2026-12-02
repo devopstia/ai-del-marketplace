@@ -168,8 +168,7 @@
           "folder": "46-prep-aif-c01/09-paif-fm-lifecycle-tokens",
           "title": "The foundation-model lifecycle, token pricing and context engineering",
           "summary": "Covers official objectives 2.1.3, 2.1.4, 2.1.5.",
-          "short": "The foundation-model lifecycle",
-          "planned": true
+          "short": "The foundation-model lifecycle"
         },
         {
           "folder": "02-ai-foundations/10-tm10-agent-words",
