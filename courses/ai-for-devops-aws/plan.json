@@ -496,7 +496,8 @@
   "intro": {
     "folderPattern": "(^|/)00-",
     "section": 0,
-    "promo": true
+    "promo": true,
+    "promoFolder": "24-ai-devops-aws/promo-trailer"
   },
   "related": [
     {
