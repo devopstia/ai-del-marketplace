@@ -17,7 +17,8 @@
   "intro": {
     "folderPattern": "(^|/)00-",
     "section": 0,
-    "promo": true
+    "promo": true,
+    "promoFolder": "33-aie-2-safety/promo-trailer"
   },
   "course": {
     "title": "Use AI Safely: Privacy, Scams and Checking Answers",
@@ -49,6 +50,14 @@
     {
       "title": "Protect yourself",
       "lessons": [
+        {
+          "folder": "33-aie-2-safety/00-intro-use-ai-safely",
+          "title": "Welcome: how to stay safe with AI, and how this course works",
+          "summary": "What you'll learn in the 7 short lessons, how the quizzes and the safety checklist work, and where to start.",
+          "short": "Welcome",
+          "role": "intro",
+          "preview": true
+        },
         {
           "folder": "33-aie-2-safety/01-never-type-this",
           "title": "What never to type into an AI: ID numbers, passwords, bank and health details",

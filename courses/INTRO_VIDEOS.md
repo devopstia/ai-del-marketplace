@@ -88,3 +88,6 @@ Counts on screen match the course (12 lessons, 61 quiz questions, 3 printables, 
 
 ### AWS Certified AI Practitioner (AIF-C01) prep: CR-1218, `46-prep-aif-c01/00a-paif-course-trailer`, 4:46: **91/100, Video QA PASS 2026-12-02** (video repo 183024f)
 Coverage 19 · visuals 17 · marketing 14 · projects 13 · audio 9 · engagement 9 · branding 5 · CTA 5. Disclaimer spoken and on screen; no AWS logos, price or pass guarantee; mock screen labelled "Illustration". Placed first in module 0 (role intro, preview; plan `intro.folderPattern`); the official-page lesson 00 stays second, same id. Follow-up: re-record the "41 video lessons" line once labs CR-1219–1222 join (45 lessons).
+
+### Use AI Safely: CR-1228, welcome `33-aie-2-safety/00-intro-use-ai-safely` (2:40) **91/100** + promo `33-aie-2-safety/promo-trailer` (3:12) **92/100**, Video QA PASS 2026-12-02 (video repo 73a4845)
+First course delivered in the two-version standard (§4a): welcome lesson first in the course (role intro, preview), promo trailer as the course page video only (`intro.promoFolder`). Launch waits for the R-617-1 one-line fix in 02-privacy-settings.

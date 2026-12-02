@@ -577,7 +577,7 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
   const unplanned = (nestedPlan ? (plan.watchGroups?.length ? await lessonFolders({ sourceDir: plan.sourceDir, sections: [], watchGroups: plan.watchGroups }) : []) : await lessonFolders(plan)).filter((f) => !planned.has(f));
   // The mock exam files and the assessments folder are used by the plan, not lessons of their own.
   const usedFolders = (f: string) => (/(^|\/)mock-exams$/.test(f) && [...planned].some(isMockLesson)) || f === (plan.assessments ?? plan.course.assessmentsDir);
-  unplanned.filter((f) => !usedFolders(f)).forEach((d) => issues.push(`folder not in the plan (not uploaded): ${d}`));
+  unplanned.filter((f) => !usedFolders(f) && f !== plan.intro?.promoFolder).forEach((d) => issues.push(`folder not in the plan (not uploaded): ${d}`));
   const articleCount = plan.sections.reduce((n, s) => n + (s.articles?.length ?? 0), 0);
   log(`Inventory: ${planned.size} lessons${articleCount ? ` + ${articleCount} article(s)` : ''} in ${plan.sections.length} sections; ${issues.length} issue(s).`);
   for (const [k, f] of inventory) log(`  ${k}: video ${f.video ? 'yes' : plannedFolders.has(k) ? 'planned' : 'NO'}, captions ${f.captions ? 'yes' : 'no'}, slides ${f.slides ? 'yes' : 'no'}, lab ${f.lab ? 'yes' : 'no'}${f.extras?.length ? `, extras ${f.extras.map((x) => x.title).join(' · ')}` : ''}${f.skipped.length ? `; skipped ${f.skipped.map((x) => x.file.replace(k, '…')).join(', ')}` : ''}`);
