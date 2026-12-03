@@ -104,7 +104,7 @@
           "title": "Working safely with AI systems: data, keys, cost and people",
           "summary": "Follow the course's data, key and cost rules. Redaction before any model call; synthetic data; human approval for actions.",
           "short": "Working safely with AI systems",
-          "planned": true
+          "planned": false
         }
       ]
     },
