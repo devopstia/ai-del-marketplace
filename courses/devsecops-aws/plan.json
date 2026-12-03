@@ -91,7 +91,7 @@
           "folder": "40-devsecops-shared/03-dso-scoreboard",
           "title": "The security debt scoreboard: every scanner, one number",
           "summary": "Run the scoreboard and read the first findings by category. make score: secrets, code, deps, containers, IaC, Kubernetes; baseline saved.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/04-dso-working-safely",
