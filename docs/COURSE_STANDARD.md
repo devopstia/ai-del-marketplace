@@ -377,3 +377,11 @@ scoped, expiring agent key; sessions and keys live only in the session scratchpa
 production steps: `.claude/skills/del-course-publisher/SKILL.md` › "Production upload: how it works". Never
 upload PowerPoint, thumbnails, raw files or secrets. Never live payments, never another account's courses, never delete
 content without the owner. Prices are the owner's decision.
+
+## §14 Visual explanations for new videos and slides (owner 2026-12-03)
+Mirrors the video repository's AGENTS rule 60 / VIDEO_PRODUCTION_STANDARDS §14 (commit 9f4b3ad6). Every video or slide deck
+**planned from 2026-12-03 on**: no rectangular box or card grids as the explanation; use animated architecture diagrams,
+illustrations, icons and visual storytelling; show components communicating and data flowing; reveal progressively in sync
+with the narration; vary the presentation style per concept; smooth, educational animation. Lesson specs written by course
+agents (e.g. the AI Engineering pilots) must ask for this. Scope: new videos only; nothing already planned, in production,
+ready, uploaded or live is modified or regenerated because of it.

@@ -4,7 +4,8 @@ Approved shape (2026-12-02): 14 modules, ≈ 60 lessons, 12–15 h, $49.99, tech
 Engineering, cover `blueprint-ai-prompt` (pending cover approval). Every lesson: a complete on-screen demo in a fresh chat
 (same model and settings when comparing), the weak and the improved prompt side by side, the real output, an independent
 check, PROMPTS.md with the exact prompts, slides PDF, quiz with explained answers. Free path: every demo works in a
-free chat tier or a local model (Ollama); paid tools are optional.
+free chat tier or a local model (Ollama); paid tools are optional. Visuals follow COURSE_STANDARD §14 (2026-12-03):
+animated diagrams and data flow revealed with the narration, never box or card grids.
 
 Lesson 0 · Welcome: what you will be able to do, how the course works (in-course welcome, rule 36) · public trailer separate.
 
