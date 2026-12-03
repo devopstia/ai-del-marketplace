@@ -147,7 +147,8 @@
     "26-llmops/09-llmops-09-rag-evaluation-ragas": "15010fe7-8d86-41c2-87d6-5f3966187c8d",
     "26-llmops/10-llmops-10-observability-langfuse-otel": "0a9bd400-a3d0-49b6-9b56-44e81346e39c",
     "26-llmops/15-llmops-15-cost-reliability-litellm": "4c578b0e-44bc-44db-823c-32850d75f241",
-    "26-llmops/13-llmops-13-secure-llm-app": "56db9edd-c9a6-4f58-88ec-30a2d266da3a"
+    "26-llmops/13-llmops-13-secure-llm-app": "56db9edd-c9a6-4f58-88ec-30a2d266da3a",
+    "26-llmops/11-llmops-11-bedrock-cloudwatch": "57ad18ba-938b-4f36-a786-0affe8922c12"
   },
   "articles": {},
   "files": {
@@ -222,6 +223,24 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/db7a1b2d-774c-47f0-83c3-c1350fa4b540/secure-an-llm-application-secrets-least-privilege-prompt-injection-pii-and-audit-lab.zip",
       "name": "secure-an-llm-application-secrets-least-privilege-prompt-injection-pii-and-audit-lab.zip",
       "at": "2026-11-29T20:08:48.906Z"
+    },
+    "383248f0eaada010068bff0ddad53f21e3294a62e1517ba54473fc271bdc7886": {
+      "kind": "video",
+      "assetId": "ce22cc07-5543-4e2a-9ffc-29051a9b8009",
+      "name": "monitor-bedrock-apps-with-cloudwatch-invocations-tokens-latency-alarms-and-cost.mp4",
+      "at": "2026-12-03T12:08:55.510Z"
+    },
+    "9d862c1cef5867ac991071fa0e622bc71829e687d8965d7d99bceb8b54cb190e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/66bec8f6-5457-463c-8825-b142cd0dc9bb/monitor-bedrock-apps-with-cloudwatch-invocations-tokens-latency-alarms-and-cost-slides.pdf",
+      "name": "monitor-bedrock-apps-with-cloudwatch-invocations-tokens-latency-alarms-and-cost-slides.pdf",
+      "at": "2026-12-03T12:08:57.311Z"
+    },
+    "f08897085ac32610474969c6ea7a98edaabb2cf35e1f1df34e056b0d5e21e5a6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/2afb8f27-7e26-4c88-9fc1-89613025b9ff/monitor-bedrock-apps-with-cloudwatch-invocations-tokens-latency-alarms-and-cost-lab.zip",
+      "name": "monitor-bedrock-apps-with-cloudwatch-invocations-tokens-latency-alarms-and-cost-lab.zip",
+      "at": "2026-12-03T12:08:57.683Z"
     }
   },
   "courseId": "467611f7-2202-4cc3-a8a5-af697b9acd4f",
@@ -249,7 +268,8 @@
     "4d378cc0-b6f4-4daa-8157-6bb8c8f92b0a": "d1c15102d14b7be0d00575fc40037a7781af9a22d65b492fba06847cd3b51395",
     "7eb1e823-2cbd-44cb-8d0b-d0da7e254421": "79d428f7256722aecacf2fc667af63d745004df6bdbc966a7ebb52aed532075a",
     "54779907-7e58-4f8a-9cb5-958f57b4a75b": "365010e984a5bd91bb25892a81b62a4777de1add9b749fbc172cb0650e7fbef4",
-    "9b787281-3409-4cc5-83ae-aff0dfee3aba": "4560c14d1b515d7f6e2e7f9960921fce67b8c5443ca93da40b04385c84380785"
+    "9b787281-3409-4cc5-83ae-aff0dfee3aba": "4560c14d1b515d7f6e2e7f9960921fce67b8c5443ca93da40b04385c84380785",
+    "ce22cc07-5543-4e2a-9ffc-29051a9b8009": "154698051ce0495a1a023f761cec338b649dda84451e75bb5beb20c2b1c33fa8"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -289,7 +309,9 @@
     "26-llmops/15-llmops-15-cost-reliability-litellm#slides": "c5a9a1b9f7b685e7a97db28d0f73045c5464a5d6bc84bc6c0ec00df6e7362867",
     "26-llmops/15-llmops-15-cost-reliability-litellm#labs": "901e2f62f089e5c1e494198840edb84c89f5c5e8f96d4ebba45ac6d37f4fd609",
     "26-llmops/13-llmops-13-secure-llm-app#slides": "8bd4930eba7978cb17c77a7de28a5e1663ab5f65be605be5334faa813ce0081e",
-    "26-llmops/13-llmops-13-secure-llm-app#labs": "df257bbb9a9b4ddf5a593a5e7149dc8427888d395add508dc4181a2957fa75f9"
+    "26-llmops/13-llmops-13-secure-llm-app#labs": "df257bbb9a9b4ddf5a593a5e7149dc8427888d395add508dc4181a2957fa75f9",
+    "26-llmops/11-llmops-11-bedrock-cloudwatch#slides": "9d862c1cef5867ac991071fa0e622bc71829e687d8965d7d99bceb8b54cb190e",
+    "26-llmops/11-llmops-11-bedrock-cloudwatch#labs": "f08897085ac32610474969c6ea7a98edaabb2cf35e1f1df34e056b0d5e21e5a6"
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -314,6 +336,7 @@
     "26-llmops/09-llmops-09-rag-evaluation-ragas": "665ca3600a13752926805c248a67e33fc41da49f94dfd441e8cefe71d35aa796",
     "26-llmops/10-llmops-10-observability-langfuse-otel": "1e6a665123ba03c159108c885ef19bc12c1d6e967831f0789aed629d1cea78f8",
     "26-llmops/15-llmops-15-cost-reliability-litellm": "a2c6a322e63811d83d0980022c5f0cb5de9d7e3312600f1a160697d87099f6a1",
-    "26-llmops/13-llmops-13-secure-llm-app": "881aaebb790833775d8fdcfabe30ca1021be5847bab318181132bb2da02cf884"
+    "26-llmops/13-llmops-13-secure-llm-app": "881aaebb790833775d8fdcfabe30ca1021be5847bab318181132bb2da02cf884",
+    "26-llmops/11-llmops-11-bedrock-cloudwatch": "e8f3728d5e5975a5c2128c4df792f2c71ca6f042a91ded6269e1cab37f80c712"
   }
 }

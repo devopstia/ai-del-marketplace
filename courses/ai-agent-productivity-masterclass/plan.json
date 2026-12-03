@@ -402,11 +402,11 @@
   ],
   "related": [
     {
-      "course": "visual-studio-code-masterclass-for-devops-and-ai",
+      "course": "vscode-masterclass",
       "reason": "The editor your agents work in"
     },
     {
-      "course": "ai-powered-devops-automation-with-n8n",
+      "course": "n8n-automation",
       "reason": "Automate workflows around your agents"
     }
   ],

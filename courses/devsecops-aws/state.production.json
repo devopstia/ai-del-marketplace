@@ -267,7 +267,10 @@
     "16-cloud-labs/04-bedrock-chatbot-live": "39bcb000-4d5a-452a-84a1-e752fe285eb1",
     "02-ai-foundations/12-tm12-operating-securing": "c6ebebe2-5d63-4ebd-8f87-b3607d18f63e",
     "20-mcp/01-m1-what-is-mcp": "cc417374-ae89-49be-8915-f235ca106d7c",
-    "40-devsecops-shared/01-dso-meet-shopstack": "0b8bb917-d764-4264-a4f2-de18d08dabdc"
+    "40-devsecops-shared/01-dso-meet-shopstack": "0b8bb917-d764-4264-a4f2-de18d08dabdc",
+    "40-devsecops-shared/03-dso-scoreboard": "569ac20b-1efc-4821-ab5a-0178279209b0",
+    "40-devsecops-shared/31-dso-sast-explained": "73252042-51f8-40a1-9054-fcb3b4e0c42a",
+    "40-devsecops-shared/42-dso-container-attack-surface": "f51ed349-d530-41d0-8894-8c3e91998e10"
   },
   "articles": {},
   "files": {
@@ -288,6 +291,48 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/0dca67b8-e972-448a-b1c2-e5871dbdb72d/meet-shopstack-the-insecure-app-you-will-secure-lab.zip",
       "name": "meet-shopstack-the-insecure-app-you-will-secure-lab.zip",
       "at": "2026-11-30T22:29:13.977Z"
+    },
+    "d2517bed04ff94378d1ad0ae37702cedf14c49ed9eb46a8664efadb776fd474f": {
+      "kind": "video",
+      "assetId": "73326db5-302a-41aa-97e8-0d2542d09e00",
+      "name": "the-security-debt-scoreboard-every-scanner-one-number.mp4",
+      "at": "2026-12-03T12:10:55.094Z"
+    },
+    "e8673c73f454ff978594a89f04469fbd1187ff7cff124481aeb087957e1ff7a5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/8a56692a-e56e-44db-b4d8-9ab7a9614e58/the-security-debt-scoreboard-every-scanner-one-number-slides.pdf",
+      "name": "the-security-debt-scoreboard-every-scanner-one-number-slides.pdf",
+      "at": "2026-12-03T12:10:56.826Z"
+    },
+    "8f2157ac4afb74ee5593cf627dc22dda04304d937bab8660c2c0e0dd398a6f61": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/74fb2c7a-2e9c-4fe6-81b9-163cad785592/the-security-debt-scoreboard-every-scanner-one-number-lab.zip",
+      "name": "the-security-debt-scoreboard-every-scanner-one-number-lab.zip",
+      "at": "2026-12-03T12:10:57.160Z"
+    },
+    "3250ef027d8436249cb30d2bcfa4c958c340dc9583f7031bd18304186ecec2cf": {
+      "kind": "video",
+      "assetId": "20208d73-cf14-4a74-b777-5c42f2dbec00",
+      "name": "sast-explained-and-sonarqube-editions-compared.mp4",
+      "at": "2026-12-03T12:11:09.831Z"
+    },
+    "e6f0abb4e13893aac6ea6542bdb3cf6f287c84ce3fac75868bda730bbb01b2d4": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/552b9863-c486-48f1-8e9e-9b12a19936a2/sast-explained-and-sonarqube-editions-compared-slides.pdf",
+      "name": "sast-explained-and-sonarqube-editions-compared-slides.pdf",
+      "at": "2026-12-03T12:11:11.014Z"
+    },
+    "3399f1da9cfdb4fbb23142a3007ca74b98edc0bb67ea047fe9c2456ff85a16b2": {
+      "kind": "video",
+      "assetId": "ddb0dc5c-2d6b-4d76-8a81-2db5a4ed2d09",
+      "name": "the-container-attack-surface.mp4",
+      "at": "2026-12-03T12:11:24.040Z"
+    },
+    "f4a9661180c11bd64598e2b3d0e8c38a37817f01db7fe4700563b51ba23450a7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/a99f3550-ac82-4ff2-9be0-0ee163eac66a/the-container-attack-surface-slides.pdf",
+      "name": "the-container-attack-surface-slides.pdf",
+      "at": "2026-12-03T12:11:25.347Z"
     }
   },
   "courseId": "2c46ad54-474e-428c-978e-7b095fe0118c",
@@ -299,7 +344,10 @@
     "b743ec1c-1315-40a7-9014-1f62e5e05044": "d85eacfccb6cace33547afafe68fcd8fafbefa7d655f651c18eefce0c0387193",
     "78d31b73-eee0-414d-8be3-5bce24c7738b": "cc1346cb9d2f6de24c84e94e279a7eb9049b4b7574a7200dba2b46207e2ba6f5",
     "9b787281-3409-4cc5-83ae-aff0dfee3aba": "4560c14d1b515d7f6e2e7f9960921fce67b8c5443ca93da40b04385c84380785",
-    "ec4336b3-eb3b-446d-864c-33587b6f1751": "fa519703d43f18799ce21f70834282d55f393425d8d563ad80c8e047ce4c71d8"
+    "ec4336b3-eb3b-446d-864c-33587b6f1751": "fa519703d43f18799ce21f70834282d55f393425d8d563ad80c8e047ce4c71d8",
+    "73326db5-302a-41aa-97e8-0d2542d09e00": "819966bffb2a639c9268db29cbf8e317a621e1e688a1a930024039487f69b591",
+    "20208d73-cf14-4a74-b777-5c42f2dbec00": "ebf3806970421036271f69f411a8b1f501e4a1ab4e9b917c69dfeb0c0a20838f",
+    "ddb0dc5c-2d6b-4d76-8a81-2db5a4ed2d09": "e92f0331b707770122d54108a44d02d62b3d59ec962bf4ffdd88f952075722c0"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
@@ -313,7 +361,11 @@
     "02-ai-foundations/12-tm12-operating-securing#slides": "4f2de30a6b640a739ed1336f69d6fa0610d85e530adc49bbbae4f30d0f3e4993",
     "20-mcp/01-m1-what-is-mcp#slides": "9aa8d3dec4d5fc9194f1be7de23d3aa0140c701b78625f23008662caebd73c6a",
     "40-devsecops-shared/01-dso-meet-shopstack#slides": "1f82f99a12a7489a916d0c7cf89041ffd861e9221f0bca398c2b540165f8ebec",
-    "40-devsecops-shared/01-dso-meet-shopstack#labs": "e5ccbb45d03adae14158dc325ba5bdb07b1fa2cd1997d0d7aa04fad2b9a3663f"
+    "40-devsecops-shared/01-dso-meet-shopstack#labs": "e5ccbb45d03adae14158dc325ba5bdb07b1fa2cd1997d0d7aa04fad2b9a3663f",
+    "40-devsecops-shared/03-dso-scoreboard#slides": "e8673c73f454ff978594a89f04469fbd1187ff7cff124481aeb087957e1ff7a5",
+    "40-devsecops-shared/03-dso-scoreboard#labs": "8f2157ac4afb74ee5593cf627dc22dda04304d937bab8660c2c0e0dd398a6f61",
+    "40-devsecops-shared/31-dso-sast-explained#slides": "e6f0abb4e13893aac6ea6542bdb3cf6f287c84ce3fac75868bda730bbb01b2d4",
+    "40-devsecops-shared/42-dso-container-attack-surface#slides": "f4a9661180c11bd64598e2b3d0e8c38a37817f01db7fe4700563b51ba23450a7"
   },
   "quizFiles": {
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
@@ -322,6 +374,9 @@
     "18-automation-n8n/20-n20-n8n-ai-incident-triage-live": "7c68de6e9c9969cd7b0eb72171dd3307715b8cb6ff8cb63e4bda329d4855acb2",
     "02-ai-foundations/12-tm12-operating-securing": "2aceada9e6d3d163d3d3ed805480b0c826134615c8d82f186c601808f5829a45",
     "20-mcp/01-m1-what-is-mcp": "c903b9c394c6d91b37183ac865d5a55306bbf56218e54169b9830b6632d6c77b",
-    "40-devsecops-shared/01-dso-meet-shopstack": "ad4b4d73701b69bf61c265587d4dc552b2ccebd552582c335023d40e4bb64afd"
+    "40-devsecops-shared/01-dso-meet-shopstack": "ad4b4d73701b69bf61c265587d4dc552b2ccebd552582c335023d40e4bb64afd",
+    "40-devsecops-shared/03-dso-scoreboard": "35c200a808edeeac770cf83f886ba538d4b3d46c1960f0082ef07f400ef5af0a",
+    "40-devsecops-shared/31-dso-sast-explained": "e9404b7e5bfcde0a7a0b4302c5ab40300e80c046356b4f2c2f0a6958028b9f12",
+    "40-devsecops-shared/42-dso-container-attack-surface": "81d973776c210714d4adfffda28b5e2434506b685d34ab85b17f477630a70d45"
   }
 }

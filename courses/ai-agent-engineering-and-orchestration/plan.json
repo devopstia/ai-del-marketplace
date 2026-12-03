@@ -471,11 +471,11 @@
   ],
   "related": [
     {
-      "course": "ai-for-devops-on-aws-from-fundamentals-to-production",
+      "course": "ai-for-devops-aws",
       "reason": "Agents with guardrails on AWS"
     },
     {
-      "course": "ai-powered-devops-automation-with-n8n",
+      "course": "n8n-automation",
       "reason": "Workflows your agents can hand work to"
     }
   ],

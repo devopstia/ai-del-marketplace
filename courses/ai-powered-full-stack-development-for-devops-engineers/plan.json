@@ -575,11 +575,11 @@
   ],
   "related": [
     {
-      "course": "visual-studio-code-masterclass-for-devops-and-ai",
+      "course": "vscode-masterclass",
       "reason": "Set up the editor for full-stack work"
     },
     {
-      "course": "ai-for-devops-on-aws-from-fundamentals-to-production",
+      "course": "ai-for-devops-aws",
       "reason": "Add AI features on AWS"
     }
   ],

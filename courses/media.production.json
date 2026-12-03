@@ -5733,6 +5733,160 @@
         "prep-aif-c01"
       ],
       "status": "processing"
+    },
+    "07675fd895d8ea90e3b036a2c51e48249648a82a21e6cc858f39f55a32188a30": {
+      "kind": "video",
+      "assetId": "90e196f0-b20b-4fa8-9acb-409e9591f4ea",
+      "name": "system-and-user-prompts-in-the-foundry-portal.mp4",
+      "at": "2026-12-03T12:07:12.969Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "d92c54f23e0489d253ecff7002b4810a6a02a59170c431c851426c16577b56e2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/a4f6f4b4-e46d-4a1f-a756-800deca6b11f/system-and-user-prompts-in-the-foundry-portal-slides.pdf",
+      "name": "system-and-user-prompts-in-the-foundry-portal-slides.pdf",
+      "at": "2026-12-03T12:07:14.403Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "ece03034e018a213f71951a0a120132461bb4d3171ce0b51719be936a3630cf7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/3f7c810c-2690-494a-938a-eadf30d529e6/system-and-user-prompts-in-the-foundry-portal-lab.zip",
+      "name": "system-and-user-prompts-in-the-foundry-portal-lab.zip",
+      "at": "2026-12-03T12:07:15.979Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "b6c3cf25d4f5280d33ee0f6fe9e6fe2eb876874e2c7f64ed6c7df90771cdde54": {
+      "kind": "video",
+      "assetId": "ce28a8ab-bf12-4560-99d3-f0f3c19b8581",
+      "name": "readiness-review-weak-areas-last-week-plan-and-exam-day-checklist.mp4",
+      "at": "2026-12-03T12:07:30.713Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "d8d649eef73af1496a002dec30a8a18711d04d4eeebad4cd83d4eb0a3c57b1f9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/9a141d09-54a8-453a-8a77-383f34078d84/readiness-review-weak-areas-last-week-plan-and-exam-day-checklist-slides.pdf",
+      "name": "readiness-review-weak-areas-last-week-plan-and-exam-day-checklist-slides.pdf",
+      "at": "2026-12-03T12:07:31.877Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "383248f0eaada010068bff0ddad53f21e3294a62e1517ba54473fc271bdc7886": {
+      "kind": "video",
+      "assetId": "ce22cc07-5543-4e2a-9ffc-29051a9b8009",
+      "name": "monitor-bedrock-apps-with-cloudwatch-invocations-tokens-latency-alarms-and-cost.mp4",
+      "at": "2026-12-03T12:08:55.521Z",
+      "courses": [
+        "aiops-aws",
+        "prep-aip-c01",
+        "observability-sre-masterclass"
+      ],
+      "status": "ready"
+    },
+    "9d862c1cef5867ac991071fa0e622bc71829e687d8965d7d99bceb8b54cb190e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/66bec8f6-5457-463c-8825-b142cd0dc9bb/monitor-bedrock-apps-with-cloudwatch-invocations-tokens-latency-alarms-and-cost-slides.pdf",
+      "name": "monitor-bedrock-apps-with-cloudwatch-invocations-tokens-latency-alarms-and-cost-slides.pdf",
+      "at": "2026-12-03T12:08:57.320Z",
+      "courses": [
+        "aiops-aws",
+        "prep-aip-c01",
+        "observability-sre-masterclass"
+      ]
+    },
+    "f08897085ac32610474969c6ea7a98edaabb2cf35e1f1df34e056b0d5e21e5a6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/2afb8f27-7e26-4c88-9fc1-89613025b9ff/monitor-bedrock-apps-with-cloudwatch-invocations-tokens-latency-alarms-and-cost-lab.zip",
+      "name": "monitor-bedrock-apps-with-cloudwatch-invocations-tokens-latency-alarms-and-cost-lab.zip",
+      "at": "2026-12-03T12:08:57.699Z",
+      "courses": [
+        "aiops-aws",
+        "prep-aip-c01",
+        "observability-sre-masterclass"
+      ]
+    },
+    "d2517bed04ff94378d1ad0ae37702cedf14c49ed9eb46a8664efadb776fd474f": {
+      "kind": "video",
+      "assetId": "73326db5-302a-41aa-97e8-0d2542d09e00",
+      "name": "the-security-debt-scoreboard-every-scanner-one-number.mp4",
+      "at": "2026-12-03T12:10:55.106Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "e8673c73f454ff978594a89f04469fbd1187ff7cff124481aeb087957e1ff7a5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/8a56692a-e56e-44db-b4d8-9ab7a9614e58/the-security-debt-scoreboard-every-scanner-one-number-slides.pdf",
+      "name": "the-security-debt-scoreboard-every-scanner-one-number-slides.pdf",
+      "at": "2026-12-03T12:10:56.832Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "8f2157ac4afb74ee5593cf627dc22dda04304d937bab8660c2c0e0dd398a6f61": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/74fb2c7a-2e9c-4fe6-81b9-163cad785592/the-security-debt-scoreboard-every-scanner-one-number-lab.zip",
+      "name": "the-security-debt-scoreboard-every-scanner-one-number-lab.zip",
+      "at": "2026-12-03T12:10:57.169Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "3250ef027d8436249cb30d2bcfa4c958c340dc9583f7031bd18304186ecec2cf": {
+      "kind": "video",
+      "assetId": "20208d73-cf14-4a74-b777-5c42f2dbec00",
+      "name": "sast-explained-and-sonarqube-editions-compared.mp4",
+      "at": "2026-12-03T12:11:09.838Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "e6f0abb4e13893aac6ea6542bdb3cf6f287c84ce3fac75868bda730bbb01b2d4": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/552b9863-c486-48f1-8e9e-9b12a19936a2/sast-explained-and-sonarqube-editions-compared-slides.pdf",
+      "name": "sast-explained-and-sonarqube-editions-compared-slides.pdf",
+      "at": "2026-12-03T12:11:11.026Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "3399f1da9cfdb4fbb23142a3007ca74b98edc0bb67ea047fe9c2456ff85a16b2": {
+      "kind": "video",
+      "assetId": "ddb0dc5c-2d6b-4d76-8a81-2db5a4ed2d09",
+      "name": "the-container-attack-surface.mp4",
+      "at": "2026-12-03T12:11:24.046Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "f4a9661180c11bd64598e2b3d0e8c38a37817f01db7fe4700563b51ba23450a7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/a99f3550-ac82-4ff2-9be0-0ee163eac66a/the-container-attack-surface-slides.pdf",
+      "name": "the-container-attack-surface-slides.pdf",
+      "at": "2026-12-03T12:11:25.353Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
     }
   }
 }
