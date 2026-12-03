@@ -774,7 +774,7 @@
           "title": "SRE for AI systems: SLIs and SLOs for quality, latency and cost",
           "summary": "Define what good looks like for an AI app.",
           "short": "SRE for AI systems",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "55-observability-sre/82-obs-model-endpoint",

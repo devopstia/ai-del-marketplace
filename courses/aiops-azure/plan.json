@@ -146,7 +146,7 @@
           "title": "SRE for AI systems: SLIs and SLOs for quality, latency and cost",
           "summary": "Define SLIs/SLOs that include answer quality and cost. AssistOps SLO sheet: groundedness ≥ 90%, p95 latency, cost per answer.",
           "short": "SRE for AI systems",
-          "planned": true
+          "planned": false
         }
       ]
     },
