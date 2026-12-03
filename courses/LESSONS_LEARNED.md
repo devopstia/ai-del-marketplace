@@ -152,3 +152,12 @@ Read before every upload; add to it after every upload. Newest first.
 - 2026-11-28: Pacing standard (owner): the shared typing helper (45 ms/char, Enter 0.3 s later) made commands unreadable; every command now stays on screen 3–5 s with explanation, and labs ship COMMANDS.md. Check pacing in the gate row before uploading hands-on lessons.
 
 - 2026-11-28: Simplicity standard (owner): demos had grown too complex for their objective; code is now labelled Developer / DevOps / shared, demos use the simplest app (LLMOps from a basic chatbot), and simplification/restructuring corrections of published videos need the owner's plan approval before replacement.
+- 2026-12-03 · **`planned: true` does not hold a video back.** The publisher uploads any lesson whose folder contains an
+  mp4, planned or not; `planned` only matters when no video exists. Four DevSecOps lessons that had not passed QA
+  (threat modeling, SBOM/VEX, container attack surface, OWASP tour) went into the Coming soon course (not previews, not
+  playable). Until the publisher gains a real hold, a lesson that must stay out needs its folder absent from the run,
+  and every run's report must be checked for "recorded now" lines before calling an upload clean.
+- 2026-12-03 · Submitting a published course's revision as super admin needs the `act_as=platform` cookie on
+  `POST /instructor/courses/:id/submit` (403 without it); then `POST /admin/courses/:id/approve`.
+- 2026-12-03 · Sign out with `scripts/del-signin.sh --logout <site> <jar>` (the flag goes FIRST) before deleting the jar;
+  with the flag last the script tries to sign in again and the server session is left to expire on its own.

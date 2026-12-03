@@ -657,6 +657,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/bc22ca1d-2b8a-465c-b8b6-8f22b987f385/set-up-the-aws-and-azure-cli-for-the-labs-lab.zip",
       "name": "set-up-the-aws-and-azure-cli-for-the-labs-lab.zip",
       "at": "2026-11-30T22:31:02.764Z"
+    },
+    "2fe81aa55a9d18bc4030597fc37f5772559952049e09195c946939678e8ff6c1": {
+      "kind": "video",
+      "assetId": "51a6f7ea-b77a-4bff-b855-31ec34f993ea",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-aws.mp4",
+      "at": "2026-12-03T18:50:15.763Z"
+    },
+    "26657409ce5c30835c6274e590a6e3f8dcdfe1c61f7cbc1f544c0b921e64ad42": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/6ee800f0-8742-436d-883a-aa98ddfd7149/welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
+      "at": "2026-12-03T18:50:17.565Z"
     }
   },
   "courseId": "b2375ce8-a6ef-480f-8ff2-8972362afb6e",
@@ -727,7 +739,8 @@
     "bd2f5262-48e0-4974-a1f5-eccc177579c7": "267d2f87231e8404aa9a17cfed70d2eaff5796d901d2396b7b1010638bb9bd87",
     "4d378cc0-b6f4-4daa-8157-6bb8c8f92b0a": "d1c15102d14b7be0d00575fc40037a7781af9a22d65b492fba06847cd3b51395",
     "c2a2e60e-dfd1-4146-91c5-471493987a44": "4ca790382a3b1531801aba4d1b1b5d985d92572306bdc812b0c24bf7150b2659",
-    "6fb57767-c76e-4bda-8beb-13364bb7dc32": "1af40884cb0b027ee5e74d671ec136355d80bbda1d4b0a33ae1faeea5b890457"
+    "6fb57767-c76e-4bda-8beb-13364bb7dc32": "1af40884cb0b027ee5e74d671ec136355d80bbda1d4b0a33ae1faeea5b890457",
+    "51a6f7ea-b77a-4bff-b855-31ec34f993ea": "154bd819280a6b581a508601d544df9a7e849f3c8551a923ca56a93bac1a6f4c"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -801,7 +814,7 @@
     "08-ai-production/21-r8-managed-or-self-hosted#slides": "e38d41a6ea21418d2b7a914ac0013be6ce15c1ff65abcb3c3cde45511e670f31",
     "02-ai-foundations/12-tm12-operating-securing#slides": "4f2de30a6b640a739ed1336f69d6fa0610d85e530adc49bbbae4f30d0f3e4993",
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
-    "24-ai-devops-aws/00-intro-ai-for-devops-aws#slides": "535e8d3b06fc4252b2aafedd0d3a7c6d288a690f49988f589f0dd82c420d0f0e",
+    "24-ai-devops-aws/00-intro-ai-for-devops-aws#slides": "26657409ce5c30835c6274e590a6e3f8dcdfe1c61f7cbc1f544c0b921e64ad42",
     "26-llmops/02-llmops-02-lifecycle#slides": "c138a6ab6d7b3be97434bdc1a3c911fcaa73867b267608f81c04c486073bb01d",
     "26-llmops/02-llmops-02-lifecycle#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503",
     "26-llmops/04-llmops-04-project1-ollama-app#slides": "a34e2a79ae702b1be79f8a34096d1ee3530fa0f7e796020d58af3a919802dc95",
@@ -884,13 +897,13 @@
     "assessment:module-12": "3cd9c68e3ec5d97ce5dab1eb5d7db5d5c19717f443b37e8efc1f7537296641d7",
     "assessment:module-13": "c1a0f66dfc084af3eb267ae928ef2c238b7b5aaa91467b548bc9eb9f26f3d82d",
     "assessment:final": "162fb1fa98f33b6b3e921ed95ca652e14730d11f7f3bb1d1b53284ef6ef11e44",
-    "26-llmops/02-llmops-02-lifecycle": "c9873797794e0d9b465d97c141d5e7d018ecdaa2d31a8511b91d1f531644a5f1",
-    "26-llmops/04-llmops-04-project1-ollama-app": "336228b747ab5bf9152c033e749dab4614396834f86302a969a1c68628e5ac1c",
-    "26-llmops/05-llmops-05-project1b-production-ready": "d21ab5f88187a1da424d98e9d5c473bd51d59e8e142162f2a804205f7a6cf625",
+    "26-llmops/02-llmops-02-lifecycle": "cda8cabad64c684656d48032c88dbfd3716773452a1685e6789632576c0f0949",
+    "26-llmops/04-llmops-04-project1-ollama-app": "ab06e924b8e1c14d1f726f721549b700d59b357c4bae2f83759ed675219daaa8",
+    "26-llmops/05-llmops-05-project1b-production-ready": "74869bb34cd979aeb9288ffc507a3ca890a4d54900220f5cbecb01da15582bbd",
     "26-llmops/06-llmops-06-prompt-versions": "a08ffd42b6079f4c1da06bfe8de8d3ecdc94cc84042612c39e2d30eecbce082e",
     "26-llmops/07-llmops-07-evaluation-promptfoo": "71d3e6ec13e3e1e7861faa09cd6bfe2f98e4db96e5b2b5ee47e95ba3a519a0e0",
     "26-llmops/08-llmops-08-eval-gate-github-actions": "582af131dc2b622e773b28104c79860470649bdf95b2fc05aa6132fac198075f",
-    "26-llmops/10-llmops-10-observability-langfuse-otel": "1e6a665123ba03c159108c885ef19bc12c1d6e967831f0789aed629d1cea78f8",
+    "26-llmops/10-llmops-10-observability-langfuse-otel": "ae6376a747009a842235cb59055f01bfed5237469f4b4b2959d4fb213b3f40db",
     "16-cloud-labs/01-cloud-cli-setup-live": "fe5014322e7fab1bd9de8c696936f23e5d22c5372d0e2dc1a391f3a02eb712cc"
   },
   "assessments": {

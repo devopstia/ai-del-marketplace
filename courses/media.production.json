@@ -5887,6 +5887,336 @@
         "devsecops-aws",
         "devsecops-azure"
       ]
+    },
+    "64570280aa952bb9193740b18426bfdeada86c00936f90359612cb821c241171": {
+      "kind": "video",
+      "assetId": "bbe4e66a-40b4-4223-8568-4057f7442fd8",
+      "name": "devops-and-devsecops-what-changes-and-why.mp4",
+      "at": "2026-12-03T18:38:16.808Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "5c84200bfa4d10fc78d2132befd6af266af2c926a2b08ba48efe3d5b2f1b0397": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/91392e43-9adf-40f8-8054-f934da835de9/devops-and-devsecops-what-changes-and-why-slides.pdf",
+      "name": "devops-and-devsecops-what-changes-and-why-slides.pdf",
+      "at": "2026-12-03T18:38:17.840Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "bb3d8eb41b4655e649257269828ae0cba29b5ecb9d70e21d309f9721b2276901": {
+      "kind": "video",
+      "assetId": "027b6fb1-0ce1-4544-913d-5830ede85f11",
+      "name": "the-secure-sdlc-shift-left-and-shift-right.mp4",
+      "at": "2026-12-03T18:38:31.603Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "9d506e29f5114957e4cb22666ac0655f614236677842abff23ed368a778efbcf": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/976bd6d6-1372-4480-aa0a-db4ead28c718/the-secure-sdlc-shift-left-and-shift-right-slides.pdf",
+      "name": "the-secure-sdlc-shift-left-and-shift-right-slides.pdf",
+      "at": "2026-12-03T18:38:32.663Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "b5b17c286a8acf45b2c8590a6cf0ec9d9aa888ee544f3b29bf6ef67430431e34": {
+      "kind": "video",
+      "assetId": "1837c8c3-27de-4950-93d4-1f484bca6eb1",
+      "name": "cia-defence-in-depth-and-zero-trust-in-a-real-system.mp4",
+      "at": "2026-12-03T18:38:45.604Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "430a3ab3c8524ded7918b885877950129d5d7fb151e6adc05b0eb5fa8ec0f971": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/5b9dbbc4-e052-446e-bce8-cb822db93639/cia-defence-in-depth-and-zero-trust-in-a-real-system-slides.pdf",
+      "name": "cia-defence-in-depth-and-zero-trust-in-a-real-system-slides.pdf",
+      "at": "2026-12-03T18:38:46.561Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "b6964521a1044d39007820b822f816490289993b60d247047aca3d5b679bc325": {
+      "kind": "video",
+      "assetId": "3693499f-d617-4a10-835f-700419e6b74c",
+      "name": "who-owns-what-engineers-security-and-the-business.mp4",
+      "at": "2026-12-03T18:38:57.668Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "4f8d1980d15b19f23d10de7a0f3797d7d77a88ef843aabf57de494084ea2cd14": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/887484e9-a5c1-4fa5-b278-76efb9b05a00/who-owns-what-engineers-security-and-the-business-slides.pdf",
+      "name": "who-owns-what-engineers-security-and-the-business-slides.pdf",
+      "at": "2026-12-03T18:38:58.525Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "f407f104995989ce38b1445ac125ee0f4410007ed765cb91d70437f038730306": {
+      "kind": "video",
+      "assetId": "0888e3d9-7c13-43e6-b97f-3cb4f0340ea4",
+      "name": "threat-modeling-thinking-like-an-attacker-defensively.mp4",
+      "at": "2026-12-03T18:39:10.612Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "1409ad0093a08ef7c552c9a11b6011698a5363233ddd7dba37e791aa73248435": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/5341ceda-e285-4ac6-9098-c57486475368/threat-modeling-thinking-like-an-attacker-defensively-slides.pdf",
+      "name": "threat-modeling-thinking-like-an-attacker-defensively-slides.pdf",
+      "at": "2026-12-03T18:39:11.615Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "af36c32b3a4aed5cfebbca531c547d59ec1ea34bd0941bc70351e0bc137c2064": {
+      "kind": "video",
+      "assetId": "ef60b555-29d7-48ee-bde4-b0a8e53c7a4d",
+      "name": "from-threats-to-backlog-security-requirements-and-abuse-cases.mp4",
+      "at": "2026-12-03T18:39:24.497Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "28b03fbb241e3ccd1ebc680b1816062cb263a274dbb0fd834f62950b40d0bf3e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/25519f78-4d2f-4029-bbe0-59738da25219/from-threats-to-backlog-security-requirements-and-abuse-cases-slides.pdf",
+      "name": "from-threats-to-backlog-security-requirements-and-abuse-cases-slides.pdf",
+      "at": "2026-12-03T18:39:25.579Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "7797e88926d793108adb900c27b8bdee8a5dec30aa6104b48b4ee9f82e6fbc54": {
+      "kind": "video",
+      "assetId": "e1deb185-57bb-4f0e-9d1e-3619a7caf1c2",
+      "name": "cve-cwe-cvss-epss-and-kev-prioritising-what-matters.mp4",
+      "at": "2026-12-03T18:39:41.141Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "2dac9c69d9bd29abab46ba105f985f7272cec47f5bf289a8de2b9d6704623d18": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/4e4ace8e-33f0-44cb-bd87-f1aa6af6f8e8/cve-cwe-cvss-epss-and-kev-prioritising-what-matters-slides.pdf",
+      "name": "cve-cwe-cvss-epss-and-kev-prioritising-what-matters-slides.pdf",
+      "at": "2026-12-03T18:39:42.334Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "a7c67a32e52cb899a26669192f5966e0932b936f2f550269acf90cfc350f42c9": {
+      "kind": "video",
+      "assetId": "13b3bf3b-c7d9-4ae9-a6e4-e6c5414f7576",
+      "name": "sast-dast-sca-iac-and-secret-scanning-which-finds-what.mp4",
+      "at": "2026-12-03T18:39:54.516Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "6829236303d5be2fea1b63aedfd63aa910f0accfb46b077d6d515967a0978ad3": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/fa534c3c-5a59-47d9-86d2-ea5fb3332a7e/sast-dast-sca-iac-and-secret-scanning-which-finds-what-slides.pdf",
+      "name": "sast-dast-sca-iac-and-secret-scanning-which-finds-what-slides.pdf",
+      "at": "2026-12-03T18:39:55.492Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "3a1d49de6e892f1eff4554521090b920eb6ff60fbcbea01558b385af194bb8c2": {
+      "kind": "video",
+      "assetId": "6aefa000-8b44-43f8-96ae-e85ab2249c49",
+      "name": "sbom-and-vex-knowing-whats-inside-and-what-really-affects-you.mp4",
+      "at": "2026-12-03T18:40:08.280Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "4f4c909abdf75f8806aaa05d25a392bb67cdfd5f26a1ebfda267e7b5dad6fe66": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/9dd32ed4-c081-49d7-a620-9dab3960ede2/sbom-and-vex-knowing-whats-inside-and-what-really-affects-you-slides.pdf",
+      "name": "sbom-and-vex-knowing-whats-inside-and-what-really-affects-you-slides.pdf",
+      "at": "2026-12-03T18:40:09.349Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "dd62e1ebca48fede21c4e8cf8bdedf5ae24055c66e506f27fadd0dc78a28aeca": {
+      "kind": "video",
+      "assetId": "382a10ab-7515-484a-92bc-bb49c8b02430",
+      "name": "owasp-cis-nist-ssdf-slsa-and-openssf-which-framework-for-what.mp4",
+      "at": "2026-12-03T18:40:21.387Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "9086d2b32ad88a418654568f5bc2a116f7883e4355f34ff89a84b686b318e39c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/ddeb68cd-5c45-4528-a292-fc2e27ed0c9b/owasp-cis-nist-ssdf-slsa-and-openssf-which-framework-for-what-slides.pdf",
+      "name": "owasp-cis-nist-ssdf-slsa-and-openssf-which-framework-for-what-slides.pdf",
+      "at": "2026-12-03T18:40:22.325Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "c456218084b023d534f135ef6a3fdbca76033453b4570e87ed52e2d8c248cf36": {
+      "kind": "video",
+      "assetId": "3fa58f99-d843-4b78-9e54-6c38380ff33b",
+      "name": "security-gates-exceptions-and-risk-acceptance.mp4",
+      "at": "2026-12-03T18:40:33.777Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "19dfe616092060b9314281725636b8401db04ae69352324a981f96811ca927ce": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/bbcca3cd-83f2-4434-9d77-9b14a589817d/security-gates-exceptions-and-risk-acceptance-slides.pdf",
+      "name": "security-gates-exceptions-and-risk-acceptance-slides.pdf",
+      "at": "2026-12-03T18:40:34.724Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "b41184f536748f6741c261d65323d3458a3f4c30d459294b8a7d72a279eab1fb": {
+      "kind": "video",
+      "assetId": "88442e3b-1138-4bbc-83fc-09e707365486",
+      "name": "the-owasp-top-10-found-in-shopstack.mp4",
+      "at": "2026-12-03T18:40:50.120Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "0f9ad311cd96e6327edc3c6649d42a72d28a60718924d00f29d1a7ead1d7f547": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/6c0fc201-e1ae-42d3-b697-eb1d68e09dda/the-owasp-top-10-found-in-shopstack-slides.pdf",
+      "name": "the-owasp-top-10-found-in-shopstack-slides.pdf",
+      "at": "2026-12-03T18:40:51.100Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "557f722231f73511b67ceba3533c8df58212699a2f83236e5c5fad90cd9540cd": {
+      "kind": "video",
+      "assetId": "d92ea84a-8aa6-47d4-b635-ad20c3f9179b",
+      "name": "third-party-risk-typosquatting-and-dependency-confusion.mp4",
+      "at": "2026-12-03T18:41:02.543Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "e915ec49d21202a7bff67ae9a0cd21cceeefd8ae8e784a3c8206afced94b5b7e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/8732e07f-6617-4427-a1ab-c86c63899544/third-party-risk-typosquatting-and-dependency-confusion-slides.pdf",
+      "name": "third-party-risk-typosquatting-and-dependency-confusion-slides.pdf",
+      "at": "2026-12-03T18:41:03.895Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "63d8f00fcc58b2bfda9fb1237b71f9b12f088713a69ee84df66000fdd973bff3": {
+      "kind": "video",
+      "assetId": "825a32dd-7490-47ed-8908-bd48a583a9aa",
+      "name": "welcome-what-youll-build-in-this-course.mp4",
+      "at": "2026-12-03T18:47:07.228Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "d577e1675f099b6305f3edbf1150e00ed7c920c2d010638d039aad0cdc7c26eb": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/33059197-aa6c-4a3b-a44c-9c24950b9089/welcome-what-youll-build-in-this-course-slides.pdf",
+      "name": "welcome-what-youll-build-in-this-course-slides.pdf",
+      "at": "2026-12-03T18:47:08.319Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "2fe81aa55a9d18bc4030597fc37f5772559952049e09195c946939678e8ff6c1": {
+      "kind": "video",
+      "assetId": "51a6f7ea-b77a-4bff-b855-31ec34f993ea",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-aws.mp4",
+      "at": "2026-12-03T18:50:15.766Z",
+      "courses": [
+        "ai-for-devops-aws"
+      ],
+      "status": "ready"
+    },
+    "26657409ce5c30835c6274e590a6e3f8dcdfe1c61f7cbc1f544c0b921e64ad42": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/6ee800f0-8742-436d-883a-aa98ddfd7149/welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
+      "at": "2026-12-03T18:50:17.568Z",
+      "courses": [
+        "ai-for-devops-aws"
+      ]
+    },
+    "757d78c5d2bcbfe201cb2066d4502929cba257fb2355f1c05c7629a3e6a89457": {
+      "kind": "video",
+      "assetId": "9cdd80ed-1d8f-4403-bc9f-9b0407b8b2ca",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-azure.mp4",
+      "at": "2026-12-03T18:52:23.745Z",
+      "courses": [
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "988ccfe34caa606002816ed59bb6615531423f41465da5c17442549356f960f9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b9cb84d1-52e8-4188-a797-9488d0154b67/resources/4461ca02-3cfc-4a4f-a9ff-270f5bfb4a82/welcome-what-youll-build-in-ai-for-devops-on-azure-slides.pdf",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-azure-slides.pdf",
+      "at": "2026-12-03T18:52:25.405Z",
+      "courses": [
+        "ai-for-devops-azure"
+      ]
     }
   }
 }

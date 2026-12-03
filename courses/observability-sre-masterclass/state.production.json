@@ -174,7 +174,7 @@
     "16-cloud-labs/01-cloud-cli-setup-live": "fe5014322e7fab1bd9de8c696936f23e5d22c5372d0e2dc1a391f3a02eb712cc",
     "18-automation-n8n/21-n21-n8n-intelligent-alerting-live": "4ac4d7c79b2c986bf597f745558d23a77c3d596ee8996c656c5f41b6fbb6589f",
     "18-automation-n8n/20-n20-n8n-ai-incident-triage-live": "7c68de6e9c9969cd7b0eb72171dd3307715b8cb6ff8cb63e4bda329d4855acb2",
-    "26-llmops/10-llmops-10-observability-langfuse-otel": "1e6a665123ba03c159108c885ef19bc12c1d6e967831f0789aed629d1cea78f8",
+    "26-llmops/10-llmops-10-observability-langfuse-otel": "ae6376a747009a842235cb59055f01bfed5237469f4b4b2959d4fb213b3f40db",
     "16-cloud-labs/06-rag-stack-live": "fea21d74e0d7bbd35311ee222e9497dd0dd805ff71af13d2c4b1a4ea3e6986cf",
     "26-llmops/11-llmops-11-bedrock-cloudwatch": "e8f3728d5e5975a5c2128c4df792f2c71ca6f042a91ded6269e1cab37f80c712"
   }

@@ -498,6 +498,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/a1a989b8-d710-4714-8f8f-67d3386255c4/welcome-what-youll-build-in-this-course-slides.pdf",
       "name": "welcome-what-youll-build-in-this-course-slides.pdf",
       "at": "2026-11-28T17:46:34.898Z"
+    },
+    "63d8f00fcc58b2bfda9fb1237b71f9b12f088713a69ee84df66000fdd973bff3": {
+      "kind": "video",
+      "assetId": "825a32dd-7490-47ed-8908-bd48a583a9aa",
+      "name": "welcome-what-youll-build-in-this-course.mp4",
+      "at": "2026-12-03T18:47:07.222Z"
+    },
+    "d577e1675f099b6305f3edbf1150e00ed7c920c2d010638d039aad0cdc7c26eb": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/33059197-aa6c-4a3b-a44c-9c24950b9089/welcome-what-youll-build-in-this-course-slides.pdf",
+      "name": "welcome-what-youll-build-in-this-course-slides.pdf",
+      "at": "2026-12-03T18:47:08.317Z"
     }
   },
   "courseId": "bd30f93e-293d-42b4-89b8-121f1826531c",
@@ -531,10 +543,11 @@
     "06d21662-8ec7-4d2e-85f5-21cde2bef202": "6823fcbb174640d9a33034f6d1fc7ed9d37e716ccad813d25356997ae61440b6",
     "9a27617f-50e5-4c6c-9b1a-404d166f2f2e": "6823fcbb174640d9a33034f6d1fc7ed9d37e716ccad813d25356997ae61440b6",
     "9b787281-3409-4cc5-83ae-aff0dfee3aba": "4560c14d1b515d7f6e2e7f9960921fce67b8c5443ca93da40b04385c84380785",
-    "bd2f5262-48e0-4974-a1f5-eccc177579c7": "267d2f87231e8404aa9a17cfed70d2eaff5796d901d2396b7b1010638bb9bd87"
+    "bd2f5262-48e0-4974-a1f5-eccc177579c7": "267d2f87231e8404aa9a17cfed70d2eaff5796d901d2396b7b1010638bb9bd87",
+    "825a32dd-7490-47ed-8908-bd48a583a9aa": "d5dfb6a6682b4b46aba0616e4bd9ec84be5066220e02aef5331d70cf7daa7602"
   },
   "resources": {
-    "00-n0-n8n-course-intro#slides": "e3ee99c05ba55f8466ba0c9c2f3a1125955665ece55a1b99e6ca5fc90cab364c",
+    "00-n0-n8n-course-intro#slides": "d577e1675f099b6305f3edbf1150e00ed7c920c2d010638d039aad0cdc7c26eb",
     "01-n1-n8n-mattermost-explained#slides": "a427dae1d6ddf632f0d7f74f886079599b97313bbff64d9b5b3cc38b35ea13de",
     "01-n1-n8n-mattermost-explained#labs": "b648c562fe50ee561c812d0bc74fd1028d5ce0f6080f4b8cd3285341455efbc1",
     "02-n2-deploy-n8n-mattermost-live#slides": "7e20db712de27e1b1f91c886058c84f031d14f7fb5561e85efef4e6fbe024976",
@@ -579,7 +592,7 @@
     "23-n23-n8n-ai-pr-review-live#labs": "dbf3fcdbef1da693d20c5fe8337ecdf155695a480448f9aea5e32f6d70d32f63"
   },
   "quizFiles": {
-    "01-n1-n8n-mattermost-explained": "e32b9c31fdd7fcf0407a7794964c8c7cd51df05e92190439545d9c69bf880313",
+    "01-n1-n8n-mattermost-explained": "9439ce2384c0656abdceafa2132bd99665439324d73205dfe1efa8dfabf3d318",
     "02-n2-deploy-n8n-mattermost-live": "c381335abbd4dea545059470686b4fbcbbc2339cb31a14a0cbc216332595acc5",
     "03-n3-mattermost-webhook-live": "850e1b42985fe75e0ce7ea88574d19adc22dcce3e3705dd06098f3c157edd4bc",
     "04-n4-n8n-tour-first-workflow-live": "f3bd898ced6c843c1372905a4ee050d3f062a1e4f760e20daa1d73424756f834",

@@ -150,7 +150,7 @@
   },
   "quizFiles": {
     "16-cloud-labs/01-cloud-cli-setup-live": "fe5014322e7fab1bd9de8c696936f23e5d22c5372d0e2dc1a391f3a02eb712cc",
-    "26-llmops/04-llmops-04-project1-ollama-app": "336228b747ab5bf9152c033e749dab4614396834f86302a969a1c68628e5ac1c",
+    "26-llmops/04-llmops-04-project1-ollama-app": "ab06e924b8e1c14d1f726f721549b700d59b357c4bae2f83759ed675219daaa8",
     "16-cloud-labs/06-rag-stack-live": "fea21d74e0d7bbd35311ee222e9497dd0dd805ff71af13d2c4b1a4ea3e6986cf",
     "16-cloud-labs/10-s2-docker-skill-agents-live": "501bd8f1800738f46e5503ceefefdda303bbfd058c792417898030a36e773b46"
   }

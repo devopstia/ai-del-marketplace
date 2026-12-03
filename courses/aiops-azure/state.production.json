@@ -220,12 +220,12 @@
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
-    "26-llmops/02-llmops-02-lifecycle": "c9873797794e0d9b465d97c141d5e7d018ecdaa2d31a8511b91d1f531644a5f1",
+    "26-llmops/02-llmops-02-lifecycle": "cda8cabad64c684656d48032c88dbfd3716773452a1685e6789632576c0f0949",
     "26-llmops/03-llmops-03-why-llmops": "dcff36f74ae10eac0008ee87d79b7f2d42c438ae080d225a90becf65fba9e796",
     "08-ai-production/19-r1-llmops-day-to-day": "c4e1a7a31ab96744c627e27f8d6ea27b12ce8268e73cf2abb2655a77d5fb577e",
     "08-ai-production/20-r6-who-builds-who-runs": "019f1be0970e24e70180be5e6ae1965de8a77e63f67058d46908b185faf90688",
-    "26-llmops/04-llmops-04-project1-ollama-app": "336228b747ab5bf9152c033e749dab4614396834f86302a969a1c68628e5ac1c",
-    "26-llmops/05-llmops-05-project1b-production-ready": "d21ab5f88187a1da424d98e9d5c473bd51d59e8e142162f2a804205f7a6cf625",
+    "26-llmops/04-llmops-04-project1-ollama-app": "ab06e924b8e1c14d1f726f721549b700d59b357c4bae2f83759ed675219daaa8",
+    "26-llmops/05-llmops-05-project1b-production-ready": "74869bb34cd979aeb9288ffc507a3ca890a4d54900220f5cbecb01da15582bbd",
     "26-llmops/06-llmops-06-prompt-versions": "a08ffd42b6079f4c1da06bfe8de8d3ecdc94cc84042612c39e2d30eecbce082e",
     "16-cloud-labs/03-azure-foundry-model-live": "575eb76578a22184c0e875c2c8833b89d067cb8c43fc84ba64e111e39bbc2927",
     "07-building-rag/20-r7-one-architecture-three-implementations": "72efaaefe9f822dd0cb4ee018ff4e67b370220b13d3af5266b1dbbfedd888c68",
@@ -238,8 +238,8 @@
     "18-automation-n8n/20-n20-n8n-ai-incident-triage-live": "7c68de6e9c9969cd7b0eb72171dd3307715b8cb6ff8cb63e4bda329d4855acb2",
     "26-llmops/07-llmops-07-evaluation-promptfoo": "71d3e6ec13e3e1e7861faa09cd6bfe2f98e4db96e5b2b5ee47e95ba3a519a0e0",
     "26-llmops/08-llmops-08-eval-gate-github-actions": "582af131dc2b622e773b28104c79860470649bdf95b2fc05aa6132fac198075f",
-    "26-llmops/09-llmops-09-rag-evaluation-ragas": "665ca3600a13752926805c248a67e33fc41da49f94dfd441e8cefe71d35aa796",
-    "26-llmops/10-llmops-10-observability-langfuse-otel": "1e6a665123ba03c159108c885ef19bc12c1d6e967831f0789aed629d1cea78f8",
+    "26-llmops/09-llmops-09-rag-evaluation-ragas": "189e37fc8fcd9f994454359bfd0c8c26c1d46720bc6d707a1c6d2ce49495ae92",
+    "26-llmops/10-llmops-10-observability-langfuse-otel": "ae6376a747009a842235cb59055f01bfed5237469f4b4b2959d4fb213b3f40db",
     "26-llmops/15-llmops-15-cost-reliability-litellm": "a2c6a322e63811d83d0980022c5f0cb5de9d7e3312600f1a160697d87099f6a1",
     "26-llmops/13-llmops-13-secure-llm-app": "881aaebb790833775d8fdcfabe30ca1021be5847bab318181132bb2da02cf884"
   }

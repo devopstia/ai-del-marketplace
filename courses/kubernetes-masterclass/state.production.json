@@ -181,9 +181,9 @@
   },
   "quizFiles": {
     "28-k9s/02-k9s-02-interface": "e4b41378b66b6e3d5bd57feb1768543762322ecd36416fa246407023b6b90efa",
-    "28-k9s/03-k9s-03-navigation": "59052fa5d7f8b0a813818e668b6830389d4109eb802da8a7030cc002bda86a5e",
+    "28-k9s/03-k9s-03-navigation": "3197f935c7b246103c48db9968051f735093c2dc30a8cb1591925c35b1dc39ce",
     "16-cloud-labs/01-cloud-cli-setup-live": "fe5014322e7fab1bd9de8c696936f23e5d22c5372d0e2dc1a391f3a02eb712cc",
-    "26-llmops/04-llmops-04-project1-ollama-app": "336228b747ab5bf9152c033e749dab4614396834f86302a969a1c68628e5ac1c",
+    "26-llmops/04-llmops-04-project1-ollama-app": "ab06e924b8e1c14d1f726f721549b700d59b357c4bae2f83759ed675219daaa8",
     "21-claude-code/03-cc2-claude-folder-live": "51f9dc24d9fc83a32dd44616075ed6ba3d37b8a67deb270d66a88dd8bd022396",
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
     "05-agents-rag-ideas/21-r10-kagent-explained": "50859399691100f531b7bc7b1c87272343ba861c300bb27363841d1ac2b9ea88",

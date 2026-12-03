@@ -461,7 +461,7 @@
   "quizFiles": {
     "28-k9s/01-k9s-01-install-and-lab": "f2df754ae2cdb11dcc80e546e0b962ce424ac20527b9436093b9429180d5ce45",
     "28-k9s/02-k9s-02-interface": "e4b41378b66b6e3d5bd57feb1768543762322ecd36416fa246407023b6b90efa",
-    "28-k9s/03-k9s-03-navigation": "59052fa5d7f8b0a813818e668b6830389d4109eb802da8a7030cc002bda86a5e",
+    "28-k9s/03-k9s-03-navigation": "3197f935c7b246103c48db9968051f735093c2dc30a8cb1591925c35b1dc39ce",
     "28-k9s/04-k9s-04-filter-namespaces-contexts": "66442a8ea03fe4856bcefa66c6f0decbadc517bf9f46eff22f1e9c2ccb0ee5e2",
     "28-k9s/05-k9s-05-inspect-and-manage": "8d1c1083ab0b31015690195bebd37bcf3da3915f30e855bbfdbea63c055dc72e",
     "28-k9s/06-k9s-06-logs-shell-portforward": "ba76f2adca199256f1bee39ba6c2d0bc67e351bd9f1a1528c1316ee0ee33dc9d",

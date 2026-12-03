@@ -725,11 +725,11 @@
     "46-prep-aif-c01/10-paif-genai-business-value": "f94a24b46ad13e46fadc7f224d21c6d361301fca01e16596bd5763aa0f565d15",
     "46-prep-aif-c01/11-paif-aws-genai-services-cost": "39c16befd42af8349a77739f4c651c9c7e16f04ff9a6a103343ff122f7374695",
     "46-prep-aif-c01/17-paif-fine-tuning": "c4e98ec1a50209dfdc6f6eb9c3ff9809bf8909064607f4e7c35468aa622f8763",
-    "46-prep-aif-c01/18-paif-evaluating-fms": "2b661aaacbff2cdedd0a801258933f1ea128958210254d3b6685bf18e47d835d",
-    "46-prep-aif-c01/19-paif-responsible-ai-features": "26d642b042e6081461c8b400102d1c5a26825bb5c64dd50cc5b398cc0f0d6804",
+    "46-prep-aif-c01/18-paif-evaluating-fms": "e6da551871efa6c787f848c2a610d2c35236ee5f34780a7340c4d34557e17d34",
+    "46-prep-aif-c01/19-paif-responsible-ai-features": "bc0576b9d740f8a2f84115c3adb26e97daf5af89a1394038f211f411a570fe0f",
     "46-prep-aif-c01/20-paif-datasets-bias": "ccc002d926c8d77b7f0f634f788bd0245c34bbfeb101e2a090c5cb4659436de8",
     "46-prep-aif-c01/21-paif-responsible-ai-tools": "fefa4fac9783d45eb0e5aba6321f08dfcb3c1cb77707329effd20e9edd7cafaf",
-    "46-prep-aif-c01/22-paif-transparency-explainability": "e9c5d72f81f577142e124d1ff125144cb794a1eca1b15ef775a7a958621fb656",
+    "46-prep-aif-c01/22-paif-transparency-explainability": "2cceb536b217ca0d1d2b4655e5245ed636eb915e419062e8696ebece2958d10f",
     "46-prep-aif-c01/12-paif-inference-parameters": "31ae00d92788335375c148e7b485adcf2e6cc20ee0e86fb0b9813ea662609e61",
     "46-prep-aif-c01/07-paif-model-metrics": "3412565511f72f3d30148c5e59c1975c4ee8fe3d7fc99a8b81efc4b18e342b16",
     "46-prep-aif-c01/13-paif-aws-vector-stores": "fc4b1829993550016758b7d8bd72746377599331401b631f3587815441325881",
@@ -741,10 +741,10 @@
     "46-prep-aif-c01/25-paif-governance-services": "3ef2a79c19421dc4646d7fd8438620f7ce0d4444c1f6f4108bbc7e4c060a0e0e",
     "46-prep-aif-c01/26-paif-governance-protocols": "69a0d98f8a8ef9155e9830be8bae41f361f98704f901ce3795cfb0e0a30f0e95",
     "46-prep-aif-c01/27-paif-readiness-review": "55647ee6beee904df0b42aaa2949412c9624c53e627a93d2610fb2cc674b5b88",
-    "46-prep-aif-c01/12a-paif-bedrock-playground-lab": "f8308b080d8828b9b090bfba52f1993bdaafeea19ec1e042404e8a30a3eb7f95",
-    "46-prep-aif-c01/16a-paif-prompt-management-lab": "18876b4f2b894effc98694f4027ed2387d98ccafdb8f3c8b54b57e9696f82ddb",
+    "46-prep-aif-c01/12a-paif-bedrock-playground-lab": "ba86eadf0cb38a83d3e1042c1d52cb62258e82e44389d51eece36fcf7d2d229a",
+    "46-prep-aif-c01/16a-paif-prompt-management-lab": "5710cf244212a908e7c3b10529359375899857b7d29b7b32cddd214200ef7368",
     "46-prep-aif-c01/20a-paif-clarify-bias-lab": "300767f5eea2abbb16a5d5b8b0d2522d75208ddd79ccb4037b60b5931ce588f8",
-    "46-prep-aif-c01/21a-paif-guardrails-lab": "17430b45424e258447b591044c0e9f061fbfe68a8f68a704a3bce0c70d5e45d8"
+    "46-prep-aif-c01/21a-paif-guardrails-lab": "ef870b30133cff932786e5d27e94766c91bef5bc5271ee3af4ecbb1b28c0d65a"
   },
   "assessments": {}
 }

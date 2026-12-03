@@ -237,6 +237,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b9cb84d1-52e8-4188-a797-9488d0154b67/resources/b67c83a0-638e-48e0-8a91-672aabcb36c2/build-a-rag-system-on-azure-with-terraform-lab.zip",
       "name": "build-a-rag-system-on-azure-with-terraform-lab.zip",
       "at": "2026-11-29T19:56:48.226Z"
+    },
+    "757d78c5d2bcbfe201cb2066d4502929cba257fb2355f1c05c7629a3e6a89457": {
+      "kind": "video",
+      "assetId": "9cdd80ed-1d8f-4403-bc9f-9b0407b8b2ca",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-azure.mp4",
+      "at": "2026-12-03T18:52:23.736Z"
+    },
+    "988ccfe34caa606002816ed59bb6615531423f41465da5c17442549356f960f9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b9cb84d1-52e8-4188-a797-9488d0154b67/resources/4461ca02-3cfc-4a4f-a9ff-270f5bfb4a82/welcome-what-youll-build-in-ai-for-devops-on-azure-slides.pdf",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-azure-slides.pdf",
+      "at": "2026-12-03T18:52:25.398Z"
     }
   },
   "courseId": "b9cb84d1-52e8-4188-a797-9488d0154b67",
@@ -305,7 +317,8 @@
     "9b787281-3409-4cc5-83ae-aff0dfee3aba": "4560c14d1b515d7f6e2e7f9960921fce67b8c5443ca93da40b04385c84380785",
     "bd2f5262-48e0-4974-a1f5-eccc177579c7": "267d2f87231e8404aa9a17cfed70d2eaff5796d901d2396b7b1010638bb9bd87",
     "4d378cc0-b6f4-4daa-8157-6bb8c8f92b0a": "d1c15102d14b7be0d00575fc40037a7781af9a22d65b492fba06847cd3b51395",
-    "6fb57767-c76e-4bda-8beb-13364bb7dc32": "1af40884cb0b027ee5e74d671ec136355d80bbda1d4b0a33ae1faeea5b890457"
+    "6fb57767-c76e-4bda-8beb-13364bb7dc32": "1af40884cb0b027ee5e74d671ec136355d80bbda1d4b0a33ae1faeea5b890457",
+    "9cdd80ed-1d8f-4403-bc9f-9b0407b8b2ca": "0b09f497985af788e834bbbbf34e19c1a5a35d2cd08b1979e8ed3c8ca1c599cf"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -387,7 +400,7 @@
     "26-llmops/05-llmops-05-project1b-production-ready#labs": "326fac90a6bcc39a311fa43d4eb0dce45dce5ed56e6dc4525a95d3582257f05c",
     "26-llmops/06-llmops-06-prompt-versions#slides": "ea977d59ddea23b0aa245dd5b064aa64064df5f25252cac06249ffdf21a82bce",
     "26-llmops/06-llmops-06-prompt-versions#labs": "844bdeb552d3cb7b5b8a5aa7ac1bf12e89981249d57093d85b7cd75cfa11ccc2",
-    "25-ai-devops-azure/00-intro-ai-for-devops-azure#slides": "7acdd002db11fbb83bec2828f7e8d473b435b5e8246cab5625a89e485ce60f75",
+    "25-ai-devops-azure/00-intro-ai-for-devops-azure#slides": "988ccfe34caa606002816ed59bb6615531423f41465da5c17442549356f960f9",
     "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "725846fae60b8a436c7842a62acb15b7e731af4c9071d82a037fcef385b80eac",
     "26-llmops/07-llmops-07-evaluation-promptfoo#labs": "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986",
     "26-llmops/08-llmops-08-eval-gate-github-actions#slides": "1432339f1d67916ee637b3a3fa4d9cd2367688370933b3c13b66fb2e109fee1a",
@@ -462,13 +475,13 @@
     "assessment:module-12": "3d623e724b5859464b4689ee9abe66b0e2c8ede5b287dc8e0b8d5d543803213f",
     "assessment:module-13": "ee6dd22e35adbcfee86ae3fcd0bd6e78c6c250b0cdd006cd1ee33376dcb8ccbc",
     "assessment:final": "f61fbe477c358aef5c7df6657a4e3b2b2cbc34fea1bc468111c248d5697eaedb",
-    "26-llmops/02-llmops-02-lifecycle": "c9873797794e0d9b465d97c141d5e7d018ecdaa2d31a8511b91d1f531644a5f1",
-    "26-llmops/04-llmops-04-project1-ollama-app": "336228b747ab5bf9152c033e749dab4614396834f86302a969a1c68628e5ac1c",
-    "26-llmops/05-llmops-05-project1b-production-ready": "d21ab5f88187a1da424d98e9d5c473bd51d59e8e142162f2a804205f7a6cf625",
+    "26-llmops/02-llmops-02-lifecycle": "cda8cabad64c684656d48032c88dbfd3716773452a1685e6789632576c0f0949",
+    "26-llmops/04-llmops-04-project1-ollama-app": "ab06e924b8e1c14d1f726f721549b700d59b357c4bae2f83759ed675219daaa8",
+    "26-llmops/05-llmops-05-project1b-production-ready": "74869bb34cd979aeb9288ffc507a3ca890a4d54900220f5cbecb01da15582bbd",
     "26-llmops/06-llmops-06-prompt-versions": "a08ffd42b6079f4c1da06bfe8de8d3ecdc94cc84042612c39e2d30eecbce082e",
     "26-llmops/07-llmops-07-evaluation-promptfoo": "71d3e6ec13e3e1e7861faa09cd6bfe2f98e4db96e5b2b5ee47e95ba3a519a0e0",
     "26-llmops/08-llmops-08-eval-gate-github-actions": "582af131dc2b622e773b28104c79860470649bdf95b2fc05aa6132fac198075f",
-    "26-llmops/10-llmops-10-observability-langfuse-otel": "1e6a665123ba03c159108c885ef19bc12c1d6e967831f0789aed629d1cea78f8",
+    "26-llmops/10-llmops-10-observability-langfuse-otel": "ae6376a747009a842235cb59055f01bfed5237469f4b4b2959d4fb213b3f40db",
     "16-cloud-labs/01-cloud-cli-setup-live": "fe5014322e7fab1bd9de8c696936f23e5d22c5372d0e2dc1a391f3a02eb712cc"
   },
   "assessments": {
