@@ -108,7 +108,7 @@
           "folder": "40-devsecops-shared/05-dso-devops-vs-devsecops",
           "title": "DevOps and DevSecOps: what changes and why",
           "summary": "Explain DevSecOps as shared responsibility across the pipeline. ShopStack's pipeline drawn with the missing security steps.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/06-dso-secure-sdlc",
@@ -120,7 +120,7 @@
           "folder": "40-devsecops-shared/07-dso-cia-defense-zero-trust",
           "title": "CIA, defence in depth and Zero Trust in a real system",
           "summary": "Apply CIA, layered defences and Zero Trust to ShopStack. Map each layer of ShopStack and the controls it lacks.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/08-dso-who-owns-what",
@@ -190,7 +190,7 @@
           "folder": "40-devsecops-shared/17-dso-frameworks",
           "title": "OWASP, CIS, NIST SSDF, SLSA and OpenSSF: which framework for what",
           "summary": "Use the right framework for code, systems, process and supply chain. Framework map for ShopStack.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/18-dso-gates-exceptions",
