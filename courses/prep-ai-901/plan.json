@@ -239,7 +239,7 @@
           "title": "Readiness review: weak areas, last-week plan and exam-day checklist",
           "summary": "After the four timed mock exams.",
           "short": "Readiness review",
-          "planned": true
+          "planned": false
         }
       ]
     }
