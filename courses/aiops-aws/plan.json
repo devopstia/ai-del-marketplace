@@ -552,7 +552,7 @@
           "title": "Agent memory, state and data retention",
           "summary": "Decide what agents remember and for how long. Retention policy for AssistOps' agent.",
           "short": "Agent memory, state and data retention",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "43-aiops-shared/29-aio-agent-incident",
