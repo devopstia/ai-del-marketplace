@@ -465,7 +465,7 @@
           "folder": "40-devsecops-shared/51-dso-central-short-lived",
           "title": "Central storage, short-lived credentials and rotation",
           "summary": "Explain central stores, leases and rotation. Static vs dynamic credentials timeline.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/52-dso-redaction-auditing",
