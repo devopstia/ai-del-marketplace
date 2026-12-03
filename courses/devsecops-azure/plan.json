@@ -546,7 +546,7 @@
           "folder": "40-devsecops-shared/58-dso-architecture-licensing",
           "title": "OpenBao and Vault: architecture and licensing",
           "summary": "Explain the architecture and the BSL vs MPL difference. Licence comparison and why the labs use OpenBao.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/59-dso-secure-install",
