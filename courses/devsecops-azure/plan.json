@@ -582,7 +582,7 @@
           "folder": "40-devsecops-shared/64-dso-production-architecture",
           "title": "Production architecture: HA, auto-unseal and Kubernetes auth",
           "summary": "Plan a production deployment. Reference architecture diagram.",
-          "planned": true
+          "planned": false
         }
       ]
     },
