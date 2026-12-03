@@ -172,7 +172,7 @@
           "folder": "40-devsecops-shared/14-dso-cve-cwe-cvss-epss",
           "title": "CVE, CWE, CVSS, EPSS and KEV: prioritising what matters",
           "summary": "Prioritise findings using CVSS, EPSS and the KEV list. Rank ten real CVEs from ShopStack's dependencies.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/15-dso-scanner-map",
