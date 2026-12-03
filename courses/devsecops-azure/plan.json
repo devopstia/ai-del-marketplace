@@ -126,7 +126,7 @@
           "folder": "40-devsecops-shared/08-dso-who-owns-what",
           "title": "Who owns what: engineers, security and the business",
           "summary": "Assign security responsibilities realistically. RACI for ShopStack's findings.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/09-dso-ai-teammate",
