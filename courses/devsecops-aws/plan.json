@@ -107,7 +107,7 @@
         {
           "folder": "40-devsecops-shared/05-dso-devops-vs-devsecops",
           "title": "DevOps and DevSecOps: what changes and why",
-          "summary": "Explain DevSecOps as shared responsibility across the pipeline. ShopStack's pipeline drawn with the missing security steps.",
+          "summary": "Explain DevSecOps as shared responsibility across the pipeline. ShopStack's pipeline drawn with the missing security steps. SAST, DAST and SBOM are named here and explained in their own lessons later in the course.",
           "planned": false
         },
         {
@@ -171,7 +171,7 @@
         {
           "folder": "40-devsecops-shared/14-dso-cve-cwe-cvss-epss",
           "title": "CVE, CWE, CVSS, EPSS and KEV: prioritising what matters",
-          "summary": "Prioritise findings using CVSS, EPSS and the KEV list. Rank ten real CVEs from ShopStack's dependencies.",
+          "summary": "Prioritise findings using CVSS, EPSS and the KEV list. Rank ten real CVEs from ShopStack's dependencies. Note: for jackson-databind 2.13.x the fix for CVE-2022-42003 is 2.13.4.2; the 2.12.7.1 shown in the table is the fix on the 2.12 line.",
           "planned": false
         },
         {
@@ -406,7 +406,7 @@
           "folder": "40-devsecops-shared/42-dso-container-attack-surface",
           "title": "The container attack surface",
           "summary": "Explain what isolation containers do and don't give. Root in a container vs on the host, shown safely in the lab.",
-          "planned": false
+          "planned": true
         },
         {
           "folder": "40-devsecops-shared/43-dso-secure-dockerfile",

@@ -3888,3 +3888,10 @@ Plan: `courses/ai-agents-cli/AGENTS_CLI_PLAN.md` (folders in LESSON_FOLDERS.md, 
   03 Agent Productivity, 04 Agent Engineering, 05 AI Full-Stack (02 = existing AI Agents & CLI). Production order: after
   the current paid backlog, course 01 first with 2 pilot lessons (one beginner, one advanced) for owner review. Covers and
   lesson lists come from the course agent first; no recording before the pilot lessons are specified.
+- 2026-12-03 · **Owner rule-57 decision: "Go with your recommendations"** on the spoken-symbol and drift findings.
+  Approved one-scene corrections (redeliver in place, Video QA PASS before upload or replacement): CR-722 threat modeling
+  Q3 3:58; CR-728 SBOM/VEX Q2 3:59; dso-container-attack-surface 5:01 ("about 970"; held out of the upload until fixed);
+  aws-ai-services-map Q4; llmops-10 8:28; llmops-15 10:50; n20 3:34; R-717-1 devops-vs-devsecops drawing (8 loop stages).
+  Accepted as is: code/path/key readings (K9s keys, ~/.claude, *, #, URL "slash"), n20 18:27, R-717-2 and R-726-1 (notes
+  in the lesson descriptions), R-719-1, VS Code 03 empty editor (3:37, 5:51). Owner spot-checks later, no change now:
+  empty editor in agent-vs-chatbot 8:52, devops-before-ai 4:24, devops-with-ai 6:22.
