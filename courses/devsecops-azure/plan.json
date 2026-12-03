@@ -114,7 +114,7 @@
           "folder": "40-devsecops-shared/06-dso-secure-sdlc",
           "title": "The secure SDLC: shift left and shift right",
           "summary": "Place each security practice in the lifecycle. Animated lifecycle with ShopStack's findings placed on it.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/07-dso-cia-defense-zero-trust",
