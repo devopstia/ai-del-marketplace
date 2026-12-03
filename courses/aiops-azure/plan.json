@@ -371,7 +371,7 @@
           "title": "Monthly AI cost review: from bill to actions",
           "summary": "Run a cost review with engineering and finance. Three changes that cut AssistOps cost by 40%.",
           "short": "Monthly AI cost review",
-          "planned": true
+          "planned": false
         }
       ]
     },
