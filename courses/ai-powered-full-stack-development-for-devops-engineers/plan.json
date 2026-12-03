@@ -1,0 +1,593 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "63-ai-fullstack/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 5999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 5999
+    }
+  },
+  "course": {
+    "title": "AI-Powered Full-Stack Development: For DevOps Engineers, Beginner to Production",
+    "subtitle": "Build real web applications with AI as your partner, from a static page to a deployed subscription SaaS, and understand every layer you ship",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nDevOps engineers deploy applications every day; this course teaches you to build them, with AI as a development partner and you in charge of the requirements, architecture, verification and security. You learn how web applications work layer by layer, then build them in one modern stack: Next.js and TypeScript with PostgreSQL.\n\nYou add accounts with roles and MFA, payments and subscriptions in sandbox mode only, email and webhooks, uploads, tests and proper credentials handling, then decide when (and when not) to split a monolith. Deployment links to our Docker, Kubernetes, CI/CD and Cloud Engineering masterclasses instead of repeating them.\n\nFive projects: a portfolio site, a blog CMS, a shop with sandbox payments, an AI chatbot, and a capstone subscription SaaS deployed with CI/CD.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-engineering",
+    "cover": "blueprint-ai-fullstack",
+    "share": {
+      "template": "ai-fullstack",
+      "headline": "Build and ship full-stack apps with AI"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain how browsers, DNS, frontends, APIs and databases work together",
+      "Build a full-stack app with Next.js, TypeScript and PostgreSQL with AI as a partner",
+      "Add accounts, roles, MFA, sandbox payments, email, webhooks and uploads safely",
+      "Test the application and handle credentials without leaking them",
+      "Decide when to split a monolith into services",
+      "Deploy, monitor and back up the application"
+    ],
+    "requirements": [
+      "Comfortable with a terminal and Git basics",
+      "No previous web development needed",
+      "A computer that runs Docker and Node.js; payments use sandbox mode only"
+    ],
+    "priceCents": 5999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Building software with AI as a partner",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/00-afs-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "63-ai-fullstack/01-afs-what-ai-does-well-and-badly-in-development",
+          "title": "What AI does well and badly in development",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "What AI does well and badly in development",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "63-ai-fullstack/02-afs-you-own-requirements-review-and-security",
+          "title": "You own requirements, review and security",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "You own requirements, review and security",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/03-afs-your-first-app-with-an-ai-partner",
+          "title": "Your first app with an AI partner",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Your first app with an AI partner",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "How web apps work",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/04-afs-frontend-backend-and-database",
+          "title": "Frontend, backend and database",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Frontend, backend and database",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/05-afs-http-https-dns-and-ports",
+          "title": "HTTP, HTTPS, DNS and ports",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "HTTP, HTTPS, DNS and ports",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/06-afs-follow-one-request-end-to-end",
+          "title": "Follow one request end to end",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Follow one request end to end",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Workspace, Git and code review",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/07-afs-the-development-workspace",
+          "title": "The development workspace",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "The development workspace",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/08-afs-branches-and-pull-requests",
+          "title": "Branches and pull requests",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Branches and pull requests",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/09-afs-code-review-with-and-of-ai",
+          "title": "Code review with and of AI",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Code review with and of AI",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "From a static site to React",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/10-afs-a-static-site-that-works",
+          "title": "A static site that works",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "A static site that works",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/11-afs-components-and-state-in-react",
+          "title": "Components and state in React",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Components and state in React",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Next.js full stack",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/12-afs-pages-routes-and-server-rendering",
+          "title": "Pages, routes and server rendering",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Pages, routes and server rendering",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/13-afs-server-actions-and-api-routes",
+          "title": "Server actions and API routes",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Server actions and API routes",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "UI, accessibility and themes",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/14-afs-design-that-users-trust",
+          "title": "Design that users trust",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Design that users trust",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/15-afs-responsive-and-accessible-pages",
+          "title": "Responsive and accessible pages",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Responsive and accessible pages",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/16-afs-light-and-dark-themes",
+          "title": "Light and dark themes",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Light and dark themes",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "REST APIs",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/17-afs-design-a-rest-api",
+          "title": "Design a REST API",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Design a REST API",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/18-afs-validation-and-error-handling",
+          "title": "Validation and error handling",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Validation and error handling",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/19-afs-document-an-api-with-openapi",
+          "title": "Document an API with OpenAPI",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Document an API with OpenAPI",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "PostgreSQL, migrations and caching",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/20-afs-model-your-data",
+          "title": "Model your data",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Model your data",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/21-afs-migrations-you-can-roll-back",
+          "title": "Migrations you can roll back",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Migrations you can roll back",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/22-afs-caching-with-redis",
+          "title": "Caching with Redis",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Caching with Redis",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Accounts: sign-up, sign-in, roles, OAuth and MFA",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/23-afs-sign-up-and-sign-in-done-safely",
+          "title": "Sign-up and sign-in done safely",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Sign-up and sign-in done safely",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/24-afs-roles-and-permissions",
+          "title": "Roles and permissions",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Roles and permissions",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/25-afs-sign-in-with-google-and-github",
+          "title": "Sign in with Google and GitHub",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Sign in with Google and GitHub",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/26-afs-two-step-sign-in",
+          "title": "Two-step sign-in",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Two-step sign-in",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Payments and subscriptions in sandbox mode",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/27-afs-one-time-payments-in-sandbox-mode",
+          "title": "One-time payments in sandbox mode",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "One-time payments in sandbox mode",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/28-afs-verify-signed-payment-events",
+          "title": "Verify signed payment events",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Verify signed payment events",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/29-afs-subscriptions-and-access",
+          "title": "Subscriptions and access",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Subscriptions and access",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Email, notifications and webhooks",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/30-afs-transactional-email-with-a-local-inbox",
+          "title": "Transactional email with a local inbox",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Transactional email with a local inbox",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/31-afs-incoming-and-outgoing-webhooks",
+          "title": "Incoming and outgoing webhooks",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Incoming and outgoing webhooks",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Uploads and storage",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/32-afs-upload-files-safely",
+          "title": "Upload files safely",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Upload files safely",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/33-afs-object-storage-and-signed-links",
+          "title": "Object storage and signed links",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Object storage and signed links",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Testing",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/34-afs-unit-and-api-tests",
+          "title": "Unit and API tests",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Unit and API tests",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/35-afs-end-to-end-tests-in-a-browser",
+          "title": "End-to-end tests in a browser",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "End-to-end tests in a browser",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Credentials and security",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/36-afs-public-config-vs-secrets",
+          "title": "Public config vs secrets",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Public config vs secrets",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/37-afs-secrets-in-ci-docker-and-kubernetes",
+          "title": "Secrets in CI, Docker and Kubernetes",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Secrets in CI, Docker and Kubernetes",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/38-afs-common-web-vulnerabilities-and-fixes",
+          "title": "Common web vulnerabilities and fixes",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Common web vulnerabilities and fixes",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Working with AI coding teams",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/39-afs-several-agents-on-one-codebase",
+          "title": "Several agents on one codebase",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Several agents on one codebase",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/40-afs-keep-quality-high-when-ai-writes-code",
+          "title": "Keep quality high when AI writes code",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Keep quality high when AI writes code",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Monolith or microservices",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/41-afs-start-with-a-monolith",
+          "title": "Start with a monolith",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Start with a monolith",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/42-afs-when-to-split-and-how",
+          "title": "When to split, and how",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "When to split, and how",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/43-afs-events-queues-and-retries",
+          "title": "Events, queues and retries",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Events, queues and retries",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Containers and self-hosting",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/44-afs-containerise-the-app",
+          "title": "Containerise the app",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Containerise the app",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/45-afs-a-vm-with-a-reverse-proxy",
+          "title": "A VM with a reverse proxy",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "A VM with a reverse proxy",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/46-afs-domains-and-tls-certificates",
+          "title": "Domains and TLS certificates",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Domains and TLS certificates",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Deploy to AWS or Azure",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/47-afs-deploy-to-aws",
+          "title": "Deploy to AWS",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Deploy to AWS",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/48-afs-deploy-to-azure",
+          "title": "Deploy to Azure",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Deploy to Azure",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Kubernetes, CI/CD and GitOps",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/49-afs-deploy-to-kubernetes",
+          "title": "Deploy to Kubernetes",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Deploy to Kubernetes",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/50-afs-build-once-promote-everywhere",
+          "title": "Build once, promote everywhere",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Build once, promote everywhere",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Operate it",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/51-afs-monitoring-and-logs",
+          "title": "Monitoring and logs",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Monitoring and logs",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/52-afs-backups-and-restore",
+          "title": "Backups and restore",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Backups and restore",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/53-afs-multi-tenant-saas",
+          "title": "Multi-tenant SaaS",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Multi-tenant SaaS",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Projects",
+      "lessons": [
+        {
+          "folder": "63-ai-fullstack/54-afs-project-a-portfolio-site",
+          "title": "Project: a portfolio site",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Project: a portfolio site",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/55-afs-project-a-blog-cms",
+          "title": "Project: a blog CMS",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Project: a blog CMS",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/56-afs-project-a-shop-with-sandbox-payments",
+          "title": "Project: a shop with sandbox payments",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Project: a shop with sandbox payments",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/57-afs-project-an-ai-chatbot",
+          "title": "Project: an AI chatbot",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Project: an AI chatbot",
+          "planned": true
+        },
+        {
+          "folder": "63-ai-fullstack/58-afs-capstone-a-subscription-saas",
+          "title": "Capstone: a subscription SaaS",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Capstone: a subscription SaaS",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "visual-studio-code-masterclass-for-devops-and-ai",
+      "reason": "Set up the editor for full-stack work"
+    },
+    {
+      "course": "ai-for-devops-on-aws-from-fundamentals-to-production",
+      "reason": "Add AI features on AWS"
+    }
+  ],
+  "notes": [
+    "AI Engineering path, approved by the owner 2026-12-02 (courses/ai-engineering/AI_ENGINEERING_PLAN.md). Coming soon until every lesson is delivered and approved.",
+    "Lessons: 58 + welcome. Folders reserved under 63-ai-fullstack/."
+  ],
+  "watchGroups": [
+    "63-ai-fullstack"
+  ]
+}

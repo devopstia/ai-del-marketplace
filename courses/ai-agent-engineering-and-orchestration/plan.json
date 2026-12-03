@@ -1,0 +1,489 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "62-ai-orchestration/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 5999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 5999
+    }
+  },
+  "course": {
+    "title": "AI Agent Engineering & Orchestration: From Beginner to Production Expert",
+    "subtitle": "Design agents that remember, hand over, recover from failure and work as a coordinated team, with state, queues, approvals and a control center",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nGo beyond using one agent: design agent systems that keep working across sessions, providers and failures. You learn how agents run, how instruction files and memory are loaded, how work is handed over and recorded, and how to start, stop, restart and recover an agent without losing or repeating work.\n\nThen you build a team: a lead agent that plans and delegates to specialists with bounded permissions, agents that communicate through tasks and queues, state in PostgreSQL and Redis, isolation with Git worktrees and containers, hooks, MCP permissions and human approval for anything risky. Frameworks and SDKs are covered only where their support is verified.\n\nThree projects: a software team with independent QA, a DevOps and SRE team in an isolated lab, and a capstone Agent Control Center with persistent orchestration and recovery tests.",
+    "level": "advanced",
+    "language": "en",
+    "categorySlug": "ai-engineering",
+    "cover": "blueprint-ai-orchestration",
+    "share": {
+      "template": "ai-orchestration",
+      "headline": "Run a team of AI agents you can trust"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain the agent loop, context, memory and instruction loading across providers",
+      "Design memory, task, status, handover and decision files that agents keep current",
+      "Start, stop, restart and recover agents from checkpoints without repeating work",
+      "Build a lead agent with specialised agents that have bounded permissions",
+      "Coordinate agents with queues, locks and state in PostgreSQL and Redis",
+      "Run agents safely: worktrees, containers, hooks, approvals, monitoring and cost"
+    ],
+    "requirements": [
+      "The AI Agents & CLI Masterclass or equivalent experience with AI coding agents",
+      "Comfortable with Git, Docker and a programming language",
+      "A computer that runs Docker; labs use local models or free tiers where possible"
+    ],
+    "priceCents": 5999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "How agents work",
+      "lessons": [
+        {
+          "folder": "62-ai-orchestration/00-aeo-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "62-ai-orchestration/01-aeo-the-agent-loop-plan-act-observe",
+          "title": "The agent loop: plan, act, observe",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "The agent loop: plan, act, observe",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "62-ai-orchestration/02-aeo-tools-context-and-memory",
+          "title": "Tools, context and memory",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Tools, context and memory",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/03-aeo-sessions-and-what-an-agent-forgets",
+          "title": "Sessions and what an agent forgets",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Sessions and what an agent forgets",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Instruction files and their hierarchy",
+      "lessons": [
+        {
+          "folder": "62-ai-orchestration/04-aeo-native-instruction-files-per-provider",
+          "title": "Native instruction files per provider",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Native instruction files per provider",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/05-aeo-shared-standards-vs-provider-adapters",
+          "title": "Shared standards vs provider adapters",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Shared standards vs provider adapters",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/06-aeo-loading-order-and-conflicts",
+          "title": "Loading order and conflicts",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Loading order and conflicts",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Persistent memory, tasks and status",
+      "lessons": [
+        {
+          "folder": "62-ai-orchestration/07-aeo-memory-that-stays-true",
+          "title": "Memory that stays true",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Memory that stays true",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/08-aeo-tasks-with-owners-and-dependencies",
+          "title": "Tasks with owners and dependencies",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Tasks with owners and dependencies",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/09-aeo-status-an-agent-and-a-person-can-read",
+          "title": "Status an agent and a person can read",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Status an agent and a person can read",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Handover and decision records",
+      "lessons": [
+        {
+          "folder": "62-ai-orchestration/10-aeo-handover-notes-that-work",
+          "title": "Handover notes that work",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Handover notes that work",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/11-aeo-decision-records-and-lessons-learned",
+          "title": "Decision records and lessons learned",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Decision records and lessons learned",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Lifecycle: startup, shutdown, restart",
+      "lessons": [
+        {
+          "folder": "62-ai-orchestration/12-aeo-a-startup-routine",
+          "title": "A startup routine",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "A startup routine",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/13-aeo-a-clean-shutdown",
+          "title": "A clean shutdown",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "A clean shutdown",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/14-aeo-restart-from-verified-state",
+          "title": "Restart from verified state",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Restart from verified state",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Context compaction, checkpoints and recovery",
+      "lessons": [
+        {
+          "folder": "62-ai-orchestration/15-aeo-context-compaction-without-losing-facts",
+          "title": "Context compaction without losing facts",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Context compaction without losing facts",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/16-aeo-checkpoints-and-idempotent-retries",
+          "title": "Checkpoints and idempotent retries",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Checkpoints and idempotent retries",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/17-aeo-recover-from-a-corrupted-checkpoint",
+          "title": "Recover from a corrupted checkpoint",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Recover from a corrupted checkpoint",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Skills",
+      "lessons": [
+        {
+          "folder": "62-ai-orchestration/18-aeo-skill-anatomy",
+          "title": "Skill anatomy",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Skill anatomy",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/19-aeo-reusable-engineering-skills",
+          "title": "Reusable engineering skills",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Reusable engineering skills",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/20-aeo-versioning-and-sharing-skills",
+          "title": "Versioning and sharing skills",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Versioning and sharing skills",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Hooks and lifecycle events",
+      "lessons": [
+        {
+          "folder": "62-ai-orchestration/21-aeo-hooks-before-and-after-tool-calls",
+          "title": "Hooks before and after tool calls",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Hooks before and after tool calls",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/22-aeo-guardrails-with-hooks",
+          "title": "Guardrails with hooks",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Guardrails with hooks",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "MCP permissions and human approval",
+      "lessons": [
+        {
+          "folder": "62-ai-orchestration/23-aeo-scoped-tool-access",
+          "title": "Scoped tool access",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Scoped tool access",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/24-aeo-approval-gates-for-risky-actions",
+          "title": "Approval gates for risky actions",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Approval gates for risky actions",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/25-aeo-audit-what-agents-did",
+          "title": "Audit what agents did",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Audit what agents did",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "A lead agent and specialised agents",
+      "lessons": [
+        {
+          "folder": "62-ai-orchestration/26-aeo-the-lead-agent-plan-and-delegate",
+          "title": "The lead agent: plan and delegate",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "The lead agent: plan and delegate",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/27-aeo-specialists-with-bounded-permissions",
+          "title": "Specialists with bounded permissions",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Specialists with bounded permissions",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/28-aeo-an-agent-registry",
+          "title": "An agent registry",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "An agent registry",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Agent communication",
+      "lessons": [
+        {
+          "folder": "62-ai-orchestration/29-aeo-messages-and-shared-files",
+          "title": "Messages and shared files",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Messages and shared files",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/30-aeo-sequential-and-parallel-work",
+          "title": "Sequential and parallel work",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Sequential and parallel work",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/31-aeo-resolving-conflicts-between-agents",
+          "title": "Resolving conflicts between agents",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Resolving conflicts between agents",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Queues, locks and state",
+      "lessons": [
+        {
+          "folder": "62-ai-orchestration/32-aeo-task-queues-in-redis",
+          "title": "Task queues in Redis",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Task queues in Redis",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/33-aeo-state-and-history-in-postgresql",
+          "title": "State and history in PostgreSQL",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "State and history in PostgreSQL",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/34-aeo-locks-leases-and-retries",
+          "title": "Locks, leases and retries",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Locks, leases and retries",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Working across providers",
+      "lessons": [
+        {
+          "folder": "62-ai-orchestration/35-aeo-hand-work-between-different-ai-tools",
+          "title": "Hand work between different AI tools",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Hand work between different AI tools",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/36-aeo-keep-one-source-of-truth",
+          "title": "Keep one source of truth",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Keep one source of truth",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Agent SDKs and frameworks",
+      "lessons": [
+        {
+          "folder": "62-ai-orchestration/37-aeo-build-an-agent-with-an-sdk",
+          "title": "Build an agent with an SDK",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Build an agent with an SDK",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/38-aeo-graph-based-orchestration",
+          "title": "Graph-based orchestration",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Graph-based orchestration",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/39-aeo-choosing-an-sdk-or-framework",
+          "title": "Choosing an SDK or framework",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Choosing an SDK or framework",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Isolation: Git worktrees and containers",
+      "lessons": [
+        {
+          "folder": "62-ai-orchestration/40-aeo-one-worktree-per-agent",
+          "title": "One worktree per agent",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "One worktree per agent",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/41-aeo-containerised-agents-with-limited-access",
+          "title": "Containerised agents with limited access",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Containerised agents with limited access",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Run it like production",
+      "lessons": [
+        {
+          "folder": "62-ai-orchestration/42-aeo-monitoring-agents-and-their-cost",
+          "title": "Monitoring agents and their cost",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Monitoring agents and their cost",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/43-aeo-security-review-of-an-agent-system",
+          "title": "Security review of an agent system",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Security review of an agent system",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Projects",
+      "lessons": [
+        {
+          "folder": "62-ai-orchestration/44-aeo-project-a-software-team-with-independent-qa",
+          "title": "Project: a software team with independent QA",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Project: a software team with independent QA",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/45-aeo-project-a-devops-and-sre-agent-team",
+          "title": "Project: a DevOps and SRE agent team",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Project: a DevOps and SRE agent team",
+          "planned": true
+        },
+        {
+          "folder": "62-ai-orchestration/46-aeo-capstone-the-agent-control-center",
+          "title": "Capstone: the Agent Control Center",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Capstone: the Agent Control Center",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "ai-for-devops-on-aws-from-fundamentals-to-production",
+      "reason": "Agents with guardrails on AWS"
+    },
+    {
+      "course": "ai-powered-devops-automation-with-n8n",
+      "reason": "Workflows your agents can hand work to"
+    }
+  ],
+  "notes": [
+    "AI Engineering path, approved by the owner 2026-12-02 (courses/ai-engineering/AI_ENGINEERING_PLAN.md). Coming soon until every lesson is delivered and approved.",
+    "Lessons: 46 + welcome. Folders reserved under 62-ai-orchestration/."
+  ],
+  "watchGroups": [
+    "62-ai-orchestration"
+  ]
+}

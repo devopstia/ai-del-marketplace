@@ -1,0 +1,420 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "61-ai-tools/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 3999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 3999
+    }
+  },
+  "course": {
+    "title": "AI Agent Productivity Masterclass: Plugins, MCP Servers, Skills & Developer Tools",
+    "subtitle": "Connect your AI coding agent to documentation, the browser, Git, Docker and the cloud, safely, and turn repeated work into reusable skills",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nAn AI agent is only as useful as the tools it can use. This course shows how agents are extended with plugins, MCP servers, skills and ordinary command-line tools, how to set each one up safely, and when each kind is the right choice.\n\nYou connect an agent to current documentation, a codebase index, a real browser for testing and debugging, GitHub, Docker and read-only cloud and Kubernetes labs, then turn your repeated work into reusable skills. Every integration is verified against its official documentation before recording, and nothing is presented as a feature a tool doesn't have.\n\nThree projects: build and test a website with browser evidence, a DevOps delivery with review gates, and an SRE troubleshooting report from synthetic data.",
+    "level": "intermediate",
+    "language": "en",
+    "categorySlug": "ai-engineering",
+    "cover": "blueprint-ai-tools",
+    "share": {
+      "template": "ai-tools",
+      "headline": "Give your AI agent real tools"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain plugins, MCP servers, skills and CLI tools and when to use each",
+      "Install and scope integrations with least privilege and approvals",
+      "Use current documentation and codebase tools to get grounded answers",
+      "Test and debug web pages through Playwright and Chrome DevTools",
+      "Connect GitHub, Docker and read-only cloud and Kubernetes labs",
+      "Write reusable skills for your own repeated tasks"
+    ],
+    "requirements": [
+      "Comfortable with a terminal and Git basics",
+      "One AI coding agent installed (the AI Agents & CLI Masterclass covers this)",
+      "Docker installed; cloud labs use free tiers or local alternatives"
+    ],
+    "priceCents": 3999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "How agents are extended",
+      "lessons": [
+        {
+          "folder": "61-ai-tools/00-atp-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "61-ai-tools/01-atp-plugins-mcp-servers-skills-and-cli-tools-compare",
+          "title": "Plugins, MCP servers, skills and CLI tools compared",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Plugins, MCP servers, skills and CLI tools compared",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "61-ai-tools/02-atp-what-each-kind-can-and-cannot-do",
+          "title": "What each kind can and cannot do",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "What each kind can and cannot do",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/03-atp-choosing-the-right-extension-for-a-task",
+          "title": "Choosing the right extension for a task",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Choosing the right extension for a task",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Set up integrations safely",
+      "lessons": [
+        {
+          "folder": "61-ai-tools/04-atp-install-and-register-an-integration",
+          "title": "Install and register an integration",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Install and register an integration",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/05-atp-scopes-permissions-and-approvals",
+          "title": "Scopes, permissions and approvals",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Scopes, permissions and approvals",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/06-atp-keys-and-secrets-the-right-way",
+          "title": "Keys and secrets the right way",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Keys and secrets the right way",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "61-ai-tools/07-atp-remove-and-audit-integrations",
+          "title": "Remove and audit integrations",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Remove and audit integrations",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Reusable and custom skills",
+      "lessons": [
+        {
+          "folder": "61-ai-tools/08-atp-anatomy-of-a-skill",
+          "title": "Anatomy of a skill",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Anatomy of a skill",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/09-atp-write-a-skill-for-a-task-you-repeat",
+          "title": "Write a skill for a task you repeat",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Write a skill for a task you repeat",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/10-atp-test-version-and-share-skills",
+          "title": "Test, version and share skills",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Test, version and share skills",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/11-atp-build-a-custom-mcp-server-for-your-tool",
+          "title": "Build a custom MCP server for your tool",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Build a custom MCP server for your tool",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Current documentation: Context7 and DeepWiki",
+      "lessons": [
+        {
+          "folder": "61-ai-tools/12-atp-why-agents-need-current-documentation",
+          "title": "Why agents need current documentation",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Why agents need current documentation",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/13-atp-grounded-answers-with-context7",
+          "title": "Grounded answers with Context7",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Grounded answers with Context7",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/14-atp-explore-a-repository-with-deepwiki",
+          "title": "Explore a repository with DeepWiki",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Explore a repository with DeepWiki",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Understand a codebase: Serena",
+      "lessons": [
+        {
+          "folder": "61-ai-tools/15-atp-index-a-codebase-for-an-agent",
+          "title": "Index a codebase for an agent",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Index a codebase for an agent",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/16-atp-navigate-and-change-code-with-symbols",
+          "title": "Navigate and change code with symbols",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Navigate and change code with symbols",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/17-atp-check-the-change-before-you-accept-it",
+          "title": "Check the change before you accept it",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Check the change before you accept it",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Browser testing: Playwright CLI and MCP",
+      "lessons": [
+        {
+          "folder": "61-ai-tools/18-atp-drive-a-real-browser-from-your-agent",
+          "title": "Drive a real browser from your agent",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Drive a real browser from your agent",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/19-atp-write-and-run-end-to-end-tests",
+          "title": "Write and run end-to-end tests",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Write and run end-to-end tests",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/20-atp-visual-checks-and-accessibility-evidence",
+          "title": "Visual checks and accessibility evidence",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Visual checks and accessibility evidence",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/21-atp-playwright-cli-or-mcp-which-to-use",
+          "title": "Playwright CLI or MCP: which to use",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Playwright CLI or MCP: which to use",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Debug with Chrome DevTools",
+      "lessons": [
+        {
+          "folder": "61-ai-tools/22-atp-console-network-and-performance-from-an-agent",
+          "title": "Console, network and performance from an agent",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Console, network and performance from an agent",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/23-atp-find-and-fix-a-front-end-bug-with-evidence",
+          "title": "Find and fix a front-end bug with evidence",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Find and fix a front-end bug with evidence",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "GitHub integrations",
+      "lessons": [
+        {
+          "folder": "61-ai-tools/24-atp-issues-and-pull-requests-from-the-agent",
+          "title": "Issues and pull requests from the agent",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Issues and pull requests from the agent",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/25-atp-reviews-and-checks-with-human-approval",
+          "title": "Reviews and checks with human approval",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Reviews and checks with human approval",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Docker MCP Toolkit",
+      "lessons": [
+        {
+          "folder": "61-ai-tools/26-atp-run-tools-in-containers",
+          "title": "Run tools in containers",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Run tools in containers",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/27-atp-build-and-inspect-images-safely",
+          "title": "Build and inspect images safely",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Build and inspect images safely",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Kubernetes, Terraform, AWS and Azure: read-only labs",
+      "lessons": [
+        {
+          "folder": "61-ai-tools/28-atp-read-only-cluster-diagnostics",
+          "title": "Read-only cluster diagnostics",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Read-only cluster diagnostics",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/29-atp-plan-only-terraform-reviews",
+          "title": "Plan-only Terraform reviews",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Plan-only Terraform reviews",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/30-atp-query-aws-and-azure-without-write-access",
+          "title": "Query AWS and Azure without write access",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Query AWS and Azure without write access",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/31-atp-when-to-let-an-agent-change-infrastructure-and-w",
+          "title": "When to let an agent change infrastructure, and when not",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "When to let an agent change infrastructure, and when not",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Monitoring and research data",
+      "lessons": [
+        {
+          "folder": "61-ai-tools/32-atp-grafana-dashboards-and-queries-from-an-agent",
+          "title": "Grafana dashboards and queries from an agent",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Grafana dashboards and queries from an agent",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/33-atp-research-tools-with-sources-you-can-check",
+          "title": "Research tools with sources you can check",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Research tools with sources you can check",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Workflow automation and several agents",
+      "lessons": [
+        {
+          "folder": "61-ai-tools/34-atp-hand-work-to-n8n-workflows",
+          "title": "Hand work to n8n workflows",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Hand work to n8n workflows",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/35-atp-several-agents-with-separate-tools",
+          "title": "Several agents with separate tools",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Several agents with separate tools",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/36-atp-measure-the-time-you-really-save",
+          "title": "Measure the time you really save",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Measure the time you really save",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Projects",
+      "lessons": [
+        {
+          "folder": "61-ai-tools/37-atp-project-build-and-test-a-website",
+          "title": "Project: build and test a website",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Project: build and test a website",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/38-atp-project-devops-delivery-with-review-gates",
+          "title": "Project: DevOps delivery with review gates",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Project: DevOps delivery with review gates",
+          "planned": true
+        },
+        {
+          "folder": "61-ai-tools/39-atp-project-sre-troubleshooting-report",
+          "title": "Project: SRE troubleshooting report",
+          "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
+          "short": "Project: SRE troubleshooting report",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "visual-studio-code-masterclass-for-devops-and-ai",
+      "reason": "The editor your agents work in"
+    },
+    {
+      "course": "ai-powered-devops-automation-with-n8n",
+      "reason": "Automate workflows around your agents"
+    }
+  ],
+  "notes": [
+    "AI Engineering path, approved by the owner 2026-12-02 (courses/ai-engineering/AI_ENGINEERING_PLAN.md). Coming soon until every lesson is delivered and approved.",
+    "Lessons: 39 + welcome. Folders reserved under 61-ai-tools/."
+  ],
+  "watchGroups": [
+    "61-ai-tools"
+  ]
+}
