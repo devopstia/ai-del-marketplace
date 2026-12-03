@@ -147,7 +147,11 @@
     "26-llmops/09-llmops-09-rag-evaluation-ragas": "dbb0c3a4-a456-4d48-b97b-cae806dd5d76",
     "26-llmops/10-llmops-10-observability-langfuse-otel": "1b697e91-f029-4be6-aaec-ce2c1ea4124d",
     "26-llmops/15-llmops-15-cost-reliability-litellm": "ae0626a0-e12a-4ee2-abbf-37e1b7710a1a",
-    "26-llmops/13-llmops-13-secure-llm-app": "4b10834c-5916-4423-b9b6-5c54c31caa82"
+    "26-llmops/13-llmops-13-secure-llm-app": "4b10834c-5916-4423-b9b6-5c54c31caa82",
+    "43-aiops-shared/04-aio-working-safely": "7ba14884-13cb-4d7e-8240-0306ee91b1a3",
+    "43-aiops-shared/05-aio-ai-sre": "6c13afe8-961f-4bc7-8c78-5c2b211ec8e5",
+    "43-aiops-shared/16-aio-quotas-throttling": "15a61672-e3bd-4a5e-a04f-c6f2c22b37cc",
+    "43-aiops-shared/17-aio-cost-review": "d0f3a0bb-3601-4b09-a77e-9dfef69c1962"
   },
   "articles": {},
   "files": {},
@@ -176,7 +180,11 @@
     "4d378cc0-b6f4-4daa-8157-6bb8c8f92b0a": "d1c15102d14b7be0d00575fc40037a7781af9a22d65b492fba06847cd3b51395",
     "7eb1e823-2cbd-44cb-8d0b-d0da7e254421": "79d428f7256722aecacf2fc667af63d745004df6bdbc966a7ebb52aed532075a",
     "54779907-7e58-4f8a-9cb5-958f57b4a75b": "365010e984a5bd91bb25892a81b62a4777de1add9b749fbc172cb0650e7fbef4",
-    "9b787281-3409-4cc5-83ae-aff0dfee3aba": "4560c14d1b515d7f6e2e7f9960921fce67b8c5443ca93da40b04385c84380785"
+    "9b787281-3409-4cc5-83ae-aff0dfee3aba": "4560c14d1b515d7f6e2e7f9960921fce67b8c5443ca93da40b04385c84380785",
+    "f647f7ca-c9f9-424f-9744-9b40b402cec6": "56ca6198a87b21990eff8773b229b4df0c1603b2e964820a2ef32bd8bcd19989",
+    "ed158e5c-b1c8-4128-99e9-3366aca4272a": "e6b6bd360582b85d142810ba761e14cf4070c2d322d895994c6885af1a3502fd",
+    "b893c6a4-c255-4927-b14e-bb5e11781a9a": "fb126cbda48e5da2d1b78828795c4fea0578e27793389519aa3ff78bce65347f",
+    "0ac817f9-5ae5-437d-adb2-2fc004f801ee": "09db75ebcf2b51901a0990a730058e62234b8dafbe0b35dda35902f47324cf64"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -216,7 +224,11 @@
     "26-llmops/15-llmops-15-cost-reliability-litellm#slides": "c5a9a1b9f7b685e7a97db28d0f73045c5464a5d6bc84bc6c0ec00df6e7362867",
     "26-llmops/15-llmops-15-cost-reliability-litellm#labs": "901e2f62f089e5c1e494198840edb84c89f5c5e8f96d4ebba45ac6d37f4fd609",
     "26-llmops/13-llmops-13-secure-llm-app#slides": "8bd4930eba7978cb17c77a7de28a5e1663ab5f65be605be5334faa813ce0081e",
-    "26-llmops/13-llmops-13-secure-llm-app#labs": "df257bbb9a9b4ddf5a593a5e7149dc8427888d395add508dc4181a2957fa75f9"
+    "26-llmops/13-llmops-13-secure-llm-app#labs": "df257bbb9a9b4ddf5a593a5e7149dc8427888d395add508dc4181a2957fa75f9",
+    "43-aiops-shared/04-aio-working-safely#slides": "f0e0d91ec621210b04ff4410704611cd50975712342127c28042944b8d2bbb3c",
+    "43-aiops-shared/05-aio-ai-sre#slides": "2e4dfbd680f868096c1c187f84a99f2d7e91a27bf0813ccf7390beefbb0e0432",
+    "43-aiops-shared/16-aio-quotas-throttling#slides": "b8c4353d5c5af06fe49d65f223ac81333ab8b3d2f2a894d99c5e3680da199614",
+    "43-aiops-shared/17-aio-cost-review#slides": "a140e339d8be6687eb39763af136a6b4b0164b5f79b450b8a9732390a445e5cb"
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -241,6 +253,10 @@
     "26-llmops/09-llmops-09-rag-evaluation-ragas": "189e37fc8fcd9f994454359bfd0c8c26c1d46720bc6d707a1c6d2ce49495ae92",
     "26-llmops/10-llmops-10-observability-langfuse-otel": "ae6376a747009a842235cb59055f01bfed5237469f4b4b2959d4fb213b3f40db",
     "26-llmops/15-llmops-15-cost-reliability-litellm": "a2c6a322e63811d83d0980022c5f0cb5de9d7e3312600f1a160697d87099f6a1",
-    "26-llmops/13-llmops-13-secure-llm-app": "881aaebb790833775d8fdcfabe30ca1021be5847bab318181132bb2da02cf884"
+    "26-llmops/13-llmops-13-secure-llm-app": "881aaebb790833775d8fdcfabe30ca1021be5847bab318181132bb2da02cf884",
+    "43-aiops-shared/04-aio-working-safely": "664b8aeec57836b40822e1d5294246dfb056945fab1f8e75b45853d81792ea5d",
+    "43-aiops-shared/05-aio-ai-sre": "0d558b362e19967eafc6349f39b46dc304e829bf0c6800426d636679e153a371",
+    "43-aiops-shared/16-aio-quotas-throttling": "e57fe278179f8d33dd8017879bb2844a69420d6b0f64eec3562f0457ff8142d4",
+    "43-aiops-shared/17-aio-cost-review": "3a27cd20328cf9c2243347e8cd941f4c10c278a7cbd434853d6e98532ce7e585"
   }
 }

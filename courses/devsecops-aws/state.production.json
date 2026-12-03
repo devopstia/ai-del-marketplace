@@ -283,7 +283,11 @@
     "40-devsecops-shared/17-dso-frameworks": "11dbaff1-5751-415e-bab5-307f3a22ecb4",
     "40-devsecops-shared/18-dso-gates-exceptions": "118bf1c0-bc6d-457d-8a96-7d19441b4265",
     "40-devsecops-shared/19-dso-owasp-top10-tour": "f04ee39a-17b5-4ef5-b435-90c980782a72",
-    "40-devsecops-shared/36-dso-dependency-risks": "fbe70105-68a8-4cf1-9656-a0870ce3bf96"
+    "40-devsecops-shared/36-dso-dependency-risks": "fbe70105-68a8-4cf1-9656-a0870ce3bf96",
+    "40-devsecops-shared/04-dso-working-safely": "5af43b24-fb14-49ae-9a28-3a5a8187f27a",
+    "40-devsecops-shared/49-dso-what-secrets-are": "2d0ea45d-7461-41b6-a735-973d541a91f1",
+    "40-devsecops-shared/51-dso-central-short-lived": "73ae4d39-72af-4526-bbb5-4312fe1c11e1",
+    "40-devsecops-shared/64-dso-production-architecture": "33fea6ea-d3e2-4c66-9454-67f672da4ce2"
   },
   "articles": {},
   "files": {
@@ -502,6 +506,108 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/8732e07f-6617-4427-a1ab-c86c63899544/third-party-risk-typosquatting-and-dependency-confusion-slides.pdf",
       "name": "third-party-risk-typosquatting-and-dependency-confusion-slides.pdf",
       "at": "2026-12-03T18:41:03.892Z"
+    },
+    "55243bf2e32d5bfc40916729e2c6c624bf6ad9046228906acc6a1802c4aaf7b6": {
+      "kind": "video",
+      "assetId": "707bc3d6-978f-4886-a56a-8beac413c26f",
+      "name": "working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input.mp4",
+      "at": "2026-12-03T20:47:28.196Z"
+    },
+    "69b5307f65f629c48689198d8bfcda7de804479d33ca7708e3b748ea46b094ed": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/5787070c-6657-466b-aa6a-c4680b9c5842/working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input-slides.pdf",
+      "name": "working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input-slides.pdf",
+      "at": "2026-12-03T20:47:29.241Z"
+    },
+    "0f7207417cf26c5e5d56ba9b768fca211c54cf368e1e021a6f479bdb1d2b6ec7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/628a02d0-0651-40bb-ae29-2a22287186b1/working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input-lab.zip",
+      "name": "working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input-lab.zip",
+      "at": "2026-12-03T20:47:29.572Z"
+    },
+    "1cd919bae795932a1b28ff31e855112cd8c15b7853430253f0656a53b38942ed": {
+      "kind": "video",
+      "assetId": "80a562d8-fd30-49ab-9a00-5401be10d1bd",
+      "name": "devops-and-devsecops-what-changes-and-why.mp4",
+      "at": "2026-12-03T20:47:45.743Z"
+    },
+    "eb60bc1ed24075d1483370541ce4973afc5b9ba2d62a5dbb9a9672d7e30e58dc": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/731cd492-5245-41c7-bd10-34daacbabc37/devops-and-devsecops-what-changes-and-why-slides.pdf",
+      "name": "devops-and-devsecops-what-changes-and-why-slides.pdf",
+      "at": "2026-12-03T20:47:46.717Z"
+    },
+    "e5446085474b379ddd0f54e0e9d2a39179aba3a808b0519e1a04fce2225946ef": {
+      "kind": "video",
+      "assetId": "99417ca2-7df5-4afd-98e7-5ab3a5d1e40b",
+      "name": "threat-modeling-thinking-like-an-attacker-defensively.mp4",
+      "at": "2026-12-03T20:48:00.973Z"
+    },
+    "a64549f544fc75f47f3da704d1c99c2ad3d117370d2b5c0ec6b16e4334dd8a51": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/31fd0d19-6530-4fc1-9d31-8bfd3d27d76b/threat-modeling-thinking-like-an-attacker-defensively-slides.pdf",
+      "name": "threat-modeling-thinking-like-an-attacker-defensively-slides.pdf",
+      "at": "2026-12-03T20:48:02.001Z"
+    },
+    "16ef76d0f5bfc40aee611824fd15a876a2a006886f4501a08af6328c22ef3966": {
+      "kind": "video",
+      "assetId": "be2d955a-dd00-4bc1-8659-a02fe4404b87",
+      "name": "sbom-and-vex-knowing-whats-inside-and-what-really-affects-you.mp4",
+      "at": "2026-12-03T20:48:15.668Z"
+    },
+    "5320caa5b346dd3d8d17be03a919c6139b049412ceb271465e7d6006e85be90b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/f6451ea0-2329-4be2-964a-2d1964b46f06/sbom-and-vex-knowing-whats-inside-and-what-really-affects-you-slides.pdf",
+      "name": "sbom-and-vex-knowing-whats-inside-and-what-really-affects-you-slides.pdf",
+      "at": "2026-12-03T20:48:16.716Z"
+    },
+    "c4191db861497a9e59e671d01da57c3de13376fd26351c2a1059f0314c3f3472": {
+      "kind": "video",
+      "assetId": "24024e11-2c94-4a4e-875c-4d179f715e32",
+      "name": "the-container-attack-surface.mp4",
+      "at": "2026-12-03T20:48:35.186Z"
+    },
+    "e32934718e899d90e030f7331f821480291c012a63d08bd7f0e108adc97704cb": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/58abc639-7b56-4954-82b4-a3a9a0b50e42/the-container-attack-surface-slides.pdf",
+      "name": "the-container-attack-surface-slides.pdf",
+      "at": "2026-12-03T20:48:36.179Z"
+    },
+    "d760e75170e45f8aba0f18b7febd464a66d2f22e4d6bae017d2a17bb49911c5f": {
+      "kind": "video",
+      "assetId": "f9b6dd86-05ab-4346-8404-0741bb4460b7",
+      "name": "secrets-and-their-lifecycle.mp4",
+      "at": "2026-12-03T20:48:52.308Z"
+    },
+    "22c41693b13ac79654a3a8967a84f1a52b0cce9778bca7a27ac9d28f10f5558a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/e183c189-cc7f-44fe-9b20-c7d582f9766b/secrets-and-their-lifecycle-slides.pdf",
+      "name": "secrets-and-their-lifecycle-slides.pdf",
+      "at": "2026-12-03T20:48:53.712Z"
+    },
+    "9f5ec56b9093aca07555a2adb10056df2c9104c710e87f5cdcb97c07cef2be35": {
+      "kind": "video",
+      "assetId": "c89a9a1d-d5d5-465a-be2d-7880214eb849",
+      "name": "central-storage-short-lived-credentials-and-rotation.mp4",
+      "at": "2026-12-03T20:49:11.111Z"
+    },
+    "029631fa9e591b911210fd9e0ef31c7c6d5acaa51ba073bab7ab3dc17d62cf04": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/3d2225b9-882d-4a19-865f-e081df5012f0/central-storage-short-lived-credentials-and-rotation-slides.pdf",
+      "name": "central-storage-short-lived-credentials-and-rotation-slides.pdf",
+      "at": "2026-12-03T20:49:12.227Z"
+    },
+    "dbc411e4469f71d488c56c56989661de95378b8ff8e78cb2adba8d919e8554fd": {
+      "kind": "video",
+      "assetId": "867e51f2-e122-4c10-b20a-286dc4801f7d",
+      "name": "production-architecture-ha-auto-unseal-and-kubernetes-auth.mp4",
+      "at": "2026-12-03T20:58:11.623Z"
+    },
+    "b3b6f9121f35f83ee4ce2b93b8a39e53015f44ed4bd8f49a55dcb6c8568d407f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/8333c417-ba97-4ff6-a978-af0dd7b556c8/production-architecture-ha-auto-unseal-and-kubernetes-auth-slides.pdf",
+      "name": "production-architecture-ha-auto-unseal-and-kubernetes-auth-slides.pdf",
+      "at": "2026-12-03T20:58:12.627Z"
     }
   },
   "courseId": "2c46ad54-474e-428c-978e-7b095fe0118c",
@@ -529,7 +635,15 @@
     "382a10ab-7515-484a-92bc-bb49c8b02430": "726fc207272c7651255f8e47519042ca3c6ebb6f1ea641c069c7f8f6d1f79fa0",
     "3fa58f99-d843-4b78-9e54-6c38380ff33b": "c9a4dbaba73497776b77a476c968fbf2ae688dd6572a495d9dc8b2b27d4e5b90",
     "88442e3b-1138-4bbc-83fc-09e707365486": "6c2d16a7569a1b7a88e43ddfdb0bf72e5c291558c2cc03d937e4d377c9e370e5",
-    "d92ea84a-8aa6-47d4-b635-ad20c3f9179b": "46fcd47daeddc89c06b4484d462c50d91f7af71d23f82eb7e8674c8012a467f1"
+    "d92ea84a-8aa6-47d4-b635-ad20c3f9179b": "46fcd47daeddc89c06b4484d462c50d91f7af71d23f82eb7e8674c8012a467f1",
+    "707bc3d6-978f-4886-a56a-8beac413c26f": "2406624492801993e9b97b289ba5438a4cb61e65c6a44c0213ce9c4ffbf4cf5e",
+    "80a562d8-fd30-49ab-9a00-5401be10d1bd": "593520f31714fb2d851bd461e82b30d3ae0acfdb115ece9c2672b5143ba902af",
+    "99417ca2-7df5-4afd-98e7-5ab3a5d1e40b": "18b166af9d917bc26f2bcc6b1524c61f16ed23e63d7cd266dd9b568e3260c852",
+    "be2d955a-dd00-4bc1-8659-a02fe4404b87": "1bcc9ab98832d6cf97b06da8730dc231981092d06407140f6f69df6e3b5cfad0",
+    "24024e11-2c94-4a4e-875c-4d179f715e32": "a4afb7d1245209221fc47e6a0e955837a720a36a130bf1e3e5859cf2028c708f",
+    "f9b6dd86-05ab-4346-8404-0741bb4460b7": "f892c850f8638dcf5ad1ed018f15133a01fd9ac4c21777f1b3a6c83066a66b25",
+    "c89a9a1d-d5d5-465a-be2d-7880214eb849": "0ae1db935045cdc9e110df7e023bdc69744aaa3724be2cf6bdffd2d9f6c66886",
+    "867e51f2-e122-4c10-b20a-286dc4801f7d": "823c381ac9c78803da09c5e417e08449a396a49b46d5a6bf883dc40cc0185c47"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
@@ -547,20 +661,25 @@
     "40-devsecops-shared/03-dso-scoreboard#slides": "e8673c73f454ff978594a89f04469fbd1187ff7cff124481aeb087957e1ff7a5",
     "40-devsecops-shared/03-dso-scoreboard#labs": "8f2157ac4afb74ee5593cf627dc22dda04304d937bab8660c2c0e0dd398a6f61",
     "40-devsecops-shared/31-dso-sast-explained#slides": "e6f0abb4e13893aac6ea6542bdb3cf6f287c84ce3fac75868bda730bbb01b2d4",
-    "40-devsecops-shared/42-dso-container-attack-surface#slides": "f4a9661180c11bd64598e2b3d0e8c38a37817f01db7fe4700563b51ba23450a7",
-    "40-devsecops-shared/05-dso-devops-vs-devsecops#slides": "5c84200bfa4d10fc78d2132befd6af266af2c926a2b08ba48efe3d5b2f1b0397",
+    "40-devsecops-shared/42-dso-container-attack-surface#slides": "e32934718e899d90e030f7331f821480291c012a63d08bd7f0e108adc97704cb",
+    "40-devsecops-shared/05-dso-devops-vs-devsecops#slides": "eb60bc1ed24075d1483370541ce4973afc5b9ba2d62a5dbb9a9672d7e30e58dc",
     "40-devsecops-shared/06-dso-secure-sdlc#slides": "9d506e29f5114957e4cb22666ac0655f614236677842abff23ed368a778efbcf",
     "40-devsecops-shared/07-dso-cia-defense-zero-trust#slides": "430a3ab3c8524ded7918b885877950129d5d7fb151e6adc05b0eb5fa8ec0f971",
     "40-devsecops-shared/08-dso-who-owns-what#slides": "4f8d1980d15b19f23d10de7a0f3797d7d77a88ef843aabf57de494084ea2cd14",
-    "40-devsecops-shared/10-dso-threat-modeling-intro#slides": "1409ad0093a08ef7c552c9a11b6011698a5363233ddd7dba37e791aa73248435",
+    "40-devsecops-shared/10-dso-threat-modeling-intro#slides": "a64549f544fc75f47f3da704d1c99c2ad3d117370d2b5c0ec6b16e4334dd8a51",
     "40-devsecops-shared/13-dso-threats-to-backlog#slides": "28b03fbb241e3ccd1ebc680b1816062cb263a274dbb0fd834f62950b40d0bf3e",
     "40-devsecops-shared/14-dso-cve-cwe-cvss-epss#slides": "2dac9c69d9bd29abab46ba105f985f7272cec47f5bf289a8de2b9d6704623d18",
     "40-devsecops-shared/15-dso-scanner-map#slides": "6829236303d5be2fea1b63aedfd63aa910f0accfb46b077d6d515967a0978ad3",
-    "40-devsecops-shared/16-dso-sbom-vex#slides": "4f4c909abdf75f8806aaa05d25a392bb67cdfd5f26a1ebfda267e7b5dad6fe66",
+    "40-devsecops-shared/16-dso-sbom-vex#slides": "5320caa5b346dd3d8d17be03a919c6139b049412ceb271465e7d6006e85be90b",
     "40-devsecops-shared/17-dso-frameworks#slides": "9086d2b32ad88a418654568f5bc2a116f7883e4355f34ff89a84b686b318e39c",
     "40-devsecops-shared/18-dso-gates-exceptions#slides": "19dfe616092060b9314281725636b8401db04ae69352324a981f96811ca927ce",
     "40-devsecops-shared/19-dso-owasp-top10-tour#slides": "0f9ad311cd96e6327edc3c6649d42a72d28a60718924d00f29d1a7ead1d7f547",
-    "40-devsecops-shared/36-dso-dependency-risks#slides": "e915ec49d21202a7bff67ae9a0cd21cceeefd8ae8e784a3c8206afced94b5b7e"
+    "40-devsecops-shared/36-dso-dependency-risks#slides": "e915ec49d21202a7bff67ae9a0cd21cceeefd8ae8e784a3c8206afced94b5b7e",
+    "40-devsecops-shared/04-dso-working-safely#slides": "69b5307f65f629c48689198d8bfcda7de804479d33ca7708e3b748ea46b094ed",
+    "40-devsecops-shared/04-dso-working-safely#labs": "0f7207417cf26c5e5d56ba9b768fca211c54cf368e1e021a6f479bdb1d2b6ec7",
+    "40-devsecops-shared/49-dso-what-secrets-are#slides": "22c41693b13ac79654a3a8967a84f1a52b0cce9778bca7a27ac9d28f10f5558a",
+    "40-devsecops-shared/51-dso-central-short-lived#slides": "029631fa9e591b911210fd9e0ef31c7c6d5acaa51ba073bab7ab3dc17d62cf04",
+    "40-devsecops-shared/64-dso-production-architecture#slides": "b3b6f9121f35f83ee4ce2b93b8a39e53015f44ed4bd8f49a55dcb6c8568d407f"
   },
   "quizFiles": {
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
@@ -572,11 +691,11 @@
     "40-devsecops-shared/01-dso-meet-shopstack": "ad4b4d73701b69bf61c265587d4dc552b2ccebd552582c335023d40e4bb64afd",
     "40-devsecops-shared/03-dso-scoreboard": "35c200a808edeeac770cf83f886ba538d4b3d46c1960f0082ef07f400ef5af0a",
     "40-devsecops-shared/31-dso-sast-explained": "e9404b7e5bfcde0a7a0b4302c5ab40300e80c046356b4f2c2f0a6958028b9f12",
-    "40-devsecops-shared/42-dso-container-attack-surface": "81d973776c210714d4adfffda28b5e2434506b685d34ab85b17f477630a70d45",
+    "40-devsecops-shared/42-dso-container-attack-surface": "b4ea659b6b7d6d047998c29f473e2af1988d587c9e619386240174190a871881",
     "40-devsecops-shared/05-dso-devops-vs-devsecops": "1bb6f4f68e5e48cfc48b593048469bfb9b5de02fb4ea64b4972d530e0b232c0f",
     "40-devsecops-shared/06-dso-secure-sdlc": "2be68a999cbaf42cb3d89a9885e31969566375309cc5c738d2d33545da433ec0",
     "40-devsecops-shared/07-dso-cia-defense-zero-trust": "a328575347ed165089c4c44ea49712f27cfeda2cd4a89d234c6811dd033da16a",
-    "40-devsecops-shared/08-dso-who-owns-what": "61e4589f26d8dcb310a8b7fe0202d5348f24523eb1b080c827986f422285fee1",
+    "40-devsecops-shared/08-dso-who-owns-what": "395a675db86df01c6cf5f4fa5b670ed4e512dfb9548b680676a93b4943a67a3d",
     "40-devsecops-shared/10-dso-threat-modeling-intro": "aef719baf15acc74ee28acf309016474c8ff0a5fadc0f8cbd7156dd2ceebf683",
     "40-devsecops-shared/13-dso-threats-to-backlog": "ce5c11b183ae376033711811bfb070e4fcbbdb461bc2c6c36bec0df8355e6974",
     "40-devsecops-shared/14-dso-cve-cwe-cvss-epss": "b0825e205ad6be669d747d339fd718ad11216b04bc7731b1d63ae8e565c30741",
@@ -585,6 +704,10 @@
     "40-devsecops-shared/17-dso-frameworks": "9dd87645e2f343a145c0c46978b36e20cbf47646c5dee2872e1dcbdc73856c30",
     "40-devsecops-shared/18-dso-gates-exceptions": "134b3bbfb06ffa690084da45f1462c28e7409df6962b33556f922c8e5a9a4f7c",
     "40-devsecops-shared/19-dso-owasp-top10-tour": "1e0584f20d23b5b34c19c581840708f8e46b9f7bbd6646d72f2d54f077f9bdb2",
-    "40-devsecops-shared/36-dso-dependency-risks": "31ecc4cc564741339b1dc431f4adfee2f958cb4b65a0abb3a991cd5f0ddf007d"
+    "40-devsecops-shared/36-dso-dependency-risks": "31ecc4cc564741339b1dc431f4adfee2f958cb4b65a0abb3a991cd5f0ddf007d",
+    "40-devsecops-shared/04-dso-working-safely": "29581124fd0119ad78c1816d15cba0c2dbfe93f455b6877cf1501c2871a19a69",
+    "40-devsecops-shared/49-dso-what-secrets-are": "f6711d0b72050c811b1f185077b823489f223082a60773e8cecb14bf01f90254",
+    "40-devsecops-shared/51-dso-central-short-lived": "93cb766015cf651e69f496713cbd608c6466beaa9e1f1c9f7190dac353262dd2",
+    "40-devsecops-shared/64-dso-production-architecture": "7f6c9b1464644aaf942e97ce07dfe8e1e92d322fae93a8c811c100d62aa3c1de"
   }
 }

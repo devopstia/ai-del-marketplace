@@ -148,7 +148,11 @@
     "26-llmops/10-llmops-10-observability-langfuse-otel": "0a9bd400-a3d0-49b6-9b56-44e81346e39c",
     "26-llmops/15-llmops-15-cost-reliability-litellm": "4c578b0e-44bc-44db-823c-32850d75f241",
     "26-llmops/13-llmops-13-secure-llm-app": "56db9edd-c9a6-4f58-88ec-30a2d266da3a",
-    "26-llmops/11-llmops-11-bedrock-cloudwatch": "57ad18ba-938b-4f36-a786-0affe8922c12"
+    "26-llmops/11-llmops-11-bedrock-cloudwatch": "57ad18ba-938b-4f36-a786-0affe8922c12",
+    "43-aiops-shared/04-aio-working-safely": "929adcad-72e1-414c-a3b3-03a02971eab4",
+    "43-aiops-shared/05-aio-ai-sre": "c824e85d-c513-4310-8563-ea98c17b9c81",
+    "43-aiops-shared/16-aio-quotas-throttling": "e1d674c4-b152-4e5d-9977-d881f3cb1d8b",
+    "43-aiops-shared/17-aio-cost-review": "4a862b77-10c1-403b-8b72-48b335d59b71"
   },
   "articles": {},
   "files": {
@@ -241,6 +245,54 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/2afb8f27-7e26-4c88-9fc1-89613025b9ff/monitor-bedrock-apps-with-cloudwatch-invocations-tokens-latency-alarms-and-cost-lab.zip",
       "name": "monitor-bedrock-apps-with-cloudwatch-invocations-tokens-latency-alarms-and-cost-lab.zip",
       "at": "2026-12-03T12:08:57.683Z"
+    },
+    "fc0e1c1ca2c3b831a5ab2adaebac810ca265c46870f654f874bc228b33e0b18d": {
+      "kind": "video",
+      "assetId": "f647f7ca-c9f9-424f-9744-9b40b402cec6",
+      "name": "working-safely-with-ai-systems-data-keys-cost-and-people.mp4",
+      "at": "2026-12-03T20:50:42.499Z"
+    },
+    "f0e0d91ec621210b04ff4410704611cd50975712342127c28042944b8d2bbb3c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/0d9139fe-1f1a-4889-8a98-8af78999b2bd/working-safely-with-ai-systems-data-keys-cost-and-people-slides.pdf",
+      "name": "working-safely-with-ai-systems-data-keys-cost-and-people-slides.pdf",
+      "at": "2026-12-03T20:50:43.591Z"
+    },
+    "76995cf1b7088be0f464aca8b8bb121a4d8889ec798b322344035da22e36ba19": {
+      "kind": "video",
+      "assetId": "ed158e5c-b1c8-4128-99e9-3366aca4272a",
+      "name": "sre-for-ai-systems-slis-and-slos-for-quality-latency-and-cost.mp4",
+      "at": "2026-12-03T20:51:07.649Z"
+    },
+    "2e4dfbd680f868096c1c187f84a99f2d7e91a27bf0813ccf7390beefbb0e0432": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/147537bd-6fa1-4a37-b40d-fe1985a4cf6f/sre-for-ai-systems-slis-and-slos-for-quality-latency-and-cost-slides.pdf",
+      "name": "sre-for-ai-systems-slis-and-slos-for-quality-latency-and-cost-slides.pdf",
+      "at": "2026-12-03T20:51:08.777Z"
+    },
+    "418656e3abca95ef70c1d3046bc75ad912c6c67f926ee4fd8683471ad7ba7541": {
+      "kind": "video",
+      "assetId": "b893c6a4-c255-4927-b14e-bb5e11781a9a",
+      "name": "quotas-throttling-and-capacity-planning.mp4",
+      "at": "2026-12-03T20:51:40.257Z"
+    },
+    "b8c4353d5c5af06fe49d65f223ac81333ab8b3d2f2a894d99c5e3680da199614": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/f864d876-4e6f-4919-835f-6ad44b5d471b/quotas-throttling-and-capacity-planning-slides.pdf",
+      "name": "quotas-throttling-and-capacity-planning-slides.pdf",
+      "at": "2026-12-03T20:51:41.354Z"
+    },
+    "93ccedafe5638d7fe592b95194ad3136e35a166ddf5f2b27204aab229af3d728": {
+      "kind": "video",
+      "assetId": "0ac817f9-5ae5-437d-adb2-2fc004f801ee",
+      "name": "monthly-ai-cost-review-from-bill-to-actions.mp4",
+      "at": "2026-12-03T20:51:55.947Z"
+    },
+    "a140e339d8be6687eb39763af136a6b4b0164b5f79b450b8a9732390a445e5cb": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/fe2f09bf-f649-4c78-8777-94929c755e22/monthly-ai-cost-review-from-bill-to-actions-slides.pdf",
+      "name": "monthly-ai-cost-review-from-bill-to-actions-slides.pdf",
+      "at": "2026-12-03T20:51:56.986Z"
     }
   },
   "courseId": "467611f7-2202-4cc3-a8a5-af697b9acd4f",
@@ -269,7 +321,11 @@
     "7eb1e823-2cbd-44cb-8d0b-d0da7e254421": "79d428f7256722aecacf2fc667af63d745004df6bdbc966a7ebb52aed532075a",
     "54779907-7e58-4f8a-9cb5-958f57b4a75b": "365010e984a5bd91bb25892a81b62a4777de1add9b749fbc172cb0650e7fbef4",
     "9b787281-3409-4cc5-83ae-aff0dfee3aba": "4560c14d1b515d7f6e2e7f9960921fce67b8c5443ca93da40b04385c84380785",
-    "ce22cc07-5543-4e2a-9ffc-29051a9b8009": "154698051ce0495a1a023f761cec338b649dda84451e75bb5beb20c2b1c33fa8"
+    "ce22cc07-5543-4e2a-9ffc-29051a9b8009": "154698051ce0495a1a023f761cec338b649dda84451e75bb5beb20c2b1c33fa8",
+    "f647f7ca-c9f9-424f-9744-9b40b402cec6": "56ca6198a87b21990eff8773b229b4df0c1603b2e964820a2ef32bd8bcd19989",
+    "ed158e5c-b1c8-4128-99e9-3366aca4272a": "e6b6bd360582b85d142810ba761e14cf4070c2d322d895994c6885af1a3502fd",
+    "b893c6a4-c255-4927-b14e-bb5e11781a9a": "fb126cbda48e5da2d1b78828795c4fea0578e27793389519aa3ff78bce65347f",
+    "0ac817f9-5ae5-437d-adb2-2fc004f801ee": "09db75ebcf2b51901a0990a730058e62234b8dafbe0b35dda35902f47324cf64"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -311,7 +367,11 @@
     "26-llmops/13-llmops-13-secure-llm-app#slides": "8bd4930eba7978cb17c77a7de28a5e1663ab5f65be605be5334faa813ce0081e",
     "26-llmops/13-llmops-13-secure-llm-app#labs": "df257bbb9a9b4ddf5a593a5e7149dc8427888d395add508dc4181a2957fa75f9",
     "26-llmops/11-llmops-11-bedrock-cloudwatch#slides": "9d862c1cef5867ac991071fa0e622bc71829e687d8965d7d99bceb8b54cb190e",
-    "26-llmops/11-llmops-11-bedrock-cloudwatch#labs": "f08897085ac32610474969c6ea7a98edaabb2cf35e1f1df34e056b0d5e21e5a6"
+    "26-llmops/11-llmops-11-bedrock-cloudwatch#labs": "f08897085ac32610474969c6ea7a98edaabb2cf35e1f1df34e056b0d5e21e5a6",
+    "43-aiops-shared/04-aio-working-safely#slides": "f0e0d91ec621210b04ff4410704611cd50975712342127c28042944b8d2bbb3c",
+    "43-aiops-shared/05-aio-ai-sre#slides": "2e4dfbd680f868096c1c187f84a99f2d7e91a27bf0813ccf7390beefbb0e0432",
+    "43-aiops-shared/16-aio-quotas-throttling#slides": "b8c4353d5c5af06fe49d65f223ac81333ab8b3d2f2a894d99c5e3680da199614",
+    "43-aiops-shared/17-aio-cost-review#slides": "a140e339d8be6687eb39763af136a6b4b0164b5f79b450b8a9732390a445e5cb"
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -337,6 +397,10 @@
     "26-llmops/10-llmops-10-observability-langfuse-otel": "ae6376a747009a842235cb59055f01bfed5237469f4b4b2959d4fb213b3f40db",
     "26-llmops/15-llmops-15-cost-reliability-litellm": "a2c6a322e63811d83d0980022c5f0cb5de9d7e3312600f1a160697d87099f6a1",
     "26-llmops/13-llmops-13-secure-llm-app": "881aaebb790833775d8fdcfabe30ca1021be5847bab318181132bb2da02cf884",
-    "26-llmops/11-llmops-11-bedrock-cloudwatch": "e8f3728d5e5975a5c2128c4df792f2c71ca6f042a91ded6269e1cab37f80c712"
+    "26-llmops/11-llmops-11-bedrock-cloudwatch": "e8f3728d5e5975a5c2128c4df792f2c71ca6f042a91ded6269e1cab37f80c712",
+    "43-aiops-shared/04-aio-working-safely": "664b8aeec57836b40822e1d5294246dfb056945fab1f8e75b45853d81792ea5d",
+    "43-aiops-shared/05-aio-ai-sre": "0d558b362e19967eafc6349f39b46dc304e829bf0c6800426d636679e153a371",
+    "43-aiops-shared/16-aio-quotas-throttling": "e57fe278179f8d33dd8017879bb2844a69420d6b0f64eec3562f0457ff8142d4",
+    "43-aiops-shared/17-aio-cost-review": "3a27cd20328cf9c2243347e8cd941f4c10c278a7cbd434853d6e98532ce7e585"
   }
 }

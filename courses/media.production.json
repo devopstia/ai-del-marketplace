@@ -6217,6 +6217,270 @@
       "courses": [
         "ai-for-devops-azure"
       ]
+    },
+    "55243bf2e32d5bfc40916729e2c6c624bf6ad9046228906acc6a1802c4aaf7b6": {
+      "kind": "video",
+      "assetId": "707bc3d6-978f-4886-a56a-8beac413c26f",
+      "name": "working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input.mp4",
+      "at": "2026-12-03T20:47:28.203Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "69b5307f65f629c48689198d8bfcda7de804479d33ca7708e3b748ea46b094ed": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/5787070c-6657-466b-aa6a-c4680b9c5842/working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input-slides.pdf",
+      "name": "working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input-slides.pdf",
+      "at": "2026-12-03T20:47:29.246Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "0f7207417cf26c5e5d56ba9b768fca211c54cf368e1e021a6f479bdb1d2b6ec7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/628a02d0-0651-40bb-ae29-2a22287186b1/working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input-lab.zip",
+      "name": "working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input-lab.zip",
+      "at": "2026-12-03T20:47:29.577Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "1cd919bae795932a1b28ff31e855112cd8c15b7853430253f0656a53b38942ed": {
+      "kind": "video",
+      "assetId": "80a562d8-fd30-49ab-9a00-5401be10d1bd",
+      "name": "devops-and-devsecops-what-changes-and-why.mp4",
+      "at": "2026-12-03T20:47:45.748Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "eb60bc1ed24075d1483370541ce4973afc5b9ba2d62a5dbb9a9672d7e30e58dc": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/731cd492-5245-41c7-bd10-34daacbabc37/devops-and-devsecops-what-changes-and-why-slides.pdf",
+      "name": "devops-and-devsecops-what-changes-and-why-slides.pdf",
+      "at": "2026-12-03T20:47:46.722Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "e5446085474b379ddd0f54e0e9d2a39179aba3a808b0519e1a04fce2225946ef": {
+      "kind": "video",
+      "assetId": "99417ca2-7df5-4afd-98e7-5ab3a5d1e40b",
+      "name": "threat-modeling-thinking-like-an-attacker-defensively.mp4",
+      "at": "2026-12-03T20:48:00.976Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "a64549f544fc75f47f3da704d1c99c2ad3d117370d2b5c0ec6b16e4334dd8a51": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/31fd0d19-6530-4fc1-9d31-8bfd3d27d76b/threat-modeling-thinking-like-an-attacker-defensively-slides.pdf",
+      "name": "threat-modeling-thinking-like-an-attacker-defensively-slides.pdf",
+      "at": "2026-12-03T20:48:02.004Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "16ef76d0f5bfc40aee611824fd15a876a2a006886f4501a08af6328c22ef3966": {
+      "kind": "video",
+      "assetId": "be2d955a-dd00-4bc1-8659-a02fe4404b87",
+      "name": "sbom-and-vex-knowing-whats-inside-and-what-really-affects-you.mp4",
+      "at": "2026-12-03T20:48:15.674Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "5320caa5b346dd3d8d17be03a919c6139b049412ceb271465e7d6006e85be90b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/f6451ea0-2329-4be2-964a-2d1964b46f06/sbom-and-vex-knowing-whats-inside-and-what-really-affects-you-slides.pdf",
+      "name": "sbom-and-vex-knowing-whats-inside-and-what-really-affects-you-slides.pdf",
+      "at": "2026-12-03T20:48:16.720Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "c4191db861497a9e59e671d01da57c3de13376fd26351c2a1059f0314c3f3472": {
+      "kind": "video",
+      "assetId": "24024e11-2c94-4a4e-875c-4d179f715e32",
+      "name": "the-container-attack-surface.mp4",
+      "at": "2026-12-03T20:48:35.192Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "e32934718e899d90e030f7331f821480291c012a63d08bd7f0e108adc97704cb": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/58abc639-7b56-4954-82b4-a3a9a0b50e42/the-container-attack-surface-slides.pdf",
+      "name": "the-container-attack-surface-slides.pdf",
+      "at": "2026-12-03T20:48:36.184Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "d760e75170e45f8aba0f18b7febd464a66d2f22e4d6bae017d2a17bb49911c5f": {
+      "kind": "video",
+      "assetId": "f9b6dd86-05ab-4346-8404-0741bb4460b7",
+      "name": "secrets-and-their-lifecycle.mp4",
+      "at": "2026-12-03T20:48:52.313Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "22c41693b13ac79654a3a8967a84f1a52b0cce9778bca7a27ac9d28f10f5558a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/e183c189-cc7f-44fe-9b20-c7d582f9766b/secrets-and-their-lifecycle-slides.pdf",
+      "name": "secrets-and-their-lifecycle-slides.pdf",
+      "at": "2026-12-03T20:48:53.718Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "9f5ec56b9093aca07555a2adb10056df2c9104c710e87f5cdcb97c07cef2be35": {
+      "kind": "video",
+      "assetId": "c89a9a1d-d5d5-465a-be2d-7880214eb849",
+      "name": "central-storage-short-lived-credentials-and-rotation.mp4",
+      "at": "2026-12-03T20:49:11.119Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "029631fa9e591b911210fd9e0ef31c7c6d5acaa51ba073bab7ab3dc17d62cf04": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/3d2225b9-882d-4a19-865f-e081df5012f0/central-storage-short-lived-credentials-and-rotation-slides.pdf",
+      "name": "central-storage-short-lived-credentials-and-rotation-slides.pdf",
+      "at": "2026-12-03T20:49:12.231Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "fc0e1c1ca2c3b831a5ab2adaebac810ca265c46870f654f874bc228b33e0b18d": {
+      "kind": "video",
+      "assetId": "f647f7ca-c9f9-424f-9744-9b40b402cec6",
+      "name": "working-safely-with-ai-systems-data-keys-cost-and-people.mp4",
+      "at": "2026-12-03T20:50:42.503Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "f0e0d91ec621210b04ff4410704611cd50975712342127c28042944b8d2bbb3c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/0d9139fe-1f1a-4889-8a98-8af78999b2bd/working-safely-with-ai-systems-data-keys-cost-and-people-slides.pdf",
+      "name": "working-safely-with-ai-systems-data-keys-cost-and-people-slides.pdf",
+      "at": "2026-12-03T20:50:43.594Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "76995cf1b7088be0f464aca8b8bb121a4d8889ec798b322344035da22e36ba19": {
+      "kind": "video",
+      "assetId": "ed158e5c-b1c8-4128-99e9-3366aca4272a",
+      "name": "sre-for-ai-systems-slis-and-slos-for-quality-latency-and-cost.mp4",
+      "at": "2026-12-03T20:51:07.656Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "observability-sre-masterclass"
+      ],
+      "status": "ready"
+    },
+    "2e4dfbd680f868096c1c187f84a99f2d7e91a27bf0813ccf7390beefbb0e0432": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/147537bd-6fa1-4a37-b40d-fe1985a4cf6f/sre-for-ai-systems-slis-and-slos-for-quality-latency-and-cost-slides.pdf",
+      "name": "sre-for-ai-systems-slis-and-slos-for-quality-latency-and-cost-slides.pdf",
+      "at": "2026-12-03T20:51:08.783Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "observability-sre-masterclass"
+      ]
+    },
+    "418656e3abca95ef70c1d3046bc75ad912c6c67f926ee4fd8683471ad7ba7541": {
+      "kind": "video",
+      "assetId": "b893c6a4-c255-4927-b14e-bb5e11781a9a",
+      "name": "quotas-throttling-and-capacity-planning.mp4",
+      "at": "2026-12-03T20:51:40.267Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "b8c4353d5c5af06fe49d65f223ac81333ab8b3d2f2a894d99c5e3680da199614": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/f864d876-4e6f-4919-835f-6ad44b5d471b/quotas-throttling-and-capacity-planning-slides.pdf",
+      "name": "quotas-throttling-and-capacity-planning-slides.pdf",
+      "at": "2026-12-03T20:51:41.364Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "93ccedafe5638d7fe592b95194ad3136e35a166ddf5f2b27204aab229af3d728": {
+      "kind": "video",
+      "assetId": "0ac817f9-5ae5-437d-adb2-2fc004f801ee",
+      "name": "monthly-ai-cost-review-from-bill-to-actions.mp4",
+      "at": "2026-12-03T20:51:55.951Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "a140e339d8be6687eb39763af136a6b4b0164b5f79b450b8a9732390a445e5cb": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/fe2f09bf-f649-4c78-8777-94929c755e22/monthly-ai-cost-review-from-bill-to-actions-slides.pdf",
+      "name": "monthly-ai-cost-review-from-bill-to-actions-slides.pdf",
+      "at": "2026-12-03T20:51:56.993Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "dbc411e4469f71d488c56c56989661de95378b8ff8e78cb2adba8d919e8554fd": {
+      "kind": "video",
+      "assetId": "867e51f2-e122-4c10-b20a-286dc4801f7d",
+      "name": "production-architecture-ha-auto-unseal-and-kubernetes-auth.mp4",
+      "at": "2026-12-03T20:58:11.627Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "b3b6f9121f35f83ee4ce2b93b8a39e53015f44ed4bd8f49a55dcb6c8568d407f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/8333c417-ba97-4ff6-a978-af0dd7b556c8/production-architecture-ha-auto-unseal-and-kubernetes-auth-slides.pdf",
+      "name": "production-architecture-ha-auto-unseal-and-kubernetes-auth-slides.pdf",
+      "at": "2026-12-03T20:58:12.649Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
     }
   }
 }
