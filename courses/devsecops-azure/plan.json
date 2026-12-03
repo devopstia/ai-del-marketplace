@@ -406,7 +406,7 @@
           "folder": "40-devsecops-shared/42-dso-container-attack-surface",
           "title": "The container attack surface",
           "summary": "Explain what isolation containers do and don't give. Root in a container vs on the host, shown safely in the lab.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/43-dso-secure-dockerfile",
