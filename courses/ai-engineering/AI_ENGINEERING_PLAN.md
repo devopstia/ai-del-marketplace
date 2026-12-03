@@ -139,3 +139,5 @@ course 01 pilot lessons once the current paid backlog allows (CONTENT_REQUESTS).
   Shortened titles proposed for 04 ("AI Agent Engineering & Orchestration: From Beginner to Production Expert") and 05
   ("AI-Powered Full-Stack Development: For DevOps Engineers, Beginner to Production") so covers never show "…".
 - Course 01 lesson list drafted: CURRICULUM_01_PROMPT_ENGINEERING.md (14 modules, 58 lessons + welcome, pilots 2.3 and 14.3).
+- **Covers approved by the owner (2026-12-02):** "This looks good" (night blueprint `blueprint-ai-prompt|tools|orchestration|fullstack`,
+  shortened titles for 04 and 05). Cover code on `feat/ai-eng-covers` waits for a release with the owner's OK.
