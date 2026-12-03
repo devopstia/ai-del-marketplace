@@ -121,3 +121,14 @@ batches of 3–5 lessons. Each is listed as Coming soon with its full curriculum
 - D4 Course 05 stack: one stack, Next.js full stack in TypeScript (recommended) or Python FastAPI back-end + React.
 - D5 New category "AI Engineering" and the career path.
 - D6 No new free course; each course has 3–5 free previews (the free Introduction to AI Agents & CLI Tools stays).
+
+## 7. Owner approval (2026-12-02)
+
+Owner: "look good. go with any recommendation" (plan page https://claude.ai/artifact/DZczRxpmGXAayq8bAQTH7W).
+Approved: D1 right-sized scope · D2 prices 01 $49.99, 03 $39.99, 04 $59.99, 05 $59.99 (02 $29.99) · D3 after the
+current paid backlog, course 01 first · D4 Next.js full stack in TypeScript for course 05 · D5 new "AI Engineering"
+category and career path · D6 no new free course (3–5 previews each).
+
+Next: (1) covers for 01, 03, 04, 05 rendered with the cover code and shown to the owner for approval (rule 17);
+(2) full lesson lists and plan.json per course; (3) Coming soon listing after the covers are approved; (4) video team:
+course 01 pilot lessons once the current paid backlog allows (CONTENT_REQUESTS).

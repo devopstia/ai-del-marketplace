@@ -3883,3 +3883,8 @@ Plan: `courses/ai-agents-cli/AGENTS_CLI_PLAN.md` (folders in LESSON_FOLDERS.md, 
 | note | several (owner review, rule 57) | 2026-12-02: owner "go with your recommendation". Accepted as delivered: R-1232-1 (Azure welcome grid), R-1233-1 (n8n welcome "next lesson", accurate in context), Security Fundamentals welcome "last lesson", R-1222-2 (tmux clear on camera; kit fix for new builds), R-1222-3 (long comment lines; width check for new builds), R-1219-1 (12a "40 tokens", self-consistent). Fix approved: AIF-C01 03 course map only (count 45, remove the non-existent "practice set per domain" promise), delivered in place. | — | 2026-12-02 | — | — | — |
 
 - 2026-12-02 · Owner decision (rule 57): R-1134-1 (AI-901 00 cert-and-audience, 3:08–3:22, "study guide next") and R-1137-1 (AI-901 03 course map, 1:06–1:50, checklist column ~22 px) **accepted as delivered**, no re-record ("those 2 videos looks good. please move on"). Video coordinator informed.
+
+- 2026-12-02 · **AI Engineering path approved** (courses/ai-engineering/AI_ENGINEERING_PLAN.md): 01 Prompt Engineering,
+  03 Agent Productivity, 04 Agent Engineering, 05 AI Full-Stack (02 = existing AI Agents & CLI). Production order: after
+  the current paid backlog, course 01 first with 2 pilot lessons (one beginner, one advanced) for owner review. Covers and
+  lesson lists come from the course agent first; no recording before the pilot lessons are specified.
