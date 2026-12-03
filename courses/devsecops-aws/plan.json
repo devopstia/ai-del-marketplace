@@ -184,7 +184,7 @@
           "folder": "40-devsecops-shared/16-dso-sbom-vex",
           "title": "SBOM and VEX: knowing what's inside and what really affects you",
           "summary": "Explain SBOM formats and how VEX reduces noise. One SBOM, one VEX statement, the scan result before and after.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/17-dso-frameworks",

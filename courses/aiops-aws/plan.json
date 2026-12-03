@@ -358,7 +358,7 @@
           "title": "Quotas, throttling and capacity planning",
           "summary": "Plan capacity against provider quotas. 429s under load; queue and back-off design.",
           "short": "Quotas, throttling and capacity planning",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "08-ai-production/21-r8-managed-or-self-hosted",
