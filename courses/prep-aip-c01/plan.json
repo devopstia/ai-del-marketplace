@@ -290,7 +290,7 @@
           "title": "Monitor Bedrock apps with CloudWatch: invocations, tokens, latency, alarms and cost",
           "summary": "Covers official objectives 4.3.1, 4.3.2, 4.3.3.",
           "short": "Monitor Bedrock apps with CloudWatch",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "48-prep-aip-c01/23-paip-genai-observability",

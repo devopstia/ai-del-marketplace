@@ -808,7 +808,7 @@
           "title": "Monitor Bedrock apps with CloudWatch: tokens, latency and cost",
           "summary": "Bedrock's CloudWatch metrics and invocation logging, a dashboard, an alarm on errors and token spikes, and cleanup.",
           "short": "Bedrock and CloudWatch",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "26-llmops/12-llmops-12-foundry-azure-monitor",

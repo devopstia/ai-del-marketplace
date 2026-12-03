@@ -255,7 +255,7 @@
           "title": "Monitor Bedrock apps with CloudWatch: invocations, tokens, latency, alarms and cost",
           "summary": "Monitor the cloud model. Dashboard and alarm on tokens and latency.",
           "short": "Monitor Bedrock apps with CloudWatch",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "44-aiops-aws/03-aia-managed-guardrails",
