@@ -161,7 +161,7 @@
           "folder": "40-devsecops-shared/13-dso-threats-to-backlog",
           "title": "From threats to backlog: security requirements and abuse cases",
           "summary": "Turn threats into tickets, requirements and tests. Three threats become user stories with acceptance tests.",
-          "planned": true
+          "planned": false
         }
       ]
     },
@@ -330,7 +330,7 @@
           "folder": "40-devsecops-shared/31-dso-sast-explained",
           "title": "SAST explained, and SonarQube editions compared",
           "summary": "Explain SAST and choose a SonarQube edition honestly. Community Build vs commercial editions table.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/32-dso-sonarqube-local",
@@ -365,7 +365,7 @@
           "folder": "40-devsecops-shared/36-dso-dependency-risks",
           "title": "Third-party risk, typosquatting and dependency confusion",
           "summary": "Explain how dependencies become attack paths. A typosquatted package name caught by review.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/37-dso-trivy-grype-fs",
