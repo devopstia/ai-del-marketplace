@@ -480,7 +480,7 @@
           "title": "AgentOps: what changes when AI can act",
           "summary": "Explain the new risks and controls for agents. Chatbot vs agent incidents compared.",
           "short": "AgentOps",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "05-agents-rag-ideas/20-s1-skill-based-agents",
