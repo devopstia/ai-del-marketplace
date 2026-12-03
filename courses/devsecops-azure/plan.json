@@ -196,7 +196,7 @@
           "folder": "40-devsecops-shared/18-dso-gates-exceptions",
           "title": "Security gates, exceptions and risk acceptance",
           "summary": "Design gates and a documented exception process. Exception record with owner and expiry.",
-          "planned": true
+          "planned": false
         }
       ]
     },
