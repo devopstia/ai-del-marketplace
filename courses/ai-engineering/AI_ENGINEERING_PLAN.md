@@ -132,3 +132,10 @@ category and career path · D6 no new free course (3–5 previews each).
 Next: (1) covers for 01, 03, 04, 05 rendered with the cover code and shown to the owner for approval (rule 17);
 (2) full lesson lists and plan.json per course; (3) Coming soon listing after the covers are approved; (4) video team:
 course 01 pilot lessons once the current paid backlog allows (CONTENT_REQUESTS).
+
+## 8. Progress (night of 2026-12-02)
+- Covers rendered with the cover code on branch `feat/ai-eng-covers` (del-release worktree /home/tia/work/del-aieng-covers,
+  commit ade1396; 74 cover tests pass; not released). Review page: https://claude.ai/artifact/JcS8zfZdmM4Ama6esYbVN2.
+  Shortened titles proposed for 04 ("AI Agent Engineering & Orchestration: From Beginner to Production Expert") and 05
+  ("AI-Powered Full-Stack Development: For DevOps Engineers, Beginner to Production") so covers never show "…".
+- Course 01 lesson list drafted: CURRICULUM_01_PROMPT_ENGINEERING.md (14 modules, 58 lessons + welcome, pilots 2.3 and 14.3).
