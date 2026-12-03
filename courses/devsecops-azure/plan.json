@@ -406,7 +406,7 @@
           "folder": "40-devsecops-shared/42-dso-container-attack-surface",
           "title": "The container attack surface",
           "summary": "Explain what isolation containers do and don't give. Root in a container vs on the host, shown safely in the lab.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/43-dso-secure-dockerfile",
@@ -453,7 +453,7 @@
           "folder": "40-devsecops-shared/49-dso-what-secrets-are",
           "title": "Secrets and their lifecycle",
           "summary": "Classify secrets and their lifecycle. ShopStack's secrets inventory.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/50-dso-env-base64",
