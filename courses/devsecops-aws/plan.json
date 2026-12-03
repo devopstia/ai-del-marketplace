@@ -97,7 +97,7 @@
           "folder": "40-devsecops-shared/04-dso-working-safely",
           "title": "Working safely: authorized labs, synthetic data and AI with sanitized input",
           "summary": "Follow the lab's legal and safety rules and the AI redaction habit. What we test and where; the redact script before any AI call.",
-          "planned": true
+          "planned": false
         }
       ]
     },
@@ -143,7 +143,7 @@
           "folder": "40-devsecops-shared/10-dso-threat-modeling-intro",
           "title": "Threat modeling: thinking like an attacker, defensively",
           "summary": "Explain why and when to threat model. Four questions: what are we building, what can go wrong, what do we do, did we do well.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/11-dso-data-flow-diagram",
