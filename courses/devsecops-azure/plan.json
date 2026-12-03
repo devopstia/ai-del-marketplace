@@ -178,7 +178,7 @@
           "folder": "40-devsecops-shared/15-dso-scanner-map",
           "title": "SAST, DAST, SCA, IaC and secret scanning: which finds what",
           "summary": "Choose the right scanner for each risk. Map each ShopStack finding to the scanner that catches it.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/16-dso-sbom-vex",
