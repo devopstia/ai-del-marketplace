@@ -407,4 +407,6 @@ Owner's follow-up the same day: **no CLI either**, not even read-only model call
 `cli/` or `terraform/` folders (AIF-C01 12a's on-screen `cli/compare.sh` is replaced by the comparison in the Bedrock console).
 Clarified by the owner: "Demos with real application is fine": real applications (SDK apps, chatbots, the AI-901
 apps) may be shown and shipped; only cloud **infrastructure** work and one-off commands must be done in the console.
+Owner decision Q-901-CLI-1 (2026-12-04): certification apps authenticate with the portal **key in `.env`**, not `az login`,
+so a certification course contains no CLI at all.
 (Video repository: AGENTS rule 62, video standards §16.)

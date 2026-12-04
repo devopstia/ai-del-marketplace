@@ -162,35 +162,35 @@
           "title": "Create and test a single agent in the Foundry portal, then a client app for it",
           "summary": "Covers official objectives 2.1.4, 2.1.5.",
           "short": "Create and test a single agent in the Fo",
-          "planned": false
+          "planned": true
         },
         {
           "folder": "47-prep-ai-901/10-p901-text-analysis-app",
           "title": "A lightweight text analysis app",
           "summary": "Covers official objectives 2.2.1.",
           "short": "A lightweight text analysis app",
-          "planned": false
+          "planned": true
         },
         {
           "folder": "47-prep-ai-901/11-p901-speech",
           "title": "Speech in Foundry: spoken prompts and Azure Speech",
           "summary": "Covers official objectives 2.2.2, 2.2.3.",
           "short": "Speech in Foundry",
-          "planned": false
+          "planned": true
         },
         {
           "folder": "47-prep-ai-901/12-p901-vision",
           "title": "Vision in Foundry: images in prompts, generating images, a vision app",
           "summary": "Covers official objectives 2.3.1, 2.3.2, 2.3.3.",
           "short": "Vision in Foundry",
-          "planned": false
+          "planned": true
         },
         {
           "folder": "47-prep-ai-901/13-p901-content-understanding",
           "title": "Azure Content Understanding: documents, forms, images, audio and video",
           "summary": "Covers official objectives 2.4.1, 2.4.2, 2.4.3.",
           "short": "Azure Content Understanding",
-          "planned": false
+          "planned": true
         },
         {
           "folder": "47-prep-ai-901/14-p901-extraction-app",
