@@ -287,7 +287,13 @@
     "40-devsecops-shared/04-dso-working-safely": "3ad3459e-b5f5-41cd-a4e9-8a3216954ac3",
     "40-devsecops-shared/49-dso-what-secrets-are": "de3fb765-8549-4b1d-a7c9-c59ed40d9c38",
     "40-devsecops-shared/51-dso-central-short-lived": "1aea2313-9fc4-4902-a04b-5c5a1887e77e",
-    "40-devsecops-shared/64-dso-production-architecture": "ffda6e70-c76d-472b-a509-81dbc777662a"
+    "40-devsecops-shared/64-dso-production-architecture": "ffda6e70-c76d-472b-a509-81dbc777662a",
+    "40-devsecops-shared/58-dso-architecture-licensing": "c3af9322-2bc6-4500-b610-c04dbe5c8447",
+    "40-devsecops-shared/65-dso-crypto-foundations": "c8326e96-aac5-4daf-a69a-f53e0e64434e",
+    "40-devsecops-shared/70-dso-public-private-ca": "c2680d3a-cc16-459d-b731-3c7eb43d604c",
+    "40-devsecops-shared/75-dso-attack-surface": "f0716c85-f3a9-46db-ac2a-dac4a71fcc1b",
+    "40-devsecops-shared/81-dso-audit-upgrades": "fda5564e-3471-446b-9a8f-c83a308747cf",
+    "40-devsecops-shared/93-dso-admission-control": "ab345d95-c06f-4e59-a07f-42579d0a1a9b"
   },
   "articles": {},
   "files": {},
@@ -324,7 +330,13 @@
     "24024e11-2c94-4a4e-875c-4d179f715e32": "a4afb7d1245209221fc47e6a0e955837a720a36a130bf1e3e5859cf2028c708f",
     "f9b6dd86-05ab-4346-8404-0741bb4460b7": "f892c850f8638dcf5ad1ed018f15133a01fd9ac4c21777f1b3a6c83066a66b25",
     "c89a9a1d-d5d5-465a-be2d-7880214eb849": "0ae1db935045cdc9e110df7e023bdc69744aaa3724be2cf6bdffd2d9f6c66886",
-    "867e51f2-e122-4c10-b20a-286dc4801f7d": "823c381ac9c78803da09c5e417e08449a396a49b46d5a6bf883dc40cc0185c47"
+    "867e51f2-e122-4c10-b20a-286dc4801f7d": "823c381ac9c78803da09c5e417e08449a396a49b46d5a6bf883dc40cc0185c47",
+    "6e781ff5-4d47-49b4-8948-71623cb6db4a": "71676a313618577092bfe53a03d48820f0717d87a831afbc29ec9bb386a340df",
+    "956a0b2f-3b9c-4605-b0a7-4b92642b15e7": "3d74d545879fa5099993501710764f548d4643591c87990fb352d229e2d4c994",
+    "8801ee81-d839-4e54-8f43-2fe1bb459e47": "d712452fddac9f77bfc5ce412c0106bdff1851e2f6ace1d97cc63e4e8cc0c7c8",
+    "12c34ed0-b74c-4556-8395-c2b3864c0ef2": "22120fcaea4ed5ad321416d98b34a1f61f264ee318c05e46d8978c9678cd7301",
+    "096b949c-1470-4c9e-9ba6-f26a56c8c1ab": "e2ee587ade65181760c61bf405803e705e9323743767cc993303d504ae1a024a",
+    "151ed9fc-6914-4a49-b2d3-1480ba542231": "fb74f9b8fda74882e443e02625af4311534e78c343344ded50907f59f4657608"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
@@ -360,7 +372,13 @@
     "40-devsecops-shared/04-dso-working-safely#labs": "0f7207417cf26c5e5d56ba9b768fca211c54cf368e1e021a6f479bdb1d2b6ec7",
     "40-devsecops-shared/49-dso-what-secrets-are#slides": "22c41693b13ac79654a3a8967a84f1a52b0cce9778bca7a27ac9d28f10f5558a",
     "40-devsecops-shared/51-dso-central-short-lived#slides": "029631fa9e591b911210fd9e0ef31c7c6d5acaa51ba073bab7ab3dc17d62cf04",
-    "40-devsecops-shared/64-dso-production-architecture#slides": "b3b6f9121f35f83ee4ce2b93b8a39e53015f44ed4bd8f49a55dcb6c8568d407f"
+    "40-devsecops-shared/64-dso-production-architecture#slides": "b3b6f9121f35f83ee4ce2b93b8a39e53015f44ed4bd8f49a55dcb6c8568d407f",
+    "40-devsecops-shared/58-dso-architecture-licensing#slides": "7008eb3e6064f9a0032a6502e54dbd4b7250a4bc4a56f2d2d0bebc43580c43cc",
+    "40-devsecops-shared/65-dso-crypto-foundations#slides": "51f311606c4815e153aee47d80a90978869c217ecfa11bb423f46789b70a8326",
+    "40-devsecops-shared/70-dso-public-private-ca#slides": "d5f0c3028bf8e662fe303d760eeb4438c7516c8092d223cceb0f15318f8abc04",
+    "40-devsecops-shared/75-dso-attack-surface#slides": "e24a4ad4d1e2f3c66b53c9ce9c0daa221de570535ed103ebf3c98fd2bda34ed2",
+    "40-devsecops-shared/81-dso-audit-upgrades#slides": "09bb39a75437ab116c7a8032983e7135bffc145424257877080fd49e4648e853",
+    "40-devsecops-shared/93-dso-admission-control#slides": "b3d0adc8b84adc51a642c5e7f1eacd68c5ca02c37c019b58c03360ff08176cd0"
   },
   "quizFiles": {
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
@@ -389,6 +407,12 @@
     "40-devsecops-shared/04-dso-working-safely": "29581124fd0119ad78c1816d15cba0c2dbfe93f455b6877cf1501c2871a19a69",
     "40-devsecops-shared/49-dso-what-secrets-are": "f6711d0b72050c811b1f185077b823489f223082a60773e8cecb14bf01f90254",
     "40-devsecops-shared/51-dso-central-short-lived": "93cb766015cf651e69f496713cbd608c6466beaa9e1f1c9f7190dac353262dd2",
-    "40-devsecops-shared/64-dso-production-architecture": "7f6c9b1464644aaf942e97ce07dfe8e1e92d322fae93a8c811c100d62aa3c1de"
+    "40-devsecops-shared/64-dso-production-architecture": "7f6c9b1464644aaf942e97ce07dfe8e1e92d322fae93a8c811c100d62aa3c1de",
+    "40-devsecops-shared/58-dso-architecture-licensing": "50348a7477b71c027f052cae927662f46dacc3916744e128da4075e45e2c9e6f",
+    "40-devsecops-shared/65-dso-crypto-foundations": "ea2ab820cefd78143b56ab8dd6817ed859cba4ee3f4f42cae3916ad5c5f692c0",
+    "40-devsecops-shared/70-dso-public-private-ca": "200f59fae613ebe3700b2476806524ad42bf8955e3bf690a3e1136f53927e8d9",
+    "40-devsecops-shared/75-dso-attack-surface": "299a468acb4450acb4841c8015e342c7348b8769d66f7d6e85fd450358ed2e70",
+    "40-devsecops-shared/81-dso-audit-upgrades": "167803a364dcd1a5de64a15eebb0fe549d1a54ea7890d66cad74aa1014b68c5e",
+    "40-devsecops-shared/93-dso-admission-control": "64158d7d13c8aaa174fc77ac2e98f7eb94b5267e8bdd97f08dca542760e8d056"
   }
 }

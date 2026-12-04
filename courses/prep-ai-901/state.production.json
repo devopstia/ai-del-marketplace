@@ -47,7 +47,9 @@
     "47-prep-ai-901/05-p901-ai-workloads": "dad3cffa-7e3c-4a6a-ae30-f6556ca12ce5",
     "47-prep-ai-901/06-p901-vision-extraction-concepts": "2501c096-5b3a-4656-89d6-00b47e02f85b",
     "47-prep-ai-901/07-p901-system-user-prompts": "7f1afd2c-e09a-4d3d-99bc-56489eff6de2",
-    "47-prep-ai-901/15-p901-readiness-review": "e748fb78-739b-480a-a98c-487efcfd59c4"
+    "47-prep-ai-901/15-p901-readiness-review": "e748fb78-739b-480a-a98c-487efcfd59c4",
+    "47-prep-ai-901/09-p901-foundry-agent": "cd624c99-9a60-46d3-83f3-263bb8f6c564",
+    "47-prep-ai-901/13-p901-content-understanding": "143d8759-833d-4d9d-9c50-cc72f8fc71fd"
   },
   "articles": {},
   "files": {
@@ -188,6 +190,36 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/9a141d09-54a8-453a-8a77-383f34078d84/readiness-review-weak-areas-last-week-plan-and-exam-day-checklist-slides.pdf",
       "name": "readiness-review-weak-areas-last-week-plan-and-exam-day-checklist-slides.pdf",
       "at": "2026-12-03T12:07:31.842Z"
+    },
+    "366209d7a3c42aedf239b38226e6bbd1fc8a0a18fcc69de16b1b25b820e440f6": {
+      "kind": "video",
+      "assetId": "f8631062-0c20-4b80-bb8d-c9e5fb95a8d3",
+      "name": "create-and-test-a-single-agent-in-the-foundry-portal-then-a-client-app-for-it.mp4",
+      "at": "2026-12-04T03:58:35.322Z"
+    },
+    "54ca3fc2ef0d8cc393475b2cd6afdd923bba58bcdbd6bb7628adfadaa13c9ed0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/280faebe-cff3-49f7-9890-732dfcb06ee8/create-and-test-a-single-agent-in-the-foundry-portal-then-a-client-app-for-it-slides.pdf",
+      "name": "create-and-test-a-single-agent-in-the-foundry-portal-then-a-client-app-for-it-slides.pdf",
+      "at": "2026-12-04T03:58:36.167Z"
+    },
+    "033083854799d53f754f1f3decda828010eb643aa15b3b5fafa1c5cdbab9a1a3": {
+      "kind": "video",
+      "assetId": "c9910c9d-ee34-4554-998c-3e5efa85d411",
+      "name": "azure-content-understanding-documents-forms-images-audio-and-video.mp4",
+      "at": "2026-12-04T03:58:53.073Z"
+    },
+    "b64795b2d2359087a5d69468da862e87b134a52eddb48a8cd141258a4ed06dbc": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/f8d4f9ba-49f4-4924-bc23-4405ec327328/azure-content-understanding-documents-forms-images-audio-and-video-slides.pdf",
+      "name": "azure-content-understanding-documents-forms-images-audio-and-video-slides.pdf",
+      "at": "2026-12-04T03:58:54.047Z"
+    },
+    "ca1e909e28d2e6276d261406173858aa99d7f23463e03c5ba090e06b61ce4361": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/30ecd881-3a0d-455d-b4f8-6b7aa000fc0b/azure-content-understanding-documents-forms-images-audio-and-video-lab.zip",
+      "name": "azure-content-understanding-documents-forms-images-audio-and-video-lab.zip",
+      "at": "2026-12-04T03:58:55.320Z"
     }
   },
   "courseId": "b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6",
@@ -206,7 +238,9 @@
     "e4c6795a-81cd-404f-b96a-63b43f2217f6": "040e9a2edcb4b77396b4767cb70a9784ef3eb04f59c2bc28b4d98659c81aa0d0",
     "fa96f87f-d403-490c-8c77-d354697cea8d": "a53f590901e86e95a0087731dd4fd8b7d6cdc1c7803c567fd22481ecd4ca7fba",
     "90e196f0-b20b-4fa8-9acb-409e9591f4ea": "cf1f8a5ae98e5a8c333d6964bad91879df6594f11415eeaf4482fb4bfc3f5471",
-    "ce28a8ab-bf12-4560-99d3-f0f3c19b8581": "467306f988486c22335004d3d2e44c4d3c918d2bb4e0e0e5fe1bf592372e5bf3"
+    "ce28a8ab-bf12-4560-99d3-f0f3c19b8581": "467306f988486c22335004d3d2e44c4d3c918d2bb4e0e0e5fe1bf592372e5bf3",
+    "f8631062-0c20-4b80-bb8d-c9e5fb95a8d3": "ee9b14e512e7fe0d7a847c3c5e972be4f80659765f99cae90d4bbd7d36ed9022",
+    "c9910c9d-ee34-4554-998c-3e5efa85d411": "c9c01a7560ef8b0327395454eaadaae78b2a9526acc6ece1dfa24f6dc667682c"
   },
   "resources": {
     "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
@@ -226,7 +260,11 @@
     "47-prep-ai-901/06-p901-vision-extraction-concepts#slides": "e6d7427181cfcc1c2ccf29dd5060d112a442858c3e5d02397ecf3d7aa77c952d",
     "47-prep-ai-901/07-p901-system-user-prompts#slides": "d92c54f23e0489d253ecff7002b4810a6a02a59170c431c851426c16577b56e2",
     "47-prep-ai-901/07-p901-system-user-prompts#labs": "ece03034e018a213f71951a0a120132461bb4d3171ce0b51719be936a3630cf7",
-    "47-prep-ai-901/15-p901-readiness-review#slides": "d8d649eef73af1496a002dec30a8a18711d04d4eeebad4cd83d4eb0a3c57b1f9"
+    "47-prep-ai-901/15-p901-readiness-review#slides": "d8d649eef73af1496a002dec30a8a18711d04d4eeebad4cd83d4eb0a3c57b1f9",
+    "47-prep-ai-901/09-p901-foundry-agent#labs": "ece03034e018a213f71951a0a120132461bb4d3171ce0b51719be936a3630cf7",
+    "47-prep-ai-901/09-p901-foundry-agent#slides": "54ca3fc2ef0d8cc393475b2cd6afdd923bba58bcdbd6bb7628adfadaa13c9ed0",
+    "47-prep-ai-901/13-p901-content-understanding#slides": "b64795b2d2359087a5d69468da862e87b134a52eddb48a8cd141258a4ed06dbc",
+    "47-prep-ai-901/13-p901-content-understanding#labs": "ca1e909e28d2e6276d261406173858aa99d7f23463e03c5ba090e06b61ce4361"
   },
   "quizFiles": {
     "02-ai-foundations/01-tm1-big-words": "e1152cbc5183bb6a9c4695c8d7cc4a7ef9b0bbc167243dedaa0ab85174fbe65c",
@@ -249,7 +287,9 @@
     "47-prep-ai-901/05-p901-ai-workloads": "ad6867af37b4198fbb987decf586b73e37e4ffcf2a057e1cc192cfd294b8c6de",
     "47-prep-ai-901/06-p901-vision-extraction-concepts": "889cd5e656f92ad621660b001b8f7906f78ab388bc6bdaff0ea02e33d7cd86c5",
     "47-prep-ai-901/07-p901-system-user-prompts": "0388132c7793cf2e8fa3c1f749de52bebd502b2d6d7b72edc8d2f641103e5451",
-    "47-prep-ai-901/15-p901-readiness-review": "4ba5ad7988ba45f6af0ef3363486b79f86e637c9fef27681f1fe2ed3468ee1d3"
+    "47-prep-ai-901/15-p901-readiness-review": "4ba5ad7988ba45f6af0ef3363486b79f86e637c9fef27681f1fe2ed3468ee1d3",
+    "47-prep-ai-901/09-p901-foundry-agent": "eb61c6b8d4a0f8a216976d7fc1390588a6722182d7c9f58e0d069073bd74ad49",
+    "47-prep-ai-901/13-p901-content-understanding": "e7a5dfc31034182d72f238046a6d11b2b70b50f53ded966fbc0078eb67555ea8"
   },
   "assessments": {
     "module-1": "deaadc67-912d-4800-9a65-835c3e63b7e3",

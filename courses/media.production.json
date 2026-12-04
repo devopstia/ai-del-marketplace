@@ -6586,6 +6586,179 @@
         "aiops-aws",
         "aiops-azure"
       ]
+    },
+    "366209d7a3c42aedf239b38226e6bbd1fc8a0a18fcc69de16b1b25b820e440f6": {
+      "kind": "video",
+      "assetId": "f8631062-0c20-4b80-bb8d-c9e5fb95a8d3",
+      "name": "create-and-test-a-single-agent-in-the-foundry-portal-then-a-client-app-for-it.mp4",
+      "at": "2026-12-04T03:58:35.331Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "54ca3fc2ef0d8cc393475b2cd6afdd923bba58bcdbd6bb7628adfadaa13c9ed0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/280faebe-cff3-49f7-9890-732dfcb06ee8/create-and-test-a-single-agent-in-the-foundry-portal-then-a-client-app-for-it-slides.pdf",
+      "name": "create-and-test-a-single-agent-in-the-foundry-portal-then-a-client-app-for-it-slides.pdf",
+      "at": "2026-12-04T03:58:36.221Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "033083854799d53f754f1f3decda828010eb643aa15b3b5fafa1c5cdbab9a1a3": {
+      "kind": "video",
+      "assetId": "c9910c9d-ee34-4554-998c-3e5efa85d411",
+      "name": "azure-content-understanding-documents-forms-images-audio-and-video.mp4",
+      "at": "2026-12-04T03:58:53.085Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "b64795b2d2359087a5d69468da862e87b134a52eddb48a8cd141258a4ed06dbc": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/f8d4f9ba-49f4-4924-bc23-4405ec327328/azure-content-understanding-documents-forms-images-audio-and-video-slides.pdf",
+      "name": "azure-content-understanding-documents-forms-images-audio-and-video-slides.pdf",
+      "at": "2026-12-04T03:58:54.058Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "ca1e909e28d2e6276d261406173858aa99d7f23463e03c5ba090e06b61ce4361": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/30ecd881-3a0d-455d-b4f8-6b7aa000fc0b/azure-content-understanding-documents-forms-images-audio-and-video-lab.zip",
+      "name": "azure-content-understanding-documents-forms-images-audio-and-video-lab.zip",
+      "at": "2026-12-04T03:58:55.329Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "b91684ae60dee1fe131b30981bb0f25a33caa3abb03e1a79c29eb7a61a276ec9": {
+      "kind": "video",
+      "assetId": "6e781ff5-4d47-49b4-8948-71623cb6db4a",
+      "name": "openbao-and-vault-architecture-and-licensing.mp4",
+      "at": "2026-12-04T03:59:52.458Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "7008eb3e6064f9a0032a6502e54dbd4b7250a4bc4a56f2d2d0bebc43580c43cc": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/d7862078-e0fa-4036-a8a0-0ba22f32c7a8/openbao-and-vault-architecture-and-licensing-slides.pdf",
+      "name": "openbao-and-vault-architecture-and-licensing-slides.pdf",
+      "at": "2026-12-04T03:59:53.663Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "775036197f666813392b9912f566f6b119813ba575a96e64a3d693de6459e662": {
+      "kind": "video",
+      "assetId": "956a0b2f-3b9c-4605-b0a7-4b92642b15e7",
+      "name": "cryptography-foundations-keys-hashes-and-signatures.mp4",
+      "at": "2026-12-04T04:00:20.933Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "51f311606c4815e153aee47d80a90978869c217ecfa11bb423f46789b70a8326": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/2f5fada4-288d-408e-9dd6-88086be5e6df/cryptography-foundations-keys-hashes-and-signatures-slides.pdf",
+      "name": "cryptography-foundations-keys-hashes-and-signatures-slides.pdf",
+      "at": "2026-12-04T04:00:22.103Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "ba26a3d0b32e216d03f3648655d52aef5bbd93d292c10feaa5c3bc2afea9c221": {
+      "kind": "video",
+      "assetId": "8801ee81-d839-4e54-8f43-2fe1bb459e47",
+      "name": "public-vs-private-cas-and-self-signed-certificates.mp4",
+      "at": "2026-12-04T04:00:36.244Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "d5f0c3028bf8e662fe303d760eeb4438c7516c8092d223cceb0f15318f8abc04": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/b42ea66e-f78f-4cdf-ae31-3c9c45ea5f15/public-vs-private-cas-and-self-signed-certificates-slides.pdf",
+      "name": "public-vs-private-cas-and-self-signed-certificates-slides.pdf",
+      "at": "2026-12-04T04:00:37.301Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "9ce839fcf39facea5f82d1d2b57ce25d202d5c3770093c304cb3ed3115d772b5": {
+      "kind": "video",
+      "assetId": "12c34ed0-b74c-4556-8395-c2b3864c0ef2",
+      "name": "the-kubernetes-attack-surface-and-the-api-server.mp4",
+      "at": "2026-12-04T04:00:52.943Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "e24a4ad4d1e2f3c66b53c9ce9c0daa221de570535ed103ebf3c98fd2bda34ed2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/38e62e70-141c-47ca-a5ce-2507bb4323f6/the-kubernetes-attack-surface-and-the-api-server-slides.pdf",
+      "name": "the-kubernetes-attack-surface-and-the-api-server-slides.pdf",
+      "at": "2026-12-04T04:00:53.992Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "b4f459b664b572abcf332ce796e770f1eed5a95fa063be4e6ee0d3b1e3cb8ca7": {
+      "kind": "video",
+      "assetId": "096b949c-1470-4c9e-9ba6-f26a56c8c1ab",
+      "name": "audit-logging-node-and-control-plane-security-upgrades.mp4",
+      "at": "2026-12-04T04:01:07.902Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "09bb39a75437ab116c7a8032983e7135bffc145424257877080fd49e4648e853": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/617cfc92-7cd3-4572-aa36-bacd2b6aaf2a/audit-logging-node-and-control-plane-security-upgrades-slides.pdf",
+      "name": "audit-logging-node-and-control-plane-security-upgrades-slides.pdf",
+      "at": "2026-12-04T04:01:08.769Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "6f8b0341d86be34c05e097ba9c1f4ae42aa7b484bac8530bd23592a935d59e3c": {
+      "kind": "video",
+      "assetId": "151ed9fc-6914-4a49-b2d3-1480ba542231",
+      "name": "admission-control-and-the-policy-lifecycle.mp4",
+      "at": "2026-12-04T04:01:29.196Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "b3d0adc8b84adc51a642c5e7f1eacd68c5ca02c37c019b58c03360ff08176cd0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/40d5bbb8-b4db-4ec7-8bbf-8b0954e13cac/admission-control-and-the-policy-lifecycle-slides.pdf",
+      "name": "admission-control-and-the-policy-lifecycle-slides.pdf",
+      "at": "2026-12-04T04:01:30.714Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
     }
   }
 }
