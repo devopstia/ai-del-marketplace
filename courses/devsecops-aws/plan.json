@@ -722,7 +722,7 @@
           "folder": "40-devsecops-shared/75-dso-attack-surface",
           "title": "The Kubernetes attack surface and the API server",
           "summary": "Explain the main attack paths defensively. Cluster components and their exposure.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/76-dso-rbac",
