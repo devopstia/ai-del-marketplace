@@ -755,7 +755,7 @@
           "title": "NIST AI RMF and the EU AI Act for engineers",
           "summary": "Turn regulation into engineering tasks. Checklist mapped to AssistOps controls.",
           "short": "NIST AI RMF and the EU",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "43-aiops-shared/43-aio-ops-review",
