@@ -49,7 +49,12 @@
     "47-prep-ai-901/07-p901-system-user-prompts": "7f1afd2c-e09a-4d3d-99bc-56489eff6de2",
     "47-prep-ai-901/15-p901-readiness-review": "e748fb78-739b-480a-a98c-487efcfd59c4",
     "47-prep-ai-901/09-p901-foundry-agent": "cd624c99-9a60-46d3-83f3-263bb8f6c564",
-    "47-prep-ai-901/13-p901-content-understanding": "143d8759-833d-4d9d-9c50-cc72f8fc71fd"
+    "47-prep-ai-901/13-p901-content-understanding": "143d8759-833d-4d9d-9c50-cc72f8fc71fd",
+    "47-prep-ai-901/08-p901-foundry-sdk-chat": "0b0baef8-a4a6-462f-a6be-22353fbf2027",
+    "47-prep-ai-901/10-p901-text-analysis-app": "f14443f4-a2e6-4361-b1cf-1f96da25e143",
+    "47-prep-ai-901/11-p901-speech": "053f7dd1-6470-45ea-bbbb-9beee866727d",
+    "47-prep-ai-901/12-p901-vision": "f172b531-f131-47ea-a6b8-ffeb35d10a3b",
+    "47-prep-ai-901/14-p901-extraction-app": "1c8d6287-6d0c-4405-9e79-fe43e71c260b"
   },
   "articles": {},
   "files": {
@@ -220,6 +225,72 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/30ecd881-3a0d-455d-b4f8-6b7aa000fc0b/azure-content-understanding-documents-forms-images-audio-and-video-lab.zip",
       "name": "azure-content-understanding-documents-forms-images-audio-and-video-lab.zip",
       "at": "2026-12-04T03:58:55.320Z"
+    },
+    "b479002d57381e04cca8c0120e6fb20e298d2c77d5000c0647f99bad830c2114": {
+      "kind": "video",
+      "assetId": "24b4e6ff-8e1d-42bf-bbc8-5a541db5d529",
+      "name": "a-lightweight-chat-client-with-the-foundry-sdk.mp4",
+      "at": "2026-12-04T10:46:37.699Z"
+    },
+    "da44a7772ddf4e5752d6a9d7e68d694b1076d008075f2c0b3832bf7f8894199d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/59ae92f1-87c1-461e-84eb-24b1a7708fa8/a-lightweight-chat-client-with-the-foundry-sdk-slides.pdf",
+      "name": "a-lightweight-chat-client-with-the-foundry-sdk-slides.pdf",
+      "at": "2026-12-04T10:46:39.044Z"
+    },
+    "a7221a921115552bc1b3cd229b749a623a73a33e151cd217d6354e7cfa32f471": {
+      "kind": "video",
+      "assetId": "723c19a5-6723-4b89-9894-8d63102a12f2",
+      "name": "a-lightweight-text-analysis-app.mp4",
+      "at": "2026-12-04T10:47:07.881Z"
+    },
+    "b7e7bab8b1f27923eb7fdec223911ea9c941488160eda8139c4a60b3887e5e57": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/29e95aef-9722-4b99-942c-8fe9879707ae/a-lightweight-text-analysis-app-slides.pdf",
+      "name": "a-lightweight-text-analysis-app-slides.pdf",
+      "at": "2026-12-04T10:47:08.812Z"
+    },
+    "91ceb9def8eb8816aa2777ba534f8b56e91cf350f8c43da11ea30fe335d8aeaf": {
+      "kind": "video",
+      "assetId": "b8a27233-4a71-4837-b989-f6f65873f732",
+      "name": "speech-in-foundry-spoken-prompts-and-azure-speech.mp4",
+      "at": "2026-12-04T10:47:22.540Z"
+    },
+    "5cebdad084d98f1e7d5efe66b3ba93c98f49caccd876507370259288515a59a6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/ddfe9097-b5cd-4807-9cbb-02436fa15a9f/speech-in-foundry-spoken-prompts-and-azure-speech-slides.pdf",
+      "name": "speech-in-foundry-spoken-prompts-and-azure-speech-slides.pdf",
+      "at": "2026-12-04T10:47:23.450Z"
+    },
+    "413a7fd283011f1e247617c094f3972f0357a6702a044e01338a07f1de6dcc5f": {
+      "kind": "video",
+      "assetId": "e8214feb-174d-41c7-b075-710a0400c131",
+      "name": "vision-in-foundry-images-in-prompts-generating-images-a-vision-app.mp4",
+      "at": "2026-12-04T10:47:38.702Z"
+    },
+    "20556032ff66ffc16c4527bcd413b7c1f8669af40bce1e6dbf4c46ed6f50655b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/2be8d109-76a6-4202-93c6-61d0898b9a07/vision-in-foundry-images-in-prompts-generating-images-a-vision-app-slides.pdf",
+      "name": "vision-in-foundry-images-in-prompts-generating-images-a-vision-app-slides.pdf",
+      "at": "2026-12-04T10:47:39.665Z"
+    },
+    "c4b7bbda07a509573d838f9f43d8fc4ba7432607baaf7816ece8ee7544c09d79": {
+      "kind": "video",
+      "assetId": "252b4f15-38a2-45df-836d-79203295e927",
+      "name": "a-lightweight-information-extraction-app.mp4",
+      "at": "2026-12-04T10:47:56.802Z"
+    },
+    "de8fa7ba4da58335734758ad4bfd11aaa0ccf417cdb00c6124ac560b515b434f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/771df0ca-a463-4025-90f1-f7588da11765/a-lightweight-information-extraction-app-slides.pdf",
+      "name": "a-lightweight-information-extraction-app-slides.pdf",
+      "at": "2026-12-04T10:47:57.764Z"
+    },
+    "4e554ebf44cc6c43d5c4cccb383184603243d1d23ef8a9bca4c32ceef2bc6f65": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/3c5eed89-d499-4b35-a2e4-7a7a57b49c1a/a-lightweight-information-extraction-app-lab.zip",
+      "name": "a-lightweight-information-extraction-app-lab.zip",
+      "at": "2026-12-04T10:47:58.934Z"
     }
   },
   "courseId": "b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6",
@@ -240,7 +311,12 @@
     "90e196f0-b20b-4fa8-9acb-409e9591f4ea": "cf1f8a5ae98e5a8c333d6964bad91879df6594f11415eeaf4482fb4bfc3f5471",
     "ce28a8ab-bf12-4560-99d3-f0f3c19b8581": "467306f988486c22335004d3d2e44c4d3c918d2bb4e0e0e5fe1bf592372e5bf3",
     "f8631062-0c20-4b80-bb8d-c9e5fb95a8d3": "ee9b14e512e7fe0d7a847c3c5e972be4f80659765f99cae90d4bbd7d36ed9022",
-    "c9910c9d-ee34-4554-998c-3e5efa85d411": "c9c01a7560ef8b0327395454eaadaae78b2a9526acc6ece1dfa24f6dc667682c"
+    "c9910c9d-ee34-4554-998c-3e5efa85d411": "c9c01a7560ef8b0327395454eaadaae78b2a9526acc6ece1dfa24f6dc667682c",
+    "24b4e6ff-8e1d-42bf-bbc8-5a541db5d529": "8f043aa59f25c0e98d4bb0f6a76710d08d08c8420c0be74538566bdf0f4e1645",
+    "723c19a5-6723-4b89-9894-8d63102a12f2": "9dbbab99fbdb975d83ebada2c1e31f34c69c6ed8ac2e18acb44147a03662618e",
+    "b8a27233-4a71-4837-b989-f6f65873f732": "80ff6ed0a2367c06d58b00c91b5b88a97e383ca0d7596ffeb3ed985b716f6049",
+    "e8214feb-174d-41c7-b075-710a0400c131": "dcc9e74a593486159e1f638f3e38beb000ba55919588e0d8b2fbb32a121c55bf",
+    "252b4f15-38a2-45df-836d-79203295e927": "c8bf7b0a5ef0c9c4b50ea96403134fe01a0722392cbab58b38a611e831663f97"
   },
   "resources": {
     "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
@@ -264,7 +340,17 @@
     "47-prep-ai-901/09-p901-foundry-agent#labs": "ece03034e018a213f71951a0a120132461bb4d3171ce0b51719be936a3630cf7",
     "47-prep-ai-901/09-p901-foundry-agent#slides": "54ca3fc2ef0d8cc393475b2cd6afdd923bba58bcdbd6bb7628adfadaa13c9ed0",
     "47-prep-ai-901/13-p901-content-understanding#slides": "b64795b2d2359087a5d69468da862e87b134a52eddb48a8cd141258a4ed06dbc",
-    "47-prep-ai-901/13-p901-content-understanding#labs": "ca1e909e28d2e6276d261406173858aa99d7f23463e03c5ba090e06b61ce4361"
+    "47-prep-ai-901/13-p901-content-understanding#labs": "ca1e909e28d2e6276d261406173858aa99d7f23463e03c5ba090e06b61ce4361",
+    "47-prep-ai-901/08-p901-foundry-sdk-chat#slides": "da44a7772ddf4e5752d6a9d7e68d694b1076d008075f2c0b3832bf7f8894199d",
+    "47-prep-ai-901/08-p901-foundry-sdk-chat#labs": "ca1e909e28d2e6276d261406173858aa99d7f23463e03c5ba090e06b61ce4361",
+    "47-prep-ai-901/10-p901-text-analysis-app#slides": "b7e7bab8b1f27923eb7fdec223911ea9c941488160eda8139c4a60b3887e5e57",
+    "47-prep-ai-901/10-p901-text-analysis-app#labs": "ca1e909e28d2e6276d261406173858aa99d7f23463e03c5ba090e06b61ce4361",
+    "47-prep-ai-901/11-p901-speech#slides": "5cebdad084d98f1e7d5efe66b3ba93c98f49caccd876507370259288515a59a6",
+    "47-prep-ai-901/11-p901-speech#labs": "ca1e909e28d2e6276d261406173858aa99d7f23463e03c5ba090e06b61ce4361",
+    "47-prep-ai-901/12-p901-vision#slides": "20556032ff66ffc16c4527bcd413b7c1f8669af40bce1e6dbf4c46ed6f50655b",
+    "47-prep-ai-901/12-p901-vision#labs": "ca1e909e28d2e6276d261406173858aa99d7f23463e03c5ba090e06b61ce4361",
+    "47-prep-ai-901/14-p901-extraction-app#slides": "de8fa7ba4da58335734758ad4bfd11aaa0ccf417cdb00c6124ac560b515b434f",
+    "47-prep-ai-901/14-p901-extraction-app#labs": "4e554ebf44cc6c43d5c4cccb383184603243d1d23ef8a9bca4c32ceef2bc6f65"
   },
   "quizFiles": {
     "02-ai-foundations/01-tm1-big-words": "e1152cbc5183bb6a9c4695c8d7cc4a7ef9b0bbc167243dedaa0ab85174fbe65c",
@@ -289,7 +375,12 @@
     "47-prep-ai-901/07-p901-system-user-prompts": "0388132c7793cf2e8fa3c1f749de52bebd502b2d6d7b72edc8d2f641103e5451",
     "47-prep-ai-901/15-p901-readiness-review": "4ba5ad7988ba45f6af0ef3363486b79f86e637c9fef27681f1fe2ed3468ee1d3",
     "47-prep-ai-901/09-p901-foundry-agent": "eb61c6b8d4a0f8a216976d7fc1390588a6722182d7c9f58e0d069073bd74ad49",
-    "47-prep-ai-901/13-p901-content-understanding": "e7a5dfc31034182d72f238046a6d11b2b70b50f53ded966fbc0078eb67555ea8"
+    "47-prep-ai-901/13-p901-content-understanding": "e7a5dfc31034182d72f238046a6d11b2b70b50f53ded966fbc0078eb67555ea8",
+    "47-prep-ai-901/08-p901-foundry-sdk-chat": "7649a9bf31f92046f8f5f381f4ed1a2535ad5be6b9c70dd67ebca32452d0997f",
+    "47-prep-ai-901/10-p901-text-analysis-app": "dbe92bb723cf1d6d8ac7b17f1852a5708152186ed85fde5437702cec7e4f9d98",
+    "47-prep-ai-901/11-p901-speech": "3b982e7c7627e64ba5e6f8bef60e49b63a784b6e89735e2a356932c28b92c103",
+    "47-prep-ai-901/12-p901-vision": "d2f2913a763f2312fa48b37fa8113b71219d8607087697683e7f0c687b6d3b5e",
+    "47-prep-ai-901/14-p901-extraction-app": "186a760cb2b531f799872f47d7a9bb00f7bbcb39c16153fd57bc1fe829fbc54e"
   },
   "assessments": {
     "module-1": "deaadc67-912d-4800-9a65-835c3e63b7e3",

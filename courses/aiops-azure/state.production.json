@@ -156,7 +156,12 @@
     "43-aiops-shared/28-aio-agent-state-memory": "21c4eb73-c02f-49b8-b2d5-d3879623f946",
     "43-aiops-shared/31-aio-aiops-intro": "09425f1d-fb44-4d27-95e6-57267757e83e",
     "43-aiops-shared/40-aio-model-serving": "21f2a1c3-ce35-47c8-b3ea-02e7f4697d52",
-    "43-aiops-shared/43-aio-ops-review": "8b1cdb91-ccac-444a-8614-780345cf4fe2"
+    "43-aiops-shared/43-aio-ops-review": "8b1cdb91-ccac-444a-8614-780345cf4fe2",
+    "43-aiops-shared/30-aio-agent-registry": "0a650807-04da-4e68-81e8-d4b1932a7b7e",
+    "43-aiops-shared/38-aio-ml-pipelines": "f3332105-d2fd-483c-8889-61f0b2c2ff37",
+    "43-aiops-shared/41-aio-risk-register": "f8864392-6bcf-4710-897b-9e19876ccae1",
+    "43-aiops-shared/42-aio-frameworks-engineers": "fc68878f-b05d-4f48-aebc-1fb399b80f4a",
+    "43-aiops-shared/36-aio-mlops-vs-llmops": "d249b40c-b9be-4bb9-bfe1-66d082ea8a31"
   },
   "articles": {},
   "files": {},
@@ -194,7 +199,12 @@
     "1b406f4a-d4c7-4c90-8ea4-2a5aea3eaec4": "f84238f78bff6f500e1d84f4b4dac248bd122246d0416188f2bc77bf601ad68b",
     "88e038a1-adee-4b3d-a08d-ac33e4eb159b": "37254fc42f15f2ce550c1be035c849c0938abf296507a27d0acb8efef8d81ee1",
     "f40c5241-801f-4e69-84f7-c39e106ab9c6": "4d1d08c12d0dcbabe88a26c533c6dbf8b4cfbe049677e634de96957c9c0aab42",
-    "7dd3ef6c-1d47-4aa7-ab4b-543e6d547f02": "a7214b018e99da912e20d6d1e9a24bcfa2eef76cd6661b65b718ea6665f72605"
+    "7dd3ef6c-1d47-4aa7-ab4b-543e6d547f02": "a7214b018e99da912e20d6d1e9a24bcfa2eef76cd6661b65b718ea6665f72605",
+    "6da163c2-9bab-4b1b-a388-a50a979b8a2f": "9b048e808ac09a226b79c7c3d8af38afda9c267c7cd8d233076b52146cb3648f",
+    "f4108ec5-10b7-43e9-868e-e5f514f6e967": "bf45b8f4d8aec9e92ca32bf1234fbb4a6cc126be9aa1d10f5bb98160429193e1",
+    "4f6c801b-1b0b-4e36-8122-84a2a2fcf538": "e671b11a485027dd6bcf15a941f6267aef447cc6a88144dd0472ae40236824ab",
+    "4b063402-6ca7-41ec-aa87-0c9fa5c63522": "32ef2b9e6d6542af3f6e89611a490a5c0036b2f374a9065e99e7b7a2a981f1ce",
+    "f222a60a-d1a5-48a5-a7d5-870ded025fd3": "3505a0720037807411e9126e7dc9d29e0b946b48a25c978b331a6366d78e26c5"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -243,7 +253,12 @@
     "43-aiops-shared/28-aio-agent-state-memory#slides": "d1efdac9cc48d398ddb94d5134e7e66678e94b59fb79bfb945ba3b9ef6fcd946",
     "43-aiops-shared/31-aio-aiops-intro#slides": "de986f3050e23eb39381b830cf0bbd6cc2c19aea93a1d88c80274d7702f589ae",
     "43-aiops-shared/40-aio-model-serving#slides": "aad34c6effef60ad697c3456632134bfee5ac17cb85efffc195aab3bcf1e84df",
-    "43-aiops-shared/43-aio-ops-review#slides": "2762bc2c0f8e0bb11a308be7b98bd05345eb1005e09fc0ade62ab311349d7e23"
+    "43-aiops-shared/43-aio-ops-review#slides": "2762bc2c0f8e0bb11a308be7b98bd05345eb1005e09fc0ade62ab311349d7e23",
+    "43-aiops-shared/30-aio-agent-registry#slides": "f11be71356f676907e1fcfe1c5afe07a150aad1fee74988f8fab788d18f08e0a",
+    "43-aiops-shared/38-aio-ml-pipelines#slides": "0e1c465b0c4d581388c907594bb667d6ada86c4e9701f8dc1ec5d24f12141516",
+    "43-aiops-shared/41-aio-risk-register#slides": "0067e8ac5a24495db89fc4ff47c9977b00f940148608d37fd6d749bbe3299180",
+    "43-aiops-shared/42-aio-frameworks-engineers#slides": "d523000f802ecf158f807e708a800711d3a151de29c12c547a7523a9272f52d0",
+    "43-aiops-shared/36-aio-mlops-vs-llmops#slides": "f6abf18c9a3a9e61b696bd4bfce8eca1c7c63b6ff6aa07e015c23c06f739b026"
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -277,6 +292,11 @@
     "43-aiops-shared/28-aio-agent-state-memory": "f35bf9d6feb2f153601df8e26355e65f86f2ff9f646485aaf4386642ead2a166",
     "43-aiops-shared/31-aio-aiops-intro": "003d13a997b310c7a295c5b712c85415f13ba96ac582ef9755e59a361fbe11cf",
     "43-aiops-shared/40-aio-model-serving": "18d935a7d361a47bed5ab5a391ac6f5f96b791fd8f5d5a184e614733c715d7c7",
-    "43-aiops-shared/43-aio-ops-review": "408e8bebac20821f8f48e003ef3466017c0686b7cde853d6b964a0f74b3afff4"
+    "43-aiops-shared/43-aio-ops-review": "408e8bebac20821f8f48e003ef3466017c0686b7cde853d6b964a0f74b3afff4",
+    "43-aiops-shared/30-aio-agent-registry": "b8ace3aa13f4b593172956702b9c9dbda44f4657b533fa47d8e26eecb465e532",
+    "43-aiops-shared/38-aio-ml-pipelines": "e2f69076132da60f67099c99c7613f32ee122c9675d3f81f2c61afcf0f834fbe",
+    "43-aiops-shared/41-aio-risk-register": "2851667f9e663a1bdc52d85bd7dbd40c90b4a4653571fc4d2e3a54632d8da065",
+    "43-aiops-shared/42-aio-frameworks-engineers": "41e046131c0f0508f4589337fcccab9e52e41f42394416d1966841b36dd5ed68",
+    "43-aiops-shared/36-aio-mlops-vs-llmops": "6f96eb6a71adc99babaab2cd72a270b6d11f588ade210edb53c1dc2d3dde695e"
   }
 }

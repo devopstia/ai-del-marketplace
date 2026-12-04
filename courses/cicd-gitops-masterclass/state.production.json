@@ -132,7 +132,9 @@
     "18-automation-n8n/22-n22-n8n-ai-cicd-live": "374adf09-13e9-4c46-8176-6e4001b6630f",
     "18-automation-n8n/23-n23-n8n-ai-pr-review-live": "f165852a-369d-4e06-969a-d4cd16b69b0e",
     "26-llmops/08-llmops-08-eval-gate-github-actions": "98d76cfc-27ec-4ede-98a4-b6151b87a54b",
-    "20-mcp/01-m1-what-is-mcp": "6177e00e-3ece-4fa5-af45-50a4821d8674"
+    "20-mcp/01-m1-what-is-mcp": "6177e00e-3ece-4fa5-af45-50a4821d8674",
+    "40-devsecops-shared/118-dso-jenkins": "3c7066b9-32ed-434d-a7dd-23f442c322e4",
+    "40-devsecops-shared/113-dso-pipeline-threats": "2fb9e51d-aa36-45b4-9395-f7715e0a1baa"
   },
   "articles": {},
   "files": {},
@@ -143,7 +145,9 @@
     "856f5db9-fb04-437b-8f51-c62fadeeda7f": "0a0ef09a894cc6f63f3ed9af65f7206a4b1153cc6f7158fd85d7df40136ac1b4",
     "1bca329b-6c6a-4ab9-ad19-520600cd0751": "ab58d66d3748d79ee2bdb6b8e0d6d249326d9e3b6325a89bf0d7b757553cfcd8",
     "364c7ca1-df85-4294-942c-2ccd3b2beabc": "0bf685f47a77cac0489a16c26af3ff153af877c85114e99d7e2d6f2ebc034c41",
-    "78d31b73-eee0-414d-8be3-5bce24c7738b": "cc1346cb9d2f6de24c84e94e279a7eb9049b4b7574a7200dba2b46207e2ba6f5"
+    "78d31b73-eee0-414d-8be3-5bce24c7738b": "cc1346cb9d2f6de24c84e94e279a7eb9049b4b7574a7200dba2b46207e2ba6f5",
+    "d95d0a21-77e5-4106-8b19-b5723c35ebdf": "fa6c54a9b8df1355a0fbd40ab9d42cfcc141cd64b62527c69ef7f259794b332a",
+    "bddce4a2-c331-49f8-b59e-d22e1481f374": "6c9b528efd71a84f2d4df344087af879c510f3d38fd5535cf97b8020a28f9ead"
   },
   "resources": {
     "19-ai-cicd/01-ci1-ai-in-cicd#slides": "2f6bd3b54e9fbb8c95c6346cb78e7b0c2a6f5a9b0ceb4f7cf6ffc6359d4f1e4d",
@@ -155,7 +159,9 @@
     "18-automation-n8n/23-n23-n8n-ai-pr-review-live#labs": "dbf3fcdbef1da693d20c5fe8337ecdf155695a480448f9aea5e32f6d70d32f63",
     "26-llmops/08-llmops-08-eval-gate-github-actions#slides": "1432339f1d67916ee637b3a3fa4d9cd2367688370933b3c13b66fb2e109fee1a",
     "26-llmops/08-llmops-08-eval-gate-github-actions#labs": "ae732ca6c1dcd7ce6a690b1652c209a84c11b71dc2aa60b5965e059da91402f9",
-    "20-mcp/01-m1-what-is-mcp#slides": "9aa8d3dec4d5fc9194f1be7de23d3aa0140c701b78625f23008662caebd73c6a"
+    "20-mcp/01-m1-what-is-mcp#slides": "9aa8d3dec4d5fc9194f1be7de23d3aa0140c701b78625f23008662caebd73c6a",
+    "40-devsecops-shared/118-dso-jenkins#slides": "fb2ed4c7261053dd430b699d9a53d83c7b7d7d6ea615e8233c7498b1fb98279a",
+    "40-devsecops-shared/113-dso-pipeline-threats#slides": "b672af562cbe0e68bf0ba976ee821233a765a7add1e511fd210d82b820a1b10c"
   },
   "quizFiles": {
     "19-ai-cicd/01-ci1-ai-in-cicd": "bdde1e5efb80e547fbcd29e55c3e9289bba6caceb1b3e95152d438398412d7e3",
@@ -163,6 +169,8 @@
     "18-automation-n8n/22-n22-n8n-ai-cicd-live": "0c8b1cf89696519ecb0e39415a5d015e8c9a3905e9282501a0950119303b6506",
     "18-automation-n8n/23-n23-n8n-ai-pr-review-live": "32a3bb7322b60e660db461d57eeac74101fc3da6caf85aae78e172c2c90a7cf1",
     "26-llmops/08-llmops-08-eval-gate-github-actions": "582af131dc2b622e773b28104c79860470649bdf95b2fc05aa6132fac198075f",
-    "20-mcp/01-m1-what-is-mcp": "c903b9c394c6d91b37183ac865d5a55306bbf56218e54169b9830b6632d6c77b"
+    "20-mcp/01-m1-what-is-mcp": "c903b9c394c6d91b37183ac865d5a55306bbf56218e54169b9830b6632d6c77b",
+    "40-devsecops-shared/118-dso-jenkins": "f5e66eabed68b67ffc6bde4926bfc62b708b76d06f8a1a5d13f9d8f64359bdce",
+    "40-devsecops-shared/113-dso-pipeline-threats": "d57d79c8db8987ff90245cb162535ba5a012c5fa94a5678f9dbfc05ddeb62982"
   }
 }

@@ -134,7 +134,8 @@
     "27-terraform-shared/03-tf-iac-tools-compared": "25f9d5bb-e260-4f50-956f-d91f90bce017",
     "17-cloud-ai/11-azure-ai-foundry-explained": "4fb08ed1-6887-4039-aafe-5a1846e54762",
     "16-cloud-labs/03-azure-foundry-model-live": "4305cd9b-98b1-4cde-aa6f-cd8f96541d5c",
-    "16-cloud-labs/07-azure-rag-live": "77096622-562d-4b44-a475-92630acb8e33"
+    "16-cloud-labs/07-azure-rag-live": "77096622-562d-4b44-a475-92630acb8e33",
+    "40-devsecops-shared/67-dso-tls-mtls": "8420a62d-d46a-4c38-ae5f-8e4767179a79"
   },
   "articles": {},
   "files": {},
@@ -145,7 +146,8 @@
     "a843652d-c0c6-4fe7-84fc-83e1c56bcf0a": "9cfba9edcc94ff1f8f8f3f69e9b77cefea556f861e635349e9fe6cacb4445923",
     "201d58d6-eba3-4193-9555-c6a57b3735a2": "7db179812d15d1fefb877f560709c3037a693203b1007b6f8c0f7fdd5aaa1650",
     "5830c066-fdc9-4fe7-9d8b-846c45c82d49": "85bc372b2029cb85f0189427ce0e4da380baea1ea1bdcea25ac04cf73ba6a573",
-    "a2d201e6-f8b2-49cb-9d50-45c46154e334": "4452ff61efeeb7fe4bdae049951dcafe6410b727a46652fe5a3b526e49ec0d85"
+    "a2d201e6-f8b2-49cb-9d50-45c46154e334": "4452ff61efeeb7fe4bdae049951dcafe6410b727a46652fe5a3b526e49ec0d85",
+    "c31e16ef-b47d-41b2-b207-98d0f8a0b9a5": "570ca36494c376e6fce2ddf159de91310f472a3ca8c9055a060de8e8f3ab5963"
   },
   "resources": {
     "16-cloud-labs/01-cloud-cli-setup-live#slides": "e0648f0af003ca367b2dff5a622331e709526b6aeef6abee882532a8626e8c32",
@@ -158,7 +160,8 @@
     "16-cloud-labs/03-azure-foundry-model-live#slides": "82595dbc226820a053fe73aff899e9cb8e509c3b998d69cff83488a3968e7334",
     "16-cloud-labs/03-azure-foundry-model-live#labs": "133da56ff9c3d19996341053cfefbc0012b656112c21e519ad186449c26f2b98",
     "16-cloud-labs/07-azure-rag-live#slides": "fa8d073a5322ba06d24527ddb666d7c7b503a4ac793bba828b102fd3aeb4e233",
-    "16-cloud-labs/07-azure-rag-live#labs": "564d39a99b7883f6a9a0a3a5dafd97fee01f6dcd57ceeccbe906616b560b39f3"
+    "16-cloud-labs/07-azure-rag-live#labs": "564d39a99b7883f6a9a0a3a5dafd97fee01f6dcd57ceeccbe906616b560b39f3",
+    "40-devsecops-shared/67-dso-tls-mtls#slides": "43ca8360c0f5e2d88ebd29fc7cdb50d7209b6abd126f07a9b0da9e6dcd3185be"
   },
   "quizFiles": {
     "16-cloud-labs/01-cloud-cli-setup-live": "fe5014322e7fab1bd9de8c696936f23e5d22c5372d0e2dc1a391f3a02eb712cc",
@@ -166,6 +169,7 @@
     "27-terraform-shared/03-tf-iac-tools-compared": "94a637c6ab841b79ea63f6adca4ba7a4eaaad5b880be3a875861b9a418fba5f5",
     "17-cloud-ai/11-azure-ai-foundry-explained": "1698bac340ce00ab4f1597e84813b1f084debe0ed55ea6ce4b97e5c5096920bd",
     "16-cloud-labs/03-azure-foundry-model-live": "575eb76578a22184c0e875c2c8833b89d067cb8c43fc84ba64e111e39bbc2927",
-    "16-cloud-labs/07-azure-rag-live": "18a60c93b0d7f707911c935c786277a3aef1feabf1c3f0df34adeb4590004c5b"
+    "16-cloud-labs/07-azure-rag-live": "18a60c93b0d7f707911c935c786277a3aef1feabf1c3f0df34adeb4590004c5b",
+    "40-devsecops-shared/67-dso-tls-mtls": "f4b69e04faaa376c44215555312e27423443767fab795cfb34a83fe317faadab"
   }
 }

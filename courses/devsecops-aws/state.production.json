@@ -293,7 +293,16 @@
     "40-devsecops-shared/70-dso-public-private-ca": "d25cfae2-b978-4a02-a0bf-de3bb27d809f",
     "40-devsecops-shared/75-dso-attack-surface": "5a9b3616-cd64-4eeb-ba42-892e49fb168c",
     "40-devsecops-shared/81-dso-audit-upgrades": "a65ca0a0-9663-412a-bb82-958ddcbfb82f",
-    "40-devsecops-shared/93-dso-admission-control": "e96a7891-6d34-4912-812a-eda51f8dabd0"
+    "40-devsecops-shared/93-dso-admission-control": "e96a7891-6d34-4912-812a-eda51f8dabd0",
+    "40-devsecops-shared/09-dso-ai-teammate": "8b85b762-c0b6-4d5f-9750-6f80ae9d0cab",
+    "40-devsecops-shared/66-dso-pki-architecture": "dcc0f8de-f78f-447f-a4b2-b27955dc5bd0",
+    "40-devsecops-shared/67-dso-tls-mtls": "ae260fa1-8bd8-4845-b6c7-7aa7f32250ed",
+    "40-devsecops-shared/85-dso-dns-ingress": "d6150320-f699-4d01-bea7-12b3e65407c7",
+    "40-devsecops-shared/88-dso-options-compared": "3e3ea7b8-b28f-4c6d-b364-405cd2448442",
+    "40-devsecops-shared/101-dso-posture-vs-benchmarks": "08ef5f8f-c5a2-46c5-a40c-f93652746dbd",
+    "40-devsecops-shared/106-dso-supply-chain-attacks": "43d0dcfa-5bf7-4254-883a-3597b514abb7",
+    "40-devsecops-shared/113-dso-pipeline-threats": "6cf2f30d-5116-4324-8142-0afe567541b3",
+    "40-devsecops-shared/118-dso-jenkins": "d7c85457-1930-4cef-980f-a2028bb34f58"
   },
   "articles": {},
   "files": {
@@ -686,6 +695,120 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/40d5bbb8-b4db-4ec7-8bbf-8b0954e13cac/admission-control-and-the-policy-lifecycle-slides.pdf",
       "name": "admission-control-and-the-policy-lifecycle-slides.pdf",
       "at": "2026-12-04T04:01:30.700Z"
+    },
+    "cc09d7674930031da19c73161c22c20afdd117c8bb384ece36eac660d7d3251b": {
+      "kind": "video",
+      "assetId": "b61ab407-40d9-43bd-bb9c-7b01f6739f7a",
+      "name": "ai-as-a-security-teammate-what-it-can-and-cant-do.mp4",
+      "at": "2026-12-04T10:52:37.859Z"
+    },
+    "89647ad918c14130f7866d4214f54186ef40de73b4a8dfed4f5fea728d79351f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/21b6176e-6c18-40eb-b1b7-8369259af6f7/ai-as-a-security-teammate-what-it-can-and-cant-do-slides.pdf",
+      "name": "ai-as-a-security-teammate-what-it-can-and-cant-do-slides.pdf",
+      "at": "2026-12-04T10:52:38.975Z"
+    },
+    "1db409910b80d61a76b3c4eb76ba7bf4ffcf5037ef020ab2a617af34947e4d84": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/bbd28864-47c0-4f83-a362-00ea57b25459/ai-as-a-security-teammate-what-it-can-and-cant-do-lab.zip",
+      "name": "ai-as-a-security-teammate-what-it-can-and-cant-do-lab.zip",
+      "at": "2026-12-04T10:52:39.275Z"
+    },
+    "5c48f7e98b4cd21fa07b76439f4f6087a9f1429454e5312fdf1a0062db6b414e": {
+      "kind": "video",
+      "assetId": "610408c9-4641-4497-838c-6d94ea9c0668",
+      "name": "pki-root-and-intermediate-cas-chains-csrs-and-sans.mp4",
+      "at": "2026-12-04T10:53:12.411Z"
+    },
+    "a10131e266fad91fcb6d1c9732356c60c6a425d3a79426c1eb4e69e330d7c17f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/91e2e013-9c58-4f4e-b573-5c2a80848a91/pki-root-and-intermediate-cas-chains-csrs-and-sans-slides.pdf",
+      "name": "pki-root-and-intermediate-cas-chains-csrs-and-sans-slides.pdf",
+      "at": "2026-12-04T10:53:13.407Z"
+    },
+    "403aee72e564d9cedd856b336c6192abe0dd49ff84066f5530373d22650bb36b": {
+      "kind": "video",
+      "assetId": "c31e16ef-b47d-41b2-b207-98d0f8a0b9a5",
+      "name": "tls-https-and-mutual-tls.mp4",
+      "at": "2026-12-04T10:53:25.369Z"
+    },
+    "43ca8360c0f5e2d88ebd29fc7cdb50d7209b6abd126f07a9b0da9e6dcd3185be": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/0480af2a-38c1-4ce8-b099-dbbc5f002820/tls-https-and-mutual-tls-slides.pdf",
+      "name": "tls-https-and-mutual-tls-slides.pdf",
+      "at": "2026-12-04T10:53:26.939Z"
+    },
+    "dd83c79b13056502c43bf5f853407260890441d46cf8587a7e21f50521ed7a8c": {
+      "kind": "video",
+      "assetId": "152722a0-f48e-4773-a5a0-16c07c19303b",
+      "name": "dns-and-ingress-security.mp4",
+      "at": "2026-12-04T10:53:56.362Z"
+    },
+    "7b11cd5445678498eac78b22696640f76a69651dd63dfe67f743ffb441a0d42d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/111d19d3-d8c2-44f4-8261-56319e7beded/dns-and-ingress-security-slides.pdf",
+      "name": "dns-and-ingress-security-slides.pdf",
+      "at": "2026-12-04T10:53:57.101Z"
+    },
+    "048345e7b4c48e11ef5cc3aaf300597743a67ac4bde6ed1ea2848c47b37b341e": {
+      "kind": "video",
+      "assetId": "06dacd50-704e-481e-b2b1-e92dc79dd863",
+      "name": "native-csi-driver-sops-sealed-secrets-and-eso-compared.mp4",
+      "at": "2026-12-04T10:54:13.252Z"
+    },
+    "e8a56b0825ef28cf3ca56638ea90c3a67ef662a27867aa58181de850b7f6eff1": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/ee155852-5761-40dd-9763-ac44325910c6/native-csi-driver-sops-sealed-secrets-and-eso-compared-slides.pdf",
+      "name": "native-csi-driver-sops-sealed-secrets-and-eso-compared-slides.pdf",
+      "at": "2026-12-04T10:54:14.689Z"
+    },
+    "e4e66005939d696481d68c99c454cb6f4b21c81ef54039f795cf889bf7aa6dc5": {
+      "kind": "video",
+      "assetId": "9def5884-cbed-480a-8c97-e6cc8d43a646",
+      "name": "posture-benchmarks-and-vulnerability-scanning-compared.mp4",
+      "at": "2026-12-04T10:54:33.258Z"
+    },
+    "1fdeda3875c8d3de5c01e5ec3360f8eb6cc9b40f49f9a24def91e27257fdd876": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/9f5e8aac-766f-4330-b18e-58f7f0d7f120/posture-benchmarks-and-vulnerability-scanning-compared-slides.pdf",
+      "name": "posture-benchmarks-and-vulnerability-scanning-compared-slides.pdf",
+      "at": "2026-12-04T10:54:34.272Z"
+    },
+    "5b3c6f5678b0c026d3f80178fb9f256a3799ec1460b8c51aa53bed1caf05b01f": {
+      "kind": "video",
+      "assetId": "1c44aac7-2f2f-4a9b-bcc4-edae78d1b8bc",
+      "name": "how-software-supply-chain-attacks-work.mp4",
+      "at": "2026-12-04T10:54:50.805Z"
+    },
+    "831a7c7baaea4172d40d3df242a7f9290927ea6b17a9aaaea254473e54115538": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/48ce8597-db6d-412b-91cd-fe0189468d7b/how-software-supply-chain-attacks-work-slides.pdf",
+      "name": "how-software-supply-chain-attacks-work-slides.pdf",
+      "at": "2026-12-04T10:54:51.662Z"
+    },
+    "e84ea9b025fc8333748f50e240e1ad5ac39b15beec206dab5d9aa014da4e2b8b": {
+      "kind": "video",
+      "assetId": "bddce4a2-c331-49f8-b59e-d22e1481f374",
+      "name": "the-pipeline-as-a-target-threats-and-runner-security.mp4",
+      "at": "2026-12-04T10:55:02.391Z"
+    },
+    "b672af562cbe0e68bf0ba976ee821233a765a7add1e511fd210d82b820a1b10c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/f401d6cf-69c3-4d0b-be45-d7f4141606a1/the-pipeline-as-a-target-threats-and-runner-security-slides.pdf",
+      "name": "the-pipeline-as-a-target-threats-and-runner-security-slides.pdf",
+      "at": "2026-12-04T10:55:03.203Z"
+    },
+    "471fa17b4fce7d752ce1f069987b9fff9dcc733c30277f5c1bcd07a2eebd5831": {
+      "kind": "video",
+      "assetId": "d95d0a21-77e5-4106-8b19-b5723c35ebdf",
+      "name": "jenkins-security-considerations.mp4",
+      "at": "2026-12-04T10:55:17.067Z"
+    },
+    "fb2ed4c7261053dd430b699d9a53d83c7b7d7d6ea615e8233c7498b1fb98279a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/06eeabf3-6737-4dc7-9573-19f5308f30bf/jenkins-security-considerations-slides.pdf",
+      "name": "jenkins-security-considerations-slides.pdf",
+      "at": "2026-12-04T10:55:18.259Z"
     }
   },
   "courseId": "2c46ad54-474e-428c-978e-7b095fe0118c",
@@ -727,7 +850,16 @@
     "8801ee81-d839-4e54-8f43-2fe1bb459e47": "d712452fddac9f77bfc5ce412c0106bdff1851e2f6ace1d97cc63e4e8cc0c7c8",
     "12c34ed0-b74c-4556-8395-c2b3864c0ef2": "22120fcaea4ed5ad321416d98b34a1f61f264ee318c05e46d8978c9678cd7301",
     "096b949c-1470-4c9e-9ba6-f26a56c8c1ab": "e2ee587ade65181760c61bf405803e705e9323743767cc993303d504ae1a024a",
-    "151ed9fc-6914-4a49-b2d3-1480ba542231": "fb74f9b8fda74882e443e02625af4311534e78c343344ded50907f59f4657608"
+    "151ed9fc-6914-4a49-b2d3-1480ba542231": "fb74f9b8fda74882e443e02625af4311534e78c343344ded50907f59f4657608",
+    "b61ab407-40d9-43bd-bb9c-7b01f6739f7a": "5dd0404f5ac474d8a44539112c5777f8497c3e1235bdaacfaf1237fc9e3b7574",
+    "610408c9-4641-4497-838c-6d94ea9c0668": "31695677f951cd8071aac648df197929311eca1a30ae4281f7cb26f43d5200c4",
+    "c31e16ef-b47d-41b2-b207-98d0f8a0b9a5": "570ca36494c376e6fce2ddf159de91310f472a3ca8c9055a060de8e8f3ab5963",
+    "152722a0-f48e-4773-a5a0-16c07c19303b": "55c0ad4523181c0bd1734ed2acc1695e9f230662340bc994d666a48948ce9956",
+    "06dacd50-704e-481e-b2b1-e92dc79dd863": "a635734adfe6f1c8c0b43dbdf65103ffa0c8b793e650193a5f8aa4ce227f967f",
+    "9def5884-cbed-480a-8c97-e6cc8d43a646": "0edc08fc7e7c548554b670ede2496d73d85381613e67583997661d7ae26300a8",
+    "1c44aac7-2f2f-4a9b-bcc4-edae78d1b8bc": "cc774c7e1d61f12cdaa95b0adf7a11fff16f1fbddc82e341274483db23dfb4d8",
+    "bddce4a2-c331-49f8-b59e-d22e1481f374": "6c9b528efd71a84f2d4df344087af879c510f3d38fd5535cf97b8020a28f9ead",
+    "d95d0a21-77e5-4106-8b19-b5723c35ebdf": "fa6c54a9b8df1355a0fbd40ab9d42cfcc141cd64b62527c69ef7f259794b332a"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
@@ -769,7 +901,17 @@
     "40-devsecops-shared/70-dso-public-private-ca#slides": "d5f0c3028bf8e662fe303d760eeb4438c7516c8092d223cceb0f15318f8abc04",
     "40-devsecops-shared/75-dso-attack-surface#slides": "e24a4ad4d1e2f3c66b53c9ce9c0daa221de570535ed103ebf3c98fd2bda34ed2",
     "40-devsecops-shared/81-dso-audit-upgrades#slides": "09bb39a75437ab116c7a8032983e7135bffc145424257877080fd49e4648e853",
-    "40-devsecops-shared/93-dso-admission-control#slides": "b3d0adc8b84adc51a642c5e7f1eacd68c5ca02c37c019b58c03360ff08176cd0"
+    "40-devsecops-shared/93-dso-admission-control#slides": "b3d0adc8b84adc51a642c5e7f1eacd68c5ca02c37c019b58c03360ff08176cd0",
+    "40-devsecops-shared/09-dso-ai-teammate#slides": "89647ad918c14130f7866d4214f54186ef40de73b4a8dfed4f5fea728d79351f",
+    "40-devsecops-shared/09-dso-ai-teammate#labs": "1db409910b80d61a76b3c4eb76ba7bf4ffcf5037ef020ab2a617af34947e4d84",
+    "40-devsecops-shared/66-dso-pki-architecture#slides": "a10131e266fad91fcb6d1c9732356c60c6a425d3a79426c1eb4e69e330d7c17f",
+    "40-devsecops-shared/67-dso-tls-mtls#slides": "43ca8360c0f5e2d88ebd29fc7cdb50d7209b6abd126f07a9b0da9e6dcd3185be",
+    "40-devsecops-shared/85-dso-dns-ingress#slides": "7b11cd5445678498eac78b22696640f76a69651dd63dfe67f743ffb441a0d42d",
+    "40-devsecops-shared/88-dso-options-compared#slides": "e8a56b0825ef28cf3ca56638ea90c3a67ef662a27867aa58181de850b7f6eff1",
+    "40-devsecops-shared/101-dso-posture-vs-benchmarks#slides": "1fdeda3875c8d3de5c01e5ec3360f8eb6cc9b40f49f9a24def91e27257fdd876",
+    "40-devsecops-shared/106-dso-supply-chain-attacks#slides": "831a7c7baaea4172d40d3df242a7f9290927ea6b17a9aaaea254473e54115538",
+    "40-devsecops-shared/113-dso-pipeline-threats#slides": "b672af562cbe0e68bf0ba976ee821233a765a7add1e511fd210d82b820a1b10c",
+    "40-devsecops-shared/118-dso-jenkins#slides": "fb2ed4c7261053dd430b699d9a53d83c7b7d7d6ea615e8233c7498b1fb98279a"
   },
   "quizFiles": {
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
@@ -804,6 +946,15 @@
     "40-devsecops-shared/70-dso-public-private-ca": "200f59fae613ebe3700b2476806524ad42bf8955e3bf690a3e1136f53927e8d9",
     "40-devsecops-shared/75-dso-attack-surface": "299a468acb4450acb4841c8015e342c7348b8769d66f7d6e85fd450358ed2e70",
     "40-devsecops-shared/81-dso-audit-upgrades": "167803a364dcd1a5de64a15eebb0fe549d1a54ea7890d66cad74aa1014b68c5e",
-    "40-devsecops-shared/93-dso-admission-control": "64158d7d13c8aaa174fc77ac2e98f7eb94b5267e8bdd97f08dca542760e8d056"
+    "40-devsecops-shared/93-dso-admission-control": "64158d7d13c8aaa174fc77ac2e98f7eb94b5267e8bdd97f08dca542760e8d056",
+    "40-devsecops-shared/09-dso-ai-teammate": "bbeb0ece93b6cf1f453fa5ad724cd3f7fdb9013de4ee93f503111f896e51ab09",
+    "40-devsecops-shared/66-dso-pki-architecture": "c91323c7eb7e9b96aee1bd897828d1d9e5b0290123170102c5b0b7fe6e27fc9f",
+    "40-devsecops-shared/67-dso-tls-mtls": "f4b69e04faaa376c44215555312e27423443767fab795cfb34a83fe317faadab",
+    "40-devsecops-shared/85-dso-dns-ingress": "872303aa3d3bf1689f551683a5029f5cf4e13dc1333ac6f87c341630b74ff516",
+    "40-devsecops-shared/88-dso-options-compared": "125814567d6c0dbd4f41ce1a23c26b09909f9bbbd4b2f38b040fa15f018298e0",
+    "40-devsecops-shared/101-dso-posture-vs-benchmarks": "78afa77bf8d7c8456c57e7bd67ae2343f04368f388603774a1b4156f4a60c653",
+    "40-devsecops-shared/106-dso-supply-chain-attacks": "1b5893b8a86d800fa5c3b6b1aa2f422417c144174a4e94c867e55ce43cbcfa07",
+    "40-devsecops-shared/113-dso-pipeline-threats": "d57d79c8db8987ff90245cb162535ba5a012c5fa94a5678f9dbfc05ddeb62982",
+    "40-devsecops-shared/118-dso-jenkins": "f5e66eabed68b67ffc6bde4926bfc62b708b76d06f8a1a5d13f9d8f64359bdce"
   }
 }

@@ -238,6 +238,30 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/6e237166-25f2-4847-afc1-8cba1558ead3/welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
       "name": "welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
       "at": "2026-12-02T13:06:25.120Z"
+    },
+    "8c19faa1354af2ec4c1ae9aabf26204567ff9ff0a19fd1c8d77ce9e36d1c1c16": {
+      "kind": "video",
+      "assetId": "a657a693-35a2-47cd-ad7d-951cb1abd10c",
+      "name": "ai-for-security-and-using-ai-safely.mp4",
+      "at": "2026-12-04T10:58:46.908Z"
+    },
+    "40750bf8365dbe0b510b274cb40e8144e8ff89934d0578ef7b71a8b852ac5949": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/68edfde6-9662-4f2a-af15-64898d395154/ai-for-security-and-using-ai-safely-slides.pdf",
+      "name": "ai-for-security-and-using-ai-safely-slides.pdf",
+      "at": "2026-12-04T10:58:48.230Z"
+    },
+    "0d9555e933e60447cf15d01c53151ac8898fc045c73a2a448b1d790d31de710a": {
+      "kind": "video",
+      "assetId": "81ff34c7-a390-4569-839f-282baa520b0b",
+      "name": "welcome-what-security-is-about-and-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-04T10:59:33.526Z"
+    },
+    "c2de19e8a438aea54abe8e580978a87bfdee858a0205cfa1e2a017739f0e409d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/2bb38828-f011-4da7-98cc-b0e6fd708a98/welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-04T10:59:34.158Z"
     }
   },
   "courseId": "b47b2aea-9aa8-462f-843e-b71a640eaa4c",
@@ -255,7 +279,9 @@
     "3705232b-9873-4668-b972-9d298acbf755": "5f2015f09468c4cba7aba269eb11d555a6a0837c9f3bc4558ee0109da5f28952",
     "6e3b4549-24c5-46bc-9763-d692405af9a9": "760210604c06a93b30d46c00434920775f5806615ce15a2676253c9b42e5ef6e",
     "3fe8955e-b491-43d4-92b8-35ecf2ddd995": "8486cbb9756b13692e05cb5d078dd415b63b39f6cdfccdb28403569c84b63d22",
-    "4101e5eb-f5d5-496b-8a6a-ab045a5ad85e": "480e6259e8aa6583068ecf3e4a5f31cff126da53cd966551b075556d2d7f3dfa"
+    "4101e5eb-f5d5-496b-8a6a-ab045a5ad85e": "480e6259e8aa6583068ecf3e4a5f31cff126da53cd966551b075556d2d7f3dfa",
+    "a657a693-35a2-47cd-ad7d-951cb1abd10c": "760210604c06a93b30d46c00434920775f5806615ce15a2676253c9b42e5ef6e",
+    "81ff34c7-a390-4569-839f-282baa520b0b": "cf5c18b2ed2b5c4ca182691ddfc7fc85b093dfad093fc348cbaf41a19450d304"
   },
   "resources": {
     "39-devsecops-foundations/01-dsf-what-security-means#slides": "a88a6cf29d58b6bd3cc71962e90b2e5a3b1ae8bbbe02d5d91d2d679445f84b75",
@@ -272,11 +298,11 @@
     "39-devsecops-foundations/07-dsf-secrets-keys#slides": "20bf19863f243a58259bd28c1ae58422a42b2917ebc232e3ff3f584f82f46126",
     "39-devsecops-foundations/08-dsf-least-privilege-zero-trust#slides": "3b12062ed137d8c142a8b1c3aa5a06849850897ff4feecf6dc58e962c5bc9736",
     "39-devsecops-foundations/09-dsf-vulnerabilities-updates#slides": "fe9c124fec779bc46d9490984cbf204dbd5f30e4455bd5413ae9c961e20818bf",
-    "39-devsecops-foundations/11-dsf-ai-security-safe-use#slides": "da6b12b4301dbfad58d11235edd9c053d512edf477b004bdd23cc43dfdade3c7",
+    "39-devsecops-foundations/11-dsf-ai-security-safe-use#slides": "40750bf8365dbe0b510b274cb40e8144e8ff89934d0578ef7b71a8b852ac5949",
     "39-devsecops-foundations/12-dsf-checklist-next-steps#slides": "fdbddf378ea05a58c8a07aa2bef84e4f6988018747a9cfb78a448935db448d30",
     "39-devsecops-foundations/12-dsf-checklist-next-steps#extra:Everyday Security Checklist (PDF, A4)": "7998278f8ea97c6f2a42e498b122ae1be6b3d8024e9f665dec7f65419d6f7006",
     "39-devsecops-foundations/12-dsf-checklist-next-steps#extra:Everyday Security Checklist (PDF, Letter)": "dfb421c98af91cca9d324951d424d856bb6506e727dfef5a196529aff7dac364",
-    "39-devsecops-foundations/00-intro-devsecops-foundations#slides": "389567fcd44b2a7bdcc758d72b64d1f5c5fa34d5634626b3d8e5cad64aaa4777"
+    "39-devsecops-foundations/00-intro-devsecops-foundations#slides": "c2de19e8a438aea54abe8e580978a87bfdee858a0205cfa1e2a017739f0e409d"
   },
   "quizFiles": {
     "39-devsecops-foundations/01-dsf-what-security-means": "d68ecaff8c7742b31654d2b3333b4be41455500075bf76523c3b935bd8c086ae",

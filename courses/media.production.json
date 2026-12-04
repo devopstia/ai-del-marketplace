@@ -6759,6 +6759,479 @@
         "devsecops-aws",
         "devsecops-azure"
       ]
+    },
+    "0660aa57f31d80c2b75ea7fd4b22b245574d119a66377aeaa6f7bd78c880a0d2": {
+      "kind": "video",
+      "assetId": "cbcdeaf4-9471-4d91-a19f-685c5a31f429",
+      "name": "what-ai-doesnt-know-the-student-in-the-library.mp4",
+      "at": "2026-12-04T10:45:42.253Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "ready"
+    },
+    "888ef9b9b028333e76fab2547dae652cf3d66c47bc8abad4e5e7d0e3f85563f0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/6ddb2ef2-ae0b-4ba2-886a-c65267eed233/what-ai-doesnt-know-the-student-in-the-library-slides.pdf",
+      "name": "what-ai-doesnt-know-the-student-in-the-library-slides.pdf",
+      "at": "2026-12-04T10:45:43.630Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ]
+    },
+    "b479002d57381e04cca8c0120e6fb20e298d2c77d5000c0647f99bad830c2114": {
+      "kind": "video",
+      "assetId": "24b4e6ff-8e1d-42bf-bbc8-5a541db5d529",
+      "name": "a-lightweight-chat-client-with-the-foundry-sdk.mp4",
+      "at": "2026-12-04T10:46:37.704Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "da44a7772ddf4e5752d6a9d7e68d694b1076d008075f2c0b3832bf7f8894199d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/59ae92f1-87c1-461e-84eb-24b1a7708fa8/a-lightweight-chat-client-with-the-foundry-sdk-slides.pdf",
+      "name": "a-lightweight-chat-client-with-the-foundry-sdk-slides.pdf",
+      "at": "2026-12-04T10:46:39.078Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "a7221a921115552bc1b3cd229b749a623a73a33e151cd217d6354e7cfa32f471": {
+      "kind": "video",
+      "assetId": "723c19a5-6723-4b89-9894-8d63102a12f2",
+      "name": "a-lightweight-text-analysis-app.mp4",
+      "at": "2026-12-04T10:47:07.891Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "b7e7bab8b1f27923eb7fdec223911ea9c941488160eda8139c4a60b3887e5e57": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/29e95aef-9722-4b99-942c-8fe9879707ae/a-lightweight-text-analysis-app-slides.pdf",
+      "name": "a-lightweight-text-analysis-app-slides.pdf",
+      "at": "2026-12-04T10:47:08.818Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "91ceb9def8eb8816aa2777ba534f8b56e91cf350f8c43da11ea30fe335d8aeaf": {
+      "kind": "video",
+      "assetId": "b8a27233-4a71-4837-b989-f6f65873f732",
+      "name": "speech-in-foundry-spoken-prompts-and-azure-speech.mp4",
+      "at": "2026-12-04T10:47:22.547Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "5cebdad084d98f1e7d5efe66b3ba93c98f49caccd876507370259288515a59a6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/ddfe9097-b5cd-4807-9cbb-02436fa15a9f/speech-in-foundry-spoken-prompts-and-azure-speech-slides.pdf",
+      "name": "speech-in-foundry-spoken-prompts-and-azure-speech-slides.pdf",
+      "at": "2026-12-04T10:47:23.455Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "413a7fd283011f1e247617c094f3972f0357a6702a044e01338a07f1de6dcc5f": {
+      "kind": "video",
+      "assetId": "e8214feb-174d-41c7-b075-710a0400c131",
+      "name": "vision-in-foundry-images-in-prompts-generating-images-a-vision-app.mp4",
+      "at": "2026-12-04T10:47:38.705Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "20556032ff66ffc16c4527bcd413b7c1f8669af40bce1e6dbf4c46ed6f50655b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/2be8d109-76a6-4202-93c6-61d0898b9a07/vision-in-foundry-images-in-prompts-generating-images-a-vision-app-slides.pdf",
+      "name": "vision-in-foundry-images-in-prompts-generating-images-a-vision-app-slides.pdf",
+      "at": "2026-12-04T10:47:39.672Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "c4b7bbda07a509573d838f9f43d8fc4ba7432607baaf7816ece8ee7544c09d79": {
+      "kind": "video",
+      "assetId": "252b4f15-38a2-45df-836d-79203295e927",
+      "name": "a-lightweight-information-extraction-app.mp4",
+      "at": "2026-12-04T10:47:56.807Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "de8fa7ba4da58335734758ad4bfd11aaa0ccf417cdb00c6124ac560b515b434f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/771df0ca-a463-4025-90f1-f7588da11765/a-lightweight-information-extraction-app-slides.pdf",
+      "name": "a-lightweight-information-extraction-app-slides.pdf",
+      "at": "2026-12-04T10:47:57.779Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "4e554ebf44cc6c43d5c4cccb383184603243d1d23ef8a9bca4c32ceef2bc6f65": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/3c5eed89-d499-4b35-a2e4-7a7a57b49c1a/a-lightweight-information-extraction-app-lab.zip",
+      "name": "a-lightweight-information-extraction-app-lab.zip",
+      "at": "2026-12-04T10:47:58.940Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "0e0745346781a83b893e778b6e6f4b5c28d0766dd41200c1af017990ad576755": {
+      "kind": "video",
+      "assetId": "6da163c2-9bab-4b1b-a388-a50a979b8a2f",
+      "name": "an-agent-registry-owners-versions-permissions-and-audit.mp4",
+      "at": "2026-12-04T10:49:12.107Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "f11be71356f676907e1fcfe1c5afe07a150aad1fee74988f8fab788d18f08e0a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/fb20882f-170f-4303-868c-da996a788f31/an-agent-registry-owners-versions-permissions-and-audit-slides.pdf",
+      "name": "an-agent-registry-owners-versions-permissions-and-audit-slides.pdf",
+      "at": "2026-12-04T10:49:14.721Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "021de51aee7a60f55582005e6e222fc9768157a0b43f76f6c0f4de0f11a35eb7": {
+      "kind": "video",
+      "assetId": "f4108ec5-10b7-43e9-868e-e5f514f6e967",
+      "name": "training-pipelines-and-reproducibility.mp4",
+      "at": "2026-12-04T10:49:40.729Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "0e1c465b0c4d581388c907594bb667d6ada86c4e9701f8dc1ec5d24f12141516": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/4b6fbde0-a3f0-4155-a568-369a927f4daf/training-pipelines-and-reproducibility-slides.pdf",
+      "name": "training-pipelines-and-reproducibility-slides.pdf",
+      "at": "2026-12-04T10:49:41.774Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "723045045e415c789180785b4f961aad80214876860198f1c57b7ff8a1cb25c5": {
+      "kind": "video",
+      "assetId": "4f6c801b-1b0b-4e36-8122-84a2a2fcf538",
+      "name": "ai-risk-register-model-cards-and-data-lineage.mp4",
+      "at": "2026-12-04T10:50:11.170Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "0067e8ac5a24495db89fc4ff47c9977b00f940148608d37fd6d749bbe3299180": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/6d6b7f54-25c0-4451-9d6e-3b638f2d61e6/ai-risk-register-model-cards-and-data-lineage-slides.pdf",
+      "name": "ai-risk-register-model-cards-and-data-lineage-slides.pdf",
+      "at": "2026-12-04T10:50:12.642Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "225d3ea32868a5bf4e7b0aaafbf87dcaaeb9c620eda26a071657f805efb5291f": {
+      "kind": "video",
+      "assetId": "4b063402-6ca7-41ec-aa87-0c9fa5c63522",
+      "name": "nist-ai-rmf-and-the-eu-ai-act-for-engineers.mp4",
+      "at": "2026-12-04T10:50:46.523Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "d523000f802ecf158f807e708a800711d3a151de29c12c547a7523a9272f52d0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/a99f041a-9901-444f-a875-8ea56f9d89d4/nist-ai-rmf-and-the-eu-ai-act-for-engineers-slides.pdf",
+      "name": "nist-ai-rmf-and-the-eu-ai-act-for-engineers-slides.pdf",
+      "at": "2026-12-04T10:50:47.985Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "cc09d7674930031da19c73161c22c20afdd117c8bb384ece36eac660d7d3251b": {
+      "kind": "video",
+      "assetId": "b61ab407-40d9-43bd-bb9c-7b01f6739f7a",
+      "name": "ai-as-a-security-teammate-what-it-can-and-cant-do.mp4",
+      "at": "2026-12-04T10:52:37.867Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "89647ad918c14130f7866d4214f54186ef40de73b4a8dfed4f5fea728d79351f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/21b6176e-6c18-40eb-b1b7-8369259af6f7/ai-as-a-security-teammate-what-it-can-and-cant-do-slides.pdf",
+      "name": "ai-as-a-security-teammate-what-it-can-and-cant-do-slides.pdf",
+      "at": "2026-12-04T10:52:38.990Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "1db409910b80d61a76b3c4eb76ba7bf4ffcf5037ef020ab2a617af34947e4d84": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/bbd28864-47c0-4f83-a362-00ea57b25459/ai-as-a-security-teammate-what-it-can-and-cant-do-lab.zip",
+      "name": "ai-as-a-security-teammate-what-it-can-and-cant-do-lab.zip",
+      "at": "2026-12-04T10:52:39.282Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "5c48f7e98b4cd21fa07b76439f4f6087a9f1429454e5312fdf1a0062db6b414e": {
+      "kind": "video",
+      "assetId": "610408c9-4641-4497-838c-6d94ea9c0668",
+      "name": "pki-root-and-intermediate-cas-chains-csrs-and-sans.mp4",
+      "at": "2026-12-04T10:53:12.416Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "a10131e266fad91fcb6d1c9732356c60c6a425d3a79426c1eb4e69e330d7c17f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/91e2e013-9c58-4f4e-b573-5c2a80848a91/pki-root-and-intermediate-cas-chains-csrs-and-sans-slides.pdf",
+      "name": "pki-root-and-intermediate-cas-chains-csrs-and-sans-slides.pdf",
+      "at": "2026-12-04T10:53:13.411Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "403aee72e564d9cedd856b336c6192abe0dd49ff84066f5530373d22650bb36b": {
+      "kind": "video",
+      "assetId": "c31e16ef-b47d-41b2-b207-98d0f8a0b9a5",
+      "name": "tls-https-and-mutual-tls.mp4",
+      "at": "2026-12-04T10:53:25.375Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "cloud-engineering-aws",
+        "cloud-engineering-azure"
+      ],
+      "status": "ready"
+    },
+    "43ca8360c0f5e2d88ebd29fc7cdb50d7209b6abd126f07a9b0da9e6dcd3185be": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/0480af2a-38c1-4ce8-b099-dbbc5f002820/tls-https-and-mutual-tls-slides.pdf",
+      "name": "tls-https-and-mutual-tls-slides.pdf",
+      "at": "2026-12-04T10:53:26.946Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "cloud-engineering-aws",
+        "cloud-engineering-azure"
+      ]
+    },
+    "dd83c79b13056502c43bf5f853407260890441d46cf8587a7e21f50521ed7a8c": {
+      "kind": "video",
+      "assetId": "152722a0-f48e-4773-a5a0-16c07c19303b",
+      "name": "dns-and-ingress-security.mp4",
+      "at": "2026-12-04T10:53:56.368Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "7b11cd5445678498eac78b22696640f76a69651dd63dfe67f743ffb441a0d42d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/111d19d3-d8c2-44f4-8261-56319e7beded/dns-and-ingress-security-slides.pdf",
+      "name": "dns-and-ingress-security-slides.pdf",
+      "at": "2026-12-04T10:53:57.118Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "048345e7b4c48e11ef5cc3aaf300597743a67ac4bde6ed1ea2848c47b37b341e": {
+      "kind": "video",
+      "assetId": "06dacd50-704e-481e-b2b1-e92dc79dd863",
+      "name": "native-csi-driver-sops-sealed-secrets-and-eso-compared.mp4",
+      "at": "2026-12-04T10:54:13.258Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "e8a56b0825ef28cf3ca56638ea90c3a67ef662a27867aa58181de850b7f6eff1": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/ee155852-5761-40dd-9763-ac44325910c6/native-csi-driver-sops-sealed-secrets-and-eso-compared-slides.pdf",
+      "name": "native-csi-driver-sops-sealed-secrets-and-eso-compared-slides.pdf",
+      "at": "2026-12-04T10:54:14.696Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "e4e66005939d696481d68c99c454cb6f4b21c81ef54039f795cf889bf7aa6dc5": {
+      "kind": "video",
+      "assetId": "9def5884-cbed-480a-8c97-e6cc8d43a646",
+      "name": "posture-benchmarks-and-vulnerability-scanning-compared.mp4",
+      "at": "2026-12-04T10:54:33.267Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "1fdeda3875c8d3de5c01e5ec3360f8eb6cc9b40f49f9a24def91e27257fdd876": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/9f5e8aac-766f-4330-b18e-58f7f0d7f120/posture-benchmarks-and-vulnerability-scanning-compared-slides.pdf",
+      "name": "posture-benchmarks-and-vulnerability-scanning-compared-slides.pdf",
+      "at": "2026-12-04T10:54:34.277Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "5b3c6f5678b0c026d3f80178fb9f256a3799ec1460b8c51aa53bed1caf05b01f": {
+      "kind": "video",
+      "assetId": "1c44aac7-2f2f-4a9b-bcc4-edae78d1b8bc",
+      "name": "how-software-supply-chain-attacks-work.mp4",
+      "at": "2026-12-04T10:54:50.810Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "831a7c7baaea4172d40d3df242a7f9290927ea6b17a9aaaea254473e54115538": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/48ce8597-db6d-412b-91cd-fe0189468d7b/how-software-supply-chain-attacks-work-slides.pdf",
+      "name": "how-software-supply-chain-attacks-work-slides.pdf",
+      "at": "2026-12-04T10:54:51.668Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "e84ea9b025fc8333748f50e240e1ad5ac39b15beec206dab5d9aa014da4e2b8b": {
+      "kind": "video",
+      "assetId": "bddce4a2-c331-49f8-b59e-d22e1481f374",
+      "name": "the-pipeline-as-a-target-threats-and-runner-security.mp4",
+      "at": "2026-12-04T10:55:02.402Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "cicd-gitops-masterclass"
+      ],
+      "status": "ready"
+    },
+    "b672af562cbe0e68bf0ba976ee821233a765a7add1e511fd210d82b820a1b10c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/f401d6cf-69c3-4d0b-be45-d7f4141606a1/the-pipeline-as-a-target-threats-and-runner-security-slides.pdf",
+      "name": "the-pipeline-as-a-target-threats-and-runner-security-slides.pdf",
+      "at": "2026-12-04T10:55:03.207Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "cicd-gitops-masterclass"
+      ]
+    },
+    "471fa17b4fce7d752ce1f069987b9fff9dcc733c30277f5c1bcd07a2eebd5831": {
+      "kind": "video",
+      "assetId": "d95d0a21-77e5-4106-8b19-b5723c35ebdf",
+      "name": "jenkins-security-considerations.mp4",
+      "at": "2026-12-04T10:55:17.071Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "cicd-gitops-masterclass"
+      ],
+      "status": "ready"
+    },
+    "fb2ed4c7261053dd430b699d9a53d83c7b7d7d6ea615e8233c7498b1fb98279a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/06eeabf3-6737-4dc7-9573-19f5308f30bf/jenkins-security-considerations-slides.pdf",
+      "name": "jenkins-security-considerations-slides.pdf",
+      "at": "2026-12-04T10:55:18.263Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "cicd-gitops-masterclass"
+      ]
+    },
+    "8c19faa1354af2ec4c1ae9aabf26204567ff9ff0a19fd1c8d77ce9e36d1c1c16": {
+      "kind": "video",
+      "assetId": "a657a693-35a2-47cd-ad7d-951cb1abd10c",
+      "name": "ai-for-security-and-using-ai-safely.mp4",
+      "at": "2026-12-04T10:58:46.913Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "40750bf8365dbe0b510b274cb40e8144e8ff89934d0578ef7b71a8b852ac5949": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/68edfde6-9662-4f2a-af15-64898d395154/ai-for-security-and-using-ai-safely-slides.pdf",
+      "name": "ai-for-security-and-using-ai-safely-slides.pdf",
+      "at": "2026-12-04T10:58:48.234Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "0d9555e933e60447cf15d01c53151ac8898fc045c73a2a448b1d790d31de710a": {
+      "kind": "video",
+      "assetId": "81ff34c7-a390-4569-839f-282baa520b0b",
+      "name": "welcome-what-security-is-about-and-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-04T10:59:33.529Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "c2de19e8a438aea54abe8e580978a87bfdee858a0205cfa1e2a017739f0e409d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/2bb38828-f011-4da7-98cc-b0e6fd708a98/welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-04T10:59:34.162Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "1cf2634d2fce5963b46d26c6243917de99751266048fa3e5d02bf24453808edb": {
+      "kind": "video",
+      "assetId": "f222a60a-d1a5-48a5-a7d5-870ded025fd3",
+      "name": "mlops-vs-llmops-what-carries-over-and-what-doesnt.mp4",
+      "at": "2026-12-04T11:01:14.526Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "f6abf18c9a3a9e61b696bd4bfce8eca1c7c63b6ff6aa07e015c23c06f739b026": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/032060f8-cf66-4965-a230-30bf2dfffb56/mlops-vs-llmops-what-carries-over-and-what-doesnt-slides.pdf",
+      "name": "mlops-vs-llmops-what-carries-over-and-what-doesnt-slides.pdf",
+      "at": "2026-12-04T11:01:15.771Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
     }
   }
 }

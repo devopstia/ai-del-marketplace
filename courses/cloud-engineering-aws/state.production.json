@@ -133,7 +133,8 @@
     "27-terraform-shared/03-tf-iac-tools-compared": "5ff00542-5452-469d-a1fc-78c4c5fe7234",
     "17-cloud-ai/04-amazon-bedrock-explained": "417b14bd-28e3-4f34-ac8e-bb3e0b23ef32",
     "16-cloud-labs/04-bedrock-chatbot-live": "07cdec5a-5a18-407f-97e3-ca242b651c6d",
-    "16-cloud-labs/08-aws-rag-live": "b371e30a-7875-4ee0-b881-23fcd1d50546"
+    "16-cloud-labs/08-aws-rag-live": "b371e30a-7875-4ee0-b881-23fcd1d50546",
+    "40-devsecops-shared/67-dso-tls-mtls": "9837c9da-98dc-4ee9-a515-16d5903c351d"
   },
   "articles": {},
   "files": {},
@@ -144,7 +145,8 @@
     "a843652d-c0c6-4fe7-84fc-83e1c56bcf0a": "9cfba9edcc94ff1f8f8f3f69e9b77cefea556f861e635349e9fe6cacb4445923",
     "71772f4d-a52e-42bc-bf2c-9b3024d20e82": "7786a747fe378637c7a9396f6aeb506cda8c447c851ef8301af97443ed48decd",
     "dd2aaea7-2568-4026-af6b-cb1212395bef": "c4f5a0abf23eedf485077629331fb47efa243fee2c3f2b44a63d0965368e0ff0",
-    "c2a2e60e-dfd1-4146-91c5-471493987a44": "4ca790382a3b1531801aba4d1b1b5d985d92572306bdc812b0c24bf7150b2659"
+    "c2a2e60e-dfd1-4146-91c5-471493987a44": "4ca790382a3b1531801aba4d1b1b5d985d92572306bdc812b0c24bf7150b2659",
+    "c31e16ef-b47d-41b2-b207-98d0f8a0b9a5": "570ca36494c376e6fce2ddf159de91310f472a3ca8c9055a060de8e8f3ab5963"
   },
   "resources": {
     "16-cloud-labs/01-cloud-cli-setup-live#slides": "e0648f0af003ca367b2dff5a622331e709526b6aeef6abee882532a8626e8c32",
@@ -157,7 +159,8 @@
     "16-cloud-labs/04-bedrock-chatbot-live#slides": "18493ecd25a73915a5f4e9e9400679543b2167a5a647e92e183dd450175c1466",
     "16-cloud-labs/04-bedrock-chatbot-live#labs": "871bac1694932b57dcd1a88918ada2d0d79429313926ce34d7af6f8c3c2e12e6",
     "16-cloud-labs/08-aws-rag-live#slides": "488102177dcbdf0c7e07acb38ccc82589efe56d544dda6c60bed945fba403c43",
-    "16-cloud-labs/08-aws-rag-live#labs": "413979ff1e7aef5dd636846d5f7037d2fac2ea053fc6608c54afba4c5d88ade8"
+    "16-cloud-labs/08-aws-rag-live#labs": "413979ff1e7aef5dd636846d5f7037d2fac2ea053fc6608c54afba4c5d88ade8",
+    "40-devsecops-shared/67-dso-tls-mtls#slides": "43ca8360c0f5e2d88ebd29fc7cdb50d7209b6abd126f07a9b0da9e6dcd3185be"
   },
   "quizFiles": {
     "16-cloud-labs/01-cloud-cli-setup-live": "fe5014322e7fab1bd9de8c696936f23e5d22c5372d0e2dc1a391f3a02eb712cc",
@@ -165,6 +168,7 @@
     "27-terraform-shared/03-tf-iac-tools-compared": "94a637c6ab841b79ea63f6adca4ba7a4eaaad5b880be3a875861b9a418fba5f5",
     "17-cloud-ai/04-amazon-bedrock-explained": "43eb2badf53597b8966b8de8da92e388cda1003bccb146998b1e0db59b714a21",
     "16-cloud-labs/04-bedrock-chatbot-live": "86f09b782e80a161f419cc6b61de32234f6b758af558a242915c322a1ef1f3f6",
-    "16-cloud-labs/08-aws-rag-live": "9111f5e31878f22cebf3aa1c2118f60fc237a4cd32b479b7f0755ae113175763"
+    "16-cloud-labs/08-aws-rag-live": "9111f5e31878f22cebf3aa1c2118f60fc237a4cd32b479b7f0755ae113175763",
+    "40-devsecops-shared/67-dso-tls-mtls": "f4b69e04faaa376c44215555312e27423443767fab795cfb34a83fe317faadab"
   }
 }
