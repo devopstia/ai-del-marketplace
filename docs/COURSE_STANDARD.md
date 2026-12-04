@@ -403,4 +403,6 @@ agent." Every certification prep course (AIF-C01, AI-901, AIP-C01, AI-103 and fu
 console/portal, step by step, with console clean-up; no Terraform on camera or in the student labs (agents may use it off
 camera for their own setup). Delivered Terraform-based certification demos are replaced **in place** (same folder and
 lesson id) by console versions; the Terraform recordings are kept and proposed as lessons in the Terraform courses.
+Owner's follow-up the same day: **no CLI either**, not even read-only model calls; certification lab ZIPs ship no
+`cli/` or `terraform/` folders (AIF-C01 12a's on-screen `cli/compare.sh` is replaced by the comparison in the Bedrock console).
 (Video repository: AGENTS rule 62, video standards §16.)
