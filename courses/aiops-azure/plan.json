@@ -748,7 +748,7 @@
           "title": "AI risk register, model cards and data lineage",
           "summary": "Document AI systems for audit. AssistOps model card and risk register.",
           "short": "AI risk register, model cards and",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "43-aiops-shared/42-aio-frameworks-engineers",
