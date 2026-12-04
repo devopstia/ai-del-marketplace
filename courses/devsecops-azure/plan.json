@@ -997,7 +997,7 @@
           "folder": "40-devsecops-shared/106-dso-supply-chain-attacks",
           "title": "How software supply chain attacks work",
           "summary": "Explain real attack patterns defensively. Timeline of well-known supply chain incidents.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/107-dso-sbom-syft",
