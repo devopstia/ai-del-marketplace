@@ -386,9 +386,11 @@ with the narration; vary the presentation style per concept; smooth, educational
 agents (e.g. the AI Engineering pilots) must ask for this. Scope: new videos only; nothing already planned, in production,
 ready, uploaded or live is modified or regenerated because of it.
 
-## §15 Concept lessons include a real demonstration (owner 2026-12-03)
-Owner (relayed from the video team's session, 2026-12-03): "Concepts should have demo so that students will understand."
-Every concept lesson **not yet built** includes a short real demonstration (1–3 min in a real tool, on the lesson's own
-lab or a free/local tool), with its commands in `COMMANDS.md` and a lab ZIP. Lesson specs and plans carry a
-"demonstration" column naming the real tool. Delivered concept lessons stay as they are unless the owner asks.
-(Video repository: AGENTS rule 61, video standards §15.)
+## §15 Concept first, then a demo lesson (owner 2026-12-03)
+Owner (relayed from the video team's session, 2026-12-03): "Concepts should have demo so that students will understand",
+refined the same day: "concept first and demo after". Concept lessons stay concept lessons; each course gets
+**separate demo lessons placed after the concepts they demonstrate** (real tool, `COMMANDS.md`, lab ZIP). Demos are
+**batched per shared resource** (one cluster, VM or stack serves several demos, then a single teardown). Demo lessons
+get their own CR numbers and fixed folders (rule 51) before recording, and are added to the plans as planned lessons
+after the owner sees the list. Already delivered concept lessons are covered by follow-up demo lessons, not re-recorded.
+New lesson specs list each concept's follow-up demo. (Video repository: AGENTS rule 61, video standards §15.)
