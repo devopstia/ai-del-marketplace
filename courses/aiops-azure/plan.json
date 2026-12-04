@@ -566,7 +566,7 @@
           "title": "An agent registry: owners, versions, permissions and audit",
           "summary": "Govern every agent like a service. Registry entry and quarterly review.",
           "short": "An agent registry",
-          "planned": true
+          "planned": false
         }
       ]
     },
