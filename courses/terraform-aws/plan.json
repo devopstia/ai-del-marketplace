@@ -624,6 +624,12 @@
           "planned": true
         },
         {
+          "folder": "29-terraform-aws/45b-tfa-prompt-management-as-code",
+          "title": "Prompt management as code: versioned prompts in Amazon Bedrock",
+          "summary": "Create, version and test Bedrock prompts with Terraform, then clean up. Every step on screen.",
+          "planned": true
+        },
+        {
           "folder": "29-terraform-aws/46-tfa-agents-as-code",
           "title": "Agents as code",
           "summary": "Provision an agent runtime and its identity as code, limit its tools and permissions and estimate and cap its cost.",
