@@ -1155,7 +1155,7 @@
           "folder": "40-devsecops-shared/125-dso-runtime-threats",
           "title": "Runtime threats and detection",
           "summary": "Explain what runtime tools detect. Detection points on a node.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/126-dso-falco",
