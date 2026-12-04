@@ -622,7 +622,7 @@
           "folder": "40-devsecops-shared/65-dso-crypto-foundations",
           "title": "Cryptography foundations: keys, hashes and signatures",
           "summary": "Explain symmetric, asymmetric, hashing and signatures. Animated key exchange and signature check.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/66-dso-pki-architecture",
