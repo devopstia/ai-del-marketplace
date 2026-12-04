@@ -717,7 +717,7 @@
           "title": "Serving models: KServe, managed endpoints and when to use which",
           "summary": "Choose a serving option. Decision table with cost and control.",
           "short": "Serving models",
-          "planned": true
+          "planned": false
         }
       ]
     },
