@@ -169,7 +169,7 @@
           "title": "A lightweight text analysis app",
           "summary": "Covers official objectives 2.2.1.",
           "short": "A lightweight text analysis app",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "47-prep-ai-901/11-p901-speech",

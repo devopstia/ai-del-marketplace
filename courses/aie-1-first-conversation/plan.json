@@ -61,32 +61,32 @@
           "folder": "32-aie-1-first-conversation/01-ai-in-your-day",
           "title": "AI is already in your day: phone, maps, spam filters, recommendations",
           "summary": "The AI you already use without noticing, from your phone's keyboard to the films a streaming service suggests.",
-          "planned": true,
+          "planned": false,
           "preview": true
         },
         {
           "folder": "32-aie-1-first-conversation/02-before-ai",
           "title": "How computers worked before AI",
           "summary": "Before AI, people wrote exact rules for computers; see why that works for an alarm clock but not for sorting your email.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "32-aie-1-first-conversation/03-how-a-machine-learns",
           "title": "How a machine learns: the child who learns \"dog\"",
           "summary": "A machine learns from many examples, the way a child learns what a dog is, and it can still be unsure.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "32-aie-1-first-conversation/04-short-history",
           "title": "From rules to chat assistants: a short history",
           "summary": "How we went from rule books to the chat assistants everyone talks about, in a few simple steps.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "32-aie-1-first-conversation/05-ai-words",
           "title": "The AI words you'll hear, in plain language",
           "summary": "AI, machine learning, generative AI and narrow AI, explained with everyday examples.",
-          "planned": true
+          "planned": false
         }
       ]
     },
@@ -115,7 +115,7 @@
           "folder": "32-aie-1-first-conversation/09-assistant-or-agent",
           "title": "Chat assistant or AI agent? The info desk and the travel agent",
           "summary": "An assistant answers your questions; an agent can also do things for you. See the difference with an airport info desk and a travel agent.",
-          "planned": true
+          "planned": false
         }
       ]
     }
