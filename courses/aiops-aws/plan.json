@@ -703,7 +703,7 @@
           "title": "Training pipelines and reproducibility",
           "summary": "Make training repeatable and auditable. Data version + code + params = the same model.",
           "short": "Training pipelines and reproducibility",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "43-aiops-shared/39-aio-drift-evidently",
