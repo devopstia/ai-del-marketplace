@@ -758,7 +758,7 @@
           "folder": "40-devsecops-shared/81-dso-audit-upgrades",
           "title": "Audit logging, node and control-plane security, upgrades",
           "summary": "Plan auditing and upgrades. Audit policy and an upgrade checklist.",
-          "planned": true
+          "planned": false
         }
       ]
     },
