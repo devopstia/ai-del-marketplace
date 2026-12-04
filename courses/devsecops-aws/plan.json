@@ -787,7 +787,7 @@
           "folder": "40-devsecops-shared/85-dso-dns-ingress",
           "title": "DNS and ingress security",
           "summary": "Secure ingress and DNS. Ingress hardening checklist.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/86-dso-mtls-mesh",
