@@ -1074,7 +1074,7 @@
           "folder": "40-devsecops-shared/118-dso-jenkins",
           "title": "Jenkins security considerations",
           "summary": "Apply the same controls in Jenkins. Jenkins hardening checklist.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/119-dso-ai-review-job",

@@ -331,7 +331,7 @@
           "title": "Jenkins security considerations",
           "short": "Jenkins security",
           "summary": "Controller isolation, plugin hygiene, credentials and script approval. Shared lesson from the DevSecOps courses.",
-          "planned": true
+          "planned": false
         }
       ]
     },
