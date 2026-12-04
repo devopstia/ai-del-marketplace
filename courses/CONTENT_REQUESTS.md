@@ -3925,3 +3925,8 @@ Plan: `courses/ai-agents-cli/AGENTS_CLI_PLAN.md` (folders in LESSON_FOLDERS.md, 
   `29-terraform-aws/45b-tfa-prompt-management-as-code` (after guardrails). AIP-C01 / AI-103 specs: the 4 reused
   Terraform-based videos (16-cloud-labs/05, 07, 08; 26-llmops/11) get new console-only certification lessons (CRs assigned
   when the specs are updated).
+- 2026-12-04 · **Owner decision: "I don't want to re-record and above now. keep those please."** No partial re-records
+  for now; kept as delivered: AI for Beginners 08 practice-screen label (CR-614, s05/s06), Security Fundamentals 11
+  practice-screen label (CR-711), CR-825 pipeline-threats s05 GitHub runner line, CR-798 mTLS missing "is it worth it?"
+  scene. CR-614 and CR-798 are marked ready as delivered. Non-video items (titles, quiz additions, demos, tool fix, quiz
+  batch, palette, LLMOps 12 probe, minor accepts) still await the owner's answer.

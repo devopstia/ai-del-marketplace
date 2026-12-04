@@ -109,7 +109,7 @@
           "folder": "32-aie-1-first-conversation/08-confidently-wrong",
           "title": "When AI is confidently wrong: check before you trust",
           "summary": "A fluent answer is not always a correct one; learn simple ways to check before you rely on it.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "32-aie-1-first-conversation/09-assistant-or-agent",

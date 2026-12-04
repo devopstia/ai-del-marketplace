@@ -793,7 +793,7 @@
           "folder": "40-devsecops-shared/86-dso-mtls-mesh",
           "title": "mTLS and service mesh concepts",
           "summary": "Explain when a mesh is worth it. mTLS between services, options compared.",
-          "planned": true
+          "planned": false
         }
       ]
     },
