@@ -634,7 +634,7 @@
           "folder": "40-devsecops-shared/67-dso-tls-mtls",
           "title": "TLS, HTTPS and mutual TLS",
           "summary": "Explain server authentication and mTLS. Handshake animation; TLS 1.2 vs 1.3.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/68-dso-formats",

@@ -343,7 +343,7 @@
           "title": "TLS, HTTPS and mutual TLS",
           "summary": "What a certificate proves and how HTTPS is negotiated. Existing lesson, reused unchanged. Recording shared with the DevSecOps masterclasses.",
           "short": "TLS, HTTPS and mutual TLS",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "57-cloud-aws/20-cea-route53",

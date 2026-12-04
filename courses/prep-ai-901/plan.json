@@ -176,7 +176,7 @@
           "title": "Speech in Foundry: spoken prompts and Azure Speech",
           "summary": "Covers official objectives 2.2.2, 2.2.3.",
           "short": "Speech in Foundry",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "47-prep-ai-901/12-p901-vision",
