@@ -3895,3 +3895,21 @@ Plan: `courses/ai-agents-cli/AGENTS_CLI_PLAN.md` (folders in LESSON_FOLDERS.md, 
   Accepted as is: code/path/key readings (K9s keys, ~/.claude, *, #, URL "slash"), n20 18:27, R-717-2 and R-726-1 (notes
   in the lesson descriptions), R-719-1, VS Code 03 empty editor (3:37, 5:51). Owner spot-checks later, no change now:
   empty editor in agent-vs-chatbot 8:52, devops-before-ai 4:24, devops-with-ai 6:22.
+- 2026-12-03 · **Security Fundamentals (free, live): owner decisions (to the video team, ~22:20).** (1) Re-record
+  `11-dsf-ai-security-safe-use` s03/s04 (chat box clips the prompt, ~0:45–1:50) with the fixed chat template; replace in
+  place after QA PASS. (2) "I am not seeing a lot of AI involved": add new beginner lessons about AI and security, delivered
+  lessons unchanged, absolute-beginner rules, each with a short real demo (rule 61). Planned below as a new section
+  "AI and your security" placed before `12-dsf-checklist-next-steps`. Scams, deepfakes, privacy settings and "what never to
+  type" are already taught in the free **Use AI Safely** course (33-aie-2-safety/01, 02, 04, 05), so they are not repeated
+  here: lesson F17 links to it and the course gets it as a related course. Published course: the lessons are added through a
+  draft revision once delivered and QA-passed (no planned lessons in a published course); the welcome (CR-700/CR-1230) states
+  12 lessons and must be revisited (rule 36) when they land.
+
+| CR | Course | Title | Folder | Demo (rule 61) | Status |
+|---|---|---|---|---|---|
+| CR-1356 | Security Fundamentals | Where your words go when you chat with AI: data, storage and who can see it | `39-devsecops-foundations/13-dsf-ai-data-flow` | Browser: a free assistant's data and history settings, a chat deleted and checked | requested (owner 2026-12-03) |
+| CR-1357 | Security Fundamentals | Prompt injection in plain words: hidden instructions in a page or an email | `39-devsecops-foundations/14-dsf-prompt-injection-basics` | Browser: a harmless test page with hidden text, summarised by an assistant; spot and ignore the hidden instruction | requested (owner 2026-12-03) |
+| CR-1358 | Security Fundamentals | Ask AI about a suspicious message, safely: what it can tell you and how you verify | `39-devsecops-foundations/15-dsf-ai-check-message` | Browser: paste a synthetic phishing text (never click), read the AI's view, verify on the official site | requested (owner 2026-12-03) |
+| CR-1359 | Security Fundamentals | AI at work: approved tools, company rules and "shadow AI" | `39-devsecops-foundations/16-dsf-ai-at-work` | Browser: a sample company AI policy and a data label (public / internal / confidential) applied to three prompts | requested (owner 2026-12-03) |
+| CR-1360 | Security Fundamentals | When AI can act for you: agents, permissions and saying no | `39-devsecops-foundations/17-dsf-ai-agents-permissions` | Browser: an assistant's connected-apps screen; least privilege applied (links lesson 08); pointer to Use AI Safely | requested (owner 2026-12-03) |
+| CR-1361 | Security Fundamentals | AI that writes code: why it can be insecure, and how teams check it | `39-devsecops-foundations/18-dsf-ai-written-code` | Browser: an assistant writes a tiny login form; a free online checker / a person's review finds the missing check (no install) | requested (owner 2026-12-03) |
