@@ -137,6 +137,7 @@ Owner 2026-11-28: both courses are created in full up front; every lesson is a r
 | 15.2 | CR-257 | Azure | `30-terraform-azure/44-tfz-rag-stack-as-code` | A RAG stack as code |
 | 15.3 | CR-258 | AWS | `29-terraform-aws/45-tfa-guardrails-as-code` | Guardrails as code |
 | 15.3 | CR-259 | Azure | `30-terraform-azure/45-tfz-guardrails-as-code` | Guardrails as code |
+| 15.3b | CR-1362 | AWS | `29-terraform-aws/45b-tfa-prompt-management-as-code` | Prompt management as code: versioned prompts in Amazon Bedrock (from the AIF-C01 16a Terraform scenes, rule 62) |
 | 15.4 | CR-260 | AWS | `29-terraform-aws/46-tfa-agents-as-code` | Agents as code |
 | 15.4 | CR-261 | Azure | `30-terraform-azure/46-tfz-agents-as-code` | Agents as code |
 | 16.1 | CR-282 | both (shared) | `27-terraform-shared/38-tf-terragrunt-installing-terragrunt-1-x` | Why Terragrunt, and installing Terragrunt 1.x |

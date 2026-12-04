@@ -3913,3 +3913,15 @@ Plan: `courses/ai-agents-cli/AGENTS_CLI_PLAN.md` (folders in LESSON_FOLDERS.md, 
 | CR-1359 | Security Fundamentals | AI at work: approved tools, company rules and "shadow AI" | `39-devsecops-foundations/16-dsf-ai-at-work` | Browser: a sample company AI policy and a data label (public / internal / confidential) applied to three prompts | requested (owner 2026-12-03) |
 | CR-1360 | Security Fundamentals | When AI can act for you: agents, permissions and saying no | `39-devsecops-foundations/17-dsf-ai-agents-permissions` | Browser: an assistant's connected-apps screen; least privilege applied (links lesson 08); pointer to Use AI Safely | requested (owner 2026-12-03) |
 | CR-1361 | Security Fundamentals | AI that writes code: why it can be insecure, and how teams check it | `39-devsecops-foundations/18-dsf-ai-written-code` | Browser: an assistant writes a tiny login form; a free online checker / a person's review finds the missing check (no install) | requested (owner 2026-12-03) |
+- 2026-12-04 · **Rule 62 (owner): certification courses are console-only; Terraform demos move to the Terraform courses.**
+  Owner approved the plan ("okay good plan"). Survey: video repo `projects/ai-devops/docs/courses/cert-console-only-survey.md`
+  (fac3df7c). Console versions replace in place (same CR, folder, lesson id) after the Terraform takes are copied to a
+  holding folder: AIF-C01 16a (CR-1220, drop s10–s13, console version test), 21a (CR-1221, drop s09–s12, playground + trace),
+  AI-901 07 (CR-1141, portal: resource, project, deployments, roles), 08 (CR-1142, endpoint/key from the portal, masked),
+  14 (CR-1148, portal delete + purge, quiz Q3 reworded); AI-901 09–13 lab ZIPs repacked without terraform/ (no re-record).
+  The Terraform material feeds the Terraform courses' existing planned lessons, built to the full Terraform standard (whole
+  lifecycle, not a clip): AI-901 07/08/14 scenes → **CR-255** `30-terraform-azure/43-tfz-ai-platform-foundations-as-code`;
+  AIF-C01 21a scenes → **CR-258** `29-terraform-aws/45-tfa-guardrails-as-code`; AIF-C01 16a scenes → new **CR-1362**
+  `29-terraform-aws/45b-tfa-prompt-management-as-code` (after guardrails). AIP-C01 / AI-103 specs: the 4 reused
+  Terraform-based videos (16-cloud-labs/05, 07, 08; 26-llmops/11) get new console-only certification lessons (CRs assigned
+  when the specs are updated).
