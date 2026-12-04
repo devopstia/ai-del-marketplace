@@ -97,7 +97,7 @@
           "folder": "32-aie-1-first-conversation/06-first-conversation",
           "title": "Your first conversation with an AI assistant: sign up free, ask, follow up, start a new chat",
           "summary": "Create a free account, ask your first question, follow up, and start a fresh chat, every click shown.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "32-aie-1-first-conversation/07-what-ai-doesnt-know",
