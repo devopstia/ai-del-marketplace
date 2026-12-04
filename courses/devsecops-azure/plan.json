@@ -132,7 +132,7 @@
           "folder": "40-devsecops-shared/09-dso-ai-teammate",
           "title": "AI as a security teammate: what it can and can't do",
           "summary": "Use AI to review a Dockerfile and confirm with a scanner. AI review of ShopStack's Dockerfile, Hadolint confirms two of its five claims.",
-          "planned": true
+          "planned": false
         }
       ]
     },
