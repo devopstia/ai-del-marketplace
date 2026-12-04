@@ -183,7 +183,7 @@
           "title": "Vision in Foundry: images in prompts, generating images, a vision app",
           "summary": "Covers official objectives 2.3.1, 2.3.2, 2.3.3.",
           "short": "Vision in Foundry",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "47-prep-ai-901/13-p901-content-understanding",
