@@ -155,7 +155,7 @@
           "folder": "30-terraform-azure/04-tfz-first-resources-cloud",
           "title": "Your first resources on the cloud",
           "summary": "Create, change and destroy a first real resource, find it in the console and read the plan for a change versus a replacement.",
-          "planned": true
+          "planned": false
         }
       ]
     },
