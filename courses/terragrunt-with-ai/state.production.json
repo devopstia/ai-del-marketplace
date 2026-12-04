@@ -1,0 +1,31 @@
+{
+  "sections": {
+    "Why Terragrunt": "90d33e4d-81ff-43cc-8c51-43b7485b7823",
+    "Configuration": "96aca81a-fc04-4ed9-8770-7fce04bbf526",
+    "Stacks and dependencies": "6529a226-0f7f-44a2-b291-2e80e6793d11",
+    "Run at scale": "0e328c62-35fd-473d-8619-59ef9781f5f2",
+    "CI and teams": "189923f9-751b-4f36-90a2-e81e754cbd48",
+    "AI with Terragrunt": "93e9bac0-9798-4353-949f-edb07157e4e8",
+    "Project": "3bc3614a-7a7b-48c1-a3c3-77d56732a10a"
+  },
+  "lessons": {
+    "80-terragrunt/00-tgr-welcome": "cb637809-2cb3-430e-be46-bde7f1425571",
+    "80-terragrunt/01-tgr-problems-at-scale": "ea6f56eb-a847-4aef-b804-85a01dd71545",
+    "80-terragrunt/02-tgr-when-not-to-use-it": "17503158-110f-41ae-be0a-fd0dd0420fc9",
+    "80-terragrunt/03-tgr-terragrunt-hcl-explained": "1b591dde-007f-4c0f-8657-19bb93b7e103",
+    "80-terragrunt/04-tgr-include-and-inheritance": "95507f17-6fba-46c2-848d-d404b77e13b0",
+    "80-terragrunt/05-tgr-generate-backends-and-providers": "57b55e45-68ef-4a8c-9cf3-fcd90b309d7b",
+    "80-terragrunt/06-tgr-dependencies-between-stacks": "a3f97640-ec1f-42f2-bdeb-a879c0a3a07f",
+    "80-terragrunt/07-tgr-mock-outputs-and-ordering": "47c27647-b727-4ad1-9468-e7a7d05ab4b9",
+    "80-terragrunt/08-tgr-run-all-with-plan-review": "dece630a-cea9-4c0a-859c-99beb0c52001",
+    "80-terragrunt/09-tgr-layout-for-environments-and-accounts": "5a37c3b9-da51-4dbd-907a-3e0f62b1ebcd",
+    "80-terragrunt/10-tgr-terragrunt-in-ci": "1ca4de4c-fc2a-40c0-863d-6ac236c26a43",
+    "80-terragrunt/11-tgr-review-and-approvals": "e7888dce-84e7-40ba-90ac-7ffbdaab4a3a",
+    "80-terragrunt/12-tgr-ai-reviews-a-multi-stack-plan-you-decide": "a9746949-05fa-42dc-906e-b87efd49eda2",
+    "80-terragrunt/13-tgr-project-three-environments-across-two-accounts": "ee71e1f3-e548-4d7c-9a2e-3d801b339df2"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "a9da2cb0-e4b4-4147-87a6-af304d979ded"
+}

@@ -1,0 +1,36 @@
+{
+  "sections": {
+    "Kafka explained": "6493bc0e-4c98-4b02-8e15-0470be451d12",
+    "Produce and consume": "85538e99-4417-4132-b07e-513d80daa586",
+    "Run on Kubernetes": "27dbcf0f-d4bb-4262-8e4c-fe865f1fee13",
+    "Security": "ceff2331-905d-4c34-8980-9d24be3e0b74",
+    "Monitor": "d031bfec-7760-4d10-8b54-96e714e96620",
+    "Operate": "2bbd4679-40a1-4764-8959-803e88ba006e",
+    "Managed Kafka": "b0aa1461-8982-49d3-9568-ab29e04c50ef",
+    "AI with Kafka": "f71d1a73-902d-49a2-b4a3-98759f66fbc5",
+    "Project": "be12d97e-1d21-4a5b-ac2d-d3c47478683e"
+  },
+  "lessons": {
+    "85-kafka/00-kfk-welcome": "af8557d8-5b59-4a39-be19-80b060c60ed2",
+    "85-kafka/01-kfk-event-streaming-in-one-picture": "ad6b7e3c-9a09-4ae6-ba6e-36fb754a39f2",
+    "85-kafka/02-kfk-brokers-topics-partitions-and-replicas": "6574919d-b66a-40db-bbc3-9801e91f5aa2",
+    "85-kafka/03-kfk-producers-and-delivery-guarantees": "2b979964-497a-4657-9282-7734d9a13fe5",
+    "85-kafka/04-kfk-consumers-groups-and-lag": "d583e830-b3a2-421a-b9c7-9eb736cf7fa6",
+    "85-kafka/05-kfk-kafka-with-the-strimzi-operator": "55ea26e6-8a81-49f8-bbd4-ab8060060f4a",
+    "85-kafka/06-kfk-topics-and-users-as-code": "e36df1bb-9638-40fa-b68d-f90b799d84f8",
+    "85-kafka/07-kfk-tls-and-authentication": "a3a47279-7c0f-4b57-a11f-1de7f0626743",
+    "85-kafka/08-kfk-access-control": "dcfc6374-ef7f-4290-9e58-6607a4e1aa06",
+    "85-kafka/09-kfk-broker-and-topic-metrics": "f975505f-dadd-4ec6-abf6-966b23cda72f",
+    "85-kafka/10-kfk-consumer-lag-alerts": "e100ac23-ae3f-477c-95c9-8ffbc6349d7e",
+    "85-kafka/11-kfk-scale-and-rebalance": "5695892f-8098-4e9e-8590-792fb21650ef",
+    "85-kafka/12-kfk-upgrades-without-downtime": "def86569-4e80-483f-b864-d3d68df197dc",
+    "85-kafka/13-kfk-backup-and-recovery": "2c81cac1-7544-4bfb-9748-1dab37fb9956",
+    "85-kafka/14-kfk-self-managed-vs-managed-services": "f2fb371f-1094-46fc-905b-edef6ad7eedc",
+    "85-kafka/15-kfk-ai-explains-rising-lag-metrics-prove-the-cause": "b520bfa6-4fb1-4f60-a215-2e52dda90226",
+    "85-kafka/16-kfk-project-a-production-ready-kafka-platform": "2f3994ed-1559-4f17-89cf-b9cbfcd80a41"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "11152ed9-7e5b-48ad-acbc-055b52b34687"
+}

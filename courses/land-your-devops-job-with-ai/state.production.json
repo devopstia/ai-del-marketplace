@@ -1,0 +1,39 @@
+{
+  "sections": {
+    "Plan your search": "07856f70-f28f-4f11-b197-38aea44c0206",
+    "CV and LinkedIn": "95e30fd9-9d1e-420a-bd30-fa508b8b81f0",
+    "Portfolio": "9ce7b188-4d73-4e00-b9eb-8d0cdfe67c50",
+    "Technical interviews": "8036aaf5-6cf3-416f-ba36-82bc3bd71884",
+    "Behavioural interviews": "c451c272-8086-4a42-8ab6-105963ddb6a0",
+    "Practise with AI": "f05735bd-da43-4c62-bd21-95e3352358c9",
+    "Offers": "9e911838-38c1-4944-848e-bdb4f8ac1fe9",
+    "Your first 90 days": "7b0c7bb6-ab32-457a-afdd-0d3c6c60a65e"
+  },
+  "lessons": {
+    "69-devops-job/00-djb-welcome": "aef93cfc-205c-45fd-9528-12149b9a1eab",
+    "69-devops-job/01-djb-devops-sre-platform-and-cloud-roles-explained": "f9e0f5a4-a91e-4727-b72f-7ceed32e6d1c",
+    "69-devops-job/02-djb-where-you-fit-today": "d7f9c721-21e0-48b5-a448-12e873c5a6db",
+    "69-devops-job/03-djb-a-weekly-job-search-plan": "f0c15b96-f84f-493c-9132-2aed78cc9f00",
+    "69-devops-job/04-djb-a-cv-that-shows-results": "abad6e21-316d-451f-9c63-640318015753",
+    "69-devops-job/05-djb-use-ai-to-improve-wording-honestly": "ff2dd364-1c70-4d0a-bb42-7d5cc7046e58",
+    "69-devops-job/06-djb-linkedin-that-recruiters-find": "dbdaacbb-02d1-4c6d-aacc-3e78e39fc730",
+    "69-devops-job/07-djb-choose-and-present-projects": "e6c8b2d1-b88c-4cf5-801b-9f9f25b3ad88",
+    "69-devops-job/08-djb-github-that-looks-professional": "74df3281-dabc-4300-8b39-b2de16520a4a",
+    "69-devops-job/09-djb-linux-networking-and-cloud-questions": "f571cc36-567d-47dc-a45a-f1c7d64b54ba",
+    "69-devops-job/10-djb-ci-cd-containers-and-kubernetes-questions": "0c0967bf-a331-4015-972b-574002b17335",
+    "69-devops-job/11-djb-live-troubleshooting-exercises": "1454ad2a-abe9-4005-a72b-89404fc56f2a",
+    "69-devops-job/12-djb-system-design-for-devops": "490f6887-93b6-49b2-a876-6c8e1a155eca",
+    "69-devops-job/13-djb-stories-that-show-impact": "d6dcbfb5-df2f-4b47-9f69-25f4f176dab2",
+    "69-devops-job/14-djb-questions-to-ask-them": "2319843b-a760-4c69-9504-aaacfc6be922",
+    "69-devops-job/15-djb-mock-interviews-with-an-ai-coach": "3db2f900-09b3-41df-b8bc-9a6839bd68ac",
+    "69-devops-job/16-djb-review-your-answers-and-improve": "a9089c63-0ad5-43b5-9689-2506fdd6ee60",
+    "69-devops-job/17-djb-compare-offers": "6db17eed-001f-4dca-abee-22397c5e3097",
+    "69-devops-job/18-djb-negotiate-respectfully": "b7bbb0f7-3b29-4065-904e-d83b07bd30bd",
+    "69-devops-job/19-djb-learn-the-system-before-changing-it": "97212aac-ea14-48c4-8166-fd6baceab561",
+    "69-devops-job/20-djb-early-wins-that-build-trust": "48ccc222-9851-4ef5-968d-4ecf2bfa6c26"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "35d83aab-353f-4f84-82db-c9bd8c008c7d"
+}

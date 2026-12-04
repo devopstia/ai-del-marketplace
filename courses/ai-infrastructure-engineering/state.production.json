@@ -1,0 +1,37 @@
+{
+  "sections": {
+    "AI infrastructure explained": "ba0d95bf-2145-468c-be13-5bde49829973",
+    "Serve a model": "c9f3d8ed-2b77-4f05-b74b-a701ef57abd1",
+    "GPUs on Kubernetes": "efb6ad42-b63f-4012-907b-259c6fc63532",
+    "Scale": "2cfc3353-0915-4900-9fca-d1f6d3d32962",
+    "Routing and gateways": "e522ca5b-5a60-4c96-b33b-46c483343109",
+    "Observe and secure": "ef82e06c-49e4-48c5-af6c-42ba2f113038",
+    "Cost": "07fdf10f-2ef3-43f3-af5e-ccd7fd755af0",
+    "Project": "d2f10daf-22c9-4377-a837-c28bfdaad42a"
+  },
+  "lessons": {
+    "70-ai-infra/00-aif-welcome": "e1f84feb-5163-43f4-b1bf-4a801f6b06b3",
+    "70-ai-infra/01-aif-hosted-apis-vs-running-your-own-models": "3c669e69-4cc9-4c85-8af9-a24c2e43ef46",
+    "70-ai-infra/02-aif-gpus-memory-and-precision": "5d0bfc56-77a0-4556-af54-117091335e74",
+    "70-ai-infra/03-aif-sizing-a-model-to-hardware": "287e71b9-a772-4cc4-b726-1f4b79b18a34",
+    "70-ai-infra/04-aif-ollama-for-local-serving": "c59a8bf5-b18b-4ad7-9c96-69abda2c662d",
+    "70-ai-infra/05-aif-vllm-for-production-serving": "f50867af-c273-434a-83f4-477a165bb157",
+    "70-ai-infra/06-aif-benchmark-throughput-and-latency": "3a015716-14d1-46ac-b2e9-5560dbd03df0",
+    "70-ai-infra/07-aif-gpu-nodes-and-the-device-plugin": "b5533937-a698-48b7-af92-85f40a8c915c",
+    "70-ai-infra/08-aif-scheduling-quotas-and-sharing": "0750025a-bd0b-43fe-a0ed-873089903f9b",
+    "70-ai-infra/09-aif-deploy-vllm-on-kubernetes": "c5238534-0b9e-4473-b21e-a4d5d00a9596",
+    "70-ai-infra/10-aif-autoscale-on-queue-and-load": "4f1f8cd9-a6c4-4974-acc4-2600f9a6df61",
+    "70-ai-infra/11-aif-scale-to-zero-and-cold-starts": "86db4e2d-fa4e-4cf8-b55b-4ba8c8809cfa",
+    "70-ai-infra/12-aif-an-ai-gateway-in-front-of-models": "d5bce393-b49d-48c6-b98a-39bd7b4632f3",
+    "70-ai-infra/13-aif-routing-fallbacks-and-caching": "286e3bd1-b4af-4245-ace3-21034027c488",
+    "70-ai-infra/14-aif-metrics-tokens-latency-and-gpu-use": "041b8351-f241-4812-b5bf-9917a020c98f",
+    "70-ai-infra/15-aif-security-access-limits-and-isolation": "0d095f2e-7e6f-49b7-a095-e638e913adaf",
+    "70-ai-infra/16-aif-cost-per-token-measured": "4e9f02ba-7993-49fb-99f6-5b4bd943fa3b",
+    "70-ai-infra/17-aif-self-host-or-managed-an-honest-comparison": "872e9a8f-638a-4ada-af28-0c8bafce1e8b",
+    "70-ai-infra/18-aif-project-a-production-model-platform-on-kubernete": "bfadbe68-d9c6-4f22-aecc-1671c6ce7727"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "eaa449d2-009e-412f-beff-a64280b53128"
+}

@@ -1,0 +1,38 @@
+{
+  "sections": {
+    "Databases for DevOps": "c89b8d67-10b1-4a1a-8f13-bc8e07327eff",
+    "Install and secure": "b9e0810b-9713-4d61-9d5c-374a2be835f4",
+    "Backups": "630498fd-522d-4582-ba07-2bc27772c247",
+    "Migrations": "32bd21bd-e14e-4e5c-ab10-e2de8c70bb18",
+    "High availability": "23e425a4-b1a7-44da-a60b-426d7baddeaa",
+    "Performance and monitoring": "e0af4494-cf38-4759-8d0c-4d7411199775",
+    "Kubernetes and managed": "5dab01a0-16dc-4727-ad30-be8cca23fc2f",
+    "AI with databases": "0f5b5e5e-a4bc-4fcc-98e9-8643f8cc7d8a",
+    "Project": "0db8740f-dbad-450f-97ed-50e3d0860e99"
+  },
+  "lessons": {
+    "75-databases/00-dbo-welcome": "7f6a9996-ec17-47ec-8c99-ef503c01b52e",
+    "75-databases/01-dbo-what-a-devops-engineer-owns": "c6f123ed-1f20-45cb-b4e8-27134f1e10b2",
+    "75-databases/02-dbo-sql-basics-you-need": "4e72a46c-1fcf-4bfd-aaaa-88cb6bd01e58",
+    "75-databases/03-dbo-install-and-configure-postgresql": "ea6118b6-7d59-4153-aa0c-4a1b8b271f70",
+    "75-databases/04-dbo-users-roles-and-permissions": "43b5480d-e19d-446f-a6fc-a90eb745e3eb",
+    "75-databases/05-dbo-network-access-and-tls": "31ed5a93-a428-43c7-80a0-442bea0d03e9",
+    "75-databases/06-dbo-logical-and-physical-backups": "c0053e88-9e86-42c2-89c9-0cb03620e7cf",
+    "75-databases/07-dbo-point-in-time-recovery": "e386edbb-bc99-4375-b78a-5a9cb3448fe8",
+    "75-databases/08-dbo-test-your-restores": "6072c3fb-3dcc-4f8a-98a1-885cae9be871",
+    "75-databases/09-dbo-schema-migrations-explained": "4e80d11e-add4-4d1f-9a69-4b7e44aaad2b",
+    "75-databases/10-dbo-migrations-in-ci-with-rollback": "d1ffcc7a-077c-4635-a3c0-36b15480748a",
+    "75-databases/11-dbo-replication": "ffd20327-7b85-4b4d-8866-529dc270c8a3",
+    "75-databases/12-dbo-failover-practice": "6c27d65e-11f2-4e44-a52c-67e578737053",
+    "75-databases/13-dbo-monitor-postgresql": "a8c40c7a-8952-4fed-a0d4-bf6ae8e54112",
+    "75-databases/14-dbo-slow-queries-and-indexes": "4628e411-b7fe-4cb0-acd3-c2714a2702b3",
+    "75-databases/15-dbo-postgresql-on-kubernetes-with-an-operator": "23c23512-a2a8-4edb-9527-8146c01917ef",
+    "75-databases/16-dbo-managed-postgresql-on-aws-and-azure": "89eeffc5-4174-4fa9-a44d-814057533e79",
+    "75-databases/17-dbo-ai-explains-a-slow-query-explain-proves-it": "c66f1868-d442-4732-a317-bbbb3709f26e",
+    "75-databases/18-dbo-project-a-production-ready-postgresql-setup": "855504e2-9cea-48ae-943e-88da304acf7f"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "bff5a467-a583-418e-b0ba-41d3de16d19d"
+}

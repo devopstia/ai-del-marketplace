@@ -1,0 +1,32 @@
+{
+  "sections": {
+    "Getting started": "ca43d770-e7c7-48e3-95ca-10e7729bb7c5",
+    "Everyday use": "3c6bff08-69f9-4539-a296-d74079a26212",
+    "DevOps work": "a9c9d890-60f2-4db3-9853-866ef45ae8a5",
+    "Quality and safety": "6dd78fa4-c174-466e-abd9-386a24e2cee6",
+    "Team setup": "c4450f3f-c519-4513-970e-e568cf47dc90",
+    "Project": "b64da062-d754-4fbe-b474-9b84e2195716"
+  },
+  "lessons": {
+    "79-copilot/00-cop-welcome": "41c34762-bacf-4ec6-82e6-37c6f3b5840f",
+    "79-copilot/01-cop-what-copilot-can-and-cannot-do": "df519a04-9b35-4ace-92e7-fbc82d03e861",
+    "79-copilot/02-cop-install-and-configure": "7d90e4b7-ab04-468a-a07c-e1456c7a3661",
+    "79-copilot/03-cop-completions": "004e690e-2ed4-4971-b876-e1459ac898f1",
+    "79-copilot/04-cop-chat": "fcf2b6b5-7907-4623-b562-1623a7dd9fb8",
+    "79-copilot/05-cop-agent-mode": "bbee637e-d114-4f23-b0b2-4769394cfc42",
+    "79-copilot/06-cop-shell-and-python-scripts": "1be3262e-00f6-4d9b-bc89-1e1ccb481f3a",
+    "79-copilot/07-cop-dockerfiles-and-compose": "118b049f-131a-4e34-9dfa-99851978b7ce",
+    "79-copilot/08-cop-terraform-and-kubernetes-manifests": "af1f9349-0122-463f-a644-77fc75d99c84",
+    "79-copilot/09-cop-ci-cd-pipelines": "6746a1fd-3132-4425-8caf-da402f9fbf2c",
+    "79-copilot/10-cop-review-and-test-every-suggestion": "7e05b133-3525-4f68-95ed-9d372322080c",
+    "79-copilot/11-cop-common-mistakes-and-how-to-spot-them": "8501394f-9078-47f8-85fd-92aab99603fb",
+    "79-copilot/12-cop-custom-instructions": "f6c8495a-b35a-445c-a01a-df5f5103e774",
+    "79-copilot/13-cop-content-exclusions-and-privacy": "e19902b1-f66a-4c06-85e1-1ff93fdf3e80",
+    "79-copilot/14-cop-pull-request-review": "90198d4b-419b-4351-9d3b-ec37fe7ad533",
+    "79-copilot/15-cop-project-a-pipeline-built-with-copilot-and-proven": "188d4cd2-ad4c-4050-b0a7-d61dd60c5bd3"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "94d438c5-58af-486e-9d3d-ee02af5e0639"
+}

@@ -3935,3 +3935,7 @@ Plan: `courses/ai-agents-cli/AGENTS_CLI_PLAN.md` (folders in LESSON_FOLDERS.md, 
   85-kafka). Review page https://claude.ai/artifact/Fdt1Vb7AyT8XMyP6dftgd6. Next: owner approves list/levels/prices →
   covers `blueprint-<key>` rendered for approval (rule 17) → Coming soon listing (rule 39). No CRs are opened for the video
   team until the owner starts production.
+- 2026-12-04 · **DevOps catalogue listed.** Owner: "everything looks good. move on". Covers released
+  (`release-2026-12-04-catalog-covers`, commit 2b6b77a; rollback `release-2026-12-03-ai-eng-covers`); categories `career` and
+  `devops-foundations` created; all 22 courses live on production as Coming soon (Notify me, no purchase). No video
+  production until the owner starts it.

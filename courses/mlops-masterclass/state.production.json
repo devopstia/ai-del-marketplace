@@ -1,0 +1,39 @@
+{
+  "sections": {
+    "MLOps explained": "a272717a-0eae-4a3e-acbb-4085f74844f6",
+    "Reproducibility": "a0442640-bb0f-4538-bc55-146101e42915",
+    "Pipelines": "3df685bc-e705-4d00-8dca-afc9e0bf12e2",
+    "Model registry": "1a20d650-171a-4aa2-a7e9-cfd949c925ec",
+    "Test and deploy": "946df2c6-ab88-4687-8fd7-efb29540e81e",
+    "Monitor": "97aa44ce-f61f-4e42-901f-0670601cbdcc",
+    "Retrain": "e872a50d-299a-4c64-b4b9-81fec0b1b32f",
+    "Cloud": "e0049c4b-adfe-4b55-9876-03e1432dfa06",
+    "Project": "dda04057-381c-4681-8fd7-a6fc9bd9f2f1"
+  },
+  "lessons": {
+    "71-mlops/00-mlo-welcome": "4b292667-9756-43f5-b6ec-82647e5aae32",
+    "71-mlops/01-mlo-from-notebook-to-production": "86a9fe4e-edbc-4d3b-81d2-eef9ef3126b7",
+    "71-mlops/02-mlo-who-does-what-data-science-vs-mlops": "985cfe59-bd81-4585-9f10-ce3b2569ad9b",
+    "71-mlops/03-mlo-version-data-with-dvc": "c8d66f42-a488-4084-804d-6660948c2b5f",
+    "71-mlops/04-mlo-track-experiments-with-mlflow": "481d2576-d547-4fcd-ba51-b954fb979959",
+    "71-mlops/05-mlo-training-pipelines": "80e30455-b4aa-4947-9a9f-3d29be6eef45",
+    "71-mlops/06-mlo-pipelines-on-kubernetes-with-kubeflow": "8f76cb0a-ac2e-4aeb-8911-db98ad0267d4",
+    "71-mlops/07-mlo-register-and-promote-models": "4aa3f710-d1da-4f07-a8c8-1be3ddf2963a",
+    "71-mlops/08-mlo-approvals-and-lineage": "da5d2984-b567-436a-91c1-036e9e98ad09",
+    "71-mlops/09-mlo-test-a-model-before-release": "fbac3001-46fb-4a1c-8370-8e998848c0ac",
+    "71-mlops/10-mlo-serve-with-kserve": "c912cdd8-8721-4ab3-adb7-5d4c0d3bf904",
+    "71-mlops/11-mlo-canary-and-shadow-deployments": "d20805f2-ffe1-493b-830e-d715e6882efd",
+    "71-mlops/12-mlo-data-and-prediction-drift": "21ca79fd-2c25-4a7c-9a14-c9c27da1c579",
+    "71-mlops/13-mlo-data-quality-checks": "570b7b66-7ab5-4f7c-9e36-2f97e0d13903",
+    "71-mlops/14-mlo-alerts-and-dashboards": "86ee65e2-8aa7-457e-b492-97fbb7705a45",
+    "71-mlops/15-mlo-retraining-triggers": "c0821c8d-21d0-48d3-a1db-ea24bc3deefb",
+    "71-mlops/16-mlo-safe-retraining-with-a-person-approving": "c93c05fb-c652-4069-a626-c3920429eb23",
+    "71-mlops/17-mlo-mlops-on-aws": "7e979f23-ddcf-49a0-9dc5-5c3915418aa8",
+    "71-mlops/18-mlo-mlops-on-azure": "6d4577b0-07ad-45fd-b9cc-3c47d7254e85",
+    "71-mlops/19-mlo-project-an-end-to-end-ml-platform": "4e636363-02cc-482e-be26-913e01a877b0"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "6eb21186-2d6b-427c-955c-855dbfb0bc9a"
+}

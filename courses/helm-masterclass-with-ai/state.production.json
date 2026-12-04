@@ -1,0 +1,41 @@
+{
+  "sections": {
+    "Helm explained": "b10905b1-07da-42da-b447-31aee78350b1",
+    "Use charts well": "d8b78afb-c8c8-4b09-8f02-b526872556ba",
+    "Write your own chart": "0a26f7fa-8d35-45f9-963a-67ce094a23db",
+    "Advanced charts": "4125c1cc-434a-4c18-aa02-c4f8b4197a9c",
+    "Test and publish": "230afdb5-10ef-4c0a-a28e-7e02c04f28c0",
+    "Security": "0db78d93-0f1f-49c7-9f8c-6fbb68758619",
+    "AI with Helm": "f8ccba2b-f211-4a7c-bf73-3b797cbc3470",
+    "Project": "11d729a3-58f9-49cd-b016-5be9f1b29ac4"
+  },
+  "lessons": {
+    "66-helm/00-hlm-welcome": "86b1a97e-840f-4f0d-a929-aeba14a2dc5a",
+    "66-helm/01-hlm-what-helm-solves": "36a15578-a70e-4b7c-833d-3a7e1adfb08b",
+    "66-helm/02-hlm-charts-releases-and-repositories": "2d067fc8-bc19-4e38-80ea-adf878a7deb3",
+    "66-helm/03-hlm-install-your-first-chart": "13d04850-15f3-4176-8f5d-180a6eb13ae3",
+    "66-helm/04-hlm-values-and-overrides": "ab35fe8e-af61-4b35-9cdf-c3ac88f946e2",
+    "66-helm/05-hlm-upgrade-history-and-rollback": "4b98408f-e46e-4c29-8237-86c76ee445aa",
+    "66-helm/06-hlm-find-and-judge-public-charts": "0c5f43a6-d15d-4dd9-9b9e-01cd78297f49",
+    "66-helm/07-hlm-chart-structure": "a4d8f287-5fd2-417b-b59a-a1b8b0ecdf21",
+    "66-helm/08-hlm-templates-and-the-values-file": "3264d61b-46de-46f5-876b-89da73aca426",
+    "66-helm/09-hlm-helpers-and-named-templates": "943edcd1-f1e9-4ac9-8b2f-e8cf8436c163",
+    "66-helm/10-hlm-conditionals-and-loops": "2e87ff87-b747-4448-8557-21b9eb415920",
+    "66-helm/11-hlm-dependencies-and-subcharts": "39df5e84-4592-4a21-9ce1-b84b742c3abc",
+    "66-helm/12-hlm-hooks-and-tests": "ef5deb1e-522a-43e8-977f-045a930b171b",
+    "66-helm/13-hlm-library-charts": "6d403c89-6cc7-474f-b7fd-fbc61ac88991",
+    "66-helm/14-hlm-lint-and-render-before-you-install": "cf865d59-a847-45e0-8044-eb9d6cb10b23",
+    "66-helm/15-hlm-chart-testing-in-ci": "fe023f2f-e0b1-43cf-a3cc-3f3952693593",
+    "66-helm/16-hlm-publish-to-an-oci-registry": "2195ecd8-f323-4b1b-85ae-8103c12bb483",
+    "66-helm/17-hlm-sign-and-verify-charts": "61c3d528-f8f3-4829-97fe-0ce46c79349f",
+    "66-helm/18-hlm-scan-charts-for-misconfigurations": "737d95b6-4eac-4713-ae57-cf1a19598ab1",
+    "66-helm/19-hlm-secure-defaults-in-your-chart": "c7f516d2-8045-40f9-a4f7-125483b975c3",
+    "66-helm/20-hlm-ai-drafts-a-chart-tests-prove-it": "fc5973fc-2868-45e0-80f8-b8ccb6c81b49",
+    "66-helm/21-hlm-ai-explains-a-failed-release": "84aee980-dd3d-4f6a-90a5-44b5e5ba0bd8",
+    "66-helm/22-hlm-project-package-a-three-tier-app-as-a-chart": "9f1cc263-e0f8-4b6d-89e4-cf1f568863c0"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "316b2b88-fba8-44b8-92fd-bdaef3f11889"
+}

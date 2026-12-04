@@ -1,0 +1,36 @@
+{
+  "sections": {
+    "Service mesh explained": "22406c23-2c77-4242-be5c-6e2dc5c7b03a",
+    "Install": "82ad61b4-67dd-4d81-8032-f50293b828da",
+    "Security": "19126bdf-d5b5-410c-9aa8-aba40e96785f",
+    "Traffic management": "9d696a45-77f2-4dbd-9741-291536237eb2",
+    "Resilience": "3b3fef6d-f525-4ddc-a939-1357943175c5",
+    "Observability": "224bb263-78ae-4915-a1e3-22cc56a677c7",
+    "Modes": "3a7c44be-d087-40e8-851e-e982c5fd8a45",
+    "AI with the mesh": "f76945bd-10c6-4504-abb3-0b424193083e",
+    "Project": "b4496a99-736c-4eef-960e-8c085a14791d"
+  },
+  "lessons": {
+    "84-istio/00-ist-welcome": "a46f82e7-bfff-427f-8cb9-2f8a93dd0354",
+    "84-istio/01-ist-what-a-mesh-adds": "33bb8022-a147-4356-ad9c-d1ae7e497c76",
+    "84-istio/02-ist-when-a-mesh-is-not-worth-it": "658df5df-3acc-491d-8be3-b16a75293fda",
+    "84-istio/03-ist-install-istio": "b3530d21-232e-443a-8f23-84c1ab74db8d",
+    "84-istio/04-ist-add-services-to-the-mesh": "2cdc1a5b-b6a2-4894-9b52-44d59e79f55e",
+    "84-istio/05-ist-mutual-tls-everywhere": "2811ca34-25a9-4e4f-8348-2d49a6048485",
+    "84-istio/06-ist-authorization-policies": "9e9e3f7f-d9ed-48bf-8a69-94e002c0b717",
+    "84-istio/07-ist-gateways-and-virtual-services": "1cc4dc1c-b943-4669-86f1-5a2d8574f17c",
+    "84-istio/08-ist-canary-with-traffic-shifting": "5dd1771e-ce14-47d2-b560-dce22a78461c",
+    "84-istio/09-ist-blue-green-releases": "d804e7e2-976f-40f8-ab4a-743c6e51d624",
+    "84-istio/10-ist-retries-and-timeouts": "7fbf8600-4ffd-4dac-9564-c6e0311bf293",
+    "84-istio/11-ist-circuit-breaking-and-fault-injection": "5ab7b291-7c72-4a2b-9dc4-c2c9fb63c969",
+    "84-istio/12-ist-kiali-and-the-service-graph": "a26570c9-faa7-4ed9-b6c0-97e06c42a876",
+    "84-istio/13-ist-metrics-and-traces-from-the-mesh": "6ff96a29-466a-491f-aca5-546c3f3284bf",
+    "84-istio/14-ist-sidecar-vs-ambient-mode": "908b4f16-dbd0-466a-84aa-ae5efb06c8a3",
+    "84-istio/15-ist-ai-explains-a-traffic-problem-telemetry-proves-i": "c7d9ff0b-a8cd-47ca-b8cb-ade394f119e2",
+    "84-istio/16-ist-project-a-secure-observable-mesh-for-a-microserv": "7c1808ea-cf7d-48e8-b047-9edf2ac9d13f"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "567459e1-c698-402f-91ab-487033c718de"
+}

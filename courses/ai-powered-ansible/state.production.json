@@ -1,0 +1,39 @@
+{
+  "sections": {
+    "Ansible explained": "40960949-93d2-425b-9467-be2e70d075e3",
+    "Inventories and ad-hoc commands": "9eefcaaf-85e5-49ef-8c84-74e34412731c",
+    "Playbooks": "86a653da-4fda-47de-9bd8-24a7651e229d",
+    "Roles and collections": "a095cb52-51d4-4570-aad4-2242093290a4",
+    "Secrets": "fdbe0963-1a50-4448-bd32-a319ed0767d8",
+    "Cloud and Terraform": "2d073f9b-67c1-483a-982b-8243f56e4158",
+    "Test and CI": "bafb791d-3d05-43b7-b358-e8fb815a70be",
+    "AI with Ansible": "04ffaa1e-e160-4407-aea7-f28902fc1b90",
+    "Project": "778295c3-851e-4cf6-9aa6-03919ae5eebd"
+  },
+  "lessons": {
+    "73-ansible/00-ans-welcome": "69021f1a-8432-40a0-b234-e6a38d1e8c18",
+    "73-ansible/01-ans-configuration-management-in-one-picture": "bdd89de5-4419-4f49-ab54-2c29807d96a2",
+    "73-ansible/02-ans-install-and-connect-to-your-first-hosts": "f2b7f734-00b5-4453-946f-37a2ff5929b9",
+    "73-ansible/03-ans-static-inventories-and-groups": "8e712ea3-1443-478a-9bef-9d1fd7c98f95",
+    "73-ansible/04-ans-ad-hoc-commands": "07400398-a372-4d19-b72d-6a5997ab5201",
+    "73-ansible/05-ans-your-first-playbook": "27097da8-df57-4a89-97b6-8dafbd5ba414",
+    "73-ansible/06-ans-variables-facts-and-conditions": "e9560830-c622-4a6d-8c23-308e63d242f6",
+    "73-ansible/07-ans-loops-handlers-and-templates": "679b8039-dc15-4c35-b031-c091acecdb13",
+    "73-ansible/08-ans-idempotence-safe-to-run-twice": "f32593d9-b5d0-4aeb-99a9-6672c7b086f5",
+    "73-ansible/09-ans-write-a-role": "f9f2ed3b-82a8-4816-bf03-d13351354ab1",
+    "73-ansible/10-ans-use-and-publish-collections": "8aafed3d-14aa-4ebc-8dd1-e096ed35e62a",
+    "73-ansible/11-ans-ansible-vault": "d2ed1fa2-c53e-4a30-b917-4b44fb31b640",
+    "73-ansible/12-ans-external-secret-stores": "c44c9d8a-9da6-4594-9956-7186becc138f",
+    "73-ansible/13-ans-dynamic-inventories-for-aws-and-azure": "a7ee40e2-79d2-4e6d-86e5-269c2077e9fe",
+    "73-ansible/14-ans-terraform-builds-ansible-configures": "9f35e14f-e210-4d79-9fc6-b469750f4c92",
+    "73-ansible/15-ans-ansible-lint-and-molecule": "10ec0dd8-453a-469c-9f3a-5547b7a06bfc",
+    "73-ansible/16-ans-run-playbooks-from-ci": "265d5cac-c0b8-466c-bbc8-35ebf481e0ac",
+    "73-ansible/17-ans-ai-drafts-a-playbook-molecule-proves-it": "6efede72-46ad-4939-b956-53c2cfdf9a1d",
+    "73-ansible/18-ans-ai-explains-a-failed-run": "ae94d9a7-4251-4646-97d5-98fb19764b18",
+    "73-ansible/19-ans-project-configure-a-web-tier-end-to-end": "0dc17573-fa9a-48d5-8c53-dc08fe7546cb"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "587a3464-70fa-48d7-9845-ad3a59385b31"
+}

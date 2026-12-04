@@ -1,0 +1,34 @@
+{
+  "sections": {
+    "Nginx explained": "1db06b14-80c2-4bbd-9ffb-935ca26fa311",
+    "Serve and proxy": "ecb8ed61-48b4-409a-a71d-8498054d6200",
+    "Load balancing": "876d6836-9aeb-4a98-92ea-b8aa08eaa004",
+    "HTTPS": "3837c511-9d2a-4c4e-9d95-d45349d11bae",
+    "Performance and protection": "76353b7c-19fa-4e0b-860e-e5a806451e0d",
+    "Operate": "561a28ae-ffce-42f3-99da-eb7bf0c67419",
+    "Kubernetes": "4f0f4064-19f4-4bd4-bcc3-20b30ac1ca14",
+    "Project": "724fc1e3-b8da-4074-a7bd-ebb915b373c5"
+  },
+  "lessons": {
+    "83-nginx/00-ngx-welcome": "63306f6f-8222-47d0-bf38-741eaaebb25a",
+    "83-nginx/01-ngx-what-nginx-does": "637e3769-c7a7-4c48-a2ce-d6dbd12f1f10",
+    "83-nginx/02-ngx-install-and-the-configuration-structure": "3075e06e-3aa8-4b5a-83bb-2b622589a223",
+    "83-nginx/03-ngx-serve-a-static-site": "879af495-e672-4445-a7da-d53b12bcb6d7",
+    "83-nginx/04-ngx-reverse-proxy-to-an-app": "e82d162c-1903-454f-86fa-2fbdcce213ab",
+    "83-nginx/05-ngx-several-sites-on-one-server": "70e7579a-e28b-444c-826b-6aa14fac07b9",
+    "83-nginx/06-ngx-upstreams-and-methods": "cbad8b3b-744e-4fa6-89b3-f9925a2a5c14",
+    "83-nginx/07-ngx-health-checks-and-failover": "10ed0a60-50f2-4f4f-afe8-8331a79e0ad4",
+    "83-nginx/08-ngx-free-certificates-with-let-s-encrypt": "f0393d05-b0ba-4961-af3a-796f07543d31",
+    "83-nginx/09-ngx-tls-settings-that-are-safe": "1c9717fb-a47c-466a-ba0f-fb6640e786c4",
+    "83-nginx/10-ngx-caching-and-compression": "8e6403de-65aa-41a2-8723-aa9195029108",
+    "83-nginx/11-ngx-rate-limiting": "9086bb10-b3a3-4070-a6a0-a5213086377d",
+    "83-nginx/12-ngx-logs-and-troubleshooting": "6d1db93e-25f0-4b0f-9b26-82ebc505848f",
+    "83-nginx/13-ngx-harden-the-configuration": "7d8fa7ec-ac7e-428c-ab65-08c2fc7b4193",
+    "83-nginx/14-ngx-nginx-as-an-ingress-controller": "ea031d77-cb17-4961-a236-4adeeacc09b3",
+    "83-nginx/15-ngx-project-a-production-ready-front-door": "d0aaaa18-b911-4377-b43f-1e4511f6877d"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "b9ec6366-52a8-488a-8f23-75813bce76fb"
+}

@@ -1,0 +1,40 @@
+{
+  "sections": {
+    "Monitoring explained": "f1bdf848-3101-47c3-b0f6-fe565fe6bd8f",
+    "Collect metrics": "62a7786f-65fb-4444-8044-2034ea4af9a9",
+    "PromQL": "a822f062-fc31-4fbd-8c66-336ddc0bf6ed",
+    "Grafana": "be60a12a-e440-4ba7-9a1e-e6bf1ed833e1",
+    "Alerting": "7526fa95-8dbb-4a8f-ae2f-caa20d30169d",
+    "Kubernetes": "a90adf29-51a2-41a9-a7a1-ea77e819c07c",
+    "SLOs": "f8216057-9bfd-4019-a0c8-a61a5508828c",
+    "AI with monitoring": "fdb3582a-3e90-4e27-9e72-db8a7b9f4eeb",
+    "Project": "9b5ff309-2144-452f-8042-f804f6568620"
+  },
+  "lessons": {
+    "82-prometheus/00-prm-welcome": "82855737-9b9d-4cc4-b52d-5b2850713bce",
+    "82-prometheus/01-prm-what-to-monitor-and-why": "55973c9a-290c-4dd8-b81d-c8af62c1b4ce",
+    "82-prometheus/02-prm-how-prometheus-works": "87a5c74b-1396-4597-b748-009c5dfc0d45",
+    "82-prometheus/03-prm-install-prometheus-and-exporters": "52fdcc5b-28b6-4919-b675-08ada626d39f",
+    "82-prometheus/04-prm-instrument-an-application": "e9335a51-8848-4d63-ab59-4e3336c3b542",
+    "82-prometheus/05-prm-service-discovery": "68847d31-51d7-40c1-9169-78d2e5f016cd",
+    "82-prometheus/06-prm-selectors-and-functions": "c6539821-40dd-4168-957d-fb6f31a669ca",
+    "82-prometheus/07-prm-rates-aggregations-and-histograms": "190ce9b8-c24d-406e-b400-10189c9f8ade",
+    "82-prometheus/08-prm-recording-rules": "d44437d8-4e73-4590-bb6e-f5452d081bd1",
+    "82-prometheus/09-prm-your-first-dashboard": "2c80ee4c-9399-4bf4-a97b-9cd1f200684a",
+    "82-prometheus/10-prm-dashboards-that-answer-questions": "fd6647d4-0718-49b9-aa42-01b98d69c2a7",
+    "82-prometheus/11-prm-dashboards-as-code": "00cbdb6f-7fbc-494c-a0b2-e0a2692ac3cc",
+    "82-prometheus/12-prm-alert-rules": "eb886e8b-c878-41e5-94ee-a1dc2793ca31",
+    "82-prometheus/13-prm-alertmanager-routing-and-silences": "9129d940-bc10-4365-ad02-5de9a99f6773",
+    "82-prometheus/14-prm-alerts-without-noise": "e7dd0666-666f-4c98-9c74-82cb4bf3f5e0",
+    "82-prometheus/15-prm-the-prometheus-operator": "fa289dd0-c900-4283-9c5b-a9d51ea7c125",
+    "82-prometheus/16-prm-monitor-a-cluster-and-its-apps": "1de12022-fee6-4a74-a20d-062ae71f604f",
+    "82-prometheus/17-prm-slis-slos-and-error-budgets": "72f4d3a8-8fa9-4859-b109-bd67d68bacb7",
+    "82-prometheus/18-prm-burn-rate-alerts": "95a2c70d-8aff-4248-a364-58cb3930586f",
+    "82-prometheus/19-prm-ai-drafts-promql-real-data-proves-it": "5d3ad34b-acf8-42b7-8ddf-a33805f87fe4",
+    "82-prometheus/20-prm-project-monitoring-and-alerting-for-a-production": "b0597317-de0f-41f9-a472-246eb84e92c3"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "358462c8-e00c-4b10-9128-5ce9b0d6a4ed"
+}

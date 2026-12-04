@@ -1,0 +1,34 @@
+{
+  "sections": {
+    "FinOps explained": "1bd60b46-092b-4587-b973-c5c7ab60e384",
+    "Visibility": "855c3525-6112-4809-908c-4f1d7e7c93f4",
+    "Budgets and alerts": "b3bba197-ece9-4c8e-a701-a739c6f2ed4c",
+    "Optimise": "e503c059-80c1-47ce-a831-f1cb7194f4f6",
+    "Kubernetes costs": "44625e83-a4fa-4f75-9575-431acbeb26c0",
+    "AI and FinOps": "40f864f0-a06a-4db0-a2e1-734b40b9ae98",
+    "Project": "e89bcd25-922d-462d-a3d3-597f4c7e5dc5"
+  },
+  "lessons": {
+    "76-finops/00-fin-welcome": "433ccdb4-43cc-423c-b46a-581c483acc47",
+    "76-finops/01-fin-why-cloud-bills-surprise-teams": "a7fdc4d4-0e20-421b-b0c5-d275fe058a91",
+    "76-finops/02-fin-the-finops-lifecycle": "6f47ae8a-22b8-494c-8992-8e0c2a5c6792",
+    "76-finops/03-fin-tags-and-cost-allocation": "a9b0d493-1fbd-4e9e-838a-768fe7c8347a",
+    "76-finops/04-fin-cost-reports-on-aws": "9641b637-c3ff-4fe4-bfdd-68f6d8f8d81b",
+    "76-finops/05-fin-cost-reports-on-azure": "6cd159f8-628f-4a93-8bc8-53d1f2ed8195",
+    "76-finops/06-fin-budgets-that-catch-surprises": "f51cca57-11f9-413f-80cd-ab8c8e5aebba",
+    "76-finops/07-fin-anomaly-detection": "cd0518bf-834c-448e-9a30-3d423b85c445",
+    "76-finops/08-fin-find-idle-and-oversized-resources": "4cbc86fc-7216-48f1-966d-213e421c581a",
+    "76-finops/09-fin-rightsizing-safely": "23e9e3c6-fb68-4c6b-9fc7-0db8ddb367b2",
+    "76-finops/10-fin-storage-and-data-transfer-costs": "ad728440-d8cd-4196-8af8-d019b89f9195",
+    "76-finops/11-fin-commitments-and-savings-plans": "52d080c9-7a67-478a-9314-98be43052212",
+    "76-finops/12-fin-measure-cost-per-team-and-app": "6b2ef36e-3085-406a-9719-a6c9b9e9de56",
+    "76-finops/13-fin-reduce-cluster-costs": "4746e50b-2174-446b-9e76-f49e933af622",
+    "76-finops/14-fin-ai-explains-the-bill": "63da278b-7676-4634-93ca-f1c6624ffbd4",
+    "76-finops/15-fin-ai-suggests-savings-you-verify": "3cc901d7-a691-438f-a659-19859d74b55d",
+    "76-finops/16-fin-project-a-monthly-cost-review-with-actions": "af178f0c-57b6-49cf-9814-73d0874085ee"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "54529fd6-a627-4991-8e29-0d463d6c4212"
+}

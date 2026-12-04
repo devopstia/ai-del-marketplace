@@ -1,0 +1,35 @@
+{
+  "sections": {
+    "Platform engineering explained": "304d5424-5947-44b7-8864-1a23ac201c9f",
+    "The developer portal": "f422c96b-1384-4e7e-9ec1-705eb09efc57",
+    "Golden paths": "93de0451-9635-436b-aea9-1ba67824b0af",
+    "Self-service infrastructure": "8baa0cb4-b7a9-4e4f-b374-ff46d81e4d5f",
+    "Guardrails": "51d3d165-3df2-4016-8918-5d7a01596ae0",
+    "Measure": "ddd12949-e715-4b7d-b2fc-b148e9fc97cd",
+    "AI in the platform": "4c75909a-1bc1-40aa-a076-55c6a7a97987",
+    "Project": "031cab44-8eaa-4110-b506-34b9791c9a0d"
+  },
+  "lessons": {
+    "74-platform-eng/00-ple-welcome": "c2af9480-79b9-4867-8e4e-52853cab05c4",
+    "74-platform-eng/01-ple-why-platforms-and-when-not": "7df513f9-8d3e-47ab-979b-7b4808972731",
+    "74-platform-eng/02-ple-platform-as-a-product": "67e6840e-f2a3-4a92-b763-ee2af2ad6fa9",
+    "74-platform-eng/03-ple-backstage-install-and-setup": "6efcd836-a87a-4b33-ba78-1947b024aedc",
+    "74-platform-eng/04-ple-the-software-catalog": "c46e290c-fc74-40d9-8881-f81797a427a7",
+    "74-platform-eng/05-ple-documentation-in-the-portal": "c2147df0-75c4-42d3-a39a-1e4b44b6ad88",
+    "74-platform-eng/06-ple-software-templates": "7414dd87-8bab-433b-8592-c1c68414c267",
+    "74-platform-eng/07-ple-a-new-service-in-five-minutes-fully-wired": "6d0543fb-265e-4f4b-b7db-4ad3f4dcdea4",
+    "74-platform-eng/08-ple-platform-apis-with-crossplane": "ec045b9f-b45c-4c5c-b484-7cf052342cfb",
+    "74-platform-eng/09-ple-self-service-with-terraform-modules": "ad5d2852-c134-4670-bce6-bf4c929fa18c",
+    "74-platform-eng/10-ple-policy-as-code-for-the-platform": "c3df0598-1418-416c-9408-d9ae60b4fb76",
+    "74-platform-eng/11-ple-security-and-cost-visibility": "cf74a03d-dda5-468a-917f-3b0fdb06c357",
+    "74-platform-eng/12-ple-developer-experience-metrics": "7b5a7d4c-1fb7-40bb-bbae-8c2b1f6459a4",
+    "74-platform-eng/13-ple-adoption-and-feedback-loops": "5c9d3fad-4087-44c2-8517-1d961b600154",
+    "74-platform-eng/14-ple-an-ai-assistant-grounded-in-your-docs": "7e00c258-71cc-415b-8057-94748c5f9e7c",
+    "74-platform-eng/15-ple-ai-that-answers-but-never-changes-production-alo": "d5cc8559-6fa7-4316-b999-03f285911f03",
+    "74-platform-eng/16-ple-project-an-internal-developer-platform": "b7ffe767-09ec-4fda-8dd4-db7491686d1e"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "9e3b4b17-f0a4-4140-8ced-36854a819ec0"
+}

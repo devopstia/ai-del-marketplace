@@ -1,0 +1,36 @@
+{
+  "sections": {
+    "OpenTelemetry explained": "9250eb0e-dd27-4fde-bc32-ab413e7710e8",
+    "Instrument": "c9d1e418-7dbf-4058-8f83-d23b22393ff6",
+    "The Collector": "145010b5-4065-4362-8c7a-9f5dc3d9bedd",
+    "Backends": "d5cc14e9-d1c9-46ba-9b2f-d71ced9c71d6",
+    "Use the data": "634fc5d8-76bd-41ed-9d3c-1428ce8d893b",
+    "At scale": "8bd020b9-93f5-4a51-8298-2a9003924193",
+    "AI with telemetry": "6d71b0e7-3c8e-4425-9dd6-687f8c4c873e",
+    "Project": "f768ac20-0ff6-4a5e-8220-df9a407cb41c"
+  },
+  "lessons": {
+    "81-otel/00-otl-welcome": "788cb3f3-a4d6-4323-a47f-fd295592e88a",
+    "81-otel/01-otl-why-opentelemetry": "83162b5e-8d2b-49e3-8695-830287abbfff",
+    "81-otel/02-otl-signals-traces-metrics-and-logs": "ad4115b5-ece7-4442-b6a7-e745b9360906",
+    "81-otel/03-otl-context-propagation": "f2b1f66d-95d8-4b8e-8862-64f3e8dfeeac",
+    "81-otel/04-otl-automatic-instrumentation": "93acd5ab-9113-4c98-95ca-ce97a2bc0d2a",
+    "81-otel/05-otl-manual-spans-and-attributes": "67d24b63-594e-4ff5-8fd8-bce39829f951",
+    "81-otel/06-otl-metrics-from-code": "c814467a-73eb-4b2f-b0f0-b25cbd3f55fb",
+    "81-otel/07-otl-receivers-processors-and-exporters": "368b7e74-4dd2-43b8-b0f1-8fee5ca3cb26",
+    "81-otel/08-otl-deploy-the-collector": "26af4ef7-13ae-42b3-8258-9163f29ddce1",
+    "81-otel/09-otl-traces-in-jaeger-or-tempo": "d6338568-fffd-49ce-9267-5532c86617dd",
+    "81-otel/10-otl-metrics-in-prometheus": "75627dba-cd7f-4268-aa5d-94cfc5b65867",
+    "81-otel/11-otl-logs-in-loki": "c3792ac9-8685-4293-9ce9-dd93c89d412c",
+    "81-otel/12-otl-follow-a-slow-request": "bd778fd3-3670-4848-b533-cd8b420399c1",
+    "81-otel/13-otl-correlate-logs-and-traces": "76a35f14-480d-495f-b127-90587fd40a0d",
+    "81-otel/14-otl-sampling-and-cost": "74cd79e8-520d-4e7c-85ed-b071110ce48d",
+    "81-otel/15-otl-opentelemetry-on-kubernetes": "cfc264fb-b146-499f-b6fa-ff7d01531066",
+    "81-otel/16-otl-ai-summarises-a-trace-the-data-proves-it": "31843ddf-d921-4278-877f-4942c3d8743b",
+    "81-otel/17-otl-project-full-observability-for-a-microservices-a": "220de02f-026f-4bb1-995f-ef4766073832"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "eceebabe-3961-47b9-84fa-c41ff3f1c196"
+}

@@ -1,0 +1,42 @@
+{
+  "sections": {
+    "How networks work": "191c75d2-58ee-498c-abad-5fcb313b1d52",
+    "Ports and protocols": "6fa7cce4-0899-4ce2-8d94-28c86fb942a6",
+    "DNS": "6d8f4bd2-2076-4f6a-a73a-519e9dd5c6cb",
+    "HTTP and TLS": "75eb3f10-54e8-41bd-bb71-7bd3410c0409",
+    "Routing and firewalls": "f3a9939b-ec74-467b-861c-c9d3d611cbd7",
+    "Load balancers and proxies": "539598ee-2c3d-42bf-ae62-33801f7eebd9",
+    "Cloud networks": "99cfc788-75a2-447d-9d3a-d142ffa94f59",
+    "Containers and Kubernetes": "8cae553e-4b26-4ce7-bdd9-79503621c6b0",
+    "Troubleshooting": "4e9b50e2-3f6f-427f-85e9-1eef0a5b9075"
+  },
+  "lessons": {
+    "77-networking/00-net-welcome": "99408cb3-fa8e-4bb6-adfe-6a9e3492d3f8",
+    "77-networking/01-net-from-your-browser-to-a-server": "07fbf6dd-aba7-441a-8a2b-86dfa153801e",
+    "77-networking/02-net-ip-addresses-and-subnets": "1c59d641-f1c8-429f-8300-4cabba96917b",
+    "77-networking/03-net-cidr-without-fear": "dfe2e2b9-4e5f-4cae-805f-0c9fc2fa90f0",
+    "77-networking/04-net-tcp-udp-and-ports": "b63975e4-f7e5-48a7-a555-3d5925047d6a",
+    "77-networking/05-net-common-protocols-you-will-meet": "ffc7e914-e90b-4cc0-a830-013abac096c8",
+    "77-networking/06-net-how-dns-resolution-works": "849e1843-2f9e-4425-b9f8-086a30605eec",
+    "77-networking/07-net-record-types-and-ttl": "09089c95-5114-4ef8-8b40-fffcdbf12bec",
+    "77-networking/08-net-debug-dns-problems": "1446b906-391b-46f3-ae29-8831d3a2da86",
+    "77-networking/09-net-http-requests-and-responses": "733187fd-246a-45cf-bdbe-b2c6eae628db",
+    "77-networking/10-net-https-certificates-and-trust": "d7df0778-b687-4371-976f-4789f11720f0",
+    "77-networking/11-net-routing-and-gateways": "732ea2db-2d45-48ab-ac1a-283dccf7f007",
+    "77-networking/12-net-nat": "df3dad7f-acaa-41b7-b915-9949ead2075d",
+    "77-networking/13-net-firewalls-and-security-groups": "ee653da8-7bb5-4a60-b68d-ffc0739d207a",
+    "77-networking/14-net-layer-4-and-layer-7-load-balancing": "9735312c-4c69-47d0-bed8-854f1e93d4fd",
+    "77-networking/15-net-reverse-proxies": "06f27a9b-0518-4db6-b022-532a0e138c47",
+    "77-networking/16-net-a-vpc-on-aws": "304343f0-74b9-4616-9f4e-f8560591539e",
+    "77-networking/17-net-a-vnet-on-azure": "f0bdc5d8-95ca-4f31-92ad-c1af954a2f40",
+    "77-networking/18-net-private-access-and-endpoints": "cb0158db-d5fb-4015-a93b-1b9f9f07eceb",
+    "77-networking/19-net-docker-networking": "69d7a0cf-b426-40d2-b099-27aafb849cb5",
+    "77-networking/20-net-kubernetes-services-and-ingress": "69305407-7591-4b0f-9eb4-54354a1331ff",
+    "77-networking/21-net-a-step-by-step-method": "3720e57d-dabc-4d28-89f9-51fcabacd9fb",
+    "77-networking/22-net-ai-explains-the-symptom-commands-prove-the-cause": "5a5b16f6-997f-4e53-b18e-0d126cb17483"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "ea8c2ba6-a83e-4bc4-891d-75b3b8254bb6"
+}
