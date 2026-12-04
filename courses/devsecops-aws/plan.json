@@ -628,7 +628,7 @@
           "folder": "40-devsecops-shared/66-dso-pki-architecture",
           "title": "PKI: root and intermediate CAs, chains, CSRs and SANs",
           "summary": "Read a certificate chain and a CSR. Chain from leaf to root explained.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/67-dso-tls-mtls",
@@ -927,7 +927,7 @@
           "folder": "40-devsecops-shared/101-dso-posture-vs-benchmarks",
           "title": "Posture, benchmarks and vulnerability scanning compared",
           "summary": "Choose the right audit tool. Three tools, three questions.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/102-dso-kubescape",
