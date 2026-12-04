@@ -1,0 +1,314 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "78-linux/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "course": {
+    "title": "Linux for DevOps with AI: From Zero to Confident",
+    "subtitle": "Use the Linux command line with confidence: files, permissions, processes, services, networking, logs, packages and scripts",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nEvery DevOps tool runs on Linux. This course takes you from your first terminal to confident everyday administration: moving around the file system, editing files, users and permissions, processes and services, logs, packages, networking commands, SSH and your first shell scripts.\n\nEvery command is shown, explained and left on screen long enough to read, with a COMMANDS.md for every lab. AI drafts, explains and reviews; tests, scanners and you decide. Every lab runs locally or on free tiers, with clean-up shown.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "devops-foundations",
+    "cover": "blueprint-linux",
+    "share": {
+      "template": "general",
+      "headline": "Linux for DevOps with AI"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Navigate the Linux file system and manage files",
+      "Understand users, groups and permissions",
+      "Manage processes and services with systemd",
+      "Read logs and troubleshoot a failing service",
+      "Install software with package managers",
+      "Use networking commands and SSH safely",
+      "Write simple shell scripts to automate tasks"
+    ],
+    "requirements": [
+      "A computer with Windows (WSL), macOS or Linux",
+      "No Linux experience needed"
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Getting started",
+      "lessons": [
+        {
+          "folder": "78-linux/00-lnx-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "78-linux/01-lnx-why-linux-for-devops",
+          "title": "Why Linux for DevOps",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "Why Linux for DevOps",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "78-linux/02-lnx-set-up-your-linux-environment",
+          "title": "Set up your Linux environment",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Set up your Linux environment",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "78-linux/03-lnx-your-first-commands",
+          "title": "Your first commands",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Your first commands",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Files and the file system",
+      "lessons": [
+        {
+          "folder": "78-linux/04-lnx-navigate-the-file-system",
+          "title": "Navigate the file system",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Navigate the file system",
+          "planned": true
+        },
+        {
+          "folder": "78-linux/05-lnx-create-copy-move-and-delete",
+          "title": "Create, copy, move and delete",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Create, copy, move and delete",
+          "planned": true
+        },
+        {
+          "folder": "78-linux/06-lnx-view-and-edit-files",
+          "title": "View and edit files",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "View and edit files",
+          "planned": true
+        },
+        {
+          "folder": "78-linux/07-lnx-find-files-and-text",
+          "title": "Find files and text",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Find files and text",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Users and permissions",
+      "lessons": [
+        {
+          "folder": "78-linux/08-lnx-users-groups-and-sudo",
+          "title": "Users, groups and sudo",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Users, groups and sudo",
+          "planned": true
+        },
+        {
+          "folder": "78-linux/09-lnx-permissions-and-ownership",
+          "title": "Permissions and ownership",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Permissions and ownership",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Processes and services",
+      "lessons": [
+        {
+          "folder": "78-linux/10-lnx-processes-and-signals",
+          "title": "Processes and signals",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Processes and signals",
+          "planned": true
+        },
+        {
+          "folder": "78-linux/11-lnx-systemd-services",
+          "title": "systemd services",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "systemd services",
+          "planned": true
+        },
+        {
+          "folder": "78-linux/12-lnx-scheduled-jobs-with-cron",
+          "title": "Scheduled jobs with cron",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Scheduled jobs with cron",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Logs and troubleshooting",
+      "lessons": [
+        {
+          "folder": "78-linux/13-lnx-where-logs-live",
+          "title": "Where logs live",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Where logs live",
+          "planned": true
+        },
+        {
+          "folder": "78-linux/14-lnx-journalctl-and-log-searching",
+          "title": "journalctl and log searching",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "journalctl and log searching",
+          "planned": true
+        },
+        {
+          "folder": "78-linux/15-lnx-troubleshoot-a-failing-service",
+          "title": "Troubleshoot a failing service",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Troubleshoot a failing service",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Packages and software",
+      "lessons": [
+        {
+          "folder": "78-linux/16-lnx-package-managers",
+          "title": "Package managers",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Package managers",
+          "planned": true
+        },
+        {
+          "folder": "78-linux/17-lnx-install-and-update-safely",
+          "title": "Install and update safely",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Install and update safely",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Networking and SSH",
+      "lessons": [
+        {
+          "folder": "78-linux/18-lnx-networking-commands",
+          "title": "Networking commands",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Networking commands",
+          "planned": true
+        },
+        {
+          "folder": "78-linux/19-lnx-ssh-keys-and-remote-access",
+          "title": "SSH keys and remote access",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "SSH keys and remote access",
+          "planned": true
+        },
+        {
+          "folder": "78-linux/20-lnx-copy-files-securely",
+          "title": "Copy files securely",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Copy files securely",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Shell scripting",
+      "lessons": [
+        {
+          "folder": "78-linux/21-lnx-your-first-script",
+          "title": "Your first script",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Your first script",
+          "planned": true
+        },
+        {
+          "folder": "78-linux/22-lnx-variables-conditions-and-loops",
+          "title": "Variables, conditions and loops",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Variables, conditions and loops",
+          "planned": true
+        },
+        {
+          "folder": "78-linux/23-lnx-a-useful-automation-script",
+          "title": "A useful automation script",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "A useful automation script",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI with Linux",
+      "lessons": [
+        {
+          "folder": "78-linux/24-lnx-ai-explains-a-command-before-you-run-it",
+          "title": "AI explains a command before you run it",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI explains a command before you run it",
+          "planned": true
+        },
+        {
+          "folder": "78-linux/25-lnx-ai-helps-troubleshoot-logs-prove-the-cause",
+          "title": "AI helps troubleshoot, logs prove the cause",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI helps troubleshoot, logs prove the cause",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project",
+      "lessons": [
+        {
+          "folder": "78-linux/26-lnx-project-set-up-and-secure-a-web-server",
+          "title": "Project: set up and secure a web server",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: set up and secure a web server",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "vscode-masterclass",
+      "reason": "Edit files on Linux from VS Code"
+    },
+    {
+      "course": "intro-ai-for-devops",
+      "reason": "Start your AI for DevOps journey"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 26 + welcome. Folders reserved under 78-linux/. Cover blueprint-linux to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "78-linux"
+  ]
+}

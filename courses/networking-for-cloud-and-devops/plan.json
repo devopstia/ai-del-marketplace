@@ -1,0 +1,277 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "77-networking/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "course": {
+    "title": "Networking for Cloud and DevOps, Explained with AI",
+    "subtitle": "Understand IP, DNS, ports, TLS, load balancers and cloud networks, and troubleshoot the problems that stop every lab",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nMost problems beginners hit in the cloud are network problems. This course explains networking from the ground up, with animated explanations followed by real commands: IP addresses and subnets, ports, DNS, HTTP and TLS, routing, NAT, firewalls and load balancers.\n\nThen you apply it to cloud networks on AWS and Azure and to containers and Kubernetes, and you learn a calm troubleshooting method. AI drafts, explains and reviews; tests, scanners and you decide. Every lab runs locally or on free tiers, with clean-up shown.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "devops-foundations",
+    "cover": "blueprint-networking",
+    "share": {
+      "template": "general",
+      "headline": "Networking for Cloud and DevOps, Explained with AI"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain IP addresses, subnets and CIDR",
+      "Understand ports, TCP, UDP and common protocols",
+      "Trace DNS resolution and fix DNS problems",
+      "Explain HTTP, HTTPS and certificates",
+      "Design simple cloud networks on AWS and Azure",
+      "Understand container and Kubernetes networking",
+      "Troubleshoot connectivity step by step"
+    ],
+    "requirements": [
+      "Basic computer use; no networking experience needed",
+      "A computer that runs Docker for the labs"
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "How networks work",
+      "lessons": [
+        {
+          "folder": "77-networking/00-net-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "77-networking/01-net-from-your-browser-to-a-server",
+          "title": "From your browser to a server",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "From your browser to a server",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "77-networking/02-net-ip-addresses-and-subnets",
+          "title": "IP addresses and subnets",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "IP addresses and subnets",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "77-networking/03-net-cidr-without-fear",
+          "title": "CIDR without fear",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "CIDR without fear",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Ports and protocols",
+      "lessons": [
+        {
+          "folder": "77-networking/04-net-tcp-udp-and-ports",
+          "title": "TCP, UDP and ports",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "TCP, UDP and ports",
+          "planned": true
+        },
+        {
+          "folder": "77-networking/05-net-common-protocols-you-will-meet",
+          "title": "Common protocols you will meet",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Common protocols you will meet",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "DNS",
+      "lessons": [
+        {
+          "folder": "77-networking/06-net-how-dns-resolution-works",
+          "title": "How DNS resolution works",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "How DNS resolution works",
+          "planned": true
+        },
+        {
+          "folder": "77-networking/07-net-record-types-and-ttl",
+          "title": "Record types and TTL",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Record types and TTL",
+          "planned": true
+        },
+        {
+          "folder": "77-networking/08-net-debug-dns-problems",
+          "title": "Debug DNS problems",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Debug DNS problems",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "HTTP and TLS",
+      "lessons": [
+        {
+          "folder": "77-networking/09-net-http-requests-and-responses",
+          "title": "HTTP requests and responses",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "HTTP requests and responses",
+          "planned": true
+        },
+        {
+          "folder": "77-networking/10-net-https-certificates-and-trust",
+          "title": "HTTPS, certificates and trust",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "HTTPS, certificates and trust",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Routing and firewalls",
+      "lessons": [
+        {
+          "folder": "77-networking/11-net-routing-and-gateways",
+          "title": "Routing and gateways",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Routing and gateways",
+          "planned": true
+        },
+        {
+          "folder": "77-networking/12-net-nat",
+          "title": "NAT",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "NAT",
+          "planned": true
+        },
+        {
+          "folder": "77-networking/13-net-firewalls-and-security-groups",
+          "title": "Firewalls and security groups",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Firewalls and security groups",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Load balancers and proxies",
+      "lessons": [
+        {
+          "folder": "77-networking/14-net-layer-4-and-layer-7-load-balancing",
+          "title": "Layer 4 and layer 7 load balancing",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Layer 4 and layer 7 load balancing",
+          "planned": true
+        },
+        {
+          "folder": "77-networking/15-net-reverse-proxies",
+          "title": "Reverse proxies",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Reverse proxies",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Cloud networks",
+      "lessons": [
+        {
+          "folder": "77-networking/16-net-a-vpc-on-aws",
+          "title": "A VPC on AWS",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "A VPC on AWS",
+          "planned": true
+        },
+        {
+          "folder": "77-networking/17-net-a-vnet-on-azure",
+          "title": "A VNet on Azure",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "A VNet on Azure",
+          "planned": true
+        },
+        {
+          "folder": "77-networking/18-net-private-access-and-endpoints",
+          "title": "Private access and endpoints",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Private access and endpoints",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Containers and Kubernetes",
+      "lessons": [
+        {
+          "folder": "77-networking/19-net-docker-networking",
+          "title": "Docker networking",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Docker networking",
+          "planned": true
+        },
+        {
+          "folder": "77-networking/20-net-kubernetes-services-and-ingress",
+          "title": "Kubernetes services and ingress",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Kubernetes services and ingress",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Troubleshooting",
+      "lessons": [
+        {
+          "folder": "77-networking/21-net-a-step-by-step-method",
+          "title": "A step-by-step method",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "A step-by-step method",
+          "planned": true
+        },
+        {
+          "folder": "77-networking/22-net-ai-explains-the-symptom-commands-prove-the-cause",
+          "title": "AI explains the symptom, commands prove the cause",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI explains the symptom, commands prove the cause",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "devsecops-foundations",
+      "reason": "The security side of networking"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 22 + welcome. Folders reserved under 77-networking/. Cover blueprint-networking to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "77-networking"
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "83-nginx/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    }
+  },
+  "course": {
+    "title": "Nginx for DevOps with AI: Web Server, Reverse Proxy and Load Balancer",
+    "subtitle": "Serve sites, proxy applications, balance load, add TLS and rate limits, and troubleshoot Nginx with confidence",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nAlmost every web stack has Nginx somewhere. You install it, serve a static site, put it in front of applications as a reverse proxy, balance load across servers, add HTTPS with free certificates, cache, compress and rate-limit, and read its logs to troubleshoot.\n\nYou finish with Nginx as a Kubernetes ingress and a hardened configuration. AI drafts, explains and reviews; tests, scanners and you decide. Every lab runs locally or on free tiers, with clean-up shown.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "devops-foundations",
+    "cover": "blueprint-nginx",
+    "share": {
+      "template": "general",
+      "headline": "Nginx for DevOps with AI"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Install and configure Nginx",
+      "Serve static sites efficiently",
+      "Run Nginx as a reverse proxy for applications",
+      "Load balance across servers with health checks",
+      "Add HTTPS with free certificates",
+      "Cache, compress and rate-limit traffic",
+      "Troubleshoot with logs and harden the configuration"
+    ],
+    "requirements": [
+      "Basic Linux",
+      "A computer that runs Docker"
+    ],
+    "priceCents": 1999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Nginx explained",
+      "lessons": [
+        {
+          "folder": "83-nginx/00-ngx-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "83-nginx/01-ngx-what-nginx-does",
+          "title": "What Nginx does",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "What Nginx does",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "83-nginx/02-ngx-install-and-the-configuration-structure",
+          "title": "Install and the configuration structure",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Install and the configuration structure",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Serve and proxy",
+      "lessons": [
+        {
+          "folder": "83-nginx/03-ngx-serve-a-static-site",
+          "title": "Serve a static site",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Serve a static site",
+          "planned": true
+        },
+        {
+          "folder": "83-nginx/04-ngx-reverse-proxy-to-an-app",
+          "title": "Reverse proxy to an app",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Reverse proxy to an app",
+          "planned": true
+        },
+        {
+          "folder": "83-nginx/05-ngx-several-sites-on-one-server",
+          "title": "Several sites on one server",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Several sites on one server",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Load balancing",
+      "lessons": [
+        {
+          "folder": "83-nginx/06-ngx-upstreams-and-methods",
+          "title": "Upstreams and methods",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Upstreams and methods",
+          "planned": true
+        },
+        {
+          "folder": "83-nginx/07-ngx-health-checks-and-failover",
+          "title": "Health checks and failover",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Health checks and failover",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "HTTPS",
+      "lessons": [
+        {
+          "folder": "83-nginx/08-ngx-free-certificates-with-let-s-encrypt",
+          "title": "Free certificates with Let's Encrypt",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Free certificates with Let's Encrypt",
+          "planned": true
+        },
+        {
+          "folder": "83-nginx/09-ngx-tls-settings-that-are-safe",
+          "title": "TLS settings that are safe",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "TLS settings that are safe",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Performance and protection",
+      "lessons": [
+        {
+          "folder": "83-nginx/10-ngx-caching-and-compression",
+          "title": "Caching and compression",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Caching and compression",
+          "planned": true
+        },
+        {
+          "folder": "83-nginx/11-ngx-rate-limiting",
+          "title": "Rate limiting",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Rate limiting",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Operate",
+      "lessons": [
+        {
+          "folder": "83-nginx/12-ngx-logs-and-troubleshooting",
+          "title": "Logs and troubleshooting",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Logs and troubleshooting",
+          "planned": true
+        },
+        {
+          "folder": "83-nginx/13-ngx-harden-the-configuration",
+          "title": "Harden the configuration",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Harden the configuration",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Kubernetes",
+      "lessons": [
+        {
+          "folder": "83-nginx/14-ngx-nginx-as-an-ingress-controller",
+          "title": "Nginx as an ingress controller",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Nginx as an ingress controller",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project",
+      "lessons": [
+        {
+          "folder": "83-nginx/15-ngx-project-a-production-ready-front-door",
+          "title": "Project: a production-ready front door",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: a production-ready front door",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "devsecops-foundations",
+      "reason": "HTTPS and certificates explained"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 15 + welcome. Folders reserved under 83-nginx/. Cover blueprint-nginx to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "83-nginx"
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "74-platform-eng/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 3999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 3999
+    }
+  },
+  "course": {
+    "title": "AI-Powered Platform Engineering: Build an Internal Developer Platform",
+    "subtitle": "Give developers self-service with golden paths: Backstage, templates, GitOps, policies and platform APIs, measured by developer experience",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nPlatform engineering turns DevOps knowledge into a product other teams use. You design an internal developer platform: a Backstage portal with a software catalog, golden-path templates that create a service with CI, GitOps and monitoring already wired, and self-service infrastructure with guardrails.\n\nYou treat the platform as a product: measure adoption and developer experience, write policies as code, and keep costs and security visible. AI drafts, explains and reviews; tests, scanners and you decide. Every lab runs locally or on free tiers, with clean-up shown.",
+    "level": "advanced",
+    "language": "en",
+    "categorySlug": "cloud-engineering",
+    "cover": "blueprint-platform-eng",
+    "share": {
+      "template": "devops",
+      "headline": "AI-Powered Platform Engineering"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain platform engineering and the platform-as-a-product mindset",
+      "Build a Backstage portal with a software catalog",
+      "Create golden-path templates for new services",
+      "Offer self-service infrastructure with Crossplane or Terraform",
+      "Enforce guardrails with policy as code",
+      "Measure developer experience and platform adoption",
+      "Add AI assistants to the platform safely"
+    ],
+    "requirements": [
+      "Kubernetes, CI/CD and GitOps experience",
+      "A computer that runs a local cluster"
+    ],
+    "priceCents": 3999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Platform engineering explained",
+      "lessons": [
+        {
+          "folder": "74-platform-eng/00-ple-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "74-platform-eng/01-ple-why-platforms-and-when-not",
+          "title": "Why platforms, and when not",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "Why platforms, and when not",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "74-platform-eng/02-ple-platform-as-a-product",
+          "title": "Platform as a product",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Platform as a product",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "The developer portal",
+      "lessons": [
+        {
+          "folder": "74-platform-eng/03-ple-backstage-install-and-setup",
+          "title": "Backstage install and setup",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Backstage install and setup",
+          "planned": true
+        },
+        {
+          "folder": "74-platform-eng/04-ple-the-software-catalog",
+          "title": "The software catalog",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "The software catalog",
+          "planned": true
+        },
+        {
+          "folder": "74-platform-eng/05-ple-documentation-in-the-portal",
+          "title": "Documentation in the portal",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Documentation in the portal",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Golden paths",
+      "lessons": [
+        {
+          "folder": "74-platform-eng/06-ple-software-templates",
+          "title": "Software templates",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Software templates",
+          "planned": true
+        },
+        {
+          "folder": "74-platform-eng/07-ple-a-new-service-in-five-minutes-fully-wired",
+          "title": "A new service in five minutes, fully wired",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "A new service in five minutes, fully wired",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Self-service infrastructure",
+      "lessons": [
+        {
+          "folder": "74-platform-eng/08-ple-platform-apis-with-crossplane",
+          "title": "Platform APIs with Crossplane",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Platform APIs with Crossplane",
+          "planned": true
+        },
+        {
+          "folder": "74-platform-eng/09-ple-self-service-with-terraform-modules",
+          "title": "Self-service with Terraform modules",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Self-service with Terraform modules",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Guardrails",
+      "lessons": [
+        {
+          "folder": "74-platform-eng/10-ple-policy-as-code-for-the-platform",
+          "title": "Policy as code for the platform",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Policy as code for the platform",
+          "planned": true
+        },
+        {
+          "folder": "74-platform-eng/11-ple-security-and-cost-visibility",
+          "title": "Security and cost visibility",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Security and cost visibility",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Measure",
+      "lessons": [
+        {
+          "folder": "74-platform-eng/12-ple-developer-experience-metrics",
+          "title": "Developer experience metrics",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Developer experience metrics",
+          "planned": true
+        },
+        {
+          "folder": "74-platform-eng/13-ple-adoption-and-feedback-loops",
+          "title": "Adoption and feedback loops",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Adoption and feedback loops",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI in the platform",
+      "lessons": [
+        {
+          "folder": "74-platform-eng/14-ple-an-ai-assistant-grounded-in-your-docs",
+          "title": "An AI assistant grounded in your docs",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "An AI assistant grounded in your docs",
+          "planned": true
+        },
+        {
+          "folder": "74-platform-eng/15-ple-ai-that-answers-but-never-changes-production-alo",
+          "title": "AI that answers but never changes production alone",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI that answers but never changes production alone",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project",
+      "lessons": [
+        {
+          "folder": "74-platform-eng/16-ple-project-an-internal-developer-platform",
+          "title": "Project: an internal developer platform",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: an internal developer platform",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "k9s",
+      "reason": "Operate platform clusters with K9s"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 16 + welcome. Folders reserved under 74-platform-eng/. Cover blueprint-platform-eng to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "74-platform-eng"
+  ]
+}

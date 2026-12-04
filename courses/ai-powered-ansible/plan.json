@@ -1,0 +1,256 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "73-ansible/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "course": {
+    "title": "AI-Powered Ansible: Configuration Management and Automation",
+    "subtitle": "Configure servers and automate operations with Ansible: inventories, playbooks, roles, Vault, testing and CI, with AI checked by real runs",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nTerraform builds infrastructure; Ansible configures it. You start with an inventory and ad-hoc commands, then write playbooks that are idempotent and safe to run twice, organise them into roles and collections, and protect secrets with Ansible Vault.\n\nYou test playbooks with Molecule and ansible-lint, run them from CI and combine Ansible with Terraform and the cloud. AI drafts, explains and reviews; tests, scanners and you decide. Every lab runs locally or on free tiers, with clean-up shown.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "infrastructure-as-code",
+    "cover": "blueprint-ansible",
+    "share": {
+      "template": "automation",
+      "headline": "AI-Powered Ansible"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain configuration management and Ansible's agentless model",
+      "Write idempotent playbooks with variables, handlers and templates",
+      "Organise automation into roles and collections",
+      "Protect secrets with Ansible Vault",
+      "Use dynamic inventories for AWS and Azure",
+      "Test with Molecule and ansible-lint and run from CI",
+      "Combine Ansible with Terraform"
+    ],
+    "requirements": [
+      "Basic Linux and SSH",
+      "A computer that runs Docker; cloud steps use free tiers"
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Ansible explained",
+      "lessons": [
+        {
+          "folder": "73-ansible/00-ans-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "73-ansible/01-ans-configuration-management-in-one-picture",
+          "title": "Configuration management in one picture",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "Configuration management in one picture",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "73-ansible/02-ans-install-and-connect-to-your-first-hosts",
+          "title": "Install and connect to your first hosts",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Install and connect to your first hosts",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Inventories and ad-hoc commands",
+      "lessons": [
+        {
+          "folder": "73-ansible/03-ans-static-inventories-and-groups",
+          "title": "Static inventories and groups",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Static inventories and groups",
+          "planned": true
+        },
+        {
+          "folder": "73-ansible/04-ans-ad-hoc-commands",
+          "title": "Ad-hoc commands",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Ad-hoc commands",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Playbooks",
+      "lessons": [
+        {
+          "folder": "73-ansible/05-ans-your-first-playbook",
+          "title": "Your first playbook",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Your first playbook",
+          "planned": true
+        },
+        {
+          "folder": "73-ansible/06-ans-variables-facts-and-conditions",
+          "title": "Variables, facts and conditions",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Variables, facts and conditions",
+          "planned": true
+        },
+        {
+          "folder": "73-ansible/07-ans-loops-handlers-and-templates",
+          "title": "Loops, handlers and templates",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Loops, handlers and templates",
+          "planned": true
+        },
+        {
+          "folder": "73-ansible/08-ans-idempotence-safe-to-run-twice",
+          "title": "Idempotence: safe to run twice",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Idempotence: safe to run twice",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Roles and collections",
+      "lessons": [
+        {
+          "folder": "73-ansible/09-ans-write-a-role",
+          "title": "Write a role",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Write a role",
+          "planned": true
+        },
+        {
+          "folder": "73-ansible/10-ans-use-and-publish-collections",
+          "title": "Use and publish collections",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Use and publish collections",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Secrets",
+      "lessons": [
+        {
+          "folder": "73-ansible/11-ans-ansible-vault",
+          "title": "Ansible Vault",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Ansible Vault",
+          "planned": true
+        },
+        {
+          "folder": "73-ansible/12-ans-external-secret-stores",
+          "title": "External secret stores",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "External secret stores",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Cloud and Terraform",
+      "lessons": [
+        {
+          "folder": "73-ansible/13-ans-dynamic-inventories-for-aws-and-azure",
+          "title": "Dynamic inventories for AWS and Azure",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Dynamic inventories for AWS and Azure",
+          "planned": true
+        },
+        {
+          "folder": "73-ansible/14-ans-terraform-builds-ansible-configures",
+          "title": "Terraform builds, Ansible configures",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Terraform builds, Ansible configures",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Test and CI",
+      "lessons": [
+        {
+          "folder": "73-ansible/15-ans-ansible-lint-and-molecule",
+          "title": "ansible-lint and Molecule",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "ansible-lint and Molecule",
+          "planned": true
+        },
+        {
+          "folder": "73-ansible/16-ans-run-playbooks-from-ci",
+          "title": "Run playbooks from CI",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Run playbooks from CI",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI with Ansible",
+      "lessons": [
+        {
+          "folder": "73-ansible/17-ans-ai-drafts-a-playbook-molecule-proves-it",
+          "title": "AI drafts a playbook, Molecule proves it",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI drafts a playbook, Molecule proves it",
+          "planned": true
+        },
+        {
+          "folder": "73-ansible/18-ans-ai-explains-a-failed-run",
+          "title": "AI explains a failed run",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI explains a failed run",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project",
+      "lessons": [
+        {
+          "folder": "73-ansible/19-ans-project-configure-a-web-tier-end-to-end",
+          "title": "Project: configure a web tier end to end",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: configure a web tier end to end",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "vscode-masterclass",
+      "reason": "Edit playbooks with validation"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 19 + welcome. Folders reserved under 73-ansible/. Cover blueprint-ansible to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "73-ansible"
+  ]
+}

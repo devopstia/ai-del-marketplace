@@ -1,0 +1,362 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "65-argocd/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "course": {
+    "title": "Argo CD and GitOps with AI: Deploy to Kubernetes from Git",
+    "subtitle": "Run GitOps with Argo CD: sync, drift, self-heal, ApplicationSets, multi-cluster, progressive delivery and secrets, done safely",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nWith GitOps, Git is the single source of truth and the cluster follows it. This course takes you from installing Argo CD on a local cluster to running many applications across environments and clusters, with drift detection, self-heal, sync waves, hooks and safe secrets.\n\nYou add progressive delivery with Argo Rollouts, notifications and access control with projects and SSO, and you practise real failures: a bad manifest, a stuck sync, a rollback. AI drafts, explains and reviews; tests, scanners and you decide. Every lab runs locally or on free tiers, with clean-up shown.",
+    "level": "intermediate",
+    "language": "en",
+    "categorySlug": "cicd-gitops",
+    "cover": "blueprint-argocd",
+    "share": {
+      "template": "kubernetes",
+      "headline": "Argo CD and GitOps with AI"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain GitOps and how Argo CD reconciles a cluster with Git",
+      "Deploy applications with plain manifests, Kustomize and Helm through Argo CD",
+      "Manage many apps and environments with ApplicationSets and app-of-apps",
+      "Control rollout order with sync waves and hooks",
+      "Handle secrets in GitOps without committing them",
+      "Release progressively with Argo Rollouts and roll back fast",
+      "Secure Argo CD with projects, RBAC and SSO"
+    ],
+    "requirements": [
+      "Kubernetes basics: pods, deployments, services",
+      "Git basics",
+      "A computer that runs Docker and a local cluster (kind)"
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "GitOps explained",
+      "lessons": [
+        {
+          "folder": "65-argocd/00-acd-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "65-argocd/01-acd-what-gitops-changes",
+          "title": "What GitOps changes",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "What GitOps changes",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "65-argocd/02-acd-push-vs-pull-deployment",
+          "title": "Push vs pull deployment",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Push vs pull deployment",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "65-argocd/03-acd-how-argo-cd-reconciles",
+          "title": "How Argo CD reconciles",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "How Argo CD reconciles",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Install and first application",
+      "lessons": [
+        {
+          "folder": "65-argocd/04-acd-install-argo-cd-on-a-local-cluster",
+          "title": "Install Argo CD on a local cluster",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Install Argo CD on a local cluster",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/05-acd-the-ui-and-the-cli",
+          "title": "The UI and the CLI",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "The UI and the CLI",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/06-acd-your-first-application-from-git",
+          "title": "Your first application from Git",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Your first application from Git",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Sources and tools",
+      "lessons": [
+        {
+          "folder": "65-argocd/07-acd-plain-manifests-and-directories",
+          "title": "Plain manifests and directories",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Plain manifests and directories",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/08-acd-kustomize-overlays-per-environment",
+          "title": "Kustomize overlays per environment",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Kustomize overlays per environment",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/09-acd-helm-charts-through-argo-cd",
+          "title": "Helm charts through Argo CD",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Helm charts through Argo CD",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Sync, drift and self-heal",
+      "lessons": [
+        {
+          "folder": "65-argocd/10-acd-manual-and-automatic-sync",
+          "title": "Manual and automatic sync",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Manual and automatic sync",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/11-acd-drift-detection-and-self-heal",
+          "title": "Drift detection and self-heal",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Drift detection and self-heal",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/12-acd-pruning-and-what-it-deletes",
+          "title": "Pruning and what it deletes",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Pruning and what it deletes",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/13-acd-sync-waves-and-hooks",
+          "title": "Sync waves and hooks",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Sync waves and hooks",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Many apps and environments",
+      "lessons": [
+        {
+          "folder": "65-argocd/14-acd-app-of-apps",
+          "title": "App of apps",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "App of apps",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/15-acd-applicationsets-with-generators",
+          "title": "ApplicationSets with generators",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "ApplicationSets with generators",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/16-acd-promote-a-change-from-dev-to-prod",
+          "title": "Promote a change from dev to prod",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Promote a change from dev to prod",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Multi-cluster",
+      "lessons": [
+        {
+          "folder": "65-argocd/17-acd-register-more-clusters",
+          "title": "Register more clusters",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Register more clusters",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/18-acd-one-argo-cd-many-clusters-safely",
+          "title": "One Argo CD, many clusters, safely",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "One Argo CD, many clusters, safely",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Secrets in GitOps",
+      "lessons": [
+        {
+          "folder": "65-argocd/19-acd-why-secrets-never-go-in-git",
+          "title": "Why secrets never go in Git",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Why secrets never go in Git",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/20-acd-sealed-secrets",
+          "title": "Sealed Secrets",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Sealed Secrets",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/21-acd-external-secrets-operator",
+          "title": "External Secrets Operator",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "External Secrets Operator",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Progressive delivery",
+      "lessons": [
+        {
+          "folder": "65-argocd/22-acd-argo-rollouts-explained",
+          "title": "Argo Rollouts explained",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Argo Rollouts explained",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/23-acd-canary-releases-with-analysis",
+          "title": "Canary releases with analysis",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Canary releases with analysis",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/24-acd-blue-green-and-fast-rollback",
+          "title": "Blue-green and fast rollback",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Blue-green and fast rollback",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Security and operations",
+      "lessons": [
+        {
+          "folder": "65-argocd/25-acd-projects-and-rbac",
+          "title": "Projects and RBAC",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Projects and RBAC",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/26-acd-single-sign-on",
+          "title": "Single sign-on",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Single sign-on",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/27-acd-notifications",
+          "title": "Notifications",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Notifications",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/28-acd-troubleshooting-stuck-syncs",
+          "title": "Troubleshooting stuck syncs",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Troubleshooting stuck syncs",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI with GitOps",
+      "lessons": [
+        {
+          "folder": "65-argocd/29-acd-ai-explains-a-drift-or-failed-sync",
+          "title": "AI explains a drift or failed sync",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI explains a drift or failed sync",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/30-acd-ai-reviews-a-manifest-change-with-a-person-decid",
+          "title": "AI reviews a manifest change with a person deciding",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI reviews a manifest change with a person deciding",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Projects",
+      "lessons": [
+        {
+          "folder": "65-argocd/31-acd-project-gitops-for-three-environments",
+          "title": "Project: GitOps for three environments",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: GitOps for three environments",
+          "planned": true
+        },
+        {
+          "folder": "65-argocd/32-acd-project-canary-release-with-automatic-rollback",
+          "title": "Project: canary release with automatic rollback",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: canary release with automatic rollback",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "k9s",
+      "reason": "Watch what Argo CD changes, live in K9s"
+    },
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "AI-assisted operations on AWS"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 32 + welcome. Folders reserved under 65-argocd/. Cover blueprint-argocd to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "65-argocd"
+  ]
+}

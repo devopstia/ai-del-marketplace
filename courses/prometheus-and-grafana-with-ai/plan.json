@@ -1,0 +1,262 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "82-prometheus/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "course": {
+    "title": "Prometheus and Grafana with AI: Monitoring That Works",
+    "subtitle": "Collect metrics, write PromQL, build dashboards and alerts people trust, and monitor Kubernetes",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nPrometheus and Grafana are the most common open-source monitoring stack. You install them, collect metrics from servers, applications and Kubernetes, learn PromQL step by step, build dashboards that answer real questions and write alerts that wake people only when it matters.\n\nYou add SLOs, recording rules and long-term storage options. AI drafts, explains and reviews; tests, scanners and you decide. Every lab runs locally or on free tiers, with clean-up shown.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "observability-sre",
+    "cover": "blueprint-prometheus",
+    "share": {
+      "template": "devops",
+      "headline": "Prometheus and Grafana with AI"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain how Prometheus collects and stores metrics",
+      "Write PromQL queries with confidence",
+      "Build Grafana dashboards that answer real questions",
+      "Write alerts with Alertmanager that avoid noise",
+      "Monitor Kubernetes with the Prometheus Operator",
+      "Define SLOs and error budgets",
+      "Use AI to draft queries, proven by real data"
+    ],
+    "requirements": [
+      "Basic Linux and Docker"
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Monitoring explained",
+      "lessons": [
+        {
+          "folder": "82-prometheus/00-prm-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "82-prometheus/01-prm-what-to-monitor-and-why",
+          "title": "What to monitor and why",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "What to monitor and why",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "82-prometheus/02-prm-how-prometheus-works",
+          "title": "How Prometheus works",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "How Prometheus works",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Collect metrics",
+      "lessons": [
+        {
+          "folder": "82-prometheus/03-prm-install-prometheus-and-exporters",
+          "title": "Install Prometheus and exporters",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Install Prometheus and exporters",
+          "planned": true
+        },
+        {
+          "folder": "82-prometheus/04-prm-instrument-an-application",
+          "title": "Instrument an application",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Instrument an application",
+          "planned": true
+        },
+        {
+          "folder": "82-prometheus/05-prm-service-discovery",
+          "title": "Service discovery",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Service discovery",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "PromQL",
+      "lessons": [
+        {
+          "folder": "82-prometheus/06-prm-selectors-and-functions",
+          "title": "Selectors and functions",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Selectors and functions",
+          "planned": true
+        },
+        {
+          "folder": "82-prometheus/07-prm-rates-aggregations-and-histograms",
+          "title": "Rates, aggregations and histograms",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Rates, aggregations and histograms",
+          "planned": true
+        },
+        {
+          "folder": "82-prometheus/08-prm-recording-rules",
+          "title": "Recording rules",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Recording rules",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Grafana",
+      "lessons": [
+        {
+          "folder": "82-prometheus/09-prm-your-first-dashboard",
+          "title": "Your first dashboard",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Your first dashboard",
+          "planned": true
+        },
+        {
+          "folder": "82-prometheus/10-prm-dashboards-that-answer-questions",
+          "title": "Dashboards that answer questions",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Dashboards that answer questions",
+          "planned": true
+        },
+        {
+          "folder": "82-prometheus/11-prm-dashboards-as-code",
+          "title": "Dashboards as code",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Dashboards as code",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Alerting",
+      "lessons": [
+        {
+          "folder": "82-prometheus/12-prm-alert-rules",
+          "title": "Alert rules",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Alert rules",
+          "planned": true
+        },
+        {
+          "folder": "82-prometheus/13-prm-alertmanager-routing-and-silences",
+          "title": "Alertmanager routing and silences",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Alertmanager routing and silences",
+          "planned": true
+        },
+        {
+          "folder": "82-prometheus/14-prm-alerts-without-noise",
+          "title": "Alerts without noise",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Alerts without noise",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Kubernetes",
+      "lessons": [
+        {
+          "folder": "82-prometheus/15-prm-the-prometheus-operator",
+          "title": "The Prometheus Operator",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "The Prometheus Operator",
+          "planned": true
+        },
+        {
+          "folder": "82-prometheus/16-prm-monitor-a-cluster-and-its-apps",
+          "title": "Monitor a cluster and its apps",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Monitor a cluster and its apps",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "SLOs",
+      "lessons": [
+        {
+          "folder": "82-prometheus/17-prm-slis-slos-and-error-budgets",
+          "title": "SLIs, SLOs and error budgets",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "SLIs, SLOs and error budgets",
+          "planned": true
+        },
+        {
+          "folder": "82-prometheus/18-prm-burn-rate-alerts",
+          "title": "Burn-rate alerts",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Burn-rate alerts",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI with monitoring",
+      "lessons": [
+        {
+          "folder": "82-prometheus/19-prm-ai-drafts-promql-real-data-proves-it",
+          "title": "AI drafts PromQL, real data proves it",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI drafts PromQL, real data proves it",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project",
+      "lessons": [
+        {
+          "folder": "82-prometheus/20-prm-project-monitoring-and-alerting-for-a-production",
+          "title": "Project: monitoring and alerting for a production app",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: monitoring and alerting for a production app",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "k9s",
+      "reason": "Inspect what Prometheus monitors in K9s"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 20 + welcome. Folders reserved under 82-prometheus/. Cover blueprint-prometheus to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "82-prometheus"
+  ]
+}

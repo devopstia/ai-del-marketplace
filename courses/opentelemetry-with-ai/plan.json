@@ -1,0 +1,237 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "81-otel/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "course": {
+    "title": "OpenTelemetry with AI: Traces, Metrics and Logs Done Right",
+    "subtitle": "Instrument applications with OpenTelemetry, run the Collector and send traces, metrics and logs to any backend",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nOpenTelemetry is becoming the standard way to collect traces, metrics and logs. You learn its concepts, instrument applications automatically and by hand, run the Collector with processors and exporters, and send data to open-source backends.\n\nYou follow one slow request across services, connect logs to traces and control the cost of telemetry with sampling. AI drafts, explains and reviews; tests, scanners and you decide. Every lab runs locally or on free tiers, with clean-up shown.",
+    "level": "intermediate",
+    "language": "en",
+    "categorySlug": "observability-sre",
+    "cover": "blueprint-otel",
+    "share": {
+      "template": "devops",
+      "headline": "OpenTelemetry with AI"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain traces, metrics, logs and context propagation",
+      "Instrument applications automatically and manually",
+      "Run and configure the OpenTelemetry Collector",
+      "Send telemetry to open-source backends",
+      "Correlate logs, metrics and traces",
+      "Control telemetry volume with sampling",
+      "Run OpenTelemetry on Kubernetes"
+    ],
+    "requirements": [
+      "Basic Docker",
+      "Reading code in one language (examples in Python and Node.js)"
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "OpenTelemetry explained",
+      "lessons": [
+        {
+          "folder": "81-otel/00-otl-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "81-otel/01-otl-why-opentelemetry",
+          "title": "Why OpenTelemetry",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "Why OpenTelemetry",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "81-otel/02-otl-signals-traces-metrics-and-logs",
+          "title": "Signals: traces, metrics and logs",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Signals: traces, metrics and logs",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "81-otel/03-otl-context-propagation",
+          "title": "Context propagation",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Context propagation",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Instrument",
+      "lessons": [
+        {
+          "folder": "81-otel/04-otl-automatic-instrumentation",
+          "title": "Automatic instrumentation",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Automatic instrumentation",
+          "planned": true
+        },
+        {
+          "folder": "81-otel/05-otl-manual-spans-and-attributes",
+          "title": "Manual spans and attributes",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Manual spans and attributes",
+          "planned": true
+        },
+        {
+          "folder": "81-otel/06-otl-metrics-from-code",
+          "title": "Metrics from code",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Metrics from code",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "The Collector",
+      "lessons": [
+        {
+          "folder": "81-otel/07-otl-receivers-processors-and-exporters",
+          "title": "Receivers, processors and exporters",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Receivers, processors and exporters",
+          "planned": true
+        },
+        {
+          "folder": "81-otel/08-otl-deploy-the-collector",
+          "title": "Deploy the Collector",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Deploy the Collector",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Backends",
+      "lessons": [
+        {
+          "folder": "81-otel/09-otl-traces-in-jaeger-or-tempo",
+          "title": "Traces in Jaeger or Tempo",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Traces in Jaeger or Tempo",
+          "planned": true
+        },
+        {
+          "folder": "81-otel/10-otl-metrics-in-prometheus",
+          "title": "Metrics in Prometheus",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Metrics in Prometheus",
+          "planned": true
+        },
+        {
+          "folder": "81-otel/11-otl-logs-in-loki",
+          "title": "Logs in Loki",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Logs in Loki",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Use the data",
+      "lessons": [
+        {
+          "folder": "81-otel/12-otl-follow-a-slow-request",
+          "title": "Follow a slow request",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Follow a slow request",
+          "planned": true
+        },
+        {
+          "folder": "81-otel/13-otl-correlate-logs-and-traces",
+          "title": "Correlate logs and traces",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Correlate logs and traces",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "At scale",
+      "lessons": [
+        {
+          "folder": "81-otel/14-otl-sampling-and-cost",
+          "title": "Sampling and cost",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Sampling and cost",
+          "planned": true
+        },
+        {
+          "folder": "81-otel/15-otl-opentelemetry-on-kubernetes",
+          "title": "OpenTelemetry on Kubernetes",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "OpenTelemetry on Kubernetes",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI with telemetry",
+      "lessons": [
+        {
+          "folder": "81-otel/16-otl-ai-summarises-a-trace-the-data-proves-it",
+          "title": "AI summarises a trace, the data proves it",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI summarises a trace, the data proves it",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project",
+      "lessons": [
+        {
+          "folder": "81-otel/17-otl-project-full-observability-for-a-microservices-a",
+          "title": "Project: full observability for a microservices app",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: full observability for a microservices app",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Observability for AI apps"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 17 + welcome. Folders reserved under 81-otel/. Cover blueprint-otel to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "81-otel"
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "80-terragrunt/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    }
+  },
+  "course": {
+    "title": "Terragrunt with AI: Keep Terraform DRY at Scale",
+    "subtitle": "Manage many environments and accounts without copy-paste: Terragrunt configuration, dependencies, generated backends and run-all",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nWhen Terraform grows to many environments and accounts, copy-paste creeps in. Terragrunt removes it. You learn the configuration model, generated providers and backends, dependencies between stacks, run-all with plan review and a layout that scales.\n\nYou also learn when not to use Terragrunt. AI drafts, explains and reviews; tests, scanners and you decide. Every lab runs locally or on free tiers, with clean-up shown.",
+    "level": "intermediate",
+    "language": "en",
+    "categorySlug": "infrastructure-as-code",
+    "cover": "blueprint-terragrunt",
+    "share": {
+      "template": "terraform",
+      "headline": "Terragrunt with AI"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain the problems Terragrunt solves and when not to use it",
+      "Structure live configuration for many environments",
+      "Generate backends and providers",
+      "Manage dependencies between stacks",
+      "Run and review plans across stacks safely",
+      "Run Terragrunt in CI"
+    ],
+    "requirements": [
+      "Terraform basics: providers, resources, state and modules"
+    ],
+    "priceCents": 1999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Why Terragrunt",
+      "lessons": [
+        {
+          "folder": "80-terragrunt/00-tgr-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "80-terragrunt/01-tgr-problems-at-scale",
+          "title": "Problems at scale",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "Problems at scale",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "80-terragrunt/02-tgr-when-not-to-use-it",
+          "title": "When not to use it",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "When not to use it",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Configuration",
+      "lessons": [
+        {
+          "folder": "80-terragrunt/03-tgr-terragrunt-hcl-explained",
+          "title": "terragrunt.hcl explained",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "terragrunt.hcl explained",
+          "planned": true
+        },
+        {
+          "folder": "80-terragrunt/04-tgr-include-and-inheritance",
+          "title": "Include and inheritance",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Include and inheritance",
+          "planned": true
+        },
+        {
+          "folder": "80-terragrunt/05-tgr-generate-backends-and-providers",
+          "title": "Generate backends and providers",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Generate backends and providers",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Stacks and dependencies",
+      "lessons": [
+        {
+          "folder": "80-terragrunt/06-tgr-dependencies-between-stacks",
+          "title": "Dependencies between stacks",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Dependencies between stacks",
+          "planned": true
+        },
+        {
+          "folder": "80-terragrunt/07-tgr-mock-outputs-and-ordering",
+          "title": "Mock outputs and ordering",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Mock outputs and ordering",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Run at scale",
+      "lessons": [
+        {
+          "folder": "80-terragrunt/08-tgr-run-all-with-plan-review",
+          "title": "run-all with plan review",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "run-all with plan review",
+          "planned": true
+        },
+        {
+          "folder": "80-terragrunt/09-tgr-layout-for-environments-and-accounts",
+          "title": "Layout for environments and accounts",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Layout for environments and accounts",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "CI and teams",
+      "lessons": [
+        {
+          "folder": "80-terragrunt/10-tgr-terragrunt-in-ci",
+          "title": "Terragrunt in CI",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Terragrunt in CI",
+          "planned": true
+        },
+        {
+          "folder": "80-terragrunt/11-tgr-review-and-approvals",
+          "title": "Review and approvals",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Review and approvals",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI with Terragrunt",
+      "lessons": [
+        {
+          "folder": "80-terragrunt/12-tgr-ai-reviews-a-multi-stack-plan-you-decide",
+          "title": "AI reviews a multi-stack plan, you decide",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI reviews a multi-stack plan, you decide",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project",
+      "lessons": [
+        {
+          "folder": "80-terragrunt/13-tgr-project-three-environments-across-two-accounts",
+          "title": "Project: three environments across two accounts",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: three environments across two accounts",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "vscode-masterclass",
+      "reason": "Write HCL in VS Code"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 13 + welcome. Folders reserved under 80-terragrunt/. Cover blueprint-terragrunt to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "80-terragrunt"
+  ]
+}

@@ -1,0 +1,371 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "64-github-actions/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "course": {
+    "title": "GitHub Actions with AI: From First Workflow to Production",
+    "subtitle": "Build, test, secure and deploy with GitHub Actions, from your first workflow to reusable pipelines, OIDC to the cloud and safe runners",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nGitHub Actions is where most teams start automating. You begin with one workflow that runs on every push and end with production pipelines: tests in parallel, cached builds, container images, environments with approvals and deployments to AWS and Azure without a single stored key.\n\nYou learn what each part of a workflow does and why: triggers, jobs, steps, runners, permissions and secrets. Then you make pipelines reusable and safe, with pinned actions, least-privilege tokens, OIDC and self-hosted runners only where they are safe. AI drafts, explains and reviews; tests, scanners and you decide. Every lab runs locally or on free tiers, with clean-up shown.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "cicd-gitops",
+    "cover": "blueprint-github-actions",
+    "share": {
+      "template": "devops",
+      "headline": "GitHub Actions with AI"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Write workflows with triggers, jobs, steps, matrices and caching",
+      "Build, test and publish container images from GitHub Actions",
+      "Deploy to AWS and Azure with OIDC instead of stored keys",
+      "Protect releases with environments, approvals and required checks",
+      "Harden workflows: pinned actions, least-privilege tokens and safe runners",
+      "Create reusable workflows and composite actions for a team",
+      "Use AI to draft and review workflows, then prove them with real runs"
+    ],
+    "requirements": [
+      "A free GitHub account",
+      "Basic Git: clone, commit, push",
+      "A computer that runs Docker; cloud steps use free tiers"
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "CI/CD and GitHub Actions explained",
+      "lessons": [
+        {
+          "folder": "64-github-actions/00-gha-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "64-github-actions/01-gha-what-ci-and-cd-solve",
+          "title": "What CI and CD solve",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "What CI and CD solve",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "64-github-actions/02-gha-how-github-actions-runs-a-workflow",
+          "title": "How GitHub Actions runs a workflow",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "How GitHub Actions runs a workflow",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "64-github-actions/03-gha-your-first-workflow-on-every-push",
+          "title": "Your first workflow on every push",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Your first workflow on every push",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Workflow building blocks",
+      "lessons": [
+        {
+          "folder": "64-github-actions/04-gha-triggers-push-pull-request-schedule-and-manual",
+          "title": "Triggers: push, pull request, schedule and manual",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Triggers: push, pull request, schedule and manual",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/05-gha-jobs-steps-and-the-runner",
+          "title": "Jobs, steps and the runner",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Jobs, steps and the runner",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/06-gha-expressions-contexts-and-conditions",
+          "title": "Expressions, contexts and conditions",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Expressions, contexts and conditions",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/07-gha-variables-secrets-and-environments",
+          "title": "Variables, secrets and environments",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Variables, secrets and environments",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Build and test",
+      "lessons": [
+        {
+          "folder": "64-github-actions/08-gha-test-a-project-on-every-pull-request",
+          "title": "Test a project on every pull request",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Test a project on every pull request",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/09-gha-matrix-builds-across-versions",
+          "title": "Matrix builds across versions",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Matrix builds across versions",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/10-gha-caching-dependencies-and-build-output",
+          "title": "Caching dependencies and build output",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Caching dependencies and build output",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/11-gha-artifacts-and-test-reports",
+          "title": "Artifacts and test reports",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Artifacts and test reports",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Containers",
+      "lessons": [
+        {
+          "folder": "64-github-actions/12-gha-build-and-push-an-image-to-a-registry",
+          "title": "Build and push an image to a registry",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Build and push an image to a registry",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/13-gha-tag-images-and-build-once",
+          "title": "Tag images and build once",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Tag images and build once",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/14-gha-scan-the-image-before-it-ships",
+          "title": "Scan the image before it ships",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Scan the image before it ships",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Deploy safely",
+      "lessons": [
+        {
+          "folder": "64-github-actions/15-gha-environments-reviewers-and-protection-rules",
+          "title": "Environments, reviewers and protection rules",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Environments, reviewers and protection rules",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/16-gha-oidc-to-aws-without-stored-keys",
+          "title": "OIDC to AWS without stored keys",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "OIDC to AWS without stored keys",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/17-gha-oidc-to-azure-without-stored-keys",
+          "title": "OIDC to Azure without stored keys",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "OIDC to Azure without stored keys",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/18-gha-deploy-and-roll-back",
+          "title": "Deploy and roll back",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Deploy and roll back",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Reuse at scale",
+      "lessons": [
+        {
+          "folder": "64-github-actions/19-gha-reusable-workflows",
+          "title": "Reusable workflows",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Reusable workflows",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/20-gha-composite-actions",
+          "title": "Composite actions",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Composite actions",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/21-gha-write-a-small-javascript-action",
+          "title": "Write a small JavaScript action",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Write a small JavaScript action",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/22-gha-organisation-templates-and-standards",
+          "title": "Organisation templates and standards",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Organisation templates and standards",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Security",
+      "lessons": [
+        {
+          "folder": "64-github-actions/23-gha-github-token-permissions-and-least-privilege",
+          "title": "GITHUB_TOKEN permissions and least privilege",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "GITHUB_TOKEN permissions and least privilege",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/24-gha-pin-actions-and-avoid-supply-chain-traps",
+          "title": "Pin actions and avoid supply-chain traps",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Pin actions and avoid supply-chain traps",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/25-gha-pull-requests-from-forks-and-untrusted-code",
+          "title": "Pull requests from forks and untrusted code",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Pull requests from forks and untrusted code",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/26-gha-self-hosted-runners-when-they-are-safe",
+          "title": "Self-hosted runners: when they are safe",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Self-hosted runners: when they are safe",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI with GitHub Actions",
+      "lessons": [
+        {
+          "folder": "64-github-actions/27-gha-ai-drafts-a-workflow-tests-prove-it",
+          "title": "AI drafts a workflow, tests prove it",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI drafts a workflow, tests prove it",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/28-gha-ai-explains-a-failed-run",
+          "title": "AI explains a failed run",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI explains a failed run",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/29-gha-ai-pull-request-review-with-a-person-deciding",
+          "title": "AI pull request review with a person deciding",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI pull request review with a person deciding",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Operate pipelines",
+      "lessons": [
+        {
+          "folder": "64-github-actions/30-gha-speed-up-slow-pipelines",
+          "title": "Speed up slow pipelines",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Speed up slow pipelines",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/31-gha-costs-minutes-and-limits",
+          "title": "Costs, minutes and limits",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Costs, minutes and limits",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/32-gha-debugging-and-re-running-failed-jobs",
+          "title": "Debugging and re-running failed jobs",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Debugging and re-running failed jobs",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Projects",
+      "lessons": [
+        {
+          "folder": "64-github-actions/33-gha-project-a-full-ci-cd-pipeline-for-a-web-app",
+          "title": "Project: a full CI/CD pipeline for a web app",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: a full CI/CD pipeline for a web app",
+          "planned": true
+        },
+        {
+          "folder": "64-github-actions/34-gha-project-a-reusable-workflow-library-for-a-team",
+          "title": "Project: a reusable workflow library for a team",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: a reusable workflow library for a team",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "AI pull request review in GitHub Actions"
+    },
+    {
+      "course": "vscode-masterclass",
+      "reason": "Edit workflows with validation in VS Code"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 34 + welcome. Folders reserved under 64-github-actions/. Cover blueprint-github-actions to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "64-github-actions"
+  ]
+}

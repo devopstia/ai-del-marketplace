@@ -1,0 +1,272 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "66-helm/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    }
+  },
+  "course": {
+    "title": "Helm Masterclass with AI: Package and Ship Apps to Kubernetes",
+    "subtitle": "Install, write, test, secure and publish Helm charts, from your first release to a chart your team can trust",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nHelm is how most applications are packaged for Kubernetes. You start by installing and upgrading real charts, then write your own from scratch: templates, values, helpers, dependencies and hooks.\n\nYou test charts before they ship, publish them to an OCI registry, scan them for security problems and roll back a bad release. AI drafts, explains and reviews; tests, scanners and you decide. Every lab runs locally or on free tiers, with clean-up shown.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "kubernetes",
+    "cover": "blueprint-helm",
+    "share": {
+      "template": "kubernetes",
+      "headline": "Helm Masterclass with AI"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Install, upgrade, roll back and uninstall releases",
+      "Write a chart from scratch with templates, values and helpers",
+      "Use dependencies, hooks and library charts",
+      "Test charts with lint, template and chart-testing",
+      "Publish charts to an OCI registry and sign them",
+      "Scan charts for security misconfigurations",
+      "Use AI to draft and review charts, checked by tests"
+    ],
+    "requirements": [
+      "Kubernetes basics",
+      "A computer that runs Docker and a local cluster (kind)"
+    ],
+    "priceCents": 1999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Helm explained",
+      "lessons": [
+        {
+          "folder": "66-helm/00-hlm-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "66-helm/01-hlm-what-helm-solves",
+          "title": "What Helm solves",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "What Helm solves",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "66-helm/02-hlm-charts-releases-and-repositories",
+          "title": "Charts, releases and repositories",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Charts, releases and repositories",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "66-helm/03-hlm-install-your-first-chart",
+          "title": "Install your first chart",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Install your first chart",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Use charts well",
+      "lessons": [
+        {
+          "folder": "66-helm/04-hlm-values-and-overrides",
+          "title": "Values and overrides",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Values and overrides",
+          "planned": true
+        },
+        {
+          "folder": "66-helm/05-hlm-upgrade-history-and-rollback",
+          "title": "Upgrade, history and rollback",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Upgrade, history and rollback",
+          "planned": true
+        },
+        {
+          "folder": "66-helm/06-hlm-find-and-judge-public-charts",
+          "title": "Find and judge public charts",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Find and judge public charts",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Write your own chart",
+      "lessons": [
+        {
+          "folder": "66-helm/07-hlm-chart-structure",
+          "title": "Chart structure",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Chart structure",
+          "planned": true
+        },
+        {
+          "folder": "66-helm/08-hlm-templates-and-the-values-file",
+          "title": "Templates and the values file",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Templates and the values file",
+          "planned": true
+        },
+        {
+          "folder": "66-helm/09-hlm-helpers-and-named-templates",
+          "title": "Helpers and named templates",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Helpers and named templates",
+          "planned": true
+        },
+        {
+          "folder": "66-helm/10-hlm-conditionals-and-loops",
+          "title": "Conditionals and loops",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Conditionals and loops",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Advanced charts",
+      "lessons": [
+        {
+          "folder": "66-helm/11-hlm-dependencies-and-subcharts",
+          "title": "Dependencies and subcharts",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Dependencies and subcharts",
+          "planned": true
+        },
+        {
+          "folder": "66-helm/12-hlm-hooks-and-tests",
+          "title": "Hooks and tests",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Hooks and tests",
+          "planned": true
+        },
+        {
+          "folder": "66-helm/13-hlm-library-charts",
+          "title": "Library charts",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Library charts",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Test and publish",
+      "lessons": [
+        {
+          "folder": "66-helm/14-hlm-lint-and-render-before-you-install",
+          "title": "Lint and render before you install",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Lint and render before you install",
+          "planned": true
+        },
+        {
+          "folder": "66-helm/15-hlm-chart-testing-in-ci",
+          "title": "Chart testing in CI",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Chart testing in CI",
+          "planned": true
+        },
+        {
+          "folder": "66-helm/16-hlm-publish-to-an-oci-registry",
+          "title": "Publish to an OCI registry",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Publish to an OCI registry",
+          "planned": true
+        },
+        {
+          "folder": "66-helm/17-hlm-sign-and-verify-charts",
+          "title": "Sign and verify charts",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Sign and verify charts",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Security",
+      "lessons": [
+        {
+          "folder": "66-helm/18-hlm-scan-charts-for-misconfigurations",
+          "title": "Scan charts for misconfigurations",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Scan charts for misconfigurations",
+          "planned": true
+        },
+        {
+          "folder": "66-helm/19-hlm-secure-defaults-in-your-chart",
+          "title": "Secure defaults in your chart",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Secure defaults in your chart",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI with Helm",
+      "lessons": [
+        {
+          "folder": "66-helm/20-hlm-ai-drafts-a-chart-tests-prove-it",
+          "title": "AI drafts a chart, tests prove it",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI drafts a chart, tests prove it",
+          "planned": true
+        },
+        {
+          "folder": "66-helm/21-hlm-ai-explains-a-failed-release",
+          "title": "AI explains a failed release",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI explains a failed release",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project",
+      "lessons": [
+        {
+          "folder": "66-helm/22-hlm-project-package-a-three-tier-app-as-a-chart",
+          "title": "Project: package a three-tier app as a chart",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: package a three-tier app as a chart",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "k9s",
+      "reason": "See your Helm releases in K9s"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 22 + welcome. Folders reserved under 66-helm/. Cover blueprint-helm to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "66-helm"
+  ]
+}

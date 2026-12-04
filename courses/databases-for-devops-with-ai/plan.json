@@ -1,0 +1,249 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "75-databases/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "course": {
+    "title": "Databases for DevOps with AI: PostgreSQL Operations",
+    "subtitle": "Run PostgreSQL safely: install, users, backups you have restored, migrations, replication, monitoring and managed services",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nDevOps engineers run databases but are rarely taught to. This course covers PostgreSQL operations end to end: installing and configuring it, users and permissions, backups you have actually restored, schema migrations in CI, replication and failover, performance basics and monitoring.\n\nYou also run PostgreSQL on Kubernetes with an operator and compare it with managed services on AWS and Azure. AI drafts, explains and reviews; tests, scanners and you decide. Every lab runs locally or on free tiers, with clean-up shown.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "cloud-engineering",
+    "cover": "blueprint-databases",
+    "share": {
+      "template": "devops",
+      "headline": "Databases for DevOps with AI"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Install and configure PostgreSQL securely",
+      "Manage users, roles and permissions",
+      "Back up and restore, and test restores regularly",
+      "Run schema migrations safely from CI",
+      "Set up replication and practise failover",
+      "Monitor performance and fix common problems",
+      "Run PostgreSQL on Kubernetes and compare managed services"
+    ],
+    "requirements": [
+      "Basic Linux and Docker",
+      "No SQL experience needed; the basics are taught"
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Databases for DevOps",
+      "lessons": [
+        {
+          "folder": "75-databases/00-dbo-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "75-databases/01-dbo-what-a-devops-engineer-owns",
+          "title": "What a DevOps engineer owns",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "What a DevOps engineer owns",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "75-databases/02-dbo-sql-basics-you-need",
+          "title": "SQL basics you need",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "SQL basics you need",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Install and secure",
+      "lessons": [
+        {
+          "folder": "75-databases/03-dbo-install-and-configure-postgresql",
+          "title": "Install and configure PostgreSQL",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Install and configure PostgreSQL",
+          "planned": true
+        },
+        {
+          "folder": "75-databases/04-dbo-users-roles-and-permissions",
+          "title": "Users, roles and permissions",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Users, roles and permissions",
+          "planned": true
+        },
+        {
+          "folder": "75-databases/05-dbo-network-access-and-tls",
+          "title": "Network access and TLS",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Network access and TLS",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Backups",
+      "lessons": [
+        {
+          "folder": "75-databases/06-dbo-logical-and-physical-backups",
+          "title": "Logical and physical backups",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Logical and physical backups",
+          "planned": true
+        },
+        {
+          "folder": "75-databases/07-dbo-point-in-time-recovery",
+          "title": "Point-in-time recovery",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Point-in-time recovery",
+          "planned": true
+        },
+        {
+          "folder": "75-databases/08-dbo-test-your-restores",
+          "title": "Test your restores",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Test your restores",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Migrations",
+      "lessons": [
+        {
+          "folder": "75-databases/09-dbo-schema-migrations-explained",
+          "title": "Schema migrations explained",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Schema migrations explained",
+          "planned": true
+        },
+        {
+          "folder": "75-databases/10-dbo-migrations-in-ci-with-rollback",
+          "title": "Migrations in CI with rollback",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Migrations in CI with rollback",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "High availability",
+      "lessons": [
+        {
+          "folder": "75-databases/11-dbo-replication",
+          "title": "Replication",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Replication",
+          "planned": true
+        },
+        {
+          "folder": "75-databases/12-dbo-failover-practice",
+          "title": "Failover practice",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Failover practice",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Performance and monitoring",
+      "lessons": [
+        {
+          "folder": "75-databases/13-dbo-monitor-postgresql",
+          "title": "Monitor PostgreSQL",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Monitor PostgreSQL",
+          "planned": true
+        },
+        {
+          "folder": "75-databases/14-dbo-slow-queries-and-indexes",
+          "title": "Slow queries and indexes",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Slow queries and indexes",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Kubernetes and managed",
+      "lessons": [
+        {
+          "folder": "75-databases/15-dbo-postgresql-on-kubernetes-with-an-operator",
+          "title": "PostgreSQL on Kubernetes with an operator",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "PostgreSQL on Kubernetes with an operator",
+          "planned": true
+        },
+        {
+          "folder": "75-databases/16-dbo-managed-postgresql-on-aws-and-azure",
+          "title": "Managed PostgreSQL on AWS and Azure",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Managed PostgreSQL on AWS and Azure",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI with databases",
+      "lessons": [
+        {
+          "folder": "75-databases/17-dbo-ai-explains-a-slow-query-explain-proves-it",
+          "title": "AI explains a slow query, EXPLAIN proves it",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI explains a slow query, EXPLAIN proves it",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project",
+      "lessons": [
+        {
+          "folder": "75-databases/18-dbo-project-a-production-ready-postgresql-setup",
+          "title": "Project: a production-ready PostgreSQL setup",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: a production-ready PostgreSQL setup",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Databases behind AI apps on AWS"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 18 + welcome. Folders reserved under 75-databases/. Cover blueprint-databases to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "75-databases"
+  ]
+}

@@ -1,0 +1,1706 @@
+[
+ {
+  "slug": "github-actions-with-ai",
+  "key": "github-actions",
+  "title": "GitHub Actions with AI: From First Workflow to Production",
+  "subtitle": "Build, test, secure and deploy with GitHub Actions, from your first workflow to reusable pipelines, OIDC to the cloud and safe runners",
+  "level": "beginner",
+  "price": 2999,
+  "category": "cicd-gitops",
+  "modules": [
+   [
+    "CI/CD and GitHub Actions explained",
+    [
+     "What CI and CD solve",
+     "How GitHub Actions runs a workflow",
+     "Your first workflow on every push"
+    ]
+   ],
+   [
+    "Workflow building blocks",
+    [
+     "Triggers: push, pull request, schedule and manual",
+     "Jobs, steps and the runner",
+     "Expressions, contexts and conditions",
+     "Variables, secrets and environments"
+    ]
+   ],
+   [
+    "Build and test",
+    [
+     "Test a project on every pull request",
+     "Matrix builds across versions",
+     "Caching dependencies and build output",
+     "Artifacts and test reports"
+    ]
+   ],
+   [
+    "Containers",
+    [
+     "Build and push an image to a registry",
+     "Tag images and build once",
+     "Scan the image before it ships"
+    ]
+   ],
+   [
+    "Deploy safely",
+    [
+     "Environments, reviewers and protection rules",
+     "OIDC to AWS without stored keys",
+     "OIDC to Azure without stored keys",
+     "Deploy and roll back"
+    ]
+   ],
+   [
+    "Reuse at scale",
+    [
+     "Reusable workflows",
+     "Composite actions",
+     "Write a small JavaScript action",
+     "Organisation templates and standards"
+    ]
+   ],
+   [
+    "Security",
+    [
+     "GITHUB_TOKEN permissions and least privilege",
+     "Pin actions and avoid supply-chain traps",
+     "Pull requests from forks and untrusted code",
+     "Self-hosted runners: when they are safe"
+    ]
+   ],
+   [
+    "AI with GitHub Actions",
+    [
+     "AI drafts a workflow, tests prove it",
+     "AI explains a failed run",
+     "AI pull request review with a person deciding"
+    ]
+   ],
+   [
+    "Operate pipelines",
+    [
+     "Speed up slow pipelines",
+     "Costs, minutes and limits",
+     "Debugging and re-running failed jobs"
+    ]
+   ],
+   [
+    "Projects",
+    [
+     "Project: a full CI/CD pipeline for a web app",
+     "Project: a reusable workflow library for a team"
+    ]
+   ]
+  ],
+  "lessons": 34,
+  "cert": false,
+  "folder": "64-github-actions"
+ },
+ {
+  "slug": "argo-cd-and-gitops-with-ai",
+  "key": "argocd",
+  "title": "Argo CD and GitOps with AI: Deploy to Kubernetes from Git",
+  "subtitle": "Run GitOps with Argo CD: sync, drift, self-heal, ApplicationSets, multi-cluster, progressive delivery and secrets, done safely",
+  "level": "intermediate",
+  "price": 2999,
+  "category": "cicd-gitops",
+  "modules": [
+   [
+    "GitOps explained",
+    [
+     "What GitOps changes",
+     "Push vs pull deployment",
+     "How Argo CD reconciles"
+    ]
+   ],
+   [
+    "Install and first application",
+    [
+     "Install Argo CD on a local cluster",
+     "The UI and the CLI",
+     "Your first application from Git"
+    ]
+   ],
+   [
+    "Sources and tools",
+    [
+     "Plain manifests and directories",
+     "Kustomize overlays per environment",
+     "Helm charts through Argo CD"
+    ]
+   ],
+   [
+    "Sync, drift and self-heal",
+    [
+     "Manual and automatic sync",
+     "Drift detection and self-heal",
+     "Pruning and what it deletes",
+     "Sync waves and hooks"
+    ]
+   ],
+   [
+    "Many apps and environments",
+    [
+     "App of apps",
+     "ApplicationSets with generators",
+     "Promote a change from dev to prod"
+    ]
+   ],
+   [
+    "Multi-cluster",
+    [
+     "Register more clusters",
+     "One Argo CD, many clusters, safely"
+    ]
+   ],
+   [
+    "Secrets in GitOps",
+    [
+     "Why secrets never go in Git",
+     "Sealed Secrets",
+     "External Secrets Operator"
+    ]
+   ],
+   [
+    "Progressive delivery",
+    [
+     "Argo Rollouts explained",
+     "Canary releases with analysis",
+     "Blue-green and fast rollback"
+    ]
+   ],
+   [
+    "Security and operations",
+    [
+     "Projects and RBAC",
+     "Single sign-on",
+     "Notifications",
+     "Troubleshooting stuck syncs"
+    ]
+   ],
+   [
+    "AI with GitOps",
+    [
+     "AI explains a drift or failed sync",
+     "AI reviews a manifest change with a person deciding"
+    ]
+   ],
+   [
+    "Projects",
+    [
+     "Project: GitOps for three environments",
+     "Project: canary release with automatic rollback"
+    ]
+   ]
+  ],
+  "lessons": 32,
+  "cert": false,
+  "folder": "65-argocd"
+ },
+ {
+  "slug": "helm-masterclass-with-ai",
+  "key": "helm",
+  "title": "Helm Masterclass with AI: Package and Ship Apps to Kubernetes",
+  "subtitle": "Install, write, test, secure and publish Helm charts, from your first release to a chart your team can trust",
+  "level": "beginner",
+  "price": 1999,
+  "category": "kubernetes",
+  "modules": [
+   [
+    "Helm explained",
+    [
+     "What Helm solves",
+     "Charts, releases and repositories",
+     "Install your first chart"
+    ]
+   ],
+   [
+    "Use charts well",
+    [
+     "Values and overrides",
+     "Upgrade, history and rollback",
+     "Find and judge public charts"
+    ]
+   ],
+   [
+    "Write your own chart",
+    [
+     "Chart structure",
+     "Templates and the values file",
+     "Helpers and named templates",
+     "Conditionals and loops"
+    ]
+   ],
+   [
+    "Advanced charts",
+    [
+     "Dependencies and subcharts",
+     "Hooks and tests",
+     "Library charts"
+    ]
+   ],
+   [
+    "Test and publish",
+    [
+     "Lint and render before you install",
+     "Chart testing in CI",
+     "Publish to an OCI registry",
+     "Sign and verify charts"
+    ]
+   ],
+   [
+    "Security",
+    [
+     "Scan charts for misconfigurations",
+     "Secure defaults in your chart"
+    ]
+   ],
+   [
+    "AI with Helm",
+    [
+     "AI drafts a chart, tests prove it",
+     "AI explains a failed release"
+    ]
+   ],
+   [
+    "Project",
+    [
+     "Project: package a three-tier app as a chart"
+    ]
+   ]
+  ],
+  "lessons": 22,
+  "cert": false,
+  "folder": "66-helm"
+ },
+ {
+  "slug": "jenkins-with-ai",
+  "key": "jenkins",
+  "title": "Jenkins with AI: Pipelines as Code for the Real World",
+  "subtitle": "Run Jenkins the modern way: pipelines as code, shared libraries, agents on Kubernetes, secure credentials and a path to migrate",
+  "level": "beginner",
+  "price": 2999,
+  "category": "cicd-gitops",
+  "modules": [
+   [
+    "Jenkins explained",
+    [
+     "What Jenkins is and where it is still used",
+     "Controllers, agents and executors",
+     "Install Jenkins in a container"
+    ]
+   ],
+   [
+    "Pipelines as code",
+    [
+     "Your first Jenkinsfile",
+     "Stages, steps and post actions",
+     "Parameters, environment and conditions",
+     "Multibranch pipelines"
+    ]
+   ],
+   [
+    "Agents",
+    [
+     "Static agents",
+     "Dynamic agents on Kubernetes"
+    ]
+   ],
+   [
+    "Shared libraries",
+    [
+     "Why shared libraries",
+     "Write and version a shared library"
+    ]
+   ],
+   [
+    "Build and deploy",
+    [
+     "Build and test a project",
+     "Build, scan and push an image",
+     "Deploy with approvals"
+    ]
+   ],
+   [
+    "Security",
+    [
+     "Credentials done right",
+     "Plugin hygiene and updates",
+     "Access control and audit",
+     "Known vulnerabilities and patching"
+    ]
+   ],
+   [
+    "Operate Jenkins",
+    [
+     "Backups and configuration as code",
+     "Speed and reliability"
+    ]
+   ],
+   [
+    "AI with Jenkins",
+    [
+     "AI explains a failed build",
+     "AI drafts a Jenkinsfile, the build proves it"
+    ]
+   ],
+   [
+    "Migrate",
+    [
+     "Plan a migration to GitHub Actions",
+     "Migrate one pipeline end to end"
+    ]
+   ]
+  ],
+  "lessons": 24,
+  "cert": false,
+  "folder": "67-jenkins"
+ },
+ {
+  "slug": "10-real-devops-projects-with-ai",
+  "key": "devops-projects",
+  "title": "10 Real DevOps Projects with AI: Build Your Portfolio",
+  "subtitle": "Build ten complete DevOps projects you can show an employer, each with a repository, a diagram, a demo and a write-up",
+  "level": "beginner",
+  "price": 3999,
+  "category": "career",
+  "modules": [
+   [
+    "Plan a portfolio that gets interviews",
+    [
+     "What employers look for",
+     "How each project is presented"
+    ]
+   ],
+   [
+    "Project 1: static site with CI and preview deployments",
+    [
+     "Build and test",
+     "Deploy and document"
+    ]
+   ],
+   [
+    "Project 2: containerise a three-tier app",
+    [
+     "Dockerfiles and Compose",
+     "Health checks and documentation"
+    ]
+   ],
+   [
+    "Project 3: infrastructure as code on AWS",
+    [
+     "Network and servers with Terraform",
+     "State, plan review and clean-up"
+    ]
+   ],
+   [
+    "Project 4: Kubernetes deployment with Helm",
+    [
+     "Package and deploy",
+     "Scale and roll back"
+    ]
+   ],
+   [
+    "Project 5: GitOps with Argo CD",
+    [
+     "Three environments from Git",
+     "Promotion and rollback"
+    ]
+   ],
+   [
+    "Project 6: monitoring and alerting",
+    [
+     "Prometheus and Grafana",
+     "Alerts that matter"
+    ]
+   ],
+   [
+    "Project 7: secure pipeline",
+    [
+     "Secret and dependency scanning",
+     "Image scanning and signing"
+    ]
+   ],
+   [
+    "Project 8: automation workflow",
+    [
+     "Alerts to chat with n8n",
+     "Approval before action"
+    ]
+   ],
+   [
+    "Project 9: AI-assisted log triage",
+    [
+     "Summarise logs safely",
+     "Prove the AI's answer"
+    ]
+   ],
+   [
+    "Project 10: capstone platform",
+    [
+     "Put it all together",
+     "Present it like a professional"
+    ]
+   ]
+  ],
+  "lessons": 22,
+  "cert": false,
+  "folder": "68-devops-projects"
+ },
+ {
+  "slug": "land-your-devops-job-with-ai",
+  "key": "devops-job",
+  "title": "Land Your DevOps Job with AI: CV, Portfolio and Interviews",
+  "subtitle": "Turn your skills into interviews and offers: a focused CV, a portfolio, LinkedIn, technical interviews and negotiation, with AI as your coach",
+  "level": "beginner",
+  "price": 1999,
+  "category": "career",
+  "modules": [
+   [
+    "Plan your search",
+    [
+     "DevOps, SRE, platform and cloud roles explained",
+     "Where you fit today",
+     "A weekly job-search plan"
+    ]
+   ],
+   [
+    "CV and LinkedIn",
+    [
+     "A CV that shows results",
+     "Use AI to improve wording, honestly",
+     "LinkedIn that recruiters find"
+    ]
+   ],
+   [
+    "Portfolio",
+    [
+     "Choose and present projects",
+     "GitHub that looks professional"
+    ]
+   ],
+   [
+    "Technical interviews",
+    [
+     "Linux, networking and cloud questions",
+     "CI/CD, containers and Kubernetes questions",
+     "Live troubleshooting exercises",
+     "System design for DevOps"
+    ]
+   ],
+   [
+    "Behavioural interviews",
+    [
+     "Stories that show impact",
+     "Questions to ask them"
+    ]
+   ],
+   [
+    "Practise with AI",
+    [
+     "Mock interviews with an AI coach",
+     "Review your answers and improve"
+    ]
+   ],
+   [
+    "Offers",
+    [
+     "Compare offers",
+     "Negotiate respectfully"
+    ]
+   ],
+   [
+    "Your first 90 days",
+    [
+     "Learn the system before changing it",
+     "Early wins that build trust"
+    ]
+   ]
+  ],
+  "lessons": 20,
+  "cert": false,
+  "folder": "69-devops-job"
+ },
+ {
+  "slug": "ai-infrastructure-engineering",
+  "key": "ai-infra",
+  "title": "AI Infrastructure Engineering: GPUs, vLLM and Model Serving on Kubernetes",
+  "subtitle": "Run your own models in production: GPU nodes, vLLM, autoscaling, routing, observability and cost per token",
+  "level": "advanced",
+  "price": 3999,
+  "category": "cloud-ai",
+  "modules": [
+   [
+    "AI infrastructure explained",
+    [
+     "Hosted APIs vs running your own models",
+     "GPUs, memory and precision",
+     "Sizing a model to hardware"
+    ]
+   ],
+   [
+    "Serve a model",
+    [
+     "Ollama for local serving",
+     "vLLM for production serving",
+     "Benchmark throughput and latency"
+    ]
+   ],
+   [
+    "GPUs on Kubernetes",
+    [
+     "GPU nodes and the device plugin",
+     "Scheduling, quotas and sharing",
+     "Deploy vLLM on Kubernetes"
+    ]
+   ],
+   [
+    "Scale",
+    [
+     "Autoscale on queue and load",
+     "Scale to zero and cold starts"
+    ]
+   ],
+   [
+    "Routing and gateways",
+    [
+     "An AI gateway in front of models",
+     "Routing, fallbacks and caching"
+    ]
+   ],
+   [
+    "Observe and secure",
+    [
+     "Metrics: tokens, latency and GPU use",
+     "Security: access, limits and isolation"
+    ]
+   ],
+   [
+    "Cost",
+    [
+     "Cost per token, measured",
+     "Self-host or managed: an honest comparison"
+    ]
+   ],
+   [
+    "Project",
+    [
+     "Project: a production model platform on Kubernetes"
+    ]
+   ]
+  ],
+  "lessons": 18,
+  "cert": false,
+  "folder": "70-ai-infra"
+ },
+ {
+  "slug": "mlops-masterclass",
+  "key": "mlops",
+  "title": "MLOps Masterclass: From Notebook to Production",
+  "subtitle": "Take a model from a notebook to a monitored service: data and model versioning, pipelines, registry, deployment, drift and retraining",
+  "level": "intermediate",
+  "price": 3999,
+  "category": "cloud-ai",
+  "modules": [
+   [
+    "MLOps explained",
+    [
+     "From notebook to production",
+     "Who does what: data science vs MLOps"
+    ]
+   ],
+   [
+    "Reproducibility",
+    [
+     "Version data with DVC",
+     "Track experiments with MLflow"
+    ]
+   ],
+   [
+    "Pipelines",
+    [
+     "Training pipelines",
+     "Pipelines on Kubernetes with Kubeflow"
+    ]
+   ],
+   [
+    "Model registry",
+    [
+     "Register and promote models",
+     "Approvals and lineage"
+    ]
+   ],
+   [
+    "Test and deploy",
+    [
+     "Test a model before release",
+     "Serve with KServe",
+     "Canary and shadow deployments"
+    ]
+   ],
+   [
+    "Monitor",
+    [
+     "Data and prediction drift",
+     "Data quality checks",
+     "Alerts and dashboards"
+    ]
+   ],
+   [
+    "Retrain",
+    [
+     "Retraining triggers",
+     "Safe retraining with a person approving"
+    ]
+   ],
+   [
+    "Cloud",
+    [
+     "MLOps on AWS",
+     "MLOps on Azure"
+    ]
+   ],
+   [
+    "Project",
+    [
+     "Project: an end-to-end ML platform"
+    ]
+   ]
+  ],
+  "lessons": 19,
+  "cert": false,
+  "folder": "71-mlops"
+ },
+ {
+  "slug": "prep-terraform-associate",
+  "key": "terraform-associate",
+  "title": "Prepare for the HashiCorp Terraform Associate Exam",
+  "subtitle": "Every official exam objective, taught with real Terraform examples, practice sets and four timed mock exams",
+  "level": "beginner",
+  "price": 2999,
+  "category": "certification-prep",
+  "modules": [
+   [
+    "Module 0: the official exam",
+    [
+     "The certification and who it is for, on the official page",
+     "Objectives and how this course maps to them",
+     "Format, scoring, registration and resources"
+    ]
+   ],
+   [
+    "Infrastructure as code",
+    [
+     "What IaC solves",
+     "Terraform's purpose and alternatives"
+    ]
+   ],
+   [
+    "Terraform basics",
+    [
+     "Install and configure",
+     "Providers and the registry",
+     "Resources and data sources"
+    ]
+   ],
+   [
+    "The core workflow",
+    [
+     "init, validate, plan, apply and destroy",
+     "Read a plan correctly"
+    ]
+   ],
+   [
+    "Configuration",
+    [
+     "Variables, outputs and locals",
+     "Expressions, functions and meta-arguments",
+     "Lifecycle and dependencies"
+    ]
+   ],
+   [
+    "Modules",
+    [
+     "Use a module",
+     "Write and version a module"
+    ]
+   ],
+   [
+    "State",
+    [
+     "What state is and why it matters",
+     "Remote backends and locking",
+     "Import and move resources",
+     "Workspaces"
+    ]
+   ],
+   [
+    "HCP Terraform",
+    [
+     "HCP Terraform features the exam covers"
+    ]
+   ],
+   [
+    "Exam readiness",
+    [
+     "Readiness review and exam-day checklist"
+    ]
+   ]
+  ],
+  "lessons": 21,
+  "cert": true,
+  "folder": "72-terraform-associate"
+ },
+ {
+  "slug": "ai-powered-ansible",
+  "key": "ansible",
+  "title": "AI-Powered Ansible: Configuration Management and Automation",
+  "subtitle": "Configure servers and automate operations with Ansible: inventories, playbooks, roles, Vault, testing and CI, with AI checked by real runs",
+  "level": "beginner",
+  "price": 2999,
+  "category": "infrastructure-as-code",
+  "modules": [
+   [
+    "Ansible explained",
+    [
+     "Configuration management in one picture",
+     "Install and connect to your first hosts"
+    ]
+   ],
+   [
+    "Inventories and ad-hoc commands",
+    [
+     "Static inventories and groups",
+     "Ad-hoc commands"
+    ]
+   ],
+   [
+    "Playbooks",
+    [
+     "Your first playbook",
+     "Variables, facts and conditions",
+     "Loops, handlers and templates",
+     "Idempotence: safe to run twice"
+    ]
+   ],
+   [
+    "Roles and collections",
+    [
+     "Write a role",
+     "Use and publish collections"
+    ]
+   ],
+   [
+    "Secrets",
+    [
+     "Ansible Vault",
+     "External secret stores"
+    ]
+   ],
+   [
+    "Cloud and Terraform",
+    [
+     "Dynamic inventories for AWS and Azure",
+     "Terraform builds, Ansible configures"
+    ]
+   ],
+   [
+    "Test and CI",
+    [
+     "ansible-lint and Molecule",
+     "Run playbooks from CI"
+    ]
+   ],
+   [
+    "AI with Ansible",
+    [
+     "AI drafts a playbook, Molecule proves it",
+     "AI explains a failed run"
+    ]
+   ],
+   [
+    "Project",
+    [
+     "Project: configure a web tier end to end"
+    ]
+   ]
+  ],
+  "lessons": 19,
+  "cert": false,
+  "folder": "73-ansible"
+ },
+ {
+  "slug": "ai-powered-platform-engineering",
+  "key": "platform-eng",
+  "title": "AI-Powered Platform Engineering: Build an Internal Developer Platform",
+  "subtitle": "Give developers self-service with golden paths: Backstage, templates, GitOps, policies and platform APIs, measured by developer experience",
+  "level": "advanced",
+  "price": 3999,
+  "category": "cloud-engineering",
+  "modules": [
+   [
+    "Platform engineering explained",
+    [
+     "Why platforms, and when not",
+     "Platform as a product"
+    ]
+   ],
+   [
+    "The developer portal",
+    [
+     "Backstage install and setup",
+     "The software catalog",
+     "Documentation in the portal"
+    ]
+   ],
+   [
+    "Golden paths",
+    [
+     "Software templates",
+     "A new service in five minutes, fully wired"
+    ]
+   ],
+   [
+    "Self-service infrastructure",
+    [
+     "Platform APIs with Crossplane",
+     "Self-service with Terraform modules"
+    ]
+   ],
+   [
+    "Guardrails",
+    [
+     "Policy as code for the platform",
+     "Security and cost visibility"
+    ]
+   ],
+   [
+    "Measure",
+    [
+     "Developer experience metrics",
+     "Adoption and feedback loops"
+    ]
+   ],
+   [
+    "AI in the platform",
+    [
+     "An AI assistant grounded in your docs",
+     "AI that answers but never changes production alone"
+    ]
+   ],
+   [
+    "Project",
+    [
+     "Project: an internal developer platform"
+    ]
+   ]
+  ],
+  "lessons": 16,
+  "cert": false,
+  "folder": "74-platform-eng"
+ },
+ {
+  "slug": "databases-for-devops-with-ai",
+  "key": "databases",
+  "title": "Databases for DevOps with AI: PostgreSQL Operations",
+  "subtitle": "Run PostgreSQL safely: install, users, backups you have restored, migrations, replication, monitoring and managed services",
+  "level": "beginner",
+  "price": 2999,
+  "category": "cloud-engineering",
+  "modules": [
+   [
+    "Databases for DevOps",
+    [
+     "What a DevOps engineer owns",
+     "SQL basics you need"
+    ]
+   ],
+   [
+    "Install and secure",
+    [
+     "Install and configure PostgreSQL",
+     "Users, roles and permissions",
+     "Network access and TLS"
+    ]
+   ],
+   [
+    "Backups",
+    [
+     "Logical and physical backups",
+     "Point-in-time recovery",
+     "Test your restores"
+    ]
+   ],
+   [
+    "Migrations",
+    [
+     "Schema migrations explained",
+     "Migrations in CI with rollback"
+    ]
+   ],
+   [
+    "High availability",
+    [
+     "Replication",
+     "Failover practice"
+    ]
+   ],
+   [
+    "Performance and monitoring",
+    [
+     "Monitor PostgreSQL",
+     "Slow queries and indexes"
+    ]
+   ],
+   [
+    "Kubernetes and managed",
+    [
+     "PostgreSQL on Kubernetes with an operator",
+     "Managed PostgreSQL on AWS and Azure"
+    ]
+   ],
+   [
+    "AI with databases",
+    [
+     "AI explains a slow query, EXPLAIN proves it"
+    ]
+   ],
+   [
+    "Project",
+    [
+     "Project: a production-ready PostgreSQL setup"
+    ]
+   ]
+  ],
+  "lessons": 18,
+  "cert": false,
+  "folder": "75-databases"
+ },
+ {
+  "slug": "ai-powered-finops",
+  "key": "finops",
+  "title": "AI-Powered FinOps: Cloud Cost Control on AWS and Azure",
+  "subtitle": "See, explain and cut cloud costs: tagging, budgets, rightsizing, commitments, Kubernetes costs and AI that explains the bill",
+  "level": "beginner",
+  "price": 2999,
+  "category": "cloud-engineering",
+  "modules": [
+   [
+    "FinOps explained",
+    [
+     "Why cloud bills surprise teams",
+     "The FinOps lifecycle"
+    ]
+   ],
+   [
+    "Visibility",
+    [
+     "Tags and cost allocation",
+     "Cost reports on AWS",
+     "Cost reports on Azure"
+    ]
+   ],
+   [
+    "Budgets and alerts",
+    [
+     "Budgets that catch surprises",
+     "Anomaly detection"
+    ]
+   ],
+   [
+    "Optimise",
+    [
+     "Find idle and oversized resources",
+     "Rightsizing safely",
+     "Storage and data transfer costs",
+     "Commitments and savings plans"
+    ]
+   ],
+   [
+    "Kubernetes costs",
+    [
+     "Measure cost per team and app",
+     "Reduce cluster costs"
+    ]
+   ],
+   [
+    "AI and FinOps",
+    [
+     "AI explains the bill",
+     "AI suggests savings, you verify"
+    ]
+   ],
+   [
+    "Project",
+    [
+     "Project: a monthly cost review with actions"
+    ]
+   ]
+  ],
+  "lessons": 16,
+  "cert": false,
+  "folder": "76-finops"
+ },
+ {
+  "slug": "networking-for-cloud-and-devops",
+  "key": "networking",
+  "title": "Networking for Cloud and DevOps, Explained with AI",
+  "subtitle": "Understand IP, DNS, ports, TLS, load balancers and cloud networks, and troubleshoot the problems that stop every lab",
+  "level": "beginner",
+  "price": 2999,
+  "category": "devops-foundations",
+  "modules": [
+   [
+    "How networks work",
+    [
+     "From your browser to a server",
+     "IP addresses and subnets",
+     "CIDR without fear"
+    ]
+   ],
+   [
+    "Ports and protocols",
+    [
+     "TCP, UDP and ports",
+     "Common protocols you will meet"
+    ]
+   ],
+   [
+    "DNS",
+    [
+     "How DNS resolution works",
+     "Record types and TTL",
+     "Debug DNS problems"
+    ]
+   ],
+   [
+    "HTTP and TLS",
+    [
+     "HTTP requests and responses",
+     "HTTPS, certificates and trust"
+    ]
+   ],
+   [
+    "Routing and firewalls",
+    [
+     "Routing and gateways",
+     "NAT",
+     "Firewalls and security groups"
+    ]
+   ],
+   [
+    "Load balancers and proxies",
+    [
+     "Layer 4 and layer 7 load balancing",
+     "Reverse proxies"
+    ]
+   ],
+   [
+    "Cloud networks",
+    [
+     "A VPC on AWS",
+     "A VNet on Azure",
+     "Private access and endpoints"
+    ]
+   ],
+   [
+    "Containers and Kubernetes",
+    [
+     "Docker networking",
+     "Kubernetes services and ingress"
+    ]
+   ],
+   [
+    "Troubleshooting",
+    [
+     "A step-by-step method",
+     "AI explains the symptom, commands prove the cause"
+    ]
+   ]
+  ],
+  "lessons": 22,
+  "cert": false,
+  "folder": "77-networking"
+ },
+ {
+  "slug": "linux-for-devops-with-ai",
+  "key": "linux",
+  "title": "Linux for DevOps with AI: From Zero to Confident",
+  "subtitle": "Use the Linux command line with confidence: files, permissions, processes, services, networking, logs, packages and scripts",
+  "level": "beginner",
+  "price": 2999,
+  "category": "devops-foundations",
+  "modules": [
+   [
+    "Getting started",
+    [
+     "Why Linux for DevOps",
+     "Set up your Linux environment",
+     "Your first commands"
+    ]
+   ],
+   [
+    "Files and the file system",
+    [
+     "Navigate the file system",
+     "Create, copy, move and delete",
+     "View and edit files",
+     "Find files and text"
+    ]
+   ],
+   [
+    "Users and permissions",
+    [
+     "Users, groups and sudo",
+     "Permissions and ownership"
+    ]
+   ],
+   [
+    "Processes and services",
+    [
+     "Processes and signals",
+     "systemd services",
+     "Scheduled jobs with cron"
+    ]
+   ],
+   [
+    "Logs and troubleshooting",
+    [
+     "Where logs live",
+     "journalctl and log searching",
+     "Troubleshoot a failing service"
+    ]
+   ],
+   [
+    "Packages and software",
+    [
+     "Package managers",
+     "Install and update safely"
+    ]
+   ],
+   [
+    "Networking and SSH",
+    [
+     "Networking commands",
+     "SSH keys and remote access",
+     "Copy files securely"
+    ]
+   ],
+   [
+    "Shell scripting",
+    [
+     "Your first script",
+     "Variables, conditions and loops",
+     "A useful automation script"
+    ]
+   ],
+   [
+    "AI with Linux",
+    [
+     "AI explains a command before you run it",
+     "AI helps troubleshoot, logs prove the cause"
+    ]
+   ],
+   [
+    "Project",
+    [
+     "Project: set up and secure a web server"
+    ]
+   ]
+  ],
+  "lessons": 26,
+  "cert": false,
+  "folder": "78-linux"
+ },
+ {
+  "slug": "github-copilot-for-devops-engineers",
+  "key": "copilot",
+  "title": "GitHub Copilot for DevOps Engineers",
+  "subtitle": "Use GitHub Copilot for scripts, IaC, pipelines and troubleshooting, with reviews, tests and settings that keep you in control",
+  "level": "beginner",
+  "price": 1999,
+  "category": "developer-tools",
+  "modules": [
+   [
+    "Getting started",
+    [
+     "What Copilot can and cannot do",
+     "Install and configure"
+    ]
+   ],
+   [
+    "Everyday use",
+    [
+     "Completions",
+     "Chat",
+     "Agent mode"
+    ]
+   ],
+   [
+    "DevOps work",
+    [
+     "Shell and Python scripts",
+     "Dockerfiles and Compose",
+     "Terraform and Kubernetes manifests",
+     "CI/CD pipelines"
+    ]
+   ],
+   [
+    "Quality and safety",
+    [
+     "Review and test every suggestion",
+     "Common mistakes and how to spot them"
+    ]
+   ],
+   [
+    "Team setup",
+    [
+     "Custom instructions",
+     "Content exclusions and privacy",
+     "Pull request review"
+    ]
+   ],
+   [
+    "Project",
+    [
+     "Project: a pipeline built with Copilot and proven by tests"
+    ]
+   ]
+  ],
+  "lessons": 15,
+  "cert": false,
+  "folder": "79-copilot"
+ },
+ {
+  "slug": "terragrunt-with-ai",
+  "key": "terragrunt",
+  "title": "Terragrunt with AI: Keep Terraform DRY at Scale",
+  "subtitle": "Manage many environments and accounts without copy-paste: Terragrunt configuration, dependencies, generated backends and run-all",
+  "level": "intermediate",
+  "price": 1999,
+  "category": "infrastructure-as-code",
+  "modules": [
+   [
+    "Why Terragrunt",
+    [
+     "Problems at scale",
+     "When not to use it"
+    ]
+   ],
+   [
+    "Configuration",
+    [
+     "terragrunt.hcl explained",
+     "Include and inheritance",
+     "Generate backends and providers"
+    ]
+   ],
+   [
+    "Stacks and dependencies",
+    [
+     "Dependencies between stacks",
+     "Mock outputs and ordering"
+    ]
+   ],
+   [
+    "Run at scale",
+    [
+     "run-all with plan review",
+     "Layout for environments and accounts"
+    ]
+   ],
+   [
+    "CI and teams",
+    [
+     "Terragrunt in CI",
+     "Review and approvals"
+    ]
+   ],
+   [
+    "AI with Terragrunt",
+    [
+     "AI reviews a multi-stack plan, you decide"
+    ]
+   ],
+   [
+    "Project",
+    [
+     "Project: three environments across two accounts"
+    ]
+   ]
+  ],
+  "lessons": 13,
+  "cert": false,
+  "folder": "80-terragrunt"
+ },
+ {
+  "slug": "opentelemetry-with-ai",
+  "key": "otel",
+  "title": "OpenTelemetry with AI: Traces, Metrics and Logs Done Right",
+  "subtitle": "Instrument applications with OpenTelemetry, run the Collector and send traces, metrics and logs to any backend",
+  "level": "intermediate",
+  "price": 2999,
+  "category": "observability-sre",
+  "modules": [
+   [
+    "OpenTelemetry explained",
+    [
+     "Why OpenTelemetry",
+     "Signals: traces, metrics and logs",
+     "Context propagation"
+    ]
+   ],
+   [
+    "Instrument",
+    [
+     "Automatic instrumentation",
+     "Manual spans and attributes",
+     "Metrics from code"
+    ]
+   ],
+   [
+    "The Collector",
+    [
+     "Receivers, processors and exporters",
+     "Deploy the Collector"
+    ]
+   ],
+   [
+    "Backends",
+    [
+     "Traces in Jaeger or Tempo",
+     "Metrics in Prometheus",
+     "Logs in Loki"
+    ]
+   ],
+   [
+    "Use the data",
+    [
+     "Follow a slow request",
+     "Correlate logs and traces"
+    ]
+   ],
+   [
+    "At scale",
+    [
+     "Sampling and cost",
+     "OpenTelemetry on Kubernetes"
+    ]
+   ],
+   [
+    "AI with telemetry",
+    [
+     "AI summarises a trace, the data proves it"
+    ]
+   ],
+   [
+    "Project",
+    [
+     "Project: full observability for a microservices app"
+    ]
+   ]
+  ],
+  "lessons": 17,
+  "cert": false,
+  "folder": "81-otel"
+ },
+ {
+  "slug": "prometheus-and-grafana-with-ai",
+  "key": "prometheus",
+  "title": "Prometheus and Grafana with AI: Monitoring That Works",
+  "subtitle": "Collect metrics, write PromQL, build dashboards and alerts people trust, and monitor Kubernetes",
+  "level": "beginner",
+  "price": 2999,
+  "category": "observability-sre",
+  "modules": [
+   [
+    "Monitoring explained",
+    [
+     "What to monitor and why",
+     "How Prometheus works"
+    ]
+   ],
+   [
+    "Collect metrics",
+    [
+     "Install Prometheus and exporters",
+     "Instrument an application",
+     "Service discovery"
+    ]
+   ],
+   [
+    "PromQL",
+    [
+     "Selectors and functions",
+     "Rates, aggregations and histograms",
+     "Recording rules"
+    ]
+   ],
+   [
+    "Grafana",
+    [
+     "Your first dashboard",
+     "Dashboards that answer questions",
+     "Dashboards as code"
+    ]
+   ],
+   [
+    "Alerting",
+    [
+     "Alert rules",
+     "Alertmanager routing and silences",
+     "Alerts without noise"
+    ]
+   ],
+   [
+    "Kubernetes",
+    [
+     "The Prometheus Operator",
+     "Monitor a cluster and its apps"
+    ]
+   ],
+   [
+    "SLOs",
+    [
+     "SLIs, SLOs and error budgets",
+     "Burn-rate alerts"
+    ]
+   ],
+   [
+    "AI with monitoring",
+    [
+     "AI drafts PromQL, real data proves it"
+    ]
+   ],
+   [
+    "Project",
+    [
+     "Project: monitoring and alerting for a production app"
+    ]
+   ]
+  ],
+  "lessons": 20,
+  "cert": false,
+  "folder": "82-prometheus"
+ },
+ {
+  "slug": "nginx-for-devops-with-ai",
+  "key": "nginx",
+  "title": "Nginx for DevOps with AI: Web Server, Reverse Proxy and Load Balancer",
+  "subtitle": "Serve sites, proxy applications, balance load, add TLS and rate limits, and troubleshoot Nginx with confidence",
+  "level": "beginner",
+  "price": 1999,
+  "category": "devops-foundations",
+  "modules": [
+   [
+    "Nginx explained",
+    [
+     "What Nginx does",
+     "Install and the configuration structure"
+    ]
+   ],
+   [
+    "Serve and proxy",
+    [
+     "Serve a static site",
+     "Reverse proxy to an app",
+     "Several sites on one server"
+    ]
+   ],
+   [
+    "Load balancing",
+    [
+     "Upstreams and methods",
+     "Health checks and failover"
+    ]
+   ],
+   [
+    "HTTPS",
+    [
+     "Free certificates with Let's Encrypt",
+     "TLS settings that are safe"
+    ]
+   ],
+   [
+    "Performance and protection",
+    [
+     "Caching and compression",
+     "Rate limiting"
+    ]
+   ],
+   [
+    "Operate",
+    [
+     "Logs and troubleshooting",
+     "Harden the configuration"
+    ]
+   ],
+   [
+    "Kubernetes",
+    [
+     "Nginx as an ingress controller"
+    ]
+   ],
+   [
+    "Project",
+    [
+     "Project: a production-ready front door"
+    ]
+   ]
+  ],
+  "lessons": 15,
+  "cert": false,
+  "folder": "83-nginx"
+ },
+ {
+  "slug": "service-mesh-with-istio-and-ai",
+  "key": "istio",
+  "title": "Service Mesh with Istio and AI: Traffic, Security and Observability",
+  "subtitle": "Use Istio for mTLS, traffic shifting, canaries, resilience, policies and observability, and decide when a mesh is worth it",
+  "level": "advanced",
+  "price": 2999,
+  "category": "kubernetes",
+  "modules": [
+   [
+    "Service mesh explained",
+    [
+     "What a mesh adds",
+     "When a mesh is not worth it"
+    ]
+   ],
+   [
+    "Install",
+    [
+     "Install Istio",
+     "Add services to the mesh"
+    ]
+   ],
+   [
+    "Security",
+    [
+     "Mutual TLS everywhere",
+     "Authorization policies"
+    ]
+   ],
+   [
+    "Traffic management",
+    [
+     "Gateways and virtual services",
+     "Canary with traffic shifting",
+     "Blue-green releases"
+    ]
+   ],
+   [
+    "Resilience",
+    [
+     "Retries and timeouts",
+     "Circuit breaking and fault injection"
+    ]
+   ],
+   [
+    "Observability",
+    [
+     "Kiali and the service graph",
+     "Metrics and traces from the mesh"
+    ]
+   ],
+   [
+    "Modes",
+    [
+     "Sidecar vs ambient mode"
+    ]
+   ],
+   [
+    "AI with the mesh",
+    [
+     "AI explains a traffic problem, telemetry proves it"
+    ]
+   ],
+   [
+    "Project",
+    [
+     "Project: a secure, observable mesh for a microservices app"
+    ]
+   ]
+  ],
+  "lessons": 16,
+  "cert": false,
+  "folder": "84-istio"
+ },
+ {
+  "slug": "kafka-for-devops-with-ai",
+  "key": "kafka",
+  "title": "Kafka for DevOps with AI: Run Event Streaming in Production",
+  "subtitle": "Run Kafka on Kubernetes: topics, partitions, producers and consumers, security, monitoring, scaling and upgrades",
+  "level": "intermediate",
+  "price": 2999,
+  "category": "cloud-engineering",
+  "modules": [
+   [
+    "Kafka explained",
+    [
+     "Event streaming in one picture",
+     "Brokers, topics, partitions and replicas"
+    ]
+   ],
+   [
+    "Produce and consume",
+    [
+     "Producers and delivery guarantees",
+     "Consumers, groups and lag"
+    ]
+   ],
+   [
+    "Run on Kubernetes",
+    [
+     "Kafka with the Strimzi operator",
+     "Topics and users as code"
+    ]
+   ],
+   [
+    "Security",
+    [
+     "TLS and authentication",
+     "Access control"
+    ]
+   ],
+   [
+    "Monitor",
+    [
+     "Broker and topic metrics",
+     "Consumer lag alerts"
+    ]
+   ],
+   [
+    "Operate",
+    [
+     "Scale and rebalance",
+     "Upgrades without downtime",
+     "Backup and recovery"
+    ]
+   ],
+   [
+    "Managed Kafka",
+    [
+     "Self-managed vs managed services"
+    ]
+   ],
+   [
+    "AI with Kafka",
+    [
+     "AI explains rising lag, metrics prove the cause"
+    ]
+   ],
+   [
+    "Project",
+    [
+     "Project: a production-ready Kafka platform"
+    ]
+   ]
+  ],
+  "lessons": 16,
+  "cert": false,
+  "folder": "85-kafka"
+ }
+]

@@ -1,0 +1,249 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "70-ai-infra/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 3999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 3999
+    }
+  },
+  "course": {
+    "title": "AI Infrastructure Engineering: GPUs, vLLM and Model Serving on Kubernetes",
+    "subtitle": "Run your own models in production: GPU nodes, vLLM, autoscaling, routing, observability and cost per token",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nMore teams are running models themselves instead of only calling hosted APIs. This course teaches the infrastructure behind it: GPUs and how models use them, serving engines like vLLM and Ollama, Kubernetes with GPU nodes, autoscaling on real load, routing between models, caching and observability.\n\nYou measure everything: throughput, latency, memory and cost per token, and you compare self-hosting with managed services honestly. Labs run on a local GPU when you have one, or on small cloud GPU instances for minutes at a time with clean-up shown.",
+    "level": "advanced",
+    "language": "en",
+    "categorySlug": "cloud-ai",
+    "cover": "blueprint-ai-infra",
+    "share": {
+      "template": "ai",
+      "headline": "AI Infrastructure Engineering"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain how models use GPU memory and why size and precision matter",
+      "Serve models with vLLM and Ollama and measure throughput and latency",
+      "Run GPU workloads on Kubernetes with the right drivers and scheduling",
+      "Autoscale model servers on real load",
+      "Route, cache and rate-limit requests across models",
+      "Observe and secure a model platform",
+      "Compare self-hosting and managed services by cost per token"
+    ],
+    "requirements": [
+      "Kubernetes and Docker experience",
+      "Basic Python",
+      "Optional NVIDIA GPU; cloud GPU labs are short and cleaned up"
+    ],
+    "priceCents": 3999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "AI infrastructure explained",
+      "lessons": [
+        {
+          "folder": "70-ai-infra/00-aif-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "70-ai-infra/01-aif-hosted-apis-vs-running-your-own-models",
+          "title": "Hosted APIs vs running your own models",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "Hosted APIs vs running your own models",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "70-ai-infra/02-aif-gpus-memory-and-precision",
+          "title": "GPUs, memory and precision",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "GPUs, memory and precision",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "70-ai-infra/03-aif-sizing-a-model-to-hardware",
+          "title": "Sizing a model to hardware",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Sizing a model to hardware",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Serve a model",
+      "lessons": [
+        {
+          "folder": "70-ai-infra/04-aif-ollama-for-local-serving",
+          "title": "Ollama for local serving",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Ollama for local serving",
+          "planned": true
+        },
+        {
+          "folder": "70-ai-infra/05-aif-vllm-for-production-serving",
+          "title": "vLLM for production serving",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "vLLM for production serving",
+          "planned": true
+        },
+        {
+          "folder": "70-ai-infra/06-aif-benchmark-throughput-and-latency",
+          "title": "Benchmark throughput and latency",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Benchmark throughput and latency",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "GPUs on Kubernetes",
+      "lessons": [
+        {
+          "folder": "70-ai-infra/07-aif-gpu-nodes-and-the-device-plugin",
+          "title": "GPU nodes and the device plugin",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "GPU nodes and the device plugin",
+          "planned": true
+        },
+        {
+          "folder": "70-ai-infra/08-aif-scheduling-quotas-and-sharing",
+          "title": "Scheduling, quotas and sharing",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Scheduling, quotas and sharing",
+          "planned": true
+        },
+        {
+          "folder": "70-ai-infra/09-aif-deploy-vllm-on-kubernetes",
+          "title": "Deploy vLLM on Kubernetes",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Deploy vLLM on Kubernetes",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Scale",
+      "lessons": [
+        {
+          "folder": "70-ai-infra/10-aif-autoscale-on-queue-and-load",
+          "title": "Autoscale on queue and load",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Autoscale on queue and load",
+          "planned": true
+        },
+        {
+          "folder": "70-ai-infra/11-aif-scale-to-zero-and-cold-starts",
+          "title": "Scale to zero and cold starts",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Scale to zero and cold starts",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Routing and gateways",
+      "lessons": [
+        {
+          "folder": "70-ai-infra/12-aif-an-ai-gateway-in-front-of-models",
+          "title": "An AI gateway in front of models",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "An AI gateway in front of models",
+          "planned": true
+        },
+        {
+          "folder": "70-ai-infra/13-aif-routing-fallbacks-and-caching",
+          "title": "Routing, fallbacks and caching",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Routing, fallbacks and caching",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Observe and secure",
+      "lessons": [
+        {
+          "folder": "70-ai-infra/14-aif-metrics-tokens-latency-and-gpu-use",
+          "title": "Metrics: tokens, latency and GPU use",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Metrics: tokens, latency and GPU use",
+          "planned": true
+        },
+        {
+          "folder": "70-ai-infra/15-aif-security-access-limits-and-isolation",
+          "title": "Security: access, limits and isolation",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Security: access, limits and isolation",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Cost",
+      "lessons": [
+        {
+          "folder": "70-ai-infra/16-aif-cost-per-token-measured",
+          "title": "Cost per token, measured",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Cost per token, measured",
+          "planned": true
+        },
+        {
+          "folder": "70-ai-infra/17-aif-self-host-or-managed-an-honest-comparison",
+          "title": "Self-host or managed: an honest comparison",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Self-host or managed: an honest comparison",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project",
+      "lessons": [
+        {
+          "folder": "70-ai-infra/18-aif-project-a-production-model-platform-on-kubernete",
+          "title": "Project: a production model platform on Kubernetes",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: a production model platform on Kubernetes",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Managed models on AWS"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "Managed models on Azure"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 18 + welcome. Folders reserved under 70-ai-infra/. Cover blueprint-ai-infra to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "70-ai-infra"
+  ]
+}

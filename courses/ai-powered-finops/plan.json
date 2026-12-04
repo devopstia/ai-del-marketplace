@@ -1,0 +1,229 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "76-finops/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "course": {
+    "title": "AI-Powered FinOps: Cloud Cost Control on AWS and Azure",
+    "subtitle": "See, explain and cut cloud costs: tagging, budgets, rightsizing, commitments, Kubernetes costs and AI that explains the bill",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nEvery company asks DevOps engineers about cloud cost. This course teaches FinOps in practice on AWS and Azure: making costs visible with tags and reports, budgets and alerts, finding waste, rightsizing, commitments and Kubernetes costs.\n\nYou build a monthly cost review that leads to real actions, and you use AI to explain the bill and suggest savings that you verify before acting.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "cloud-engineering",
+    "cover": "blueprint-finops",
+    "share": {
+      "template": "general",
+      "headline": "AI-Powered FinOps"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain FinOps and who owns cloud cost",
+      "Make costs visible with tags, reports and dashboards",
+      "Set budgets and alerts that catch surprises",
+      "Find waste and rightsize resources",
+      "Use commitments and savings plans wisely",
+      "Measure and reduce Kubernetes costs",
+      "Use AI to explain bills and propose checked savings"
+    ],
+    "requirements": [
+      "Basic AWS or Azure console use",
+      "Free tier accounts; no spending needed for the labs"
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "FinOps explained",
+      "lessons": [
+        {
+          "folder": "76-finops/00-fin-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "76-finops/01-fin-why-cloud-bills-surprise-teams",
+          "title": "Why cloud bills surprise teams",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "Why cloud bills surprise teams",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "76-finops/02-fin-the-finops-lifecycle",
+          "title": "The FinOps lifecycle",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "The FinOps lifecycle",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Visibility",
+      "lessons": [
+        {
+          "folder": "76-finops/03-fin-tags-and-cost-allocation",
+          "title": "Tags and cost allocation",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Tags and cost allocation",
+          "planned": true
+        },
+        {
+          "folder": "76-finops/04-fin-cost-reports-on-aws",
+          "title": "Cost reports on AWS",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Cost reports on AWS",
+          "planned": true
+        },
+        {
+          "folder": "76-finops/05-fin-cost-reports-on-azure",
+          "title": "Cost reports on Azure",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Cost reports on Azure",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Budgets and alerts",
+      "lessons": [
+        {
+          "folder": "76-finops/06-fin-budgets-that-catch-surprises",
+          "title": "Budgets that catch surprises",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Budgets that catch surprises",
+          "planned": true
+        },
+        {
+          "folder": "76-finops/07-fin-anomaly-detection",
+          "title": "Anomaly detection",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Anomaly detection",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Optimise",
+      "lessons": [
+        {
+          "folder": "76-finops/08-fin-find-idle-and-oversized-resources",
+          "title": "Find idle and oversized resources",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Find idle and oversized resources",
+          "planned": true
+        },
+        {
+          "folder": "76-finops/09-fin-rightsizing-safely",
+          "title": "Rightsizing safely",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Rightsizing safely",
+          "planned": true
+        },
+        {
+          "folder": "76-finops/10-fin-storage-and-data-transfer-costs",
+          "title": "Storage and data transfer costs",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Storage and data transfer costs",
+          "planned": true
+        },
+        {
+          "folder": "76-finops/11-fin-commitments-and-savings-plans",
+          "title": "Commitments and savings plans",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Commitments and savings plans",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Kubernetes costs",
+      "lessons": [
+        {
+          "folder": "76-finops/12-fin-measure-cost-per-team-and-app",
+          "title": "Measure cost per team and app",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Measure cost per team and app",
+          "planned": true
+        },
+        {
+          "folder": "76-finops/13-fin-reduce-cluster-costs",
+          "title": "Reduce cluster costs",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Reduce cluster costs",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI and FinOps",
+      "lessons": [
+        {
+          "folder": "76-finops/14-fin-ai-explains-the-bill",
+          "title": "AI explains the bill",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI explains the bill",
+          "planned": true
+        },
+        {
+          "folder": "76-finops/15-fin-ai-suggests-savings-you-verify",
+          "title": "AI suggests savings, you verify",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI suggests savings, you verify",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project",
+      "lessons": [
+        {
+          "folder": "76-finops/16-fin-project-a-monthly-cost-review-with-actions",
+          "title": "Project: a monthly cost review with actions",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: a monthly cost review with actions",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "AI cost control on AWS"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "AI cost control on Azure"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 16 + welcome. Folders reserved under 76-finops/. Cover blueprint-finops to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "76-finops"
+  ]
+}

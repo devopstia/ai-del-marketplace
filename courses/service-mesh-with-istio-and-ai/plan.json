@@ -1,0 +1,235 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "84-istio/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "course": {
+    "title": "Service Mesh with Istio and AI: Traffic, Security and Observability",
+    "subtitle": "Use Istio for mTLS, traffic shifting, canaries, resilience, policies and observability, and decide when a mesh is worth it",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nA service mesh adds security, traffic control and visibility between services without changing application code. You install Istio on a local cluster, turn on mutual TLS, shift traffic for canary releases, add retries, timeouts and circuit breakers, and write authorization policies.\n\nYou observe everything with Kiali, Prometheus and tracing, compare sidecar and ambient modes, and learn when a mesh is not worth its cost. AI drafts, explains and reviews; tests, scanners and you decide. Every lab runs locally or on free tiers, with clean-up shown.",
+    "level": "advanced",
+    "language": "en",
+    "categorySlug": "kubernetes",
+    "cover": "blueprint-istio",
+    "share": {
+      "template": "kubernetes",
+      "headline": "Service Mesh with Istio and AI"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain what a service mesh does and when it is worth it",
+      "Install Istio and add services to the mesh",
+      "Enforce mutual TLS and authorization policies",
+      "Shift traffic for canary and blue-green releases",
+      "Add retries, timeouts and circuit breaking",
+      "Observe the mesh with Kiali, metrics and traces",
+      "Compare sidecar and ambient modes"
+    ],
+    "requirements": [
+      "Kubernetes experience",
+      "A computer that runs a local cluster (16 GB RAM recommended)"
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Service mesh explained",
+      "lessons": [
+        {
+          "folder": "84-istio/00-ist-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "84-istio/01-ist-what-a-mesh-adds",
+          "title": "What a mesh adds",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "What a mesh adds",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "84-istio/02-ist-when-a-mesh-is-not-worth-it",
+          "title": "When a mesh is not worth it",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "When a mesh is not worth it",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Install",
+      "lessons": [
+        {
+          "folder": "84-istio/03-ist-install-istio",
+          "title": "Install Istio",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Install Istio",
+          "planned": true
+        },
+        {
+          "folder": "84-istio/04-ist-add-services-to-the-mesh",
+          "title": "Add services to the mesh",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Add services to the mesh",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Security",
+      "lessons": [
+        {
+          "folder": "84-istio/05-ist-mutual-tls-everywhere",
+          "title": "Mutual TLS everywhere",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Mutual TLS everywhere",
+          "planned": true
+        },
+        {
+          "folder": "84-istio/06-ist-authorization-policies",
+          "title": "Authorization policies",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Authorization policies",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Traffic management",
+      "lessons": [
+        {
+          "folder": "84-istio/07-ist-gateways-and-virtual-services",
+          "title": "Gateways and virtual services",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Gateways and virtual services",
+          "planned": true
+        },
+        {
+          "folder": "84-istio/08-ist-canary-with-traffic-shifting",
+          "title": "Canary with traffic shifting",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Canary with traffic shifting",
+          "planned": true
+        },
+        {
+          "folder": "84-istio/09-ist-blue-green-releases",
+          "title": "Blue-green releases",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Blue-green releases",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Resilience",
+      "lessons": [
+        {
+          "folder": "84-istio/10-ist-retries-and-timeouts",
+          "title": "Retries and timeouts",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Retries and timeouts",
+          "planned": true
+        },
+        {
+          "folder": "84-istio/11-ist-circuit-breaking-and-fault-injection",
+          "title": "Circuit breaking and fault injection",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Circuit breaking and fault injection",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Observability",
+      "lessons": [
+        {
+          "folder": "84-istio/12-ist-kiali-and-the-service-graph",
+          "title": "Kiali and the service graph",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Kiali and the service graph",
+          "planned": true
+        },
+        {
+          "folder": "84-istio/13-ist-metrics-and-traces-from-the-mesh",
+          "title": "Metrics and traces from the mesh",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Metrics and traces from the mesh",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Modes",
+      "lessons": [
+        {
+          "folder": "84-istio/14-ist-sidecar-vs-ambient-mode",
+          "title": "Sidecar vs ambient mode",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Sidecar vs ambient mode",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI with the mesh",
+      "lessons": [
+        {
+          "folder": "84-istio/15-ist-ai-explains-a-traffic-problem-telemetry-proves-i",
+          "title": "AI explains a traffic problem, telemetry proves it",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI explains a traffic problem, telemetry proves it",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project",
+      "lessons": [
+        {
+          "folder": "84-istio/16-ist-project-a-secure-observable-mesh-for-a-microserv",
+          "title": "Project: a secure, observable mesh for a microservices app",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: a secure, observable mesh for a microservices app",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "k9s",
+      "reason": "Watch mesh traffic and pods in K9s"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 16 + welcome. Folders reserved under 84-istio/. Cover blueprint-istio to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "84-istio"
+  ]
+}

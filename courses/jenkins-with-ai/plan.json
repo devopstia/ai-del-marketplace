@@ -1,0 +1,291 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "67-jenkins/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "course": {
+    "title": "Jenkins with AI: Pipelines as Code for the Real World",
+    "subtitle": "Run Jenkins the modern way: pipelines as code, shared libraries, agents on Kubernetes, secure credentials and a path to migrate",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nMany companies still run their delivery on Jenkins, and they need people who can run it well. You install Jenkins safely, write declarative pipelines in a Jenkinsfile, run builds on agents and on Kubernetes, and share logic with shared libraries.\n\nYou secure it properly: credentials, plugins, access control and the known vulnerabilities to patch. The last module shows how to migrate a Jenkins pipeline to GitHub Actions when that is the right call. AI drafts, explains and reviews; tests, scanners and you decide. Every lab runs locally or on free tiers, with clean-up shown.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "cicd-gitops",
+    "cover": "blueprint-jenkins",
+    "share": {
+      "template": "devops",
+      "headline": "Jenkins with AI"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Install and configure Jenkins safely in containers",
+      "Write declarative pipelines in a Jenkinsfile",
+      "Run builds on agents and dynamic Kubernetes agents",
+      "Share pipeline logic with shared libraries",
+      "Manage credentials, plugins and access control securely",
+      "Build, scan and deploy container images from Jenkins",
+      "Plan and perform a migration to GitHub Actions"
+    ],
+    "requirements": [
+      "Basic Git and command line",
+      "A computer that runs Docker"
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Jenkins explained",
+      "lessons": [
+        {
+          "folder": "67-jenkins/00-jnk-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "67-jenkins/01-jnk-what-jenkins-is-and-where-it-is-still-used",
+          "title": "What Jenkins is and where it is still used",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "What Jenkins is and where it is still used",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "67-jenkins/02-jnk-controllers-agents-and-executors",
+          "title": "Controllers, agents and executors",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Controllers, agents and executors",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "67-jenkins/03-jnk-install-jenkins-in-a-container",
+          "title": "Install Jenkins in a container",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Install Jenkins in a container",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Pipelines as code",
+      "lessons": [
+        {
+          "folder": "67-jenkins/04-jnk-your-first-jenkinsfile",
+          "title": "Your first Jenkinsfile",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Your first Jenkinsfile",
+          "planned": true
+        },
+        {
+          "folder": "67-jenkins/05-jnk-stages-steps-and-post-actions",
+          "title": "Stages, steps and post actions",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Stages, steps and post actions",
+          "planned": true
+        },
+        {
+          "folder": "67-jenkins/06-jnk-parameters-environment-and-conditions",
+          "title": "Parameters, environment and conditions",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Parameters, environment and conditions",
+          "planned": true
+        },
+        {
+          "folder": "67-jenkins/07-jnk-multibranch-pipelines",
+          "title": "Multibranch pipelines",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Multibranch pipelines",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Agents",
+      "lessons": [
+        {
+          "folder": "67-jenkins/08-jnk-static-agents",
+          "title": "Static agents",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Static agents",
+          "planned": true
+        },
+        {
+          "folder": "67-jenkins/09-jnk-dynamic-agents-on-kubernetes",
+          "title": "Dynamic agents on Kubernetes",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Dynamic agents on Kubernetes",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Shared libraries",
+      "lessons": [
+        {
+          "folder": "67-jenkins/10-jnk-why-shared-libraries",
+          "title": "Why shared libraries",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Why shared libraries",
+          "planned": true
+        },
+        {
+          "folder": "67-jenkins/11-jnk-write-and-version-a-shared-library",
+          "title": "Write and version a shared library",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Write and version a shared library",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Build and deploy",
+      "lessons": [
+        {
+          "folder": "67-jenkins/12-jnk-build-and-test-a-project",
+          "title": "Build and test a project",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Build and test a project",
+          "planned": true
+        },
+        {
+          "folder": "67-jenkins/13-jnk-build-scan-and-push-an-image",
+          "title": "Build, scan and push an image",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Build, scan and push an image",
+          "planned": true
+        },
+        {
+          "folder": "67-jenkins/14-jnk-deploy-with-approvals",
+          "title": "Deploy with approvals",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Deploy with approvals",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Security",
+      "lessons": [
+        {
+          "folder": "67-jenkins/15-jnk-credentials-done-right",
+          "title": "Credentials done right",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Credentials done right",
+          "planned": true
+        },
+        {
+          "folder": "67-jenkins/16-jnk-plugin-hygiene-and-updates",
+          "title": "Plugin hygiene and updates",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Plugin hygiene and updates",
+          "planned": true
+        },
+        {
+          "folder": "67-jenkins/17-jnk-access-control-and-audit",
+          "title": "Access control and audit",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Access control and audit",
+          "planned": true
+        },
+        {
+          "folder": "67-jenkins/18-jnk-known-vulnerabilities-and-patching",
+          "title": "Known vulnerabilities and patching",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Known vulnerabilities and patching",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Operate Jenkins",
+      "lessons": [
+        {
+          "folder": "67-jenkins/19-jnk-backups-and-configuration-as-code",
+          "title": "Backups and configuration as code",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Backups and configuration as code",
+          "planned": true
+        },
+        {
+          "folder": "67-jenkins/20-jnk-speed-and-reliability",
+          "title": "Speed and reliability",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Speed and reliability",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI with Jenkins",
+      "lessons": [
+        {
+          "folder": "67-jenkins/21-jnk-ai-explains-a-failed-build",
+          "title": "AI explains a failed build",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI explains a failed build",
+          "planned": true
+        },
+        {
+          "folder": "67-jenkins/22-jnk-ai-drafts-a-jenkinsfile-the-build-proves-it",
+          "title": "AI drafts a Jenkinsfile, the build proves it",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI drafts a Jenkinsfile, the build proves it",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Migrate",
+      "lessons": [
+        {
+          "folder": "67-jenkins/23-jnk-plan-a-migration-to-github-actions",
+          "title": "Plan a migration to GitHub Actions",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Plan a migration to GitHub Actions",
+          "planned": true
+        },
+        {
+          "folder": "67-jenkins/24-jnk-migrate-one-pipeline-end-to-end",
+          "title": "Migrate one pipeline end to end",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Migrate one pipeline end to end",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "AI in CI/CD on AWS"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 24 + welcome. Folders reserved under 67-jenkins/. Cover blueprint-jenkins to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "67-jenkins"
+  ]
+}

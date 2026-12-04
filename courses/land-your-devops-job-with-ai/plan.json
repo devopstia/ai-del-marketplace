@@ -1,0 +1,258 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "69-devops-job/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    }
+  },
+  "course": {
+    "title": "Land Your DevOps Job with AI: CV, Portfolio and Interviews",
+    "subtitle": "Turn your skills into interviews and offers: a focused CV, a portfolio, LinkedIn, technical interviews and negotiation, with AI as your coach",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nSkills alone don't get the job; showing them does. This course takes you through the whole search: choosing the roles that fit you, a CV that passes screening, a portfolio and LinkedIn profile that prove your work, and preparation for technical, scenario and behavioural interviews.\n\nYou practise with AI as a coach, but you write in your own words and check every claim: no invented experience, no copied answers. You finish with a plan for your first 90 days in the job.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "career",
+    "cover": "blueprint-devops-job",
+    "share": {
+      "template": "general",
+      "headline": "Land Your DevOps Job with AI"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Choose DevOps roles that match your skills and goals",
+      "Write a CV and LinkedIn profile that show real results",
+      "Present your projects as a portfolio",
+      "Prepare for technical, scenario and behavioural interviews",
+      "Practise interviews with AI without relying on it",
+      "Compare and negotiate offers",
+      "Plan your first 90 days"
+    ],
+    "requirements": [
+      "Some DevOps learning or experience (any level)",
+      "A free AI chat account for practice"
+    ],
+    "priceCents": 1999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Plan your search",
+      "lessons": [
+        {
+          "folder": "69-devops-job/00-djb-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "69-devops-job/01-djb-devops-sre-platform-and-cloud-roles-explained",
+          "title": "DevOps, SRE, platform and cloud roles explained",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "DevOps, SRE, platform and cloud roles explained",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "69-devops-job/02-djb-where-you-fit-today",
+          "title": "Where you fit today",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Where you fit today",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "69-devops-job/03-djb-a-weekly-job-search-plan",
+          "title": "A weekly job-search plan",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "A weekly job-search plan",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "CV and LinkedIn",
+      "lessons": [
+        {
+          "folder": "69-devops-job/04-djb-a-cv-that-shows-results",
+          "title": "A CV that shows results",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "A CV that shows results",
+          "planned": true
+        },
+        {
+          "folder": "69-devops-job/05-djb-use-ai-to-improve-wording-honestly",
+          "title": "Use AI to improve wording, honestly",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Use AI to improve wording, honestly",
+          "planned": true
+        },
+        {
+          "folder": "69-devops-job/06-djb-linkedin-that-recruiters-find",
+          "title": "LinkedIn that recruiters find",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "LinkedIn that recruiters find",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Portfolio",
+      "lessons": [
+        {
+          "folder": "69-devops-job/07-djb-choose-and-present-projects",
+          "title": "Choose and present projects",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Choose and present projects",
+          "planned": true
+        },
+        {
+          "folder": "69-devops-job/08-djb-github-that-looks-professional",
+          "title": "GitHub that looks professional",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "GitHub that looks professional",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Technical interviews",
+      "lessons": [
+        {
+          "folder": "69-devops-job/09-djb-linux-networking-and-cloud-questions",
+          "title": "Linux, networking and cloud questions",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Linux, networking and cloud questions",
+          "planned": true
+        },
+        {
+          "folder": "69-devops-job/10-djb-ci-cd-containers-and-kubernetes-questions",
+          "title": "CI/CD, containers and Kubernetes questions",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "CI/CD, containers and Kubernetes questions",
+          "planned": true
+        },
+        {
+          "folder": "69-devops-job/11-djb-live-troubleshooting-exercises",
+          "title": "Live troubleshooting exercises",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Live troubleshooting exercises",
+          "planned": true
+        },
+        {
+          "folder": "69-devops-job/12-djb-system-design-for-devops",
+          "title": "System design for DevOps",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "System design for DevOps",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Behavioural interviews",
+      "lessons": [
+        {
+          "folder": "69-devops-job/13-djb-stories-that-show-impact",
+          "title": "Stories that show impact",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Stories that show impact",
+          "planned": true
+        },
+        {
+          "folder": "69-devops-job/14-djb-questions-to-ask-them",
+          "title": "Questions to ask them",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Questions to ask them",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Practise with AI",
+      "lessons": [
+        {
+          "folder": "69-devops-job/15-djb-mock-interviews-with-an-ai-coach",
+          "title": "Mock interviews with an AI coach",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Mock interviews with an AI coach",
+          "planned": true
+        },
+        {
+          "folder": "69-devops-job/16-djb-review-your-answers-and-improve",
+          "title": "Review your answers and improve",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Review your answers and improve",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Offers",
+      "lessons": [
+        {
+          "folder": "69-devops-job/17-djb-compare-offers",
+          "title": "Compare offers",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Compare offers",
+          "planned": true
+        },
+        {
+          "folder": "69-devops-job/18-djb-negotiate-respectfully",
+          "title": "Negotiate respectfully",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Negotiate respectfully",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Your first 90 days",
+      "lessons": [
+        {
+          "folder": "69-devops-job/19-djb-learn-the-system-before-changing-it",
+          "title": "Learn the system before changing it",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Learn the system before changing it",
+          "planned": true
+        },
+        {
+          "folder": "69-devops-job/20-djb-early-wins-that-build-trust",
+          "title": "Early wins that build trust",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Early wins that build trust",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "intro-ai-for-devops",
+      "reason": "AI vocabulary interviewers expect"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 20 + welcome. Folders reserved under 69-devops-job/. Cover blueprint-devops-job to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "69-devops-job"
+  ]
+}

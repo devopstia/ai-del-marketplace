@@ -1,0 +1,290 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "68-devops-projects/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 3999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 3999
+    }
+  },
+  "course": {
+    "title": "10 Real DevOps Projects with AI: Build Your Portfolio",
+    "subtitle": "Build ten complete DevOps projects you can show an employer, each with a repository, a diagram, a demo and a write-up",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nEmployers hire people who can show finished work. In this course you build ten complete projects, each one from an empty repository to a working, documented result you can put on GitHub and talk about in an interview.\n\nThe projects grow with you: a static site with CI, a containerised app, infrastructure as code, a Kubernetes deployment with GitOps, monitoring, security scanning, an automation workflow and an AI-assisted operations tool. Each ends with a README, an architecture diagram and a short video demo checklist. AI drafts, explains and reviews; tests, scanners and you decide. Every lab runs locally or on free tiers, with clean-up shown.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "career",
+    "cover": "blueprint-devops-projects",
+    "share": {
+      "template": "devops",
+      "headline": "10 Real DevOps Projects with AI"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Plan, build and document ten complete DevOps projects",
+      "Present each project with a README, diagram and demo",
+      "Use CI/CD, containers, IaC, Kubernetes, GitOps and monitoring together",
+      "Add security scanning and cost awareness to real projects",
+      "Use AI to speed up work while proving every result",
+      "Talk about your projects confidently in interviews"
+    ],
+    "requirements": [
+      "Basic Linux, Git and Docker (our foundation courses cover them)",
+      "A free GitHub account; cloud steps use free tiers with clean-up shown"
+    ],
+    "priceCents": 3999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Plan a portfolio that gets interviews",
+      "lessons": [
+        {
+          "folder": "68-devops-projects/00-dpj-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "68-devops-projects/01-dpj-what-employers-look-for",
+          "title": "What employers look for",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "What employers look for",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "68-devops-projects/02-dpj-how-each-project-is-presented",
+          "title": "How each project is presented",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "How each project is presented",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Project 1: static site with CI and preview deployments",
+      "lessons": [
+        {
+          "folder": "68-devops-projects/03-dpj-build-and-test",
+          "title": "Build and test",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Build and test",
+          "planned": true
+        },
+        {
+          "folder": "68-devops-projects/04-dpj-deploy-and-document",
+          "title": "Deploy and document",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Deploy and document",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project 2: containerise a three-tier app",
+      "lessons": [
+        {
+          "folder": "68-devops-projects/05-dpj-dockerfiles-and-compose",
+          "title": "Dockerfiles and Compose",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Dockerfiles and Compose",
+          "planned": true
+        },
+        {
+          "folder": "68-devops-projects/06-dpj-health-checks-and-documentation",
+          "title": "Health checks and documentation",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Health checks and documentation",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project 3: infrastructure as code on AWS",
+      "lessons": [
+        {
+          "folder": "68-devops-projects/07-dpj-network-and-servers-with-terraform",
+          "title": "Network and servers with Terraform",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Network and servers with Terraform",
+          "planned": true
+        },
+        {
+          "folder": "68-devops-projects/08-dpj-state-plan-review-and-clean-up",
+          "title": "State, plan review and clean-up",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "State, plan review and clean-up",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project 4: Kubernetes deployment with Helm",
+      "lessons": [
+        {
+          "folder": "68-devops-projects/09-dpj-package-and-deploy",
+          "title": "Package and deploy",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Package and deploy",
+          "planned": true
+        },
+        {
+          "folder": "68-devops-projects/10-dpj-scale-and-roll-back",
+          "title": "Scale and roll back",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Scale and roll back",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project 5: GitOps with Argo CD",
+      "lessons": [
+        {
+          "folder": "68-devops-projects/11-dpj-three-environments-from-git",
+          "title": "Three environments from Git",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Three environments from Git",
+          "planned": true
+        },
+        {
+          "folder": "68-devops-projects/12-dpj-promotion-and-rollback",
+          "title": "Promotion and rollback",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Promotion and rollback",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project 6: monitoring and alerting",
+      "lessons": [
+        {
+          "folder": "68-devops-projects/13-dpj-prometheus-and-grafana",
+          "title": "Prometheus and Grafana",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Prometheus and Grafana",
+          "planned": true
+        },
+        {
+          "folder": "68-devops-projects/14-dpj-alerts-that-matter",
+          "title": "Alerts that matter",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Alerts that matter",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project 7: secure pipeline",
+      "lessons": [
+        {
+          "folder": "68-devops-projects/15-dpj-secret-and-dependency-scanning",
+          "title": "Secret and dependency scanning",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Secret and dependency scanning",
+          "planned": true
+        },
+        {
+          "folder": "68-devops-projects/16-dpj-image-scanning-and-signing",
+          "title": "Image scanning and signing",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Image scanning and signing",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project 8: automation workflow",
+      "lessons": [
+        {
+          "folder": "68-devops-projects/17-dpj-alerts-to-chat-with-n8n",
+          "title": "Alerts to chat with n8n",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Alerts to chat with n8n",
+          "planned": true
+        },
+        {
+          "folder": "68-devops-projects/18-dpj-approval-before-action",
+          "title": "Approval before action",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Approval before action",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project 9: AI-assisted log triage",
+      "lessons": [
+        {
+          "folder": "68-devops-projects/19-dpj-summarise-logs-safely",
+          "title": "Summarise logs safely",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Summarise logs safely",
+          "planned": true
+        },
+        {
+          "folder": "68-devops-projects/20-dpj-prove-the-ai-s-answer",
+          "title": "Prove the AI's answer",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Prove the AI's answer",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project 10: capstone platform",
+      "lessons": [
+        {
+          "folder": "68-devops-projects/21-dpj-put-it-all-together",
+          "title": "Put it all together",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Put it all together",
+          "planned": true
+        },
+        {
+          "folder": "68-devops-projects/22-dpj-present-it-like-a-professional",
+          "title": "Present it like a professional",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Present it like a professional",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "AI projects on AWS"
+    },
+    {
+      "course": "n8n-automation",
+      "reason": "Automation projects with n8n"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 22 + welcome. Folders reserved under 68-devops-projects/. Cover blueprint-devops-projects to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "68-devops-projects"
+  ]
+}

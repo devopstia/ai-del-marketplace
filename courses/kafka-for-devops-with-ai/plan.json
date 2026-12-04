@@ -1,0 +1,235 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "85-kafka/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "course": {
+    "title": "Kafka for DevOps with AI: Run Event Streaming in Production",
+    "subtitle": "Run Kafka on Kubernetes: topics, partitions, producers and consumers, security, monitoring, scaling and upgrades",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nKafka moves events between systems at scale, and someone has to run it. This course is about operating Kafka: its architecture, topics and partitions, producers and consumers, consumer lag, security with TLS and access control, monitoring, scaling, upgrades and recovery.\n\nYou run Kafka on Kubernetes with the Strimzi operator and compare it with managed services. AI drafts, explains and reviews; tests, scanners and you decide. Every lab runs locally or on free tiers, with clean-up shown.",
+    "level": "intermediate",
+    "language": "en",
+    "categorySlug": "cloud-engineering",
+    "cover": "blueprint-kafka",
+    "share": {
+      "template": "devops",
+      "headline": "Kafka for DevOps with AI"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain Kafka's architecture: brokers, topics, partitions and replicas",
+      "Produce and consume events and understand ordering and delivery",
+      "Run Kafka on Kubernetes with an operator",
+      "Secure Kafka with TLS and access control",
+      "Monitor brokers and consumer lag",
+      "Scale, upgrade and recover a cluster safely",
+      "Compare self-managed and managed Kafka"
+    ],
+    "requirements": [
+      "Kubernetes basics",
+      "A computer that runs a local cluster"
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Kafka explained",
+      "lessons": [
+        {
+          "folder": "85-kafka/00-kfk-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "85-kafka/01-kfk-event-streaming-in-one-picture",
+          "title": "Event streaming in one picture",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "Event streaming in one picture",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "85-kafka/02-kfk-brokers-topics-partitions-and-replicas",
+          "title": "Brokers, topics, partitions and replicas",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Brokers, topics, partitions and replicas",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Produce and consume",
+      "lessons": [
+        {
+          "folder": "85-kafka/03-kfk-producers-and-delivery-guarantees",
+          "title": "Producers and delivery guarantees",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Producers and delivery guarantees",
+          "planned": true
+        },
+        {
+          "folder": "85-kafka/04-kfk-consumers-groups-and-lag",
+          "title": "Consumers, groups and lag",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Consumers, groups and lag",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Run on Kubernetes",
+      "lessons": [
+        {
+          "folder": "85-kafka/05-kfk-kafka-with-the-strimzi-operator",
+          "title": "Kafka with the Strimzi operator",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Kafka with the Strimzi operator",
+          "planned": true
+        },
+        {
+          "folder": "85-kafka/06-kfk-topics-and-users-as-code",
+          "title": "Topics and users as code",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Topics and users as code",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Security",
+      "lessons": [
+        {
+          "folder": "85-kafka/07-kfk-tls-and-authentication",
+          "title": "TLS and authentication",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "TLS and authentication",
+          "planned": true
+        },
+        {
+          "folder": "85-kafka/08-kfk-access-control",
+          "title": "Access control",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Access control",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Monitor",
+      "lessons": [
+        {
+          "folder": "85-kafka/09-kfk-broker-and-topic-metrics",
+          "title": "Broker and topic metrics",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Broker and topic metrics",
+          "planned": true
+        },
+        {
+          "folder": "85-kafka/10-kfk-consumer-lag-alerts",
+          "title": "Consumer lag alerts",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Consumer lag alerts",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Operate",
+      "lessons": [
+        {
+          "folder": "85-kafka/11-kfk-scale-and-rebalance",
+          "title": "Scale and rebalance",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Scale and rebalance",
+          "planned": true
+        },
+        {
+          "folder": "85-kafka/12-kfk-upgrades-without-downtime",
+          "title": "Upgrades without downtime",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Upgrades without downtime",
+          "planned": true
+        },
+        {
+          "folder": "85-kafka/13-kfk-backup-and-recovery",
+          "title": "Backup and recovery",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Backup and recovery",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Managed Kafka",
+      "lessons": [
+        {
+          "folder": "85-kafka/14-kfk-self-managed-vs-managed-services",
+          "title": "Self-managed vs managed services",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Self-managed vs managed services",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "AI with Kafka",
+      "lessons": [
+        {
+          "folder": "85-kafka/15-kfk-ai-explains-rising-lag-metrics-prove-the-cause",
+          "title": "AI explains rising lag, metrics prove the cause",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "AI explains rising lag, metrics prove the cause",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project",
+      "lessons": [
+        {
+          "folder": "85-kafka/16-kfk-project-a-production-ready-kafka-platform",
+          "title": "Project: a production-ready Kafka platform",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: a production-ready Kafka platform",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "n8n-automation",
+      "reason": "Event-driven automation with n8n"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 16 + welcome. Folders reserved under 85-kafka/. Cover blueprint-kafka to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "85-kafka"
+  ]
+}

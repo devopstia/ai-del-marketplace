@@ -1,0 +1,314 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "72-terraform-associate/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "course": {
+    "title": "Prepare for the HashiCorp Terraform Associate Exam",
+    "subtitle": "Every official exam objective, taught with real Terraform examples, practice sets and four timed mock exams",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nThis course prepares you for the **HashiCorp Certified: Terraform Associate** exam. It starts where the exam starts: we open the official certification page and exam guide together, then teach **every published objective** with real Terraform examples, a practice set after each objective group and four timed mock exams written by us.\n\nThe exam version, question count, duration and price are checked on the official page before recording and shown with their capture date.\n\n*Independent course by DevOps Easy Learning. Not affiliated with, sponsored or endorsed by HashiCorp or IBM. The names are used only to identify the exam. No pass guarantee; all practice questions are written by us, never taken from real exams.*",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "certification-prep",
+    "cover": "blueprint-terraform-associate",
+    "share": {
+      "template": "terraform",
+      "headline": "Prepare for the HashiCorp Terraform Associate Exam"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Understand the exam format, objectives and registration from the official guide",
+      "Explain infrastructure as code and Terraform's purpose",
+      "Use the core workflow: init, plan, apply and destroy",
+      "Work with providers, resources, variables, outputs and modules",
+      "Manage state, backends and workspaces",
+      "Read, write and modify configuration confidently",
+      "Practise with four full-length timed mock exams"
+    ],
+    "requirements": [
+      "Basic command line",
+      "A free cloud account helps; most labs run locally"
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Module 0: the official exam",
+      "lessons": [
+        {
+          "folder": "72-terraform-associate/00-tfa-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "72-terraform-associate/01-tfa-the-certification-and-who-it-is-for-on-the-offic",
+          "title": "The certification and who it is for, on the official page",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "The certification and who it is for, on the official page",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "72-terraform-associate/02-tfa-objectives-and-how-this-course-maps-to-them",
+          "title": "Objectives and how this course maps to them",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Objectives and how this course maps to them",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "72-terraform-associate/03-tfa-format-scoring-registration-and-resources",
+          "title": "Format, scoring, registration and resources",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Format, scoring, registration and resources",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Infrastructure as code",
+      "lessons": [
+        {
+          "folder": "72-terraform-associate/04-tfa-what-iac-solves",
+          "title": "What IaC solves",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "What IaC solves",
+          "planned": true
+        },
+        {
+          "folder": "72-terraform-associate/05-tfa-terraform-s-purpose-and-alternatives",
+          "title": "Terraform's purpose and alternatives",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Terraform's purpose and alternatives",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Terraform basics",
+      "lessons": [
+        {
+          "folder": "72-terraform-associate/06-tfa-install-and-configure",
+          "title": "Install and configure",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Install and configure",
+          "planned": true
+        },
+        {
+          "folder": "72-terraform-associate/07-tfa-providers-and-the-registry",
+          "title": "Providers and the registry",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Providers and the registry",
+          "planned": true
+        },
+        {
+          "folder": "72-terraform-associate/08-tfa-resources-and-data-sources",
+          "title": "Resources and data sources",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Resources and data sources",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "The core workflow",
+      "lessons": [
+        {
+          "folder": "72-terraform-associate/09-tfa-init-validate-plan-apply-and-destroy",
+          "title": "init, validate, plan, apply and destroy",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "init, validate, plan, apply and destroy",
+          "planned": true
+        },
+        {
+          "folder": "72-terraform-associate/10-tfa-read-a-plan-correctly",
+          "title": "Read a plan correctly",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Read a plan correctly",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Configuration",
+      "lessons": [
+        {
+          "folder": "72-terraform-associate/11-tfa-variables-outputs-and-locals",
+          "title": "Variables, outputs and locals",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Variables, outputs and locals",
+          "planned": true
+        },
+        {
+          "folder": "72-terraform-associate/12-tfa-expressions-functions-and-meta-arguments",
+          "title": "Expressions, functions and meta-arguments",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Expressions, functions and meta-arguments",
+          "planned": true
+        },
+        {
+          "folder": "72-terraform-associate/13-tfa-lifecycle-and-dependencies",
+          "title": "Lifecycle and dependencies",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Lifecycle and dependencies",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Modules",
+      "lessons": [
+        {
+          "folder": "72-terraform-associate/14-tfa-use-a-module",
+          "title": "Use a module",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Use a module",
+          "planned": true
+        },
+        {
+          "folder": "72-terraform-associate/15-tfa-write-and-version-a-module",
+          "title": "Write and version a module",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Write and version a module",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "State",
+      "lessons": [
+        {
+          "folder": "72-terraform-associate/16-tfa-what-state-is-and-why-it-matters",
+          "title": "What state is and why it matters",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "What state is and why it matters",
+          "planned": true
+        },
+        {
+          "folder": "72-terraform-associate/17-tfa-remote-backends-and-locking",
+          "title": "Remote backends and locking",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Remote backends and locking",
+          "planned": true
+        },
+        {
+          "folder": "72-terraform-associate/18-tfa-import-and-move-resources",
+          "title": "Import and move resources",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Import and move resources",
+          "planned": true
+        },
+        {
+          "folder": "72-terraform-associate/19-tfa-workspaces",
+          "title": "Workspaces",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Workspaces",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "HCP Terraform",
+      "lessons": [
+        {
+          "folder": "72-terraform-associate/20-tfa-hcp-terraform-features-the-exam-covers",
+          "title": "HCP Terraform features the exam covers",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "HCP Terraform features the exam covers",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Exam readiness",
+      "lessons": [
+        {
+          "folder": "72-terraform-associate/21-tfa-readiness-review-and-exam-day-checklist",
+          "title": "Readiness review and exam-day checklist",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Readiness review and exam-day checklist",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Mock exams",
+      "lessons": [
+        {
+          "folder": "72-terraform-associate/mock-exams/mock-1",
+          "title": "Mock exam 1: full length, timed",
+          "summary": "A full-length timed practice exam with its own questions, matching the official question count, duration and objective weights (checked before recording).",
+          "short": "Mock exam 1",
+          "planned": true
+        },
+        {
+          "folder": "72-terraform-associate/mock-exams/mock-2",
+          "title": "Mock exam 2: full length, timed",
+          "summary": "A full-length timed practice exam with its own questions, matching the official question count, duration and objective weights (checked before recording).",
+          "short": "Mock exam 2",
+          "planned": true
+        },
+        {
+          "folder": "72-terraform-associate/mock-exams/mock-3",
+          "title": "Mock exam 3: full length, timed",
+          "summary": "A full-length timed practice exam with its own questions, matching the official question count, duration and objective weights (checked before recording).",
+          "short": "Mock exam 3",
+          "planned": true
+        },
+        {
+          "folder": "72-terraform-associate/mock-exams/mock-4",
+          "title": "Mock exam 4: full length, timed",
+          "summary": "A full-length timed practice exam with its own questions, matching the official question count, duration and objective weights (checked before recording).",
+          "short": "Mock exam 4",
+          "planned": true
+        },
+        {
+          "folder": "72-terraform-associate/mock-exams/random-practice",
+          "title": "Random practice exam from the question pool",
+          "summary": "Quick practice or a full exam, drawn fresh each time from the question pool.",
+          "short": "Random practice exam",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "prep-aif-c01",
+      "reason": "Another certification prep course"
+    },
+    {
+      "course": "vscode-masterclass",
+      "reason": "Write Terraform in VS Code"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 21 + welcome. Folders reserved under 72-terraform-associate/. Cover blueprint-terraform-associate to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "72-terraform-associate"
+  ]
+}

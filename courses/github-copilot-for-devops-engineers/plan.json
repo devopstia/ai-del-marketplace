@@ -1,0 +1,212 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "79-copilot/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    }
+  },
+  "course": {
+    "title": "GitHub Copilot for DevOps Engineers",
+    "subtitle": "Use GitHub Copilot for scripts, IaC, pipelines and troubleshooting, with reviews, tests and settings that keep you in control",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nGitHub Copilot can speed up DevOps work when you use it with judgement. You set it up in VS Code, use completions, chat and agent mode for scripts, Dockerfiles, Terraform, Kubernetes manifests and pipelines, and learn when its suggestions are wrong.\n\nYou configure it for a team: custom instructions, content exclusions, privacy settings and code review. Features are checked on GitHub's official pages before recording and never presented as available where they are not.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "developer-tools",
+    "cover": "blueprint-copilot",
+    "share": {
+      "template": "software-dev",
+      "headline": "GitHub Copilot for DevOps Engineers"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Set up GitHub Copilot in VS Code and the terminal",
+      "Use completions, chat and agent mode effectively",
+      "Write scripts, IaC and pipelines with Copilot and verify them",
+      "Review Copilot's suggestions and catch common mistakes",
+      "Configure custom instructions and content exclusions",
+      "Use Copilot for pull request review with a person deciding"
+    ],
+    "requirements": [
+      "A GitHub account with Copilot access (free tier where available)",
+      "VS Code installed"
+    ],
+    "priceCents": 1999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Getting started",
+      "lessons": [
+        {
+          "folder": "79-copilot/00-cop-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "79-copilot/01-cop-what-copilot-can-and-cannot-do",
+          "title": "What Copilot can and cannot do",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "What Copilot can and cannot do",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "79-copilot/02-cop-install-and-configure",
+          "title": "Install and configure",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Install and configure",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Everyday use",
+      "lessons": [
+        {
+          "folder": "79-copilot/03-cop-completions",
+          "title": "Completions",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Completions",
+          "planned": true
+        },
+        {
+          "folder": "79-copilot/04-cop-chat",
+          "title": "Chat",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Chat",
+          "planned": true
+        },
+        {
+          "folder": "79-copilot/05-cop-agent-mode",
+          "title": "Agent mode",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Agent mode",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "DevOps work",
+      "lessons": [
+        {
+          "folder": "79-copilot/06-cop-shell-and-python-scripts",
+          "title": "Shell and Python scripts",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Shell and Python scripts",
+          "planned": true
+        },
+        {
+          "folder": "79-copilot/07-cop-dockerfiles-and-compose",
+          "title": "Dockerfiles and Compose",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Dockerfiles and Compose",
+          "planned": true
+        },
+        {
+          "folder": "79-copilot/08-cop-terraform-and-kubernetes-manifests",
+          "title": "Terraform and Kubernetes manifests",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Terraform and Kubernetes manifests",
+          "planned": true
+        },
+        {
+          "folder": "79-copilot/09-cop-ci-cd-pipelines",
+          "title": "CI/CD pipelines",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "CI/CD pipelines",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Quality and safety",
+      "lessons": [
+        {
+          "folder": "79-copilot/10-cop-review-and-test-every-suggestion",
+          "title": "Review and test every suggestion",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Review and test every suggestion",
+          "planned": true
+        },
+        {
+          "folder": "79-copilot/11-cop-common-mistakes-and-how-to-spot-them",
+          "title": "Common mistakes and how to spot them",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Common mistakes and how to spot them",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Team setup",
+      "lessons": [
+        {
+          "folder": "79-copilot/12-cop-custom-instructions",
+          "title": "Custom instructions",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Custom instructions",
+          "planned": true
+        },
+        {
+          "folder": "79-copilot/13-cop-content-exclusions-and-privacy",
+          "title": "Content exclusions and privacy",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Content exclusions and privacy",
+          "planned": true
+        },
+        {
+          "folder": "79-copilot/14-cop-pull-request-review",
+          "title": "Pull request review",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Pull request review",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project",
+      "lessons": [
+        {
+          "folder": "79-copilot/15-cop-project-a-pipeline-built-with-copilot-and-proven",
+          "title": "Project: a pipeline built with Copilot and proven by tests",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: a pipeline built with Copilot and proven by tests",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "vscode-masterclass",
+      "reason": "The editor Copilot runs in"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 15 + welcome. Folders reserved under 79-copilot/. Cover blueprint-copilot to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "79-copilot"
+  ]
+}

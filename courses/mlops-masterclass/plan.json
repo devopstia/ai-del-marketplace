@@ -1,0 +1,261 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": true,
+    "promoFolder": "71-mlops/promo-trailer"
+  },
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 3999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 3999
+    }
+  },
+  "course": {
+    "title": "MLOps Masterclass: From Notebook to Production",
+    "subtitle": "Take a model from a notebook to a monitored service: data and model versioning, pipelines, registry, deployment, drift and retraining",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nA model in a notebook is an experiment; a model in production is a system. This course teaches the operations around machine learning: reproducible data and experiments, training pipelines, a model registry, automated testing, deployment, monitoring for drift and safe retraining.\n\nYou work with open tools (MLflow, DVC, Kubeflow Pipelines and KServe) on a local cluster, then see how the same ideas map to AWS and Azure managed services. Developer code (the model) and DevOps work (the platform) are clearly separated so you know which part is yours.",
+    "level": "intermediate",
+    "language": "en",
+    "categorySlug": "cloud-ai",
+    "cover": "blueprint-mlops",
+    "share": {
+      "template": "ai",
+      "headline": "MLOps Masterclass"
+    },
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain the ML lifecycle and where operations fit",
+      "Version data and experiments reproducibly",
+      "Build training pipelines and a model registry",
+      "Test and deploy models as services",
+      "Monitor models for drift and data quality",
+      "Retrain safely with approvals",
+      "Map the open-source stack to AWS and Azure services"
+    ],
+    "requirements": [
+      "Python basics",
+      "Docker and Kubernetes basics",
+      "A computer that runs a local cluster; no GPU needed"
+    ],
+    "priceCents": 3999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "MLOps explained",
+      "lessons": [
+        {
+          "folder": "71-mlops/00-mlo-welcome",
+          "title": "Welcome: what you will build and how the course works",
+          "summary": "In-course welcome (rule 36, §4a): the roadmap, the projects and how labs and quizzes work.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "71-mlops/01-mlo-from-notebook-to-production",
+          "title": "From notebook to production",
+          "summary": "Concept: animated explanation, slides PDF and a quiz; its hands-on lesson follows.",
+          "short": "From notebook to production",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "71-mlops/02-mlo-who-does-what-data-science-vs-mlops",
+          "title": "Who does what: data science vs MLOps",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Who does what: data science vs MLOps",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Reproducibility",
+      "lessons": [
+        {
+          "folder": "71-mlops/03-mlo-version-data-with-dvc",
+          "title": "Version data with DVC",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Version data with DVC",
+          "planned": true
+        },
+        {
+          "folder": "71-mlops/04-mlo-track-experiments-with-mlflow",
+          "title": "Track experiments with MLflow",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Track experiments with MLflow",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Pipelines",
+      "lessons": [
+        {
+          "folder": "71-mlops/05-mlo-training-pipelines",
+          "title": "Training pipelines",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Training pipelines",
+          "planned": true
+        },
+        {
+          "folder": "71-mlops/06-mlo-pipelines-on-kubernetes-with-kubeflow",
+          "title": "Pipelines on Kubernetes with Kubeflow",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Pipelines on Kubernetes with Kubeflow",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Model registry",
+      "lessons": [
+        {
+          "folder": "71-mlops/07-mlo-register-and-promote-models",
+          "title": "Register and promote models",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Register and promote models",
+          "planned": true
+        },
+        {
+          "folder": "71-mlops/08-mlo-approvals-and-lineage",
+          "title": "Approvals and lineage",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Approvals and lineage",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Test and deploy",
+      "lessons": [
+        {
+          "folder": "71-mlops/09-mlo-test-a-model-before-release",
+          "title": "Test a model before release",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Test a model before release",
+          "planned": true
+        },
+        {
+          "folder": "71-mlops/10-mlo-serve-with-kserve",
+          "title": "Serve with KServe",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Serve with KServe",
+          "planned": true
+        },
+        {
+          "folder": "71-mlops/11-mlo-canary-and-shadow-deployments",
+          "title": "Canary and shadow deployments",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Canary and shadow deployments",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Monitor",
+      "lessons": [
+        {
+          "folder": "71-mlops/12-mlo-data-and-prediction-drift",
+          "title": "Data and prediction drift",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Data and prediction drift",
+          "planned": true
+        },
+        {
+          "folder": "71-mlops/13-mlo-data-quality-checks",
+          "title": "Data quality checks",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Data quality checks",
+          "planned": true
+        },
+        {
+          "folder": "71-mlops/14-mlo-alerts-and-dashboards",
+          "title": "Alerts and dashboards",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Alerts and dashboards",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Retrain",
+      "lessons": [
+        {
+          "folder": "71-mlops/15-mlo-retraining-triggers",
+          "title": "Retraining triggers",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Retraining triggers",
+          "planned": true
+        },
+        {
+          "folder": "71-mlops/16-mlo-safe-retraining-with-a-person-approving",
+          "title": "Safe retraining with a person approving",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Safe retraining with a person approving",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Cloud",
+      "lessons": [
+        {
+          "folder": "71-mlops/17-mlo-mlops-on-aws",
+          "title": "MLOps on AWS",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "MLOps on AWS",
+          "planned": true
+        },
+        {
+          "folder": "71-mlops/18-mlo-mlops-on-azure",
+          "title": "MLOps on Azure",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "MLOps on Azure",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project",
+      "lessons": [
+        {
+          "folder": "71-mlops/19-mlo-project-an-end-to-end-ml-platform",
+          "title": "Project: an end-to-end ML platform",
+          "summary": "Hands-on: the complete step on screen, COMMANDS.md with every command, slides PDF, a lab you can repeat and a quiz.",
+          "short": "Project: an end-to-end ML platform",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "related": [
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Managed AI services on AWS"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "Managed AI services on Azure"
+    }
+  ],
+  "notes": [
+    "DevOps catalogue expansion requested by the owner 2026-12-04 (plan and Coming soon only, no video production yet).",
+    "Lessons: 19 + welcome. Folders reserved under 71-mlops/. Cover blueprint-mlops to be designed and approved (rule 17)."
+  ],
+  "watchGroups": [
+    "71-mlops"
+  ]
+}
