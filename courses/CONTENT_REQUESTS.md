@@ -3939,3 +3939,6 @@ Plan: `courses/ai-agents-cli/AGENTS_CLI_PLAN.md` (folders in LESSON_FOLDERS.md, 
   (`release-2026-12-04-catalog-covers`, commit 2b6b77a; rollback `release-2026-12-03-ai-eng-covers`); categories `career` and
   `devops-foundations` created; all 22 courses live on production as Coming soon (Notify me, no purchase). No video
   production until the owner starts it.
+- 2026-12-04 · **Prompt Engineering Masterclass retargeted DevOps-first (owner).** Live as Coming soon under the new title
+  "Prompt Engineering Masterclass for DevOps: From Beginner to Advanced" ($49.99, 56 lessons + welcome, same lesson ids);
+  the 9 renamed modules' empty old sections were pruned. CURRICULUM_01_PROMPT_ENGINEERING.md is superseded by the plan.

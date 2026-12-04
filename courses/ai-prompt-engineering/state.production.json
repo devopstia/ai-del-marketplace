@@ -1,20 +1,20 @@
 {
   "sections": {
-    "How AI models read your words": "54e0675e-c679-44d2-8251-b7011e42970f",
-    "Anatomy of a good prompt and common mistakes": "58e0fc9a-a9c9-4d8a-8e13-d29dd6db0e57",
-    "Roles, context and instructions": "9c6c803b-ff91-44d5-9c52-95e07bcdcd19",
     "Examples and few-shot": "c2bcb301-20f9-4ff9-b67c-7010883dd4c0",
-    "Constraints and output formats": "47e70be6-c8ed-4dd7-86bc-dc5563c0ad24",
     "Iterate and refine": "0d02e90a-9a09-402b-a72b-dc924b02e6de",
-    "Break big tasks into steps and chain prompts": "4d36690f-0b58-4a37-a64f-bcb3c5d210fd",
     "Structured prompts, system instructions and templates": "52f76968-024b-473e-852a-8eaa3ef6baff",
-    "Tokens, context windows and long documents": "79bc55ae-e3ab-4306-9be0-8f0adcb0279a",
     "Hallucinations and verification": "cadbd7cb-ae33-43f8-9053-b2fb28d6a1ac",
-    "Multimodal prompting": "894f5b81-03b1-46b1-94bc-25d1c03f10d4",
-    "Prompts for work: business, research and teaching": "2c4a8e35-50e5-45cc-9ced-3047b2d57a7d",
-    "Prompts for software, UI and DevOps": "2dbbf591-8494-4cc4-9b15-f0f79f8a9656",
     "Evaluate and secure prompts": "4fe3b6da-02cb-41ae-b49c-b7cd15e09158",
-    "Projects": "671250c8-7a26-4097-a619-399f878ba680"
+    "Projects": "671250c8-7a26-4097-a619-399f878ba680",
+    "How AI models read your requests": "fddc91e2-00ba-4236-b4dc-5c985d790d46",
+    "Anatomy of a good DevOps prompt": "ea39cd1e-c5c0-45d6-9230-fb7338b5672f",
+    "Context: give the model your system": "4731c137-6b06-476e-a465-befbdcd568b0",
+    "Output formats for automation": "6a77f831-f406-4adf-9142-9ac9ea49317f",
+    "Break big changes into checked steps": "36babc24-067f-484c-baf6-a1c7c9a722e5",
+    "Long inputs: logs, configs and documents": "8ab346e6-c93f-40f1-ad0e-e6c1aa4ce080",
+    "Screenshots and diagrams": "9468b25b-790c-423c-9704-d882e75a3265",
+    "Prompts for operations": "11ccd35a-28c4-467c-b25d-abadba1a834f",
+    "Prompts for code, IaC and pipelines": "40f550f5-a3a0-4f3c-9184-46183cd2e9a5"
   },
   "lessons": {
     "60-ai-prompt/00-ape-welcome": "e045abd4-62d3-4c2d-938d-7035624ef5df",
@@ -78,5 +78,7 @@
   "quizzes": {},
   "articles": {},
   "files": {},
-  "courseId": "d32d3649-c594-432e-b360-7c069df913e7"
+  "courseId": "d32d3649-c594-432e-b360-7c069df913e7",
+  "assessments": {},
+  "quizFiles": {}
 }
