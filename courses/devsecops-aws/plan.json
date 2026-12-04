@@ -1044,7 +1044,7 @@
           "folder": "40-devsecops-shared/113-dso-pipeline-threats",
           "title": "The pipeline as a target: threats and runner security",
           "summary": "Threat-model the pipeline. Poisoned pipeline example, defensively.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/114-dso-actions-least-privilege",

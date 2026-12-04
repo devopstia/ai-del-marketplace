@@ -463,7 +463,7 @@
           "title": "The pipeline as a target: threats and runner security",
           "short": "Pipeline threats",
           "summary": "Why attackers target pipelines and runners, and the controls that stop them. Shared lesson from the DevSecOps courses.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/115-dso-security-stages",

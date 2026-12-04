@@ -197,7 +197,7 @@
           "title": "A lightweight information extraction app",
           "summary": "Covers official objectives 2.4.4.",
           "short": "A lightweight information extraction app",
-          "planned": true
+          "planned": false
         }
       ]
     },
