@@ -7232,6 +7232,376 @@
         "aiops-aws",
         "aiops-azure"
       ]
+    },
+    "1568d9c1ce37a5194f1ae3ff06a9bda9a5e141d1591832b982002772882bb885": {
+      "kind": "video",
+      "assetId": "dce5731e-dce4-457f-9a5b-03a267991e25",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-04T22:03:11.807Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "ready"
+    },
+    "fbabf3de0f9d58caa33a98a1664efe19bd2f7bd0458a96c991974999a1cbf33f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/d5ee59ff-cfc4-4928-9121-3be8c92ea969/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-04T22:03:12.422Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ]
+    },
+    "c52482c82a79cca8cc60dc16c4ebe14d1818337a428931eecb083d30ec1dea09": {
+      "kind": "video",
+      "assetId": "79722c97-5a8e-4a7f-9772-5ad323515323",
+      "name": "your-first-conversation-with-an-ai-assistant-sign-up-free-ask-follow-up-start-a-.mp4",
+      "at": "2026-12-04T22:03:54.632Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "ready"
+    },
+    "9f47c40299ed38c451a09e9cd0cd880f0fbeb156af6242c617922ce357b8188c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/6ed878dc-1ced-47b2-a8c2-7b852468c1eb/your-first-conversation-with-an-ai-assistant-sign-up-free-ask-follow-up-start-a--slides.pdf",
+      "name": "your-first-conversation-with-an-ai-assistant-sign-up-free-ask-follow-up-start-a--slides.pdf",
+      "at": "2026-12-04T22:03:55.526Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ]
+    },
+    "8ebfaa4dfd10343a800583a12b616cda7bc43af95a2234305015c219d4c05603": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/a2e5c24d-6646-4759-8cfe-54d48c78f989/your-first-conversation-with-an-ai-assistant-sign-up-free-ask-follow-up-start-a--my-first-chat-card-pdf-a4.pdf",
+      "name": "your-first-conversation-with-an-ai-assistant-sign-up-free-ask-follow-up-start-a--my-first-chat-card-pdf-a4.pdf",
+      "at": "2026-12-04T22:03:55.830Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ]
+    },
+    "85d73f69ad7b3e237f8be03a81a4500cb84a7149a0df10b46afa99779da37d8e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/49b3748a-97e7-42c2-8415-f99682a83aa7/your-first-conversation-with-an-ai-assistant-sign-up-free-ask-follow-up-start-a--my-first-chat-card-pdf-letter.pdf",
+      "name": "your-first-conversation-with-an-ai-assistant-sign-up-free-ask-follow-up-start-a--my-first-chat-card-pdf-letter.pdf",
+      "at": "2026-12-04T22:03:56.096Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ]
+    },
+    "3f58ff384b796ed103417cab19e1f7e2e928deb5c4ca798edbfe39015576905e": {
+      "kind": "video",
+      "assetId": "f160b90d-943e-4532-8a61-b9de4777d99b",
+      "name": "when-ai-is-confidently-wrong-check-before-you-trust.mp4",
+      "at": "2026-12-04T22:04:18.908Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "ready"
+    },
+    "573e13c287ce1450f290183c8a808e89b8e9cf9da1f5e4263dddc9a829a406b2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/476dd312-dcca-4d65-b4b3-dd513cec4f76/when-ai-is-confidently-wrong-check-before-you-trust-slides.pdf",
+      "name": "when-ai-is-confidently-wrong-check-before-you-trust-slides.pdf",
+      "at": "2026-12-04T22:04:19.634Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ]
+    },
+    "bb9b6862aa810605e9e63af57a2f3c55bad6a3e9374d0123a526357a5712c5ee": {
+      "kind": "video",
+      "assetId": "a1bfb2ec-cf2b-40b9-be88-36aa45620a92",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-04T22:04:34.210Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "processing"
+    },
+    "df8f261253c72a260fb331b3a1ab59b5e8b7e2ccb95eaa2c46fbc7948e5e8c32": {
+      "kind": "video",
+      "assetId": "d094a4dd-672d-4029-b882-be6361402a40",
+      "name": "your-first-resources-on-the-cloud.mp4",
+      "at": "2026-12-04T22:05:08.680Z",
+      "courses": [
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "f1b33a66782d10b0e8067e5f914272cfba596ccde177920cecef7274cdaeb4c6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/020fb3ef-7848-4b8e-8b14-cdadbbfb1c6b/resources/3f6e53ea-6cde-451a-b8ba-66cab1e5c8f4/your-first-resources-on-the-cloud-slides.pdf",
+      "name": "your-first-resources-on-the-cloud-slides.pdf",
+      "at": "2026-12-04T22:05:09.885Z",
+      "courses": [
+        "terraform-azure"
+      ]
+    },
+    "332d8e11079e7112f2de44704f337e4be02977bf2f5622f4142bd921d9cb2cd6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/020fb3ef-7848-4b8e-8b14-cdadbbfb1c6b/resources/b9bdfd12-c2c0-4719-bbc9-c7bc3dad7e5f/your-first-resources-on-the-cloud-lab.zip",
+      "name": "your-first-resources-on-the-cloud-lab.zip",
+      "at": "2026-12-04T22:05:10.161Z",
+      "courses": [
+        "terraform-azure"
+      ]
+    },
+    "2a0baede01e7b77c5c0c72b62658ec97ab07af68b4b27b7eda02fa2f92877e24": {
+      "kind": "video",
+      "assetId": "911daa72-dcc3-4597-acaf-00a6c6747107",
+      "name": "runtime-threats-and-detection.mp4",
+      "at": "2026-12-04T22:05:58.691Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "4ae428306fe65280a3cd79c04134fdb0f727d50439d394da572edc97988fa893": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/83e9f67d-eb9a-42e1-ae27-6edfe4072143/runtime-threats-and-detection-slides.pdf",
+      "name": "runtime-threats-and-detection-slides.pdf",
+      "at": "2026-12-04T22:06:00.107Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "b90d514601f01aec582b075c461f46f632a3cd89fc07711109707f2cdf8c3efb": {
+      "kind": "video",
+      "assetId": "2d6d516d-2a64-493c-bddc-f627aee64b74",
+      "name": "welcome-what-security-is-about-and-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-04T22:07:11.934Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "5ee56c3f2c3587fe346bf98862518a7c14f263ca588302fb90c061e246203ba5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/b338b118-9c1f-4e19-9901-613ed0670858/welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-04T22:07:12.617Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "cef15a418c65456e470c58355028038f351ab4ae0275aeb3e587c061d3eb3ad7": {
+      "kind": "video",
+      "assetId": "4e493167-f8ac-418b-bcef-18767b0e6b23",
+      "name": "where-your-words-go-when-you-chat-with-ai-data-storage-and-who-can-see-it.mp4",
+      "at": "2026-12-04T22:08:04.036Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "901253ac5e0b11ac91cd8cddcf79593bc2be9ebb6f4261fd7ea866eb7758a810": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/2538c5d3-3e33-45c1-89e6-81de2b69a68d/where-your-words-go-when-you-chat-with-ai-data-storage-and-who-can-see-it-slides.pdf",
+      "name": "where-your-words-go-when-you-chat-with-ai-data-storage-and-who-can-see-it-slides.pdf",
+      "at": "2026-12-04T22:08:04.984Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "7ce1289de2fc7c1553d9cb1b283b9b65a7e361b6c8a267d071e409837c3ac091": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/e8aaef1b-a1fd-42cf-9fa0-6a978368366e/where-your-words-go-when-you-chat-with-ai-data-storage-and-who-can-see-it-lab.zip",
+      "name": "where-your-words-go-when-you-chat-with-ai-data-storage-and-who-can-see-it-lab.zip",
+      "at": "2026-12-04T22:08:05.264Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "38df21c17a4682a539ab4b12e41d527c8927e039398b5b4d5b3828a7b29c39f5": {
+      "kind": "video",
+      "assetId": "d59741e8-ad3e-4c41-b100-0b091ebbdcd4",
+      "name": "prompt-injection-in-plain-words-hidden-instructions-in-a-page-or-an-email.mp4",
+      "at": "2026-12-04T22:08:40.070Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "0c7ae873a40e82d8fa8b344fbb96bc7c867208a58a5fefb319fd6b2029e013da": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/0c322845-7fcb-4b06-9251-5ef9b97e6e87/prompt-injection-in-plain-words-hidden-instructions-in-a-page-or-an-email-slides.pdf",
+      "name": "prompt-injection-in-plain-words-hidden-instructions-in-a-page-or-an-email-slides.pdf",
+      "at": "2026-12-04T22:08:41.027Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "f1b6c1d322d036b6f786ccd47a9dce9d22bf7780d43877391a2e956690754cca": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/2e84b502-3ec2-4489-aef2-4196ac2d5e5e/prompt-injection-in-plain-words-hidden-instructions-in-a-page-or-an-email-lab.zip",
+      "name": "prompt-injection-in-plain-words-hidden-instructions-in-a-page-or-an-email-lab.zip",
+      "at": "2026-12-04T22:08:41.303Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "ba52d7d0172f4468a3e8f832953aebde44b9e06977c298b9cc0586df743737c1": {
+      "kind": "video",
+      "assetId": "7cef6298-521d-4253-890d-92d8575eeca2",
+      "name": "ask-ai-about-a-suspicious-message-safely-what-it-can-tell-you-and-how-you-verify.mp4",
+      "at": "2026-12-04T22:09:13.426Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "bd819d680f30cd0e75963aab0e102fdae0481c707c8d362271fb693e6347b942": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/d2af34d1-61e2-4f1d-bbec-58f3f3774d77/ask-ai-about-a-suspicious-message-safely-what-it-can-tell-you-and-how-you-verify-slides.pdf",
+      "name": "ask-ai-about-a-suspicious-message-safely-what-it-can-tell-you-and-how-you-verify-slides.pdf",
+      "at": "2026-12-04T22:09:14.239Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "ece0aa5bd4d5b3d6796bea30a163215f5af2283e0a8d701f3f86ef7015825021": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/7937f18f-afeb-4cc9-911d-c239f9c2d447/ask-ai-about-a-suspicious-message-safely-what-it-can-tell-you-and-how-you-verify-lab.zip",
+      "name": "ask-ai-about-a-suspicious-message-safely-what-it-can-tell-you-and-how-you-verify-lab.zip",
+      "at": "2026-12-04T22:09:14.488Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "b3891b88264e10e20a9709828e4883ead9f775bf9451a7279a8ab7eaffa8e7b3": {
+      "kind": "video",
+      "assetId": "1ea6c167-6883-473c-8961-da91458695d6",
+      "name": "ai-at-work-approved-tools-company-rules-and-shadow-ai.mp4",
+      "at": "2026-12-04T22:09:46.579Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "0e48d9b1bcb39da9a93ca1a66b38e628e1b0a1bf92a30df26fba2ffb5e110ee1": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/29aafd29-953d-477f-8578-f956d78998bb/ai-at-work-approved-tools-company-rules-and-shadow-ai-slides.pdf",
+      "name": "ai-at-work-approved-tools-company-rules-and-shadow-ai-slides.pdf",
+      "at": "2026-12-04T22:09:47.454Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "4a5c0a76b0433139fba5bd0ff8b4777ab075c3098a5a974226250d9d49a1bf76": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/49b0c95c-e334-4926-a2ea-536b39041455/ai-at-work-approved-tools-company-rules-and-shadow-ai-lab.zip",
+      "name": "ai-at-work-approved-tools-company-rules-and-shadow-ai-lab.zip",
+      "at": "2026-12-04T22:09:47.726Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "51b67088de9cab7c0e6942b223b8120fb8fd4b7dacc23141b4cc1bfa876f27ec": {
+      "kind": "video",
+      "assetId": "e994b3c4-683b-44c3-9b21-16f5d26ce88d",
+      "name": "when-ai-can-act-for-you-agents-permissions-and-saying-no.mp4",
+      "at": "2026-12-04T22:10:15.706Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "be18562c311e571ea30def19f76ef5572b217b9eb4b28b0693047f92d221f847": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/d559047e-b7e6-42cf-8c8c-fb2c44fa62b3/when-ai-can-act-for-you-agents-permissions-and-saying-no-slides.pdf",
+      "name": "when-ai-can-act-for-you-agents-permissions-and-saying-no-slides.pdf",
+      "at": "2026-12-04T22:10:16.899Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "5f9fcc3793a59c15ed6bba4975f8c5b182270624ad6c2a5825c1da1c78446e34": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/d0a0f275-6549-469b-a69c-62f726863d34/when-ai-can-act-for-you-agents-permissions-and-saying-no-lab.zip",
+      "name": "when-ai-can-act-for-you-agents-permissions-and-saying-no-lab.zip",
+      "at": "2026-12-04T22:10:17.170Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "09e2a3d8b9b8825e60ec18aa02b5280e438ce6960ceb05c871df60d27488bbb3": {
+      "kind": "video",
+      "assetId": "e1bde157-2379-4a86-a804-5aed8ec9c0d2",
+      "name": "ai-that-writes-code-why-it-can-be-insecure-and-how-teams-check-it.mp4",
+      "at": "2026-12-04T22:10:47.258Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "2770ca16f98ce01dac024c251dc94d5c6fb5764581a9c61cbeff0e95db886994": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/838b3a2e-d668-499d-a135-c8638c16870a/ai-that-writes-code-why-it-can-be-insecure-and-how-teams-check-it-slides.pdf",
+      "name": "ai-that-writes-code-why-it-can-be-insecure-and-how-teams-check-it-slides.pdf",
+      "at": "2026-12-04T22:10:48.150Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "c5d2ac10b9e4bc96429982f8f2a317893449b217b5c5431f0fdb916b4f83e899": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/d22c5ef4-b5ed-48f8-a545-1949189f2f25/ai-that-writes-code-why-it-can-be-insecure-and-how-teams-check-it-lab.zip",
+      "name": "ai-that-writes-code-why-it-can-be-insecure-and-how-teams-check-it-lab.zip",
+      "at": "2026-12-04T22:10:48.433Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "5ed98879151504e65cf4cac822ff380aaf757db9b5eb844b85d157f055168bdc": {
+      "kind": "video",
+      "assetId": "12c46bb3-325d-4414-b856-cc8811607bb0",
+      "name": "hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management.mp4",
+      "at": "2026-12-04T22:11:48.729Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "fd7ea70a0e7a4b01bb0b43e83e0d31a1b18c91560cdd311df63fdd510bc671d4": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/3e3ac8f2-798f-4e57-b312-444b049b3d16/hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-slides.pdf",
+      "name": "hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-slides.pdf",
+      "at": "2026-12-04T22:11:50.144Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "c73f853d7905d3c65ef490b08a29caeb53965c5ee17b2ed4f916a6b536862721": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/ba8e08c1-e4cc-48dd-ba71-045e22853b95/hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-lab.zip",
+      "name": "hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-lab.zip",
+      "at": "2026-12-04T22:11:50.944Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "7914f2ec4cb55b8f078e1735e4f89b3a2a82e266236f42f80966aef68b7535b1": {
+      "kind": "video",
+      "assetId": "1a48438e-d0be-4178-a01a-2947ca4189cb",
+      "name": "mtls-and-service-mesh-concepts.mp4",
+      "at": "2026-12-04T22:12:45.964Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "d96370431094cab00bc5e288b5a8fb37c779a085d1139afc8066cd64a5a10159": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/aeae41f9-b540-479d-89b4-9e04a4c051f4/mtls-and-service-mesh-concepts-slides.pdf",
+      "name": "mtls-and-service-mesh-concepts-slides.pdf",
+      "at": "2026-12-04T22:12:46.746Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
     }
   }
 }

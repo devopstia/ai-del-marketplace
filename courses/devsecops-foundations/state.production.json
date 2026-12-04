@@ -2,7 +2,9 @@
   "sections": {
     "Start here": "94f52f2a-dfef-4ff8-867e-8693a45711f7",
     "Who you are and what you can open": "a32a1385-30fd-4f51-b44e-4808c4fee404",
-    "How teams build safe software": "72d7f4c5-8bb1-4328-952b-93222054492e"
+    "How teams build safe software": "72d7f4c5-8bb1-4328-952b-93222054492e",
+    "AI and your security": "e1f0f0b0-081a-477e-8fa7-67f1f517d17b",
+    "Your checklist and next steps": "e5cb8dda-3a90-4404-ab13-b1f933b75400"
   },
   "lessons": {
     "39-devsecops-foundations/00-intro-devsecops-foundations": "a213d3fb-dfaf-4239-b73b-12c06eed7865",
@@ -17,7 +19,13 @@
     "39-devsecops-foundations/09-dsf-vulnerabilities-updates": "2435da52-f360-4311-9169-eb98b24a2f2d",
     "39-devsecops-foundations/10-dsf-devsecops-lifecycle": "5e3e04c5-e7bb-4a40-82a4-fd0a5dbf51e0",
     "39-devsecops-foundations/11-dsf-ai-security-safe-use": "c75935ce-ef19-48e9-bfee-2299ce967a0f",
-    "39-devsecops-foundations/12-dsf-checklist-next-steps": "92cab21e-d3ab-4692-b5bf-4ee814fa7414"
+    "39-devsecops-foundations/12-dsf-checklist-next-steps": "92cab21e-d3ab-4692-b5bf-4ee814fa7414",
+    "39-devsecops-foundations/13-dsf-ai-data-flow": "95192473-f505-48a7-98be-c105e88bd190",
+    "39-devsecops-foundations/14-dsf-prompt-injection-basics": "6746c843-2603-4f0f-8a1b-b8da3e0b89e0",
+    "39-devsecops-foundations/15-dsf-ai-check-message": "ff0e3b3f-2832-4c74-a1a4-abbc69e5730d",
+    "39-devsecops-foundations/16-dsf-ai-at-work": "8980e1ac-75fd-4c9a-8dda-abf22ac75857",
+    "39-devsecops-foundations/17-dsf-ai-agents-permissions": "27b8f0cd-96fb-40a0-a95d-d89870fad6e2",
+    "39-devsecops-foundations/18-dsf-ai-written-code": "7665ce4d-99af-4bba-ba60-d3a52ae97924"
   },
   "quizzes": {
     "39-devsecops-foundations/01-dsf-what-security-means": "89f55bb8-edb7-4fc9-98f6-c70abcb89baf",
@@ -31,7 +39,13 @@
     "39-devsecops-foundations/08-dsf-least-privilege-zero-trust": "847d094d-0f64-45e4-ba3f-b9dd2263eaba",
     "39-devsecops-foundations/09-dsf-vulnerabilities-updates": "aea42c9e-6733-4ea3-8f8a-400a37bf7633",
     "39-devsecops-foundations/11-dsf-ai-security-safe-use": "9c1ef24b-5b52-4cd8-b9c8-c4252c2a8620",
-    "39-devsecops-foundations/12-dsf-checklist-next-steps": "2b108143-8a6e-4e9a-895c-d4312420dcf0"
+    "39-devsecops-foundations/12-dsf-checklist-next-steps": "2b108143-8a6e-4e9a-895c-d4312420dcf0",
+    "39-devsecops-foundations/13-dsf-ai-data-flow": "eef43012-9b4d-4ef6-9726-70ddc2eae6d4",
+    "39-devsecops-foundations/14-dsf-prompt-injection-basics": "4d9280f4-db6f-400a-bd78-61a05b3b2058",
+    "39-devsecops-foundations/15-dsf-ai-check-message": "27d23baa-68ed-4c04-8d3a-04ee36786aea",
+    "39-devsecops-foundations/16-dsf-ai-at-work": "88e799f5-1ff7-47fb-93ad-4866ef9abcd6",
+    "39-devsecops-foundations/17-dsf-ai-agents-permissions": "f558477d-5832-4cf2-9bd5-bfa61afe3af6",
+    "39-devsecops-foundations/18-dsf-ai-written-code": "ac91f313-c0e0-4f17-8de9-f8ce8c1e3f70"
   },
   "articles": {},
   "files": {
@@ -262,6 +276,126 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/2bb38828-f011-4da7-98cc-b0e6fd708a98/welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
       "name": "welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
       "at": "2026-12-04T10:59:34.158Z"
+    },
+    "b90d514601f01aec582b075c461f46f632a3cd89fc07711109707f2cdf8c3efb": {
+      "kind": "video",
+      "assetId": "2d6d516d-2a64-493c-bddc-f627aee64b74",
+      "name": "welcome-what-security-is-about-and-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-04T22:07:11.931Z"
+    },
+    "5ee56c3f2c3587fe346bf98862518a7c14f263ca588302fb90c061e246203ba5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/b338b118-9c1f-4e19-9901-613ed0670858/welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-04T22:07:12.612Z"
+    },
+    "cef15a418c65456e470c58355028038f351ab4ae0275aeb3e587c061d3eb3ad7": {
+      "kind": "video",
+      "assetId": "4e493167-f8ac-418b-bcef-18767b0e6b23",
+      "name": "where-your-words-go-when-you-chat-with-ai-data-storage-and-who-can-see-it.mp4",
+      "at": "2026-12-04T22:08:04.031Z"
+    },
+    "901253ac5e0b11ac91cd8cddcf79593bc2be9ebb6f4261fd7ea866eb7758a810": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/2538c5d3-3e33-45c1-89e6-81de2b69a68d/where-your-words-go-when-you-chat-with-ai-data-storage-and-who-can-see-it-slides.pdf",
+      "name": "where-your-words-go-when-you-chat-with-ai-data-storage-and-who-can-see-it-slides.pdf",
+      "at": "2026-12-04T22:08:04.979Z"
+    },
+    "7ce1289de2fc7c1553d9cb1b283b9b65a7e361b6c8a267d071e409837c3ac091": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/e8aaef1b-a1fd-42cf-9fa0-6a978368366e/where-your-words-go-when-you-chat-with-ai-data-storage-and-who-can-see-it-lab.zip",
+      "name": "where-your-words-go-when-you-chat-with-ai-data-storage-and-who-can-see-it-lab.zip",
+      "at": "2026-12-04T22:08:05.260Z"
+    },
+    "38df21c17a4682a539ab4b12e41d527c8927e039398b5b4d5b3828a7b29c39f5": {
+      "kind": "video",
+      "assetId": "d59741e8-ad3e-4c41-b100-0b091ebbdcd4",
+      "name": "prompt-injection-in-plain-words-hidden-instructions-in-a-page-or-an-email.mp4",
+      "at": "2026-12-04T22:08:40.068Z"
+    },
+    "0c7ae873a40e82d8fa8b344fbb96bc7c867208a58a5fefb319fd6b2029e013da": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/0c322845-7fcb-4b06-9251-5ef9b97e6e87/prompt-injection-in-plain-words-hidden-instructions-in-a-page-or-an-email-slides.pdf",
+      "name": "prompt-injection-in-plain-words-hidden-instructions-in-a-page-or-an-email-slides.pdf",
+      "at": "2026-12-04T22:08:41.026Z"
+    },
+    "f1b6c1d322d036b6f786ccd47a9dce9d22bf7780d43877391a2e956690754cca": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/2e84b502-3ec2-4489-aef2-4196ac2d5e5e/prompt-injection-in-plain-words-hidden-instructions-in-a-page-or-an-email-lab.zip",
+      "name": "prompt-injection-in-plain-words-hidden-instructions-in-a-page-or-an-email-lab.zip",
+      "at": "2026-12-04T22:08:41.301Z"
+    },
+    "ba52d7d0172f4468a3e8f832953aebde44b9e06977c298b9cc0586df743737c1": {
+      "kind": "video",
+      "assetId": "7cef6298-521d-4253-890d-92d8575eeca2",
+      "name": "ask-ai-about-a-suspicious-message-safely-what-it-can-tell-you-and-how-you-verify.mp4",
+      "at": "2026-12-04T22:09:13.425Z"
+    },
+    "bd819d680f30cd0e75963aab0e102fdae0481c707c8d362271fb693e6347b942": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/d2af34d1-61e2-4f1d-bbec-58f3f3774d77/ask-ai-about-a-suspicious-message-safely-what-it-can-tell-you-and-how-you-verify-slides.pdf",
+      "name": "ask-ai-about-a-suspicious-message-safely-what-it-can-tell-you-and-how-you-verify-slides.pdf",
+      "at": "2026-12-04T22:09:14.237Z"
+    },
+    "ece0aa5bd4d5b3d6796bea30a163215f5af2283e0a8d701f3f86ef7015825021": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/7937f18f-afeb-4cc9-911d-c239f9c2d447/ask-ai-about-a-suspicious-message-safely-what-it-can-tell-you-and-how-you-verify-lab.zip",
+      "name": "ask-ai-about-a-suspicious-message-safely-what-it-can-tell-you-and-how-you-verify-lab.zip",
+      "at": "2026-12-04T22:09:14.486Z"
+    },
+    "b3891b88264e10e20a9709828e4883ead9f775bf9451a7279a8ab7eaffa8e7b3": {
+      "kind": "video",
+      "assetId": "1ea6c167-6883-473c-8961-da91458695d6",
+      "name": "ai-at-work-approved-tools-company-rules-and-shadow-ai.mp4",
+      "at": "2026-12-04T22:09:46.575Z"
+    },
+    "0e48d9b1bcb39da9a93ca1a66b38e628e1b0a1bf92a30df26fba2ffb5e110ee1": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/29aafd29-953d-477f-8578-f956d78998bb/ai-at-work-approved-tools-company-rules-and-shadow-ai-slides.pdf",
+      "name": "ai-at-work-approved-tools-company-rules-and-shadow-ai-slides.pdf",
+      "at": "2026-12-04T22:09:47.446Z"
+    },
+    "4a5c0a76b0433139fba5bd0ff8b4777ab075c3098a5a974226250d9d49a1bf76": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/49b0c95c-e334-4926-a2ea-536b39041455/ai-at-work-approved-tools-company-rules-and-shadow-ai-lab.zip",
+      "name": "ai-at-work-approved-tools-company-rules-and-shadow-ai-lab.zip",
+      "at": "2026-12-04T22:09:47.719Z"
+    },
+    "51b67088de9cab7c0e6942b223b8120fb8fd4b7dacc23141b4cc1bfa876f27ec": {
+      "kind": "video",
+      "assetId": "e994b3c4-683b-44c3-9b21-16f5d26ce88d",
+      "name": "when-ai-can-act-for-you-agents-permissions-and-saying-no.mp4",
+      "at": "2026-12-04T22:10:15.702Z"
+    },
+    "be18562c311e571ea30def19f76ef5572b217b9eb4b28b0693047f92d221f847": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/d559047e-b7e6-42cf-8c8c-fb2c44fa62b3/when-ai-can-act-for-you-agents-permissions-and-saying-no-slides.pdf",
+      "name": "when-ai-can-act-for-you-agents-permissions-and-saying-no-slides.pdf",
+      "at": "2026-12-04T22:10:16.894Z"
+    },
+    "5f9fcc3793a59c15ed6bba4975f8c5b182270624ad6c2a5825c1da1c78446e34": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/d0a0f275-6549-469b-a69c-62f726863d34/when-ai-can-act-for-you-agents-permissions-and-saying-no-lab.zip",
+      "name": "when-ai-can-act-for-you-agents-permissions-and-saying-no-lab.zip",
+      "at": "2026-12-04T22:10:17.166Z"
+    },
+    "09e2a3d8b9b8825e60ec18aa02b5280e438ce6960ceb05c871df60d27488bbb3": {
+      "kind": "video",
+      "assetId": "e1bde157-2379-4a86-a804-5aed8ec9c0d2",
+      "name": "ai-that-writes-code-why-it-can-be-insecure-and-how-teams-check-it.mp4",
+      "at": "2026-12-04T22:10:47.255Z"
+    },
+    "2770ca16f98ce01dac024c251dc94d5c6fb5764581a9c61cbeff0e95db886994": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/838b3a2e-d668-499d-a135-c8638c16870a/ai-that-writes-code-why-it-can-be-insecure-and-how-teams-check-it-slides.pdf",
+      "name": "ai-that-writes-code-why-it-can-be-insecure-and-how-teams-check-it-slides.pdf",
+      "at": "2026-12-04T22:10:48.145Z"
+    },
+    "c5d2ac10b9e4bc96429982f8f2a317893449b217b5c5431f0fdb916b4f83e899": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/d22c5ef4-b5ed-48f8-a545-1949189f2f25/ai-that-writes-code-why-it-can-be-insecure-and-how-teams-check-it-lab.zip",
+      "name": "ai-that-writes-code-why-it-can-be-insecure-and-how-teams-check-it-lab.zip",
+      "at": "2026-12-04T22:10:48.428Z"
     }
   },
   "courseId": "b47b2aea-9aa8-462f-843e-b71a640eaa4c",
@@ -281,7 +415,14 @@
     "3fe8955e-b491-43d4-92b8-35ecf2ddd995": "8486cbb9756b13692e05cb5d078dd415b63b39f6cdfccdb28403569c84b63d22",
     "4101e5eb-f5d5-496b-8a6a-ab045a5ad85e": "480e6259e8aa6583068ecf3e4a5f31cff126da53cd966551b075556d2d7f3dfa",
     "a657a693-35a2-47cd-ad7d-951cb1abd10c": "760210604c06a93b30d46c00434920775f5806615ce15a2676253c9b42e5ef6e",
-    "81ff34c7-a390-4569-839f-282baa520b0b": "cf5c18b2ed2b5c4ca182691ddfc7fc85b093dfad093fc348cbaf41a19450d304"
+    "81ff34c7-a390-4569-839f-282baa520b0b": "cf5c18b2ed2b5c4ca182691ddfc7fc85b093dfad093fc348cbaf41a19450d304",
+    "2d6d516d-2a64-493c-bddc-f627aee64b74": "d1971a62a9583ccadc3b7d48e2c946f5d69a2ee9d7df07670f9307f0298e79ee",
+    "4e493167-f8ac-418b-bcef-18767b0e6b23": "f4ea81272956d8e03860699af687a0ece4433e86b8573563e93eb71a33774f5b",
+    "d59741e8-ad3e-4c41-b100-0b091ebbdcd4": "edffbc336e208ec08f2f5415fe078270a49a9b40eced1b265773841e36ccba50",
+    "7cef6298-521d-4253-890d-92d8575eeca2": "a62b2f22bd5dafb92f7ae67caf7198c5986042c9fef05ec51c01319b045a4b02",
+    "1ea6c167-6883-473c-8961-da91458695d6": "dbc3dfd715881e6d11e0d18f4d9abc4046cb2ebb67cebcb77e625154d5a9c5c4",
+    "e994b3c4-683b-44c3-9b21-16f5d26ce88d": "96a0fd4dc5a6ffdf81638dafac3e51a14a5b7c6f59c1a2925da0ae850cf70ee4",
+    "e1bde157-2379-4a86-a804-5aed8ec9c0d2": "d335cae5c9708e31d12f75c0d7d453b58004c4a87484e362917ff69cdbec1923"
   },
   "resources": {
     "39-devsecops-foundations/01-dsf-what-security-means#slides": "a88a6cf29d58b6bd3cc71962e90b2e5a3b1ae8bbbe02d5d91d2d679445f84b75",
@@ -302,7 +443,19 @@
     "39-devsecops-foundations/12-dsf-checklist-next-steps#slides": "fdbddf378ea05a58c8a07aa2bef84e4f6988018747a9cfb78a448935db448d30",
     "39-devsecops-foundations/12-dsf-checklist-next-steps#extra:Everyday Security Checklist (PDF, A4)": "7998278f8ea97c6f2a42e498b122ae1be6b3d8024e9f665dec7f65419d6f7006",
     "39-devsecops-foundations/12-dsf-checklist-next-steps#extra:Everyday Security Checklist (PDF, Letter)": "dfb421c98af91cca9d324951d424d856bb6506e727dfef5a196529aff7dac364",
-    "39-devsecops-foundations/00-intro-devsecops-foundations#slides": "c2de19e8a438aea54abe8e580978a87bfdee858a0205cfa1e2a017739f0e409d"
+    "39-devsecops-foundations/00-intro-devsecops-foundations#slides": "5ee56c3f2c3587fe346bf98862518a7c14f263ca588302fb90c061e246203ba5",
+    "39-devsecops-foundations/13-dsf-ai-data-flow#slides": "901253ac5e0b11ac91cd8cddcf79593bc2be9ebb6f4261fd7ea866eb7758a810",
+    "39-devsecops-foundations/13-dsf-ai-data-flow#labs": "7ce1289de2fc7c1553d9cb1b283b9b65a7e361b6c8a267d071e409837c3ac091",
+    "39-devsecops-foundations/14-dsf-prompt-injection-basics#slides": "0c7ae873a40e82d8fa8b344fbb96bc7c867208a58a5fefb319fd6b2029e013da",
+    "39-devsecops-foundations/14-dsf-prompt-injection-basics#labs": "f1b6c1d322d036b6f786ccd47a9dce9d22bf7780d43877391a2e956690754cca",
+    "39-devsecops-foundations/15-dsf-ai-check-message#slides": "bd819d680f30cd0e75963aab0e102fdae0481c707c8d362271fb693e6347b942",
+    "39-devsecops-foundations/15-dsf-ai-check-message#labs": "ece0aa5bd4d5b3d6796bea30a163215f5af2283e0a8d701f3f86ef7015825021",
+    "39-devsecops-foundations/16-dsf-ai-at-work#slides": "0e48d9b1bcb39da9a93ca1a66b38e628e1b0a1bf92a30df26fba2ffb5e110ee1",
+    "39-devsecops-foundations/16-dsf-ai-at-work#labs": "4a5c0a76b0433139fba5bd0ff8b4777ab075c3098a5a974226250d9d49a1bf76",
+    "39-devsecops-foundations/17-dsf-ai-agents-permissions#slides": "be18562c311e571ea30def19f76ef5572b217b9eb4b28b0693047f92d221f847",
+    "39-devsecops-foundations/17-dsf-ai-agents-permissions#labs": "5f9fcc3793a59c15ed6bba4975f8c5b182270624ad6c2a5825c1da1c78446e34",
+    "39-devsecops-foundations/18-dsf-ai-written-code#slides": "2770ca16f98ce01dac024c251dc94d5c6fb5764581a9c61cbeff0e95db886994",
+    "39-devsecops-foundations/18-dsf-ai-written-code#labs": "c5d2ac10b9e4bc96429982f8f2a317893449b217b5c5431f0fdb916b4f83e899"
   },
   "quizFiles": {
     "39-devsecops-foundations/01-dsf-what-security-means": "d68ecaff8c7742b31654d2b3333b4be41455500075bf76523c3b935bd8c086ae",
@@ -316,6 +469,12 @@
     "39-devsecops-foundations/08-dsf-least-privilege-zero-trust": "a1e246cfbbcca957096a6e06d8f3ff743da90c20ec5d2707b8a69fd2fa36cbf8",
     "39-devsecops-foundations/09-dsf-vulnerabilities-updates": "528ff33b2415b04ed95a8cbe0c5b0b1620e0fc6eec8da32760a8e2b65bdb8910",
     "39-devsecops-foundations/11-dsf-ai-security-safe-use": "ab66ad60262e33366979054c2264159874c7a981c326bc42d4356013c31ea2a2",
-    "39-devsecops-foundations/12-dsf-checklist-next-steps": "53948a5258fcb1f475d24e2559714dbedadff9acc923646eab13dd8c8513ff54"
+    "39-devsecops-foundations/12-dsf-checklist-next-steps": "53948a5258fcb1f475d24e2559714dbedadff9acc923646eab13dd8c8513ff54",
+    "39-devsecops-foundations/13-dsf-ai-data-flow": "8e91cd54ae1013802e6e9fd24f7b7973ef26e9b4c5b4dbf491facf5bafea1865",
+    "39-devsecops-foundations/14-dsf-prompt-injection-basics": "9f9766eaf8069a18e45b9b67d3ba8599e02c62b935b8f2e077a9a1764c38dca2",
+    "39-devsecops-foundations/15-dsf-ai-check-message": "6f2db54d6f165ed8d88acddc8a8427da286bf051a8dc75423ec10db91bca2018",
+    "39-devsecops-foundations/16-dsf-ai-at-work": "0df0d0e62055704d768d850d429cb5d5b09230a6c8484c13f141a507dc98477e",
+    "39-devsecops-foundations/17-dsf-ai-agents-permissions": "7770bed8e90c6f86a7eb57b5ad82d71035cdd9cf2e3695079421c7164e383b6d",
+    "39-devsecops-foundations/18-dsf-ai-written-code": "698ae0284951416a9b914e8a618bf6f070e9688c4db46c628f088180491713bb"
   }
 }

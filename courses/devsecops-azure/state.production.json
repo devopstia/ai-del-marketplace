@@ -302,7 +302,9 @@
     "40-devsecops-shared/101-dso-posture-vs-benchmarks": "3956dcce-7fe1-4323-93d8-0a200fa0352d",
     "40-devsecops-shared/106-dso-supply-chain-attacks": "83962a72-6a6e-474d-925e-9578bcfbc725",
     "40-devsecops-shared/113-dso-pipeline-threats": "de7bf3dd-1b06-42de-84b5-bebd11085d6f",
-    "40-devsecops-shared/118-dso-jenkins": "aef9966c-8ec4-4031-9521-dc6bc2cb07a5"
+    "40-devsecops-shared/118-dso-jenkins": "aef9966c-8ec4-4031-9521-dc6bc2cb07a5",
+    "40-devsecops-shared/86-dso-mtls-mesh": "0dc6b9a7-ea56-4a7a-a1c2-b5b763b14d59",
+    "40-devsecops-shared/125-dso-runtime-threats": "feb7a9df-6f68-4dc3-99f9-ee9755f0054e"
   },
   "articles": {},
   "files": {},
@@ -354,7 +356,9 @@
     "9def5884-cbed-480a-8c97-e6cc8d43a646": "0edc08fc7e7c548554b670ede2496d73d85381613e67583997661d7ae26300a8",
     "1c44aac7-2f2f-4a9b-bcc4-edae78d1b8bc": "cc774c7e1d61f12cdaa95b0adf7a11fff16f1fbddc82e341274483db23dfb4d8",
     "bddce4a2-c331-49f8-b59e-d22e1481f374": "6c9b528efd71a84f2d4df344087af879c510f3d38fd5535cf97b8020a28f9ead",
-    "d95d0a21-77e5-4106-8b19-b5723c35ebdf": "fa6c54a9b8df1355a0fbd40ab9d42cfcc141cd64b62527c69ef7f259794b332a"
+    "d95d0a21-77e5-4106-8b19-b5723c35ebdf": "fa6c54a9b8df1355a0fbd40ab9d42cfcc141cd64b62527c69ef7f259794b332a",
+    "911daa72-dcc3-4597-acaf-00a6c6747107": "a799d5650116e4848cd64da2eeeb01837ee3e5e657fff7ea8be43583f03ccf5b",
+    "1a48438e-d0be-4178-a01a-2947ca4189cb": "86092004cf4eb7229b56cdd25893640ee2d139f4db3b44f8ea8dda1c100658fd"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
@@ -406,7 +410,9 @@
     "40-devsecops-shared/101-dso-posture-vs-benchmarks#slides": "1fdeda3875c8d3de5c01e5ec3360f8eb6cc9b40f49f9a24def91e27257fdd876",
     "40-devsecops-shared/106-dso-supply-chain-attacks#slides": "831a7c7baaea4172d40d3df242a7f9290927ea6b17a9aaaea254473e54115538",
     "40-devsecops-shared/113-dso-pipeline-threats#slides": "b672af562cbe0e68bf0ba976ee821233a765a7add1e511fd210d82b820a1b10c",
-    "40-devsecops-shared/118-dso-jenkins#slides": "fb2ed4c7261053dd430b699d9a53d83c7b7d7d6ea615e8233c7498b1fb98279a"
+    "40-devsecops-shared/118-dso-jenkins#slides": "fb2ed4c7261053dd430b699d9a53d83c7b7d7d6ea615e8233c7498b1fb98279a",
+    "40-devsecops-shared/125-dso-runtime-threats#slides": "4ae428306fe65280a3cd79c04134fdb0f727d50439d394da572edc97988fa893",
+    "40-devsecops-shared/86-dso-mtls-mesh#slides": "d96370431094cab00bc5e288b5a8fb37c779a085d1139afc8066cd64a5a10159"
   },
   "quizFiles": {
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
@@ -450,6 +456,8 @@
     "40-devsecops-shared/101-dso-posture-vs-benchmarks": "78afa77bf8d7c8456c57e7bd67ae2343f04368f388603774a1b4156f4a60c653",
     "40-devsecops-shared/106-dso-supply-chain-attacks": "1b5893b8a86d800fa5c3b6b1aa2f422417c144174a4e94c867e55ce43cbcfa07",
     "40-devsecops-shared/113-dso-pipeline-threats": "d57d79c8db8987ff90245cb162535ba5a012c5fa94a5678f9dbfc05ddeb62982",
-    "40-devsecops-shared/118-dso-jenkins": "f5e66eabed68b67ffc6bde4926bfc62b708b76d06f8a1a5d13f9d8f64359bdce"
+    "40-devsecops-shared/118-dso-jenkins": "f5e66eabed68b67ffc6bde4926bfc62b708b76d06f8a1a5d13f9d8f64359bdce",
+    "40-devsecops-shared/86-dso-mtls-mesh": "228a294e3a8a098bcc03afefe200e08a1be038890203349a139901515b7c7614",
+    "40-devsecops-shared/125-dso-runtime-threats": "e60429fe088e7dfefb034ed47502d9a15a7ec9a25809bd9b7a4bf2e04bcf9d3e"
   }
 }

@@ -583,6 +583,24 @@
       "assetId": "6f14a14d-03a4-41d5-8e68-8cca5bb7ebdf",
       "name": "course-trailer.mp4",
       "at": "2026-12-02T21:28:35.571Z"
+    },
+    "5ed98879151504e65cf4cac822ff380aaf757db9b5eb844b85d157f055168bdc": {
+      "kind": "video",
+      "assetId": "12c46bb3-325d-4414-b856-cc8811607bb0",
+      "name": "hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management.mp4",
+      "at": "2026-12-04T22:11:48.727Z"
+    },
+    "fd7ea70a0e7a4b01bb0b43e83e0d31a1b18c91560cdd311df63fdd510bc671d4": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/3e3ac8f2-798f-4e57-b312-444b049b3d16/hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-slides.pdf",
+      "name": "hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-slides.pdf",
+      "at": "2026-12-04T22:11:50.139Z"
+    },
+    "c73f853d7905d3c65ef490b08a29caeb53965c5ee17b2ed4f916a6b536862721": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/ba8e08c1-e4cc-48dd-ba71-045e22853b95/hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-lab.zip",
+      "name": "hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-lab.zip",
+      "at": "2026-12-04T22:11:50.942Z"
     }
   },
   "courseId": "22949dd4-2f14-406c-89af-ecab785cc42d",
@@ -636,7 +654,8 @@
     "b68c18a9-7a25-4c97-a145-4a0a961a76ed": "ce6b78984dda39e56c9169b19d1076b0552a33748888f34602dd82e9f1e82d5f",
     "42623c4c-b9b3-45b3-b9b3-0120352aef5b": "e2cba6bc46e54fa2f980973af24dcc01235ee20584c42bae913cbb9342e4126f",
     "c2ee7f85-e4a1-4d3f-913b-dd28fb236f37": "0b7fcb6dda80aa9c857d281c435b032bdc5307220def575ca3c57fdb98914770",
-    "d8121e92-3343-4911-82cf-7090bdc35caf": "a794099afeb4d7491a3f8db0185a0e3b1be921c72e59283cbef2d8750c9a9871"
+    "d8121e92-3343-4911-82cf-7090bdc35caf": "a794099afeb4d7491a3f8db0185a0e3b1be921c72e59283cbef2d8750c9a9871",
+    "12c46bb3-325d-4414-b856-cc8811607bb0": "fed8ab54c0f022b2b6a0ec2d861b021c17ab26f025b285bd15be13e2897cece4"
   },
   "resources": {
     "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
@@ -687,8 +706,8 @@
     "46-prep-aif-c01/27-paif-readiness-review#slides": "2647806230fd41a912d3760ac9cfac4e6d4ba069ef85a13c8e10816e304a08c0",
     "46-prep-aif-c01/12a-paif-bedrock-playground-lab#slides": "9625ff9affd45d06b5a12080b419d8e3d4f6344fa83ced36271d7ed936349fb2",
     "46-prep-aif-c01/12a-paif-bedrock-playground-lab#labs": "815d16fd4a7941f6a24d779677a1e75308b85be18316a67b03d4afe5e38254bb",
-    "46-prep-aif-c01/16a-paif-prompt-management-lab#slides": "29ce98fa0037875bbfecfcdce485cce7ccbde3665088a797bfbcdaac658fd7e5",
-    "46-prep-aif-c01/16a-paif-prompt-management-lab#labs": "d20aa0e47fa31c75ae7b0c1f61a61d538e02d40bf202e3a728621eaf935edae3",
+    "46-prep-aif-c01/16a-paif-prompt-management-lab#slides": "fd7ea70a0e7a4b01bb0b43e83e0d31a1b18c91560cdd311df63fdd510bc671d4",
+    "46-prep-aif-c01/16a-paif-prompt-management-lab#labs": "c73f853d7905d3c65ef490b08a29caeb53965c5ee17b2ed4f916a6b536862721",
     "46-prep-aif-c01/20a-paif-clarify-bias-lab#slides": "7a43cbdb442ecef58685b3b62eece444cc92c7d3bbcddc88a8594bef653c62bc",
     "46-prep-aif-c01/20a-paif-clarify-bias-lab#labs": "613206ee98223b1dabd0334c62c4c310324435feb05811ba1f0b5b3a04421162",
     "46-prep-aif-c01/21a-paif-guardrails-lab#slides": "bb172c3a6365f3f7e37f9501dd58517dd9866ef89447fabb6464e451786cacb8",
@@ -742,7 +761,7 @@
     "46-prep-aif-c01/26-paif-governance-protocols": "69a0d98f8a8ef9155e9830be8bae41f361f98704f901ce3795cfb0e0a30f0e95",
     "46-prep-aif-c01/27-paif-readiness-review": "55647ee6beee904df0b42aaa2949412c9624c53e627a93d2610fb2cc674b5b88",
     "46-prep-aif-c01/12a-paif-bedrock-playground-lab": "ba86eadf0cb38a83d3e1042c1d52cb62258e82e44389d51eece36fcf7d2d229a",
-    "46-prep-aif-c01/16a-paif-prompt-management-lab": "5710cf244212a908e7c3b10529359375899857b7d29b7b32cddd214200ef7368",
+    "46-prep-aif-c01/16a-paif-prompt-management-lab": "d69c667876e263cc6a05ac197f6a0d6a629b157abdf2ad325aa734aeeb39829f",
     "46-prep-aif-c01/20a-paif-clarify-bias-lab": "300767f5eea2abbb16a5d5b8b0d2522d75208ddd79ccb4037b60b5931ce588f8",
     "46-prep-aif-c01/21a-paif-guardrails-lab": "ef870b30133cff932786e5d27e94766c91bef5bc5271ee3af4ecbb1b28c0d65a"
   },

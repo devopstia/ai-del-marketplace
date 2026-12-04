@@ -22,7 +22,9 @@
     "32-aie-1-first-conversation/03-how-a-machine-learns": "a6398cd1-7f23-4011-8c85-90bf4d83b8b3",
     "32-aie-1-first-conversation/05-ai-words": "32fb02e5-1ef7-4b57-b4c8-92f37b3d139f",
     "32-aie-1-first-conversation/09-assistant-or-agent": "2ef2ba48-3eac-4921-bbc4-34e7885dbc93",
-    "32-aie-1-first-conversation/07-what-ai-doesnt-know": "7c257bfa-41bc-4944-aefa-efa949744d62"
+    "32-aie-1-first-conversation/07-what-ai-doesnt-know": "7c257bfa-41bc-4944-aefa-efa949744d62",
+    "32-aie-1-first-conversation/06-first-conversation": "3bb3e209-97c6-489e-8932-c57185db0349",
+    "32-aie-1-first-conversation/08-confidently-wrong": "a1b92411-51fd-40c6-9698-8b5ca8b0e74b"
   },
   "articles": {},
   "files": {
@@ -121,6 +123,60 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/6ddb2ef2-ae0b-4ba2-886a-c65267eed233/what-ai-doesnt-know-the-student-in-the-library-slides.pdf",
       "name": "what-ai-doesnt-know-the-student-in-the-library-slides.pdf",
       "at": "2026-12-04T10:45:43.621Z"
+    },
+    "1568d9c1ce37a5194f1ae3ff06a9bda9a5e141d1591832b982002772882bb885": {
+      "kind": "video",
+      "assetId": "dce5731e-dce4-457f-9a5b-03a267991e25",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-04T22:03:11.805Z"
+    },
+    "fbabf3de0f9d58caa33a98a1664efe19bd2f7bd0458a96c991974999a1cbf33f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/d5ee59ff-cfc4-4928-9121-3be8c92ea969/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-04T22:03:12.409Z"
+    },
+    "c52482c82a79cca8cc60dc16c4ebe14d1818337a428931eecb083d30ec1dea09": {
+      "kind": "video",
+      "assetId": "79722c97-5a8e-4a7f-9772-5ad323515323",
+      "name": "your-first-conversation-with-an-ai-assistant-sign-up-free-ask-follow-up-start-a-.mp4",
+      "at": "2026-12-04T22:03:54.630Z"
+    },
+    "9f47c40299ed38c451a09e9cd0cd880f0fbeb156af6242c617922ce357b8188c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/6ed878dc-1ced-47b2-a8c2-7b852468c1eb/your-first-conversation-with-an-ai-assistant-sign-up-free-ask-follow-up-start-a--slides.pdf",
+      "name": "your-first-conversation-with-an-ai-assistant-sign-up-free-ask-follow-up-start-a--slides.pdf",
+      "at": "2026-12-04T22:03:55.524Z"
+    },
+    "8ebfaa4dfd10343a800583a12b616cda7bc43af95a2234305015c219d4c05603": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/a2e5c24d-6646-4759-8cfe-54d48c78f989/your-first-conversation-with-an-ai-assistant-sign-up-free-ask-follow-up-start-a--my-first-chat-card-pdf-a4.pdf",
+      "name": "your-first-conversation-with-an-ai-assistant-sign-up-free-ask-follow-up-start-a--my-first-chat-card-pdf-a4.pdf",
+      "at": "2026-12-04T22:03:55.828Z"
+    },
+    "85d73f69ad7b3e237f8be03a81a4500cb84a7149a0df10b46afa99779da37d8e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/49b3748a-97e7-42c2-8415-f99682a83aa7/your-first-conversation-with-an-ai-assistant-sign-up-free-ask-follow-up-start-a--my-first-chat-card-pdf-letter.pdf",
+      "name": "your-first-conversation-with-an-ai-assistant-sign-up-free-ask-follow-up-start-a--my-first-chat-card-pdf-letter.pdf",
+      "at": "2026-12-04T22:03:56.094Z"
+    },
+    "3f58ff384b796ed103417cab19e1f7e2e928deb5c4ca798edbfe39015576905e": {
+      "kind": "video",
+      "assetId": "f160b90d-943e-4532-8a61-b9de4777d99b",
+      "name": "when-ai-is-confidently-wrong-check-before-you-trust.mp4",
+      "at": "2026-12-04T22:04:18.904Z"
+    },
+    "573e13c287ce1450f290183c8a808e89b8e9cf9da1f5e4263dddc9a829a406b2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/7a760ba0-46d8-4049-9d80-47ab715c37d5/resources/476dd312-dcca-4d65-b4b3-dd513cec4f76/when-ai-is-confidently-wrong-check-before-you-trust-slides.pdf",
+      "name": "when-ai-is-confidently-wrong-check-before-you-trust-slides.pdf",
+      "at": "2026-12-04T22:04:19.632Z"
+    },
+    "bb9b6862aa810605e9e63af57a2f3c55bad6a3e9374d0123a526357a5712c5ee": {
+      "kind": "video",
+      "assetId": "a1bfb2ec-cf2b-40b9-be88-36aa45620a92",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-04T22:04:34.208Z"
     }
   },
   "courseId": "7a760ba0-46d8-4049-9d80-47ab715c37d5",
@@ -131,7 +187,10 @@
     "6c388110-062b-4965-92ac-a94e17b813d9": "bee2cfdd0c0562adec5d0551e0d83d6a5d497696123aa530284d1e6e7a56b587",
     "746a56e1-4f59-4382-b2f5-a5828b86ca8d": "862a4d5e9b7d436359e672bada55e59948f17a908c99a9d87dbd2d73cbdf3af6",
     "cd026e7f-25e7-4dff-a207-27d7f261429b": "e316b901ecdcc923786f08f05c2a7398da9fbed3d79d94888966ec64e7e458ad",
-    "cbcdeaf4-9471-4d91-a19f-685c5a31f429": "f78e4ff576c7f9722a545a27e011b91383d7fba13beb6a559cbb894f7255d2dc"
+    "cbcdeaf4-9471-4d91-a19f-685c5a31f429": "f78e4ff576c7f9722a545a27e011b91383d7fba13beb6a559cbb894f7255d2dc",
+    "dce5731e-dce4-457f-9a5b-03a267991e25": "8cc0d356096c424caa676820752c532cf23dea612dc45bf5c6147d16261cae6a",
+    "79722c97-5a8e-4a7f-9772-5ad323515323": "ce1c8eb1dcf498d98d3f86095cc8761fd755a96b79c5e55388e94e7f3557a1d6",
+    "f160b90d-943e-4532-8a61-b9de4777d99b": "c25b13fca59b36b0fdbe2283446562b6b5c29127d82cda419016b1222257a387"
   },
   "resources": {
     "32-aie-1-first-conversation/01-ai-in-your-day#slides": "4d227b924b5c8466b9f17e06fb793931ba0060070f3eee04b2b72a52e20d84d0",
@@ -142,7 +201,12 @@
     "32-aie-1-first-conversation/05-ai-words#extra:AI Words Glossary (PDF, A4)": "6896a0b4fa5dd55f656f374ec22bcf92b8f270f3b24165986ce05159a71060f1",
     "32-aie-1-first-conversation/05-ai-words#extra:AI Words Glossary (PDF, Letter)": "70c6fd9e08faba53037c85457f890b9ba3e4109b7ec0067d43a4a6153effff9d",
     "32-aie-1-first-conversation/09-assistant-or-agent#slides": "f56de3f4306bc8d76ed155175b3f3d32978164a6150ed2045df370e95e28b579",
-    "32-aie-1-first-conversation/07-what-ai-doesnt-know#slides": "888ef9b9b028333e76fab2547dae652cf3d66c47bc8abad4e5e7d0e3f85563f0"
+    "32-aie-1-first-conversation/07-what-ai-doesnt-know#slides": "888ef9b9b028333e76fab2547dae652cf3d66c47bc8abad4e5e7d0e3f85563f0",
+    "32-aie-1-first-conversation/00-welcome#slides": "fbabf3de0f9d58caa33a98a1664efe19bd2f7bd0458a96c991974999a1cbf33f",
+    "32-aie-1-first-conversation/06-first-conversation#slides": "9f47c40299ed38c451a09e9cd0cd880f0fbeb156af6242c617922ce357b8188c",
+    "32-aie-1-first-conversation/06-first-conversation#extra:My First Chat Card (PDF, A4)": "8ebfaa4dfd10343a800583a12b616cda7bc43af95a2234305015c219d4c05603",
+    "32-aie-1-first-conversation/06-first-conversation#extra:My First Chat Card (PDF, Letter)": "85d73f69ad7b3e237f8be03a81a4500cb84a7149a0df10b46afa99779da37d8e",
+    "32-aie-1-first-conversation/08-confidently-wrong#slides": "573e13c287ce1450f290183c8a808e89b8e9cf9da1f5e4263dddc9a829a406b2"
   },
   "quizFiles": {
     "32-aie-1-first-conversation/01-ai-in-your-day": "14753ed3b5ebe33a97f311c3d3a684bb4a1163011962c2915c8021bc87982cdf",
@@ -151,6 +215,9 @@
     "32-aie-1-first-conversation/03-how-a-machine-learns": "ab8f07ee699b21353d394c38c6daa92a35bf40390fee2b7578bf70de7347417a",
     "32-aie-1-first-conversation/05-ai-words": "25488f45f3448a794b48c48eba066fb424fb054dd81c066576c462428fe90b6b",
     "32-aie-1-first-conversation/09-assistant-or-agent": "0f038f28dae7b952c2e3e544b1f6214dcfdbb07bf6f05942fa4d4b96bef4ab2d",
-    "32-aie-1-first-conversation/07-what-ai-doesnt-know": "0db36709e24c875830b322eec46aab94d39a2d5eae20689c5efd5dbe9b190c86"
-  }
+    "32-aie-1-first-conversation/07-what-ai-doesnt-know": "0db36709e24c875830b322eec46aab94d39a2d5eae20689c5efd5dbe9b190c86",
+    "32-aie-1-first-conversation/06-first-conversation": "0d566b5a49730b0d990b41234e894c13bdbce9ba38733a23e5b49634d70d2032",
+    "32-aie-1-first-conversation/08-confidently-wrong": "ed2a412abd09f892d810390508019e81c2cb4263054ab48ea7329ef575971933"
+  },
+  "assessments": {}
 }

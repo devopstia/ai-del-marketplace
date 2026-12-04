@@ -140,7 +140,8 @@
     "27-terraform-shared/08-tf-comments-code-style": "14baff9f-180d-476a-abe6-3940ab009704",
     "27-terraform-shared/12-tf-input-variables-types-tfvars-files": "a51d5614-4d20-4c74-90cb-8f782ee71e06",
     "27-terraform-shared/14-tf-string-number-bool-variables": "51f8d92a-bce8-409e-8ba7-1dc800421461",
-    "30-terraform-azure/03-tfz-providers-version-constraints": "f31777e2-0148-42f3-8dc9-9cbf5b018320"
+    "30-terraform-azure/03-tfz-providers-version-constraints": "f31777e2-0148-42f3-8dc9-9cbf5b018320",
+    "30-terraform-azure/04-tfz-first-resources-cloud": "0bfdbaba-bc0c-4f90-a7b3-6dc0ad25e8ac"
   },
   "articles": {},
   "files": {
@@ -161,6 +162,24 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/020fb3ef-7848-4b8e-8b14-cdadbbfb1c6b/resources/c8925c15-678e-46c8-921a-dba1d0ccc636/providers-and-version-constraints-lab.zip",
       "name": "providers-and-version-constraints-lab.zip",
       "at": "2026-12-02T03:27:38.360Z"
+    },
+    "df8f261253c72a260fb331b3a1ab59b5e8b7e2ccb95eaa2c46fbc7948e5e8c32": {
+      "kind": "video",
+      "assetId": "d094a4dd-672d-4029-b882-be6361402a40",
+      "name": "your-first-resources-on-the-cloud.mp4",
+      "at": "2026-12-04T22:05:08.677Z"
+    },
+    "f1b33a66782d10b0e8067e5f914272cfba596ccde177920cecef7274cdaeb4c6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/020fb3ef-7848-4b8e-8b14-cdadbbfb1c6b/resources/3f6e53ea-6cde-451a-b8ba-66cab1e5c8f4/your-first-resources-on-the-cloud-slides.pdf",
+      "name": "your-first-resources-on-the-cloud-slides.pdf",
+      "at": "2026-12-04T22:05:09.883Z"
+    },
+    "332d8e11079e7112f2de44704f337e4be02977bf2f5622f4142bd921d9cb2cd6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/020fb3ef-7848-4b8e-8b14-cdadbbfb1c6b/resources/b9bdfd12-c2c0-4719-bbc9-c7bc3dad7e5f/your-first-resources-on-the-cloud-lab.zip",
+      "name": "your-first-resources-on-the-cloud-lab.zip",
+      "at": "2026-12-04T22:05:10.159Z"
     }
   },
   "courseId": "020fb3ef-7848-4b8e-8b14-cdadbbfb1c6b",
@@ -181,7 +200,8 @@
     "a843652d-c0c6-4fe7-84fc-83e1c56bcf0a": "9cfba9edcc94ff1f8f8f3f69e9b77cefea556f861e635349e9fe6cacb4445923",
     "0e7bb7fb-f822-4465-9f7b-a2871c2f3c76": "07f4be9d0322efb279f149aeda3311eaa8fa21ffdf4cc381cd4c0c8fa2ebcbee",
     "ddd8a1f9-fa6c-4b86-aa05-2d4df689b2ae": "ec70c02b377ffeaff43d57df36046f3184dca227d515bad6b9cf846d41c88730",
-    "6e0df79a-014c-46bf-a095-858cb1ddf6bc": "bd107d306bd0d6ad6238c70807978a0a9672a88cfd4b812a422f320dd575433d"
+    "6e0df79a-014c-46bf-a095-858cb1ddf6bc": "bd107d306bd0d6ad6238c70807978a0a9672a88cfd4b812a422f320dd575433d",
+    "d094a4dd-672d-4029-b882-be6361402a40": "9cafa3cf8f971c81fd1f78e5c0213605bc6ebb97d13190192e74ebab1d33def5"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
@@ -211,7 +231,9 @@
     "27-terraform-shared/14-tf-string-number-bool-variables#slides": "71fed8b2c551a164be5b3b933bdb186adcfdc0368b35a174899ccdb15293d702",
     "27-terraform-shared/14-tf-string-number-bool-variables#labs": "e4c8e69b655431856a8ac318588343a96a9a053332d051156bca18222a737e88",
     "30-terraform-azure/03-tfz-providers-version-constraints#slides": "bf0335601d94cdbdc67f139e31608705210b2213b33bd1bf4ec35b83bbeef1a1",
-    "30-terraform-azure/03-tfz-providers-version-constraints#labs": "8537786be79ef09ceb008221c38c22252270c0229b384237ba0949b49ee43627"
+    "30-terraform-azure/03-tfz-providers-version-constraints#labs": "8537786be79ef09ceb008221c38c22252270c0229b384237ba0949b49ee43627",
+    "30-terraform-azure/04-tfz-first-resources-cloud#slides": "f1b33a66782d10b0e8067e5f914272cfba596ccde177920cecef7274cdaeb4c6",
+    "30-terraform-azure/04-tfz-first-resources-cloud#labs": "332d8e11079e7112f2de44704f337e4be02977bf2f5622f4142bd921d9cb2cd6"
   },
   "quizFiles": {
     "27-terraform-shared/01-tf-click-ops-to-code": "8c894d8b9cbd511531bf852959d12e091722034c361e781de09f6226a66c4b71",
@@ -227,6 +249,7 @@
     "27-terraform-shared/08-tf-comments-code-style": "e9bed83e20f96387a3a3e8f25b03047ce0e81193e84a1512b01474c9eef03166",
     "27-terraform-shared/12-tf-input-variables-types-tfvars-files": "4fdfb1666dd2c0fa5fe32e5b8c2f5187839e03086c5f4e069dc68f1ed92904c2",
     "27-terraform-shared/14-tf-string-number-bool-variables": "971e575a4d8fd267b553a547c95a50919b67ce02c8585f0ae659af5b247d138e",
-    "30-terraform-azure/03-tfz-providers-version-constraints": "0b4a0264ec2b072446c92471db34323231f6717c3260942629de360f1cf714f0"
+    "30-terraform-azure/03-tfz-providers-version-constraints": "0b4a0264ec2b072446c92471db34323231f6717c3260942629de360f1cf714f0",
+    "30-terraform-azure/04-tfz-first-resources-cloud": "b000f0089b52f694dd34f0b799c9151aac08fef9ad5404b568ae818e7cc530b0"
   }
 }
