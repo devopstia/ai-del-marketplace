@@ -762,7 +762,7 @@
           "title": "The AI operations review: weekly and quarterly rituals",
           "summary": "Run reviews that keep AI systems healthy. Weekly eval/cost/incident review agenda.",
           "short": "The AI operations review",
-          "planned": true
+          "planned": false
         }
       ]
     },
