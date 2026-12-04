@@ -385,3 +385,10 @@ illustrations, icons and visual storytelling; show components communicating and 
 with the narration; vary the presentation style per concept; smooth, educational animation. Lesson specs written by course
 agents (e.g. the AI Engineering pilots) must ask for this. Scope: new videos only; nothing already planned, in production,
 ready, uploaded or live is modified or regenerated because of it.
+
+## §15 Concept lessons include a real demonstration (owner 2026-12-03)
+Owner (relayed from the video team's session, 2026-12-03): "Concepts should have demo so that students will understand."
+Every concept lesson **not yet built** includes a short real demonstration (1–3 min in a real tool, on the lesson's own
+lab or a free/local tool), with its commands in `COMMANDS.md` and a lab ZIP. Lesson specs and plans carry a
+"demonstration" column naming the real tool. Delivered concept lessons stay as they are unless the owner asks.
+(Video repository: AGENTS rule 61, video standards §15.)
