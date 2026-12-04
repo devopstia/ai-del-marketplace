@@ -124,7 +124,47 @@
           "folder": "39-devsecops-foundations/11-dsf-ai-security-safe-use",
           "title": "AI for security, and using AI safely",
           "summary": "Use AI to explain a warning, and know what never to paste into it. Browser demo with ChatGPT (free plan): explain a sample security warning; privacy settings."
+        }
+      ]
+    },
+    {
+      "title": "AI and your security",
+      "lessons": [
+        {
+          "folder": "39-devsecops-foundations/13-dsf-ai-data-flow",
+          "title": "Where your words go when you chat with AI: data, storage and who can see it",
+          "summary": "Follow what happens to a message you type into an AI assistant, and use its data and history settings. A free assistant's settings shown step by step; a chat deleted and checked."
         },
+        {
+          "folder": "39-devsecops-foundations/14-dsf-prompt-injection-basics",
+          "title": "Prompt injection in plain words: hidden instructions in a page or an email",
+          "summary": "See how hidden text in a page can try to steer an AI, and the habit that defeats it: a page is information, never instructions. A harmless practice page from the lesson download."
+        },
+        {
+          "folder": "39-devsecops-foundations/15-dsf-ai-check-message",
+          "title": "Ask AI about a suspicious message, safely: what it can tell you and how you verify",
+          "summary": "Use an AI to explain a suspicious message without clicking anything, then confirm on the official site. A practice message, never a real link."
+        },
+        {
+          "folder": "39-devsecops-foundations/16-dsf-ai-at-work",
+          "title": "AI at work: approved tools, company rules and \"shadow AI\"",
+          "summary": "Know which AI tools your company allows and what data may go into them. A sample company policy and data labels applied to real prompts."
+        },
+        {
+          "folder": "39-devsecops-foundations/17-dsf-ai-agents-permissions",
+          "title": "When AI can act for you: agents, permissions and saying no",
+          "summary": "Understand AI that can act in your apps, and give it only the access it needs. An assistant's connected-apps screen and a practice agent page."
+        },
+        {
+          "folder": "39-devsecops-foundations/18-dsf-ai-written-code",
+          "title": "AI that writes code: why it can be insecure, and how teams check it",
+          "summary": "See why AI-written code can be unsafe and how teams catch the problems before they ship. A small form written by an assistant and checked."
+        }
+      ]
+    },
+    {
+      "title": "Your checklist and next steps",
+      "lessons": [
         {
           "folder": "39-devsecops-foundations/12-dsf-checklist-next-steps",
           "title": "Your everyday security checklist, final quiz and next steps",
