@@ -103,7 +103,7 @@
           "folder": "32-aie-1-first-conversation/07-what-ai-doesnt-know",
           "title": "What AI doesn't know: the student in the library",
           "summary": "An AI assistant learned from a library that stopped at a certain date, so it may not know recent news.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "32-aie-1-first-conversation/08-confidently-wrong",
