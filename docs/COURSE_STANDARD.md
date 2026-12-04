@@ -405,4 +405,6 @@ camera for their own setup). Delivered Terraform-based certification demos are r
 lesson id) by console versions; the Terraform recordings are kept and proposed as lessons in the Terraform courses.
 Owner's follow-up the same day: **no CLI either**, not even read-only model calls; certification lab ZIPs ship no
 `cli/` or `terraform/` folders (AIF-C01 12a's on-screen `cli/compare.sh` is replaced by the comparison in the Bedrock console).
+Clarified by the owner: "Demos with real application is fine": real applications (SDK apps, chatbots, the AI-901
+apps) may be shown and shipped; only cloud **infrastructure** work and one-off commands must be done in the console.
 (Video repository: AGENTS rule 62, video standards §16.)
