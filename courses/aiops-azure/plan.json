@@ -611,7 +611,7 @@
           "title": "AIOps: what it is, what it isn't, and where it pays off",
           "summary": "Separate real AIOps value from marketing. Signal-to-action map for AssistOps.",
           "short": "AIOps",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "43-aiops-shared/32-aio-anomaly-detection",
