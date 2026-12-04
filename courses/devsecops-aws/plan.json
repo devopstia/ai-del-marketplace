@@ -652,7 +652,7 @@
           "folder": "40-devsecops-shared/70-dso-public-private-ca",
           "title": "Public vs private CAs and self-signed certificates",
           "summary": "Choose the right trust model. Trust boundaries for ShopStack.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/71-dso-acme-cert-manager",
