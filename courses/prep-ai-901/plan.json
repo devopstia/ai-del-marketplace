@@ -162,7 +162,7 @@
           "title": "Create and test a single agent in the Foundry portal, then a client app for it",
           "summary": "Covers official objectives 2.1.4, 2.1.5.",
           "short": "Create and test a single agent in the Fo",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "47-prep-ai-901/10-p901-text-analysis-app",
