@@ -190,7 +190,7 @@
           "title": "Azure Content Understanding: documents, forms, images, audio and video",
           "summary": "Covers official objectives 2.4.1, 2.4.2, 2.4.3.",
           "short": "Azure Content Understanding",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "47-prep-ai-901/14-p901-extraction-app",
