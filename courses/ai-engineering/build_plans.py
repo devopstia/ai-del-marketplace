@@ -13,30 +13,30 @@ def slug(t):
     return re.sub(r"-+", "-", re.sub(r"[^a-z0-9]+", "-", t.lower())).strip("-")[:48]
 
 COURSES = [
- dict(slug="ai-prompt-engineering", folder="60-ai-prompt", prefix="ape", cover="blueprint-ai-prompt", share="ai-prompt", headline="Get answers you can trust",
-  title="Prompt Engineering Masterclass: From Beginner to Advanced AI Communication",
-  subtitle="Write prompts that give useful, checkable answers: from your first comparison to tested templates, injection-safe prompts and work-ready libraries",
+ dict(slug="ai-prompt-engineering", folder="60-ai-prompt", prefix="ape", cover="blueprint-ai-prompt", share="ai-prompt", headline="Prompts that ship working infrastructure",
+  title="Prompt Engineering Masterclass for DevOps: From Beginner to Advanced",
+  subtitle="Prompt AI for real DevOps work: scripts, IaC, pipelines, logs, incidents and runbooks, with every answer verified before it reaches production",
   level="beginner", price=4999,
-  description="Learn to talk to AI so the answer is useful, correct and safe to use. Every lesson compares a weak prompt with an improved one in a fresh chat, shows the real output and checks it independently, so you learn what actually changes the result.\n\nYou start with how models read instructions, then build prompts with context, examples, formats and constraints, break big tasks into checked steps, work with long documents and images, and verify answers before you trust them. The last modules turn prompts into team tools: reusable templates, test cases, a simple rubric, regression checks and protection against prompt injection and data leaks.\n\nEvery lab works in a free chat tier or a local model; paid tools are optional. Three projects: a productivity assistant, a tested web page built from requirements, and a team prompt library.",
-  objectives=["Explain how a language model interprets instructions and why answers change", "Rewrite weak prompts with context, examples, formats and constraints, and measure the difference", "Break big tasks into checked steps and chain prompts safely", "Verify AI answers with sources, quotes and an independent routine", "Build reusable templates with test cases, a rubric and regression checks", "Recognise prompt injection and data leaks and reduce the risk"],
-  requirements=["A computer with a web browser", "A free account on an AI chat service, or a local model (shown in the course)", "No coding needed for the first half; later labs explain every command"],
+  description="Learn to prompt AI for the work DevOps engineers actually do, and to prove every answer before you trust it. Every lesson compares a weak prompt with an improved one in a fresh chat, shows the real output and checks it with the tool that matters: a linter, terraform plan, a dry run, a test or the logs.\n\nYou start with how models read instructions and why they invent flags and APIs, then build prompts with the right context (versions, cloud, constraints), examples, output formats a pipeline can read and safety rules that forbid destructive commands. You work with long logs and configs, screenshots of consoles and architecture diagrams, and you break big changes into planned, checked steps.\n\nThe last modules turn prompts into team tools: templates in Git, test cases, a rubric, regression checks in CI and protection against prompt injection hidden in logs, tickets and web pages. Every lab works in a free chat tier or a local model. Three projects: an incident-response prompt kit, requirements to tested infrastructure, and a versioned team prompt library.",
+  objectives=["Explain how a language model reads an ops request and why it invents commands, flags and APIs", "Write prompts with the context DevOps answers depend on: versions, cloud, constraints and conventions", "Get output a pipeline can use: JSON and YAML that validate, runbooks and tables that paste cleanly", "Generate scripts, Dockerfiles, Terraform, manifests and pipelines, and verify them with plan, lint, dry runs and tests", "Summarise long logs, postmortems and runbooks with quoted evidence", "Build a versioned team prompt library with test cases, a rubric and regression checks in CI", "Recognise prompt injection through logs, tickets and web pages, and keep secrets out of prompts"],
+  requirements=["Basic command line and Git", "A free account on an AI chat service, or a local model (shown in the course)", "Docker for the hands-on labs; cloud steps use free tiers or plan-only checks"],
   related=[("intro-ai-for-devops", "The AI vocabulary behind the prompts"), ("ai-for-devops-aws", "Prompts for DevOps work on AWS")],
   modules=[
-   ("How AI models read your words", ["What a language model really does", "Chat apps vs the model underneath", "How a model interprets an instruction", "Your first measured comparison"]),
-   ("Anatomy of a good prompt and common mistakes", ["The building blocks of a prompt", "Seven common mistakes, fixed live", "Rewriting a weak prompt step by step", "When a short prompt is the right prompt"]),
-   ("Roles, context and instructions", ["Role prompting: when it helps", "Giving context the model can't guess", "Separating instructions from data", "Let the model ask you questions first"]),
-   ("Examples and few-shot", ["Zero-shot vs few-shot on the same task", "Choosing good examples", "Examples for style and tone"]),
-   ("Constraints and output formats", ["Length, tone, reading level and audience", "Tables and Markdown that paste cleanly", "JSON a program can read, validated", "Saying what not to do"]),
-   ("Iterate and refine", ["Reading an answer critically", "Follow-up prompts that fix one thing", "Start fresh or continue the chat", "Keep a prompt log"]),
-   ("Break big tasks into steps and chain prompts", ["Plan first, then do", "Chaining prompts", "Checkpoints between steps"]),
-   ("Structured prompts, system instructions and templates", ["Sections and delimiters", "System and custom instructions", "Reusable templates with variables", "A template library your team can trust"]),
-   ("Tokens, context windows and long documents", ["Tokens and context windows, made visible", "Summarise, extract and cite long documents", "When the context is too long"]),
-   ("Hallucinations and verification", ["Why models invent things", "Ask for sources and quotes, then check them", "Prompts that allow \"I don't know\"", "A verification routine you can reuse"]),
-   ("Multimodal prompting", ["Images and screenshots: describe, extract, compare", "Diagrams and charts: what models read reliably", "Generating images honestly"]),
-   ("Prompts for work: business, research and teaching", ["Emails, reports and meeting notes", "Research with evidence", "Explanations, quizzes and study plans", "Spreadsheets and data you verify"]),
-   ("Prompts for software, UI and DevOps", ["Requirements to a web page, checked in the browser", "Understand code before changing it", "Dockerfiles, Terraform and CI, reviewed line by line", "Troubleshooting from logs", "Master prompts for repeatable engineering tasks"]),
-   ("Evaluate and secure prompts", ["Test cases and a simple rubric", "Regression testing your prompts", "Prompt injection and data leakage", "What never goes in a prompt"]),
-   ("Projects", ["Project: a productivity assistant", "Project: requirements to a tested web page", "Project: a team prompt library"]),
+   ("How AI models read your requests", ["What a language model really does, and why it invents CLI flags", "Chat apps, APIs and coding agents: why answers change", "How a model reads an ops request: literal, ambiguous, missing context", "Your first measured comparison: one Bash task asked three ways"]),
+   ("Anatomy of a good DevOps prompt", ["The building blocks: role, goal, environment, constraints, output, checks", "Seven common mistakes in DevOps prompts, fixed live", "Rewriting a weak prompt step by step", "When a one-line prompt is enough"]),
+   ("Context: give the model your system", ["Role prompting for SRE, security and platform work: when it helps", "Context that matters: versions, cloud, limits and conventions", "Separate instructions from logs and data, and why it is a safety issue", "Let the model ask clarifying questions before it writes code"]),
+   ("Examples and few-shot", ["Zero-shot vs few-shot on a log-classification task", "Choosing examples: real alerts, edge cases, what not to copy", "Examples that enforce your team's naming, tags and labels"]),
+   ("Output formats for automation", ["Length, tone and audience: one incident update for engineers and for managers", "Markdown runbooks and tables that paste cleanly", "JSON and YAML a pipeline can read, validated", "Saying what not to do: no destructive commands, no secrets"]),
+   ("Iterate and refine", ["Read an answer critically: wrong flags, invented resources, missing steps", "Follow-up prompts that fix one thing at a time", "Start fresh or continue the chat", "Keep a prompt log next to your code"]),
+   ("Break big changes into checked steps", ["Plan first: a migration plan before any code", "Chaining: plan, then Terraform, then review", "Checkpoints: validate, plan and test before the next step"]),
+   ("Structured prompts, system instructions and templates", ["Sections and delimiters for logs, configs and diffs", "System and custom instructions for your team", "Reusable templates with variables: environment, region, service", "A team prompt library in Git"]),
+   ("Long inputs: logs, configs and documents", ["Tokens and context windows, with real log files", "Summarise, extract and cite from runbooks and postmortems", "Too big for the context: split logs and ask the right part"]),
+   ("Hallucinations and verification", ["Why models invent commands and APIs, shown live", "Ask for documentation links, then check them", "Ground answers in your own files, and allow \"I don't know\"", "A verification routine: lint, plan, dry run, test"]),
+   ("Screenshots and diagrams", ["Console and dashboard screenshots: describe and extract", "Architecture diagrams: what the model reads reliably", "Diagrams as code with Mermaid, checked"]),
+   ("Prompts for operations", ["Incident updates, timelines and postmortems", "Runbooks and on-call notes", "Change requests and release notes", "Cost and usage reports you verify"]),
+   ("Prompts for code, IaC and pipelines", ["Dockerfiles and Compose, reviewed line by line", "Terraform from requirements, checked with plan", "Kubernetes manifests and Helm values, validated", "CI/CD pipelines that pass on the first real run", "Troubleshooting from logs: evidence, hypotheses, tests"]),
+   ("Evaluate and secure prompts", ["Test cases and a simple rubric", "Regression testing prompts in CI", "Prompt injection through logs, tickets and web pages", "What never goes in a prompt: secrets, keys and customer data"]),
+   ("Projects", ["Project: an incident-response prompt kit", "Project: requirements to tested infrastructure", "Project: a versioned team prompt library"]),
   ]),
  dict(slug="ai-agent-productivity-masterclass", folder="61-ai-tools", prefix="atp", cover="blueprint-ai-tools", share="ai-tools", headline="Give your AI agent real tools",
   title="AI Agent Productivity Masterclass: Plugins, MCP Servers, Skills & Developer Tools",
@@ -144,6 +144,12 @@ for c in COURSES:
         "watchGroups": [c["folder"]],
     }
     out = ROOT / c["slug"]
+    prev = out / "plan.json"
+    if prev.exists():  # keep reserved folders (and lesson ids) by position when titles change
+        old = [l["folder"] for s_ in json.loads(prev.read_text())["sections"] for l in s_["lessons"]]
+        new = [l for s_ in sections for l in s_["lessons"]]
+        if len(old) == len(new):
+            for l, f in zip(new, old): l["folder"] = f
     out.mkdir(exist_ok=True)
     (out / "plan.json").write_text(json.dumps(plan, indent=2, ensure_ascii=False) + "\n")
     print(c["slug"], "modules", len(sections), "lessons", n)

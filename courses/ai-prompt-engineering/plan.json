@@ -21,37 +21,38 @@
     }
   },
   "course": {
-    "title": "Prompt Engineering Masterclass: From Beginner to Advanced AI Communication",
-    "subtitle": "Write prompts that give useful, checkable answers: from your first comparison to tested templates, injection-safe prompts and work-ready libraries",
-    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nLearn to talk to AI so the answer is useful, correct and safe to use. Every lesson compares a weak prompt with an improved one in a fresh chat, shows the real output and checks it independently, so you learn what actually changes the result.\n\nYou start with how models read instructions, then build prompts with context, examples, formats and constraints, break big tasks into checked steps, work with long documents and images, and verify answers before you trust them. The last modules turn prompts into team tools: reusable templates, test cases, a simple rubric, regression checks and protection against prompt injection and data leaks.\n\nEvery lab works in a free chat tier or a local model; paid tools are optional. Three projects: a productivity assistant, a tested web page built from requirements, and a team prompt library.",
+    "title": "Prompt Engineering Masterclass for DevOps: From Beginner to Advanced",
+    "subtitle": "Prompt AI for real DevOps work: scripts, IaC, pipelines, logs, incidents and runbooks, with every answer verified before it reaches production",
+    "description": "**Coming soon.** You can read the full plan below and press Notify me to hear when it opens.\n\nLearn to prompt AI for the work DevOps engineers actually do, and to prove every answer before you trust it. Every lesson compares a weak prompt with an improved one in a fresh chat, shows the real output and checks it with the tool that matters: a linter, terraform plan, a dry run, a test or the logs.\n\nYou start with how models read instructions and why they invent flags and APIs, then build prompts with the right context (versions, cloud, constraints), examples, output formats a pipeline can read and safety rules that forbid destructive commands. You work with long logs and configs, screenshots of consoles and architecture diagrams, and you break big changes into planned, checked steps.\n\nThe last modules turn prompts into team tools: templates in Git, test cases, a rubric, regression checks in CI and protection against prompt injection hidden in logs, tickets and web pages. Every lab works in a free chat tier or a local model. Three projects: an incident-response prompt kit, requirements to tested infrastructure, and a versioned team prompt library.",
     "level": "beginner",
     "language": "en",
     "categorySlug": "ai-engineering",
     "cover": "blueprint-ai-prompt",
     "share": {
       "template": "ai-prompt",
-      "headline": "Get answers you can trust"
+      "headline": "Prompts that ship working infrastructure"
     },
     "quizzes": "from-captions",
     "objectives": [
-      "Explain how a language model interprets instructions and why answers change",
-      "Rewrite weak prompts with context, examples, formats and constraints, and measure the difference",
-      "Break big tasks into checked steps and chain prompts safely",
-      "Verify AI answers with sources, quotes and an independent routine",
-      "Build reusable templates with test cases, a rubric and regression checks",
-      "Recognise prompt injection and data leaks and reduce the risk"
+      "Explain how a language model reads an ops request and why it invents commands, flags and APIs",
+      "Write prompts with the context DevOps answers depend on: versions, cloud, constraints and conventions",
+      "Get output a pipeline can use: JSON and YAML that validate, runbooks and tables that paste cleanly",
+      "Generate scripts, Dockerfiles, Terraform, manifests and pipelines, and verify them with plan, lint, dry runs and tests",
+      "Summarise long logs, postmortems and runbooks with quoted evidence",
+      "Build a versioned team prompt library with test cases, a rubric and regression checks in CI",
+      "Recognise prompt injection through logs, tickets and web pages, and keep secrets out of prompts"
     ],
     "requirements": [
-      "A computer with a web browser",
+      "Basic command line and Git",
       "A free account on an AI chat service, or a local model (shown in the course)",
-      "No coding needed for the first half; later labs explain every command"
+      "Docker for the hands-on labs; cloud steps use free tiers or plan-only checks"
     ],
     "priceCents": 4999,
     "comingSoon": true
   },
   "sections": [
     {
-      "title": "How AI models read your words",
+      "title": "How AI models read your requests",
       "lessons": [
         {
           "folder": "60-ai-prompt/00-ape-welcome",
@@ -64,50 +65,50 @@
         },
         {
           "folder": "60-ai-prompt/01-ape-what-a-language-model-really-does",
-          "title": "What a language model really does",
+          "title": "What a language model really does, and why it invents CLI flags",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "What a language model really does",
+          "short": "What a language model really does, and why it invents CLI fl",
           "planned": true,
           "preview": true
         },
         {
           "folder": "60-ai-prompt/02-ape-chat-apps-vs-the-model-underneath",
-          "title": "Chat apps vs the model underneath",
+          "title": "Chat apps, APIs and coding agents: why answers change",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Chat apps vs the model underneath",
+          "short": "Chat apps, APIs and coding agents: why answers change",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/03-ape-how-a-model-interprets-an-instruction",
-          "title": "How a model interprets an instruction",
+          "title": "How a model reads an ops request: literal, ambiguous, missing context",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "How a model interprets an instruction",
+          "short": "How a model reads an ops request: literal, ambiguous, missin",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/04-ape-your-first-measured-comparison",
-          "title": "Your first measured comparison",
+          "title": "Your first measured comparison: one Bash task asked three ways",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Your first measured comparison",
+          "short": "Your first measured comparison: one Bash task asked three wa",
           "planned": true
         }
       ]
     },
     {
-      "title": "Anatomy of a good prompt and common mistakes",
+      "title": "Anatomy of a good DevOps prompt",
       "lessons": [
         {
           "folder": "60-ai-prompt/05-ape-the-building-blocks-of-a-prompt",
-          "title": "The building blocks of a prompt",
+          "title": "The building blocks: role, goal, environment, constraints, output, checks",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "The building blocks of a prompt",
+          "short": "The building blocks: role, goal, environment, constraints, o",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/06-ape-seven-common-mistakes-fixed-live",
-          "title": "Seven common mistakes, fixed live",
+          "title": "Seven common mistakes in DevOps prompts, fixed live",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Seven common mistakes, fixed live",
+          "short": "Seven common mistakes in DevOps prompts, fixed live",
           "planned": true,
           "preview": true
         },
@@ -120,42 +121,42 @@
         },
         {
           "folder": "60-ai-prompt/08-ape-when-a-short-prompt-is-the-right-prompt",
-          "title": "When a short prompt is the right prompt",
+          "title": "When a one-line prompt is enough",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "When a short prompt is the right prompt",
+          "short": "When a one-line prompt is enough",
           "planned": true
         }
       ]
     },
     {
-      "title": "Roles, context and instructions",
+      "title": "Context: give the model your system",
       "lessons": [
         {
           "folder": "60-ai-prompt/09-ape-role-prompting-when-it-helps",
-          "title": "Role prompting: when it helps",
+          "title": "Role prompting for SRE, security and platform work: when it helps",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Role prompting: when it helps",
+          "short": "Role prompting for SRE, security and platform work: when it ",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/10-ape-giving-context-the-model-can-t-guess",
-          "title": "Giving context the model can't guess",
+          "title": "Context that matters: versions, cloud, limits and conventions",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Giving context the model can't guess",
+          "short": "Context that matters: versions, cloud, limits and convention",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/11-ape-separating-instructions-from-data",
-          "title": "Separating instructions from data",
+          "title": "Separate instructions from logs and data, and why it is a safety issue",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Separating instructions from data",
+          "short": "Separate instructions from logs and data, and why it is a sa",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/12-ape-let-the-model-ask-you-questions-first",
-          "title": "Let the model ask you questions first",
+          "title": "Let the model ask clarifying questions before it writes code",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Let the model ask you questions first",
+          "short": "Let the model ask clarifying questions before it writes code",
           "planned": true
         }
       ]
@@ -165,56 +166,56 @@
       "lessons": [
         {
           "folder": "60-ai-prompt/13-ape-zero-shot-vs-few-shot-on-the-same-task",
-          "title": "Zero-shot vs few-shot on the same task",
+          "title": "Zero-shot vs few-shot on a log-classification task",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Zero-shot vs few-shot on the same task",
+          "short": "Zero-shot vs few-shot on a log-classification task",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/14-ape-choosing-good-examples",
-          "title": "Choosing good examples",
+          "title": "Choosing examples: real alerts, edge cases, what not to copy",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Choosing good examples",
+          "short": "Choosing examples: real alerts, edge cases, what not to copy",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/15-ape-examples-for-style-and-tone",
-          "title": "Examples for style and tone",
+          "title": "Examples that enforce your team's naming, tags and labels",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Examples for style and tone",
+          "short": "Examples that enforce your team's naming, tags and labels",
           "planned": true
         }
       ]
     },
     {
-      "title": "Constraints and output formats",
+      "title": "Output formats for automation",
       "lessons": [
         {
           "folder": "60-ai-prompt/16-ape-length-tone-reading-level-and-audience",
-          "title": "Length, tone, reading level and audience",
+          "title": "Length, tone and audience: one incident update for engineers and for managers",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Length, tone, reading level and audience",
+          "short": "Length, tone and audience: one incident update for engineers",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/17-ape-tables-and-markdown-that-paste-cleanly",
-          "title": "Tables and Markdown that paste cleanly",
+          "title": "Markdown runbooks and tables that paste cleanly",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Tables and Markdown that paste cleanly",
+          "short": "Markdown runbooks and tables that paste cleanly",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/18-ape-json-a-program-can-read-validated",
-          "title": "JSON a program can read, validated",
+          "title": "JSON and YAML a pipeline can read, validated",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "JSON a program can read, validated",
+          "short": "JSON and YAML a pipeline can read, validated",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/19-ape-saying-what-not-to-do",
-          "title": "Saying what not to do",
+          "title": "Saying what not to do: no destructive commands, no secrets",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Saying what not to do",
+          "short": "Saying what not to do: no destructive commands, no secrets",
           "planned": true
         }
       ]
@@ -224,16 +225,16 @@
       "lessons": [
         {
           "folder": "60-ai-prompt/20-ape-reading-an-answer-critically",
-          "title": "Reading an answer critically",
+          "title": "Read an answer critically: wrong flags, invented resources, missing steps",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Reading an answer critically",
+          "short": "Read an answer critically: wrong flags, invented resources, ",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/21-ape-follow-up-prompts-that-fix-one-thing",
-          "title": "Follow-up prompts that fix one thing",
+          "title": "Follow-up prompts that fix one thing at a time",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Follow-up prompts that fix one thing",
+          "short": "Follow-up prompts that fix one thing at a time",
           "planned": true
         },
         {
@@ -245,35 +246,35 @@
         },
         {
           "folder": "60-ai-prompt/23-ape-keep-a-prompt-log",
-          "title": "Keep a prompt log",
+          "title": "Keep a prompt log next to your code",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Keep a prompt log",
+          "short": "Keep a prompt log next to your code",
           "planned": true
         }
       ]
     },
     {
-      "title": "Break big tasks into steps and chain prompts",
+      "title": "Break big changes into checked steps",
       "lessons": [
         {
           "folder": "60-ai-prompt/24-ape-plan-first-then-do",
-          "title": "Plan first, then do",
+          "title": "Plan first: a migration plan before any code",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Plan first, then do",
+          "short": "Plan first: a migration plan before any code",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/25-ape-chaining-prompts",
-          "title": "Chaining prompts",
+          "title": "Chaining: plan, then Terraform, then review",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Chaining prompts",
+          "short": "Chaining: plan, then Terraform, then review",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/26-ape-checkpoints-between-steps",
-          "title": "Checkpoints between steps",
+          "title": "Checkpoints: validate, plan and test before the next step",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Checkpoints between steps",
+          "short": "Checkpoints: validate, plan and test before the next step",
           "planned": true
         }
       ]
@@ -283,56 +284,56 @@
       "lessons": [
         {
           "folder": "60-ai-prompt/27-ape-sections-and-delimiters",
-          "title": "Sections and delimiters",
+          "title": "Sections and delimiters for logs, configs and diffs",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Sections and delimiters",
+          "short": "Sections and delimiters for logs, configs and diffs",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/28-ape-system-and-custom-instructions",
-          "title": "System and custom instructions",
+          "title": "System and custom instructions for your team",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "System and custom instructions",
+          "short": "System and custom instructions for your team",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/29-ape-reusable-templates-with-variables",
-          "title": "Reusable templates with variables",
+          "title": "Reusable templates with variables: environment, region, service",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Reusable templates with variables",
+          "short": "Reusable templates with variables: environment, region, serv",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/30-ape-a-template-library-your-team-can-trust",
-          "title": "A template library your team can trust",
+          "title": "A team prompt library in Git",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "A template library your team can trust",
+          "short": "A team prompt library in Git",
           "planned": true
         }
       ]
     },
     {
-      "title": "Tokens, context windows and long documents",
+      "title": "Long inputs: logs, configs and documents",
       "lessons": [
         {
           "folder": "60-ai-prompt/31-ape-tokens-and-context-windows-made-visible",
-          "title": "Tokens and context windows, made visible",
+          "title": "Tokens and context windows, with real log files",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Tokens and context windows, made visible",
+          "short": "Tokens and context windows, with real log files",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/32-ape-summarise-extract-and-cite-long-documents",
-          "title": "Summarise, extract and cite long documents",
+          "title": "Summarise, extract and cite from runbooks and postmortems",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Summarise, extract and cite long documents",
+          "short": "Summarise, extract and cite from runbooks and postmortems",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/33-ape-when-the-context-is-too-long",
-          "title": "When the context is too long",
+          "title": "Too big for the context: split logs and ask the right part",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "When the context is too long",
+          "short": "Too big for the context: split logs and ask the right part",
           "planned": true
         }
       ]
@@ -342,129 +343,129 @@
       "lessons": [
         {
           "folder": "60-ai-prompt/34-ape-why-models-invent-things",
-          "title": "Why models invent things",
+          "title": "Why models invent commands and APIs, shown live",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Why models invent things",
+          "short": "Why models invent commands and APIs, shown live",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/35-ape-ask-for-sources-and-quotes-then-check-them",
-          "title": "Ask for sources and quotes, then check them",
+          "title": "Ask for documentation links, then check them",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Ask for sources and quotes, then check them",
+          "short": "Ask for documentation links, then check them",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/36-ape-prompts-that-allow-i-don-t-know",
-          "title": "Prompts that allow \"I don't know\"",
+          "title": "Ground answers in your own files, and allow \"I don't know\"",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Prompts that allow \"I don't know\"",
+          "short": "Ground answers in your own files, and allow \"I don't know\"",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/37-ape-a-verification-routine-you-can-reuse",
-          "title": "A verification routine you can reuse",
+          "title": "A verification routine: lint, plan, dry run, test",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "A verification routine you can reuse",
+          "short": "A verification routine: lint, plan, dry run, test",
           "planned": true
         }
       ]
     },
     {
-      "title": "Multimodal prompting",
+      "title": "Screenshots and diagrams",
       "lessons": [
         {
           "folder": "60-ai-prompt/38-ape-images-and-screenshots-describe-extract-compare",
-          "title": "Images and screenshots: describe, extract, compare",
+          "title": "Console and dashboard screenshots: describe and extract",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Images and screenshots: describe, extract, compare",
+          "short": "Console and dashboard screenshots: describe and extract",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/39-ape-diagrams-and-charts-what-models-read-reliably",
-          "title": "Diagrams and charts: what models read reliably",
+          "title": "Architecture diagrams: what the model reads reliably",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Diagrams and charts: what models read reliably",
+          "short": "Architecture diagrams: what the model reads reliably",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/40-ape-generating-images-honestly",
-          "title": "Generating images honestly",
+          "title": "Diagrams as code with Mermaid, checked",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Generating images honestly",
+          "short": "Diagrams as code with Mermaid, checked",
           "planned": true
         }
       ]
     },
     {
-      "title": "Prompts for work: business, research and teaching",
+      "title": "Prompts for operations",
       "lessons": [
         {
           "folder": "60-ai-prompt/41-ape-emails-reports-and-meeting-notes",
-          "title": "Emails, reports and meeting notes",
+          "title": "Incident updates, timelines and postmortems",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Emails, reports and meeting notes",
+          "short": "Incident updates, timelines and postmortems",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/42-ape-research-with-evidence",
-          "title": "Research with evidence",
+          "title": "Runbooks and on-call notes",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Research with evidence",
+          "short": "Runbooks and on-call notes",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/43-ape-explanations-quizzes-and-study-plans",
-          "title": "Explanations, quizzes and study plans",
+          "title": "Change requests and release notes",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Explanations, quizzes and study plans",
+          "short": "Change requests and release notes",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/44-ape-spreadsheets-and-data-you-verify",
-          "title": "Spreadsheets and data you verify",
+          "title": "Cost and usage reports you verify",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Spreadsheets and data you verify",
+          "short": "Cost and usage reports you verify",
           "planned": true
         }
       ]
     },
     {
-      "title": "Prompts for software, UI and DevOps",
+      "title": "Prompts for code, IaC and pipelines",
       "lessons": [
         {
           "folder": "60-ai-prompt/45-ape-requirements-to-a-web-page-checked-in-the-browse",
-          "title": "Requirements to a web page, checked in the browser",
+          "title": "Dockerfiles and Compose, reviewed line by line",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Requirements to a web page, checked in the browser",
+          "short": "Dockerfiles and Compose, reviewed line by line",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/46-ape-understand-code-before-changing-it",
-          "title": "Understand code before changing it",
+          "title": "Terraform from requirements, checked with plan",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Understand code before changing it",
+          "short": "Terraform from requirements, checked with plan",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/47-ape-dockerfiles-terraform-and-ci-reviewed-line-by-li",
-          "title": "Dockerfiles, Terraform and CI, reviewed line by line",
+          "title": "Kubernetes manifests and Helm values, validated",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Dockerfiles, Terraform and CI, reviewed line by line",
+          "short": "Kubernetes manifests and Helm values, validated",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/48-ape-troubleshooting-from-logs",
-          "title": "Troubleshooting from logs",
+          "title": "CI/CD pipelines that pass on the first real run",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Troubleshooting from logs",
+          "short": "CI/CD pipelines that pass on the first real run",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/49-ape-master-prompts-for-repeatable-engineering-tasks",
-          "title": "Master prompts for repeatable engineering tasks",
+          "title": "Troubleshooting from logs: evidence, hypotheses, tests",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Master prompts for repeatable engineering tasks",
+          "short": "Troubleshooting from logs: evidence, hypotheses, tests",
           "planned": true
         }
       ]
@@ -481,23 +482,23 @@
         },
         {
           "folder": "60-ai-prompt/51-ape-regression-testing-your-prompts",
-          "title": "Regression testing your prompts",
+          "title": "Regression testing prompts in CI",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Regression testing your prompts",
+          "short": "Regression testing prompts in CI",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/52-ape-prompt-injection-and-data-leakage",
-          "title": "Prompt injection and data leakage",
+          "title": "Prompt injection through logs, tickets and web pages",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Prompt injection and data leakage",
+          "short": "Prompt injection through logs, tickets and web pages",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/53-ape-what-never-goes-in-a-prompt",
-          "title": "What never goes in a prompt",
+          "title": "What never goes in a prompt: secrets, keys and customer data",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "What never goes in a prompt",
+          "short": "What never goes in a prompt: secrets, keys and customer data",
           "planned": true
         }
       ]
@@ -507,23 +508,23 @@
       "lessons": [
         {
           "folder": "60-ai-prompt/54-ape-project-a-productivity-assistant",
-          "title": "Project: a productivity assistant",
+          "title": "Project: an incident-response prompt kit",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Project: a productivity assistant",
+          "short": "Project: an incident-response prompt kit",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/55-ape-project-requirements-to-a-tested-web-page",
-          "title": "Project: requirements to a tested web page",
+          "title": "Project: requirements to tested infrastructure",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Project: requirements to a tested web page",
+          "short": "Project: requirements to tested infrastructure",
           "planned": true
         },
         {
           "folder": "60-ai-prompt/56-ape-project-a-team-prompt-library",
-          "title": "Project: a team prompt library",
+          "title": "Project: a versioned team prompt library",
           "summary": "Hands-on: complete on-screen demo, PROMPTS.md and COMMANDS.md where commands are used, slides PDF and a quiz.",
-          "short": "Project: a team prompt library",
+          "short": "Project: a versioned team prompt library",
           "planned": true
         }
       ]
