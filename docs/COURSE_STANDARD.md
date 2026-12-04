@@ -394,3 +394,13 @@ refined the same day: "concept first and demo after". Concept lessons stay conce
 get their own CR numbers and fixed folders (rule 51) before recording, and are added to the plans as planned lessons
 after the owner sees the list. Already delivered concept lessons are covered by follow-up demo lessons, not re-recorded.
 New lesson specs list each concept's follow-up demo. (Video repository: AGENTS rule 61, video standards §15.)
+
+## §16 Certification courses: console-only cloud demos (owner 2026-12-04)
+Owner (relayed from the video team's session, 2026-12-04): "with all AI certifications, demo should not use terraform. It
+should be only console demo for cloud as not all student know terraform. Demo that were done using terraform should be
+move into terraform course and new demos should be created through the console. this should be a rule for agent and new
+agent." Every certification prep course (AIF-C01, AI-901, AIP-C01, AI-103 and future ones) shows cloud work only in the
+console/portal, step by step, with console clean-up; no Terraform on camera or in the student labs (agents may use it off
+camera for their own setup). Delivered Terraform-based certification demos are replaced **in place** (same folder and
+lesson id) by console versions; the Terraform recordings are kept and proposed as lessons in the Terraform courses.
+(Video repository: AGENTS rule 62, video standards §16.)
