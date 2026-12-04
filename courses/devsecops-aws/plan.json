@@ -810,7 +810,7 @@
           "folder": "40-devsecops-shared/88-dso-options-compared",
           "title": "Native, CSI driver, SOPS, Sealed Secrets and ESO compared",
           "summary": "Choose a secret delivery pattern. Decision table; ESO syncs, CSI mounts.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/89-dso-eso-architecture",
