@@ -17,7 +17,8 @@
   "intro": {
     "folderPattern": "(^|/)00-",
     "section": 0,
-    "promo": true
+    "promo": true,
+    "promoFolder": "32-aie-1-first-conversation/promo-trailer"
   },
   "course": {
     "title": "AI for Absolute Beginners: What AI Is and Your First Conversation",
@@ -53,7 +54,7 @@
           "folder": "32-aie-1-first-conversation/00-welcome",
           "title": "Welcome: what you'll be able to do",
           "summary": "What this free course covers, who it is for, and what you will be able to do with AI by the end.",
-          "planned": true,
+          "planned": false,
           "role": "intro",
           "preview": true
         },
