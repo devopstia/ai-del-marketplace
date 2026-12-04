@@ -152,7 +152,12 @@
     "43-aiops-shared/04-aio-working-safely": "929adcad-72e1-414c-a3b3-03a02971eab4",
     "43-aiops-shared/05-aio-ai-sre": "c824e85d-c513-4310-8563-ea98c17b9c81",
     "43-aiops-shared/16-aio-quotas-throttling": "e1d674c4-b152-4e5d-9977-d881f3cb1d8b",
-    "43-aiops-shared/17-aio-cost-review": "4a862b77-10c1-403b-8b72-48b335d59b71"
+    "43-aiops-shared/17-aio-cost-review": "4a862b77-10c1-403b-8b72-48b335d59b71",
+    "43-aiops-shared/22-aio-agentops-intro": "0c58bb9b-9582-4247-a980-6aa0fd0fc9e1",
+    "43-aiops-shared/28-aio-agent-state-memory": "e1ed030e-6b4d-4d02-8f7b-c0a27792739c",
+    "43-aiops-shared/31-aio-aiops-intro": "1679b8c7-c96e-4b09-bc69-53832835a278",
+    "43-aiops-shared/40-aio-model-serving": "61f006fc-62c6-44ec-8613-34ba50b52267",
+    "43-aiops-shared/43-aio-ops-review": "3a1d46b3-bb63-4a1f-b928-2f12b495153b"
   },
   "articles": {},
   "files": {
@@ -293,6 +298,66 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/fe2f09bf-f649-4c78-8777-94929c755e22/monthly-ai-cost-review-from-bill-to-actions-slides.pdf",
       "name": "monthly-ai-cost-review-from-bill-to-actions-slides.pdf",
       "at": "2026-12-03T20:51:56.986Z"
+    },
+    "99edf2d1cfb49266818ca426dc876fb7daddcf83beb9dce7da643396c53cc42c": {
+      "kind": "video",
+      "assetId": "94c615a4-5c48-417c-a84d-a7f22bd0359a",
+      "name": "agentops-what-changes-when-ai-can-act.mp4",
+      "at": "2026-12-04T03:50:13.936Z"
+    },
+    "26a59bcd683a404d730e18830505c2cfb42e4e48531452f5fcb8e13a02b7fe08": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/a0bad87d-3188-4a99-aaef-126121c033c6/agentops-what-changes-when-ai-can-act-slides.pdf",
+      "name": "agentops-what-changes-when-ai-can-act-slides.pdf",
+      "at": "2026-12-04T03:50:15.546Z"
+    },
+    "5b6fc2252b4a80775c72677548e6d5b50c62f7438b86030ffdcb2cf402168752": {
+      "kind": "video",
+      "assetId": "1b406f4a-d4c7-4c90-8ea4-2a5aea3eaec4",
+      "name": "agent-memory-state-and-data-retention.mp4",
+      "at": "2026-12-04T03:50:38.582Z"
+    },
+    "d1efdac9cc48d398ddb94d5134e7e66678e94b59fb79bfb945ba3b9ef6fcd946": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/0b1ec1d8-3bb0-4557-839a-2b45fa5076b0/agent-memory-state-and-data-retention-slides.pdf",
+      "name": "agent-memory-state-and-data-retention-slides.pdf",
+      "at": "2026-12-04T03:50:39.720Z"
+    },
+    "fe6ecc8a60b0b094c69de666faae700becbb93006248fd6c4c3973544b95d841": {
+      "kind": "video",
+      "assetId": "88e038a1-adee-4b3d-a08d-ac33e4eb159b",
+      "name": "aiops-what-it-is-what-it-isnt-and-where-it-pays-off.mp4",
+      "at": "2026-12-04T03:50:59.001Z"
+    },
+    "de986f3050e23eb39381b830cf0bbd6cc2c19aea93a1d88c80274d7702f589ae": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/fa5a6af9-40c5-44db-a052-965a37bb7665/aiops-what-it-is-what-it-isnt-and-where-it-pays-off-slides.pdf",
+      "name": "aiops-what-it-is-what-it-isnt-and-where-it-pays-off-slides.pdf",
+      "at": "2026-12-04T03:51:00.070Z"
+    },
+    "4cd1e69571c796a96261baa8fffdf582336221f46d7a7460c58d988df0e58a13": {
+      "kind": "video",
+      "assetId": "f40c5241-801f-4e69-84f7-c39e106ab9c6",
+      "name": "serving-models-kserve-managed-endpoints-and-when-to-use-which.mp4",
+      "at": "2026-12-04T03:51:22.233Z"
+    },
+    "aad34c6effef60ad697c3456632134bfee5ac17cb85efffc195aab3bcf1e84df": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/335e25df-3be7-4cde-a39a-4bcead09e91e/serving-models-kserve-managed-endpoints-and-when-to-use-which-slides.pdf",
+      "name": "serving-models-kserve-managed-endpoints-and-when-to-use-which-slides.pdf",
+      "at": "2026-12-04T03:51:24.133Z"
+    },
+    "c8443caa3bd8d6be1be2e2000a01582b3a15416038f00b1316f69a15d82e0e7e": {
+      "kind": "video",
+      "assetId": "7dd3ef6c-1d47-4aa7-ab4b-543e6d547f02",
+      "name": "the-ai-operations-review-weekly-and-quarterly-rituals.mp4",
+      "at": "2026-12-04T03:51:36.994Z"
+    },
+    "2762bc2c0f8e0bb11a308be7b98bd05345eb1005e09fc0ade62ab311349d7e23": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/c5794403-219d-494a-9dbb-756e218b7f4b/the-ai-operations-review-weekly-and-quarterly-rituals-slides.pdf",
+      "name": "the-ai-operations-review-weekly-and-quarterly-rituals-slides.pdf",
+      "at": "2026-12-04T03:51:38.054Z"
     }
   },
   "courseId": "467611f7-2202-4cc3-a8a5-af697b9acd4f",
@@ -325,7 +390,12 @@
     "f647f7ca-c9f9-424f-9744-9b40b402cec6": "56ca6198a87b21990eff8773b229b4df0c1603b2e964820a2ef32bd8bcd19989",
     "ed158e5c-b1c8-4128-99e9-3366aca4272a": "e6b6bd360582b85d142810ba761e14cf4070c2d322d895994c6885af1a3502fd",
     "b893c6a4-c255-4927-b14e-bb5e11781a9a": "fb126cbda48e5da2d1b78828795c4fea0578e27793389519aa3ff78bce65347f",
-    "0ac817f9-5ae5-437d-adb2-2fc004f801ee": "09db75ebcf2b51901a0990a730058e62234b8dafbe0b35dda35902f47324cf64"
+    "0ac817f9-5ae5-437d-adb2-2fc004f801ee": "09db75ebcf2b51901a0990a730058e62234b8dafbe0b35dda35902f47324cf64",
+    "94c615a4-5c48-417c-a84d-a7f22bd0359a": "693eff41b8d21ed656f373e4a32683d1a4137595c47137a8d0300bfcd5f495b9",
+    "1b406f4a-d4c7-4c90-8ea4-2a5aea3eaec4": "f84238f78bff6f500e1d84f4b4dac248bd122246d0416188f2bc77bf601ad68b",
+    "88e038a1-adee-4b3d-a08d-ac33e4eb159b": "37254fc42f15f2ce550c1be035c849c0938abf296507a27d0acb8efef8d81ee1",
+    "f40c5241-801f-4e69-84f7-c39e106ab9c6": "4d1d08c12d0dcbabe88a26c533c6dbf8b4cfbe049677e634de96957c9c0aab42",
+    "7dd3ef6c-1d47-4aa7-ab4b-543e6d547f02": "a7214b018e99da912e20d6d1e9a24bcfa2eef76cd6661b65b718ea6665f72605"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -371,7 +441,12 @@
     "43-aiops-shared/04-aio-working-safely#slides": "f0e0d91ec621210b04ff4410704611cd50975712342127c28042944b8d2bbb3c",
     "43-aiops-shared/05-aio-ai-sre#slides": "2e4dfbd680f868096c1c187f84a99f2d7e91a27bf0813ccf7390beefbb0e0432",
     "43-aiops-shared/16-aio-quotas-throttling#slides": "b8c4353d5c5af06fe49d65f223ac81333ab8b3d2f2a894d99c5e3680da199614",
-    "43-aiops-shared/17-aio-cost-review#slides": "a140e339d8be6687eb39763af136a6b4b0164b5f79b450b8a9732390a445e5cb"
+    "43-aiops-shared/17-aio-cost-review#slides": "a140e339d8be6687eb39763af136a6b4b0164b5f79b450b8a9732390a445e5cb",
+    "43-aiops-shared/22-aio-agentops-intro#slides": "26a59bcd683a404d730e18830505c2cfb42e4e48531452f5fcb8e13a02b7fe08",
+    "43-aiops-shared/28-aio-agent-state-memory#slides": "d1efdac9cc48d398ddb94d5134e7e66678e94b59fb79bfb945ba3b9ef6fcd946",
+    "43-aiops-shared/31-aio-aiops-intro#slides": "de986f3050e23eb39381b830cf0bbd6cc2c19aea93a1d88c80274d7702f589ae",
+    "43-aiops-shared/40-aio-model-serving#slides": "aad34c6effef60ad697c3456632134bfee5ac17cb85efffc195aab3bcf1e84df",
+    "43-aiops-shared/43-aio-ops-review#slides": "2762bc2c0f8e0bb11a308be7b98bd05345eb1005e09fc0ade62ab311349d7e23"
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -401,6 +476,11 @@
     "43-aiops-shared/04-aio-working-safely": "664b8aeec57836b40822e1d5294246dfb056945fab1f8e75b45853d81792ea5d",
     "43-aiops-shared/05-aio-ai-sre": "0d558b362e19967eafc6349f39b46dc304e829bf0c6800426d636679e153a371",
     "43-aiops-shared/16-aio-quotas-throttling": "e57fe278179f8d33dd8017879bb2844a69420d6b0f64eec3562f0457ff8142d4",
-    "43-aiops-shared/17-aio-cost-review": "3a27cd20328cf9c2243347e8cd941f4c10c278a7cbd434853d6e98532ce7e585"
+    "43-aiops-shared/17-aio-cost-review": "3a27cd20328cf9c2243347e8cd941f4c10c278a7cbd434853d6e98532ce7e585",
+    "43-aiops-shared/22-aio-agentops-intro": "0a3ab258346bad72ebb0b5b9a1e72012679c8696c13a5a4e6f8ed7dfbcef5610",
+    "43-aiops-shared/28-aio-agent-state-memory": "f35bf9d6feb2f153601df8e26355e65f86f2ff9f646485aaf4386642ead2a166",
+    "43-aiops-shared/31-aio-aiops-intro": "003d13a997b310c7a295c5b712c85415f13ba96ac582ef9755e59a361fbe11cf",
+    "43-aiops-shared/40-aio-model-serving": "18d935a7d361a47bed5ab5a391ac6f5f96b791fd8f5d5a184e614733c715d7c7",
+    "43-aiops-shared/43-aio-ops-review": "408e8bebac20821f8f48e003ef3466017c0686b7cde853d6b964a0f74b3afff4"
   }
 }

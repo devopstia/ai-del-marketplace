@@ -6481,6 +6481,111 @@
         "devsecops-aws",
         "devsecops-azure"
       ]
+    },
+    "99edf2d1cfb49266818ca426dc876fb7daddcf83beb9dce7da643396c53cc42c": {
+      "kind": "video",
+      "assetId": "94c615a4-5c48-417c-a84d-a7f22bd0359a",
+      "name": "agentops-what-changes-when-ai-can-act.mp4",
+      "at": "2026-12-04T03:50:13.948Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "26a59bcd683a404d730e18830505c2cfb42e4e48531452f5fcb8e13a02b7fe08": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/a0bad87d-3188-4a99-aaef-126121c033c6/agentops-what-changes-when-ai-can-act-slides.pdf",
+      "name": "agentops-what-changes-when-ai-can-act-slides.pdf",
+      "at": "2026-12-04T03:50:15.551Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "5b6fc2252b4a80775c72677548e6d5b50c62f7438b86030ffdcb2cf402168752": {
+      "kind": "video",
+      "assetId": "1b406f4a-d4c7-4c90-8ea4-2a5aea3eaec4",
+      "name": "agent-memory-state-and-data-retention.mp4",
+      "at": "2026-12-04T03:50:38.594Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "d1efdac9cc48d398ddb94d5134e7e66678e94b59fb79bfb945ba3b9ef6fcd946": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/0b1ec1d8-3bb0-4557-839a-2b45fa5076b0/agent-memory-state-and-data-retention-slides.pdf",
+      "name": "agent-memory-state-and-data-retention-slides.pdf",
+      "at": "2026-12-04T03:50:39.725Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "fe6ecc8a60b0b094c69de666faae700becbb93006248fd6c4c3973544b95d841": {
+      "kind": "video",
+      "assetId": "88e038a1-adee-4b3d-a08d-ac33e4eb159b",
+      "name": "aiops-what-it-is-what-it-isnt-and-where-it-pays-off.mp4",
+      "at": "2026-12-04T03:50:59.006Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "de986f3050e23eb39381b830cf0bbd6cc2c19aea93a1d88c80274d7702f589ae": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/fa5a6af9-40c5-44db-a052-965a37bb7665/aiops-what-it-is-what-it-isnt-and-where-it-pays-off-slides.pdf",
+      "name": "aiops-what-it-is-what-it-isnt-and-where-it-pays-off-slides.pdf",
+      "at": "2026-12-04T03:51:00.078Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "4cd1e69571c796a96261baa8fffdf582336221f46d7a7460c58d988df0e58a13": {
+      "kind": "video",
+      "assetId": "f40c5241-801f-4e69-84f7-c39e106ab9c6",
+      "name": "serving-models-kserve-managed-endpoints-and-when-to-use-which.mp4",
+      "at": "2026-12-04T03:51:22.239Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "aad34c6effef60ad697c3456632134bfee5ac17cb85efffc195aab3bcf1e84df": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/335e25df-3be7-4cde-a39a-4bcead09e91e/serving-models-kserve-managed-endpoints-and-when-to-use-which-slides.pdf",
+      "name": "serving-models-kserve-managed-endpoints-and-when-to-use-which-slides.pdf",
+      "at": "2026-12-04T03:51:24.141Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "c8443caa3bd8d6be1be2e2000a01582b3a15416038f00b1316f69a15d82e0e7e": {
+      "kind": "video",
+      "assetId": "7dd3ef6c-1d47-4aa7-ab4b-543e6d547f02",
+      "name": "the-ai-operations-review-weekly-and-quarterly-rituals.mp4",
+      "at": "2026-12-04T03:51:37.005Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "2762bc2c0f8e0bb11a308be7b98bd05345eb1005e09fc0ade62ab311349d7e23": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/c5794403-219d-494a-9dbb-756e218b7f4b/the-ai-operations-review-weekly-and-quarterly-rituals-slides.pdf",
+      "name": "the-ai-operations-review-weekly-and-quarterly-rituals-slides.pdf",
+      "at": "2026-12-04T03:51:38.057Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
     }
   }
 }

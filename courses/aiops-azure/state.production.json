@@ -151,7 +151,12 @@
     "43-aiops-shared/04-aio-working-safely": "7ba14884-13cb-4d7e-8240-0306ee91b1a3",
     "43-aiops-shared/05-aio-ai-sre": "6c13afe8-961f-4bc7-8c78-5c2b211ec8e5",
     "43-aiops-shared/16-aio-quotas-throttling": "15a61672-e3bd-4a5e-a04f-c6f2c22b37cc",
-    "43-aiops-shared/17-aio-cost-review": "d0f3a0bb-3601-4b09-a77e-9dfef69c1962"
+    "43-aiops-shared/17-aio-cost-review": "d0f3a0bb-3601-4b09-a77e-9dfef69c1962",
+    "43-aiops-shared/22-aio-agentops-intro": "027044a8-0f76-41c0-b812-badde785566f",
+    "43-aiops-shared/28-aio-agent-state-memory": "21c4eb73-c02f-49b8-b2d5-d3879623f946",
+    "43-aiops-shared/31-aio-aiops-intro": "09425f1d-fb44-4d27-95e6-57267757e83e",
+    "43-aiops-shared/40-aio-model-serving": "21f2a1c3-ce35-47c8-b3ea-02e7f4697d52",
+    "43-aiops-shared/43-aio-ops-review": "8b1cdb91-ccac-444a-8614-780345cf4fe2"
   },
   "articles": {},
   "files": {},
@@ -184,7 +189,12 @@
     "f647f7ca-c9f9-424f-9744-9b40b402cec6": "56ca6198a87b21990eff8773b229b4df0c1603b2e964820a2ef32bd8bcd19989",
     "ed158e5c-b1c8-4128-99e9-3366aca4272a": "e6b6bd360582b85d142810ba761e14cf4070c2d322d895994c6885af1a3502fd",
     "b893c6a4-c255-4927-b14e-bb5e11781a9a": "fb126cbda48e5da2d1b78828795c4fea0578e27793389519aa3ff78bce65347f",
-    "0ac817f9-5ae5-437d-adb2-2fc004f801ee": "09db75ebcf2b51901a0990a730058e62234b8dafbe0b35dda35902f47324cf64"
+    "0ac817f9-5ae5-437d-adb2-2fc004f801ee": "09db75ebcf2b51901a0990a730058e62234b8dafbe0b35dda35902f47324cf64",
+    "94c615a4-5c48-417c-a84d-a7f22bd0359a": "693eff41b8d21ed656f373e4a32683d1a4137595c47137a8d0300bfcd5f495b9",
+    "1b406f4a-d4c7-4c90-8ea4-2a5aea3eaec4": "f84238f78bff6f500e1d84f4b4dac248bd122246d0416188f2bc77bf601ad68b",
+    "88e038a1-adee-4b3d-a08d-ac33e4eb159b": "37254fc42f15f2ce550c1be035c849c0938abf296507a27d0acb8efef8d81ee1",
+    "f40c5241-801f-4e69-84f7-c39e106ab9c6": "4d1d08c12d0dcbabe88a26c533c6dbf8b4cfbe049677e634de96957c9c0aab42",
+    "7dd3ef6c-1d47-4aa7-ab4b-543e6d547f02": "a7214b018e99da912e20d6d1e9a24bcfa2eef76cd6661b65b718ea6665f72605"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -228,7 +238,12 @@
     "43-aiops-shared/04-aio-working-safely#slides": "f0e0d91ec621210b04ff4410704611cd50975712342127c28042944b8d2bbb3c",
     "43-aiops-shared/05-aio-ai-sre#slides": "2e4dfbd680f868096c1c187f84a99f2d7e91a27bf0813ccf7390beefbb0e0432",
     "43-aiops-shared/16-aio-quotas-throttling#slides": "b8c4353d5c5af06fe49d65f223ac81333ab8b3d2f2a894d99c5e3680da199614",
-    "43-aiops-shared/17-aio-cost-review#slides": "a140e339d8be6687eb39763af136a6b4b0164b5f79b450b8a9732390a445e5cb"
+    "43-aiops-shared/17-aio-cost-review#slides": "a140e339d8be6687eb39763af136a6b4b0164b5f79b450b8a9732390a445e5cb",
+    "43-aiops-shared/22-aio-agentops-intro#slides": "26a59bcd683a404d730e18830505c2cfb42e4e48531452f5fcb8e13a02b7fe08",
+    "43-aiops-shared/28-aio-agent-state-memory#slides": "d1efdac9cc48d398ddb94d5134e7e66678e94b59fb79bfb945ba3b9ef6fcd946",
+    "43-aiops-shared/31-aio-aiops-intro#slides": "de986f3050e23eb39381b830cf0bbd6cc2c19aea93a1d88c80274d7702f589ae",
+    "43-aiops-shared/40-aio-model-serving#slides": "aad34c6effef60ad697c3456632134bfee5ac17cb85efffc195aab3bcf1e84df",
+    "43-aiops-shared/43-aio-ops-review#slides": "2762bc2c0f8e0bb11a308be7b98bd05345eb1005e09fc0ade62ab311349d7e23"
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -257,6 +272,11 @@
     "43-aiops-shared/04-aio-working-safely": "664b8aeec57836b40822e1d5294246dfb056945fab1f8e75b45853d81792ea5d",
     "43-aiops-shared/05-aio-ai-sre": "0d558b362e19967eafc6349f39b46dc304e829bf0c6800426d636679e153a371",
     "43-aiops-shared/16-aio-quotas-throttling": "e57fe278179f8d33dd8017879bb2844a69420d6b0f64eec3562f0457ff8142d4",
-    "43-aiops-shared/17-aio-cost-review": "3a27cd20328cf9c2243347e8cd941f4c10c278a7cbd434853d6e98532ce7e585"
+    "43-aiops-shared/17-aio-cost-review": "3a27cd20328cf9c2243347e8cd941f4c10c278a7cbd434853d6e98532ce7e585",
+    "43-aiops-shared/22-aio-agentops-intro": "0a3ab258346bad72ebb0b5b9a1e72012679c8696c13a5a4e6f8ed7dfbcef5610",
+    "43-aiops-shared/28-aio-agent-state-memory": "f35bf9d6feb2f153601df8e26355e65f86f2ff9f646485aaf4386642ead2a166",
+    "43-aiops-shared/31-aio-aiops-intro": "003d13a997b310c7a295c5b712c85415f13ba96ac582ef9755e59a361fbe11cf",
+    "43-aiops-shared/40-aio-model-serving": "18d935a7d361a47bed5ab5a391ac6f5f96b791fd8f5d5a184e614733c715d7c7",
+    "43-aiops-shared/43-aio-ops-review": "408e8bebac20821f8f48e003ef3466017c0686b7cde853d6b964a0f74b3afff4"
   }
 }
