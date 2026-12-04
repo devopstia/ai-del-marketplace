@@ -874,7 +874,7 @@
           "folder": "40-devsecops-shared/93-dso-admission-control",
           "title": "Admission control and the policy lifecycle",
           "summary": "Explain admission and audit vs enforce. Request flow through admission.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/94-dso-kyverno-first",
