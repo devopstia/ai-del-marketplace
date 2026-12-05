@@ -389,7 +389,7 @@
           "title": "The OWASP Top 10 for LLM applications",
           "summary": "Explain the main LLM risks. Each risk located in AssistOps.",
           "short": "The OWASP Top 10 for LLM",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "26-llmops/13-llmops-13-secure-llm-app",

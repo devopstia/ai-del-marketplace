@@ -1447,7 +1447,7 @@
           "folder": "40-devsecops-shared/151-dso-owasp-llm",
           "title": "The OWASP Top 10 for LLM applications",
           "summary": "Explain the main LLM risks. Each risk on ShopStack's assistant.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/152-dso-prompt-injection-defence",
