@@ -1483,7 +1483,7 @@
           "folder": "40-devsecops-shared/156-dso-gateway-supply-governance",
           "title": "LLM gateways, keys, monitoring, model supply chain and governance",
           "summary": "Govern AI use. Gateway with rate limits and audit.",
-          "planned": true
+          "planned": false
         }
       ]
     },
