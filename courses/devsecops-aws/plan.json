@@ -741,7 +741,7 @@
           "folder": "41-devsecops-aws/18-dsa-private-ca",
           "title": "AWS Private CA vs cert-manager with OpenBao",
           "summary": "Choose a private CA by cost and need. Cost comparison; demo, then delete.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "41-devsecops-aws/19-dsa-eks-ingress-tls",
@@ -1341,7 +1341,7 @@
           "folder": "41-devsecops-aws/44-dsa-ransomware-checklist",
           "title": "Ransomware resilience checklist",
           "summary": "Apply the resilience basics. Checklist for ShopStack.",
-          "planned": true
+          "planned": false
         }
       ]
     },
