@@ -102,7 +102,7 @@
         {
           "folder": "43-aiops-shared/04-aio-working-safely",
           "title": "Working safely with AI systems: data, keys, cost and people",
-          "summary": "Follow the course's data, key and cost rules. Redaction before any model call; synthetic data; human approval for actions.",
+          "summary": "Follow the course's data, key and cost rules. Redaction before any model call; synthetic data; human approval for actions. \"An AI assistant with a spending cap\" means an assistant account with a hard monthly budget limit, so a mistake can't run up a large bill.",
           "short": "Working safely with AI systems",
           "planned": false
         }
@@ -555,6 +555,13 @@
           "planned": false
         },
         {
+          "folder": "43-aiops-shared/28d-aio-demo-state-memory",
+          "title": "Hands-on: agent state, long-term memory and a retention job",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "agent state, long-term memory and a retention job",
+          "planned": true
+        },
+        {
           "folder": "43-aiops-shared/29-aio-agent-incident",
           "title": "When an agent misbehaves: the AgentOps incident playbook",
           "summary": "Contain, investigate and fix an agent incident. Kill switch, trace review, permission fix, post-mortem.",
@@ -567,6 +574,13 @@
           "summary": "Govern every agent like a service. Registry entry and quarterly review.",
           "short": "An agent registry",
           "planned": false
+        },
+        {
+          "folder": "43-aiops-shared/30d-aio-demo-agent-registry",
+          "title": "Hands-on: an agent registry and its quarterly review",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "an agent registry and its quarterly review",
+          "planned": true
         }
       ]
     },
@@ -701,7 +715,7 @@
         {
           "folder": "43-aiops-shared/38-aio-ml-pipelines",
           "title": "Training pipelines and reproducibility",
-          "summary": "Make training repeatable and auditable. Data version + code + params = the same model.",
+          "summary": "Make training repeatable and auditable. Data version + code + params = the same model. F1 score: one number that balances how many real cases a model catches against how many of its alarms are right.",
           "short": "Training pipelines and reproducibility",
           "planned": false
         },
@@ -751,6 +765,13 @@
           "planned": false
         },
         {
+          "folder": "43-aiops-shared/41d-aio-demo-risk-register",
+          "title": "Hands-on: a risk register from a real evaluation failure",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "a risk register from a real evaluation failure",
+          "planned": true
+        },
+        {
           "folder": "43-aiops-shared/42-aio-frameworks-engineers",
           "title": "NIST AI RMF and the EU AI Act for engineers",
           "summary": "Turn regulation into engineering tasks. Checklist mapped to AssistOps controls.",
@@ -758,11 +779,25 @@
           "planned": false
         },
         {
+          "folder": "43-aiops-shared/42d-aio-demo-frameworks-evidence",
+          "title": "Hands-on: from NIST AI RMF and the EU AI Act to evidence",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "from NIST AI RMF and the EU AI Act to evidence",
+          "planned": true
+        },
+        {
           "folder": "43-aiops-shared/43-aio-ops-review",
           "title": "The AI operations review: weekly and quarterly rituals",
           "summary": "Run reviews that keep AI systems healthy. Weekly eval/cost/incident review agenda.",
           "short": "The AI operations review",
           "planned": false
+        },
+        {
+          "folder": "43-aiops-shared/43d-aio-demo-ops-review",
+          "title": "Hands-on: the weekly AI operations review page",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "the weekly AI operations review page",
+          "planned": true
         }
       ]
     },

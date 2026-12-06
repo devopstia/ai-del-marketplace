@@ -341,7 +341,7 @@
         {
           "folder": "40-devsecops-shared/67-dso-tls-mtls",
           "title": "TLS, HTTPS and mutual TLS",
-          "summary": "What a certificate proves and how HTTPS is negotiated. Existing lesson, reused unchanged. Recording shared with the DevSecOps masterclasses.",
+          "summary": "What a certificate proves and how HTTPS is negotiated. Existing lesson, reused unchanged. Recording shared with the DevSecOps masterclasses. The \"paint mixing\" comparison is a simple picture of how two sides agree on a secret key without ever sending it.",
           "short": "TLS, HTTPS and mutual TLS",
           "planned": false
         },

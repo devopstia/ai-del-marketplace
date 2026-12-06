@@ -133,6 +133,13 @@
           "title": "AI as a security teammate: what it can and can't do",
           "summary": "Use AI to review a Dockerfile and confirm with a scanner. AI review of ShopStack's Dockerfile, Hadolint confirms two of its five claims.",
           "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/09d-dso-demo-defence-in-depth",
+          "title": "Hands-on: defence in depth on ShopStack",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "defence in depth on ShopStack",
+          "planned": true
         }
       ]
     },
@@ -197,6 +204,27 @@
           "title": "Security gates, exceptions and risk acceptance",
           "summary": "Design gates and a documented exception process. Exception record with owner and expiry.",
           "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/18d-dso-demo-cve-to-priority",
+          "title": "Hands-on: one finding from CVE to priority with CVSS, EPSS, KEV and VEX",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "one finding from CVE to priority with CVSS, EPSS, KEV and VE",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/18e-dso-demo-five-scanners",
+          "title": "Hands-on: five scanners, five kinds of findings",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "five scanners, five kinds of findings",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/18f-dso-demo-gate-exception",
+          "title": "Hands-on: a security gate, and an exception that expires",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "a security gate, and an exception that expires",
+          "planned": true
         }
       ]
     },
@@ -545,7 +573,7 @@
         {
           "folder": "40-devsecops-shared/58-dso-architecture-licensing",
           "title": "OpenBao and Vault: architecture and licensing",
-          "summary": "Explain the architecture and the BSL vs MPL difference. Licence comparison and why the labs use OpenBao.",
+          "summary": "Explain the architecture and the BSL vs MPL difference. Licence comparison and why the labs use OpenBao. Note: the MPL's duty to share your changes applies when you distribute modified OpenBao files, not when you only run it.",
           "planned": false
         },
         {
@@ -625,6 +653,13 @@
           "planned": false
         },
         {
+          "folder": "40-devsecops-shared/65d-dso-demo-hashes-signatures",
+          "title": "Hands-on: hashes and signatures with OpenSSL",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "hashes and signatures with OpenSSL",
+          "planned": true
+        },
+        {
           "folder": "40-devsecops-shared/66-dso-pki-architecture",
           "title": "PKI: root and intermediate CAs, chains, CSRs and SANs",
           "summary": "Read a certificate chain and a CSR. Chain from leaf to root explained.",
@@ -635,6 +670,13 @@
           "title": "TLS, HTTPS and mutual TLS",
           "summary": "Explain server authentication and mTLS. Handshake animation; TLS 1.2 vs 1.3.",
           "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/67d-dso-demo-tls-handshake",
+          "title": "Hands-on: watch a TLS and an mTLS handshake with curl",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "watch a TLS and an mTLS handshake with curl",
+          "planned": true
         },
         {
           "folder": "40-devsecops-shared/68-dso-formats",
@@ -759,6 +801,13 @@
           "title": "Audit logging, node and control-plane security, upgrades",
           "summary": "Plan auditing and upgrades. Audit policy and an upgrade checklist.",
           "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/81d-dso-demo-audit-log",
+          "title": "Hands-on: read the audit log and check upgrade skew",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "read the audit log and check upgrade skew",
+          "planned": true
         }
       ]
     },
@@ -790,10 +839,24 @@
           "planned": false
         },
         {
+          "folder": "40-devsecops-shared/85d-dso-demo-front-door-dns",
+          "title": "Hands-on: harden the front door and read real DNS records",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "harden the front door and read real DNS records",
+          "planned": true
+        },
+        {
           "folder": "40-devsecops-shared/86-dso-mtls-mesh",
           "title": "mTLS and service mesh concepts",
           "summary": "Explain when a mesh is worth it. mTLS between services, options compared.",
           "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/86d-dso-demo-linkerd-mtls",
+          "title": "Hands-on: mTLS between pods with Linkerd",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "mTLS between pods with Linkerd",
+          "planned": true
         }
       ]
     },
