@@ -1336,7 +1336,7 @@
           "folder": "40-devsecops-shared/143-dso-ai-tools-data",
           "title": "Choosing AI tools for security work: cloud or local, and your data",
           "summary": "Choose tools by data sensitivity. Same review with a cloud model and Ollama.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/144-dso-security-prompts",
