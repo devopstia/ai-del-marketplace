@@ -235,7 +235,7 @@
           "folder": "41-devsecops-aws/02-dsa-shared-responsibility",
           "title": "Shared responsibility on AWS",
           "summary": "Know what AWS secures and what you secure. Responsibility map for ShopStack on AWS.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "41-devsecops-aws/03-dsa-iam-least-privilege",
@@ -621,7 +621,7 @@
           "folder": "41-devsecops-aws/12-dsa-sm-vs-ps",
           "title": "Secrets Manager vs Parameter Store",
           "summary": "Choose the right store. Decision table with costs.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "41-devsecops-aws/13-dsa-kms-resource-policies",

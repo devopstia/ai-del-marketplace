@@ -649,7 +649,7 @@
           "title": "Secrets Manager vs Parameter Store",
           "summary": "Where secrets and configuration belong. Existing lesson, reused unchanged.",
           "short": "Secrets Manager vs Parameter Store",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "57-cloud-aws/41-cea-cloudnotes-secrets",
