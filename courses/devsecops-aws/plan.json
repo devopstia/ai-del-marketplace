@@ -149,7 +149,7 @@
           "folder": "40-devsecops-shared/11-dso-data-flow-diagram",
           "title": "Draw ShopStack's data flows and trust boundaries",
           "summary": "Build a DFD with trust boundaries. Threat Dragon diagram of ShopStack.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/12-dso-stride-with-ai",
