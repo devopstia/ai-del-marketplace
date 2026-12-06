@@ -37,7 +37,7 @@
       "Technical beginners level. A free Azure account with a budget alert for the labs."
     ],
     "priceCents": 1999,
-    "comingSoon": true,
+    "comingSoon": false,
     "cover": "blueprint-prep-ai-901",
     "share": {
       "template": "prep-ai-901",
