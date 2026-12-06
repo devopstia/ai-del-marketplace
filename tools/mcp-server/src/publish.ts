@@ -808,18 +808,18 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
       if (lec.title !== lp.title) patch.title = lp.title;
       if ((lec.summary ?? '') !== (lp.summary ?? '')) patch.summary = lp.summary ?? '';
       // A planned lesson is never a free preview until its video is attached.
-      const preview = !!lp.preview && (!!files.video || !!lec.videoAssetId);
+      const preview = !!lp.preview && ((!!files.video && !lp.planned) || !!lec.videoAssetId);
       if (lec.isPreview !== preview) patch.isPreview = preview;
 
-      // A planned lesson (no video delivered yet): title, summary and position only; the video, captions, slides, lab
-      // and quiz are attached to this same lesson by the run that finds them in its folder.
-      if (!files.video) {
+      // A planned lesson: title, summary and position only. Its video, captions, slides, lab and quiz are attached to this
+      // same lesson only once the plan marks it ready (`planned` removed or false) — a delivery that hasn't passed Video
+      // QA can sit in its folder without being uploaded (owner 2026-12-06).
+      if (!files.video || lp.planned) {
         if (Object.keys(patch).length) await del.call('PATCH', `/courses/${courseId}/lectures/${lec.id}`, patch);
         if (!lp.planned) issues.push(`${lp.folder}: no video (not marked planned)`);
-        else counts.planned++;
+        else { counts.planned++; if (files.video) log(`  · held (not marked ready): ${lp.title}`); }
         continue;
       }
-      if (lp.planned) log(`  ✓ recorded now: ${lp.title} (its video goes into the planned lesson)`);
 
       // Video (checksum de-duplication makes a re-run cheap).
       try {

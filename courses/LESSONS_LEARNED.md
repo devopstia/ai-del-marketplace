@@ -161,3 +161,7 @@ Read before every upload; add to it after every upload. Newest first.
   `POST /instructor/courses/:id/submit` (403 without it); then `POST /admin/courses/:id/approve`.
 - 2026-12-03 · Sign out with `scripts/del-signin.sh --logout <site> <jar>` (the flag goes FIRST) before deleting the jar;
   with the flag last the script tries to sign in again and the server session is left to expire on its own.
+- 2026-12-06 · **Fixed (owner approved): the publisher now holds a `planned: true` lesson even when its folder already has
+  a video.** Only title, summary and position are synced; video, captions, slides, lab and quiz go up once the plan marks it
+  ready (QA PASS). The scratchpad mirror workaround is no longer needed. Published courses can't carry planned lessons, so
+  for a live course a not-yet-passed redelivery still means: don't run that course until QA passes.
