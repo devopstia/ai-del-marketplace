@@ -1231,7 +1231,7 @@
           "folder": "40-devsecops-shared/131-dso-ir-lifecycle",
           "title": "Incident response: lifecycle and roles",
           "summary": "Explain preparation, detection, containment, recovery, lessons. ShopStack incident roles.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/132-dso-runbook-leaked-credential",
@@ -1255,7 +1255,7 @@
           "folder": "40-devsecops-shared/135-dso-postmortem",
           "title": "Blameless postmortem and turning lessons into controls",
           "summary": "Write a postmortem with actions. Three actions become policies and tests.",
-          "planned": true
+          "planned": false
         }
       ]
     },
@@ -1319,7 +1319,7 @@
           "folder": "40-devsecops-shared/141-dso-tooling-cost",
           "title": "The cost of security tooling: open source, commercial and cloud",
           "summary": "Budget a security toolchain. Cost matrix for a small team.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/142-dso-ai-analysis",
