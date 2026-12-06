@@ -265,7 +265,7 @@
           "folder": "42-devsecops-azure/07-dsz-pim-mfa",
           "title": "Conditional Access, MFA and privileged access for people",
           "summary": "Protect human admin access. Conditional Access and PIM overview.",
-          "planned": true
+          "planned": false
         }
       ]
     },
