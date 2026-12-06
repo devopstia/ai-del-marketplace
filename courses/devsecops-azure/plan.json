@@ -207,7 +207,7 @@
           "folder": "42-devsecops-azure/02-dsz-shared-responsibility",
           "title": "Shared responsibility on Azure",
           "summary": "Know what Azure secures and what you secure. Responsibility map for ShopStack on Azure.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "42-devsecops-azure/03-dsz-entra-rbac",
