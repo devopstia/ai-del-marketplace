@@ -148,7 +148,7 @@
           "title": "System and user prompts in the Foundry portal",
           "summary": "Covers official objectives 2.1.1, 2.1.2.",
           "short": "System and user prompts in the Foundry p",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "47-prep-ai-901/08-p901-foundry-sdk-chat",
