@@ -161,8 +161,7 @@
           "folder": "47-prep-ai-901/09-p901-foundry-agent",
           "title": "Create and test a single agent in the Foundry portal, then a client app for it",
           "summary": "Covers official objectives 2.1.4, 2.1.5. A brief \"Status unavailable\" banner may appear in the Foundry portal; it doesn't affect the lab.",
-          "short": "Create and test a single agent in the Fo",
-          "planned": true
+          "short": "Create and test a single agent in the Fo"
         },
         {
           "folder": "47-prep-ai-901/10-p901-text-analysis-app",
@@ -189,15 +188,13 @@
           "folder": "47-prep-ai-901/13-p901-content-understanding",
           "title": "Azure Content Understanding: documents, forms, images, audio and video",
           "summary": "Covers official objectives 2.4.1, 2.4.2, 2.4.3.",
-          "short": "Azure Content Understanding",
-          "planned": true
+          "short": "Azure Content Understanding"
         },
         {
           "folder": "47-prep-ai-901/14-p901-extraction-app",
           "title": "A lightweight information extraction app",
           "summary": "Covers official objectives 2.4.4.",
-          "short": "A lightweight information extraction app",
-          "planned": true
+          "short": "A lightweight information extraction app"
         }
       ]
     },
