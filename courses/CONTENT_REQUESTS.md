@@ -3967,3 +3967,4 @@ Plan: `courses/ai-agents-cli/AGENTS_CLI_PLAN.md` (folders in LESSON_FOLDERS.md, 
 | CR-1374 | AI ops AWS+Azure | Hands-on: a risk register from a real evaluation failure | `43-aiops-shared/41d-aio-demo-risk-register` |
 | CR-1375 | AI ops AWS+Azure | Hands-on: from NIST AI RMF and the EU AI Act to evidence | `43-aiops-shared/42d-aio-demo-frameworks-evidence` |
 | CR-1376 | AI ops AWS+Azure | Hands-on: the weekly AI operations review page | `43-aiops-shared/43d-aio-demo-ops-review` |
+- 2026-12-06 · Owner: Security Fundamentals welcome keeps "ninety-one quiz questions" after the quiz-bank growth to ~109 (understates; no re-voice). Trailer unchanged.
