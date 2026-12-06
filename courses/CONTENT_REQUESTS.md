@@ -3942,3 +3942,28 @@ Plan: `courses/ai-agents-cli/AGENTS_CLI_PLAN.md` (folders in LESSON_FOLDERS.md, 
 - 2026-12-04 · **Prompt Engineering Masterclass retargeted DevOps-first (owner).** Live as Coming soon under the new title
   "Prompt Engineering Masterclass for DevOps: From Beginner to Advanced" ($49.99, 56 lessons + welcome, same lesson ids);
   the 9 renamed modules' empty old sections were pruned. CURRICULUM_01_PROMPT_ENGINEERING.md is superseded by the plan.
+- 2026-12-06 · **Owner: "all recommendations except the trailer".** Approved: AI for Absolute Beginners lesson 06 retitled
+  (no "sign up free") and the course launched at the next sign-in; 14 demo lessons (9 DevSecOps incl. the Linkerd install,
+  5 AI ops; CR-1363–1376 below); publisher holds planned lessons even when a video is present; quiz-bank rebalance batch for
+  delivered banks (bank-only questions, same conditions as 2026-12-03); darker kicker orange for new builds only; LLMOps 12
+  probe run (a few cents); minor findings accepted as delivered (R-761-1, R-1004-1/2, R-776-1 and its 6 lessons, R-770-2,
+  R-1027-1, R-1042-1, R-1360-2, R-722-2, the 7 "e.g." spots, disclaimer title cards, cue animations, chapter order in 3
+  videos, 5 quiz overlaps, AIF-C01 16a chapter jump), with description notes for R-1003-1, R-770-1, R-1143-1, R-1037-1 and
+  R-779-1 (Cloud Engineering). NOT approved: the Security Fundamentals promo trailer stays as it is.
+
+| CR | Course | Title | Folder (after) |
+|---|---|---|---|
+| CR-1363 | DevSecOps AWS+Azure | Hands-on: one finding from CVE to priority with CVSS, EPSS, KEV and VEX | `40-devsecops-shared/18d-dso-demo-cve-to-priority` (S02, after gates) |
+| CR-1364 | DevSecOps AWS+Azure | Hands-on: five scanners, five kinds of findings | `40-devsecops-shared/18e-dso-demo-five-scanners` |
+| CR-1365 | DevSecOps AWS+Azure | Hands-on: a security gate, and an exception that expires | `40-devsecops-shared/18f-dso-demo-gate-exception` |
+| CR-1366 | DevSecOps AWS+Azure | Hands-on: defence in depth on ShopStack | `40-devsecops-shared/09d-dso-demo-defence-in-depth` (S01, after AI teammate) |
+| CR-1367 | DevSecOps AWS+Azure | Hands-on: hashes and signatures with OpenSSL | `40-devsecops-shared/65d-dso-demo-hashes-signatures` (after crypto foundations) |
+| CR-1368 | DevSecOps AWS+Azure | Hands-on: watch a TLS and an mTLS handshake with curl | `40-devsecops-shared/67d-dso-demo-tls-handshake` (after TLS and mTLS) |
+| CR-1369 | DevSecOps AWS+Azure | Hands-on: harden the front door and read real DNS records | `40-devsecops-shared/85d-dso-demo-front-door-dns` (after DNS and ingress) |
+| CR-1370 | DevSecOps AWS+Azure | Hands-on: read the audit log and check upgrade skew | `40-devsecops-shared/81d-dso-demo-audit-log` (after audit and upgrades) |
+| CR-1371 | DevSecOps AWS+Azure | Hands-on: mTLS between pods with Linkerd | `40-devsecops-shared/86d-dso-demo-linkerd-mtls` (after mTLS and mesh) |
+| CR-1372 | AI ops AWS+Azure | Hands-on: agent state, long-term memory and a retention job | `43-aiops-shared/28d-aio-demo-state-memory` |
+| CR-1373 | AI ops AWS+Azure | Hands-on: an agent registry and its quarterly review | `43-aiops-shared/30d-aio-demo-agent-registry` |
+| CR-1374 | AI ops AWS+Azure | Hands-on: a risk register from a real evaluation failure | `43-aiops-shared/41d-aio-demo-risk-register` |
+| CR-1375 | AI ops AWS+Azure | Hands-on: from NIST AI RMF and the EU AI Act to evidence | `43-aiops-shared/42d-aio-demo-frameworks-evidence` |
+| CR-1376 | AI ops AWS+Azure | Hands-on: the weekly AI operations review page | `43-aiops-shared/43d-aio-demo-ops-review` |
