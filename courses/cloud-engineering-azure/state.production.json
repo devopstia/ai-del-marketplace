@@ -164,7 +164,7 @@
     "40-devsecops-shared/67-dso-tls-mtls#slides": "43ca8360c0f5e2d88ebd29fc7cdb50d7209b6abd126f07a9b0da9e6dcd3185be"
   },
   "quizFiles": {
-    "16-cloud-labs/01-cloud-cli-setup-live": "fe5014322e7fab1bd9de8c696936f23e5d22c5372d0e2dc1a391f3a02eb712cc",
+    "16-cloud-labs/01-cloud-cli-setup-live": "7d1b4ba7e63343aae94002575ee6d779c58c7157f38bd0af65f7cc0173f3a930",
     "27-terraform-shared/02-tf-what-is-iac": "d359e6b2ec05a6f2bc8d531b4f8e0594da74ba6b21bc4c1b8da39466bdc7eeed",
     "27-terraform-shared/03-tf-iac-tools-compared": "94a637c6ab841b79ea63f6adca4ba7a4eaaad5b880be3a875861b9a418fba5f5",
     "17-cloud-ai/11-azure-ai-foundry-explained": "1698bac340ce00ab4f1597e84813b1f084debe0ed55ea6ce4b97e5c5096920bd",

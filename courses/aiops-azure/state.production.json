@@ -122,7 +122,12 @@
     "45-aiops-azure/21-aiz-final-assessment": "9c7b9eb3-3454-4dc0-820b-2433fa759845",
     "45-aiops-azure/22-aiz-ops-challenge": "d392f0d0-6c67-4c18-9a9f-cc2cde4d9bb0",
     "45-aiops-azure/23-aiz-interview-prep": "2f4e168f-2c0a-430b-8139-ed70f7bf886b",
-    "45-aiops-azure/24-aiz-checklist-next": "e030ae5e-94ec-4d12-9992-afd4a1845d63"
+    "45-aiops-azure/24-aiz-checklist-next": "e030ae5e-94ec-4d12-9992-afd4a1845d63",
+    "43-aiops-shared/28d-aio-demo-state-memory": "2ee37fb0-65f4-41a0-a46f-4137c57d6923",
+    "43-aiops-shared/30d-aio-demo-agent-registry": "acc0b15c-bc4c-405b-bf07-9a78f4412847",
+    "43-aiops-shared/41d-aio-demo-risk-register": "62af0937-f728-46ca-962b-e1c6d1952b09",
+    "43-aiops-shared/42d-aio-demo-frameworks-evidence": "3f29ffca-e570-49af-89cc-f0486cd7a1db",
+    "43-aiops-shared/43d-aio-demo-ops-review": "a2d60d12-f2b8-42dd-a9ab-e91aed6bf035"
   },
   "quizzes": {
     "26-llmops/01-llmops-01-five-disciplines": "0cbe620c-91e8-4f52-9c14-3b4359129658",
@@ -161,7 +166,8 @@
     "43-aiops-shared/38-aio-ml-pipelines": "f3332105-d2fd-483c-8889-61f0b2c2ff37",
     "43-aiops-shared/41-aio-risk-register": "f8864392-6bcf-4710-897b-9e19876ccae1",
     "43-aiops-shared/42-aio-frameworks-engineers": "fc68878f-b05d-4f48-aebc-1fb399b80f4a",
-    "43-aiops-shared/36-aio-mlops-vs-llmops": "d249b40c-b9be-4bb9-bfe1-66d082ea8a31"
+    "43-aiops-shared/36-aio-mlops-vs-llmops": "d249b40c-b9be-4bb9-bfe1-66d082ea8a31",
+    "40-devsecops-shared/151-dso-owasp-llm": "dbd123af-616a-4530-b87f-d38e9a82da31"
   },
   "articles": {},
   "files": {},
@@ -204,7 +210,8 @@
     "f4108ec5-10b7-43e9-868e-e5f514f6e967": "bf45b8f4d8aec9e92ca32bf1234fbb4a6cc126be9aa1d10f5bb98160429193e1",
     "4f6c801b-1b0b-4e36-8122-84a2a2fcf538": "e671b11a485027dd6bcf15a941f6267aef447cc6a88144dd0472ae40236824ab",
     "4b063402-6ca7-41ec-aa87-0c9fa5c63522": "32ef2b9e6d6542af3f6e89611a490a5c0036b2f374a9065e99e7b7a2a981f1ce",
-    "f222a60a-d1a5-48a5-a7d5-870ded025fd3": "3505a0720037807411e9126e7dc9d29e0b946b48a25c978b331a6366d78e26c5"
+    "f222a60a-d1a5-48a5-a7d5-870ded025fd3": "3505a0720037807411e9126e7dc9d29e0b946b48a25c978b331a6366d78e26c5",
+    "28adb838-d8dc-4e90-bf64-5506793bd17d": "01e6a48cde8835930646b2a09a15a9e2d1ff587f37ce03ef5b6225601c9b7398"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -258,7 +265,8 @@
     "43-aiops-shared/38-aio-ml-pipelines#slides": "0e1c465b0c4d581388c907594bb667d6ada86c4e9701f8dc1ec5d24f12141516",
     "43-aiops-shared/41-aio-risk-register#slides": "0067e8ac5a24495db89fc4ff47c9977b00f940148608d37fd6d749bbe3299180",
     "43-aiops-shared/42-aio-frameworks-engineers#slides": "d523000f802ecf158f807e708a800711d3a151de29c12c547a7523a9272f52d0",
-    "43-aiops-shared/36-aio-mlops-vs-llmops#slides": "f6abf18c9a3a9e61b696bd4bfce8eca1c7c63b6ff6aa07e015c23c06f739b026"
+    "43-aiops-shared/36-aio-mlops-vs-llmops#slides": "f6abf18c9a3a9e61b696bd4bfce8eca1c7c63b6ff6aa07e015c23c06f739b026",
+    "40-devsecops-shared/151-dso-owasp-llm#slides": "066133c0ae20cbb5fc50a8387fcf33b27205f5c0a4828f891ca114d277121d51"
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -297,6 +305,7 @@
     "43-aiops-shared/38-aio-ml-pipelines": "e2f69076132da60f67099c99c7613f32ee122c9675d3f81f2c61afcf0f834fbe",
     "43-aiops-shared/41-aio-risk-register": "2851667f9e663a1bdc52d85bd7dbd40c90b4a4653571fc4d2e3a54632d8da065",
     "43-aiops-shared/42-aio-frameworks-engineers": "41e046131c0f0508f4589337fcccab9e52e41f42394416d1966841b36dd5ed68",
-    "43-aiops-shared/36-aio-mlops-vs-llmops": "6f96eb6a71adc99babaab2cd72a270b6d11f588ade210edb53c1dc2d3dde695e"
+    "43-aiops-shared/36-aio-mlops-vs-llmops": "6f96eb6a71adc99babaab2cd72a270b6d11f588ade210edb53c1dc2d3dde695e",
+    "40-devsecops-shared/151-dso-owasp-llm": "94fd3640f1c44bc741734f0157edd40a4e0caf286bc8c30b0f1f560974a0b5ce"
   }
 }

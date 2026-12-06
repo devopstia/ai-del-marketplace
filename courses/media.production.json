@@ -7602,6 +7602,397 @@
         "devsecops-aws",
         "devsecops-azure"
       ]
+    },
+    "f43884d97245fea1defa2a9de2acec82b2e65d0ce9baf8d5e52e4feefbec7e77": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/d331cc0d-3ad4-487a-bb88-3ebfc8d1ef66/meet-shopstack-the-insecure-app-you-will-secure-lab.zip",
+      "name": "meet-shopstack-the-insecure-app-you-will-secure-lab.zip",
+      "at": "2026-12-06T13:16:13.837Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "9c9c1afa2c9a56bc11c91df43e2ea39c865b8af6cd6c308dcf334037e6e84b1d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/1a57f88e-b669-46cb-b260-2dd78046c880/the-security-debt-scoreboard-every-scanner-one-number-lab.zip",
+      "name": "the-security-debt-scoreboard-every-scanner-one-number-lab.zip",
+      "at": "2026-12-06T13:16:16.808Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "bf319a603e1d5253855c9d46daa4223c6e17a2c770abbe4d78662ddba15a2642": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/77ca8c36-31b0-440c-8d92-8aed26dae552/working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input-lab.zip",
+      "name": "working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input-lab.zip",
+      "at": "2026-12-06T13:16:18.879Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "05e1bc339756fbeaf7adb752e6e700995f0016f349d327cd99c03f7b9d4a56c6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/90cc8cc9-a207-4d72-b32f-8eb61562c3e6/ai-as-a-security-teammate-what-it-can-and-cant-do-lab.zip",
+      "name": "ai-as-a-security-teammate-what-it-can-and-cant-do-lab.zip",
+      "at": "2026-12-06T13:16:27.924Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "1a4655c14614b68d9c17955ac2893712615e532de028ac64446b3e4bbebe989d": {
+      "kind": "video",
+      "assetId": "a8ec9750-8e0b-42ea-8c3b-ff9db01cf554",
+      "name": "draw-shopstacks-data-flows-and-trust-boundaries.mp4",
+      "at": "2026-12-06T13:17:01.941Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "fa80a05ac0da559cb353f879b028abc05718e565c856c52e836fd480ccccc9d1": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/1c0b3dc8-c363-4199-bde4-1d11cf3a9d96/draw-shopstacks-data-flows-and-trust-boundaries-slides.pdf",
+      "name": "draw-shopstacks-data-flows-and-trust-boundaries-slides.pdf",
+      "at": "2026-12-06T13:17:03.530Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "d14248509dff38d3a11cc104929e2fed1cc617480e5c7cc64c75f5e97fd3d92a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/11f077e5-8baa-43b3-ac18-451c5848c794/draw-shopstacks-data-flows-and-trust-boundaries-lab.zip",
+      "name": "draw-shopstacks-data-flows-and-trust-boundaries-lab.zip",
+      "at": "2026-12-06T13:17:03.889Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "067dadcf0fbc9c8b3349dd46ed3318f945acab0cfcd2256766911e83e7941713": {
+      "kind": "video",
+      "assetId": "baf8f7dd-bb91-4dc9-9be9-c5f6cc6e6194",
+      "name": "shared-responsibility-on-aws.mp4",
+      "at": "2026-12-06T13:17:31.495Z",
+      "courses": [
+        "devsecops-aws"
+      ],
+      "status": "ready"
+    },
+    "8a63dde1c4458a96ab2ea7581d22e39a7952166ed58c64f45ca1d05f50e65637": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/1bf72434-31f2-49d5-bc7e-8acdb1c0eba9/shared-responsibility-on-aws-slides.pdf",
+      "name": "shared-responsibility-on-aws-slides.pdf",
+      "at": "2026-12-06T13:17:32.767Z",
+      "courses": [
+        "devsecops-aws"
+      ]
+    },
+    "26dfbf7490aea6321182d738871b291b7a80855a1a2bed685b1fe737acbbff21": {
+      "kind": "video",
+      "assetId": "e2c255fe-737a-4409-9760-d099a4674e56",
+      "name": "secrets-manager-vs-parameter-store.mp4",
+      "at": "2026-12-06T13:18:11.586Z",
+      "courses": [
+        "devsecops-aws",
+        "cloud-engineering-aws"
+      ],
+      "status": "ready"
+    },
+    "046a0306f947936cfab27fdf834f47bca2905fc96305d14ea0b66dc48dec0079": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/1c93a989-f35a-41f1-ba9e-00f6f34412ad/secrets-manager-vs-parameter-store-slides.pdf",
+      "name": "secrets-manager-vs-parameter-store-slides.pdf",
+      "at": "2026-12-06T13:18:12.849Z",
+      "courses": [
+        "devsecops-aws",
+        "cloud-engineering-aws"
+      ]
+    },
+    "bdf012311ef2b8e8570d9d6d2ff831c626e8f220772c41009b8f26bcac6c5876": {
+      "kind": "video",
+      "assetId": "205ed255-4581-4b55-a5fc-bee9bde9de96",
+      "name": "incident-response-lifecycle-and-roles.mp4",
+      "at": "2026-12-06T13:19:02.819Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "490134c9bede0fb72974ea8757e7f215729ac5e8b8f7ddb0f77ea54b30b071a4": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/9f3c6bac-43c6-4ab3-807e-a346da87a42b/incident-response-lifecycle-and-roles-slides.pdf",
+      "name": "incident-response-lifecycle-and-roles-slides.pdf",
+      "at": "2026-12-06T13:19:04.041Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "10a15701fea657f038ae36ec9a98d5a1cfcb3da36d04581eddf189927e8ce794": {
+      "kind": "video",
+      "assetId": "aa54c164-fd7b-4b88-b405-de6f45d1016f",
+      "name": "blameless-postmortem-and-turning-lessons-into-controls.mp4",
+      "at": "2026-12-06T13:19:17.912Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "c65e7372ee43a4c0b8c85bda149794cb32d27e153ba4a5a47b6c6cc3611b69b2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/b09f6e7b-33f2-4e90-917c-f54789877905/blameless-postmortem-and-turning-lessons-into-controls-slides.pdf",
+      "name": "blameless-postmortem-and-turning-lessons-into-controls-slides.pdf",
+      "at": "2026-12-06T13:19:19.173Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "bff0b4593e48d9ab65cdcc68131edd172aab110cabf0f56346756148753584c9": {
+      "kind": "video",
+      "assetId": "6e75164c-5f35-4616-ab4c-0abaf2d91cbb",
+      "name": "the-cost-of-security-tooling-open-source-commercial-and-cloud.mp4",
+      "at": "2026-12-06T13:19:42.435Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "0da3a6a867b38b454240680d2c401c3fdf131286ccef21e1c73148da0393af6d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/0e1e93ad-0cb0-4280-af71-8bffc23a9523/the-cost-of-security-tooling-open-source-commercial-and-cloud-slides.pdf",
+      "name": "the-cost-of-security-tooling-open-source-commercial-and-cloud-slides.pdf",
+      "at": "2026-12-06T13:19:43.766Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "267af3e5077666509c3377077a460d036589aa47bbd0da6ab6dd4b68d9185928": {
+      "kind": "video",
+      "assetId": "039965f4-ce0f-45b6-bb37-3db585902e3a",
+      "name": "choosing-ai-tools-for-security-work-cloud-or-local-and-your-data.mp4",
+      "at": "2026-12-06T13:20:00.493Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "209363403a2ac594d1c953f9f01505987c39806241e4739a2d71ebc09d6b599d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/239e1a1d-de90-481b-a89e-f35b3ebf3ed7/choosing-ai-tools-for-security-work-cloud-or-local-and-your-data-slides.pdf",
+      "name": "choosing-ai-tools-for-security-work-cloud-or-local-and-your-data-slides.pdf",
+      "at": "2026-12-06T13:20:01.813Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "6c1df58e91f7764f2e0fd331fe52c05a4569b3460ca5ee326706f76e897a0374": {
+      "kind": "video",
+      "assetId": "28adb838-d8dc-4e90-bf64-5506793bd17d",
+      "name": "the-owasp-top-10-for-llm-applications.mp4",
+      "at": "2026-12-06T13:20:37.625Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "066133c0ae20cbb5fc50a8387fcf33b27205f5c0a4828f891ca114d277121d51": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/5c2d8b8e-47ea-46e3-8c80-3c8359b6bc64/the-owasp-top-10-for-llm-applications-slides.pdf",
+      "name": "the-owasp-top-10-for-llm-applications-slides.pdf",
+      "at": "2026-12-06T13:20:38.810Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "109d57318786568c0863da7ef7d00ad46f16c35e12d3a14a4a70d02b1f4aa64f": {
+      "kind": "video",
+      "assetId": "09c3e84d-b66b-4bc4-9190-e2fc0148cfff",
+      "name": "llm-gateways-keys-monitoring-model-supply-chain-and-governance.mp4",
+      "at": "2026-12-06T13:21:04.398Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "7e46f2e74af75d37e4afebb95f401ab8a31da443aa5f8d38d86b98f9098cd754": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/222cf19a-b626-4be3-9a49-982ed37ad9d9/llm-gateways-keys-monitoring-model-supply-chain-and-governance-slides.pdf",
+      "name": "llm-gateways-keys-monitoring-model-supply-chain-and-governance-slides.pdf",
+      "at": "2026-12-06T13:21:05.592Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "03dc92e6ec6ea8f41232d8f6252ed8e5e83fb04314b5ecd9a2ed7beee2d81b28": {
+      "kind": "video",
+      "assetId": "1c3df97f-7ef2-48d8-a2b6-65cc641b5bc1",
+      "name": "shared-responsibility-on-azure.mp4",
+      "at": "2026-12-06T13:22:07.369Z",
+      "courses": [
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "dc3df4dcd909ebcca279f046daea0c5234e0c827779dbf69aee27c3c2daf9fac": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1/resources/516c7a3e-f77b-4387-a9b3-df41bd5f2403/shared-responsibility-on-azure-slides.pdf",
+      "name": "shared-responsibility-on-azure-slides.pdf",
+      "at": "2026-12-06T13:22:08.562Z",
+      "courses": [
+        "devsecops-azure"
+      ]
+    },
+    "d64b5c43893ff1d156dd44642845618f857b329644effb9104c1a7fd663a9959": {
+      "kind": "video",
+      "assetId": "9a318482-d7c2-4e3c-a8c5-34d3ed2f974c",
+      "name": "system-and-user-prompts-in-the-foundry-portal.mp4",
+      "at": "2026-12-06T13:27:30.096Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "d4ddde9747649bdd3ef759e1cfd98bf18ce472112733be319f7b0dfb8d9745c4": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/36479842-1d65-4881-bf44-e7e06d0a8a22/system-and-user-prompts-in-the-foundry-portal-slides.pdf",
+      "name": "system-and-user-prompts-in-the-foundry-portal-slides.pdf",
+      "at": "2026-12-06T13:27:31.539Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "d77fb9c21b938278e110c2300da10a27be3f55ce69b8c3ffada41fd58014a3a8": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/393e8200-ceb2-4a90-b56b-6ddcfff5241d/system-and-user-prompts-in-the-foundry-portal-lab.zip",
+      "name": "system-and-user-prompts-in-the-foundry-portal-lab.zip",
+      "at": "2026-12-06T13:27:33.771Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "1bc5eccbfad9e1f16733bf19e83d40e1aad9a4a09233d0e471c08313e977534c": {
+      "kind": "video",
+      "assetId": "81e3be4d-2cb6-498d-bf14-0bbe5b7fb831",
+      "name": "a-lightweight-chat-client-with-the-foundry-sdk.mp4",
+      "at": "2026-12-06T13:28:01.470Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "5cb179edc95280b42d8b6270ea62e8db808892a5ccfedaa491b86f4f995486b9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/f69a7531-1b68-4dc4-9f89-3fca685eefac/a-lightweight-chat-client-with-the-foundry-sdk-slides.pdf",
+      "name": "a-lightweight-chat-client-with-the-foundry-sdk-slides.pdf",
+      "at": "2026-12-06T13:28:03.089Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "9a9f01b468f8c31ec3c4f8d54319e8ff6066b22af1dd0d79c1b50d01107efffa": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/5ddbdda0-cf90-4856-a639-9fbd4be79f3d/a-lightweight-chat-client-with-the-foundry-sdk-lab.zip",
+      "name": "a-lightweight-chat-client-with-the-foundry-sdk-lab.zip",
+      "at": "2026-12-06T13:28:05.596Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "cd63b0bbb97fcded6ecc63fe426f22b3f9bb0898759cb015cd185e869620b70e": {
+      "kind": "video",
+      "assetId": "11586455-cf3c-4285-9237-bfe5daa58154",
+      "name": "a-lightweight-text-analysis-app.mp4",
+      "at": "2026-12-06T13:28:30.600Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "6f0aca1119b60c89289fbbb4ee3f6d188dad6e9f697eeee6e3b3baa11f12aa64": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/97695bdc-8480-4d77-9f2a-5d2a19de33c7/a-lightweight-text-analysis-app-slides.pdf",
+      "name": "a-lightweight-text-analysis-app-slides.pdf",
+      "at": "2026-12-06T13:28:31.685Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "8ff5bebdea17a5b0984213aac02a8b17bc7098e781c6106f85f9e24eb012686b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/af162fd3-5580-47f0-b81e-c7e9950fdb22/a-lightweight-text-analysis-app-lab.zip",
+      "name": "a-lightweight-text-analysis-app-lab.zip",
+      "at": "2026-12-06T13:28:33.511Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "5d9c9419688368e9ed2e70322495ce3c787ad095699e9d6d1b81ef002d36c903": {
+      "kind": "video",
+      "assetId": "61d52216-46dd-40c5-9283-3f7c2eb4162f",
+      "name": "speech-in-foundry-spoken-prompts-and-azure-speech.mp4",
+      "at": "2026-12-06T13:28:47.549Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "5eabb0775c2144843560eaddd524a4524db7e87681dbc70e61e404aa2ae6d0d8": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/959f9f95-08f4-4de1-9f62-537c10c18a7d/speech-in-foundry-spoken-prompts-and-azure-speech-slides.pdf",
+      "name": "speech-in-foundry-spoken-prompts-and-azure-speech-slides.pdf",
+      "at": "2026-12-06T13:28:48.593Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "ee3d02d400a8573be6defeb8931b19084d83fe53f5bb32b9497705a40f9824a3": {
+      "kind": "video",
+      "assetId": "cb22639a-508f-41e1-afc8-86d9ed2ce098",
+      "name": "vision-in-foundry-images-in-prompts-generating-images-a-vision-app.mp4",
+      "at": "2026-12-06T13:29:05.117Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "5be7d63717a30c969c32f5ce097ab0be00621e190a5a5a8198a27d42957d2e37": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/d65b730d-8cbb-4389-9a90-c1bbe4e2e77e/vision-in-foundry-images-in-prompts-generating-images-a-vision-app-slides.pdf",
+      "name": "vision-in-foundry-images-in-prompts-generating-images-a-vision-app-slides.pdf",
+      "at": "2026-12-06T13:29:06.145Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "8b75946bb8303b14766ff6e5691f4f69344324ea188a1b5f111e0a244d878f0f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/d59287d1-6469-44bc-8c6a-38b4a377e28e/vision-in-foundry-images-in-prompts-generating-images-a-vision-app-lab.zip",
+      "name": "vision-in-foundry-images-in-prompts-generating-images-a-vision-app-lab.zip",
+      "at": "2026-12-06T13:29:07.748Z",
+      "courses": [
+        "prep-ai-901"
+      ]
     }
   }
 }

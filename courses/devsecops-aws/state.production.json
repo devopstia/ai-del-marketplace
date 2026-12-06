@@ -258,7 +258,16 @@
     "41-devsecops-aws/51-dsa-final-assessment": "4546d96f-fc0c-4157-b907-4985d3c7adcf",
     "41-devsecops-aws/52-dsa-config-challenge": "0e2eaf95-b801-4729-9364-94237624ca63",
     "41-devsecops-aws/53-dsa-interview-prep": "96a3995a-3649-4c46-be23-d07c73e29fbc",
-    "41-devsecops-aws/54-dsa-checklist-next": "8422891d-42ad-47c8-87e5-4cd2563ab408"
+    "41-devsecops-aws/54-dsa-checklist-next": "8422891d-42ad-47c8-87e5-4cd2563ab408",
+    "40-devsecops-shared/09d-dso-demo-defence-in-depth": "7269d5be-7234-46ac-9a2c-cff0eed2d2f9",
+    "40-devsecops-shared/18d-dso-demo-cve-to-priority": "1cd7e849-73cf-45d5-ba3f-5dca07d027fb",
+    "40-devsecops-shared/18e-dso-demo-five-scanners": "d82e4c75-5f45-4077-b549-6f22810002cd",
+    "40-devsecops-shared/18f-dso-demo-gate-exception": "a71a3751-39ca-4c4c-9928-af5353b63225",
+    "40-devsecops-shared/65d-dso-demo-hashes-signatures": "15e00509-dda3-4133-9622-6d0c78e42481",
+    "40-devsecops-shared/67d-dso-demo-tls-handshake": "86be665d-7fc5-45f5-8e14-4946288fbc5a",
+    "40-devsecops-shared/81d-dso-demo-audit-log": "329402cf-3b0b-40a6-9b57-3b9bbb9ae578",
+    "40-devsecops-shared/85d-dso-demo-front-door-dns": "68f97ce0-369d-45bb-95a4-13b5b4550bbb",
+    "40-devsecops-shared/86d-dso-demo-linkerd-mtls": "d62a8658-1c02-4da9-8d09-b69ec8815075"
   },
   "quizzes": {
     "16-cloud-labs/09-k8s-doctor-live": "241c2f29-4c87-46dd-a2ea-2ac1a89492c9",
@@ -304,7 +313,16 @@
     "40-devsecops-shared/113-dso-pipeline-threats": "6cf2f30d-5116-4324-8142-0afe567541b3",
     "40-devsecops-shared/118-dso-jenkins": "d7c85457-1930-4cef-980f-a2028bb34f58",
     "40-devsecops-shared/86-dso-mtls-mesh": "0fb59ef7-765e-4d86-8f48-626d51bcd882",
-    "40-devsecops-shared/125-dso-runtime-threats": "154cd0ac-dfa4-4b12-9468-bce74c4ed9bd"
+    "40-devsecops-shared/125-dso-runtime-threats": "154cd0ac-dfa4-4b12-9468-bce74c4ed9bd",
+    "40-devsecops-shared/11-dso-data-flow-diagram": "1ee238ef-4bda-4cb4-b8d2-2e34f1fd09cc",
+    "41-devsecops-aws/02-dsa-shared-responsibility": "b8d6a2eb-2a06-464c-b269-8930118bd82c",
+    "41-devsecops-aws/12-dsa-sm-vs-ps": "0e59f838-7ac4-4cd2-8aaf-854dbaa66392",
+    "40-devsecops-shared/131-dso-ir-lifecycle": "2bf795b3-1091-4b85-b188-a0a9332f773c",
+    "40-devsecops-shared/135-dso-postmortem": "c7fd14d1-e08c-435f-99b4-c787b2bb91b2",
+    "40-devsecops-shared/141-dso-tooling-cost": "852c16b9-aedb-4d58-a9d2-2357b7d90eff",
+    "40-devsecops-shared/143-dso-ai-tools-data": "24977c9e-7794-4878-b343-8702f4d91452",
+    "40-devsecops-shared/151-dso-owasp-llm": "0d6cd6af-040d-4f2d-99c8-1f77397fbccd",
+    "40-devsecops-shared/156-dso-gateway-supply-governance": "178a36b7-5582-4dce-9cb4-da86630238e3"
   },
   "articles": {},
   "files": {
@@ -835,6 +853,144 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/aeae41f9-b540-479d-89b4-9e04a4c051f4/mtls-and-service-mesh-concepts-slides.pdf",
       "name": "mtls-and-service-mesh-concepts-slides.pdf",
       "at": "2026-12-04T22:12:46.734Z"
+    },
+    "f43884d97245fea1defa2a9de2acec82b2e65d0ce9baf8d5e52e4feefbec7e77": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/d331cc0d-3ad4-487a-bb88-3ebfc8d1ef66/meet-shopstack-the-insecure-app-you-will-secure-lab.zip",
+      "name": "meet-shopstack-the-insecure-app-you-will-secure-lab.zip",
+      "at": "2026-12-06T13:16:13.831Z"
+    },
+    "9c9c1afa2c9a56bc11c91df43e2ea39c865b8af6cd6c308dcf334037e6e84b1d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/1a57f88e-b669-46cb-b260-2dd78046c880/the-security-debt-scoreboard-every-scanner-one-number-lab.zip",
+      "name": "the-security-debt-scoreboard-every-scanner-one-number-lab.zip",
+      "at": "2026-12-06T13:16:16.799Z"
+    },
+    "bf319a603e1d5253855c9d46daa4223c6e17a2c770abbe4d78662ddba15a2642": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/77ca8c36-31b0-440c-8d92-8aed26dae552/working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input-lab.zip",
+      "name": "working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input-lab.zip",
+      "at": "2026-12-06T13:16:18.872Z"
+    },
+    "05e1bc339756fbeaf7adb752e6e700995f0016f349d327cd99c03f7b9d4a56c6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/90cc8cc9-a207-4d72-b32f-8eb61562c3e6/ai-as-a-security-teammate-what-it-can-and-cant-do-lab.zip",
+      "name": "ai-as-a-security-teammate-what-it-can-and-cant-do-lab.zip",
+      "at": "2026-12-06T13:16:27.913Z"
+    },
+    "1a4655c14614b68d9c17955ac2893712615e532de028ac64446b3e4bbebe989d": {
+      "kind": "video",
+      "assetId": "a8ec9750-8e0b-42ea-8c3b-ff9db01cf554",
+      "name": "draw-shopstacks-data-flows-and-trust-boundaries.mp4",
+      "at": "2026-12-06T13:17:01.934Z"
+    },
+    "fa80a05ac0da559cb353f879b028abc05718e565c856c52e836fd480ccccc9d1": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/1c0b3dc8-c363-4199-bde4-1d11cf3a9d96/draw-shopstacks-data-flows-and-trust-boundaries-slides.pdf",
+      "name": "draw-shopstacks-data-flows-and-trust-boundaries-slides.pdf",
+      "at": "2026-12-06T13:17:03.524Z"
+    },
+    "d14248509dff38d3a11cc104929e2fed1cc617480e5c7cc64c75f5e97fd3d92a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/11f077e5-8baa-43b3-ac18-451c5848c794/draw-shopstacks-data-flows-and-trust-boundaries-lab.zip",
+      "name": "draw-shopstacks-data-flows-and-trust-boundaries-lab.zip",
+      "at": "2026-12-06T13:17:03.882Z"
+    },
+    "067dadcf0fbc9c8b3349dd46ed3318f945acab0cfcd2256766911e83e7941713": {
+      "kind": "video",
+      "assetId": "baf8f7dd-bb91-4dc9-9be9-c5f6cc6e6194",
+      "name": "shared-responsibility-on-aws.mp4",
+      "at": "2026-12-06T13:17:31.488Z"
+    },
+    "8a63dde1c4458a96ab2ea7581d22e39a7952166ed58c64f45ca1d05f50e65637": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/1bf72434-31f2-49d5-bc7e-8acdb1c0eba9/shared-responsibility-on-aws-slides.pdf",
+      "name": "shared-responsibility-on-aws-slides.pdf",
+      "at": "2026-12-06T13:17:32.749Z"
+    },
+    "26dfbf7490aea6321182d738871b291b7a80855a1a2bed685b1fe737acbbff21": {
+      "kind": "video",
+      "assetId": "e2c255fe-737a-4409-9760-d099a4674e56",
+      "name": "secrets-manager-vs-parameter-store.mp4",
+      "at": "2026-12-06T13:18:11.578Z"
+    },
+    "046a0306f947936cfab27fdf834f47bca2905fc96305d14ea0b66dc48dec0079": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/1c93a989-f35a-41f1-ba9e-00f6f34412ad/secrets-manager-vs-parameter-store-slides.pdf",
+      "name": "secrets-manager-vs-parameter-store-slides.pdf",
+      "at": "2026-12-06T13:18:12.835Z"
+    },
+    "bdf012311ef2b8e8570d9d6d2ff831c626e8f220772c41009b8f26bcac6c5876": {
+      "kind": "video",
+      "assetId": "205ed255-4581-4b55-a5fc-bee9bde9de96",
+      "name": "incident-response-lifecycle-and-roles.mp4",
+      "at": "2026-12-06T13:19:02.813Z"
+    },
+    "490134c9bede0fb72974ea8757e7f215729ac5e8b8f7ddb0f77ea54b30b071a4": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/9f3c6bac-43c6-4ab3-807e-a346da87a42b/incident-response-lifecycle-and-roles-slides.pdf",
+      "name": "incident-response-lifecycle-and-roles-slides.pdf",
+      "at": "2026-12-06T13:19:04.031Z"
+    },
+    "10a15701fea657f038ae36ec9a98d5a1cfcb3da36d04581eddf189927e8ce794": {
+      "kind": "video",
+      "assetId": "aa54c164-fd7b-4b88-b405-de6f45d1016f",
+      "name": "blameless-postmortem-and-turning-lessons-into-controls.mp4",
+      "at": "2026-12-06T13:19:17.908Z"
+    },
+    "c65e7372ee43a4c0b8c85bda149794cb32d27e153ba4a5a47b6c6cc3611b69b2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/b09f6e7b-33f2-4e90-917c-f54789877905/blameless-postmortem-and-turning-lessons-into-controls-slides.pdf",
+      "name": "blameless-postmortem-and-turning-lessons-into-controls-slides.pdf",
+      "at": "2026-12-06T13:19:19.160Z"
+    },
+    "bff0b4593e48d9ab65cdcc68131edd172aab110cabf0f56346756148753584c9": {
+      "kind": "video",
+      "assetId": "6e75164c-5f35-4616-ab4c-0abaf2d91cbb",
+      "name": "the-cost-of-security-tooling-open-source-commercial-and-cloud.mp4",
+      "at": "2026-12-06T13:19:42.427Z"
+    },
+    "0da3a6a867b38b454240680d2c401c3fdf131286ccef21e1c73148da0393af6d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/0e1e93ad-0cb0-4280-af71-8bffc23a9523/the-cost-of-security-tooling-open-source-commercial-and-cloud-slides.pdf",
+      "name": "the-cost-of-security-tooling-open-source-commercial-and-cloud-slides.pdf",
+      "at": "2026-12-06T13:19:43.759Z"
+    },
+    "267af3e5077666509c3377077a460d036589aa47bbd0da6ab6dd4b68d9185928": {
+      "kind": "video",
+      "assetId": "039965f4-ce0f-45b6-bb37-3db585902e3a",
+      "name": "choosing-ai-tools-for-security-work-cloud-or-local-and-your-data.mp4",
+      "at": "2026-12-06T13:20:00.488Z"
+    },
+    "209363403a2ac594d1c953f9f01505987c39806241e4739a2d71ebc09d6b599d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/239e1a1d-de90-481b-a89e-f35b3ebf3ed7/choosing-ai-tools-for-security-work-cloud-or-local-and-your-data-slides.pdf",
+      "name": "choosing-ai-tools-for-security-work-cloud-or-local-and-your-data-slides.pdf",
+      "at": "2026-12-06T13:20:01.802Z"
+    },
+    "6c1df58e91f7764f2e0fd331fe52c05a4569b3460ca5ee326706f76e897a0374": {
+      "kind": "video",
+      "assetId": "28adb838-d8dc-4e90-bf64-5506793bd17d",
+      "name": "the-owasp-top-10-for-llm-applications.mp4",
+      "at": "2026-12-06T13:20:37.620Z"
+    },
+    "066133c0ae20cbb5fc50a8387fcf33b27205f5c0a4828f891ca114d277121d51": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/5c2d8b8e-47ea-46e3-8c80-3c8359b6bc64/the-owasp-top-10-for-llm-applications-slides.pdf",
+      "name": "the-owasp-top-10-for-llm-applications-slides.pdf",
+      "at": "2026-12-06T13:20:38.790Z"
+    },
+    "109d57318786568c0863da7ef7d00ad46f16c35e12d3a14a4a70d02b1f4aa64f": {
+      "kind": "video",
+      "assetId": "09c3e84d-b66b-4bc4-9190-e2fc0148cfff",
+      "name": "llm-gateways-keys-monitoring-model-supply-chain-and-governance.mp4",
+      "at": "2026-12-06T13:21:04.391Z"
+    },
+    "7e46f2e74af75d37e4afebb95f401ab8a31da443aa5f8d38d86b98f9098cd754": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/222cf19a-b626-4be3-9a49-982ed37ad9d9/llm-gateways-keys-monitoring-model-supply-chain-and-governance-slides.pdf",
+      "name": "llm-gateways-keys-monitoring-model-supply-chain-and-governance-slides.pdf",
+      "at": "2026-12-06T13:21:05.583Z"
     }
   },
   "courseId": "2c46ad54-474e-428c-978e-7b095fe0118c",
@@ -887,7 +1043,16 @@
     "bddce4a2-c331-49f8-b59e-d22e1481f374": "6c9b528efd71a84f2d4df344087af879c510f3d38fd5535cf97b8020a28f9ead",
     "d95d0a21-77e5-4106-8b19-b5723c35ebdf": "fa6c54a9b8df1355a0fbd40ab9d42cfcc141cd64b62527c69ef7f259794b332a",
     "911daa72-dcc3-4597-acaf-00a6c6747107": "a799d5650116e4848cd64da2eeeb01837ee3e5e657fff7ea8be43583f03ccf5b",
-    "1a48438e-d0be-4178-a01a-2947ca4189cb": "86092004cf4eb7229b56cdd25893640ee2d139f4db3b44f8ea8dda1c100658fd"
+    "1a48438e-d0be-4178-a01a-2947ca4189cb": "86092004cf4eb7229b56cdd25893640ee2d139f4db3b44f8ea8dda1c100658fd",
+    "a8ec9750-8e0b-42ea-8c3b-ff9db01cf554": "ed81a94cdaa79835d76092e5582f4c4bf01f4f07362eed3cce296dab3d11a9ae",
+    "baf8f7dd-bb91-4dc9-9be9-c5f6cc6e6194": "14d2f207b69cf26a0f118f091765d34636962c9637e6afa6ce3458f08e4e850d",
+    "e2c255fe-737a-4409-9760-d099a4674e56": "f610e8853493c0c39fd1278f37caeb7b6fc602cb7872004485c0c00e6933d84d",
+    "205ed255-4581-4b55-a5fc-bee9bde9de96": "ee5712e46e17d4b38586e4668b71e262a1b1868949126f497a9322fbee075da5",
+    "aa54c164-fd7b-4b88-b405-de6f45d1016f": "5334e3f5d60919a53f98ff80705ef1c670fdb8aca260cc9bde4a1ef74eb6ceca",
+    "6e75164c-5f35-4616-ab4c-0abaf2d91cbb": "213e9de90106df511cfe017681fa2b6885f41af857bf7cab2784437854bf1ec2",
+    "039965f4-ce0f-45b6-bb37-3db585902e3a": "6a0da7bb509f9e75422d8808714bd1f704b45f6c76acdced7f14ede7a7c69c09",
+    "28adb838-d8dc-4e90-bf64-5506793bd17d": "01e6a48cde8835930646b2a09a15a9e2d1ff587f37ce03ef5b6225601c9b7398",
+    "09c3e84d-b66b-4bc4-9190-e2fc0148cfff": "cd8f3c5ade8683c2b100d747ba8bf2ff5b536ca25a358bc8ec35efb847e4877b"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
@@ -901,9 +1066,9 @@
     "02-ai-foundations/12-tm12-operating-securing#slides": "4f2de30a6b640a739ed1336f69d6fa0610d85e530adc49bbbae4f30d0f3e4993",
     "20-mcp/01-m1-what-is-mcp#slides": "9aa8d3dec4d5fc9194f1be7de23d3aa0140c701b78625f23008662caebd73c6a",
     "40-devsecops-shared/01-dso-meet-shopstack#slides": "1f82f99a12a7489a916d0c7cf89041ffd861e9221f0bca398c2b540165f8ebec",
-    "40-devsecops-shared/01-dso-meet-shopstack#labs": "e5ccbb45d03adae14158dc325ba5bdb07b1fa2cd1997d0d7aa04fad2b9a3663f",
+    "40-devsecops-shared/01-dso-meet-shopstack#labs": "f43884d97245fea1defa2a9de2acec82b2e65d0ce9baf8d5e52e4feefbec7e77",
     "40-devsecops-shared/03-dso-scoreboard#slides": "e8673c73f454ff978594a89f04469fbd1187ff7cff124481aeb087957e1ff7a5",
-    "40-devsecops-shared/03-dso-scoreboard#labs": "8f2157ac4afb74ee5593cf627dc22dda04304d937bab8660c2c0e0dd398a6f61",
+    "40-devsecops-shared/03-dso-scoreboard#labs": "9c9c1afa2c9a56bc11c91df43e2ea39c865b8af6cd6c308dcf334037e6e84b1d",
     "40-devsecops-shared/31-dso-sast-explained#slides": "e6f0abb4e13893aac6ea6542bdb3cf6f287c84ce3fac75868bda730bbb01b2d4",
     "40-devsecops-shared/42-dso-container-attack-surface#slides": "e32934718e899d90e030f7331f821480291c012a63d08bd7f0e108adc97704cb",
     "40-devsecops-shared/05-dso-devops-vs-devsecops#slides": "eb60bc1ed24075d1483370541ce4973afc5b9ba2d62a5dbb9a9672d7e30e58dc",
@@ -920,7 +1085,7 @@
     "40-devsecops-shared/19-dso-owasp-top10-tour#slides": "0f9ad311cd96e6327edc3c6649d42a72d28a60718924d00f29d1a7ead1d7f547",
     "40-devsecops-shared/36-dso-dependency-risks#slides": "e915ec49d21202a7bff67ae9a0cd21cceeefd8ae8e784a3c8206afced94b5b7e",
     "40-devsecops-shared/04-dso-working-safely#slides": "69b5307f65f629c48689198d8bfcda7de804479d33ca7708e3b748ea46b094ed",
-    "40-devsecops-shared/04-dso-working-safely#labs": "0f7207417cf26c5e5d56ba9b768fca211c54cf368e1e021a6f479bdb1d2b6ec7",
+    "40-devsecops-shared/04-dso-working-safely#labs": "bf319a603e1d5253855c9d46daa4223c6e17a2c770abbe4d78662ddba15a2642",
     "40-devsecops-shared/49-dso-what-secrets-are#slides": "22c41693b13ac79654a3a8967a84f1a52b0cce9778bca7a27ac9d28f10f5558a",
     "40-devsecops-shared/51-dso-central-short-lived#slides": "029631fa9e591b911210fd9e0ef31c7c6d5acaa51ba073bab7ab3dc17d62cf04",
     "40-devsecops-shared/64-dso-production-architecture#slides": "b3b6f9121f35f83ee4ce2b93b8a39e53015f44ed4bd8f49a55dcb6c8568d407f",
@@ -931,7 +1096,7 @@
     "40-devsecops-shared/81-dso-audit-upgrades#slides": "09bb39a75437ab116c7a8032983e7135bffc145424257877080fd49e4648e853",
     "40-devsecops-shared/93-dso-admission-control#slides": "b3d0adc8b84adc51a642c5e7f1eacd68c5ca02c37c019b58c03360ff08176cd0",
     "40-devsecops-shared/09-dso-ai-teammate#slides": "89647ad918c14130f7866d4214f54186ef40de73b4a8dfed4f5fea728d79351f",
-    "40-devsecops-shared/09-dso-ai-teammate#labs": "1db409910b80d61a76b3c4eb76ba7bf4ffcf5037ef020ab2a617af34947e4d84",
+    "40-devsecops-shared/09-dso-ai-teammate#labs": "05e1bc339756fbeaf7adb752e6e700995f0016f349d327cd99c03f7b9d4a56c6",
     "40-devsecops-shared/66-dso-pki-architecture#slides": "a10131e266fad91fcb6d1c9732356c60c6a425d3a79426c1eb4e69e330d7c17f",
     "40-devsecops-shared/67-dso-tls-mtls#slides": "43ca8360c0f5e2d88ebd29fc7cdb50d7209b6abd126f07a9b0da9e6dcd3185be",
     "40-devsecops-shared/85-dso-dns-ingress#slides": "7b11cd5445678498eac78b22696640f76a69651dd63dfe67f743ffb441a0d42d",
@@ -941,7 +1106,17 @@
     "40-devsecops-shared/113-dso-pipeline-threats#slides": "b672af562cbe0e68bf0ba976ee821233a765a7add1e511fd210d82b820a1b10c",
     "40-devsecops-shared/118-dso-jenkins#slides": "fb2ed4c7261053dd430b699d9a53d83c7b7d7d6ea615e8233c7498b1fb98279a",
     "40-devsecops-shared/125-dso-runtime-threats#slides": "4ae428306fe65280a3cd79c04134fdb0f727d50439d394da572edc97988fa893",
-    "40-devsecops-shared/86-dso-mtls-mesh#slides": "d96370431094cab00bc5e288b5a8fb37c779a085d1139afc8066cd64a5a10159"
+    "40-devsecops-shared/86-dso-mtls-mesh#slides": "d96370431094cab00bc5e288b5a8fb37c779a085d1139afc8066cd64a5a10159",
+    "40-devsecops-shared/11-dso-data-flow-diagram#slides": "fa80a05ac0da559cb353f879b028abc05718e565c856c52e836fd480ccccc9d1",
+    "40-devsecops-shared/11-dso-data-flow-diagram#labs": "d14248509dff38d3a11cc104929e2fed1cc617480e5c7cc64c75f5e97fd3d92a",
+    "41-devsecops-aws/02-dsa-shared-responsibility#slides": "8a63dde1c4458a96ab2ea7581d22e39a7952166ed58c64f45ca1d05f50e65637",
+    "41-devsecops-aws/12-dsa-sm-vs-ps#slides": "046a0306f947936cfab27fdf834f47bca2905fc96305d14ea0b66dc48dec0079",
+    "40-devsecops-shared/131-dso-ir-lifecycle#slides": "490134c9bede0fb72974ea8757e7f215729ac5e8b8f7ddb0f77ea54b30b071a4",
+    "40-devsecops-shared/135-dso-postmortem#slides": "c65e7372ee43a4c0b8c85bda149794cb32d27e153ba4a5a47b6c6cc3611b69b2",
+    "40-devsecops-shared/141-dso-tooling-cost#slides": "0da3a6a867b38b454240680d2c401c3fdf131286ccef21e1c73148da0393af6d",
+    "40-devsecops-shared/143-dso-ai-tools-data#slides": "209363403a2ac594d1c953f9f01505987c39806241e4739a2d71ebc09d6b599d",
+    "40-devsecops-shared/151-dso-owasp-llm#slides": "066133c0ae20cbb5fc50a8387fcf33b27205f5c0a4828f891ca114d277121d51",
+    "40-devsecops-shared/156-dso-gateway-supply-governance#slides": "7e46f2e74af75d37e4afebb95f401ab8a31da443aa5f8d38d86b98f9098cd754"
   },
   "quizFiles": {
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
@@ -987,6 +1162,15 @@
     "40-devsecops-shared/113-dso-pipeline-threats": "d57d79c8db8987ff90245cb162535ba5a012c5fa94a5678f9dbfc05ddeb62982",
     "40-devsecops-shared/118-dso-jenkins": "f5e66eabed68b67ffc6bde4926bfc62b708b76d06f8a1a5d13f9d8f64359bdce",
     "40-devsecops-shared/86-dso-mtls-mesh": "228a294e3a8a098bcc03afefe200e08a1be038890203349a139901515b7c7614",
-    "40-devsecops-shared/125-dso-runtime-threats": "e60429fe088e7dfefb034ed47502d9a15a7ec9a25809bd9b7a4bf2e04bcf9d3e"
+    "40-devsecops-shared/125-dso-runtime-threats": "e60429fe088e7dfefb034ed47502d9a15a7ec9a25809bd9b7a4bf2e04bcf9d3e",
+    "40-devsecops-shared/11-dso-data-flow-diagram": "a73558aea63cfdacc700cefed1417f08fbeee219b5d846300529a3e3bde7a762",
+    "41-devsecops-aws/02-dsa-shared-responsibility": "7a73e632149e839fd06dabdf969625cd426c95974bbe046f66841891c71b8be0",
+    "41-devsecops-aws/12-dsa-sm-vs-ps": "99ada536115bdda32297e0819f202ae5deff04e7a01981442e23b56b43ebdbbf",
+    "40-devsecops-shared/131-dso-ir-lifecycle": "f8a1bf797351dbd45ffc74f8c07692dad9dc1f4445e833721b682eba2f6da2ef",
+    "40-devsecops-shared/135-dso-postmortem": "05dd826c8d960d044d748e435d75bcf8e6821a7f93033bb7ea316e7e044a8114",
+    "40-devsecops-shared/141-dso-tooling-cost": "5f7d78b9a036961b82864e9a9454735b73a51149ac861c07937d42099be1e6ec",
+    "40-devsecops-shared/143-dso-ai-tools-data": "62fa53dec5ac0d51080f73e25071185977bfffb3cd5a8a55e6dc6969bf98ab2b",
+    "40-devsecops-shared/151-dso-owasp-llm": "94fd3640f1c44bc741734f0157edd40a4e0caf286bc8c30b0f1f560974a0b5ce",
+    "40-devsecops-shared/156-dso-gateway-supply-governance": "3528ace847a3c1a35ccb451079a7f2184a3aff4683691031db37374e293d1854"
   }
 }
