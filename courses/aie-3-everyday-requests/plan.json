@@ -43,12 +43,22 @@
       "New to computers? Take \"Computer and Internet Basics for Using AI\" (course 0) first."
     ],
     "priceCents": 0,
-    "comingSoon": true
+    "comingSoon": true,
+    "promo": true,
+    "promoFolder": "34-aie-3-everyday-requests/promo-trailer"
   },
   "sections": [
     {
       "title": "Ask better",
       "lessons": [
+        {
+          "folder": "34-aie-3-everyday-requests/00-welcome",
+          "title": "Welcome: what you'll be able to do",
+          "summary": "What this free course covers, who it is for, and the everyday requests you will be able to make by the end.",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
         {
           "folder": "34-aie-3-everyday-requests/01-better-question",
           "title": "Same AI, better question",

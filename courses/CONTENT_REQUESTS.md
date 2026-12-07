@@ -3967,4 +3967,6 @@ Plan: `courses/ai-agents-cli/AGENTS_CLI_PLAN.md` (folders in LESSON_FOLDERS.md, 
 | CR-1374 | AI ops AWS+Azure | Hands-on: a risk register from a real evaluation failure | `43-aiops-shared/41d-aio-demo-risk-register` |
 | CR-1375 | AI ops AWS+Azure | Hands-on: from NIST AI RMF and the EU AI Act to evidence | `43-aiops-shared/42d-aio-demo-frameworks-evidence` |
 | CR-1376 | AI ops AWS+Azure | Hands-on: the weekly AI operations review page | `43-aiops-shared/43d-aio-demo-ops-review` |
+| CR-1377 | AI for Everyone 3: Talk to AI: Everyday Requests | Welcome: what you'll be able to do (intro, public preview; made last, once lessons 01-10 are delivered) | `34-aie-3-everyday-requests/00-welcome` | new | 3 | GEN | 2026-12-07 | requested (owner approved aie-3 production 2026-12-07) |
+| CR-1378 | AI for Everyone 3: Talk to AI: Everyday Requests | Public course trailer (promo, like aie-1's) | `34-aie-3-everyday-requests/promo-trailer` | new | 1 | GEN | 2026-12-07 | requested (owner approved aie-3 production 2026-12-07) |
 - 2026-12-06 · Owner: Security Fundamentals welcome keeps "ninety-one quiz questions" after the quiz-bank growth to ~109 (understates; no re-voice). Trailer unchanged.
