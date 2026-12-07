@@ -325,7 +325,11 @@
     "40-devsecops-shared/156-dso-gateway-supply-governance": "178a36b7-5582-4dce-9cb4-da86630238e3",
     "41-devsecops-aws/18-dsa-private-ca": "bf61c7ba-3731-4430-9fc1-3efb6fbaa1ad",
     "41-devsecops-aws/34-dsa-what-to-enable": "e6e214bf-23a0-4102-99fb-20947b97b08a",
-    "41-devsecops-aws/44-dsa-ransomware-checklist": "51a36d30-7243-4bcd-af0a-197a5bb4cd42"
+    "41-devsecops-aws/44-dsa-ransomware-checklist": "51a36d30-7243-4bcd-af0a-197a5bb4cd42",
+    "40-devsecops-shared/02-dso-lab-setup": "4bf47ab5-85e7-4e09-b983-46d343355bee",
+    "40-devsecops-shared/12-dso-stride-with-ai": "e54d45ed-7f5f-4840-9aa2-c04e5dcb1174",
+    "40-devsecops-shared/20-dso-injection": "bbe4ae73-17c7-4bbc-98f4-c2a025f8771b",
+    "40-devsecops-shared/21-dso-access-control": "e568d313-dac3-4051-8172-addda9c74c99"
   },
   "articles": {},
   "files": {
@@ -1030,6 +1034,78 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/d36bb821-b412-4d15-adc2-69f7c95d22e9/ransomware-resilience-checklist-slides.pdf",
       "name": "ransomware-resilience-checklist-slides.pdf",
       "at": "2026-12-07T09:52:17.247Z"
+    },
+    "a01700f32558e6a264f16d21cb8959dc2dfa77575a902b033abde7f7b356d512": {
+      "kind": "video",
+      "assetId": "9e1ecb3b-7db2-4e00-b1dd-173657dde373",
+      "name": "set-up-your-lab-docker-vs-code-kind-and-your-ai-assistant.mp4",
+      "at": "2026-12-07T17:18:49.536Z"
+    },
+    "61689b909198d2f30db18cc2ca21ce21b996bf53d96ceb0fee7ba90dcbac34cc": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/63b94d63-5e22-41bf-aaff-937c1ca7d80d/set-up-your-lab-docker-vs-code-kind-and-your-ai-assistant-slides.pdf",
+      "name": "set-up-your-lab-docker-vs-code-kind-and-your-ai-assistant-slides.pdf",
+      "at": "2026-12-07T17:18:52.107Z"
+    },
+    "74610989f4010607578ded336c49017568b9715d44c58879ebdbabbab6d81ae2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/93cb3a67-cfe2-481e-9eac-4c5ce6a37f03/set-up-your-lab-docker-vs-code-kind-and-your-ai-assistant-lab.zip",
+      "name": "set-up-your-lab-docker-vs-code-kind-and-your-ai-assistant-lab.zip",
+      "at": "2026-12-07T17:18:52.485Z"
+    },
+    "d0055690b17d88bea080de9ed4d2b8b755ae36973dee849c8850786f952a4268": {
+      "kind": "video",
+      "assetId": "7a699c2f-2143-425e-9b41-240baf3a1f08",
+      "name": "stride-on-shopstack-with-ai-drafting-and-humans-deciding.mp4",
+      "at": "2026-12-07T17:20:00.389Z"
+    },
+    "108d6416aa438a2faeaf761245617e84d409f2614070cd175d44e6007b336436": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/9f38f0bd-86f2-43e5-85ee-fe9c3a567ac5/stride-on-shopstack-with-ai-drafting-and-humans-deciding-slides.pdf",
+      "name": "stride-on-shopstack-with-ai-drafting-and-humans-deciding-slides.pdf",
+      "at": "2026-12-07T17:20:02.284Z"
+    },
+    "29b83719c9ad72e8dac4a2326d591dcc397853123d303a0ec9569edd5aaa526b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/cfd30abe-e557-419e-8744-c8164330267e/stride-on-shopstack-with-ai-drafting-and-humans-deciding-lab.zip",
+      "name": "stride-on-shopstack-with-ai-drafting-and-humans-deciding-lab.zip",
+      "at": "2026-12-07T17:20:02.645Z"
+    },
+    "9c43f4a18b5592bbb2854f522cffa9ac80250a436b51a8ff92b6739db415b672": {
+      "kind": "video",
+      "assetId": "2b7fc965-784d-4414-a48e-774949705095",
+      "name": "injection-and-input-validation-fix-it-with-a-test.mp4",
+      "at": "2026-12-07T17:20:52.470Z"
+    },
+    "98542c65fec91ea901f896027677a1a85c0829ce7de54533af72a8a5613b604c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/f25ed19a-8491-49ec-ab28-9026b3631b82/injection-and-input-validation-fix-it-with-a-test-slides.pdf",
+      "name": "injection-and-input-validation-fix-it-with-a-test-slides.pdf",
+      "at": "2026-12-07T17:20:54.674Z"
+    },
+    "3813cf1a64f974d291fdfc951d2be17895d968563b18d278cc250f8492e8ec4d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/4e86c0a0-53bd-4ec4-ab6e-2c5fcde8ef88/injection-and-input-validation-fix-it-with-a-test-lab.zip",
+      "name": "injection-and-input-validation-fix-it-with-a-test-lab.zip",
+      "at": "2026-12-07T17:20:55.006Z"
+    },
+    "b4a090fd0ae99c4ec22c82eb6f347839cb103e2af2131b56b51996b2ca7fa81c": {
+      "kind": "video",
+      "assetId": "3caa6def-434b-4c3c-9ff9-9c4669194970",
+      "name": "broken-access-control-and-idor.mp4",
+      "at": "2026-12-07T17:21:21.202Z"
+    },
+    "2b2571704e488019be591342ebdffba3acbc5c35b801f7b6dd1fbc2587743eaa": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/25eadc2f-1ec3-44c8-ac92-4476df795731/broken-access-control-and-idor-slides.pdf",
+      "name": "broken-access-control-and-idor-slides.pdf",
+      "at": "2026-12-07T17:21:22.511Z"
+    },
+    "048833abf1a1be8713b62367ea1311cc413fc00b47b08a0e2148e2232f7b3865": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/318bac1d-1b3c-41d5-b823-2deac8d89a5f/broken-access-control-and-idor-lab.zip",
+      "name": "broken-access-control-and-idor-lab.zip",
+      "at": "2026-12-07T17:21:22.886Z"
     }
   },
   "courseId": "2c46ad54-474e-428c-978e-7b095fe0118c",
@@ -1094,7 +1170,11 @@
     "09c3e84d-b66b-4bc4-9190-e2fc0148cfff": "cd8f3c5ade8683c2b100d747ba8bf2ff5b536ca25a358bc8ec35efb847e4877b",
     "f54cd9c6-eeef-4a7c-9a49-711db3567927": "bc9f78a628a741a7e6438a517711c6cbce9f521cdb8537e7aa0f28653bfa2eb0",
     "61ff8b83-9ed4-4011-b6c7-d55f36ca6e9b": "90d47e9ea8ff8513c2d56f5b078b7fe00474aac098ecbb97949de385c1a573fa",
-    "864b0b4e-62b1-43c1-8281-97161596d2a0": "a78d4375abddf67891dd9b2087bbf697501072e4b5aea953eea18f05f23e8513"
+    "864b0b4e-62b1-43c1-8281-97161596d2a0": "a78d4375abddf67891dd9b2087bbf697501072e4b5aea953eea18f05f23e8513",
+    "9e1ecb3b-7db2-4e00-b1dd-173657dde373": "fd054c0e21f02a856ee217324e0a55caf4c5aade940f67fc59c056848c6cd143",
+    "7a699c2f-2143-425e-9b41-240baf3a1f08": "d2eb646325307f8f6c8c370425b5c61cfbfb624cf2022c5d788ca65d0243da00",
+    "2b7fc965-784d-4414-a48e-774949705095": "afeeab98ec697fa4e194c73aef0c66b73fe440422f3feb0d89c13b8189417c0d",
+    "3caa6def-434b-4c3c-9ff9-9c4669194970": "6e2380753482068616f3686bdd7aa6dbeb94158df2343476a9bd2a244aaeb0b9"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
@@ -1161,7 +1241,15 @@
     "40-devsecops-shared/156-dso-gateway-supply-governance#slides": "7e46f2e74af75d37e4afebb95f401ab8a31da443aa5f8d38d86b98f9098cd754",
     "41-devsecops-aws/18-dsa-private-ca#slides": "6fb3eb39152656ee09dc013bec6c1f0c0a80b8f6a1094d15748231e19d220106",
     "41-devsecops-aws/34-dsa-what-to-enable#slides": "b2e36aad78ac0c73e70abf4418a63c7dd26bb17356b3d1de48ac5cc47d5ca5b9",
-    "41-devsecops-aws/44-dsa-ransomware-checklist#slides": "05d726352b202faadc834118c7cfd55446e90094092753e5c34fdc1c796c7f21"
+    "41-devsecops-aws/44-dsa-ransomware-checklist#slides": "05d726352b202faadc834118c7cfd55446e90094092753e5c34fdc1c796c7f21",
+    "40-devsecops-shared/02-dso-lab-setup#slides": "61689b909198d2f30db18cc2ca21ce21b996bf53d96ceb0fee7ba90dcbac34cc",
+    "40-devsecops-shared/02-dso-lab-setup#labs": "74610989f4010607578ded336c49017568b9715d44c58879ebdbabbab6d81ae2",
+    "40-devsecops-shared/12-dso-stride-with-ai#slides": "108d6416aa438a2faeaf761245617e84d409f2614070cd175d44e6007b336436",
+    "40-devsecops-shared/12-dso-stride-with-ai#labs": "29b83719c9ad72e8dac4a2326d591dcc397853123d303a0ec9569edd5aaa526b",
+    "40-devsecops-shared/20-dso-injection#slides": "98542c65fec91ea901f896027677a1a85c0829ce7de54533af72a8a5613b604c",
+    "40-devsecops-shared/20-dso-injection#labs": "3813cf1a64f974d291fdfc951d2be17895d968563b18d278cc250f8492e8ec4d",
+    "40-devsecops-shared/21-dso-access-control#slides": "2b2571704e488019be591342ebdffba3acbc5c35b801f7b6dd1fbc2587743eaa",
+    "40-devsecops-shared/21-dso-access-control#labs": "048833abf1a1be8713b62367ea1311cc413fc00b47b08a0e2148e2232f7b3865"
   },
   "quizFiles": {
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
@@ -1219,6 +1307,10 @@
     "40-devsecops-shared/156-dso-gateway-supply-governance": "3528ace847a3c1a35ccb451079a7f2184a3aff4683691031db37374e293d1854",
     "41-devsecops-aws/18-dsa-private-ca": "4a8e7fa6f09c4f23b19e26364f1feae5109cbba7cb2015a6b6ae5453e6be7df4",
     "41-devsecops-aws/34-dsa-what-to-enable": "58a80722e02f154fc5c98b3890da9dc91d99c2e8927eea73aadfca3a396e57de",
-    "41-devsecops-aws/44-dsa-ransomware-checklist": "d8f15322304f9e5ffec85449ad9f6aa95e386d40080416ca49af99bf89b488cc"
+    "41-devsecops-aws/44-dsa-ransomware-checklist": "d8f15322304f9e5ffec85449ad9f6aa95e386d40080416ca49af99bf89b488cc",
+    "40-devsecops-shared/02-dso-lab-setup": "d910b29331e95d3c3cdb681ecbc737e20286bf6130ed99d037bbcf01c1518e56",
+    "40-devsecops-shared/12-dso-stride-with-ai": "e1d39c6a3bb894220d7804315d86ee74201568d78e0c4840f57795658913b236",
+    "40-devsecops-shared/20-dso-injection": "26859c2f314f2afdb49b298839384b4ac608e9a26e9eb881bd00375df1bf044e",
+    "40-devsecops-shared/21-dso-access-control": "ec27eb4ba840f4d51fdc14ac68ccebf36faa80cf364192da7e00f463760d3767"
   }
 }

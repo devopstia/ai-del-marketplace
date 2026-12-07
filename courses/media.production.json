@@ -423,7 +423,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "prep-aif-c01",
-        "free-agents-mcp"
+        "free-agents-mcp",
+        "free-ai-automation"
       ],
       "status": "ready"
     },
@@ -437,7 +438,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "prep-aif-c01",
-        "free-agents-mcp"
+        "free-agents-mcp",
+        "free-ai-automation"
       ]
     },
     "740fcd8ea8ed17cb5e95c18d6d7d3994aef9a78a61f2fb73e8179fbb1d5d4e95": {
@@ -491,7 +493,9 @@
         "ai-for-devops-azure",
         "aiops-aws",
         "aiops-azure",
-        "free-agents-mcp"
+        "free-agents-mcp",
+        "free-ai-automation",
+        "free-ai-md-files"
       ],
       "status": "ready"
     },
@@ -506,7 +510,9 @@
         "ai-for-devops-azure",
         "aiops-aws",
         "aiops-azure",
-        "free-agents-mcp"
+        "free-agents-mcp",
+        "free-ai-automation",
+        "free-ai-md-files"
       ]
     },
     "4807fd9ca3d52e9a2ab861d6d855db3762ca986fb3591ad2282b64062b950250": {
@@ -742,7 +748,8 @@
         "ai-for-devops-azure",
         "agents-cli",
         "bash-python-automation-masterclass",
-        "free-prompt-starter"
+        "free-prompt-starter",
+        "free-ai-md-files"
       ],
       "status": "ready"
     },
@@ -757,7 +764,8 @@
         "ai-for-devops-azure",
         "agents-cli",
         "bash-python-automation-masterclass",
-        "free-prompt-starter"
+        "free-prompt-starter",
+        "free-ai-md-files"
       ]
     },
     "bbe8ccf0d19672d25d780568daa34ef4f54c0a3ee7166665db475ef58a87caff": {
@@ -1557,7 +1565,8 @@
       "name": "how-n8n-and-mattermost-work-together-for-devops.mp4",
       "at": "2026-11-27T12:12:28.728Z",
       "courses": [
-        "n8n-automation"
+        "n8n-automation",
+        "free-ai-automation"
       ],
       "status": "ready"
     },
@@ -1607,7 +1616,8 @@
       "name": "n8n-vocabulary-workflows-triggers-nodes-and-executions.mp4",
       "at": "2026-11-27T12:13:21.230Z",
       "courses": [
-        "n8n-automation"
+        "n8n-automation",
+        "free-ai-automation"
       ],
       "status": "ready"
     },
@@ -1627,7 +1637,8 @@
       "name": "automation-and-chatops-vocabulary.mp4",
       "at": "2026-11-27T12:13:31.276Z",
       "courses": [
-        "n8n-automation"
+        "n8n-automation",
+        "free-ai-automation"
       ],
       "status": "ready"
     },
@@ -1793,7 +1804,8 @@
       "name": "how-n8n-and-mattermost-work-together-for-devops-slides.pdf",
       "at": "2026-11-27T21:02:01.272Z",
       "courses": [
-        "n8n-automation"
+        "n8n-automation",
+        "free-ai-automation"
       ]
     },
     "7e20db712de27e1b1f91c886058c84f031d14f7fb5561e85efef4e6fbe024976": {
@@ -3374,7 +3386,8 @@
       "name": "deploy-n8n-and-mattermost-with-docker-compose-lab.zip",
       "at": "2026-11-29T19:57:31.839Z",
       "courses": [
-        "n8n-automation"
+        "n8n-automation",
+        "free-ai-automation"
       ]
     },
     "0a3c1fa96205cad49688bdd88afa5207349606a7b8dbdaec34f1fb5d5df774b9": {
@@ -6575,7 +6588,8 @@
       "courses": [
         "aiops-aws",
         "aiops-azure",
-        "free-agents-mcp"
+        "free-agents-mcp",
+        "free-ai-md-files"
       ],
       "status": "ready"
     },
@@ -6587,7 +6601,8 @@
       "courses": [
         "aiops-aws",
         "aiops-azure",
-        "free-agents-mcp"
+        "free-agents-mcp",
+        "free-ai-md-files"
       ]
     },
     "fe6ecc8a60b0b094c69de666faae700becbb93006248fd6c4c3973544b95d841": {
@@ -8238,6 +8253,148 @@
         "free-how-ai-works"
       ],
       "status": "ready"
+    },
+    "8eab41adbc9b2f15a96589de73b086ac14bac637af067e5c275b02818624ff45": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/44871dcd-145d-4f03-a47f-e600aa4dacc2/resources/fb57665e-0141-4c38-b886-dcfc3115c67a/n8n-vocabulary-workflows-triggers-nodes-and-executions-slides.pdf",
+      "name": "n8n-vocabulary-workflows-triggers-nodes-and-executions-slides.pdf",
+      "at": "2026-12-07T17:16:30.192Z",
+      "courses": [
+        "free-ai-automation"
+      ]
+    },
+    "82b4017083a09181d4f0ae42f48c0f53d3e6f29d2bdfe2a1dd1cfa00c81ed73c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/44871dcd-145d-4f03-a47f-e600aa4dacc2/resources/5df444cf-ab70-40ca-af9d-e619777b513e/automation-and-chatops-vocabulary-slides.pdf",
+      "name": "automation-and-chatops-vocabulary-slides.pdf",
+      "at": "2026-12-07T17:16:34.128Z",
+      "courses": [
+        "free-ai-automation"
+      ]
+    },
+    "a01700f32558e6a264f16d21cb8959dc2dfa77575a902b033abde7f7b356d512": {
+      "kind": "video",
+      "assetId": "9e1ecb3b-7db2-4e00-b1dd-173657dde373",
+      "name": "set-up-your-lab-docker-vs-code-kind-and-your-ai-assistant.mp4",
+      "at": "2026-12-07T17:18:49.547Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "61689b909198d2f30db18cc2ca21ce21b996bf53d96ceb0fee7ba90dcbac34cc": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/63b94d63-5e22-41bf-aaff-937c1ca7d80d/set-up-your-lab-docker-vs-code-kind-and-your-ai-assistant-slides.pdf",
+      "name": "set-up-your-lab-docker-vs-code-kind-and-your-ai-assistant-slides.pdf",
+      "at": "2026-12-07T17:18:52.112Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "74610989f4010607578ded336c49017568b9715d44c58879ebdbabbab6d81ae2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/93cb3a67-cfe2-481e-9eac-4c5ce6a37f03/set-up-your-lab-docker-vs-code-kind-and-your-ai-assistant-lab.zip",
+      "name": "set-up-your-lab-docker-vs-code-kind-and-your-ai-assistant-lab.zip",
+      "at": "2026-12-07T17:18:52.489Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "d0055690b17d88bea080de9ed4d2b8b755ae36973dee849c8850786f952a4268": {
+      "kind": "video",
+      "assetId": "7a699c2f-2143-425e-9b41-240baf3a1f08",
+      "name": "stride-on-shopstack-with-ai-drafting-and-humans-deciding.mp4",
+      "at": "2026-12-07T17:20:00.397Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "108d6416aa438a2faeaf761245617e84d409f2614070cd175d44e6007b336436": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/9f38f0bd-86f2-43e5-85ee-fe9c3a567ac5/stride-on-shopstack-with-ai-drafting-and-humans-deciding-slides.pdf",
+      "name": "stride-on-shopstack-with-ai-drafting-and-humans-deciding-slides.pdf",
+      "at": "2026-12-07T17:20:02.288Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "29b83719c9ad72e8dac4a2326d591dcc397853123d303a0ec9569edd5aaa526b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/cfd30abe-e557-419e-8744-c8164330267e/stride-on-shopstack-with-ai-drafting-and-humans-deciding-lab.zip",
+      "name": "stride-on-shopstack-with-ai-drafting-and-humans-deciding-lab.zip",
+      "at": "2026-12-07T17:20:02.654Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "9c43f4a18b5592bbb2854f522cffa9ac80250a436b51a8ff92b6739db415b672": {
+      "kind": "video",
+      "assetId": "2b7fc965-784d-4414-a48e-774949705095",
+      "name": "injection-and-input-validation-fix-it-with-a-test.mp4",
+      "at": "2026-12-07T17:20:52.474Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "98542c65fec91ea901f896027677a1a85c0829ce7de54533af72a8a5613b604c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/f25ed19a-8491-49ec-ab28-9026b3631b82/injection-and-input-validation-fix-it-with-a-test-slides.pdf",
+      "name": "injection-and-input-validation-fix-it-with-a-test-slides.pdf",
+      "at": "2026-12-07T17:20:54.683Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "3813cf1a64f974d291fdfc951d2be17895d968563b18d278cc250f8492e8ec4d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/4e86c0a0-53bd-4ec4-ab6e-2c5fcde8ef88/injection-and-input-validation-fix-it-with-a-test-lab.zip",
+      "name": "injection-and-input-validation-fix-it-with-a-test-lab.zip",
+      "at": "2026-12-07T17:20:55.009Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "b4a090fd0ae99c4ec22c82eb6f347839cb103e2af2131b56b51996b2ca7fa81c": {
+      "kind": "video",
+      "assetId": "3caa6def-434b-4c3c-9ff9-9c4669194970",
+      "name": "broken-access-control-and-idor.mp4",
+      "at": "2026-12-07T17:21:21.212Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "2b2571704e488019be591342ebdffba3acbc5c35b801f7b6dd1fbc2587743eaa": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/25eadc2f-1ec3-44c8-ac92-4476df795731/broken-access-control-and-idor-slides.pdf",
+      "name": "broken-access-control-and-idor-slides.pdf",
+      "at": "2026-12-07T17:21:22.525Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "048833abf1a1be8713b62367ea1311cc413fc00b47b08a0e2148e2232f7b3865": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/318bac1d-1b3c-41d5-b823-2deac8d89a5f/broken-access-control-and-idor-lab.zip",
+      "name": "broken-access-control-and-idor-lab.zip",
+      "at": "2026-12-07T17:21:22.895Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
     }
   }
 }

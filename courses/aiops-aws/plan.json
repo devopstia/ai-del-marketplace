@@ -743,7 +743,7 @@
           "title": "SageMaker AI for DevOps engineers: pipelines, registry, Model Monitor",
           "summary": "Know the managed MLOps building blocks. Console tour with costs.",
           "short": "SageMaker AI for DevOps engineers",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "44-aiops-aws/12-aia-cloud-registry-lab",

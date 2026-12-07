@@ -1,0 +1,43 @@
+{
+  "sections": {
+    "What AI instruction files are": "204f7144-8e61-403c-8198-fbd393e5de8d",
+    "Skills and memory": "6616c34d-41c1-4765-8419-0d83508e8418",
+    "Writing them well and safely": "7de4295d-5ef2-4b7f-91bf-3580bf5a6432"
+  },
+  "lessons": {
+    "92-free-ai-md-files/00-fmd-welcome": "4ada6aed-ba19-49fc-a3eb-968f585e9a3c",
+    "92-free-ai-md-files/01-fmd-what-is-an-instruction-file": "2280be92-6391-4e8a-98bb-ab3024d618d6",
+    "92-free-ai-md-files/02-fmd-which-tool-reads-which": "7ea7075f-bf4f-4790-bfaa-da8580352915",
+    "21-claude-code/01-cc1-claude-md-in-depth": "2129e967-a723-4174-b0bf-eb6341764144",
+    "92-free-ai-md-files/04-fmd-skill-files": "1e851ab0-a241-4216-93c4-5bb04e1b141c",
+    "05-agents-rag-ideas/20-s1-skill-based-agents": "aa1d946c-75e1-47d3-bbd3-89da12899e8a",
+    "92-free-ai-md-files/06-fmd-memory-files": "3e44c5b6-2bd8-4817-a5e3-8977dbbd3166",
+    "43-aiops-shared/28-aio-agent-state-memory": "3a3bdb47-73bb-49c8-a705-146941993697",
+    "92-free-ai-md-files/08-fmd-good-instructions": "c5834629-e041-43eb-b0d2-46e3907c3491",
+    "92-free-ai-md-files/09-fmd-security": "10cb4f04-b907-47bb-bc0f-b1696908af4e",
+    "92-free-ai-md-files/99-fmd-continue-learning": "d82e80e2-1627-4c61-bdef-13942d94407e"
+  },
+  "quizzes": {
+    "21-claude-code/01-cc1-claude-md-in-depth": "c1fbaa31-ea23-46b5-9b96-29e2a5905567",
+    "05-agents-rag-ideas/20-s1-skill-based-agents": "fa683d37-29f3-4bda-b4fd-948db8336a81",
+    "43-aiops-shared/28-aio-agent-state-memory": "a3de6394-d642-462a-850e-87096fa417e8"
+  },
+  "articles": {},
+  "files": {},
+  "courseId": "a242df97-2149-48b5-9d8a-9c7e0a3afb5a",
+  "captions": {
+    "ec5d4ad8-b853-4b9c-8b98-c9006286b066": "677e3318f3e41482ded0fa6f71d3d0ae3e1b0b97f57cb6d556728a5f39d0311a",
+    "a6cc2b7b-a49b-43ac-b42c-61320af0455c": "b4d9b575dbcdce9d1a8e2a95df1681de5d46ce5015299b909d211bf4d557bcb0",
+    "1b406f4a-d4c7-4c90-8ea4-2a5aea3eaec4": "f84238f78bff6f500e1d84f4b4dac248bd122246d0416188f2bc77bf601ad68b"
+  },
+  "resources": {
+    "21-claude-code/01-cc1-claude-md-in-depth#slides": "f0780312ac823a619e1512fc2f14626a5fba9acda6631efbb12a97140dc8f3a1",
+    "05-agents-rag-ideas/20-s1-skill-based-agents#slides": "b4d99cf367a08b452e3b17c5d7e6997cceb5410eccf88c52b23d0c05e7c7602b",
+    "43-aiops-shared/28-aio-agent-state-memory#slides": "d1efdac9cc48d398ddb94d5134e7e66678e94b59fb79bfb945ba3b9ef6fcd946"
+  },
+  "quizFiles": {
+    "21-claude-code/01-cc1-claude-md-in-depth": "0d140b0c8f6bc7ebf6882fa8410f3b98bf4377ee4f525f9eeaf4516d33ddd810",
+    "05-agents-rag-ideas/20-s1-skill-based-agents": "04f1dcb0f1aa88b5b9b24b4257aeada1432020ba03d0a5c6e1a4b7c6964b37a5",
+    "43-aiops-shared/28-aio-agent-state-memory": "f35bf9d6feb2f153601df8e26355e65f86f2ff9f646485aaf4386642ead2a166"
+  }
+}

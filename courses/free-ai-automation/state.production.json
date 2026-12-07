@@ -1,13 +1,62 @@
 {
   "sections": {
-    "Workflows and agents": "1f00fa20-cf7d-4449-9301-0396f34ac87c"
+    "Workflows and agents": "1f00fa20-cf7d-4449-9301-0396f34ac87c",
+    "AI inside automation": "ad01bf0f-5fe8-42ff-a248-a5f8a0d90a63"
   },
   "lessons": {
     "91-free-ai-automation/00-fau-welcome": "e8533856-1168-45e0-85b5-a119b93e79f5",
-    "91-free-ai-automation/01-fau-workflows-vs-agents": "effa41bf-b236-4018-b6a6-0f2fd77ee2ad"
+    "91-free-ai-automation/01-fau-workflows-vs-agents": "effa41bf-b236-4018-b6a6-0f2fd77ee2ad",
+    "18-automation-n8n/05-nt1-n8n-words": "3e12bdde-a1d2-44e7-a540-1795f9660de4",
+    "18-automation-n8n/08-nt2-automation-chatops-words": "6d934962-56b9-40e3-bd45-4e49cefaae16",
+    "18-automation-n8n/01-n1-n8n-mattermost-explained": "c72858b6-95a9-491f-aefc-36c60f8dd56f",
+    "91-free-ai-automation/05-fau-ai-steps": "e76db506-ee4d-468f-83fc-ed2541835c9d",
+    "02-ai-foundations/10-tm10-agent-words": "1a2f1a01-56e6-4d99-80cb-134dc1787b96",
+    "05-agents-rag-ideas/20-s1-skill-based-agents": "655e0bc5-8122-4deb-a492-a233525de7d2",
+    "91-free-ai-automation/99-fau-continue-learning": "18ccfc05-f1b2-4cc8-bb99-0698826f1573"
   },
-  "quizzes": {},
+  "quizzes": {
+    "18-automation-n8n/05-nt1-n8n-words": "341aa9d6-27cf-4485-87b3-b644292ff6ac",
+    "18-automation-n8n/08-nt2-automation-chatops-words": "85ff7906-7667-4ab5-8b0c-b3fa186c3769",
+    "18-automation-n8n/01-n1-n8n-mattermost-explained": "42cc4f58-95a3-4c63-b83d-b32fb7ecf18d",
+    "02-ai-foundations/10-tm10-agent-words": "7de3b64b-6a52-44cc-b689-d56a9a436a8b",
+    "05-agents-rag-ideas/20-s1-skill-based-agents": "e847e4cc-ec79-4b91-8e29-62d7bcd90129"
+  },
   "articles": {},
-  "files": {},
-  "courseId": "44871dcd-145d-4f03-a47f-e600aa4dacc2"
+  "files": {
+    "8eab41adbc9b2f15a96589de73b086ac14bac637af067e5c275b02818624ff45": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/44871dcd-145d-4f03-a47f-e600aa4dacc2/resources/fb57665e-0141-4c38-b886-dcfc3115c67a/n8n-vocabulary-workflows-triggers-nodes-and-executions-slides.pdf",
+      "name": "n8n-vocabulary-workflows-triggers-nodes-and-executions-slides.pdf",
+      "at": "2026-12-07T17:16:30.187Z"
+    },
+    "82b4017083a09181d4f0ae42f48c0f53d3e6f29d2bdfe2a1dd1cfa00c81ed73c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/44871dcd-145d-4f03-a47f-e600aa4dacc2/resources/5df444cf-ab70-40ca-af9d-e619777b513e/automation-and-chatops-vocabulary-slides.pdf",
+      "name": "automation-and-chatops-vocabulary-slides.pdf",
+      "at": "2026-12-07T17:16:34.123Z"
+    }
+  },
+  "courseId": "44871dcd-145d-4f03-a47f-e600aa4dacc2",
+  "captions": {
+    "52adc848-4155-4f9a-ac9f-dda647fe18b0": "ca167df4bf13b1ca6c3d284d31c36af14268355a561b1ea391cba52e621ae40a",
+    "6269a8bf-1f67-4435-b4d6-a0270b30eb6a": "6121ca0a6a75789e6107b5f2834ef87df50cf60ef70805a5ee09ce8cdbf8ea16",
+    "45a5b21a-9955-4435-b160-a7fc3c00d6b5": "75414c95ac7ca52894806b7ea325be8314e743e2f5cb1723e4279302d08d61e4",
+    "37d92889-5ef4-4500-b120-f7db262fcd3d": "8c6bf7418f855db35e0c0dc0b4b9d7d6057a6f73cfcf325eed845aec0d59324d",
+    "a6cc2b7b-a49b-43ac-b42c-61320af0455c": "b4d9b575dbcdce9d1a8e2a95df1681de5d46ce5015299b909d211bf4d557bcb0"
+  },
+  "resources": {
+    "18-automation-n8n/05-nt1-n8n-words#slides": "8eab41adbc9b2f15a96589de73b086ac14bac637af067e5c275b02818624ff45",
+    "18-automation-n8n/08-nt2-automation-chatops-words#slides": "82b4017083a09181d4f0ae42f48c0f53d3e6f29d2bdfe2a1dd1cfa00c81ed73c",
+    "18-automation-n8n/01-n1-n8n-mattermost-explained#slides": "a427dae1d6ddf632f0d7f74f886079599b97313bbff64d9b5b3cc38b35ea13de",
+    "18-automation-n8n/01-n1-n8n-mattermost-explained#labs": "b648c562fe50ee561c812d0bc74fd1028d5ce0f6080f4b8cd3285341455efbc1",
+    "02-ai-foundations/10-tm10-agent-words#slides": "8d59395c83d17bc058992db030e6d7fcfc62071ffb1f2aae4cd965970af7f2cc",
+    "05-agents-rag-ideas/20-s1-skill-based-agents#slides": "b4d99cf367a08b452e3b17c5d7e6997cceb5410eccf88c52b23d0c05e7c7602b"
+  },
+  "quizFiles": {
+    "18-automation-n8n/05-nt1-n8n-words": "64272a1b216561938d5371fb94afd68f1be27bd9e7d4b427ff0b0086e6372281",
+    "18-automation-n8n/08-nt2-automation-chatops-words": "07d9c3878bff92fc0d775a45d00f178af254768d12e7e06960e056065ab3c44b",
+    "18-automation-n8n/01-n1-n8n-mattermost-explained": "9439ce2384c0656abdceafa2132bd99665439324d73205dfe1efa8dfabf3d318",
+    "02-ai-foundations/10-tm10-agent-words": "1783ff9859d4c1842cdb45c8d897009b57f385b0303270b0228e430573aef778",
+    "05-agents-rag-ideas/20-s1-skill-based-agents": "04f1dcb0f1aa88b5b9b24b4257aeada1432020ba03d0a5c6e1a4b7c6964b37a5"
+  }
 }
