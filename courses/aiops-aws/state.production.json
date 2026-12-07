@@ -168,7 +168,8 @@
     "43-aiops-shared/41-aio-risk-register": "2da6f6dc-90cc-486e-bec2-c2fbfa266122",
     "43-aiops-shared/42-aio-frameworks-engineers": "375d6930-bd28-480f-a6b0-b5d6e8d67c0b",
     "43-aiops-shared/36-aio-mlops-vs-llmops": "ac6a0931-9eb7-4432-b0ae-bfe7de8b3475",
-    "40-devsecops-shared/151-dso-owasp-llm": "bf141250-c2f9-4bdd-bd64-05f80084b23b"
+    "40-devsecops-shared/151-dso-owasp-llm": "bf141250-c2f9-4bdd-bd64-05f80084b23b",
+    "44-aiops-aws/11-aia-ml-platform-tour": "55218248-a7f9-451e-8417-d3452041e7f2"
   },
   "articles": {},
   "files": {
@@ -429,6 +430,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/032060f8-cf66-4965-a230-30bf2dfffb56/mlops-vs-llmops-what-carries-over-and-what-doesnt-slides.pdf",
       "name": "mlops-vs-llmops-what-carries-over-and-what-doesnt-slides.pdf",
       "at": "2026-12-04T11:01:15.766Z"
+    },
+    "220f1eb8baace4a0daf73827ec808dc76d28d5070abd355605357244be51d33d": {
+      "kind": "video",
+      "assetId": "731f7b54-fe7c-42e8-84f4-c2c0cbcaa829",
+      "name": "sagemaker-ai-for-devops-engineers-pipelines-registry-model-monitor.mp4",
+      "at": "2026-12-07T21:25:35.425Z"
+    },
+    "00e57d7fbbf08fe6f92d5590ff2b23ee322439e4352ffb653011caa9227b5dda": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/c9fe72c4-28eb-43ef-bef7-43bcee4378cb/sagemaker-ai-for-devops-engineers-pipelines-registry-model-monitor-slides.pdf",
+      "name": "sagemaker-ai-for-devops-engineers-pipelines-registry-model-monitor-slides.pdf",
+      "at": "2026-12-07T21:25:36.928Z"
     }
   },
   "courseId": "467611f7-2202-4cc3-a8a5-af697b9acd4f",
@@ -472,7 +485,8 @@
     "4f6c801b-1b0b-4e36-8122-84a2a2fcf538": "e671b11a485027dd6bcf15a941f6267aef447cc6a88144dd0472ae40236824ab",
     "4b063402-6ca7-41ec-aa87-0c9fa5c63522": "32ef2b9e6d6542af3f6e89611a490a5c0036b2f374a9065e99e7b7a2a981f1ce",
     "f222a60a-d1a5-48a5-a7d5-870ded025fd3": "3505a0720037807411e9126e7dc9d29e0b946b48a25c978b331a6366d78e26c5",
-    "28adb838-d8dc-4e90-bf64-5506793bd17d": "01e6a48cde8835930646b2a09a15a9e2d1ff587f37ce03ef5b6225601c9b7398"
+    "28adb838-d8dc-4e90-bf64-5506793bd17d": "01e6a48cde8835930646b2a09a15a9e2d1ff587f37ce03ef5b6225601c9b7398",
+    "731f7b54-fe7c-42e8-84f4-c2c0cbcaa829": "a199a1ca780672bcb35290b1ca863a972ca58f11cb3574ea5dbcb86cbca62e95"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -529,7 +543,8 @@
     "43-aiops-shared/41-aio-risk-register#slides": "0067e8ac5a24495db89fc4ff47c9977b00f940148608d37fd6d749bbe3299180",
     "43-aiops-shared/42-aio-frameworks-engineers#slides": "d523000f802ecf158f807e708a800711d3a151de29c12c547a7523a9272f52d0",
     "43-aiops-shared/36-aio-mlops-vs-llmops#slides": "f6abf18c9a3a9e61b696bd4bfce8eca1c7c63b6ff6aa07e015c23c06f739b026",
-    "40-devsecops-shared/151-dso-owasp-llm#slides": "066133c0ae20cbb5fc50a8387fcf33b27205f5c0a4828f891ca114d277121d51"
+    "40-devsecops-shared/151-dso-owasp-llm#slides": "066133c0ae20cbb5fc50a8387fcf33b27205f5c0a4828f891ca114d277121d51",
+    "44-aiops-aws/11-aia-ml-platform-tour#slides": "00e57d7fbbf08fe6f92d5590ff2b23ee322439e4352ffb653011caa9227b5dda"
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -570,6 +585,7 @@
     "43-aiops-shared/41-aio-risk-register": "2851667f9e663a1bdc52d85bd7dbd40c90b4a4653571fc4d2e3a54632d8da065",
     "43-aiops-shared/42-aio-frameworks-engineers": "41e046131c0f0508f4589337fcccab9e52e41f42394416d1966841b36dd5ed68",
     "43-aiops-shared/36-aio-mlops-vs-llmops": "6f96eb6a71adc99babaab2cd72a270b6d11f588ade210edb53c1dc2d3dde695e",
-    "40-devsecops-shared/151-dso-owasp-llm": "94fd3640f1c44bc741734f0157edd40a4e0caf286bc8c30b0f1f560974a0b5ce"
+    "40-devsecops-shared/151-dso-owasp-llm": "94fd3640f1c44bc741734f0157edd40a4e0caf286bc8c30b0f1f560974a0b5ce",
+    "44-aiops-aws/11-aia-ml-platform-tour": "c4539ac22217990ddf7b74ff477b07555f1a818d77e19af3961ab78eb6d4f049"
   }
 }

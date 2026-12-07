@@ -7,7 +7,6 @@
   },
   "lessons": {
     "87-free-agents-mcp/00-faa-welcome": "c8bbc997-25dd-4764-82d3-4686bef27b08",
-    "social/inside-an-ai-agent": "e3f61d8f-5bd8-4c2b-9f48-2a1bd1a1dd18",
     "02-ai-foundations/10-tm10-agent-words": "d469d9b5-a8fd-4172-ba28-6cce843e0bd7",
     "05-agents-rag-ideas/19-agent-vs-chatbot": "c984d322-e6b9-4e21-bac9-5a8e297a6486",
     "87-free-agents-mcp/03-faa-tool-use": "fef539a7-40e2-46f6-9807-05f186a5288a",
@@ -18,7 +17,8 @@
     "20-mcp/02-m2-inside-mcp": "dd7f35fa-18e7-499e-ac20-88bacea777b2",
     "43-aiops-shared/22-aio-agentops-intro": "b5b30b6c-21fb-475f-8c61-1fc62999cfc4",
     "05-agents-rag-ideas/21-r10-kagent-explained": "86249207-a331-478a-934a-d37db5f08063",
-    "87-free-agents-mcp/99-faa-continue-learning": "9b1fe804-3705-4f7a-9638-ac2a6d859b22"
+    "87-free-agents-mcp/99-faa-continue-learning": "9b1fe804-3705-4f7a-9638-ac2a6d859b22",
+    "87-free-agents-mcp/01-faa-inside-an-agent": "35bfe645-9376-4196-82db-d5cf309bbd01"
   },
   "quizzes": {
     "02-ai-foundations/10-tm10-agent-words": "0d7cc79e-f44a-41b7-b1d6-679d319b7a43",
@@ -28,7 +28,9 @@
     "20-mcp/01-m1-what-is-mcp": "6365d385-de68-44df-93df-0334d5905d70",
     "20-mcp/02-m2-inside-mcp": "60a3880b-6d07-443e-9f4f-87f6dbf28bcd",
     "43-aiops-shared/22-aio-agentops-intro": "2a507a68-a555-49c5-a669-9089006021a6",
-    "05-agents-rag-ideas/21-r10-kagent-explained": "d4cf80df-8aab-47c2-962f-120b402e4720"
+    "05-agents-rag-ideas/21-r10-kagent-explained": "d4cf80df-8aab-47c2-962f-120b402e4720",
+    "87-free-agents-mcp/00-faa-welcome": "15ce7ee4-da83-4843-a10c-93c089ae00dc",
+    "87-free-agents-mcp/99-faa-continue-learning": "e70f2e1d-114e-46f5-aaee-4bd75d9d64d1"
   },
   "articles": {},
   "files": {
@@ -37,6 +39,30 @@
       "assetId": "63e5b8cc-18c8-41ec-9879-25d83f2796ce",
       "name": "inside-an-ai-agent-in-60-seconds.mp4",
       "at": "2026-12-07T17:13:06.829Z"
+    },
+    "b3e71fb515dcd933adf7f746d3700fe2d05171ee11d640e973ff44fa912c030e": {
+      "kind": "video",
+      "assetId": "43bb553e-94c2-4091-8314-2bb0a30709ad",
+      "name": "welcome-what-you-will-understand-by-the-end.mp4",
+      "at": "2026-12-07T21:20:59.040Z"
+    },
+    "0a8edcf92d06bac677d48e4dc92f58c1bd95362206fb54cf58a32e5dfc629e36": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b091e92a-eda4-4bd5-ad46-36e57974205b/resources/1272858b-13a7-40d2-82e2-38b4fcaa44c9/welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "name": "welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "at": "2026-12-07T21:20:59.996Z"
+    },
+    "dd66c2bd0669987b1a4fae2c4025dd4364b6e05146b09b32b6fe8d4585a64d51": {
+      "kind": "video",
+      "assetId": "98f62d57-b0ac-4895-95b2-02d2f5eedfb3",
+      "name": "continue-learning-ai-for-devops-on-aws-or-azure.mp4",
+      "at": "2026-12-07T21:21:18.397Z"
+    },
+    "a151ba7dbd0e231154d4198eff137a199e6aa7ae4723387f76ab3deb92b6f207": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b091e92a-eda4-4bd5-ad46-36e57974205b/resources/f070760d-dcd3-40db-8fb9-b3d0d91b43a4/continue-learning-ai-for-devops-on-aws-or-azure-slides.pdf",
+      "name": "continue-learning-ai-for-devops-on-aws-or-azure-slides.pdf",
+      "at": "2026-12-07T21:21:19.181Z"
     }
   },
   "courseId": "b091e92a-eda4-4bd5-ad46-36e57974205b",
@@ -48,7 +74,9 @@
     "78d31b73-eee0-414d-8be3-5bce24c7738b": "cc1346cb9d2f6de24c84e94e279a7eb9049b4b7574a7200dba2b46207e2ba6f5",
     "9beb9cc4-926f-4d96-904e-744245ecfbbe": "39b149ad8d93e097df8ba0f210263520f1515e62efc644cb3e37f94115c4de8d",
     "94c615a4-5c48-417c-a84d-a7f22bd0359a": "693eff41b8d21ed656f373e4a32683d1a4137595c47137a8d0300bfcd5f495b9",
-    "6633d30f-a778-4523-9844-4d2dc4a09520": "8f95739a3beabce1e2e832cb6d371fe483656b0c34a5106f7f4cf8729b292b1f"
+    "6633d30f-a778-4523-9844-4d2dc4a09520": "8f95739a3beabce1e2e832cb6d371fe483656b0c34a5106f7f4cf8729b292b1f",
+    "43bb553e-94c2-4091-8314-2bb0a30709ad": "fa658ce6eaa06287dc20730625d270e594183111216a192f73efb4a23ec5b6a0",
+    "98f62d57-b0ac-4895-95b2-02d2f5eedfb3": "f5c65c021164759d1edc1453fb0d59d81a04ec7a55e6af6b1234bba1a55ad39a"
   },
   "resources": {
     "02-ai-foundations/10-tm10-agent-words#slides": "8d59395c83d17bc058992db030e6d7fcfc62071ffb1f2aae4cd965970af7f2cc",
@@ -59,7 +87,9 @@
     "20-mcp/01-m1-what-is-mcp#slides": "9aa8d3dec4d5fc9194f1be7de23d3aa0140c701b78625f23008662caebd73c6a",
     "20-mcp/02-m2-inside-mcp#slides": "681ec2822354a05234b45569547b3941c8ab310e0008046fb5423c8e688e0bea",
     "43-aiops-shared/22-aio-agentops-intro#slides": "26a59bcd683a404d730e18830505c2cfb42e4e48531452f5fcb8e13a02b7fe08",
-    "05-agents-rag-ideas/21-r10-kagent-explained#slides": "9dea588fc69ca436689058719162eee1b9621e1f132e1fcc99d072694eae9437"
+    "05-agents-rag-ideas/21-r10-kagent-explained#slides": "9dea588fc69ca436689058719162eee1b9621e1f132e1fcc99d072694eae9437",
+    "87-free-agents-mcp/00-faa-welcome#slides": "0a8edcf92d06bac677d48e4dc92f58c1bd95362206fb54cf58a32e5dfc629e36",
+    "87-free-agents-mcp/99-faa-continue-learning#slides": "a151ba7dbd0e231154d4198eff137a199e6aa7ae4723387f76ab3deb92b6f207"
   },
   "quizFiles": {
     "02-ai-foundations/10-tm10-agent-words": "1783ff9859d4c1842cdb45c8d897009b57f385b0303270b0228e430573aef778",
@@ -69,6 +99,9 @@
     "20-mcp/01-m1-what-is-mcp": "c903b9c394c6d91b37183ac865d5a55306bbf56218e54169b9830b6632d6c77b",
     "20-mcp/02-m2-inside-mcp": "2c17954b5da18554a602c031f58802efd5216200a024efc262d10eb685b8c76f",
     "43-aiops-shared/22-aio-agentops-intro": "0a3ab258346bad72ebb0b5b9a1e72012679c8696c13a5a4e6f8ed7dfbcef5610",
-    "05-agents-rag-ideas/21-r10-kagent-explained": "50859399691100f531b7bc7b1c87272343ba861c300bb27363841d1ac2b9ea88"
-  }
+    "05-agents-rag-ideas/21-r10-kagent-explained": "50859399691100f531b7bc7b1c87272343ba861c300bb27363841d1ac2b9ea88",
+    "87-free-agents-mcp/00-faa-welcome": "e5d95e719e020502685905633ff48be6838abc2c2c5ad3656446f0c8e9009db9",
+    "87-free-agents-mcp/99-faa-continue-learning": "5e7dc102d45c6517ef1f912a88957c1556a24c0c3a3996a8c0ffde2d08e758de"
+  },
+  "assessments": {}
 }

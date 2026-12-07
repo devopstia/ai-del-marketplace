@@ -601,6 +601,24 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/ba8e08c1-e4cc-48dd-ba71-045e22853b95/hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-lab.zip",
       "name": "hands-on-save-version-and-test-prompts-with-amazon-bedrock-prompt-management-lab.zip",
       "at": "2026-12-04T22:11:50.942Z"
+    },
+    "cee2376f18812740fc63a95da96fdfbc067143448959bcc1b4dff8da2b4b0433": {
+      "kind": "video",
+      "assetId": "886a531e-1f23-41d9-b9da-027ee25bd6ae",
+      "name": "hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun.mp4",
+      "at": "2026-12-07T21:23:09.678Z"
+    },
+    "9dbebddbfd021f9528927e3c475d615cb3c587a6978038a79b1acf08394bd033": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/0dc209ea-31c0-424f-8b6f-041046f1869e/hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-slides.pdf",
+      "name": "hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-slides.pdf",
+      "at": "2026-12-07T21:23:11.899Z"
+    },
+    "70fc41a73917b79ea81d0a0c8b981b778f4aac2cfc446ea6427fff740f7eb104": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/1ee5626e-9835-4b2a-af09-8a758fc52eb2/hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-lab.zip",
+      "name": "hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-lab.zip",
+      "at": "2026-12-07T21:23:12.874Z"
     }
   },
   "courseId": "22949dd4-2f14-406c-89af-ecab785cc42d",
@@ -655,7 +673,8 @@
     "42623c4c-b9b3-45b3-b9b3-0120352aef5b": "e2cba6bc46e54fa2f980973af24dcc01235ee20584c42bae913cbb9342e4126f",
     "c2ee7f85-e4a1-4d3f-913b-dd28fb236f37": "0b7fcb6dda80aa9c857d281c435b032bdc5307220def575ca3c57fdb98914770",
     "d8121e92-3343-4911-82cf-7090bdc35caf": "a794099afeb4d7491a3f8db0185a0e3b1be921c72e59283cbef2d8750c9a9871",
-    "12c46bb3-325d-4414-b856-cc8811607bb0": "fed8ab54c0f022b2b6a0ec2d861b021c17ab26f025b285bd15be13e2897cece4"
+    "12c46bb3-325d-4414-b856-cc8811607bb0": "fed8ab54c0f022b2b6a0ec2d861b021c17ab26f025b285bd15be13e2897cece4",
+    "886a531e-1f23-41d9-b9da-027ee25bd6ae": "7bb1f847dadf0bc9e0d61084f153f7e69d2feeed3b64212e8dfe9262baa6da9f"
   },
   "resources": {
     "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
@@ -704,8 +723,8 @@
     "46-prep-aif-c01/25-paif-governance-services#slides": "1614d4cd2fc61e09543d08022682f312d3eabe6721d655eee48098355a7bba9f",
     "46-prep-aif-c01/26-paif-governance-protocols#slides": "f7533433027c8a5d4400ad5b8d44a9f80a6522803da415b66adede4e1e535e87",
     "46-prep-aif-c01/27-paif-readiness-review#slides": "2647806230fd41a912d3760ac9cfac4e6d4ba069ef85a13c8e10816e304a08c0",
-    "46-prep-aif-c01/12a-paif-bedrock-playground-lab#slides": "9625ff9affd45d06b5a12080b419d8e3d4f6344fa83ced36271d7ed936349fb2",
-    "46-prep-aif-c01/12a-paif-bedrock-playground-lab#labs": "815d16fd4a7941f6a24d779677a1e75308b85be18316a67b03d4afe5e38254bb",
+    "46-prep-aif-c01/12a-paif-bedrock-playground-lab#slides": "9dbebddbfd021f9528927e3c475d615cb3c587a6978038a79b1acf08394bd033",
+    "46-prep-aif-c01/12a-paif-bedrock-playground-lab#labs": "70fc41a73917b79ea81d0a0c8b981b778f4aac2cfc446ea6427fff740f7eb104",
     "46-prep-aif-c01/16a-paif-prompt-management-lab#slides": "fd7ea70a0e7a4b01bb0b43e83e0d31a1b18c91560cdd311df63fdd510bc671d4",
     "46-prep-aif-c01/16a-paif-prompt-management-lab#labs": "c73f853d7905d3c65ef490b08a29caeb53965c5ee17b2ed4f916a6b536862721",
     "46-prep-aif-c01/20a-paif-clarify-bias-lab#slides": "7a43cbdb442ecef58685b3b62eece444cc92c7d3bbcddc88a8594bef653c62bc",
@@ -727,7 +746,7 @@
     "17-cloud-ai/03-choosing-ai-service": "90f0eed183d0b1e8c1d2e47ae68e987bb2133452e9c1346f5387bab9fb86b662",
     "16-cloud-labs/08-aws-rag-live": "9111f5e31878f22cebf3aa1c2118f60fc237a4cd32b479b7f0755ae113175763",
     "05-agents-rag-ideas/19-agent-vs-chatbot": "4b9a6012747c8f7d38a3b2bf610a66adb98840e68dc3e4cdf52c196866fe3b38",
-    "46-prep-aif-c01/00-paif-cert-and-audience": "3388f842bd085a1b04f72a25ffbccb18c5cec457c117ce446afbba27fa86e6f4",
+    "46-prep-aif-c01/00-paif-cert-and-audience": "cf3b038c5984144fd1db0152562484dee0f707f17317a048826f224a51b19ce0",
     "46-prep-aif-c01/mock-exams/mock-1": "35d80e5e0bfc6ffae2dc4e836d3fa8faccfaa158a0cdcd1ccaf9ffeb931a94b2",
     "46-prep-aif-c01/mock-exams/mock-2": "2c74aa9926caa78e002b19b9e9ea6bae61f44d47e65f97248b213860177115fb",
     "46-prep-aif-c01/mock-exams/mock-3": "feba7ce2f99c9dc8494f0e4944362be8f09622ce3e59ed6d50ce3573a3527ee8",
@@ -760,7 +779,7 @@
     "46-prep-aif-c01/25-paif-governance-services": "3ef2a79c19421dc4646d7fd8438620f7ce0d4444c1f6f4108bbc7e4c060a0e0e",
     "46-prep-aif-c01/26-paif-governance-protocols": "69a0d98f8a8ef9155e9830be8bae41f361f98704f901ce3795cfb0e0a30f0e95",
     "46-prep-aif-c01/27-paif-readiness-review": "55647ee6beee904df0b42aaa2949412c9624c53e627a93d2610fb2cc674b5b88",
-    "46-prep-aif-c01/12a-paif-bedrock-playground-lab": "ba86eadf0cb38a83d3e1042c1d52cb62258e82e44389d51eece36fcf7d2d229a",
+    "46-prep-aif-c01/12a-paif-bedrock-playground-lab": "f00a2287aadf6c9e0e3364769b67836b1fc26750d83d6cf4db3cc6bc88327470",
     "46-prep-aif-c01/16a-paif-prompt-management-lab": "d69c667876e263cc6a05ac197f6a0d6a629b157abdf2ad325aa734aeeb39829f",
     "46-prep-aif-c01/20a-paif-clarify-bias-lab": "300767f5eea2abbb16a5d5b8b0d2522d75208ddd79ccb4037b60b5931ce588f8",
     "46-prep-aif-c01/21a-paif-guardrails-lab": "ef870b30133cff932786e5d27e94766c91bef5bc5271ee3af4ecbb1b28c0d65a"

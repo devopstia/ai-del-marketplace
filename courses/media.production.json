@@ -8433,6 +8433,110 @@
       "courses": [
         "free-ai-in-production"
       ]
+    },
+    "b3e71fb515dcd933adf7f746d3700fe2d05171ee11d640e973ff44fa912c030e": {
+      "kind": "video",
+      "assetId": "43bb553e-94c2-4091-8314-2bb0a30709ad",
+      "name": "welcome-what-you-will-understand-by-the-end.mp4",
+      "at": "2026-12-07T21:20:59.054Z",
+      "courses": [
+        "free-agents-mcp"
+      ],
+      "status": "ready"
+    },
+    "0a8edcf92d06bac677d48e4dc92f58c1bd95362206fb54cf58a32e5dfc629e36": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b091e92a-eda4-4bd5-ad46-36e57974205b/resources/1272858b-13a7-40d2-82e2-38b4fcaa44c9/welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "name": "welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "at": "2026-12-07T21:21:00.006Z",
+      "courses": [
+        "free-agents-mcp"
+      ]
+    },
+    "dd66c2bd0669987b1a4fae2c4025dd4364b6e05146b09b32b6fe8d4585a64d51": {
+      "kind": "video",
+      "assetId": "98f62d57-b0ac-4895-95b2-02d2f5eedfb3",
+      "name": "continue-learning-ai-for-devops-on-aws-or-azure.mp4",
+      "at": "2026-12-07T21:21:18.412Z",
+      "courses": [
+        "free-agents-mcp"
+      ],
+      "status": "ready"
+    },
+    "a151ba7dbd0e231154d4198eff137a199e6aa7ae4723387f76ab3deb92b6f207": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b091e92a-eda4-4bd5-ad46-36e57974205b/resources/f070760d-dcd3-40db-8fb9-b3d0d91b43a4/continue-learning-ai-for-devops-on-aws-or-azure-slides.pdf",
+      "name": "continue-learning-ai-for-devops-on-aws-or-azure-slides.pdf",
+      "at": "2026-12-07T21:21:19.186Z",
+      "courses": [
+        "free-agents-mcp"
+      ]
+    },
+    "8813e009be8e16afbdaa3b4af3e0ede8e083e8711939f6c6b11fb41b7567064d": {
+      "kind": "video",
+      "assetId": "fa28b739-929d-45e6-a3ae-4b4aaa928011",
+      "name": "how-a-large-language-model-actually-works.mp4",
+      "at": "2026-12-07T21:21:53.515Z",
+      "courses": [
+        "free-how-ai-works"
+      ],
+      "status": "ready"
+    },
+    "2836a2cf76e56ab09d48fe935fd6cf934cd008dd43d2bf13a9d8653afb97ecae": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/0c2d56ad-aa5b-4ed6-821b-076e47e7df89/resources/79559bec-c378-4f75-8ed5-39301832feff/how-a-large-language-model-actually-works-slides.pdf",
+      "name": "how-a-large-language-model-actually-works-slides.pdf",
+      "at": "2026-12-07T21:21:54.623Z",
+      "courses": [
+        "free-how-ai-works"
+      ]
+    },
+    "cee2376f18812740fc63a95da96fdfbc067143448959bcc1b4dff8da2b4b0433": {
+      "kind": "video",
+      "assetId": "886a531e-1f23-41d9-b9da-027ee25bd6ae",
+      "name": "hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun.mp4",
+      "at": "2026-12-07T21:23:09.687Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "9dbebddbfd021f9528927e3c475d615cb3c587a6978038a79b1acf08394bd033": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/0dc209ea-31c0-424f-8b6f-041046f1869e/hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-slides.pdf",
+      "name": "hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-slides.pdf",
+      "at": "2026-12-07T21:23:11.907Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "70fc41a73917b79ea81d0a0c8b981b778f4aac2cfc446ea6427fff740f7eb104": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/1ee5626e-9835-4b2a-af09-8a758fc52eb2/hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-lab.zip",
+      "name": "hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-lab.zip",
+      "at": "2026-12-07T21:23:12.884Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "220f1eb8baace4a0daf73827ec808dc76d28d5070abd355605357244be51d33d": {
+      "kind": "video",
+      "assetId": "731f7b54-fe7c-42e8-84f4-c2c0cbcaa829",
+      "name": "sagemaker-ai-for-devops-engineers-pipelines-registry-model-monitor.mp4",
+      "at": "2026-12-07T21:25:35.433Z",
+      "courses": [
+        "aiops-aws"
+      ],
+      "status": "ready"
+    },
+    "00e57d7fbbf08fe6f92d5590ff2b23ee322439e4352ffb653011caa9227b5dda": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/c9fe72c4-28eb-43ef-bef7-43bcee4378cb/sagemaker-ai-for-devops-engineers-pipelines-registry-model-monitor-slides.pdf",
+      "name": "sagemaker-ai-for-devops-engineers-pipelines-registry-model-monitor-slides.pdf",
+      "at": "2026-12-07T21:25:36.959Z",
+      "courses": [
+        "aiops-aws"
+      ]
     }
   }
 }

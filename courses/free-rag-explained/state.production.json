@@ -6,7 +6,6 @@
   },
   "lessons": {
     "88-free-rag/00-far-welcome": "ba50e4cd-862d-496c-a4ba-1b81b70f1db2",
-    "social/what-is-rag": "8dd580ca-3c52-4894-9cac-7eb3757dd448",
     "02-ai-foundations/05-tm5-answer-quality": "025457a4-d148-41d3-8420-94ab995f2f19",
     "02-ai-foundations/06-tm6-rag-words-preparing": "777f9a6e-fd03-4d5a-a349-60e8cbf1b36c",
     "02-ai-foundations/07-tm7-embeddings-vectors": "2bc596bf-4749-427e-90fc-1560bf6ade2e",
@@ -15,7 +14,8 @@
     "07-building-rag/20-r7-one-architecture-three-implementations": "9c84ce8c-f98f-4c9d-b50a-fb86283ecd52",
     "46-prep-aif-c01/14-paif-customization-costs": "aba4b608-ee1c-47c1-b70a-878a5d734758",
     "08-ai-production/20-r6-who-builds-who-runs": "b1bbc6a5-0cc9-4e84-9b0c-309e8d268f48",
-    "88-free-rag/99-far-continue-learning": "808d455d-68e8-484d-8975-ec71f6338f0e"
+    "88-free-rag/99-far-continue-learning": "808d455d-68e8-484d-8975-ec71f6338f0e",
+    "88-free-rag/01-far-what-is-rag": "3ba5319f-dbc2-47c5-a947-7d0abda879c6"
   },
   "quizzes": {
     "02-ai-foundations/05-tm5-answer-quality": "f9e38cbb-5c8e-48e3-8059-660fd5d4273f",
@@ -66,5 +66,6 @@
     "07-building-rag/20-r7-one-architecture-three-implementations": "72efaaefe9f822dd0cb4ee018ff4e67b370220b13d3af5266b1dbbfedd888c68",
     "46-prep-aif-c01/14-paif-customization-costs": "cf6eb3f2663bf7ca23083aedbdb4485c73661669b12c1493095a8f70e36e9e73",
     "08-ai-production/20-r6-who-builds-who-runs": "019f1be0970e24e70180be5e6ae1965de8a77e63f67058d46908b185faf90688"
-  }
+  },
+  "assessments": {}
 }

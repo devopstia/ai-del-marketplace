@@ -294,7 +294,7 @@
           "folder": "40-devsecops-shared/22-dso-auth-sessions",
           "title": "Authentication, sessions and password storage",
           "summary": "Store passwords with a modern hash and secure sessions. MD5 replaced by Argon2id; cookie flags set.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/23-dso-misconfiguration-headers",
