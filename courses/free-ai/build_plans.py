@@ -172,6 +172,9 @@ def known_titles():
 TITLES = known_titles()
 
 
+READY = {"89-free-ai-production/00-fap-welcome", "89-free-ai-production/99-fap-continue-learning"}  # QA PASS (lesson exists): planned flag off
+
+
 def build(c):
     sections = []
     for title, lessons in c["sections"]:
@@ -185,6 +188,9 @@ def build(c):
                 if not l.get("title"):
                     l = {**l, "title": TITLES[l["folder"]]}
                 out.append(l)
+        for l in out:
+            if l.get("folder") in READY:
+                l.pop("planned", None)
         sections.append({"title": title, "lessons": out})
     desc = (f"{c['subtitle']}\n\n## Why this course\n- **Short and free:** each lesson is one idea, explained with animation and everyday examples.\n"
             "- **Quizzes with the answers explained**, so you know what stuck.\n- **A clear next step:** the last lesson shows the paid course that goes deeper, "

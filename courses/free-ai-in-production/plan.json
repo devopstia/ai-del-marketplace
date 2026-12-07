@@ -36,7 +36,6 @@
           "title": "Welcome: what you will understand by the end",
           "summary": "A short, animated tour of the course: what changes when AI runs for real: evaluation, security, cost and operations, how lessons and quizzes work, and where it leads.",
           "short": "Welcome",
-          "planned": true,
           "role": "intro",
           "preview": true
         },
@@ -90,8 +89,7 @@
           "folder": "89-free-ai-production/99-fap-continue-learning",
           "title": "Continue learning: AI for DevOps on AWS or Azure",
           "summary": "A quick recap, then the next step. AI for DevOps on AWS or Azure goes deeper with more in-depth explanations, hands-on demonstrations, practical labs and real-world projects: evaluation gates, LLM observability and cost control in the LLMOps section.",
-          "short": "Continue learning",
-          "planned": true
+          "short": "Continue learning"
         }
       ]
     }
