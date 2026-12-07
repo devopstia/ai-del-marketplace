@@ -162,7 +162,7 @@
           "folder": "40-devsecops-shared/12-dso-stride-with-ai",
           "title": "STRIDE on ShopStack, with AI drafting and humans deciding",
           "summary": "Produce and review a STRIDE threat list. AI draft vs team review: kept, changed, rejected.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/13-dso-threats-to-backlog",
