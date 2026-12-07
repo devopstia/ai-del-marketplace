@@ -621,7 +621,7 @@
           "folder": "42-devsecops-azure/12-dsz-key-vault-basics",
           "title": "Key Vault: secrets, keys and certificates",
           "summary": "Understand Key Vault objects. Vault tour.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "42-devsecops-azure/13-dsz-access-rbac",
