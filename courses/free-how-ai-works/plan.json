@@ -65,8 +65,7 @@
           "folder": "86-free-how-ai-works/06-fah-how-an-llm-works",
           "title": "How a large language model actually works",
           "summary": "Next-word prediction, what training on text means, and why a model sounds confident even when it is wrong.",
-          "short": "How an LLM works",
-          "planned": true
+          "short": "How an LLM works"
         },
         {
           "folder": "02-ai-foundations/03-tm3-model-words",
