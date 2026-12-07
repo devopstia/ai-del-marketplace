@@ -112,8 +112,7 @@
           "folder": "87-free-agents-mcp/99-faa-continue-learning",
           "title": "Continue learning: AI for DevOps on AWS or Azure",
           "summary": "A quick recap, then the next step. AI for DevOps on AWS or Azure goes deeper with more in-depth explanations, hands-on demonstrations, practical labs and real-world projects: agents that fix 502 errors, crash loops and Kubernetes workloads, and your own MCP server.",
-          "short": "Continue learning",
-          "planned": true
+          "short": "Continue learning"
         }
       ]
     }

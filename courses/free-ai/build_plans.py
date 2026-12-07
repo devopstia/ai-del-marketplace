@@ -172,7 +172,7 @@ def known_titles():
 TITLES = known_titles()
 
 
-READY = {"89-free-ai-production/00-fap-welcome", "89-free-ai-production/99-fap-continue-learning", "86-free-how-ai-works/06-fah-how-an-llm-works", "87-free-agents-mcp/00-faa-welcome"}  # QA PASS (lesson exists): planned flag off
+READY = {"89-free-ai-production/00-fap-welcome", "89-free-ai-production/99-fap-continue-learning", "86-free-how-ai-works/06-fah-how-an-llm-works", "87-free-agents-mcp/00-faa-welcome", "87-free-agents-mcp/99-faa-continue-learning"}  # QA PASS (lesson exists): planned flag off
 
 
 def build(c):
