@@ -7993,6 +7993,139 @@
       "courses": [
         "prep-ai-901"
       ]
+    },
+    "0e5ac1b3f8342eafe7ec23d9a9c21ba17aefeffb6209fcacf63b644ffde52c2a": {
+      "kind": "video",
+      "assetId": "f54cd9c6-eeef-4a7c-9a49-711db3567927",
+      "name": "aws-private-ca-vs-cert-manager-with-openbao.mp4",
+      "at": "2026-12-07T09:51:30.558Z",
+      "courses": [
+        "devsecops-aws"
+      ],
+      "status": "ready"
+    },
+    "6fb3eb39152656ee09dc013bec6c1f0c0a80b8f6a1094d15748231e19d220106": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/cc1e1de0-e092-415d-ac28-3e2f0cc9539a/aws-private-ca-vs-cert-manager-with-openbao-slides.pdf",
+      "name": "aws-private-ca-vs-cert-manager-with-openbao-slides.pdf",
+      "at": "2026-12-07T09:51:31.671Z",
+      "courses": [
+        "devsecops-aws"
+      ]
+    },
+    "0e3a3513c3450a65c52e596290778bea88057b1535f07833b23f161a2558fc40": {
+      "kind": "video",
+      "assetId": "61ff8b83-9ed4-4011-b6c7-d55f36ca6e9b",
+      "name": "what-to-enable-when-and-what-it-costs.mp4",
+      "at": "2026-12-07T09:51:54.999Z",
+      "courses": [
+        "devsecops-aws"
+      ],
+      "status": "ready"
+    },
+    "b2e36aad78ac0c73e70abf4418a63c7dd26bb17356b3d1de48ac5cc47d5ca5b9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/444e0916-d06c-45ac-b808-d07a6601461a/what-to-enable-when-and-what-it-costs-slides.pdf",
+      "name": "what-to-enable-when-and-what-it-costs-slides.pdf",
+      "at": "2026-12-07T09:51:57.592Z",
+      "courses": [
+        "devsecops-aws"
+      ]
+    },
+    "46119f00a1d15684f4f2824487627807450f2a6cdbb3c0e35b02aa750ae45aa3": {
+      "kind": "video",
+      "assetId": "864b0b4e-62b1-43c1-8281-97161596d2a0",
+      "name": "ransomware-resilience-checklist.mp4",
+      "at": "2026-12-07T09:52:16.205Z",
+      "courses": [
+        "devsecops-aws"
+      ],
+      "status": "ready"
+    },
+    "05d726352b202faadc834118c7cfd55446e90094092753e5c34fdc1c796c7f21": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/d36bb821-b412-4d15-adc2-69f7c95d22e9/ransomware-resilience-checklist-slides.pdf",
+      "name": "ransomware-resilience-checklist-slides.pdf",
+      "at": "2026-12-07T09:52:17.251Z",
+      "courses": [
+        "devsecops-aws"
+      ]
+    },
+    "d22e17b1ca7b0a247ce61d7bba103951f8240efc9bb5e31e35496a9cd1765361": {
+      "kind": "video",
+      "assetId": "da5ae881-8470-4fbb-9840-c2e92fac3382",
+      "name": "conditional-access-mfa-and-privileged-access-for-people.mp4",
+      "at": "2026-12-07T09:53:23.748Z",
+      "courses": [
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "b9f2892b393afae1bb85badc496e0e7d4f6e3f91c5be44a28ad7b61c47af9fa2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1/resources/43ffc28c-7bf8-4bbd-9a45-4d9899c91e8f/conditional-access-mfa-and-privileged-access-for-people-slides.pdf",
+      "name": "conditional-access-mfa-and-privileged-access-for-people-slides.pdf",
+      "at": "2026-12-07T09:53:25.217Z",
+      "courses": [
+        "devsecops-azure"
+      ]
+    },
+    "f913f4b26624c042fd3942cc21cfecedfa616bae33fae48741120d983c5df30c": {
+      "kind": "video",
+      "assetId": "a608aaed-dc61-46c0-9113-a189b0ef12f8",
+      "name": "key-vault-secrets-keys-and-certificates.mp4",
+      "at": "2026-12-07T09:53:57.332Z",
+      "courses": [
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "f0d46e32f0120891d0f021213477d3d6cc176bddd67eb1a1cf0d41995b36c0cf": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1/resources/29f909ae-8183-43ae-989a-c5f6295be7ac/key-vault-secrets-keys-and-certificates-slides.pdf",
+      "name": "key-vault-secrets-keys-and-certificates-slides.pdf",
+      "at": "2026-12-07T09:53:59.183Z",
+      "courses": [
+        "devsecops-azure"
+      ]
+    },
+    "8a1a27bf28763f498184344eb789cc49b836955b99db6b33b8e47de9f6872020": {
+      "kind": "video",
+      "assetId": "a007bf06-5611-4478-bfc3-fefdc29c4960",
+      "name": "what-to-enable-when-and-what-it-costs.mp4",
+      "at": "2026-12-07T09:54:38.936Z",
+      "courses": [
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "6b500599237ecbf6bf324065615235dedc793bfc1ad8f95d34cf1a814c515278": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1/resources/c90e018f-5be1-466a-9a22-e6153f2d6880/what-to-enable-when-and-what-it-costs-slides.pdf",
+      "name": "what-to-enable-when-and-what-it-costs-slides.pdf",
+      "at": "2026-12-07T09:54:40.673Z",
+      "courses": [
+        "devsecops-azure"
+      ]
+    },
+    "86443a10966d798de2211a88a9748c38141801bd4b8198a7f44c6b5f7c51c832": {
+      "kind": "video",
+      "assetId": "2d2d51b3-c310-44cc-a04f-8a4221b67bd6",
+      "name": "ransomware-resilience-checklist.mp4",
+      "at": "2026-12-07T09:54:57.723Z",
+      "courses": [
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "bdc5995fc2522040fe088b20a5d084648bfb97e3eb8a23726b51652af98e9828": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1/resources/709aa84f-cce3-4439-b436-792e77287879/ransomware-resilience-checklist-slides.pdf",
+      "name": "ransomware-resilience-checklist-slides.pdf",
+      "at": "2026-12-07T09:54:59.064Z",
+      "courses": [
+        "devsecops-azure"
+      ]
     }
   }
 }

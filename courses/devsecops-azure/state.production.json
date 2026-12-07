@@ -321,7 +321,11 @@
     "40-devsecops-shared/141-dso-tooling-cost": "c89784b9-e5ff-4ee1-8863-9b55f5db480c",
     "40-devsecops-shared/143-dso-ai-tools-data": "6e15f63d-eccf-4371-87bb-1b418aedb7c0",
     "40-devsecops-shared/151-dso-owasp-llm": "2946eb11-0b1b-48b8-a6b3-c7464bc77afe",
-    "40-devsecops-shared/156-dso-gateway-supply-governance": "9e55c269-20b9-485b-9198-275abbacff88"
+    "40-devsecops-shared/156-dso-gateway-supply-governance": "9e55c269-20b9-485b-9198-275abbacff88",
+    "42-devsecops-azure/07-dsz-pim-mfa": "aefa5874-9371-434a-8621-05a4cd7fff20",
+    "42-devsecops-azure/12-dsz-key-vault-basics": "548945cb-7bd5-48ca-a9ad-5ef91eee78b9",
+    "42-devsecops-azure/34-dsz-what-to-enable": "bfbadb6b-e66f-44d1-84e3-02b2feb50f50",
+    "42-devsecops-azure/44-dsz-ransomware-checklist": "fe8c7a3a-4c9e-4af6-9a1c-90b38d119e53"
   },
   "articles": {},
   "files": {
@@ -336,6 +340,54 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1/resources/516c7a3e-f77b-4387-a9b3-df41bd5f2403/shared-responsibility-on-azure-slides.pdf",
       "name": "shared-responsibility-on-azure-slides.pdf",
       "at": "2026-12-06T13:22:08.558Z"
+    },
+    "d22e17b1ca7b0a247ce61d7bba103951f8240efc9bb5e31e35496a9cd1765361": {
+      "kind": "video",
+      "assetId": "da5ae881-8470-4fbb-9840-c2e92fac3382",
+      "name": "conditional-access-mfa-and-privileged-access-for-people.mp4",
+      "at": "2026-12-07T09:53:23.742Z"
+    },
+    "b9f2892b393afae1bb85badc496e0e7d4f6e3f91c5be44a28ad7b61c47af9fa2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1/resources/43ffc28c-7bf8-4bbd-9a45-4d9899c91e8f/conditional-access-mfa-and-privileged-access-for-people-slides.pdf",
+      "name": "conditional-access-mfa-and-privileged-access-for-people-slides.pdf",
+      "at": "2026-12-07T09:53:25.202Z"
+    },
+    "f913f4b26624c042fd3942cc21cfecedfa616bae33fae48741120d983c5df30c": {
+      "kind": "video",
+      "assetId": "a608aaed-dc61-46c0-9113-a189b0ef12f8",
+      "name": "key-vault-secrets-keys-and-certificates.mp4",
+      "at": "2026-12-07T09:53:57.328Z"
+    },
+    "f0d46e32f0120891d0f021213477d3d6cc176bddd67eb1a1cf0d41995b36c0cf": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1/resources/29f909ae-8183-43ae-989a-c5f6295be7ac/key-vault-secrets-keys-and-certificates-slides.pdf",
+      "name": "key-vault-secrets-keys-and-certificates-slides.pdf",
+      "at": "2026-12-07T09:53:59.178Z"
+    },
+    "8a1a27bf28763f498184344eb789cc49b836955b99db6b33b8e47de9f6872020": {
+      "kind": "video",
+      "assetId": "a007bf06-5611-4478-bfc3-fefdc29c4960",
+      "name": "what-to-enable-when-and-what-it-costs.mp4",
+      "at": "2026-12-07T09:54:38.928Z"
+    },
+    "6b500599237ecbf6bf324065615235dedc793bfc1ad8f95d34cf1a814c515278": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1/resources/c90e018f-5be1-466a-9a22-e6153f2d6880/what-to-enable-when-and-what-it-costs-slides.pdf",
+      "name": "what-to-enable-when-and-what-it-costs-slides.pdf",
+      "at": "2026-12-07T09:54:40.665Z"
+    },
+    "86443a10966d798de2211a88a9748c38141801bd4b8198a7f44c6b5f7c51c832": {
+      "kind": "video",
+      "assetId": "2d2d51b3-c310-44cc-a04f-8a4221b67bd6",
+      "name": "ransomware-resilience-checklist.mp4",
+      "at": "2026-12-07T09:54:57.717Z"
+    },
+    "bdc5995fc2522040fe088b20a5d084648bfb97e3eb8a23726b51652af98e9828": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1/resources/709aa84f-cce3-4439-b436-792e77287879/ransomware-resilience-checklist-slides.pdf",
+      "name": "ransomware-resilience-checklist-slides.pdf",
+      "at": "2026-12-07T09:54:59.059Z"
     }
   },
   "courseId": "fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1",
@@ -396,7 +448,11 @@
     "6e75164c-5f35-4616-ab4c-0abaf2d91cbb": "213e9de90106df511cfe017681fa2b6885f41af857bf7cab2784437854bf1ec2",
     "039965f4-ce0f-45b6-bb37-3db585902e3a": "6a0da7bb509f9e75422d8808714bd1f704b45f6c76acdced7f14ede7a7c69c09",
     "28adb838-d8dc-4e90-bf64-5506793bd17d": "01e6a48cde8835930646b2a09a15a9e2d1ff587f37ce03ef5b6225601c9b7398",
-    "09c3e84d-b66b-4bc4-9190-e2fc0148cfff": "cd8f3c5ade8683c2b100d747ba8bf2ff5b536ca25a358bc8ec35efb847e4877b"
+    "09c3e84d-b66b-4bc4-9190-e2fc0148cfff": "cd8f3c5ade8683c2b100d747ba8bf2ff5b536ca25a358bc8ec35efb847e4877b",
+    "da5ae881-8470-4fbb-9840-c2e92fac3382": "c2f59bc673caf04e8b39731a812f1fe84c0a39d444086b5e359351e0f22e2991",
+    "a608aaed-dc61-46c0-9113-a189b0ef12f8": "04c69f5cc63d6dac64ee1dfbb2c44ad341f612bd25299982c5da4f150ed8d099",
+    "a007bf06-5611-4478-bfc3-fefdc29c4960": "d801d6e712faf4de8bd20aaa6bb4fb51d7c5bdb4f9f5376cc4d44614e83224e2",
+    "2d2d51b3-c310-44cc-a04f-8a4221b67bd6": "54ec5e970acca45c22e6564642f8c76cf6566f4d9e8bdcc5ff911f52ea3004dd"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
@@ -459,7 +515,11 @@
     "40-devsecops-shared/141-dso-tooling-cost#slides": "0da3a6a867b38b454240680d2c401c3fdf131286ccef21e1c73148da0393af6d",
     "40-devsecops-shared/143-dso-ai-tools-data#slides": "209363403a2ac594d1c953f9f01505987c39806241e4739a2d71ebc09d6b599d",
     "40-devsecops-shared/151-dso-owasp-llm#slides": "066133c0ae20cbb5fc50a8387fcf33b27205f5c0a4828f891ca114d277121d51",
-    "40-devsecops-shared/156-dso-gateway-supply-governance#slides": "7e46f2e74af75d37e4afebb95f401ab8a31da443aa5f8d38d86b98f9098cd754"
+    "40-devsecops-shared/156-dso-gateway-supply-governance#slides": "7e46f2e74af75d37e4afebb95f401ab8a31da443aa5f8d38d86b98f9098cd754",
+    "42-devsecops-azure/07-dsz-pim-mfa#slides": "b9f2892b393afae1bb85badc496e0e7d4f6e3f91c5be44a28ad7b61c47af9fa2",
+    "42-devsecops-azure/12-dsz-key-vault-basics#slides": "f0d46e32f0120891d0f021213477d3d6cc176bddd67eb1a1cf0d41995b36c0cf",
+    "42-devsecops-azure/34-dsz-what-to-enable#slides": "6b500599237ecbf6bf324065615235dedc793bfc1ad8f95d34cf1a814c515278",
+    "42-devsecops-azure/44-dsz-ransomware-checklist#slides": "bdc5995fc2522040fe088b20a5d084648bfb97e3eb8a23726b51652af98e9828"
   },
   "quizFiles": {
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
@@ -513,6 +573,10 @@
     "40-devsecops-shared/141-dso-tooling-cost": "5f7d78b9a036961b82864e9a9454735b73a51149ac861c07937d42099be1e6ec",
     "40-devsecops-shared/143-dso-ai-tools-data": "62fa53dec5ac0d51080f73e25071185977bfffb3cd5a8a55e6dc6969bf98ab2b",
     "40-devsecops-shared/151-dso-owasp-llm": "94fd3640f1c44bc741734f0157edd40a4e0caf286bc8c30b0f1f560974a0b5ce",
-    "40-devsecops-shared/156-dso-gateway-supply-governance": "3528ace847a3c1a35ccb451079a7f2184a3aff4683691031db37374e293d1854"
+    "40-devsecops-shared/156-dso-gateway-supply-governance": "3528ace847a3c1a35ccb451079a7f2184a3aff4683691031db37374e293d1854",
+    "42-devsecops-azure/07-dsz-pim-mfa": "78e7b308589f8c505f244535608ecc3a1815f61b07be47430ab1bc2d9a0d0923",
+    "42-devsecops-azure/12-dsz-key-vault-basics": "9f2352c12908b69d16daf1fc72ee716904f2ebdaf6b5d4e65a22e3c95742d917",
+    "42-devsecops-azure/34-dsz-what-to-enable": "011ea1bb05ba1911a11041dad75f731c7762a7708e66a6ec99eeed455b5a4afe",
+    "42-devsecops-azure/44-dsz-ransomware-checklist": "0d8907a7153ced12a2a1981d5070cc7828e49d79c2b6a73ec9e16dfa7f2322b7"
   }
 }

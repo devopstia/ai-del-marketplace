@@ -85,7 +85,7 @@
           "folder": "40-devsecops-shared/02-dso-lab-setup",
           "title": "Set up your lab: Docker, VS Code, kind and your AI assistant",
           "summary": "Install the lab toolchain on Windows (WSL2), macOS or Linux, with a VM alternative. Install and verify every tool; Ollama model or BYO key in .env (never committed).",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/03-dso-scoreboard",
@@ -282,13 +282,13 @@
           "folder": "40-devsecops-shared/20-dso-injection",
           "title": "Injection and input validation: fix it with a test",
           "summary": "Fix SQL injection with parameterised queries and validation. Failing test, the fix, the test passes, the scanner agrees.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/21-dso-access-control",
           "title": "Broken access control and IDOR",
           "summary": "Enforce object-level authorisation. Another user's order blocked, with a test.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/22-dso-auth-sessions",
