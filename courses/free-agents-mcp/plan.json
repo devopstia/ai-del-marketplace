@@ -36,7 +36,6 @@
           "title": "Welcome: what you will understand by the end",
           "summary": "A short, animated tour of the course: what an AI agent is, how it thinks, acts and remembers, and what MCP connects, how lessons and quizzes work, and where it leads.",
           "short": "Welcome",
-          "planned": true,
           "role": "intro",
           "preview": true
         },
