@@ -55,7 +55,8 @@
           "planned": true
         },
         {
-          "folder": "21-claude-code/01-cc1-claude-md-in-depth"
+          "folder": "21-claude-code/01-cc1-claude-md-in-depth",
+          "title": "Deep dive (Claude Code): CLAUDE.md in depth"
         }
       ]
     },
@@ -70,7 +71,8 @@
           "planned": true
         },
         {
-          "folder": "05-agents-rag-ideas/20-s1-skill-based-agents"
+          "folder": "05-agents-rag-ideas/20-s1-skill-based-agents",
+          "title": "Skill-based agents: one job, clear limits"
         },
         {
           "folder": "92-free-ai-md-files/06-fmd-memory-files",
@@ -80,7 +82,8 @@
           "planned": true
         },
         {
-          "folder": "43-aiops-shared/28-aio-agent-state-memory"
+          "folder": "43-aiops-shared/28-aio-agent-state-memory",
+          "title": "Agent memory, state and data retention"
         }
       ]
     },

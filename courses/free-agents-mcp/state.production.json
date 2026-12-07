@@ -1,12 +1,35 @@
 {
   "sections": {
-    "What an AI agent is": "b7c2b7ca-3edf-4c8f-9f6d-3433eeeb77b9"
+    "What an AI agent is": "b7c2b7ca-3edf-4c8f-9f6d-3433eeeb77b9",
+    "How agents work in practice": "d150de15-1482-4842-9e22-01ccc905a1a8",
+    "MCP: connecting AI to real systems": "49ba6285-b0ed-4fc2-b38a-e978eaff3136",
+    "Running agents responsibly": "b446f645-d07a-42ff-a932-188af6f1b577"
   },
   "lessons": {
     "87-free-agents-mcp/00-faa-welcome": "c8bbc997-25dd-4764-82d3-4686bef27b08",
-    "social/inside-an-ai-agent": "e3f61d8f-5bd8-4c2b-9f48-2a1bd1a1dd18"
+    "social/inside-an-ai-agent": "e3f61d8f-5bd8-4c2b-9f48-2a1bd1a1dd18",
+    "02-ai-foundations/10-tm10-agent-words": "d469d9b5-a8fd-4172-ba28-6cce843e0bd7",
+    "05-agents-rag-ideas/19-agent-vs-chatbot": "c984d322-e6b9-4e21-bac9-5a8e297a6486",
+    "87-free-agents-mcp/03-faa-tool-use": "fef539a7-40e2-46f6-9807-05f186a5288a",
+    "05-agents-rag-ideas/20-s1-skill-based-agents": "cd0b1e5b-7eb5-43c8-8e68-dd26e97bd690",
+    "43-aiops-shared/28-aio-agent-state-memory": "8cfe8620-94ee-41cc-be42-d153a82f6c0d",
+    "87-free-agents-mcp/05-faa-multi-agent": "c94f9eb1-865e-4d0a-8acd-d8259d2e8e9d",
+    "20-mcp/01-m1-what-is-mcp": "6f120bc0-250e-4a8c-9d7c-315723c96a4a",
+    "20-mcp/02-m2-inside-mcp": "dd7f35fa-18e7-499e-ac20-88bacea777b2",
+    "43-aiops-shared/22-aio-agentops-intro": "b5b30b6c-21fb-475f-8c61-1fc62999cfc4",
+    "05-agents-rag-ideas/21-r10-kagent-explained": "86249207-a331-478a-934a-d37db5f08063",
+    "87-free-agents-mcp/99-faa-continue-learning": "9b1fe804-3705-4f7a-9638-ac2a6d859b22"
   },
-  "quizzes": {},
+  "quizzes": {
+    "02-ai-foundations/10-tm10-agent-words": "0d7cc79e-f44a-41b7-b1d6-679d319b7a43",
+    "05-agents-rag-ideas/19-agent-vs-chatbot": "ff862632-8d10-4197-8d6d-5cd0ed5644ee",
+    "05-agents-rag-ideas/20-s1-skill-based-agents": "405397e0-7da4-4ead-b364-e015eeb64d99",
+    "43-aiops-shared/28-aio-agent-state-memory": "c9c5f686-6da2-455d-85ea-1edb9476a4a6",
+    "20-mcp/01-m1-what-is-mcp": "6365d385-de68-44df-93df-0334d5905d70",
+    "20-mcp/02-m2-inside-mcp": "60a3880b-6d07-443e-9f4f-87f6dbf28bcd",
+    "43-aiops-shared/22-aio-agentops-intro": "2a507a68-a555-49c5-a669-9089006021a6",
+    "05-agents-rag-ideas/21-r10-kagent-explained": "d4cf80df-8aab-47c2-962f-120b402e4720"
+  },
   "articles": {},
   "files": {
     "fb14ff17443daffc88012990d50208e318f39037c398edee9d68552e5514e605": {
@@ -16,5 +39,36 @@
       "at": "2026-12-07T17:13:06.829Z"
     }
   },
-  "courseId": "b091e92a-eda4-4bd5-ad46-36e57974205b"
+  "courseId": "b091e92a-eda4-4bd5-ad46-36e57974205b",
+  "captions": {
+    "37d92889-5ef4-4500-b120-f7db262fcd3d": "8c6bf7418f855db35e0c0dc0b4b9d7d6057a6f73cfcf325eed845aec0d59324d",
+    "cc7bb0a6-7cf1-4f46-bb2a-b0540aa25c3a": "41eb397a395a66bca3c1bfb2715c82be17725b496b4b1b8fe2feffd3623a5ef6",
+    "a6cc2b7b-a49b-43ac-b42c-61320af0455c": "b4d9b575dbcdce9d1a8e2a95df1681de5d46ce5015299b909d211bf4d557bcb0",
+    "1b406f4a-d4c7-4c90-8ea4-2a5aea3eaec4": "f84238f78bff6f500e1d84f4b4dac248bd122246d0416188f2bc77bf601ad68b",
+    "78d31b73-eee0-414d-8be3-5bce24c7738b": "cc1346cb9d2f6de24c84e94e279a7eb9049b4b7574a7200dba2b46207e2ba6f5",
+    "9beb9cc4-926f-4d96-904e-744245ecfbbe": "39b149ad8d93e097df8ba0f210263520f1515e62efc644cb3e37f94115c4de8d",
+    "94c615a4-5c48-417c-a84d-a7f22bd0359a": "693eff41b8d21ed656f373e4a32683d1a4137595c47137a8d0300bfcd5f495b9",
+    "6633d30f-a778-4523-9844-4d2dc4a09520": "8f95739a3beabce1e2e832cb6d371fe483656b0c34a5106f7f4cf8729b292b1f"
+  },
+  "resources": {
+    "02-ai-foundations/10-tm10-agent-words#slides": "8d59395c83d17bc058992db030e6d7fcfc62071ffb1f2aae4cd965970af7f2cc",
+    "05-agents-rag-ideas/19-agent-vs-chatbot#slides": "72ab4e70f4d2b15290a1bbc53915a55ac8673f139dc6374a34487edb4aa16c27",
+    "05-agents-rag-ideas/19-agent-vs-chatbot#labs": "def0dad5315f77c3188561ac59eced56d91af0a297c728b4bbb505dbe6324484",
+    "05-agents-rag-ideas/20-s1-skill-based-agents#slides": "b4d99cf367a08b452e3b17c5d7e6997cceb5410eccf88c52b23d0c05e7c7602b",
+    "43-aiops-shared/28-aio-agent-state-memory#slides": "d1efdac9cc48d398ddb94d5134e7e66678e94b59fb79bfb945ba3b9ef6fcd946",
+    "20-mcp/01-m1-what-is-mcp#slides": "9aa8d3dec4d5fc9194f1be7de23d3aa0140c701b78625f23008662caebd73c6a",
+    "20-mcp/02-m2-inside-mcp#slides": "681ec2822354a05234b45569547b3941c8ab310e0008046fb5423c8e688e0bea",
+    "43-aiops-shared/22-aio-agentops-intro#slides": "26a59bcd683a404d730e18830505c2cfb42e4e48531452f5fcb8e13a02b7fe08",
+    "05-agents-rag-ideas/21-r10-kagent-explained#slides": "9dea588fc69ca436689058719162eee1b9621e1f132e1fcc99d072694eae9437"
+  },
+  "quizFiles": {
+    "02-ai-foundations/10-tm10-agent-words": "1783ff9859d4c1842cdb45c8d897009b57f385b0303270b0228e430573aef778",
+    "05-agents-rag-ideas/19-agent-vs-chatbot": "4b9a6012747c8f7d38a3b2bf610a66adb98840e68dc3e4cdf52c196866fe3b38",
+    "05-agents-rag-ideas/20-s1-skill-based-agents": "04f1dcb0f1aa88b5b9b24b4257aeada1432020ba03d0a5c6e1a4b7c6964b37a5",
+    "43-aiops-shared/28-aio-agent-state-memory": "f35bf9d6feb2f153601df8e26355e65f86f2ff9f646485aaf4386642ead2a166",
+    "20-mcp/01-m1-what-is-mcp": "c903b9c394c6d91b37183ac865d5a55306bbf56218e54169b9830b6632d6c77b",
+    "20-mcp/02-m2-inside-mcp": "2c17954b5da18554a602c031f58802efd5216200a024efc262d10eb685b8c76f",
+    "43-aiops-shared/22-aio-agentops-intro": "0a3ab258346bad72ebb0b5b9a1e72012679c8696c13a5a4e6f8ed7dfbcef5610",
+    "05-agents-rag-ideas/21-r10-kagent-explained": "50859399691100f531b7bc7b1c87272343ba861c300bb27363841d1ac2b9ea88"
+  }
 }

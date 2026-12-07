@@ -1,12 +1,39 @@
 {
   "sections": {
-    "From rules to AI": "da8634a4-fd05-4d9e-a06d-a627aa4feca0"
+    "From rules to AI": "da8634a4-fd05-4d9e-a06d-a627aa4feca0",
+    "How a language model thinks": "efdb19b7-b7d0-4005-9427-2f6ee41dbf8c",
+    "Using AI well": "52f83bbd-26f5-4ad5-aaec-0a85eb977096"
   },
   "lessons": {
     "86-free-how-ai-works/00-fah-welcome": "8bb84d3e-7d1d-4e95-afe9-c1f04a464e6b",
-    "social/h3-01-what-is-an-llm-beginner": "d5c85f54-0471-4b08-a326-6186989cf24b"
+    "social/h3-01-what-is-an-llm-beginner": "d5c85f54-0471-4b08-a326-6186989cf24b",
+    "01-before-ai/01-computers-before-ai": "4c322b88-0b00-4e2a-9df8-4066ecd2ea16",
+    "01-before-ai/03-short-history-of-ai": "cc5ed857-7e44-4b71-9174-fa12655cb137",
+    "01-before-ai/04-what-is-machine-learning": "f4adc689-38f4-4ded-a7d4-99f7fb95ab48",
+    "02-ai-foundations/01-tm1-big-words": "a8f98e8d-022b-4c02-ae97-29e129a221b0",
+    "86-free-how-ai-works/06-fah-how-an-llm-works": "3907ed4a-7b39-4fca-9287-679bdfc281d7",
+    "02-ai-foundations/03-tm3-model-words": "516b06dd-24f0-41a5-abd7-cfe0defa0f3e",
+    "02-ai-foundations/04-tm4-talking-to-a-model": "eddccb4e-d84a-4789-8d21-3bd9be8a9511",
+    "86-free-how-ai-works/09-fah-context-windows": "15bf7438-9638-4368-a042-af7f2e711b0d",
+    "86-free-how-ai-works/10-fah-training-fine-tuning": "5ea89b23-83ec-46ea-be40-58b9b2dbbf7c",
+    "02-ai-foundations/05-tm5-answer-quality": "31e8dbf6-bba1-465c-9124-f6b0ff2c5a67",
+    "social/myth-ai-knows-everything": "fa33aee0-0f05-4ecb-aaf4-7b88c563bc27",
+    "02-ai-foundations/07-tm7-embeddings-vectors": "12ae818b-8b26-4b1e-88e2-3e2aed5a6a23",
+    "86-free-how-ai-works/14-fah-multimodal": "df77b0ca-7b32-44ea-9655-20840ac46d59",
+    "86-free-how-ai-works/15-fah-open-closed-local": "b5cd55ff-1bbc-44be-aa92-6554f0b297e6",
+    "86-free-how-ai-works/16-fah-responsible-ai": "5ceb13cc-7f9e-44c6-b861-7568cac2a1e5",
+    "86-free-how-ai-works/99-fah-continue-learning": "651fbd0c-3685-4761-9d02-684e2b59c851"
   },
-  "quizzes": {},
+  "quizzes": {
+    "01-before-ai/01-computers-before-ai": "c64d9075-1296-4d8b-96d5-e6714ad53e83",
+    "01-before-ai/03-short-history-of-ai": "96417ad6-0f97-4d5e-bb6a-533f189e181e",
+    "01-before-ai/04-what-is-machine-learning": "4a4a78f6-fdd4-4729-8b1f-6c3aba533211",
+    "02-ai-foundations/01-tm1-big-words": "120d418a-43a0-4f56-81fc-0c6fa2a46ec7",
+    "02-ai-foundations/03-tm3-model-words": "acc8526e-d363-4f9a-9afa-7dd4835493d6",
+    "02-ai-foundations/04-tm4-talking-to-a-model": "57bcdc02-218c-43b8-b432-2e51095c8298",
+    "02-ai-foundations/05-tm5-answer-quality": "bf0fd235-fd2a-48b0-bdc7-ba469048bd9e",
+    "02-ai-foundations/07-tm7-embeddings-vectors": "cc76c71f-65e0-4592-8de6-031b528e42a4"
+  },
   "articles": {},
   "files": {
     "07290d7bb2691c93323d52f5f346836548b352d0a7f03cd65c919d8b88bbccef": {
@@ -14,7 +41,43 @@
       "assetId": "3b2ef2ff-3aa1-4e00-90c0-492e36333b4c",
       "name": "what-is-an-llm-1-minute-short.mp4",
       "at": "2026-12-07T17:13:33.031Z"
+    },
+    "58e59abc2360092f203caa9ad13bbb63e4c5bcedf376791e945b206f6ef37754": {
+      "kind": "video",
+      "assetId": "91e942a0-fc69-40e0-8f6b-1b63ad406de0",
+      "name": "myth-ai-knows-everything.mp4",
+      "at": "2026-12-07T17:15:28.752Z"
     }
   },
-  "courseId": "0c2d56ad-aa5b-4ed6-821b-076e47e7df89"
+  "courseId": "0c2d56ad-aa5b-4ed6-821b-076e47e7df89",
+  "captions": {
+    "36d700e4-9105-42f9-bd46-33f0dae0ba8f": "6cb583c3eb77a264059c5da8b61f4ee895fcf89e114a237d9ec00e0d99ad5f02",
+    "25da84a0-4478-4412-91c0-d3cd88a3b3cf": "5cdbf729bd962149233e61d3266fda9d8f365f7239f117189b88945f700b5d49",
+    "f5595395-97dc-4d9f-804c-b00b3c1814f5": "83b32b8de87e5b737c8139a61e66cbb08358868ce76a027a3b3ae47203a310c0",
+    "81debf00-70b0-4c3a-85ff-9751d6651681": "c23792b22dd6b99c0e4737b17f1eb9ddf2420eb4d1a17b55eb5a9bdb2312d5bd",
+    "a66a915d-6938-49c1-bafa-ce5156323e4f": "9e8c619b7f4aa7821c9d37bed21ee6ff7266c3e8a63d3a6396a3be7feb798ae3",
+    "8e78cb0d-be51-466d-8fbe-0d399d0f9e97": "fdd16d0aad87ac54ffdd93843bdfa0eb31ddbc1578399d54f1908fdf1d16256e",
+    "ae6a8932-2d22-414c-9a02-302345195b01": "5c856c9d68788020f2c5ed9487e384a76f57a18c16caadcd80478c36c185aa7b",
+    "fd6ea384-6da6-42ae-827f-58b2837e1c04": "19f340f3313312ebb8952d8ae46f0730ab9937f2d8a64f55c45b1e844cc2d104"
+  },
+  "resources": {
+    "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
+    "01-before-ai/03-short-history-of-ai#slides": "f0398bf8d62e41a132da9d21e141f75a830c57f8dc811ddc31d8374b93a349b3",
+    "01-before-ai/04-what-is-machine-learning#slides": "ad0f83d3b466eae5ed9a7ec7d9d6844471a08bb4b302fe948df458befc4a91bb",
+    "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
+    "02-ai-foundations/03-tm3-model-words#slides": "0b8759870863ffcd062d9faceafbab2affcf1382f3f1be639ba95a5ef3c27520",
+    "02-ai-foundations/04-tm4-talking-to-a-model#slides": "d0f292fa1aa29c4b0ee9f5b0b4a847a739c3c25cb6bf2f7e0a075b5daf121853",
+    "02-ai-foundations/05-tm5-answer-quality#slides": "dc174e86fd53665693fdbd6af4ac9b297be3ca855aa50f001a57ceddae77624e",
+    "02-ai-foundations/07-tm7-embeddings-vectors#slides": "03d5204823a145071b66cfc47a370bb73792b1d18234d42c804885ef204dc35e"
+  },
+  "quizFiles": {
+    "01-before-ai/01-computers-before-ai": "f8e05c94bc7905cbc0ceaa4d41b1c11941831aa4d9b8eff1d8cba6dfb6ff515f",
+    "01-before-ai/03-short-history-of-ai": "235089295a75dd89b4f0ba92027f12f247440ded2744f8588d3688df8fab182d",
+    "01-before-ai/04-what-is-machine-learning": "df1305713e58b7b7e8c63790eb91631c4a3af57af5acf22e5ed7ae1a19cce00d",
+    "02-ai-foundations/01-tm1-big-words": "e1152cbc5183bb6a9c4695c8d7cc4a7ef9b0bbc167243dedaa0ab85174fbe65c",
+    "02-ai-foundations/03-tm3-model-words": "897c21f8322a0caae0342b880478ad7bf693318c1b1111cdb2a0632a2746d62a",
+    "02-ai-foundations/04-tm4-talking-to-a-model": "1a9738ce0994b3d5c389ae3376090aff527c81f42ce79cc422279831b17ef6b1",
+    "02-ai-foundations/05-tm5-answer-quality": "2702711e1093157415ec36d61f91c226bca117fa61b89647dca315163a9f34ea",
+    "02-ai-foundations/07-tm7-embeddings-vectors": "d9130d19803834677840b9526434905de1f4945b48c30534fe556670f7336793"
+  }
 }

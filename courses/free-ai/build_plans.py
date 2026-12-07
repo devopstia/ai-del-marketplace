@@ -158,10 +158,15 @@ def known_titles():
     for p in sorted(glob.glob(os.path.join(ROOT, "*", "plan.json"))):
         if "/free-" in p:
             continue
-        for sec in json.load(open(p)).get("sections", []):
+        d = json.load(open(p))
+        # Plans whose sourceDir is a course folder (n8n) store folders relative to it.
+        rel = os.path.relpath(d.get("sourceDir", SOURCE), SOURCE) if d.get("sourceDir", SOURCE).startswith(SOURCE) else "."
+        for sec in d.get("sections", []):
             for l in sec.get("lessons", []):
                 if l.get("folder") and l.get("title"):
                     t.setdefault(l["folder"], l["title"])
+                    if rel != ".":
+                        t.setdefault(f"{rel}/{l['folder']}", l["title"])
     return t
 
 

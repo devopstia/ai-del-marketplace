@@ -1,12 +1,37 @@
 {
   "sections": {
-    "The basics of a good request": "529093c1-08dd-4a23-b59b-56460978dd4b"
+    "The basics of a good request": "529093c1-08dd-4a23-b59b-56460978dd4b",
+    "Thinking and context": "76e87c93-848b-41cd-a5ec-383d2657edfe",
+    "Safe and professional prompting": "ac7480b3-d614-4853-91cc-8b4d102911e4"
   },
   "lessons": {
-    "90-free-prompt-starter/00-fps-welcome": "26521cd9-1f2e-4b53-9551-a9f626e1c481"
+    "90-free-prompt-starter/00-fps-welcome": "26521cd9-1f2e-4b53-9551-a9f626e1c481",
+    "02-ai-foundations/04-tm4-talking-to-a-model": "1853e138-f2b5-4038-8622-d256bf8665fc",
+    "90-free-prompt-starter/02-fps-four-parts": "903ed3bc-0346-4a5e-ad1c-c40396a104bc",
+    "90-free-prompt-starter/03-fps-examples-roles": "cc7cbab0-a856-4f34-83b0-53732586d4dc",
+    "90-free-prompt-starter/04-fps-reasoning": "ce86e5e3-c3fb-43b6-88be-6fbed278e89c",
+    "90-free-prompt-starter/05-fps-context-engineering": "38833688-f2c2-41c2-87bb-65012d761efb",
+    "90-free-prompt-starter/06-fps-prompt-injection": "5f6f37b6-5f61-4d48-96a2-e0d59bcc96f9",
+    "21-claude-code/01-cc1-claude-md-in-depth": "6291476e-c2a1-49f1-b9ef-9b6fe6d788e2",
+    "90-free-prompt-starter/99-fps-continue-learning": "076639e4-a832-4c82-9814-da9d133cfe5c"
   },
-  "quizzes": {},
+  "quizzes": {
+    "02-ai-foundations/04-tm4-talking-to-a-model": "814749f3-f674-4049-8dda-a4b46f2ac90b",
+    "21-claude-code/01-cc1-claude-md-in-depth": "7208780c-8743-4e73-a5b4-d2f04ad3f93d"
+  },
   "articles": {},
   "files": {},
-  "courseId": "15c39983-9603-49e6-b37c-8148b91ea89d"
+  "courseId": "15c39983-9603-49e6-b37c-8148b91ea89d",
+  "captions": {
+    "8e78cb0d-be51-466d-8fbe-0d399d0f9e97": "fdd16d0aad87ac54ffdd93843bdfa0eb31ddbc1578399d54f1908fdf1d16256e",
+    "ec5d4ad8-b853-4b9c-8b98-c9006286b066": "677e3318f3e41482ded0fa6f71d3d0ae3e1b0b97f57cb6d556728a5f39d0311a"
+  },
+  "resources": {
+    "02-ai-foundations/04-tm4-talking-to-a-model#slides": "d0f292fa1aa29c4b0ee9f5b0b4a847a739c3c25cb6bf2f7e0a075b5daf121853",
+    "21-claude-code/01-cc1-claude-md-in-depth#slides": "f0780312ac823a619e1512fc2f14626a5fba9acda6631efbb12a97140dc8f3a1"
+  },
+  "quizFiles": {
+    "02-ai-foundations/04-tm4-talking-to-a-model": "1a9738ce0994b3d5c389ae3376090aff527c81f42ce79cc422279831b17ef6b1",
+    "21-claude-code/01-cc1-claude-md-in-depth": "0d140b0c8f6bc7ebf6882fa8410f3b98bf4377ee4f525f9eeaf4516d33ddd810"
+  }
 }

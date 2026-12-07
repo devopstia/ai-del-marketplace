@@ -8,7 +8,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "free-how-ai-works"
       ],
       "status": "ready"
     },
@@ -20,7 +21,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "free-how-ai-works"
       ]
     },
     "c97468c1536d4a6e78545dd6e489a3c9495047d5e93e881dc2e27e53db7e339f": {
@@ -31,7 +33,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "free-how-ai-works"
       ],
       "status": "ready"
     },
@@ -43,7 +46,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "free-how-ai-works"
       ]
     },
     "00c4fc64969ed02d51ff297bd79c6083edf7c228a9b0abc741dee01c37d88143": {
@@ -55,7 +59,8 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "free-how-ai-works"
       ],
       "status": "ready"
     },
@@ -68,7 +73,8 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "free-how-ai-works"
       ]
     },
     "97e1d01fb12b68d3fdcfd9ae0ff3def04c44fed9fe1e4ea90597730c8b11a176": {
@@ -81,7 +87,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "prep-aif-c01",
-        "prep-ai-901"
+        "prep-ai-901",
+        "free-how-ai-works"
       ],
       "status": "ready"
     },
@@ -95,7 +102,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "prep-aif-c01",
-        "prep-ai-901"
+        "prep-ai-901",
+        "free-how-ai-works"
       ]
     },
     "c91ce9dae9816d8544d027689fcdba540cdc6ea5697f596be92994233b1bf496": {
@@ -198,7 +206,8 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-ai-901"
+        "prep-ai-901",
+        "free-how-ai-works"
       ],
       "status": "ready"
     },
@@ -211,7 +220,8 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-ai-901"
+        "prep-ai-901",
+        "free-how-ai-works"
       ]
     },
     "c00d39d1271d8c1fd4cd11343411ebb3a641c95f4380c13cf23204e3b1844604": {
@@ -224,7 +234,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "prep-aif-c01",
-        "prep-ai-901"
+        "prep-ai-901",
+        "free-how-ai-works",
+        "free-prompt-starter"
       ],
       "status": "ready"
     },
@@ -238,7 +250,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "prep-aif-c01",
-        "prep-ai-901"
+        "prep-ai-901",
+        "free-how-ai-works",
+        "free-prompt-starter"
       ]
     },
     "f02a2341cf282519535d498c57ef25db59a813d9190092e29bd59d251f982576": {
@@ -250,7 +264,9 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "free-rag-explained",
+        "free-how-ai-works"
       ],
       "status": "ready"
     },
@@ -263,7 +279,9 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "free-rag-explained",
+        "free-how-ai-works"
       ]
     },
     "c398f47c5db0028390b50992899d503b421b39d683bc63ac5dd1f12399f2bd0a": {
@@ -274,7 +292,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "free-rag-explained"
       ],
       "status": "ready"
     },
@@ -286,7 +305,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "free-rag-explained"
       ]
     },
     "19a4494f73bbb7f3637f13d4e78739f349757db24247a86dd0f93313e8157cc7": {
@@ -298,7 +318,9 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "free-rag-explained",
+        "free-how-ai-works"
       ],
       "status": "ready"
     },
@@ -311,7 +333,9 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "free-rag-explained",
+        "free-how-ai-works"
       ]
     },
     "5f971a924c8a90ec1e1cc964f3fe150f9c1f3ebfe51a534b27751e575ee460dc": {
@@ -323,7 +347,8 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-aip-c01"
+        "prep-aip-c01",
+        "free-rag-explained"
       ],
       "status": "ready"
     },
@@ -336,7 +361,8 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-aip-c01"
+        "prep-aip-c01",
+        "free-rag-explained"
       ]
     },
     "85dc5915e8247c17ef5c9c58da0ba786e79fb40e5c995e2409689e0d53977741": {
@@ -347,7 +373,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "free-rag-explained"
       ],
       "status": "ready"
     },
@@ -359,7 +386,8 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "free-rag-explained"
       ]
     },
     "7c1f0a00a2be36f34d0d2ccc8bdfb6b1aea66f208ed1727a2a87eb2d575e17c4": {
@@ -394,7 +422,8 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "free-agents-mcp"
       ],
       "status": "ready"
     },
@@ -407,7 +436,8 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "free-agents-mcp"
       ]
     },
     "740fcd8ea8ed17cb5e95c18d6d7d3994aef9a78a61f2fb73e8179fbb1d5d4e95": {
@@ -419,7 +449,8 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "free-agents-mcp"
       ],
       "status": "ready"
     },
@@ -432,7 +463,8 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "free-agents-mcp"
       ]
     },
     "def0dad5315f77c3188561ac59eced56d91af0a297c728b4bbb505dbe6324484": {
@@ -444,7 +476,8 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "free-agents-mcp"
       ]
     },
     "13c3dbda452f880091b7eceaca33d686bfef2a9f53c923836b60b8daa42b5607": {
@@ -457,7 +490,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-agents-mcp"
       ],
       "status": "ready"
     },
@@ -471,7 +505,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-agents-mcp"
       ]
     },
     "4807fd9ca3d52e9a2ab861d6d855db3762ca986fb3591ad2282b64062b950250": {
@@ -488,7 +523,8 @@
         "aiops-aws",
         "aiops-azure",
         "prep-aif-c01",
-        "cicd-gitops-masterclass"
+        "cicd-gitops-masterclass",
+        "free-agents-mcp"
       ],
       "status": "ready"
     },
@@ -506,7 +542,8 @@
         "aiops-aws",
         "aiops-azure",
         "prep-aif-c01",
-        "cicd-gitops-masterclass"
+        "cicd-gitops-masterclass",
+        "free-agents-mcp"
       ]
     },
     "2cf31ba3c4218f969f6a46de3f8437c5433290edac14f2dbff0c6d8139932ea8": {
@@ -547,7 +584,8 @@
         "ai-for-devops-azure",
         "aiops-aws",
         "aiops-azure",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "free-ai-in-production"
       ],
       "status": "ready"
     },
@@ -562,7 +600,8 @@
         "ai-for-devops-azure",
         "aiops-aws",
         "aiops-azure",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "free-ai-in-production"
       ]
     },
     "2f7cf604765fbfd4b17d58001bf1fee20b6aaa2631f308f7dbebc6797dc7856d": {
@@ -602,7 +641,8 @@
         "devsecops-aws",
         "devsecops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-ai-in-production"
       ],
       "status": "ready"
     },
@@ -618,7 +658,8 @@
         "devsecops-aws",
         "devsecops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-ai-in-production"
       ]
     },
     "533bbf7bb37aaeb6469f38711fa7964a846c0a8b71519d4ef9bcfbbbe85a1467": {
@@ -700,7 +741,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "agents-cli",
-        "bash-python-automation-masterclass"
+        "bash-python-automation-masterclass",
+        "free-prompt-starter"
       ],
       "status": "ready"
     },
@@ -714,7 +756,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "agents-cli",
-        "bash-python-automation-masterclass"
+        "bash-python-automation-masterclass",
+        "free-prompt-starter"
       ]
     },
     "bbe8ccf0d19672d25d780568daa34ef4f54c0a3ee7166665db475ef58a87caff": {
@@ -912,7 +955,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-rag-explained"
       ],
       "status": "ready"
     },
@@ -925,7 +969,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-rag-explained"
       ]
     },
     "fb88551eaaed70221dce326fadaaf9eac67038a8799a71f26badb7f83e93155e": {
@@ -1075,7 +1120,8 @@
       "courses": [
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "kubernetes-masterclass"
+        "kubernetes-masterclass",
+        "free-agents-mcp"
       ],
       "status": "ready"
     },
@@ -1087,7 +1133,8 @@
       "courses": [
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "kubernetes-masterclass"
+        "kubernetes-masterclass",
+        "free-agents-mcp"
       ]
     },
     "c0fd399ce3fd3206e23409cccb70edac173b932b85b15bffb587c79e326f36ce": {
@@ -1129,7 +1176,8 @@
       "at": "2026-11-27T06:58:18.680Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "free-agents-mcp"
       ],
       "status": "ready"
     },
@@ -1140,7 +1188,8 @@
       "at": "2026-11-27T06:58:19.955Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "free-agents-mcp"
       ]
     },
     "0ed995a31f4d0461dedce27dd992b90075f7fb49bf1dd7d3c446b4307ed4ef20": {
@@ -1189,7 +1238,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-ai-in-production"
       ],
       "status": "ready"
     },
@@ -1202,7 +1252,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-ai-in-production"
       ]
     },
     "bbcfb3687adea99fcb52d59f206afa4c85d412483dc048c6a81a8e0811963c78": {
@@ -1214,7 +1265,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-rag-explained"
       ],
       "status": "ready"
     },
@@ -1227,7 +1279,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-rag-explained"
       ]
     },
     "bcf79e95b624063084e39f151e51558bcdbd8affd5d4c72ab5fc69a1430a0adc": {
@@ -1910,7 +1963,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-ai-in-production"
       ],
       "status": "ready"
     },
@@ -1923,7 +1977,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-ai-in-production"
       ]
     },
     "811fefbbadec76d194139411ed0d5ea9a90f8ce806bc781a947647a2d9ec9221": {
@@ -1954,7 +2009,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-ai-in-production"
       ],
       "status": "ready"
     },
@@ -1967,7 +2023,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-ai-in-production"
       ]
     },
     "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503": {
@@ -1980,7 +2037,8 @@
         "ai-for-devops-azure",
         "intro-ai-for-devops",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-ai-in-production"
       ]
     },
     "d844b93e45179928e7ac34cc65da7810fb5f216e7f3eb76edcc3a79a2ddfe754": {
@@ -2732,7 +2790,8 @@
       "courses": [
         "intro-ai-for-devops",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-ai-in-production"
       ],
       "status": "ready"
     },
@@ -2744,7 +2803,8 @@
       "courses": [
         "intro-ai-for-devops",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-ai-in-production"
       ]
     },
     "60c412129d69c484da92184e8fe2ad8b2cf973a74bd3659eb882f380e142675c": {
@@ -5409,7 +5469,8 @@
       "name": "prompting-rag-fine-tuning-or-pre-training-what-each-costs.mp4",
       "at": "2026-12-02T13:11:00.256Z",
       "courses": [
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "free-rag-explained"
       ],
       "status": "ready"
     },
@@ -5419,7 +5480,8 @@
       "name": "prompting-rag-fine-tuning-or-pre-training-what-each-costs-slides.pdf",
       "at": "2026-12-02T13:11:01.378Z",
       "courses": [
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "free-rag-explained"
       ]
     },
     "40bf039f5e50947e844ff2cdd9677d59ec593159ef18d9a403dea7ce4b33a384": {
@@ -6489,7 +6551,8 @@
       "at": "2026-12-04T03:50:13.948Z",
       "courses": [
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-agents-mcp"
       ],
       "status": "ready"
     },
@@ -6500,7 +6563,8 @@
       "at": "2026-12-04T03:50:15.551Z",
       "courses": [
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-agents-mcp"
       ]
     },
     "5b6fc2252b4a80775c72677548e6d5b50c62f7438b86030ffdcb2cf402168752": {
@@ -6510,7 +6574,8 @@
       "at": "2026-12-04T03:50:38.594Z",
       "courses": [
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-agents-mcp"
       ],
       "status": "ready"
     },
@@ -6521,7 +6586,8 @@
       "at": "2026-12-04T03:50:39.725Z",
       "courses": [
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-agents-mcp"
       ]
     },
     "fe6ecc8a60b0b094c69de666faae700becbb93006248fd6c4c3973544b95d841": {
@@ -6531,7 +6597,8 @@
       "at": "2026-12-04T03:50:59.006Z",
       "courses": [
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-ai-in-production"
       ],
       "status": "ready"
     },
@@ -6542,7 +6609,8 @@
       "at": "2026-12-04T03:51:00.078Z",
       "courses": [
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-ai-in-production"
       ]
     },
     "4cd1e69571c796a96261baa8fffdf582336221f46d7a7460c58d988df0e58a13": {
@@ -7219,7 +7287,8 @@
       "at": "2026-12-04T11:01:14.526Z",
       "courses": [
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-ai-in-production"
       ],
       "status": "ready"
     },
@@ -7230,7 +7299,8 @@
       "at": "2026-12-04T11:01:15.771Z",
       "courses": [
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-ai-in-production"
       ]
     },
     "1568d9c1ce37a5194f1ae3ff06a9bda9a5e141d1591832b982002772882bb885": {
@@ -7807,7 +7877,8 @@
         "devsecops-aws",
         "devsecops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-ai-in-production"
       ],
       "status": "ready"
     },
@@ -7820,7 +7891,8 @@
         "devsecops-aws",
         "devsecops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-ai-in-production"
       ]
     },
     "109d57318786568c0863da7ef7d00ad46f16c35e12d3a14a4a70d02b1f4aa64f": {
@@ -8135,7 +8207,7 @@
       "courses": [
         "free-agents-mcp"
       ],
-      "status": "processing"
+      "status": "ready"
     },
     "d3701a268bbb5672cc76ca689ff995fc1c515a3ef0780d3bdc89ec87b50815fa": {
       "kind": "video",
@@ -8145,7 +8217,7 @@
       "courses": [
         "free-rag-explained"
       ],
-      "status": "processing"
+      "status": "ready"
     },
     "07290d7bb2691c93323d52f5f346836548b352d0a7f03cd65c919d8b88bbccef": {
       "kind": "video",
@@ -8155,7 +8227,17 @@
       "courses": [
         "free-how-ai-works"
       ],
-      "status": "processing"
+      "status": "ready"
+    },
+    "58e59abc2360092f203caa9ad13bbb63e4c5bcedf376791e945b206f6ef37754": {
+      "kind": "video",
+      "assetId": "91e942a0-fc69-40e0-8f6b-1b63ad406de0",
+      "name": "myth-ai-knows-everything.mp4",
+      "at": "2026-12-07T17:15:28.761Z",
+      "courses": [
+        "free-how-ai-works"
+      ],
+      "status": "ready"
     }
   }
 }

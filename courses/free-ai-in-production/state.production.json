@@ -1,12 +1,69 @@
 {
   "sections": {
-    "Running AI, not just building it": "a2dda832-d55b-40fa-a685-6a7b7dd027ef"
+    "Running AI, not just building it": "a2dda832-d55b-40fa-a685-6a7b7dd027ef",
+    "Day to day": "84ae2e3c-b34a-47a4-8c2e-49df48b961a3",
+    "Security and operations": "cda054f4-4e50-4352-88fb-752be2beeeae"
   },
   "lessons": {
-    "89-free-ai-production/00-fap-welcome": "fe6c602a-ef41-4e4c-92b9-0996eba78780"
+    "89-free-ai-production/00-fap-welcome": "fe6c602a-ef41-4e4c-92b9-0996eba78780",
+    "26-llmops/01-llmops-01-five-disciplines": "8aa12689-8287-449e-988f-64af071cc93b",
+    "26-llmops/02-llmops-02-lifecycle": "8fbe99be-f490-4e66-9251-d7a4fd562e8e",
+    "26-llmops/03-llmops-03-why-llmops": "9ef4b1c5-486b-43ba-898b-19d4c8452179",
+    "08-ai-production/19-r1-llmops-day-to-day": "8facae3d-e100-4c08-80ee-261fb6b576b5",
+    "08-ai-production/21-r8-managed-or-self-hosted": "88c800f4-2e5c-4ed3-96c8-b23ff562c5a5",
+    "02-ai-foundations/12-tm12-operating-securing": "7c7d22cc-f463-40dc-b9bf-ff0d09902a20",
+    "40-devsecops-shared/151-dso-owasp-llm": "a7859874-5b60-4815-b0f7-1448d19c626e",
+    "43-aiops-shared/31-aio-aiops-intro": "275a5c51-cc34-4cce-b9e2-5c65b1af28b4",
+    "43-aiops-shared/36-aio-mlops-vs-llmops": "566e831f-5967-4a26-97d2-0c0a5cd0a1fe",
+    "89-free-ai-production/99-fap-continue-learning": "0ce6f5da-6f33-4f1c-8bfc-a6364a04177b"
   },
-  "quizzes": {},
+  "quizzes": {
+    "26-llmops/01-llmops-01-five-disciplines": "846cfa18-ad17-47e7-be1b-5472dbd65c2a",
+    "26-llmops/02-llmops-02-lifecycle": "463c176a-bb26-46a0-b673-c431e2af3020",
+    "26-llmops/03-llmops-03-why-llmops": "2d248cc3-d986-40c5-9188-1ec2c2859497",
+    "08-ai-production/19-r1-llmops-day-to-day": "9a33340d-5b24-4865-bbcd-c7f3e2330cae",
+    "08-ai-production/21-r8-managed-or-self-hosted": "cf4025da-4218-4dd9-8131-ea905817f3fd",
+    "02-ai-foundations/12-tm12-operating-securing": "9553e0da-913c-44ff-9f9f-0cd9a4933026",
+    "40-devsecops-shared/151-dso-owasp-llm": "8c77c6f6-8e81-4f52-b255-10ee1d61b979",
+    "43-aiops-shared/31-aio-aiops-intro": "491529fa-897a-4006-8c98-18cf69a40767",
+    "43-aiops-shared/36-aio-mlops-vs-llmops": "1f00238c-d19f-4f55-afec-e253ea67d6cb"
+  },
   "articles": {},
   "files": {},
-  "courseId": "d1638200-d92b-4873-b1a3-d806762dc2eb"
+  "courseId": "d1638200-d92b-4873-b1a3-d806762dc2eb",
+  "captions": {
+    "fc67c806-ae75-47d9-ab1a-3027f775f624": "68cde47120941ab29606b8ac1d5717083734700e4c27007bf999354ff89c6e2f",
+    "0c47d2f6-d923-44f0-8ce5-a87aaacee8ce": "07493880322cbf8e0227fe5131b9256763229c40e6ab7db9d385ed72321d0f03",
+    "1b59df78-8ceb-415c-8777-d2d6768a1d82": "a4774f8708e44a5bbd150bd92c20e7bbbf51276b6cb6cceb02199b0c09ae6558",
+    "bbadefaa-dc6b-4090-a2b4-97b1c7a622c9": "f1de62832cfc50d897c5414881eb82cd6a0ad50da2c092c385143187fba4ec31",
+    "082edfed-907f-4b38-911b-13e317c43c56": "19323b5bc6e143ff97b25e2e5c615ceda1648ca347c38587496548b9add5e754",
+    "b743ec1c-1315-40a7-9014-1f62e5e05044": "d85eacfccb6cace33547afafe68fcd8fafbefa7d655f651c18eefce0c0387193",
+    "28adb838-d8dc-4e90-bf64-5506793bd17d": "01e6a48cde8835930646b2a09a15a9e2d1ff587f37ce03ef5b6225601c9b7398",
+    "88e038a1-adee-4b3d-a08d-ac33e4eb159b": "37254fc42f15f2ce550c1be035c849c0938abf296507a27d0acb8efef8d81ee1",
+    "f222a60a-d1a5-48a5-a7d5-870ded025fd3": "3505a0720037807411e9126e7dc9d29e0b946b48a25c978b331a6366d78e26c5"
+  },
+  "resources": {
+    "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
+    "26-llmops/02-llmops-02-lifecycle#slides": "c138a6ab6d7b3be97434bdc1a3c911fcaa73867b267608f81c04c486073bb01d",
+    "26-llmops/02-llmops-02-lifecycle#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503",
+    "26-llmops/03-llmops-03-why-llmops#slides": "6b2c6e5b0df9d502da42350b445018e7e41db8b64dcf4d9e2f8a05eea59952ca",
+    "26-llmops/03-llmops-03-why-llmops#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503",
+    "08-ai-production/19-r1-llmops-day-to-day#slides": "ffedeb00f42f880a2bda737618023c1f489f47e67ac9ef133be313174fcebb66",
+    "08-ai-production/21-r8-managed-or-self-hosted#slides": "e38d41a6ea21418d2b7a914ac0013be6ce15c1ff65abcb3c3cde45511e670f31",
+    "02-ai-foundations/12-tm12-operating-securing#slides": "4f2de30a6b640a739ed1336f69d6fa0610d85e530adc49bbbae4f30d0f3e4993",
+    "40-devsecops-shared/151-dso-owasp-llm#slides": "066133c0ae20cbb5fc50a8387fcf33b27205f5c0a4828f891ca114d277121d51",
+    "43-aiops-shared/31-aio-aiops-intro#slides": "de986f3050e23eb39381b830cf0bbd6cc2c19aea93a1d88c80274d7702f589ae",
+    "43-aiops-shared/36-aio-mlops-vs-llmops#slides": "f6abf18c9a3a9e61b696bd4bfce8eca1c7c63b6ff6aa07e015c23c06f739b026"
+  },
+  "quizFiles": {
+    "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
+    "26-llmops/02-llmops-02-lifecycle": "cda8cabad64c684656d48032c88dbfd3716773452a1685e6789632576c0f0949",
+    "26-llmops/03-llmops-03-why-llmops": "dcff36f74ae10eac0008ee87d79b7f2d42c438ae080d225a90becf65fba9e796",
+    "08-ai-production/19-r1-llmops-day-to-day": "c4e1a7a31ab96744c627e27f8d6ea27b12ce8268e73cf2abb2655a77d5fb577e",
+    "08-ai-production/21-r8-managed-or-self-hosted": "987696f5dc3f755f573b838ba8e27d9ba82a9c6f9ba88a12e2ad3cd99dcdbc6d",
+    "02-ai-foundations/12-tm12-operating-securing": "2aceada9e6d3d163d3d3ed805480b0c826134615c8d82f186c601808f5829a45",
+    "40-devsecops-shared/151-dso-owasp-llm": "94fd3640f1c44bc741734f0157edd40a4e0caf286bc8c30b0f1f560974a0b5ce",
+    "43-aiops-shared/31-aio-aiops-intro": "003d13a997b310c7a295c5b712c85415f13ba96ac582ef9755e59a361fbe11cf",
+    "43-aiops-shared/36-aio-mlops-vs-llmops": "6f96eb6a71adc99babaab2cd72a270b6d11f588ade210edb53c1dc2d3dde695e"
+  }
 }

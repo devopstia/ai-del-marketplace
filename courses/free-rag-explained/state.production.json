@@ -1,12 +1,32 @@
 {
   "sections": {
-    "Why AI needs your documents": "005514cb-157c-4ca9-a7e2-1d0cbf2da069"
+    "Why AI needs your documents": "005514cb-157c-4ca9-a7e2-1d0cbf2da069",
+    "How RAG works": "8a1d8098-c7df-49b2-9ab7-c764de694f5c",
+    "RAG in the real world": "2fdff45e-93c1-4918-b6b1-e1748276e7dc"
   },
   "lessons": {
     "88-free-rag/00-far-welcome": "ba50e4cd-862d-496c-a4ba-1b81b70f1db2",
-    "social/what-is-rag": "8dd580ca-3c52-4894-9cac-7eb3757dd448"
+    "social/what-is-rag": "8dd580ca-3c52-4894-9cac-7eb3757dd448",
+    "02-ai-foundations/05-tm5-answer-quality": "025457a4-d148-41d3-8420-94ab995f2f19",
+    "02-ai-foundations/06-tm6-rag-words-preparing": "777f9a6e-fd03-4d5a-a349-60e8cbf1b36c",
+    "02-ai-foundations/07-tm7-embeddings-vectors": "2bc596bf-4749-427e-90fc-1560bf6ade2e",
+    "02-ai-foundations/08-tm8-rag-search-answer": "55855d00-46fb-4569-8bd4-9b167a6a5694",
+    "02-ai-foundations/09-tm9-where-data-lives": "b58ff54d-3df3-4cae-a457-b3b42d4b05e4",
+    "07-building-rag/20-r7-one-architecture-three-implementations": "9c84ce8c-f98f-4c9d-b50a-fb86283ecd52",
+    "46-prep-aif-c01/14-paif-customization-costs": "aba4b608-ee1c-47c1-b70a-878a5d734758",
+    "08-ai-production/20-r6-who-builds-who-runs": "b1bbc6a5-0cc9-4e84-9b0c-309e8d268f48",
+    "88-free-rag/99-far-continue-learning": "808d455d-68e8-484d-8975-ec71f6338f0e"
   },
-  "quizzes": {},
+  "quizzes": {
+    "02-ai-foundations/05-tm5-answer-quality": "f9e38cbb-5c8e-48e3-8059-660fd5d4273f",
+    "02-ai-foundations/06-tm6-rag-words-preparing": "699b06d5-4d14-4934-9ed8-8a2dc2b9d849",
+    "02-ai-foundations/07-tm7-embeddings-vectors": "0f452289-4150-41a2-9150-0b41c868d39a",
+    "02-ai-foundations/08-tm8-rag-search-answer": "900ab825-0d97-42c0-af8a-87394c3d7ebe",
+    "02-ai-foundations/09-tm9-where-data-lives": "cc8fc6f7-ff67-4ece-a7e2-603eef49fa9a",
+    "07-building-rag/20-r7-one-architecture-three-implementations": "1cb12e44-d68a-4482-b208-56423bb197c6",
+    "46-prep-aif-c01/14-paif-customization-costs": "b931377c-b429-4f0e-8f84-856e6dda4b6c",
+    "08-ai-production/20-r6-who-builds-who-runs": "04760471-bdcb-4f9d-bb80-f2ca96530232"
+  },
   "articles": {},
   "files": {
     "d3701a268bbb5672cc76ca689ff995fc1c515a3ef0780d3bdc89ec87b50815fa": {
@@ -16,5 +36,35 @@
       "at": "2026-12-07T17:13:18.701Z"
     }
   },
-  "courseId": "04c8a927-3766-4462-96ad-a67bbe14c30d"
+  "courseId": "04c8a927-3766-4462-96ad-a67bbe14c30d",
+  "captions": {
+    "ae6a8932-2d22-414c-9a02-302345195b01": "5c856c9d68788020f2c5ed9487e384a76f57a18c16caadcd80478c36c185aa7b",
+    "099da352-dcc7-4c6f-acbb-045beec0db33": "1ba453ae51be1fb93dca3f4736be4ed60f95d5309ad44eede6bafee20fd8da22",
+    "fd6ea384-6da6-42ae-827f-58b2837e1c04": "19f340f3313312ebb8952d8ae46f0730ab9937f2d8a64f55c45b1e844cc2d104",
+    "a1cece0d-3b69-4e18-b755-d8bc44ecdb36": "71c817c5c5cab6badd5a11c5ef99f30144770bca13ff0051ab1e53b95fd50b00",
+    "aa5fcd0b-9f57-4efe-a3d4-8172adfd66f8": "173a6dca212c2a25e60842066caac60a48842b3c96eea1dd7803d26ad1bf3045",
+    "b536f9a6-5dba-4f59-8abb-641680611ad9": "189f916f5dacb5bb752e43559675cf289c1da369ea828bc493a45b153acd31f4",
+    "800d43ad-e507-4ff3-bfd5-e0810ed4d7ef": "6c3352ede216e871bb8abdf18c988f66de87f247c40877f6377beaf1eb9c0a26",
+    "0d5e450d-230d-4b23-a8a8-3072ec49420a": "e2206d7c474ad2f961d5dc9cac2f6f14bfb86a8469482f735800725196775084"
+  },
+  "resources": {
+    "02-ai-foundations/05-tm5-answer-quality#slides": "dc174e86fd53665693fdbd6af4ac9b297be3ca855aa50f001a57ceddae77624e",
+    "02-ai-foundations/06-tm6-rag-words-preparing#slides": "00cdcbd30ca68a9395fc3e22b1296fc901aff5e43c00d5639c4cb14b008f0fc4",
+    "02-ai-foundations/07-tm7-embeddings-vectors#slides": "03d5204823a145071b66cfc47a370bb73792b1d18234d42c804885ef204dc35e",
+    "02-ai-foundations/08-tm8-rag-search-answer#slides": "c0060c665d6ff40d1ed610d0edf87332006336001a3f22cd2c84e75a4e88623d",
+    "02-ai-foundations/09-tm9-where-data-lives#slides": "c4e3d573143dee99b70a5e2767e01eb26a50d316412aabb23ae173e04ab8e2b3",
+    "07-building-rag/20-r7-one-architecture-three-implementations#slides": "2ae8f4b4d8b19a88601d8595bf59a6a374616992b3ebf0db2e43756f258714e2",
+    "46-prep-aif-c01/14-paif-customization-costs#slides": "affa7fcc08cda59723e44aee2665933a2db27405c4d267b9f092424ae2ef732c",
+    "08-ai-production/20-r6-who-builds-who-runs#slides": "0ee32539219e6814f8124ba2cae784b8ce43e2377377fde3cec9375c8c214c7e"
+  },
+  "quizFiles": {
+    "02-ai-foundations/05-tm5-answer-quality": "2702711e1093157415ec36d61f91c226bca117fa61b89647dca315163a9f34ea",
+    "02-ai-foundations/06-tm6-rag-words-preparing": "a54ad79f23125ab67293d04ec75f4214cbc9028bce5dc57b129f9907687b21ce",
+    "02-ai-foundations/07-tm7-embeddings-vectors": "d9130d19803834677840b9526434905de1f4945b48c30534fe556670f7336793",
+    "02-ai-foundations/08-tm8-rag-search-answer": "9a698c1a6a154d1033a4bb07bba4d2dce991c203b1087913ee52d112fcdd8802",
+    "02-ai-foundations/09-tm9-where-data-lives": "9591680962cd20a44c8f7699219df42093311a4a817696f274f652c3c11f9e27",
+    "07-building-rag/20-r7-one-architecture-three-implementations": "72efaaefe9f822dd0cb4ee018ff4e67b370220b13d3af5266b1dbbfedd888c68",
+    "46-prep-aif-c01/14-paif-customization-costs": "cf6eb3f2663bf7ca23083aedbdb4485c73661669b12c1493095a8f70e36e9e73",
+    "08-ai-production/20-r6-who-builds-who-runs": "019f1be0970e24e70180be5e6ae1965de8a77e63f67058d46908b185faf90688"
+  }
 }
