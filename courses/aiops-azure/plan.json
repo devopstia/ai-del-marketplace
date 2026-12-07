@@ -743,7 +743,7 @@
           "title": "Azure Machine Learning for DevOps engineers: pipelines, registry, monitoring",
           "summary": "Know the managed MLOps building blocks. Console tour with costs.",
           "short": "Azure Machine Learning for DevOps engineers",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "45-aiops-azure/12-aiz-cloud-registry-lab",
