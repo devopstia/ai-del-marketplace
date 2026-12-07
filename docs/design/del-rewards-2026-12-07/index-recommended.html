@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DEL Rewards</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Inter+Tight:wght@400;500;600;700&family=Schibsted+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--paper:#0c0f22;--surface:#141834;--surface-2:#1b2042;--line:#262c52;--line-2:#363d6b;--ink:#e8eaf7;--ink-2:#c9cce3;--muted:#9599b8;--violet:#9d8fff;--violet-soft:#241f55;--mint:#3fcf92;--mint-soft:#10352a;--rose:#ff7d93;--rose-soft:#3a1828;--sky:#7fd2f6;--sky-soft:#10304a;--amber:#f2c46d;--amber-soft:#352a12;--on-violet:#0c0f22;--bar:#0a0d1d}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]){color-scheme:light;--paper:#f4f5fa;--surface:#ffffff;--surface-2:#eceef6;--line:#d9dceb;--line-2:#c4c8dc;--ink:#141833;--ink-2:#2d3252;--muted:#5a6079;--violet:#4f3fb0;--violet-soft:#e9e6fb;--mint:#0b6b45;--mint-soft:#dcf3e8;--rose:#ad2c45;--rose-soft:#fbe3e8;--sky:#0b6d9e;--sky-soft:#ddeff8;--amber:#7f5300;--amber-soft:#fbf0d9;--on-violet:#ffffff;--bar:#e6e8f2}}
+:root[data-theme="light"]{color-scheme:light;--paper:#f4f5fa;--surface:#ffffff;--surface-2:#eceef6;--line:#d9dceb;--line-2:#c4c8dc;--ink:#141833;--ink-2:#2d3252;--muted:#5a6079;--violet:#4f3fb0;--violet-soft:#e9e6fb;--mint:#0b6b45;--mint-soft:#dcf3e8;--rose:#ad2c45;--rose-soft:#fbe3e8;--sky:#0b6d9e;--sky-soft:#ddeff8;--amber:#7f5300;--amber-soft:#fbf0d9;--on-violet:#ffffff;--bar:#e6e8f2}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Atkinson Hyperlegible Next",system-ui,sans-serif;font-size:16px;line-height:1.55;overflow-x:hidden}
+h1,h2,h3,h4{font-family:"Schibsted Grotesk",system-ui,sans-serif;font-weight:700;line-height:1.2;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(26px,3vw,34px);font-weight:800}
+h2{font-size:21px}
+h3{font-size:17px}
+p{margin:0}
+.n,input.n,.num{font-family:"Inter Tight",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--violet)}
+.gut{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--violet);outline-offset:2px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.muted{color:var(--muted)}.ink2{color:var(--ink-2)}.small{font-size:14px}.tiny{font-size:13px}
+.stack>*+*{margin-top:14px}.stack-l>*+*{margin-top:28px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.between{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:8px 16px;border-radius:10px;border:1px solid var(--line-2);background:var(--surface);color:var(--ink);font-weight:600;cursor:pointer;text-decoration:none;font-size:15px;line-height:1.2}
+.btn:hover{border-color:var(--violet)}
+.btn.primary{background:var(--violet);border-color:var(--violet);color:var(--on-violet)}
+.btn.primary:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent}
+.btn.danger{color:var(--rose);border-color:var(--rose)}
+.btn.sm{min-height:34px;padding:5px 12px;font-size:14px;border-radius:8px}
+.btn[disabled],.btn[aria-disabled="true"]{opacity:.55;cursor:not-allowed;filter:none}
+.link{background:none;border:0;padding:0;color:var(--violet);font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.tag{display:inline-block;padding:2px 9px;border-radius:999px;font-size:13px;font-weight:600;background:var(--surface-2);color:var(--ink-2);white-space:nowrap;line-height:1.5}
+.tag.v{background:var(--violet-soft);color:var(--violet)}.tag.m{background:var(--mint-soft);color:var(--mint)}.tag.r{background:var(--rose-soft);color:var(--rose)}.tag.s{background:var(--sky-soft);color:var(--sky)}.tag.a{background:var(--amber-soft);color:var(--amber)}
+.demo-tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--amber);border:1px solid var(--amber);border-radius:6px;padding:1px 7px;vertical-align:middle}
+label.f{display:block;font-weight:600;font-size:14px;margin-bottom:6px}
+.inp{width:100%;min-height:42px;padding:8px 12px;border-radius:9px;border:1px solid var(--line-2);background:var(--paper);color:var(--ink);font-size:16px}
+.inp:focus{border-color:var(--violet)}
+textarea.inp{min-height:84px;resize:vertical}
+select.inp{appearance:auto}
+.inp.sm{min-height:36px;padding:5px 9px;font-size:15px}
+.err{color:var(--rose);font-size:14px;margin-top:6px}
+.ok{color:var(--mint)}
+.hint{font-size:14px;color:var(--muted);margin-top:6px}
+.note{border-left:3px solid var(--violet);background:var(--violet-soft);padding:12px 14px;border-radius:0 10px 10px 0;color:var(--ink)}
+.note.warn{border-color:var(--amber);background:var(--amber-soft)}
+.note.bad{border-color:var(--rose);background:var(--rose-soft)}
+.note.good{border-color:var(--mint);background:var(--mint-soft)}
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:700;white-space:nowrap;background:var(--surface-2)}
+tr:last-child td{border-bottom:0}
+td.r,th.r{text-align:right}
+td.nw{white-space:nowrap}
+.sw{position:relative;display:inline-flex;align-items:center;gap:10px;cursor:pointer;font-weight:600;font-size:15px}
+.sw input{position:absolute;opacity:0;width:1px;height:1px}
+.sw .tr{width:40px;height:24px;border-radius:12px;background:var(--line-2);position:relative;flex:none;transition:background .15s}
+.sw .tr::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:var(--surface);box-shadow:0 1px 2px rgba(0,0,0,.3);transition:transform .15s}
+.sw input:checked+.tr{background:var(--mint)}
+.sw input:checked+.tr::after{transform:translateX(16px)}
+.sw input:focus-visible+.tr{outline:2px solid var(--violet);outline-offset:2px}
+.seg{display:inline-flex;border:1px solid var(--line-2);border-radius:10px;overflow:hidden;flex-wrap:wrap}
+.seg button{border:0;background:transparent;padding:7px 12px;cursor:pointer;font-weight:600;font-size:14px;color:var(--ink-2);min-height:36px}
+.seg button+button{border-left:1px solid var(--line-2)}
+.seg button[aria-pressed="true"]{background:var(--violet);color:var(--on-violet)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.kpi{padding:14px 16px 14px 0}
+.kpi+.kpi{padding-left:16px;border-left:1px solid var(--line)}
+.kpi .l{font-size:13.5px;color:var(--muted);font-weight:600}
+.kpi .v{font-family:"Inter Tight",sans-serif;font-variant-numeric:tabular-nums;font-size:26px;font-weight:600;line-height:1.25;margin-top:2px}
+.kpi .s{font-size:13px;color:var(--muted)}
+.bar{height:8px;border-radius:4px;background:var(--bar);overflow:hidden}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,var(--violet),var(--sky));border-radius:4px}
+.cover{container-type:inline-size;position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#0c0f22;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:10%;flex:none}
+.cover::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 32%,var(--g) 0,transparent 58%);opacity:.55}
+.cover::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:18px 18px;-webkit-mask-image:linear-gradient(90deg,transparent,#000);mask-image:linear-gradient(90deg,transparent,#000)}
+.cover b{position:relative;z-index:1;font-family:"Schibsted Grotesk",sans-serif;font-weight:700;line-height:1.15;font-size:clamp(11px,7.2cqi,26px);text-shadow:0 1px 2px rgba(0,0,0,.4)}
+.cover .rule{position:relative;z-index:1;display:block;width:22%;height:3px;border-radius:2px;background:var(--g);margin-top:6px}
+.cover .ft{position:absolute;z-index:1;top:8%;left:10%;font-size:10px;font-weight:700;letter-spacing:.06em;background:#fff;color:#0c0f22;border-radius:4px;padding:1px 5px}
+@container (max-width:180px){.cover .ft{display:none}}
+.cover.lg b{font-size:clamp(18px,6cqi,34px)}
+.dl{display:grid;grid-template-columns:minmax(120px,auto) 1fr;gap:0;border-top:1px solid var(--line)}
+.dl dt,.dl dd{margin:0;padding:10px 0;border-bottom:1px solid var(--line)}
+.dl dt{color:var(--muted);font-weight:600;padding-right:16px}
+.dl dd{text-align:right;font-weight:600}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.grid2>*,.cdet>*,.hero>*{min-width:0}
+@media (max-width:820px){.grid2{grid-template-columns:minmax(0,1fr)}}
+details.faq{border-bottom:1px solid var(--line);padding:12px 0}
+details.faq summary{cursor:pointer;font-weight:700;font-family:"Schibsted Grotesk",sans-serif;list-style-position:outside}
+details.faq p{margin-top:8px;color:var(--ink-2)}
+.ph{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-end;margin-bottom:24px}
+.ph .kicker{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--violet);margin-bottom:6px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.ph .lede{color:var(--ink-2);margin-top:8px;max-width:64ch}
+.ph h1:focus{outline:none}
+.sect-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.sect-h p{color:var(--muted);font-size:14px}
+.list{border-top:1px solid var(--line)}
+.li{display:flex;gap:14px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.li .grow{flex:1 1 220px;min-width:0}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}
+.steps li{padding:18px 20px 18px 0;counter-increment:s}
+.steps li+li{padding-left:20px;border-left:1px solid var(--line)}
+.steps li::before{content:counter(s,decimal-leading-zero);font-family:"Inter Tight",sans-serif;font-weight:600;color:var(--violet);display:block;margin-bottom:6px}
+@media (max-width:760px){.steps{grid-template-columns:1fr}.steps li+li{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+.qr{width:148px;height:148px;background:#fff;border-radius:10px;padding:8px;flex:none}
+.chart text{font-family:"Inter Tight",sans-serif;font-size:11px;fill:var(--muted)}
+.chart .gl{stroke:var(--line);stroke-width:1}
+.chart .bx{fill:var(--violet)}
+.funnel .fr{display:grid;grid-template-columns:150px 1fr 70px;gap:12px;align-items:center;padding:7px 0}
+.funnel .fb{height:22px;border-radius:4px;background:var(--violet)}
+.funnel .fr:nth-child(2) .fb{opacity:.85}.funnel .fr:nth-child(3) .fb{opacity:.72}.funnel .fr:nth-child(4) .fb{opacity:.6}.funnel .fr:nth-child(5) .fb{background:var(--mint);opacity:1}
+@media (max-width:560px){.funnel .fr{grid-template-columns:100px 1fr 56px}}
+.toast{position:fixed;z-index:50;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));max-width:min(420px,calc(100vw - 32px));background:var(--ink);color:var(--paper);padding:12px 16px;border-radius:10px;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.3);transition:opacity .2s,transform .2s}
+.toast[hidden]{display:block;opacity:0;transform:translateY(8px);pointer-events:none}
+
+/* review bar */
+.rbar{background:var(--surface-2);border-bottom:1px solid var(--line);padding-top:10px;padding-bottom:10px;font-size:14px}
+.rbar .rrow{display:flex;gap:10px 16px;flex-wrap:wrap;align-items:center}
+.rbar .rl{font-weight:700;font-family:"Schibsted Grotesk",sans-serif;margin-right:4px}
+.rbar .grp{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.rbar .grp>span{color:var(--muted);font-weight:600;font-size:13px}
+.rbar .seg button{padding:5px 10px;min-height:32px;font-size:13.5px}
+.rbar .btn.sm{min-height:32px}
+.rbar .rnote{margin-top:8px;color:var(--ink-2);font-size:13.5px}
+.rbar details{margin-top:6px}
+.rbar details summary{cursor:pointer;color:var(--violet);font-weight:600;font-size:13.5px}
+.rbar details p{max-width:90ch;margin-top:6px;color:var(--ink-2)}
+
+/* logo */
+.logo{display:inline-flex;align-items:center;gap:9px;font-family:"Schibsted Grotesk",sans-serif;font-weight:800;font-size:17px;letter-spacing:-.015em;color:var(--ink);white-space:nowrap}
+.logo svg{width:38px;height:20px;flex:none}
+
+/* ---------- Design 1: Modern Learning Rewards (Student Studio sidebar) ---------- */
+.d1 .shell{display:grid;grid-template-columns:248px minmax(0,1fr);min-height:calc(100vh - 90px)}
+.d1 .side{background:var(--surface);border-right:1px solid var(--line);padding:20px 14px;display:flex;flex-direction:column;gap:18px}
+.d1 .side .ctx{font-size:12.5px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:700;padding:0 10px}
+.d1 .nav{display:flex;flex-direction:column;gap:2px}
+.d1 .nav button{all:unset;box-sizing:border-box;cursor:pointer;padding:9px 12px;border-radius:9px;color:var(--ink-2);font-weight:600;font-size:15px}
+.d1 .nav button:hover{background:var(--surface-2)}
+.d1 .nav button[aria-current="page"]{background:var(--violet-soft);color:var(--violet)}
+.d1 .nav button:focus-visible{outline:2px solid var(--violet)}
+.d1 .side .back{margin-top:auto;padding:0 10px}
+.d1 .main{padding-top:32px;padding-bottom:64px;max-width:1180px;width:100%}
+.d1 .panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+@media (max-width:900px){
+ .d1 .shell{grid-template-columns:minmax(0,1fr)}
+ .d1 .side{min-width:0}
+ .d1 .side{border-right:0;border-bottom:1px solid var(--line);padding:12px 16px;gap:10px}
+ .d1 .nav{flex-direction:row;overflow-x:auto;gap:4px;padding-bottom:4px}
+ .d1 .nav button{white-space:nowrap;flex:none}
+ .d1 .side .back,.d1 .side .ctx{display:none}
+ .d1 .main{padding-top:22px}
+}
+
+/* ---------- Design 2: Premium Student Rewards (editorial masthead) ---------- */
+.d2 .mast{border-bottom:1px solid var(--line);background:var(--paper)}
+.d2 .mtop{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 0 10px;flex-wrap:wrap;max-width:1120px;margin:0 auto}
+.d2 .mtop .ctx{font-family:"Schibsted Grotesk",sans-serif;font-weight:600;color:var(--muted);font-size:14px}
+.d2 .bal{font-family:"Inter Tight",sans-serif;font-weight:600;border:1px solid var(--line-2);border-radius:999px;padding:4px 12px;font-size:14px;cursor:pointer;background:transparent}
+.d2 .nav{display:flex;gap:2px 22px;overflow-x:auto;max-width:1120px;margin:0 auto}
+.d2 .nav button{all:unset;cursor:pointer;padding:10px 0 12px;font-weight:600;color:var(--ink-2);border-bottom:2px solid transparent;white-space:nowrap;font-size:15px}
+.d2 .nav button[aria-current="page"]{color:var(--ink);border-bottom-color:var(--violet)}
+.d2 .nav button:focus-visible{outline:2px solid var(--violet)}
+.d2 .main{padding-top:40px;padding-bottom:72px}
+.d2 .col{max-width:1120px;margin:0 auto}
+.d2 h1{font-size:clamp(28px,3.4vw,40px);letter-spacing:-.02em}
+.d2 .ph{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:30px}
+.d2 .panel{border-top:2px solid var(--ink);padding-top:16px}
+.d2 .tbl-wrap{border-radius:0;border-left:0;border-right:0;background:transparent}
+.d2 th{background:transparent}
+.d2 .btn{border-radius:999px}
+.d2 .cover{border-radius:4px}
+.d2 .kpi .v{font-size:30px}
+.meter{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center;padding:8px 0 28px;border-bottom:1px solid var(--line)}
+.meter svg{width:220px;height:220px}
+.meter .big{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:clamp(48px,7vw,76px);line-height:1;letter-spacing:-.03em}
+@media (max-width:640px){.meter{grid-template-columns:1fr;gap:16px}.meter svg{width:170px;height:170px}}
+
+/* ---------- Design 3: Community Learning Marketplace ---------- */
+.d3 .top{display:flex;gap:16px;align-items:center;padding-top:12px;padding-bottom:12px;background:var(--surface);border-bottom:1px solid var(--line);flex-wrap:wrap}
+.d3 .top .srch{flex:1 1 260px;max-width:560px;position:relative}
+.d3 .top .srch input{border-radius:999px;padding-left:38px;background:var(--surface-2);border-color:var(--line)}
+.d3 .top .srch svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--muted)}
+.d3 .pill{font-family:"Inter Tight",sans-serif;font-weight:600;background:var(--mint-soft);color:var(--mint);border-radius:999px;padding:6px 12px;font-size:14px;border:0;cursor:pointer;white-space:nowrap}
+.d3 .chips{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;border-bottom:1px solid var(--line);background:var(--paper)}
+.d3 .chips button{all:unset;cursor:pointer;white-space:nowrap;padding:6px 14px;border-radius:999px;border:1px solid var(--line-2);font-weight:600;font-size:14px;color:var(--ink-2)}
+.d3 .chips button[aria-current="page"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.d3 .chips button:focus-visible{outline:2px solid var(--violet);outline-offset:2px}
+.d3 .main{padding-top:26px;padding-bottom:64px}
+.d3 .lay{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;max-width:1400px;margin:0 auto}
+.d3 .rail{display:flex;flex-direction:column;gap:18px}
+.d3 .rail .rb{border:1px solid var(--line);border-radius:10px;padding:16px;background:var(--surface)}
+.d3 .panel{border:1px solid var(--line);border-radius:8px;padding:18px;background:var(--surface)}
+.d3 .btn{border-radius:8px}
+.d3 h1{font-size:clamp(24px,2.6vw,30px)}
+@media (max-width:1060px){.d3 .lay{grid-template-columns:1fr}.d3 .rail{order:2}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px 18px}
+.tile{display:flex;flex-direction:column;gap:8px;min-width:0}
+.tile .meta{display:flex;justify-content:space-between;gap:8px;align-items:baseline;flex-wrap:wrap}
+.feed{list-style:none;margin:0;padding:0}
+.feed li{display:flex;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.feed .dot{width:8px;height:8px;border-radius:50%;background:var(--violet);flex:none;transform:translateY(-1px)}
+
+/* catalog rows (d1/d2) */
+.crow{display:grid;grid-template-columns:150px minmax(0,1fr) auto;gap:18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.crow .pts{text-align:right;min-width:150px}
+@media (max-width:640px){.crow{grid-template-columns:110px minmax(0,1fr)}.crow .pts{grid-column:1/-1;text-align:left;display:flex;gap:10px;flex-wrap:wrap;align-items:center;min-width:0}}
+.d2 .crow{grid-template-columns:44px 140px minmax(0,1fr) auto}
+.d2 .crow .ix{font-family:"Inter Tight",sans-serif;color:var(--muted);font-weight:600}
+@media (max-width:640px){.d2 .crow{grid-template-columns:110px minmax(0,1fr)}.d2 .crow .ix{display:none}}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:center;padding-bottom:36px;border-bottom:1px solid var(--line)}
+.hero h1{font-size:clamp(34px,4.6vw,52px);letter-spacing:-.025em}
+@media (max-width:860px){.hero{grid-template-columns:1fr;gap:24px}}
+.cdet{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:36px;align-items:start}
+@media (max-width:960px){.cdet{grid-template-columns:1fr}}
+.arch-flow{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:10px;align-items:center}
+.arch-flow .box{border:1px solid var(--line-2);border-radius:10px;padding:12px;background:var(--surface);font-size:14px}
+.arch-flow .box b{display:block;font-family:"Schibsted Grotesk",sans-serif;margin-bottom:4px}
+.arch-flow .arr{color:var(--muted);font-family:"Inter Tight",sans-serif;font-size:20px}
+@media (max-width:860px){.arch-flow{grid-template-columns:1fr}.arch-flow .arr{transform:rotate(90deg);justify-self:center}}
+.homebar{display:flex;gap:14px;align-items:center;flex-wrap:wrap;justify-content:space-between;border:1px solid var(--line-2);border-radius:12px;padding:12px 16px;background:var(--surface)}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+
+<div id="app"></div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script>
+(()=>{
+'use strict';
+const KEY='del-rewards-demo-v3-d2';
+const TODAY=new Date('2026-12-07T10:00:00Z');
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=n=>Number(n).toLocaleString('en-US');
+const N=n=>`<span class="n">${fmt(n)}</span>`;
+const money=c=>'$'+(c/100).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const M=c=>`<span class="n">${money(c)}</span>`;
+const dayISO=o=>new Date(TODAY.getTime()+o*864e5).toISOString();
+const fd=d=>new Date(d).toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'});
+const fdt=d=>new Date(d).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'UTC'})+' UTC';
+let clockOffset=0; const nowISO=()=>new Date(TODAY.getTime()+(clockOffset++)*60000).toISOString();
+const rid=(p)=>p+Math.random().toString(36).slice(2,7).toUpperCase();
+
+const COURSES=[
+ {id:'aidevops',title:'AI for DevOps on AWS',g:'#9d8fff',level:'Intermediate',hours:14,cat:'AI',reg:3999,sell:3999},
+ {id:'devsecops',title:'AI-Powered DevSecOps on AWS',g:'#3fcf92',level:'Technical beginner',hours:18,cat:'Security',reg:4999,sell:4999},
+ {id:'tfazure',title:'Terraform on Azure',g:'#7fd2f6',level:'Technical beginner',hours:12,cat:'Cloud',reg:2999,sell:2999},
+ {id:'aip',title:'AWS AI Practitioner prep',g:'#f2a65a',level:'Technical beginner',hours:8,cat:'Certification',reg:1999,sell:1999},
+ {id:'k8s',title:'Kubernetes Masterclass',g:'#5fa8ff',level:'Intermediate',hours:16,cat:'Cloud',reg:4999,sell:3999,sale:'Holiday sale'},
+ {id:'n8n',title:'DevOps Automation with n8n',g:'#ff8a7a',level:'Technical beginner',hours:9,cat:'Automation',reg:2999,sell:2999},
+ {id:'agent',title:'AI Agent Engineering & Orchestration',g:'#c58cff',level:'Advanced',hours:22,cat:'AI',reg:7999,sell:7999},
+ {id:'bundle',title:'Cloud Architect Bundle',g:'#4fd1c5',level:'Intermediate',hours:48,cat:'Cloud',reg:12999,sell:12999},
+ {id:'howai',title:'How AI Works',g:'#9d8fff',level:'Absolute beginner',hours:2,cat:'AI',reg:0,sell:0,free:true},
+ {id:'k9s',title:'K9s Masterclass',g:'#7fd2f6',level:'Intermediate',hours:1.5,cat:'Cloud',reg:0,sell:0,free:true},
+ {id:'secfund',title:'Security Fundamentals',g:'#3fcf92',level:'Absolute beginner',hours:4,cat:'Security',reg:0,sell:0,free:true}
+];
+const CBY=Object.fromEntries(COURSES.map(c=>[c.id,c]));
+const EV=['reg','comp','purch','sub'];
+const RM={
+ reg:{label:'Registration',q:'Genuine new account, verified email, referral validated',freq:'Once per referred learner',hold:'Risk review'},
+ comp:{label:'Free course completion',q:'Eligible free course completed under the existing completion rules',freq:'First qualifying completion per referred learner',hold:'Risk review'},
+ purch:{label:'Premium purchase',q:'Confirmed eligible paid course purchase; refund hold cleared',freq:'First qualifying purchase per referred learner',hold:'Refund window'},
+ sub:{label:'Paid subscription',q:'First eligible paid activation; hold cleared',freq:'Once per referred learner; never renewals',hold:'Refund window'}
+};
+const DEFAULT_BANDS=[[1,1999,500],[2000,3999,750],[4000,5999,1250],[6000,7999,2000],[8000,9999,2500],[10000,14999,3750],[15000,19999,5000],[20000,null,6000]];
+const OTHERS=[
+ ['p2','Amara Okafor','a•••@example.test','DEL-Q4M7T','Nigeria',820,6],['p3','Jordan Miles','j•••@example.test','DEL-B2N8R','United States',300,9],
+ ['p4','Fatou Diallo','f•••@example.test','DEL-H3P5W','Senegal',1250,11],['p5','Kwame Mensah','k•••@example.test','DEL-R8T2V','Ghana',450,4],
+ ['p6','Priya Raman','p•••@example.test','DEL-M6C4Z','India',2100,15],['p7','Lucas Moreau','l•••@example.test','DEL-F9J1K','France',150,2],
+ ['p8','Zanele Dube','z•••@example.test','DEL-W5Y7N','South Africa',650,5],['p9','Sam Carter','s•••@example.test','DEL-T2L6Q','United States',0,0]
+];
+const EXISTING_EMAILS=['demo.student@example.test','amara@example.test','student@example.test'];
+const DEFAULT_SCREEN={visitor:'landing',student:'dashboard',admin:'overview'};
+const NAV={
+ visitor:[['landing','DEL Rewards'],['home','Homepage placement'],['register','Create account'],['terms','FAQ & terms']],
+ student:[['onboard','Welcome'],['dashboard','Dashboard'],['share','Share'],['catalog','Rewards catalog'],['history','Referral history'],['ledger','Points ledger'],['mycourses','My courses'],['terms','FAQ & terms']],
+ admin:[['overview','Overview'],['program','Program settings'],['rules','Earning rules'],['pricing','Course rewards'],['campaigns','Campaigns'],['students','Students'],['review','Referral review'],['analytics','Analytics'],['audit','Audit log']]
+};
+const CTX={visitor:'Public site',student:'Student Studio',admin:'Super Admin'};
+
+/* ---------------- state ---------------- */
+function seed(){
+ const s={v:3,design:2,role:'student',theme:null,screen:'dashboard',
+  program:{status:'enabled',earningPaused:false,redemptionPaused:false,attributionDays:30,accessMonths:12,holdDays:14,riskHours:24,expiration:false,age:'18'},
+  rules:{v:1,reg:{on:true,pts:50},comp:{on:true,pts:50},purch:{on:true,pts:100},sub:{on:true,pts:150}},
+  ruleHistory:[{v:1,at:dayISO(-60),values:'50 · 50 · 100 · 150 (all on)'}],
+  ruleDraft:null,rulePreview:false,ruleErrors:[],
+  bands:DEFAULT_BANDS.map((b,i)=>({id:'b'+(i+1),min:b[0],max:b[1],pts:b[2],status:'active'})),bandsV:1,
+  bandDraft:null,bandErrors:[],bandPreview:false,
+  basis:'regular',prices:{},courseCfg:{},
+  campaigns:[
+   {id:'c1',name:'Launch fortnight',start:'2026-12-14',end:'2026-12-28',tz:'UTC',mult:2,budget:20000,used:0,scope:['reg','comp'],status:'scheduled'},
+   {id:'c2',name:'Learn-with-a-friend month',start:'2027-02-01',end:'2027-02-28',tz:'Africa/Lagos',mult:1.5,budget:10000,used:0,scope:['comp'],status:'draft'}
+  ],
+  campErr:'',
+  people:[],learners:[],reviews:[],audit:[],redemptions:{},simLog:[],
+  revenue:{sim:0},catalogValue:0,unlocks:0,
+  enroll:{tfazure:{src:{purchase:{at:dayISO(-120),exp:dayISO(245)}},progress:64},k8s:{src:{campaign:{at:dayISO(-20),exp:dayISO(10)}},progress:42},howai:{src:{free:{at:dayISO(-200)}},progress:100,cert:true},k9s:{src:{free:{at:dayISO(-30)}},progress:20}},
+  goal:'agent',
+  ui:{q:'',filter:'all',sort:'pts-asc',course:'agent',ledgerFilter:'all',range:'30',sel:null,stq:'',note:null,ledgerAll:false,simLearner:null,simPrice:'79.99'},
+  reg:{link:'none',form:{},result:null,codeCheck:null,pendingInvalid:false},
+  quote:null,success:null,nextLearner:11,regAccounts:[]
+ };
+ COURSES.forEach(c=>{s.prices[c.id]={reg:c.reg,sell:c.sell};s.courseCfg[c.id]={eligible:!c.free,override:null}});
+ const me={id:'me',name:'Demo Student (you)',email:'demo.student@example.test',code:'DEL-X7K92',country:'Cameroon',ledger:[]};
+ s.people.push(me);
+ OTHERS.forEach(o=>s.people.push({id:o[0],name:o[1],email:o[2],code:o[3],country:o[4],refs:o[6],ledger:o[5]?[{id:'L'+o[0],at:dayISO(-40),type:'release',pts:o[5],note:'Synthetic history (demo)'}]:[]}));
+ const released=[[1,'reg',50,-80],[1,'comp',50,-74],[1,'purch',100,-70],[1,'sub',150,-62],[2,'reg',50,-66],[2,'comp',50,-55],[3,'reg',50,-58],[3,'purch',100,-45],[4,'reg',50,-50],[4,'comp',50,-44],[4,'sub',150,-36],[5,'reg',50,-41],[5,'comp',50,-37],[5,'purch',100,-33],[5,'sub',150,-25],[6,'reg',50,-30],[6,'comp',50,-24],[7,'reg',50,-22],[8,'reg',50,-18],[8,'comp',50,-14]];
+ for(let n=1;n<=10;n++) s.learners.push({n,at:dayISO(-82+n*7),verified:n!==10,status:n<=8?'validated':n===9?'review':'rejected',events:{}});
+ let k=0;const row=(r)=>{me.ledger.push(Object.assign({id:'L'+(++k)},r))};
+ released.forEach(([n,ev,pts,o])=>{s.learners[n-1].events[ev]={pts,v:1,at:dayISO(o)};const ref=`A-${n}-${ev}`;row({at:dayISO(o),type:'pending',pts,learner:n,ev,ruleV:1,ref,note:RM[ev].hold});row({at:dayISO(o+(ev==='purch'||ev==='sub'?14:1)),type:'release',pts,learner:n,ev,ruleV:1,ref,note:'Hold cleared'})});
+ s.learners[6].events.purch={pts:100,v:1,at:dayISO(-12)};
+ row({at:dayISO(-12),type:'pending',pts:100,learner:7,ev:'purch',ruleV:1,ref:'A-7-purch',note:'Refund window'});
+ row({at:dayISO(-8),type:'reversal',pts:-100,learner:7,ev:'purch',ruleV:1,ref:'A-7-purch',from:'pending',note:'Order refunded inside the refund window'});
+ row({at:dayISO(-10),type:'adjustment',pts:50,note:'Support correction: verification award missed by an email delay',actor:'Super Admin (demo)'});
+ s.learners[7].events.purch={pts:100,v:1,at:dayISO(-5)};
+ row({at:dayISO(-5),type:'pending',pts:100,learner:8,ev:'purch',ruleV:1,ref:'A-8-purch',note:'Refund window'});
+ s.learners[8].events.reg={pts:50,v:1,at:dayISO(-3)};
+ row({at:dayISO(-3),type:'pending',pts:50,learner:9,ev:'reg',ruleV:1,ref:'A-9-reg',note:'Held for review'});
+ me.ledger.sort((a,b)=>a.at<b.at?-1:1);
+ s.reviews=[
+  {id:'R-1051',referrer:'DEL-X7K92',who:'Learner #9 (referred by DEL-X7K92)',signals:['Referral link opened and account created from the same home network as the referrer'],onlyNetwork:true,status:'held',at:dayISO(-3),learner:9},
+  {id:'R-1047',referrer:'DEL-B2N8R',who:'Referred learner (DEL-B2N8R)',signals:['6 sign-ups in 50 minutes from one code','Disposable email domain on all 6','No course activity after 7 days'],onlyNetwork:false,status:'held',at:dayISO(-2)},
+  {id:'R-1044',referrer:'DEL-Q4M7T',who:'Referred learner (DEL-Q4M7T)',signals:['Name and date of birth match the referrer (possible self-referral)'],onlyNetwork:false,status:'held',at:dayISO(-4)}
+ ];
+ s.audit=[
+  {at:dayISO(-60),actor:'Super Admin (demo)',action:'Earning rules v1 saved',detail:'Registration 50, Completion 50, Purchase 100, Subscription 150'},
+  {at:dayISO(-60),actor:'Super Admin (demo)',action:'Redemption bands v1 published',detail:'8 bands, $0.01 to no upper limit'},
+  {at:dayISO(-45),actor:'Super Admin (demo)',action:'Program enabled',detail:'Status draft → enabled'},
+  {at:dayISO(-10),actor:'Super Admin (demo)',action:'Points adjustment',detail:'DEL-X7K92 +50: Support correction: verification award missed by an email delay'}
+ ];
+ return s;
+}
+let S;
+function load(){try{const raw=localStorage.getItem(KEY);if(raw){const o=JSON.parse(raw);if(o&&o.v===3)return o}}catch(e){}return null}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+S=load()||seed();
+
+/* ---------------- engine ---------------- */
+const ME=()=>S.people.find(p=>p.id==='me');
+const P=id=>S.people.find(p=>p.id===id);
+function bal(p){
+ let pend=0,rel=0,deb=0,revA=0,revAll=0,adj=0,adjPos=0;
+ p.ledger.forEach(r=>{
+  if(r.type==='pending')pend+=r.pts;
+  else if(r.type==='release'){rel+=r.pts;if(r.ref)pend-=r.pts}
+  else if(r.type==='debit')deb+=-r.pts;
+  else if(r.type==='reversal'){revAll+=-r.pts;if(r.from==='pending')pend+=r.pts;else revA+=-r.pts}
+  else if(r.type==='adjustment'){adj+=r.pts;if(r.pts>0)adjPos+=r.pts}
+ });
+ return {available:rel-deb-revA+adj,pending:Math.max(0,pend),lifetime:rel+adjPos,redeemed:deb,reversed:revAll};
+}
+function awardState(p,ref){let st=null;p.ledger.forEach(r=>{if(r.ref!==ref)return;if(r.type==='pending')st='pending';if(r.type==='release')st='released';if(r.type==='reversal')st='reversed'});return st}
+function addRow(p,r){p.ledger.push(Object.assign({id:rid('L-'),at:nowISO()},r))}
+function audit(action,detail){S.audit.unshift({at:nowISO(),actor:'Super Admin (demo)',action,detail})}
+const activeBands=list=>(list||S.bands).filter(b=>b.status==='active').slice().sort((a,b)=>a.min-b.min);
+function bandFor(cents,list){return activeBands(list).find(b=>cents>=b.min&&(b.max==null||cents<=b.max))}
+const basisPrice=(id,basis)=>{const p=S.prices[id];return (basis||S.basis)==='selling'?p.sell:p.reg};
+function quoteFor(id,opts={}){
+ const c=CBY[id],cfg=S.courseCfg[id],basis=opts.basis||S.basis;
+ if(c.free) return {ok:false,free:true,msg:'Free course: enrol for free, no points needed.'};
+ if(!cfg.eligible) return {ok:false,msg:'Not available for reward redemption.'};
+ const price=basisPrice(id,basis);
+ if(cfg.override!=null) return {ok:true,pts:cfg.override,price,basis,how:'Course override set by Super Admin'};
+ if(price<=0) return {ok:false,msg:'Temporarily $0: a premium course at a zero promotional price is not redeemable for 0 points. It is quoted again when the price returns.'};
+ const b=bandFor(price,opts.bands);
+ if(!b) return {ok:false,msg:'No matching price band, so redemption is blocked until the bands are fixed. Access is never granted for 0 points.'};
+ return {ok:true,pts:b.pts,price,basis,band:b,how:`Band ${money(b.min)} – ${b.max==null?'no upper limit':money(b.max)} on the ${basis==='selling'?'current selling':'regular'} price`};
+}
+const FULL=['purchase','subscription','reward','manual','free'];
+const entitledBy=id=>{const e=S.enroll[id];if(!e)return null;return FULL.find(k=>e.src[k])||null};
+const downloadsOn=id=>!!entitledBy(id);
+const SRC_LABEL={purchase:'Purchase',subscription:'All-Access',reward:'Reward',manual:'Assigned',free:'Free',campaign:'Promotional access'};
+
+function activeCampaign(ev){return S.campaigns.find(c=>c.status==='active'&&c.scope.includes(ev))}
+function award(n,ev){
+ const L=S.learners.find(l=>l.n===n),lab=RM[ev].label,me=ME();
+ const out=(pts,msg,kind)=>{S.simLog.unshift({at:nowISO(),n,ev,pts,msg,kind:kind||(pts>0?'good':'zero')});return pts};
+ if(!L) return out(0,'Unknown learner');
+ if(S.program.status!=='enabled') return out(0,`Program is ${S.program.status}: no awards. Earned points are kept.`);
+ if(S.program.earningPaused) return out(0,'Earning is paused: no new awards. Earned points are kept.');
+ if(L.status==='rejected') return out(0,'Referral was not validated: no awards.');
+ if(ev==='reg'&&!L.verified) return out(0,'Email not verified yet: registration award waits.');
+ if(L.events[ev]) return out(0,`Duplicate event: ${lab} already awarded (${L.events[ev].pts} pts under rule v${L.events[ev].v}).`);
+ const rule=S.rules[ev];
+ if(!rule.on) return out(0,`${lab} rule is off in rule v${S.rules.v}: 0 points.`);
+ let pts=rule.pts,msg=`${lab}: +${pts} pending under rule v${S.rules.v}`;
+ const c=activeCampaign(ev);
+ if(c){const extra=Math.round(pts*c.mult)-pts;if(c.used+extra<=c.budget){pts+=extra;c.used+=extra;msg=`${lab}: +${pts} pending (rule v${S.rules.v} ${rule.pts} × ${c.mult} “${c.name}”)`}else msg+=` · “${c.name}” budget reached, base points only`}
+ L.events[ev]={pts,v:S.rules.v,at:nowISO()};
+ addRow(me,{type:'pending',pts,learner:n,ev,ruleV:S.rules.v,ref:`A-${n}-${ev}`,note:L.status==='review'?'Held for review':RM[ev].hold});
+ return out(pts,msg);
+}
+function releaseHolds(){
+ const me=ME();let n=0;
+ const refs=[...new Set(me.ledger.filter(r=>r.type==='pending').map(r=>r.ref))];
+ refs.forEach(ref=>{if(awardState(me,ref)!=='pending')return;const pr=me.ledger.find(r=>r.ref===ref&&r.type==='pending');const L=S.learners.find(l=>l.n===pr.learner);if(L&&L.status==='review')return;addRow(me,{type:'release',pts:pr.pts,learner:pr.learner,ev:pr.ev,ruleV:pr.ruleV,ref,note:'Hold cleared'});n+=pr.pts});
+ return n;
+}
+
+/* ---------------- shared bits ---------------- */
+let logoN=0;
+function logo(){const id='lg'+(++logoN);return `<span class="logo"><svg viewBox="0 0 76 40" aria-hidden="true"><defs><linearGradient id="${id}" x1="0" x2="1"><stop offset="0" stop-color="#8f7dff"/><stop offset=".5" stop-color="#8f7dff"/><stop offset=".5" stop-color="#5cc8f2"/><stop offset="1" stop-color="#5cc8f2"/></linearGradient></defs><path d="M38 20c-6-8-11-12-18-12a12 12 0 0 0 0 24c7 0 12-4 18-12s11-12 18-12a12 12 0 0 1 0 24c-7 0-12-4-18-12z" fill="none" stroke="url(#${id})" stroke-width="6.5" stroke-linecap="round"/></svg>DevOps Easy Learning</span>`}
+function cover(id,lg){const c=CBY[id];return `<div class="cover${lg?' lg':''}" style="--g:${c.g}" data-qa-on-media aria-hidden="true">${c.free?'<span class="ft">FREE COURSE</span>':''}<b>${esc(c.title)}</b><span class="rule"></span></div>`}
+function ph(kicker,title,lede,actions){return `<header class="ph"><div><p class="kicker">${kicker} <span class="demo-tag">Demo data</span></p><h1 id="main-h" tabindex="-1">${title}</h1>${lede?`<p class="lede">${lede}</p>`:''}</div>${actions?`<div class="row">${actions}</div>`:''}</header>`}
+const sw=(act,arg,on,label)=>`<label class="sw"><input type="checkbox" data-ch="${act}" data-arg="${arg}" ${on?'checked':''}><span class="tr"></span><span>${label}</span></label>`;
+const seg=(act,cur,opts,label)=>`<div class="seg" role="group" aria-label="${label}">${opts.map(([v,l])=>`<button type="button" data-act="${act}" data-arg="${v}" aria-pressed="${String(cur)===String(v)}">${l}</button>`).join('')}</div>`;
+const LTYPE={pending:['Pending award','a'],release:['Released','m'],debit:['Debit · redemption','v'],reversal:['Reversal','r'],adjustment:['Adjustment','s']};
+function ledgerTable(rows,showId){
+ if(!rows.length) return `<p class="muted">No ledger entries yet.</p>`;
+ return `<div class="tbl-wrap"><table><thead><tr><th>Date</th><th>Entry</th><th>Detail</th><th class="r">Points</th></tr></thead><tbody>${rows.map(r=>{const t=LTYPE[r.type];const det=r.learner?`Learner #${r.learner} · ${RM[r.ev].label}${r.ruleV?` · rule v${r.ruleV}`:''}${r.note?` · ${esc(r.note)}`:''}`:esc(r.note||'');return `<tr><td class="nw n">${fd(r.at)}</td><td class="nw"><span class="tag ${t[1]}">${t[0]}</span></td><td>${det}</td><td class="r nw n">${r.pts>0?'+':''}${fmt(r.pts)}</td></tr>`}).join('')}</tbody></table></div>`;
+}
+function refCounts(){const L=S.learners;return {visits:148,reg:L.length,validated:L.filter(l=>l.status==='validated').length,pending:L.filter(l=>l.status==='review'||(!l.verified&&l.status!=='rejected')).length,rejected:L.filter(l=>l.status==='rejected').length,unlocked:Object.values(S.enroll).filter(e=>e.src.reward).length}}
+function balStrip(b,big){return `<div class="kpis"><div class="kpi"><div class="l">Available</div><div class="v"${big?' style="font-size:34px"':''}>${fmt(b.available)}</div><div class="s">ready to use</div></div><div class="kpi"><div class="l">Pending</div><div class="v">${fmt(b.pending)}</div><div class="s">in a hold or review</div></div><div class="kpi"><div class="l">Lifetime earned</div><div class="v">${fmt(b.lifetime)}</div></div><div class="kpi"><div class="l">Redeemed</div><div class="v">${fmt(b.redeemed)}</div></div><div class="kpi"><div class="l">Reversed</div><div class="v">${fmt(b.reversed)}</div><div class="s">refunds, invalid awards</div></div></div>`}
+function pausedNote(){const p=S.program;if(p.status!=='enabled')return `<p class="note warn">DEL Rewards is <strong>${p.status}</strong>. Your earned points and unlocked courses are kept.</p>`;const a=[];if(p.earningPaused)a.push('earning new points');if(p.redemptionPaused)a.push('redeeming points');return a.length?`<p class="note warn">Paused for now: ${a.join(' and ')}. Your earned points and unlocked courses are kept.</p>`:''}
+
+/* ---------------- public screens ---------------- */
+function landing(){
+ const r=S.rules,on=EV.filter(e=>r[e].on),tot=on.reduce((a,e)=>a+r[e].pts,0);
+ const ex=`<div class="${S.design===3?'panel':''}" style="${S.design===1?'border-left:2px solid var(--line-2);padding-left:22px':''}"><p class="small muted" style="font-weight:700;text-transform:uppercase;letter-spacing:.06em">One referred learner, example</p><div class="dl" style="margin-top:10px">${EV.map(e=>`<dt>${RM[e].label}</dt><dd>${r[e].on?`<span class="n">+${fmt(r[e].pts)}</span>`:'<span class="muted">rule off</span>'}</dd>`).join('')}<dt>Total, if all happen</dt><dd><span class="n" style="font-size:20px">${fmt(tot)}</span> pts</dd></div><p class="tiny muted" style="margin-top:8px">Each event counts once per learner. Nobody has to buy anything for you to earn the first two.</p></div>`;
+ const hero=S.design===2
+  ?`<section class="stack" style="padding-bottom:34px;border-bottom:1px solid var(--line)"><p class="kicker" style="color:var(--violet);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:13px">DEL Rewards <span class="demo-tag">Demo data</span></p><h1 id="main-h" tabindex="-1" style="font-size:clamp(40px,6vw,68px);letter-spacing:-.03em;max-width:14ch">Refer. Earn. Learn.</h1><div class="grid2" style="align-items:end"><div class="stack"><p class="ink2" style="font-size:19px;max-width:44ch">Invite new learners, earn points for eligible referrals and unlock premium courses.</p><div class="row"><button class="btn primary" data-act="go" data-arg="register">Join free</button><button class="btn ghost" data-act="go" data-arg="terms">Read the terms</button></div></div>${ex}</div></section>`
+  :S.design===3
+  ?`<section class="stack"><p class="kicker" style="color:var(--violet);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:13px">DEL Rewards <span class="demo-tag">Demo data</span></p><h1 id="main-h" tabindex="-1">Refer. Earn. Learn.</h1><p class="ink2" style="max-width:60ch">Invite new learners, earn points for eligible referrals and unlock premium courses.</p><div class="row"><button class="btn primary" data-act="go" data-arg="register">Join free</button><button class="btn" data-act="go" data-arg="terms">FAQ & terms</button></div><h2 style="margin-top:26px">Courses you can unlock with points</h2><div class="tiles">${COURSES.filter(c=>!c.free).slice(0,6).map(c=>{const q=quoteFor(c.id);return `<div class="tile">${cover(c.id)}<div class="meta"><strong>${esc(c.title)}</strong></div><div class="meta small"><span class="muted">${M(S.prices[c.id].reg)}</span><span>${q.ok?`${N(q.pts)} pts`:'—'}</span></div></div>`}).join('')}</div></section>`
+  :`<section class="hero"><div class="stack"><p class="kicker" style="color:var(--violet);font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:13px">DEL Rewards <span class="demo-tag">Demo data</span></p><h1 id="main-h" tabindex="-1">Refer. Earn. Learn.</h1><p class="ink2" style="font-size:18px;max-width:46ch">Invite new learners, earn points for eligible referrals and unlock premium courses.</p><div class="row"><button class="btn primary" data-act="go" data-arg="register">Join free</button><button class="btn" data-act="go" data-arg="terms">FAQ & terms</button></div><p class="tiny muted">Optional. Points are noncash and only unlock eligible DEL courses.</p></div>${ex}</section>`;
+ return `${hero}
+ <section class="stack" style="margin-top:34px"><h2>How it works</h2><ol class="steps"><li><h3>Share your code</h3><p class="ink2 small">Every student gets a personal code and link, like DEL-X7K92. Share it with people who would genuinely like to learn. Tell them you may earn points.</p></li><li><h3>They join and learn</h3><p class="ink2 small">Points appear as pending when a new learner verifies their email, completes a free course, or chooses a paid course or All-Access. Holds protect against refunds.</p></li><li><h3>Unlock a course</h3><p class="ink2 small">Released points unlock eligible premium courses for 12 months, with the same videos, labs, slides and downloads as a purchase. Amount due: $0.00.</p></li></ol></section>
+ <section class="grid2" style="margin-top:34px"><div class="stack"><h2>Who can take part</h2><ul class="ink2" style="margin:0;padding-left:20px"><li>Students with a DEL account in good standing. Existing students get a code automatically; nothing about their courses changes.</li><li>Proposed age eligibility: 18 or older (pending owner and legal review).</li><li>Direct referrals only: one level, no quotas, no team building.</li><li>New learners only. An existing account can't become a referral, and you can't refer yourself.</li></ul></div><div class="stack"><h2>Examples, not targets</h2><p class="ink2">A $79.99 course needs ${N(quoteFor('agent').ok?quoteFor('agent').pts:2000)} points under the current bands. That could come from 40 learners who verify their email (50 each), or from 20 learners who each also complete a free course (100 each).</p><p class="tiny muted">Illustrations only. There are no quotas, deadlines or guaranteed rewards.</p></div></section>
+ <section class="note" style="margin-top:34px"><strong>Disclosure.</strong> DEL Rewards is an optional referral incentive. Points are noncash, have no cash value, can't be cashed out, sold or transferred, and unlock only eligible DEL courses. When you share your link, say that you may earn points. Free learning on DEL stays free with or without referrals.</section>`;
+}
+function homePlacement(){
+ return `${ph('Placement preview','Homepage placement','Where DEL Rewards appears on the existing site: one quiet line under the hero, a footer link, and a short mention on course pages and in the Student Studio. The rest of the homepage is unchanged.')}
+ <div class="stack-l">
+  <div class="stack"><h2>Homepage, under the hero</h2><div style="border:1px solid var(--line);border-radius:14px;overflow:hidden"><div class="between" style="padding:12px 16px;border-bottom:1px solid var(--line);background:var(--surface);align-items:center">${logo()}<span class="row small ink2"><span>Browse courses</span><span>Teach on DEL</span><span class="btn sm primary" aria-hidden="true">Join free</span></span></div><div style="padding:26px 18px;background:var(--paper)"><p class="kicker small" style="color:var(--violet);font-weight:700">AI and DevOps, taught hands-on</p><h3 style="font-size:24px;margin-top:6px;max-width:22ch">Learn the skills teams hire for, one lab at a time.</h3><p class="ink2 small" style="margin-top:6px">(existing homepage hero, unchanged)</p><div class="homebar" style="margin-top:20px"><span><span class="tag v">New</span> <strong>DEL Rewards:</strong> invite a new learner, earn points toward a premium course.</span><button class="link" data-act="go" data-arg="landing">How it works</button></div></div></div></div>
+  <div class="grid2"><div class="stack"><h3>Footer</h3><p class="ink2 small">Under “Learn”: Courses · Free courses · <button class="link" data-act="go" data-arg="landing">DEL Rewards</button> · Full program</p></div><div class="stack"><h3>Course page</h3><p class="ink2 small">Below Buy now / Add to cart: “Or unlock with ${N(quoteFor('aidevops').pts||750)} reward points.” Shown only to signed-in students and only for eligible courses.</p></div></div>
+ </div>`;
+}
+function register(){
+ const R=S.reg,f=R.form,linkCode=R.link==='fresh'?'DEL-X7K92':null;
+ const code=f.code!=null?f.code:(linkCode||'');
+ if(R.result){const r=R.result;return `${ph('Create account','Account created','This is the result the existing registration flow would show (simulated).')}
+  <div class="stack" style="max-width:640px">${r.referrer?`<p class="note good">Referral code <strong>${esc(r.referrer)}</strong> is attached and locked to this account. Your referrer sees only an anonymous “Learner #${r.n||'…'}” entry, never your name or email.</p>`:`<p class="note">No referral code attached. That's fine: everything on DEL works the same.</p>`}
+  <div class="dl"><dt>Name</dt><dd>${esc(r.name)}</dd><dt>Email</dt><dd>${esc(r.email)}</dd><dt>Email verified</dt><dd>${r.verified?'<span class="ok">Yes</span>':'Not yet'}</dd><dt>Your own referral code</dt><dd class="n">${esc(r.own)}</dd></div>
+  ${r.verified?`<p class="ink2">${r.referrer==='DEL-X7K92'?`Verified. The referrer's registration award for Learner #${r.n} is now pending (risk review). Switch the role to Student and open the ledger to see it.`:'Verified. The referrer\'s award is now pending.'}</p>`:`<button class="btn primary" data-act="verifyEmail">Verify email (demo)</button>`}
+  <button class="btn" data-act="regAgain">Register another learner</button></div>`}
+ const cc=R.codeCheck;
+ return `${ph('Create account','Join DevOps Easy Learning','Free to join. A referral code is optional.')}
+ <div class="grid2"><form class="stack" data-form="register" novalidate style="max-width:520px">
+  <div><label class="f" for="rg-name">Full name</label><input class="inp" id="rg-name" autocomplete="name" value="${esc(f.name||'')}"></div>
+  <div><label class="f" for="rg-email">Email</label><input class="inp" id="rg-email" type="email" autocomplete="email" value="${esc(f.email||'')}"><p class="hint">Try <span class="n">amara@example.test</span> to see the existing-account case.</p></div>
+  <div><label class="f" for="rg-pw">Password</label><input class="inp" id="rg-pw" type="password" autocomplete="new-password" value="${esc(f.pw||'')}"><p class="hint">12+ characters with letters and numbers.</p></div>
+  <div><label class="f" for="rg-code">Referral code <span class="muted" style="font-weight:400">(optional)</span></label><div class="row" style="flex-wrap:nowrap"><input class="inp n" id="rg-code" autocapitalize="characters" value="${esc(code)}" placeholder="DEL-XXXXX" style="text-transform:uppercase"><button type="button" class="btn" data-act="checkCode">Check</button></div>
+   ${linkCode&&f.code==null?`<p class="hint">Filled in from the link you opened. A code you type replaces it.</p>`:''}
+   ${R.link==='expired'?`<p class="hint">A link you opened 31 days ago has expired (30-day window), so nothing was filled in.</p>`:''}
+   ${cc?`<p class="${cc.ok?'hint ok':'err'}" role="status">${esc(cc.msg)}</p>`:''}</div>
+  ${R.pendingInvalid?`<div class="note warn" role="alert"><p>We couldn't find the code <strong>${esc(R.pendingInvalid)}</strong>. Check for a typo (codes look like DEL-X7K92), or create your account without it.</p><div class="row" style="margin-top:10px"><button type="button" class="btn sm" data-act="fixCode">Fix the code</button><button type="button" class="btn sm primary" data-act="regNoCode">Create account without a code</button></div></div>`:''}
+  ${R.err?`<p class="err" role="alert">${esc(R.err)}</p>`:''}
+  <div class="row"><button class="btn primary" type="submit">Create account</button><span class="tiny muted">Then the usual email code and authenticator steps.</span></div>
+ </form>
+ <aside class="stack small"><h3>Demo: how the visitor arrived</h3>${seg('regLink',R.link,[['none','Typed the address'],['fresh','Link ?ref=DEL-X7K92 today'],['expired','Same link, 31 days ago']],'Arrival')}<p class="ink2">Valid demo codes: DEL-X7K92 (the demo student), DEL-Q4M7T, DEL-B2N8R. Anything else is invalid and does not block sign-up.</p><p class="ink2">The code is checked on the server, kept through email verification and sign-in, and locked once the account exists. One referrer per account; no changes later.</p></aside></div>`;
+}
+function terms(){
+ const q=[
+ ['Is DEL Rewards required?','No. It is optional. Every free course stays free and nothing on DEL depends on referring anyone.'],
+ ['What are points worth?','Points are noncash. They have no cash value, cannot be withdrawn, cashed out, sold, gifted or transferred to another account, and can only unlock eligible DEL courses.'],
+ ['When do I earn points?','When a new learner you referred verifies their email, completes their first eligible free course, makes their first eligible paid course purchase, or starts their first paid All-Access subscription. Each counts once per learner. Renewals, free trials, failed payments and $0 orders never count.'],
+ ['Why are some points pending?','Registration and completion awards pass a short risk review. Purchase and subscription awards wait for the refund window. If an order is refunded during the hold, its pending award is reversed.'],
+ ['What do I see about the people I refer?','Only anonymous status, like “Learner #4 · registered · validated”. Never names, emails, purchases or learning history.'],
+ ['What does a redeemed course include?','The same as buying it: videos, labs, PDF slides, lab ZIPs, quizzes and the certificate, for 12 months. Your progress is kept. Amount due $0.00; no payment is taken and no receipt is issued.'],
+ ['I have promotional access. Can I still redeem?','Yes. Promotional access doesn\'t include downloads. Unlocking with points (or buying) adds full access and downloads, and keeps your progress.'],
+ ['Can the rules change?','Yes, with notice. Changes apply to events that qualify after the change. Points you already earned, pending awards and unlocked courses keep the terms they were earned under.'],
+ ['Do points expire?','Not in this proposal. If expiry is ever introduced it would be announced in advance and apply only going forward.'],
+ ['Who can take part?','Proposed: students aged 18 or older with an account in good standing. Younger learners keep full access to free learning but are not asked to refer or buy. Pending owner and legal review.'],
+ ['What if a referral is rejected?','You can ask for a review. A shared home or office network on its own is never a reason to reject a referral.']];
+ return `${ph('Help','FAQ & terms','Plain answers first, then the terms that apply. Draft terms v0.1, proposed effective date on launch.')}
+ <div class="grid2"><div>${q.map(([a,b])=>`<details class="faq"><summary>${a}</summary><p>${b}</p></details>`).join('')}</div>
+ <div class="stack"><h2>Program terms (draft v0.1)</h2><ol class="ink2 small" style="padding-left:20px;margin:0;display:grid;gap:8px"><li>DEL Rewards is a voluntary referral program of DevOps Easy Learning. Participation is optional.</li><li>Referral incentive disclosure: participants may earn points when people they refer join and learn. Participants must disclose this when sharing.</li><li>Points are noncash, have no monetary value, are not redeemable for cash and are not transferable.</li><li>Only direct referrals count. No multilevel rewards, quotas, paid participation, bulk unsolicited messages or contact harvesting.</li><li>Awards follow the rule version in force when the event qualified. Holds apply before release.</li><li>Redemptions grant 12 months of course access through the standard enrolment and are final once access is granted.</li><li>Proposed eligibility: 18+, one account per person. Self-referrals and duplicate accounts are not eligible.</li><li>Disputes: request a review from Account › Help; a person reviews every appeal.</li><li>DEL may pause earning or redemption with notice; earned points and granted access are kept.</li></ol></div></div>`;
+}
+
+/* ---------------- student screens ---------------- */
+function onboard(){
+ const me=ME();
+ return `${ph('Student Studio','Welcome to DEL Rewards','Shown once to existing students at launch. Nothing about your courses, progress, purchases or sign-in changes.')}
+ <div class="grid2"><div class="stack"><p class="ink2">Your personal code is ready. It never changes, even if you change your name or email, and it contains nothing personal.</p>
+  <div class="dl"><dt>Your code</dt><dd class="n" style="font-size:22px;letter-spacing:.04em">${me.code}</dd><dt>Your link</dt><dd class="small" style="word-break:break-all">ai-devopseasylearning.com/register?ref=${me.code}</dd><dt>Starting balance at launch</dt><dd><span class="n">0</span> points</dd></div>
+  <p class="tiny muted">Existing students start at 0 unless legitimate earlier rewards exist. The demo history in this prototype is what a few months of activity could look like.</p>
+  <div class="row"><button class="btn primary" data-act="go" data-arg="share">Share my code</button><button class="btn" data-act="go" data-arg="dashboard">Go to my rewards</button></div></div>
+  <div class="stack"><h3>Before you share</h3><ul class="ink2 small" style="padding-left:20px;margin:0;display:grid;gap:6px"><li>Taking part is optional. You can ignore DEL Rewards completely.</li><li>Tell people you may earn points if they join.</li><li>Share with people you know; no bulk messages.</li><li>Proposed: 18 or older to take part.</li></ul>
+  <h3 style="margin-top:18px">Demo: backfill check</h3><p class="ink2 small">Codes for existing students are created by a resumable, idempotent backfill. Running it again creates nothing new.</p><button class="btn sm" data-act="backfill">Run the backfill again</button>${S.ui.note&&S.ui.note.k==='backfill'?`<p class="hint ok" role="status">${S.ui.note.m}</p>`:''}</div></div>`;
+}
+function goalBlock(b){
+ const g=S.goal&&CBY[S.goal];if(!g)return `<p class="ink2">No goal set. <button class="link" data-act="go" data-arg="catalog">Pick a course</button> if you'd like a simple progress line.</p>`;
+ const q=quoteFor(g.id);if(!q.ok)return `<p class="ink2">${esc(g.title)}: ${esc(q.msg)}</p>`;
+ const pct=Math.min(100,Math.round(b.available/q.pts*100));
+ return `<div class="stack"><div class="between"><strong>${esc(g.title)}</strong><span class="small muted">${N(Math.min(b.available,q.pts))} of ${N(q.pts)} pts</span></div><div class="bar" role="img" aria-label="${pct}% of the points for this course"><i style="width:${pct}%"></i></div><p class="small ink2">${b.available>=q.pts?'You have enough points to unlock it whenever you like.':`${N(q.pts-b.available)} points to go. No deadline.`}</p><div class="row"><button class="btn sm" data-act="openCourse" data-arg="${g.id}">View course</button><button class="btn sm ghost" data-act="go" data-arg="catalog">Change goal</button></div></div>`;
+}
+function dashboard(){
+ const me=ME(),b=bal(me),rc=refCounts();
+ const counts=`<div class="dl"><dt>Link visits (consented)</dt><dd class="n">${fmt(rc.visits)}</dd><dt>Registrations</dt><dd class="n">${rc.reg}</dd><dt>Validated</dt><dd class="n">${rc.validated}</dd><dt>Pending</dt><dd class="n">${rc.pending}</dd><dt>Not validated</dt><dd class="n">${rc.rejected}</dd><dt>Courses unlocked</dt><dd class="n">${rc.unlocked}</dd></div>`;
+ const recent=me.ledger.slice().reverse().slice(0,5);
+ const recentList=`<ul class="feed">${recent.map(r=>`<li><span class="dot" style="background:var(--${LTYPE[r.type][1]==='m'?'mint':LTYPE[r.type][1]==='r'?'rose':LTYPE[r.type][1]==='a'?'amber':LTYPE[r.type][1]==='s'?'sky':'violet'})"></span><span class="grow" style="flex:1">${LTYPE[r.type][0]}${r.learner?` · Learner #${r.learner} · ${RM[r.ev].label}`:r.note?` · ${esc(r.note)}`:''}<br><span class="tiny muted n">${fd(r.at)}</span></span><span class="n">${r.pts>0?'+':''}${fmt(r.pts)}</span></li>`).join('')}</ul>`;
+ if(S.design===2){
+  const g=CBY[S.goal],q=g&&quoteFor(g.id),target=q&&q.ok?q.pts:Math.max(1,b.available),pct=Math.min(1,b.available/target),R=92,C=2*Math.PI*R;
+  return `${pausedNote()}<p class="kicker small" style="color:var(--violet);font-weight:700;letter-spacing:.06em;text-transform:uppercase">Student Studio · DEL Rewards <span class="demo-tag">Demo data</span></p><h1 id="main-h" tabindex="-1" style="margin:6px 0 24px">Your rewards</h1>
+  <section class="meter"><svg viewBox="0 0 220 220" role="img" aria-label="${fmt(b.available)} available points, ${Math.round(pct*100)}% of the goal"><circle cx="110" cy="110" r="${R}" fill="none" stroke="var(--bar)" stroke-width="12"/><circle cx="110" cy="110" r="${R}" fill="none" stroke="var(--violet)" stroke-width="12" stroke-linecap="round" stroke-dasharray="${(C*pct).toFixed(1)} ${C.toFixed(1)}" transform="rotate(-90 110 110)"/><text x="110" y="104" text-anchor="middle" style="font-family:'Inter Tight';font-size:15px;fill:var(--muted)">goal</text><text x="110" y="130" text-anchor="middle" style="font-family:'Inter Tight';font-weight:600;font-size:24px;fill:var(--ink)">${Math.round(pct*100)}%</text></svg>
+  <div class="stack"><p class="muted" style="font-weight:600">Available points</p><p class="big">${fmt(b.available)}</p><p class="ink2" style="max-width:52ch">${g&&q&&q.ok?(b.available>=q.pts?`Enough to unlock <strong>${esc(g.title)}</strong> whenever you choose.`:`${N(q.pts-b.available)} more to unlock <strong>${esc(g.title)}</strong>. No deadline.`):'Set a goal from the catalogue if you like.'}</p><div class="row"><button class="btn primary" data-act="go" data-arg="catalog">Browse rewards</button><button class="btn" data-act="go" data-arg="share">Share my code</button></div></div></section>
+  <section class="kpis" style="border-top:0">${[['Pending',b.pending],['Lifetime earned',b.lifetime],['Redeemed',b.redeemed],['Reversed',b.reversed]].map(([l,v])=>`<div class="kpi"><div class="l">${l}</div><div class="v">${fmt(v)}</div></div>`).join('')}</section>
+  <div class="grid2" style="margin-top:34px"><section class="panel"><h2 style="margin-bottom:12px">Referrals</h2>${counts}</section><section class="panel"><div class="between" style="margin-bottom:6px"><h2>Recent activity</h2><button class="link" data-act="go" data-arg="ledger">Full ledger</button></div>${recentList}</section></div>`;
+ }
+ if(S.design===3){
+  const picks=COURSES.filter(c=>{const q=quoteFor(c.id);return q.ok&&!entitledBy(c.id)}).sort((a,c)=>quoteFor(a.id).pts-quoteFor(c.id).pts).slice(0,4);
+  return `${pausedNote()}${ph('Student Studio · DEL Rewards','Your rewards',`You have <strong class="n">${fmt(b.available)}</strong> points to use and <span class="n">${fmt(b.pending)}</span> pending.`,`<button class="btn primary" data-act="go" data-arg="share">Share my code</button>`)}
+  <section class="stack"><div class="between"><h2>Courses within reach</h2><button class="link" data-act="go" data-arg="catalog">See all rewards</button></div><div class="tiles">${picks.map(c=>{const q=quoteFor(c.id);const ok=b.available>=q.pts;return `<div class="tile"><button class="link" style="text-decoration:none;color:inherit;text-align:left" data-act="openCourse" data-arg="${c.id}" aria-label="${esc(c.title)}">${cover(c.id)}</button><strong>${esc(c.title)}</strong><div class="meta small"><span>${N(q.pts)} pts</span>${ok?'<span class="tag m">Ready to unlock</span>':`<span class="muted">${N(q.pts-b.available)} to go</span>`}</div></div>`}).join('')}</div></section>
+  <div class="grid2" style="margin-top:30px"><section class="stack"><h2>Your referral activity</h2>${recentList}<button class="btn sm" data-act="go" data-arg="history">Referral history</button></section><section class="stack"><h2>Balance</h2>${balStrip(b)}<h3 style="margin-top:14px">Goal</h3>${goalBlock(b)}</section></div>`;
+ }
+ return `${pausedNote()}${ph('Student Studio','DEL Rewards','Earn points when people you refer join and learn. Use them to unlock premium courses.',`<button class="btn primary" data-act="go" data-arg="share">Share my code</button><button class="btn" data-act="go" data-arg="catalog">Browse rewards</button>`)}
+ ${balStrip(b,true)}
+ <div class="grid2" style="margin-top:28px"><section class="panel stack"><h2>Your goal</h2>${goalBlock(b)}</section><section class="panel"><h2 style="margin-bottom:12px">Referrals so far</h2>${counts}</section></div>
+ <section class="panel" style="margin-top:24px"><div class="between" style="margin-bottom:4px"><h2>Recent points activity</h2><button class="link" data-act="go" data-arg="ledger">Full ledger</button></div>${recentList}</section>`;
+}
+function qrSVG(text){
+ let h=2166136261;for(const ch of text){h^=ch.charCodeAt(0);h=Math.imul(h,16777619)}
+ const n=25,cells=[];let x=h>>>0;const rnd=()=>{x^=x<<13;x^=x>>>17;x^=x<<5;return (x>>>0)/4294967296};
+ const finder=(cx,cy)=>{for(let i=0;i<7;i++)for(let j=0;j<7;j++){const e=i===0||i===6||j===0||j===6||(i>=2&&i<=4&&j>=2&&j<=4);if(e)cells.push([cx+i,cy+j])}};
+ const inF=(i,j)=>(i<8&&j<8)||(i>=n-8&&j<8)||(i<8&&j>=n-8);
+ for(let i=0;i<n;i++)for(let j=0;j<n;j++){if(inF(i,j))continue;if(rnd()<.47)cells.push([i,j])}
+ finder(0,0);finder(n-7,0);finder(0,n-7);
+ return `<svg class="qr" viewBox="0 0 ${n} ${n}" role="img" aria-label="QR placeholder for the referral link (not scannable in this mock)" shape-rendering="crispEdges">${cells.map(([i,j])=>`<rect x="${i}" y="${j}" width="1" height="1" fill="#0c0f22"/>`).join('')}</svg>`;
+}
+function share(){
+ const me=ME(),link=`https://ai-devopseasylearning.com/register?ref=${me.code}`;
+ const msg='Explore free DevOps, Cloud and AI courses on DevOps Easy Learning. I may earn educational reward points if you join through my link and meet the program requirements.';
+ const full=msg+' '+link,e=encodeURIComponent;
+ const links=[['WhatsApp',`https://wa.me/?text=${e(full)}`],['Facebook',`https://www.facebook.com/sharer/sharer.php?u=${e(link)}`],['LinkedIn',`https://www.linkedin.com/sharing/share-offsite/?url=${e(link)}`],['Telegram',`https://t.me/share/url?url=${e(link)}&text=${e(msg)}`],['Email',`mailto:?subject=${e('Free DevOps, Cloud and AI courses')}&body=${e(full)}`]];
+ const cs=S.ui.copy;
+ return `${ph('Student Studio','Share your code','Share only with people who might want to learn. Nothing is sent automatically and DEL never reads your contacts.')}
+ <div class="grid2"><div class="stack">
+  <div><label class="f" for="sh-code">Your code</label><div class="row" style="flex-wrap:nowrap"><input class="inp n" id="sh-code" readonly value="${me.code}" style="font-size:20px;letter-spacing:.05em;max-width:220px"><button class="btn" data-act="copy" data-arg="sh-code">Copy code</button></div></div>
+  <div><label class="f" for="sh-link">Your link</label><div class="row" style="flex-wrap:nowrap"><input class="inp" id="sh-link" readonly value="${link}"><button class="btn" data-act="copy" data-arg="sh-link">Copy link</button></div></div>
+  <div><label class="f" for="sh-msg">Suggested message</label><textarea class="inp" id="sh-msg" readonly rows="4">${esc(full)}</textarea><div class="row" style="margin-top:8px"><button class="btn sm" data-act="copy" data-arg="sh-msg">Copy message</button>${navigator.share?'<button class="btn sm" data-act="nativeShare">Share…</button>':''}</div></div>
+  ${cs?`<p class="${cs.ok?'hint ok':'err'}" role="status">${esc(cs.m)}</p>`:''}
+  <div><p class="f">Open a share window</p><p class="row">${links.map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener noreferrer">${n}</a>`).join('<span class="muted" aria-hidden="true">·</span>')}</p><p class="hint">Plain links. No platform scripts or trackers on this page.</p></div>
+ </div>
+ <div class="stack"><div class="row" style="align-items:flex-start;flex-wrap:nowrap;gap:18px">${qrSVG(link)}<div class="stack small"><h3>QR code</h3><p class="ink2">For a poster or a slide at a meetup. It holds only your public link with the code ${me.code}, nothing personal.</p><p class="tiny muted">Placeholder pattern in this mock; the real one is generated on the server.</p></div></div>
+ <div class="note small"><strong>Good sharing.</strong> Say you may earn points. Don't post your code in course reviews, send bulk messages, or ask anyone to buy. Points come from learning too.</div></div></div>`;
+}
+const LSTAT=l=>l.status==='validated'?['validated','m']:l.status==='review'?['in review','a']:l.status==='rejected'?['not validated','r']:l.verified?['verified','s']:['awaiting email verification','a'];
+function history(){
+ const me=ME(),rc=refCounts();
+ const rows=S.learners.slice().reverse().map(l=>{const st=LSTAT(l);return `<tr><td class="nw"><strong>Learner #${l.n}</strong></td><td class="nw n">${fd(l.at)}</td><td class="nw">registered · <span class="tag ${st[1]}">${st[0]}</span></td><td>${EV.map(e=>{const a=l.events[e];if(!a)return '';const s=awardState(me,`A-${l.n}-${e}`);return `<span class="small">${RM[e].label} <span class="n">${a.pts}</span>${s==='pending'?' (pending)':s==='reversed'?' (reversed)':''}</span>`}).filter(Boolean).join('<br>')||'<span class="muted small">No awards yet</span>'}</td></tr>`}).join('');
+ return `${ph('Student Studio','Referral history','Anonymous by design: you see status and dates, never names, emails, purchases or learning history.')}
+ <div class="kpis" style="margin-bottom:22px">${[['Registered',rc.reg],['Validated',rc.validated],['Pending',rc.pending],['Not validated',rc.rejected]].map(([l,v])=>`<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div></div>`).join('')}</div>
+ <div class="tbl-wrap"><table><thead><tr><th>Learner</th><th>Joined</th><th>Status</th><th>Awards to you</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+function ledger(){
+ const me=ME(),b=bal(me),f=S.ui.ledgerFilter;
+ let rows=me.ledger.slice().reverse().filter(r=>f==='all'||r.type===f);
+ const total=rows.length;if(!S.ui.ledgerAll)rows=rows.slice(0,12);
+ return `${ph('Student Studio','Points ledger','Every change to your points is a row here. Rows are never edited; corrections are new rows.')}
+ ${balStrip(b)}
+ <div class="between" style="margin:22px 0 12px">${seg('ledgerFilter',f,[['all','All'],['pending','Pending'],['release','Released'],['debit','Debits'],['reversal','Reversals'],['adjustment','Adjustments']],'Filter ledger')}<div class="row"><button class="btn sm" data-act="release">Demo clock: clear holds now</button></div></div>
+ ${S.ui.note&&S.ui.note.k==='release'?`<p class="hint ok" role="status" style="margin-bottom:10px">${S.ui.note.m}</p>`:''}
+ ${ledgerTable(rows)}
+ ${total>12?`<p style="margin-top:10px"><button class="link" data-act="ledgerAll">${S.ui.ledgerAll?'Show fewer':`Show all ${total} entries`}</button></p>`:''}`;
+}
+function catalog(){
+ const me=ME(),b=bal(me),u=S.ui;
+ let list=COURSES.map(c=>({c,q:quoteFor(c.id)}));
+ const q=u.q.trim().toLowerCase();
+ if(q)list=list.filter(x=>x.c.title.toLowerCase().includes(q)||x.c.cat.toLowerCase().includes(q));
+ if(u.filter==='now')list=list.filter(x=>x.q.ok&&b.available>=x.q.pts&&!entitledBy(x.c.id));
+ else if(u.filter==='more')list=list.filter(x=>x.q.ok&&b.available<x.q.pts);
+ else if(u.filter==='free')list=list.filter(x=>x.c.free);
+ else if(u.filter==='prem')list=list.filter(x=>!x.c.free);
+ const pv=x=>x.q.ok?x.q.pts:(x.c.free?-1:1e9);
+ list.sort((a,c)=>u.sort==='pts-asc'?pv(a)-pv(c):u.sort==='pts-desc'?pv(c)-pv(a):u.sort==='price'?S.prices[a.c.id].reg-S.prices[c.c.id].reg:a.c.title.localeCompare(c.c.title));
+ const status=x=>{const ent=entitledBy(x.c.id);if(x.c.free)return `<span class="tag">Free</span>`;if(ent)return `<span class="tag s">You have access · ${SRC_LABEL[ent]}</span>`;if(!x.q.ok)return `<span class="tag r">Not redeemable</span>`;return b.available>=x.q.pts?`<span class="tag m">You can unlock this</span>`:`<span class="small muted">${N(x.q.pts-b.available)} more needed</span>`};
+ const priceLine=c=>{const p=S.prices[c.id];if(c.free)return 'Free';return p.sell<p.reg?`${M(p.sell)} <s class="muted">${M(p.reg)}</s>`:M(p.reg)};
+ const goalBtn=c=>c.free||entitledBy(c.id)?'':S.goal===c.id?'<span class="tag v">Your goal</span>':`<button class="btn sm ghost" data-act="setGoal" data-arg="${c.id}">Set as goal</button>`;
+ let body;
+ if(!list.length) body=`<p class="muted" style="padding:20px 0">No courses match. <button class="link" data-act="clearFilters">Clear search and filters</button></p>`;
+ else if(S.design===3) body=`<div class="tiles">${list.map(x=>`<div class="tile"><button class="link" style="text-decoration:none;color:inherit;text-align:left" data-act="openCourse" data-arg="${x.c.id}" aria-label="Open ${esc(x.c.title)}">${cover(x.c.id)}</button><strong>${esc(x.c.title)}</strong><div class="meta small muted"><span>${x.c.level} · <span class="n">${x.c.hours}</span> h</span><span>${priceLine(x.c)}</span></div><div class="meta"><span class="n" style="font-weight:600">${x.q.ok?fmt(x.q.pts)+' pts':x.c.free?'No points needed':'—'}</span>${status(x)}</div><div class="row"><button class="btn sm" data-act="openCourse" data-arg="${x.c.id}">Details</button>${goalBtn(x.c)}</div></div>`).join('')}</div>`;
+ else body=`<div style="border-top:1px solid var(--line)">${list.map((x,i)=>`<div class="crow">${S.design===2?`<span class="ix">${String(i+1).padStart(2,'0')}</span>`:''}${cover(x.c.id)}<div style="min-width:0"><button class="link" style="text-decoration:none;color:var(--ink);font-family:'Schibsted Grotesk';font-size:17px;text-align:left" data-act="openCourse" data-arg="${x.c.id}">${esc(x.c.title)}</button><p class="small muted">${x.c.level} · <span class="n">${x.c.hours}</span> h · ${x.c.cat} · ${priceLine(x.c)}</p><div class="row" style="margin-top:6px">${status(x)}${goalBtn(x.c)}</div></div><div class="pts"><div class="n" style="font-size:${S.design===2?26:20}px;font-weight:600">${x.q.ok?fmt(x.q.pts):x.c.free?'0':'—'}</div><div class="tiny muted">${x.q.ok?'points':x.c.free?'free course':'not redeemable'}</div></div></div>`).join('')}</div>`;
+ return `${ph('Student Studio','Rewards catalog',`You have <span class="n">${fmt(b.available)}</span> points available. Required points come from the course price bands set by DEL.`)}
+ <div class="row" style="margin-bottom:16px;align-items:flex-end">
+  <div style="flex:1 1 240px"><label class="f" for="cat-q">Search</label><input class="inp" id="cat-q" data-in="catQ" value="${esc(u.q)}" placeholder="Course or topic"></div>
+  <div><label class="f" for="cat-f">Show</label><select class="inp" id="cat-f" data-ch="catF"><option value="all"${u.filter==='all'?' selected':''}>All courses</option><option value="now"${u.filter==='now'?' selected':''}>Can unlock now</option><option value="more"${u.filter==='more'?' selected':''}>Need more points</option><option value="prem"${u.filter==='prem'?' selected':''}>Premium only</option><option value="free"${u.filter==='free'?' selected':''}>Free courses</option></select></div>
+  <div><label class="f" for="cat-s">Sort</label><select class="inp" id="cat-s" data-ch="catS"><option value="pts-asc"${u.sort==='pts-asc'?' selected':''}>Points: low to high</option><option value="pts-desc"${u.sort==='pts-desc'?' selected':''}>Points: high to low</option><option value="price"${u.sort==='price'?' selected':''}>Regular price</option><option value="title"${u.sort==='title'?' selected':''}>Title</option></select></div>
+ </div>
+ <p class="tiny muted" style="margin-bottom:8px">Price basis: ${S.basis==='selling'?'current selling price':'regular catalogue price'}. <span class="n">${list.length}</span> course${list.length===1?'':'s'}.</p>
+ <div id="cat-results">${body}</div>`;
+}
+function courseDetail(){
+ const id=S.ui.course,c=CBY[id],p=S.prices[id],q=quoteFor(id),me=ME(),b=bal(me),ent=entitledBy(id),e=S.enroll[id],note=S.ui.note;
+ let unlock;
+ if(c.free) unlock=`<p class="ink2">${q.msg}</p>${e?'<p class="tag m">Enrolled</p>':'<button class="btn primary" data-act="enrolFree">Enrol for free</button>'}`;
+ else if(!q.ok) unlock=`<p class="note bad">${esc(q.msg)}</p>`;
+ else if(ent) unlock=`<p class="note warn"><strong>You already have full access</strong> through ${SRC_LABEL[ent]}${e.src[ent].exp?` until <span class="n">${fd(e.src[ent].exp)}</span>`:''}. Redeeming again would use points for nothing, so it's switched off.</p><button class="btn" disabled>Unlock with reward points</button>`;
+ else if(S.program.status!=='enabled'||S.program.redemptionPaused) unlock=`<p class="note warn">Redemption is paused right now. Your points are kept.</p><button class="btn" disabled>Unlock with reward points</button>`;
+ else if(b.available<q.pts) unlock=`<div class="dl"><dt>Required</dt><dd class="n">${fmt(q.pts)} pts</dd><dt>Your balance</dt><dd class="n">${fmt(b.available)} pts</dd><dt>Still needed</dt><dd class="n">${fmt(q.pts-b.available)} pts</dd></div><button class="btn" disabled aria-describedby="need-more">Unlock with reward points</button><p class="hint" id="need-more">Not enough points yet. Buying stays available above.</p>`;
+ else unlock=`<div class="dl"><dt>Required</dt><dd class="n">${fmt(q.pts)} pts</dd><dt>Your balance</dt><dd class="n">${fmt(b.available)} pts</dd><dt>After unlocking</dt><dd class="n">${fmt(b.available-q.pts)} pts</dd></div><button class="btn primary" data-act="startRedeem">Unlock with reward points</button>`;
+ const promo=e&&e.src.campaign&&!ent?`<p class="note">You're learning this course through promotional access (<span class="n">${e.progress}</span>% done). Downloads are not included. Buying it or unlocking it with points adds full access and downloads, and keeps your progress.</p>`:'';
+ return `<p class="small" style="margin-bottom:14px"><button class="link" data-act="go" data-arg="catalog">← Rewards catalog</button></p>
+ <div class="cdet"><div class="stack">${cover(id,true)}<p class="kicker small" style="color:var(--violet);font-weight:700;text-transform:uppercase;letter-spacing:.06em">${c.cat} · ${c.level} <span class="demo-tag">Demo data</span></p><h1 id="main-h" tabindex="-1">${esc(c.title)}</h1><p class="ink2"><span class="n">${c.hours}</span> hours · videos, hands-on labs, PDF slides, lab ZIPs, quizzes${c.free?'':' and a certificate'}. Access lasts 12 months.</p>${promo}</div>
+ <aside class="stack ${S.design===2?'':'panel'}"><div><p class="small muted" style="font-weight:600">Price</p><p style="font-size:28px;font-weight:600" class="n">${c.free?'Free':money(p.sell)}${!c.free&&p.sell<p.reg?` <s class="muted" style="font-size:18px">${money(p.reg)}</s>`:''}</p>${c.sale&&p.sell<p.reg?`<p class="tiny muted">${c.sale} on the selling price</p>`:''}</div>
+  ${c.free?'':`<div class="row"><button class="btn primary" data-act="mockCheckout" data-arg="buy">Buy now</button><button class="btn" data-act="mockCheckout" data-arg="cart">Add to cart</button><button class="btn" data-act="mockCheckout" data-arg="sub">Subscribe · All-Access</button></div>${note&&note.k==='checkout'?`<p class="hint" role="status">${note.m}</p>`:''}`}
+  <div style="border-top:1px solid var(--line);padding-top:14px" class="stack"><h2 style="font-size:18px">Unlock with reward points</h2>${q.ok?`<p class="tiny muted">${esc(q.how)}.</p>`:''}${unlock}</div>
+  ${!c.free&&q.ok&&!ent?`<div class="stack small" style="border-top:1px dashed var(--line-2);padding-top:12px"><p class="muted"><strong>Demo:</strong> set the balance with an audited adjustment.</p><div class="row"><button class="btn sm" data-act="setBal" data-arg="1500">Balance 1,500</button><button class="btn sm" data-act="setBal" data-arg="2500">Balance 2,500</button></div></div>`:''}
+ </aside></div>`;
+}
+function confirmScreen(){
+ const Q=S.quote;if(!Q)return courseDetail();
+ const c=CBY[Q.cid],b=bal(ME()),exp=new Date(TODAY.getTime()+S.program.accessMonths*30.44*864e5);
+ return `<p class="small" style="margin-bottom:14px"><button class="link" data-act="openCourse" data-arg="${c.id}">← Back to the course</button></p>
+ ${ph('Redemption','Confirm your unlock','Check the details. Nothing changes until you confirm.')}
+ <div class="grid2"><div class="stack">
+ ${Q.stale?`<div class="note warn" role="alert"><strong>The terms changed since your quote.</strong> ${Q.stale}<br>Your points haven't been touched. Review the updated terms below and confirm again.</div>`:''}
+ <dl class="dl"><dt>Course</dt><dd>${esc(c.title)}</dd><dt>Normal price</dt><dd class="n">${money(S.prices[c.id].reg)}${S.prices[c.id].sell<S.prices[c.id].reg?` (selling ${money(S.prices[c.id].sell)})`:''}</dd><dt>Priced on</dt><dd>${Q.basis==='selling'?'Current selling price':'Regular price'}</dd><dt>Required points</dt><dd class="n">${fmt(Q.pts)}</dd><dt>Current balance</dt><dd class="n">${fmt(b.available)}</dd><dt>Balance after</dt><dd class="n">${fmt(b.available-Q.pts)}</dd><dt>Access</dt><dd>12 months, until <span class="n">${fd(exp)}</span></dd><dt>Included</dt><dd>Videos, labs, slides, downloads, quizzes, certificate</dd><dt>Amount due</dt><dd class="n" style="font-size:20px">$0.00</dd></dl>
+ ${Q.err?`<p class="err" role="alert">${esc(Q.err)}</p>`:''}
+ <div class="row"><button class="btn primary" data-act="confirmRedeem">${Q.stale?'Confirm updated terms':'Confirm and unlock'}</button><button class="btn ghost" data-act="openCourse" data-arg="${c.id}">Cancel</button></div>
+ <p class="tiny muted">No payment is taken and no receipt is issued; you get a redemption confirmation. Points are deducted once, in the same step that grants access.</p></div>
+ <aside class="stack small" style="border-left:1px solid var(--line);padding-left:20px"><h3>Demo checks</h3><p class="ink2">Request key <span class="n">${Q.key}</span>. The server accepts it once.</p><button class="btn sm" data-act="dblClick">Send confirm twice (double-click test)</button><button class="btn sm" data-act="stalePrice">Admin changes this course's price now</button>${S.ui.note&&S.ui.note.k==='confirm'?`<p class="hint" role="status">${S.ui.note.m}</p>`:''}</aside></div>`;
+}
+function success(){
+ const s=S.success;if(!s)return dashboard();const c=CBY[s.cid];
+ return `${ph('Redemption','Course unlocked',`${esc(c.title)} is in My courses now, with downloads.`)}
+ <div class="grid2"><div class="stack"><dl class="dl"><dt>Confirmation</dt><dd class="n">${s.id}</dd><dt>Points used</dt><dd class="n">${fmt(s.pts)}</dd><dt>Balance now</dt><dd class="n">${fmt(bal(ME()).available)}</dd><dt>Access until</dt><dd class="n">${fd(s.exp)}</dd><dt>Amount paid</dt><dd class="n">$0.00</dd>${s.promo?`<dt>Progress</dt><dd>Kept: <span class="n">${s.progress}</span>%</dd>`:''}</dl>
+ ${s.dup?`<p class="note good">Double-click test: <span class="n">2</span> confirm requests arrived; <span class="n">1</span> redemption was processed and points were deducted once.</p>`:''}
+ ${s.promo?`<p class="note good">You had promotional access. It's now full access: downloads are unlocked and your progress is kept.</p>`:''}
+ <div class="row"><button class="btn primary" data-act="go" data-arg="mycourses">Go to My courses</button><button class="btn" data-act="go" data-arg="catalog">Back to the catalog</button></div></div>
+ <p class="small muted">This is a redemption confirmation, not a receipt: no payment was taken. It appears in your points ledger as a debit.</p></div>`;
+}
+function mycourses(){
+ const ids=Object.keys(S.enroll);
+ return `${ph('Student Studio','My courses','How you got each course and what it includes.')}
+ <div class="list">${ids.map(id=>{const e=S.enroll[id],c=CBY[id],srcs=Object.keys(e.src),full=entitledBy(id),exp=full&&e.src[full].exp;
+ return `<div class="li"><div style="width:140px">${cover(id)}</div><div class="grow"><strong>${esc(c.title)}</strong><div class="row" style="margin:6px 0">${srcs.map(s=>`<span class="tag ${s==='reward'?'v':s==='campaign'?'a':s==='free'?'':'s'}">${SRC_LABEL[s]}</span>`).join('')}</div><div class="bar" style="max-width:320px" role="img" aria-label="${e.progress}% complete"><i style="width:${e.progress}%"></i></div><p class="tiny muted" style="margin-top:4px"><span class="n">${e.progress}</span>% complete${e.cert?' · certificate earned':''}${exp?` · access until <span class="n">${fd(exp)}</span>`:''}</p></div><div class="small" style="min-width:200px">${downloadsOn(id)?'<span class="ok">Downloads unlocked</span>':`<span style="color:var(--amber)">Downloads locked</span><br><span class="tiny muted">Promotional access. <button class="link" data-act="openCourse" data-arg="${id}">Unlock options</button></span>`}</div></div>`}).join('')}</div>`;
+}
+
+/* ---------------- admin screens ---------------- */
+function totals(){
+ let iss=0,red=0,out=0;S.people.forEach(p=>{const b=bal(p);iss+=b.lifetime;red+=b.redeemed;out+=b.available});
+ const base={part:412,visits:6318,regs:964,qual:521,pend:23,rej:31,iss:38150,red:14250,unl:11,rev:184760,cat:52789};
+ return {part:base.part+S.people.length,visits:base.visits,regs:base.regs+S.learners.length,qual:base.qual+S.learners.filter(l=>l.status==='validated').length,pend:base.pend+S.reviews.filter(r=>r.status==='held').length,rej:base.rej+S.reviews.filter(r=>r.status==='rejected').length,iss:base.iss+iss,red:base.red+red,out:base.iss-base.red+out,unl:base.unl+S.unlocks,rev:base.rev+S.revenue.sim,cat:base.cat+S.catalogValue};
+}
+function overview(){
+ const t=totals(),held=S.reviews.filter(r=>r.status==='held').length,active=S.campaigns.find(c=>c.status==='active');
+ const k=(l,v,s)=>`<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div>${s?`<div class="s">${s}</div>`:''}</div>`;
+ return `${ph('Super Admin · DEL Rewards','Overview','Program health at a glance. Synthetic totals for the demo, plus every action taken in this mock.')}
+ <div class="stack-l"><section><h2 class="sr">Participation</h2><div class="kpis">${k('Participants',fmt(t.part))}${k('Link visits',fmt(t.visits),'consented')}${k('Registrations',fmt(t.regs),'via referral')}${k('Qualified',fmt(t.qual),'validated')}${k('In review',fmt(t.pend))}${k('Rejected',fmt(t.rej))}</div></section>
+ <section><h2 class="sr">Points</h2><div class="kpis">${k('Points issued',fmt(t.iss))}${k('Points redeemed',fmt(t.red))}${k('Outstanding',fmt(t.out),'liability, not cash')}${k('Course unlocks',fmt(t.unl))}</div></section>
+ <section class="grid2"><div class="${S.design===2?'':'panel'} stack"><h2>Money, kept apart</h2><div class="dl"><dt>Actual referral revenue</dt><dd class="n" style="color:var(--mint)">${money(t.rev)}</dd><dt>Catalogue value of redeemed courses</dt><dd class="n">${money(t.cat)}</dd></div><p class="tiny muted">Revenue counts only verified paid orders by referred learners, net of refunds. Catalogue value is nonfinancial: no money changed hands.</p></div>
+ <div class="${S.design===2?'':'panel'} stack"><h2>Needs attention</h2><ul class="feed"><li><span class="dot" style="background:var(--amber)"></span><span style="flex:1"><span class="n">${held}</span> referral${held===1?'':'s'} held for review</span><button class="btn sm" data-act="go" data-arg="review">Review</button></li><li><span class="dot"></span><span style="flex:1">Program ${S.program.status}${S.program.earningPaused?', earning paused':''}${S.program.redemptionPaused?', redemption paused':''}</span><button class="btn sm" data-act="go" data-arg="program">Settings</button></li><li><span class="dot" style="background:var(--sky)"></span><span style="flex:1">${active?`Campaign “${esc(active.name)}” active: <span class="n">${fmt(active.used)}</span> / <span class="n">${fmt(active.budget)}</span> bonus pts`:'No campaign active'}</span><button class="btn sm" data-act="go" data-arg="campaigns">Campaigns</button></li><li><span class="dot" style="background:var(--mint)"></span><span style="flex:1">Earning rules v${S.rules.v}: ${EV.map(e=>S.rules[e].on?S.rules[e].pts:'off').join(' · ')}</span><button class="btn sm" data-act="go" data-arg="rules">Rules</button></li></ul></div></section>
+ <section class="stack"><div class="between"><h2>Latest changes</h2><button class="link" data-act="go" data-arg="audit">Audit log</button></div>${auditTable(S.audit.slice(0,5))}</section></div>`;
+}
+function auditTable(rows){return `<div class="tbl-wrap"><table><thead><tr><th>When</th><th>Who</th><th>Action</th><th>Detail</th></tr></thead><tbody>${rows.map(a=>`<tr><td class="nw n">${fdt(a.at)}</td><td class="nw">${esc(a.actor)}</td><td class="nw"><strong>${esc(a.action)}</strong></td><td>${esc(a.detail)}</td></tr>`).join('')}</tbody></table></div>`}
+function program(){
+ const p=S.program;
+ return `${ph('Super Admin · DEL Rewards','Program settings','Stored in the existing platform settings. Changes take effect without a redeploy and are audited.')}
+ <div class="stack-l" style="max-width:820px">
+ <section class="stack"><h2>Status</h2>${seg('progStatus',p.status,[['draft','Draft'],['enabled','Enabled'],['paused','Paused']],'Program status')}<p class="small ink2">Draft: hidden from students. Paused: nothing new is earned or redeemed; balances and unlocked courses are kept.</p></section>
+ <section class="stack"><h2>Pause one side only</h2>${sw('progPause','earningPaused',p.earningPaused,'Pause earning (no new awards)')}${sw('progPause','redemptionPaused',p.redemptionPaused,'Pause redemption (points kept, unlock buttons off)')}<p class="small ink2">A redemption pause needs clear notice to students and the owner's approval.</p></section>
+ <section class="stack"><h2>Policy values</h2><div class="dl"><dt>Attribution window</dt><dd><span class="n">${p.attributionDays}</span> days · typed code beats a stored link</dd><dt>Risk review before release</dt><dd><span class="n">${p.riskHours}</span> hours</dd><dt>Refund hold (purchases, subscriptions)</dt><dd><span class="n">${p.holdDays}</span> days · the existing refund window</dd><dt>Access from a redemption</dt><dd><span class="n">${p.accessMonths}</span> months</dd><dt>Points expiration</dt><dd>Off</dd><dt>Age eligibility</dt><dd>18+ proposed</dd><dt>Instructor courses</dt><dd>Excluded (DEL-owned only)</dd></div><p class="tiny muted">These are proposed defaults and open owner decisions (see Architecture › Owner decisions). In this mock they are read-only.</p></section></div>`;
+}
+function rules(){
+ const R=S.rules,D=S.ruleDraft||JSON.parse(JSON.stringify(R)),dirty=!!S.ruleDraft;
+ const learners=S.learners.filter(l=>l.status!=='rejected');const sel=S.ui.simLearner||learners[learners.length-1].n;
+ return `${ph('Super Admin · DEL Rewards','Earning rules',`Four independent rules. Live version: <strong class="n">v${R.v}</strong>. Edits are a draft until you save; saved changes apply to events that qualify afterwards.`)}
+ <div class="tbl-wrap"><table><thead><tr><th>Rule</th><th>On</th><th>Points</th><th>Qualifies when</th><th>Frequency</th><th>Hold</th></tr></thead><tbody>${EV.map(e=>`<tr><td class="nw"><strong>${RM[e].label}</strong></td><td>${sw('ruleOn',e,D[e].on,`<span class="sr">${RM[e].label} on</span>`)}</td><td><input class="inp sm n" style="width:96px" inputmode="numeric" aria-label="${RM[e].label} points" data-ch="rulePts" data-arg="${e}" value="${esc(D[e].pts)}"></td><td style="min-width:220px">${RM[e].q}</td><td style="min-width:170px">${RM[e].freq}</td><td class="nw">${RM[e].hold}</td></tr>`).join('')}</tbody></table></div>
+ ${S.ruleErrors.length?`<div class="note bad" role="alert" style="margin-top:12px">${S.ruleErrors.map(esc).join('<br>')}</div>`:''}
+ <div class="row" style="margin-top:14px"><button class="btn" data-act="rulePreview" ${dirty?'':'disabled'}>Preview changes</button><button class="btn ghost" data-act="ruleDiscard" ${dirty?'':'disabled'}>Discard draft</button><button class="btn ghost" data-act="ruleReload">Reload saved settings</button><button class="btn sm ghost" data-act="ruleExample">Fill owner example (75 · 80 · 120 · 200)</button></div>
+ ${S.ui.note&&S.ui.note.k==='rules'?`<p class="hint ok" role="status">${S.ui.note.m}</p>`:''}
+ ${S.rulePreview&&dirty?`<section class="${S.design===2?'':'panel'} stack" style="margin-top:18px"><h2>Preview: v${R.v} → v${R.v+1}</h2><div class="tbl-wrap"><table><thead><tr><th>Rule</th><th>Now (v${R.v})</th><th>After saving (v${R.v+1})</th></tr></thead><tbody>${EV.map(e=>{const a=R[e],b=D[e],ch=a.on!==b.on||a.pts!==+b.pts;return `<tr><td>${RM[e].label}</td><td class="n">${a.on?a.pts:'off'}</td><td class="n">${ch?'<strong>':''}${b.on?b.pts:'off'}${ch?'</strong>':''}</td></tr>`}).join('')}<tr><td><strong>One learner, all four</strong></td><td class="n">${EV.reduce((s,e)=>s+(R[e].on?R[e].pts:0),0)}</td><td class="n"><strong>${EV.reduce((s,e)=>s+(D[e].on?+D[e].pts:0),0)}</strong></td></tr></tbody></table></div><p class="small ink2">Prospective only: awards already pending or released keep their version. Learners mid-way keep earlier awards; their next qualifying event uses v${R.v+1}.</p><div class="row"><button class="btn primary" data-act="ruleSave">Save as v${R.v+1}</button></div></section>`:''}
+ <section class="stack" style="margin-top:34px"><div class="sect-h"><h2>Simulate an event</h2><p>Fires a qualifying event for a learner referred by DEL-X7K92 and shows the award under the live rules.</p></div>
+  <div class="row" style="align-items:flex-end"><div><label class="f" for="sim-l">Referred learner</label><select class="inp" id="sim-l" data-ch="simLearner">${learners.map(l=>`<option value="${l.n}"${l.n===sel?' selected':''}>Learner #${l.n} · ${LSTAT(l)[0]}</option>`).join('')}</select></div><button class="btn" data-act="simNew">New referred learner</button></div>
+  <div class="row">${EV.map(e=>`<button class="btn sm" data-act="sim" data-arg="${e}">${RM[e].label}</button>`).join('')}<button class="btn sm" data-act="simAll">All four</button><button class="btn sm ghost" data-act="simFail">Failed payment</button><button class="btn sm ghost" data-act="simTrial">Free trial</button><button class="btn sm ghost" data-act="simRefund">Refund purchase</button><button class="btn sm ghost" data-act="release">Clear holds</button></div>
+  ${S.simLog.length?`<ul class="feed" aria-live="polite">${S.simLog.slice(0,8).map(l=>`<li><span class="dot" style="background:var(--${l.kind==='good'?'mint':l.kind==='bad'?'rose':'muted'})"></span><span style="flex:1">Learner #${l.n} · ${esc(l.msg)}<br><span class="tiny muted n">${fdt(l.at)}</span></span><strong class="n">${l.pts>0?'+':''}${l.pts}</strong></li>`).join('')}</ul>`:'<p class="muted small">No simulated events yet.</p>'}
+ </section>
+ <section class="stack" style="margin-top:30px"><h2>Version history</h2><div class="tbl-wrap"><table><thead><tr><th>Version</th><th>Saved</th><th>Values (reg · completion · purchase · subscription)</th></tr></thead><tbody>${S.ruleHistory.slice().reverse().map(h=>`<tr><td class="n">v${h.v}</td><td class="nw n">${fdt(h.at)}</td><td class="n">${esc(h.values)}</td></tr>`).join('')}</tbody></table></div></section>`;
+}
+const centsToStr=c=>c==null?'':(c/100).toFixed(2);
+function parseMoney(s){s=String(s).trim();if(s==='')return null;if(!/^\d+(\.\d{1,2})?$/.test(s))return NaN;return Math.round(parseFloat(s)*100)}
+function validateBands(list){
+ const errs=[];list.forEach((b,i)=>{if(b.status==='archived')return;const lab=`Band ${i+1}`;
+  if(Number.isNaN(b.min)||b.min==null)errs.push(`${lab}: the minimum must be a price like 20.00.`);
+  if(Number.isNaN(b.max))errs.push(`${lab}: the maximum must be a price, or empty for no upper limit.`);
+  if(!Number.isNaN(b.min)&&b.min!=null&&b.min<1)errs.push(`${lab}: prices start at $0.01; free courses need no points.`);
+  if(b.max!=null&&!Number.isNaN(b.max)&&!Number.isNaN(b.min)&&b.max<b.min)errs.push(`${lab}: the maximum is below the minimum.`);
+  if(typeof b.pts!=='number'||Number.isNaN(b.pts))errs.push(`${lab}: points must be a whole number.`);
+  else if(b.pts<0)errs.push(`${lab}: points can't be negative.`);
+  else if(!Number.isInteger(b.pts))errs.push(`${lab}: points must be a whole number (no fractions).`);
+  else if(b.pts===0)errs.push(`${lab}: 0 points would grant courses for free. Use at least 1.`)});
+ if(errs.length)return errs;
+ const a=activeBands(list);if(!a.length)return ['No active bands: every redemption would be blocked.'];
+ if(a.filter(b=>b.max==null).length>1)errs.push('More than one band has no upper limit. Only the highest band may be open-ended.');
+ if(a[0].min!==1)errs.push(`Gap: prices from $0.01 to ${money(a[0].min-1)} have no band.`);
+ for(let i=1;i<a.length;i++){const p=a[i-1],c=a[i];if(p.max==null){errs.push(`Band from ${money(p.min)} has no upper limit but another band starts at ${money(c.min)}.`);continue}if(c.min<=p.max)errs.push(`Overlap: ${money(p.min)}–${money(p.max)} and ${money(c.min)}–${c.max==null?'no limit':money(c.max)}.`);else if(c.min>p.max+1)errs.push(`Gap: prices from ${money(p.max+1)} to ${money(c.min-1)} have no band.`)}
+ const last=a[a.length-1];if(last.max!=null)errs.push(`Gap: prices above ${money(last.max)} have no band. Make the highest band open-ended.`);
+ return [...new Set(errs)];
+}
+function pricing(){
+ const D=S.bandDraft||S.bands,dirty=!!S.bandDraft;
+ const rowsB=D.map((b,i)=>b.status==='archived'?'':`<tr><td class="n">${i+1}</td><td><input class="inp sm n" style="width:100px" aria-label="Band ${i+1} minimum USD" data-ch="band" data-arg="${i}|min" value="${Number.isNaN(b.min)?esc(b._min):centsToStr(b.min)}" inputmode="decimal"></td><td><input class="inp sm n" style="width:110px" aria-label="Band ${i+1} maximum USD, empty for no limit" data-ch="band" data-arg="${i}|max" value="${Number.isNaN(b.max)?esc(b._max):centsToStr(b.max)}" placeholder="No limit" inputmode="decimal"></td><td><input class="inp sm n" style="width:90px" aria-label="Band ${i+1} points" data-ch="band" data-arg="${i}|pts" value="${Number.isNaN(b.pts)||typeof b.pts!=='number'?esc(b._pts??''):b.pts}" inputmode="numeric"></td><td>${sw('bandOn',i,b.status==='active',`<span class="small">${b.status==='active'?'Active':'Disabled'}</span>`)}</td><td><button class="btn sm ghost" data-act="bandArchive" data-arg="${i}">Archive</button></td></tr>`).join('');
+ const arch=D.map((b,i)=>[b,i]).filter(([b])=>b.status==='archived');
+ const paid=COURSES.filter(c=>!c.free);
+ const prevRows=paid.map(c=>{const a=quoteFor(c.id),b=dirty?quoteFor(c.id,{bands:S.bandDraft}):a;const ch=(a.ok?a.pts:null)!==(b.ok?b.pts:null);return `<tr><td>${esc(c.title)}</td><td class="r n">${money(basisPrice(c.id))}</td><td class="r n">${a.ok?fmt(a.pts):'blocked'}</td><td class="r n">${ch?'<strong>':''}${b.ok?fmt(b.pts):'blocked'}${ch?'</strong>':''}</td></tr>`}).join('');
+ const simP=parseMoney(S.ui.simPrice);const disc=[0,10,20,30,50,60];
+ const simRows=Number.isNaN(simP)||simP==null?'<tr><td colspan="4" class="err">Enter a price like 79.99</td></tr>':disc.map(d=>{const sell=Math.round(simP*(100-d)/100);const r=bandFor(simP),s=bandFor(sell);return `<tr><td class="n">${d}%</td><td class="r n">${money(sell)}</td><td class="r n"${S.basis==='regular'?' style="font-weight:700"':''}>${r?fmt(r.pts):'blocked'}</td><td class="r n"${S.basis==='selling'?' style="font-weight:700"':''}>${s?fmt(s.pts):'blocked'}</td></tr>`}).join('');
+ const bounds=[1999,2000,3999,4000,5999,6000,7999,8000,9999,10000,14999,15000,19999,20000,35000];const exp=c=>{const d=DEFAULT_BANDS.find(b=>c>=b[0]&&(b[1]==null||c<=b[1]));return d?d[2]:null};
+ return `${ph('Super Admin · DEL Rewards','Course rewards',`How many points each course needs. Bands v<span class="n">${S.bandsV}</span>, price basis: ${S.basis==='selling'?'current selling price':'regular price'}. Cash prices and checkout are never changed here.`)}
+ <div class="stack-l">
+ <section class="stack"><h2>Price basis</h2>${seg('basis',S.basis,[['regular','Regular catalogue price (recommended)'],['selling','Current selling price']],'Price basis')}<p class="small ink2">Taxes, fees, personal coupons, subscriptions and temporary free access never count toward the basis. Quotes update at once in the catalogue and course pages.</p></section>
+ <section class="stack"><div class="sect-h"><h2>Redemption price bands</h2><p>Minimum and maximum are inclusive, in USD.</p></div>
+  <div class="tbl-wrap"><table><thead><tr><th>#</th><th>Min USD</th><th>Max USD</th><th>Points</th><th>Status</th><th></th></tr></thead><tbody>${rowsB}</tbody></table></div>
+  ${arch.length?`<p class="small muted">Archived: ${arch.map(([b,i])=>`<span class="n">${money(b.min)}–${b.max==null?'no limit':money(b.max)} (${b.pts} pts)</span> <button class="link" data-act="bandRestore" data-arg="${i}">restore</button>`).join(' · ')}</p>`:''}
+  ${S.bandErrors.length?`<div class="note bad" role="alert"><strong>Can't publish yet.</strong><br>${S.bandErrors.map(esc).join('<br>')}</div>`:''}
+  <div class="row"><button class="btn" data-act="bandAdd">Add band</button><button class="btn" data-act="bandValidate" ${dirty?'':'disabled'}>Validate and preview</button><button class="btn primary" data-act="bandPublish" ${dirty&&S.bandPreview&&!S.bandErrors.length?'':'disabled'}>Publish as v${S.bandsV+1}</button><button class="btn ghost" data-act="bandDiscard" ${dirty?'':'disabled'}>Discard draft</button><button class="btn ghost" data-act="bandReload">Reload saved</button></div>
+  <p class="tiny muted">Try: set band 3 minimum to 39.00 (overlap), 41.00 (gap), points to -5 or 12.5, or clear band 7's maximum (two open-ended bands).</p>
+  ${S.ui.note&&S.ui.note.k==='bands'?`<p class="hint ok" role="status">${S.ui.note.m}</p>`:''}
+  <h3 style="margin-top:10px">Affected courses ${dirty?'(live → draft)':'(live)'}</h3><div class="tbl-wrap"><table><thead><tr><th>Course</th><th class="r">Basis price</th><th class="r">Points now</th><th class="r">${dirty?'After publishing':'Points'}</th></tr></thead><tbody>${prevRows}</tbody></table></div></section>
+ <section class="stack"><div class="sect-h"><h2>Per-course settings</h2><p>Only DEL-owned courses switched on here can be redeemed. An override beats the bands.</p></div>
+  <div class="tbl-wrap"><table><thead><tr><th>Course</th><th>Eligible</th><th class="r">Regular</th><th>Selling price</th><th>Override pts</th><th class="r">Quote</th></tr></thead><tbody>${COURSES.map(c=>{const cfg=S.courseCfg[c.id],q=quoteFor(c.id),p=S.prices[c.id];return `<tr><td>${esc(c.title)}</td><td>${c.free?'<span class="muted small">Free</span>':sw('courseElig',c.id,cfg.eligible,'<span class="sr">Eligible</span>')}</td><td class="r n">${c.free?'—':money(p.reg)}</td><td>${c.free?'':`<input class="inp sm n" style="width:96px" aria-label="${esc(c.title)} selling price" data-ch="sellPrice" data-arg="${c.id}" value="${centsToStr(p.sell)}" inputmode="decimal">`}</td><td>${c.free?'':`<input class="inp sm n" style="width:90px" aria-label="${esc(c.title)} override points" data-ch="override" data-arg="${c.id}" value="${cfg.override??''}" placeholder="none" inputmode="numeric">`}</td><td class="r n nw">${q.ok?fmt(q.pts)+(cfg.override!=null?' (override)':''):c.free?'no points':'blocked'}</td></tr>`}).join('')}</tbody></table></div>
+  <div class="row"><button class="btn sm ghost" data-act="resetPrices">Restore demo prices</button><span class="tiny muted">A selling price of 0.00 shows the temporary-$0 case: never a 0-point unlock.</span></div>
+  ${S.ui.note&&S.ui.note.k==='course'?`<p class="${S.ui.note.bad?'err':'hint ok'}" role="status">${S.ui.note.m}</p>`:''}</section>
+ <section class="grid2"><div class="stack"><h2>Discount simulator</h2><div class="row" style="align-items:flex-end"><div><label class="f" for="sim-p">Regular price, USD</label><input class="inp n" id="sim-p" data-ch="simPrice" value="${esc(S.ui.simPrice)}" style="width:140px" inputmode="decimal"></div><p class="small muted">Uses the live bands. Bold = the basis in use.</p></div><div class="tbl-wrap"><table><thead><tr><th>Discount</th><th class="r">Selling price</th><th class="r">Regular basis</th><th class="r">Selling basis</th></tr></thead><tbody>${simRows}</tbody></table></div><p class="tiny muted">Cent rounding as illustrated; real amounts come from the existing pricing service.</p></div>
+ <div class="stack"><h2>Boundary tests</h2><div class="tbl-wrap"><table><thead><tr><th class="r">Price</th><th class="r">Live bands</th><th class="r">Defaults</th><th>Check</th></tr></thead><tbody>${bounds.map(c=>{const b=bandFor(c),e=exp(c);return `<tr><td class="r n">${money(c)}</td><td class="r n">${b?fmt(b.pts):'blocked'}</td><td class="r n">${fmt(e)}</td><td>${b&&b.pts===e?'<span class="tag m">matches</span>':'<span class="tag a">changed</span>'}</td></tr>`}).join('')}<tr><td class="r">Free course</td><td class="r" colspan="2">No points needed (enrol free)</td><td><span class="tag">separate</span></td></tr><tr><td class="r">Premium at $0 promo</td><td class="r" colspan="2">Blocked, never 0 points</td><td><span class="tag">separate</span></td></tr></tbody></table></div></div></section>
+ </div>`;
+}
+function campaigns(){
+ const L={reg:'Registration',comp:'Completion',purch:'Purchase',sub:'Subscription'};
+ return `${ph('Super Admin · DEL Rewards','Campaigns','Temporary multipliers on earning rules. At most one campaign is active, so multipliers never stack; when its budget runs out, awards fall back to base points.')}
+ <div class="tbl-wrap"><table><thead><tr><th>Campaign</th><th>Dates</th><th class="r">Multiplier</th><th>Scope</th><th class="r">Budget used</th><th>Status</th><th></th></tr></thead><tbody>${S.campaigns.map(c=>`<tr><td><strong>${esc(c.name)}</strong></td><td class="nw n">${esc(c.start)} → ${esc(c.end)}<br><span class="tiny muted">${esc(c.tz)}</span></td><td class="r n">× ${c.mult}</td><td>${c.scope.map(s=>L[s]).join(', ')}</td><td class="r n nw">${fmt(c.used)} / ${fmt(c.budget)}</td><td><span class="tag ${c.status==='active'?'m':c.status==='ended'?'':c.status==='paused'?'a':'s'}">${c.status}</span></td><td class="nw">${c.status==='active'?`<button class="btn sm" data-act="campSet" data-arg="${c.id}|paused">Pause</button> <button class="btn sm ghost" data-act="campSet" data-arg="${c.id}|ended">End</button>`:c.status==='ended'?'':`<button class="btn sm" data-act="campSet" data-arg="${c.id}|active">Activate now</button>`}</td></tr>`).join('')}</tbody></table></div>
+ ${S.campErr?`<p class="err" role="alert">${esc(S.campErr)}</p>`:''}
+ <form class="stack" data-form="campaign" novalidate style="margin-top:28px;max-width:760px"><h2>New campaign</h2>
+  <div class="grid2" style="gap:14px"><div><label class="f" for="cp-name">Name</label><input class="inp" id="cp-name" placeholder="e.g. Exam season"></div><div><label class="f" for="cp-tz">Time zone</label><select class="inp" id="cp-tz"><option>UTC</option><option>Africa/Lagos</option><option>Africa/Nairobi</option><option>America/New_York</option><option>Europe/Paris</option></select></div>
+  <div><label class="f" for="cp-start">Start</label><input class="inp n" id="cp-start" type="date" value="2027-01-10"></div><div><label class="f" for="cp-end">End</label><input class="inp n" id="cp-end" type="date" value="2027-01-24"></div>
+  <div><label class="f" for="cp-mult">Multiplier</label><input class="inp n" id="cp-mult" value="1.5" inputmode="decimal"><p class="hint">Between 1.1 and 3.</p></div><div><label class="f" for="cp-budget">Bonus points budget</label><input class="inp n" id="cp-budget" value="5000" inputmode="numeric"></div></div>
+  <fieldset style="border:0;padding:0;margin:0"><legend class="f">Applies to</legend><div class="row">${EV.map(e=>`<label class="row small" style="gap:6px"><input type="checkbox" name="cp-scope" value="${e}" ${e==='reg'||e==='comp'?'checked':''}> ${L[e]}</label>`).join('')}</div></fieldset>
+  <div class="row"><button class="btn primary" type="submit">Save as draft</button><span class="tiny muted">Paid-conversion bonuses stay an owner decision.</span></div></form>`;
+}
+function students(){
+ const q=S.ui.stq.trim().toLowerCase();const list=S.people.filter(p=>!q||p.name.toLowerCase().includes(q)||p.code.toLowerCase().includes(q)||p.country.toLowerCase().includes(q));
+ const sel=S.ui.sel&&P(S.ui.sel);
+ const tbl=`<div class="tbl-wrap"><table><thead><tr><th>Student</th><th>Code</th><th>Country</th><th class="r">Available</th><th class="r">Referrals</th><th></th></tr></thead><tbody>${list.length?list.map(p=>{const b=bal(p);return `<tr${sel&&sel.id===p.id?' style="background:var(--violet-soft)"':''}><td>${esc(p.name)}<br><span class="tiny muted">${esc(p.email)}</span></td><td class="n nw">${p.code}</td><td class="nw">${esc(p.country)}</td><td class="r n">${fmt(b.available)}</td><td class="r n">${p.id==='me'?S.learners.length:p.refs}</td><td><button class="btn sm" data-act="selStudent" data-arg="${p.id}">Open</button></td></tr>`}).join(''):'<tr><td colspan="6" class="muted">No students match.</td></tr>'}</tbody></table></div>`;
+ let det='';
+ if(sel){const b=bal(sel),n=S.ui.note&&S.ui.note.k==='adj'?S.ui.note:null;det=`<section class="${S.design===2?'':'panel'} stack" id="st-detail" style="margin-top:24px"><div class="between"><h2>${esc(sel.name)}</h2><button class="btn sm ghost" data-act="selStudent" data-arg="">Close</button></div><div class="dl"><dt>Code</dt><dd class="n">${sel.code}</dd><dt>Country</dt><dd>${esc(sel.country)}</dd><dt>Referrals (aggregate)</dt><dd class="n">${sel.id==='me'?S.learners.length:sel.refs}</dd></div>${balStrip(b)}<h3>Ledger</h3>${ledgerTable(sel.ledger.slice().reverse().slice(0,8))}
+ <form class="stack" data-form="adjust" novalidate style="max-width:560px"><h3>Adjust points</h3><p class="small ink2">Adds a ledger row with your name, the time and the reason. Balances are never edited directly.</p><div class="row" style="align-items:flex-start"><div style="width:140px"><label class="f" for="adj-pts">Points (+/−)</label><input class="inp n" id="adj-pts" inputmode="numeric" placeholder="e.g. 50"></div><div style="flex:1 1 240px"><label class="f" for="adj-r">Reason</label><input class="inp" id="adj-r" placeholder="At least 10 characters"></div></div>${n?`<p class="${n.bad?'err':'hint ok'}" role="status">${esc(n.m)}</p>`:''}<div><button class="btn primary" type="submit">Record adjustment</button></div></form></section>`}
+ return `${ph('Super Admin · DEL Rewards','Students','Search by name, code or country. The detail shows balances and the ledger; changes go through audited adjustments.')}
+ <div style="max-width:420px;margin-bottom:14px"><label class="f" for="st-q">Search</label><input class="inp" id="st-q" data-in="stQ" value="${esc(S.ui.stq)}" placeholder="Name, DEL- code or country"></div><div id="st-results">${tbl}</div>${det}`;
+}
+function review(){
+ return `${ph('Super Admin · DEL Rewards','Referral review','Held referrals wait here. Points stay pending until a person decides. Every decision needs a reason and can be appealed.')}
+ <p class="note small" style="margin-bottom:18px"><strong>A shared network alone is not a reason to reject.</strong> Families, schools, offices and cafés share one connection. Look for stronger evidence, such as duplicate identities or no genuine learning.</p>
+ <div class="list">${S.reviews.map(r=>`<article class="li" style="align-items:flex-start"><div class="grow stack" style="--x:0"><div class="between"><h3><span class="n">${r.id}</span> · ${esc(r.who)}</h3><span class="tag ${r.status==='held'?'a':r.status==='approved'?'m':'r'}">${r.status}</span></div><p class="tiny muted n">${fd(r.at)}</p><ul class="small ink2" style="margin:0;padding-left:18px">${r.signals.map(s=>`<li>${esc(s)}</li>`).join('')}</ul>
+ ${r.status==='held'?`<div><label class="f" for="rv-${r.id}">Reason for the decision</label><input class="inp" id="rv-${r.id}" placeholder="What you checked and why"></div>${r.warn?`<p class="err" role="alert">${esc(r.warn)}</p>`:''}<div class="row"><button class="btn sm primary" data-act="revDecide" data-arg="${r.id}|approved">Approve</button><button class="btn sm danger" data-act="revDecide" data-arg="${r.id}|rejected">Reject</button></div>`:`<p class="small"><strong>Decision:</strong> ${esc(r.reason)}${r.learner?` <span class="muted">(${r.status==='approved'?'pending award released to DEL-X7K92':'pending award reversed'})</span>`:''}</p>`}</div></article>`).join('')}</div>`;
+}
+function mulberry(a){return()=>{a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const DAILY=(()=>{const r=mulberry(42),out=[];for(let i=0;i<90;i++){const v=Math.round(55+i*.6+r()*40);const rg=Math.round(v*(.13+r()*.05));const ve=Math.round(rg*(.74+r()*.12));const q=Math.round(ve*(.5+r()*.15));out.push({v,rg,ve,q,rd:r()<.18?1:0,rev:Math.round(q*.12*3999*(r()<.5?1:0))})}return out})();
+function analytics(){
+ const rng=S.ui.range,days=rng==='today'?1:+rng,slice=DAILY.slice(90-days);
+ const sum=k=>slice.reduce((a,d)=>a+d[k],0);
+ const live=S.simLog.filter(l=>l.pts>0).length;
+ const f=[['Link visits',sum('v')],['Registrations',sum('rg')+(rng==='today'?S.learners.length-10:0)],['Email verified',sum('ve')],['Qualified',sum('q')+(rng==='today'?live:0)],['Redemptions',sum('rd')+(rng==='today'?S.unlocks:0)]];
+ const max=f[0][1]||1;
+ const rev=sum('rev')+(rng==='today'?S.revenue.sim:0),cat=sum('rd')*4499+(rng==='today'?S.catalogValue:0);
+ let bars=slice.map(d=>d.rg);let labels=slice.map((d,i)=>fd(dayISO(-(days-1-i))).replace(/ \d{4}$/,''));
+ if(rng==='today'){const r=mulberry(7);bars=Array.from({length:24},(_,h)=>Math.round((h>6&&h<23?2:0)+r()*3));labels=bars.map((_,h)=>String(h).padStart(2,'0')+':00')}
+ const W=720,H=200,pl=34,pb=24,bm=Math.max(...bars,1),bw=(W-pl-6)/bars.length,ticks=[0,Math.round(bm/2),bm];
+ const every=Math.ceil(bars.length/8);
+ const chart=`<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Registrations per ${rng==='today'?'hour today':'day'}, peak ${bm}" style="width:100%;height:auto;display:block">${ticks.map(t=>{const y=H-pb-(t/bm)*(H-pb-10);return `<line class="gl" x1="${pl}" x2="${W}" y1="${y}" y2="${y}"/><text x="${pl-6}" y="${y+4}" text-anchor="end">${t}</text>`}).join('')}${bars.map((v,i)=>{const h=(v/bm)*(H-pb-10);return `<rect class="bx" x="${(pl+i*bw+bw*.15).toFixed(1)}" y="${(H-pb-h).toFixed(1)}" width="${Math.max(1,bw*.7).toFixed(1)}" height="${h.toFixed(1)}" rx="1.5"><title>${labels[i]}: ${v}</title></rect>`}).join('')}${labels.map((l,i)=>i%every===0?`<text x="${(pl+i*bw+bw/2).toFixed(1)}" y="${H-6}" text-anchor="middle">${l}</text>`:'').join('')}</svg>`;
+ const src=[['Direct link',.41],['WhatsApp',.27],['Email',.12],['LinkedIn',.09],['Telegram',.05],['Unknown attribution',.06]],reg=[['Africa',.46],['North America',.24],['Europe',.14],['Asia',.11],['Unknown',.05]];
+ const share=(arr,tot)=>`<div class="tbl-wrap"><table><tbody>${arr.map(([n,p])=>`<tr><td>${n}</td><td style="width:45%"><div class="bar"><i style="width:${p*100/arr[0][1]}%"></i></div></td><td class="r n">${fmt(Math.round(tot*p))}</td></tr>`).join('')}</tbody></table></div>`;
+ return `${ph('Super Admin · Analytics & Activity','Referrals',`A Referrals view inside the existing Analytics & Activity dashboard. Test and bot traffic excluded; each learner counted once.`,seg('range',rng,[['today','Today'],['7','7 days'],['30','30 days'],['90','90 days']],'Date range'))}
+ <div class="stack-l"><section class="grid2"><div class="stack"><h2>Funnel</h2><div class="funnel">${f.map(([l,v],i)=>`<div class="fr"><span class="small">${l}</span><div><div class="fb" style="width:${Math.max(1,v/max*100)}%"></div></div><span class="n r" style="text-align:right">${fmt(v)}${i?`<br><span class="tiny muted">${(v/(f[i-1][1]||1)*100).toFixed(0)}%</span>`:''}</span></div>`).join('')}</div><p class="tiny muted">Each % is relative to the step before. Denominator for visits: consented referral-link visits.</p></div>
+ <div class="stack"><h2>Money vs nonfinancial</h2><div class="kpis"><div class="kpi"><div class="l">Actual referral revenue</div><div class="v" style="color:var(--mint)">${money(rev)}</div><div class="s">verified orders, net of refunds</div></div><div class="kpi"><div class="l">Catalogue value redeemed</div><div class="v">${money(cat)}</div><div class="s">nonfinancial, no money moved</div></div></div><div class="kpis" style="border-top:0"><div class="kpi"><div class="l">Points issued</div><div class="v">${fmt(sum('q')*120)}</div></div><div class="kpi"><div class="l">Est. delivery cost</div><div class="v">${money(sum('rd')*310)}</div><div class="s">streaming and storage, estimate</div></div></div></div></section>
+ <section class="stack"><h2>Registrations through referral links</h2>${chart}</section>
+ <section class="grid2"><div class="stack"><h3>Sources</h3>${share(src,f[1][1])}</div><div class="stack"><h3>Approximate region</h3>${share(reg,f[1][1])}</div></section></div>`;
+}
+function auditScreen(){return `${ph('Super Admin · DEL Rewards','Audit log','Every settings change, adjustment, review decision and campaign change. Append-only.')}${auditTable(S.audit)}`}
+function arch(){
+ const dec=[['Point values','Confirm 50 / 50 / 100 / 150, or start with registration and learning awards only.'],['Paid conversion bonuses','Whether purchase and subscription awards launch at all, and for whom.'],['Holds','Risk review length; refund hold equal to the existing refund window (14 days proposed).'],['Attribution window','30 days proposed; typed code beats a stored link.'],['Expiration','Off proposed. If ever on: prospective, with advance notice.'],['Access duration','12 months proposed, the same as a purchase.'],['Age eligibility','18+ proposed; protections for younger learners; legal and privacy review before launch.'],['Instructor courses','DEL-owned only at launch; instructor opt-in needs an approved compensation model.'],['Campaign stacking','One active campaign at a time proposed.'],['Price bands and basis','Confirm the band table; regular price basis recommended.'],['Limits and budget','Per-referrer caps and a global monthly issuance budget.'],['Regional terms','Review of incentive disclosure and noncash terms by region.']];
+ const ph7=[['1','Identity, attribution, ledger','Referral codes (lazy + idempotent backfill), attribution table, append-only ledger. Additive migrations only.'],['2','Settings and student experience','Rules, bands and program settings in platform settings; Student Studio pages.'],['3','Redemption and entitlements','Quote, confirm, idempotent debit + Enrollment grant in one transaction.'],['4','Admin review, campaigns, audit','Review queue, adjustments, campaigns, audit entries.'],['5','Marketing, analytics, notifications','Landing page, placements, Referrals view, email templates through the queue.'],['6','Security and regression','Abuse tests, privacy checks, full regression of signup, checkout, refunds, downloads, certificates.'],['7','Controlled rollout','Feature flag, staging, then production after separate approval.']];
+ return `${ph('Proposal','Architecture & integration','How DEL Rewards would sit inside the existing platform. Nothing new to host: same NestJS API, PostgreSQL with Prisma, Next.js web, BullMQ queue and Stripe webhook.')}
+ <div class="stack-l">
+ <section class="stack"><h2>Flow</h2><div class="arch-flow"><div class="box"><b>Existing events</b>Registration + email verification · certificate issued (completion) · Stripe webhook order fulfilment (purchase) · subscription activation</div><span class="arr" aria-hidden="true">→</span><div class="box"><b>Rewards module (NestJS)</b>Checks the live rule version, unique event key, holds, campaign; writes ledger rows in a transaction</div><span class="arr" aria-hidden="true">→</span><div class="box"><b>PostgreSQL (Prisma)</b>referral_attribution · points_ledger (append-only) · settings in PlatformSetting · audit log</div></div><div class="arch-flow"><div class="box"><b>Redemption</b>Quote → confirm with idempotency key → debit + Enrollment grant in one transaction; no Stripe</div><span class="arr" aria-hidden="true">→</span><div class="box"><b>Enrollment</b>New source <code>reward</code>, accessExpiresAt +12 months; downloads allowed because only <code>campaign</code> is restricted</div><span class="arr" aria-hidden="true">→</span><div class="box"><b>Surfaces</b>Student Studio pages · Super Admin settings · Analytics & Activity › Referrals</div></div></section>
+ <section class="grid2"><div class="stack"><h2>Reuse, not rebuild</h2><ul class="ink2 small" style="padding-left:20px;margin:0;display:grid;gap:8px"><li><strong>Settings:</strong> program status, the four rules, bands, basis and overrides stored with the existing PlatformSetting pattern, versioned, with audit entries and cache invalidation. No redeploy to change values.</li><li><strong>Data:</strong> two additive tables, an append-only points ledger and a referral attribution table (one referrer per account, locked at registration). Balances are derived, never an editable counter.</li><li><strong>Entitlements:</strong> the existing Enrollment model with a new source “reward”; 12 months through accessExpiresAt. Expiry of one source never removes another.</li><li><strong>Downloads:</strong> already blocked only for the “campaign” source (403 campaign_no_downloads), so reward enrolments get downloads with no change to that code.</li><li><strong>Qualifying events:</strong> registration plus email verification; certificate issuance for completion; paid orders through the existing Stripe webhook fulfilment; subscriptions on first paid activation, never renewals.</li><li><strong>Holds:</strong> purchase and subscription awards stay pending through the existing refund window; a refund inside it reverses the pending award.</li><li><strong>No payments:</strong> redemptions never touch Stripe checkout and create no order, receipt or revenue; a nonfinancial confirmation instead.</li><li><strong>Analytics:</strong> a Referrals view in the existing Analytics & Activity dashboard, using the dashboard components.</li><li><strong>Email:</strong> templates in the existing email module, sent through the queue with dedupe keys.</li></ul></div>
+ <div class="stack"><h2>Phased roadmap</h2><ol style="list-style:none;padding:0;margin:0" class="list">${ph7.map(p=>`<li class="li" style="align-items:flex-start"><span class="n" style="color:var(--violet);font-weight:600;width:28px">${p[0]}</span><div class="grow"><strong>${p[1]}</strong><p class="small ink2">${p[2]}</p></div></li>`).join('')}</ol><p class="tiny muted">Feature flag throughout; disabling issuance never deletes earned balances. Backfill dry run, reconciliation and rollback plan before Phase 7.</p></div></section>
+ <section class="stack"><h2>Owner decisions needed</h2><div class="tbl-wrap"><table><tbody>${dec.map(d=>`<tr><td class="nw"><strong>${d[0]}</strong></td><td>${d[1]}</td></tr>`).join('')}</tbody></table></div></section></div>`;
+}
+
+/* ---------------- shells ---------------- */
+const SCREENS={landing,home:homePlacement,register,terms,onboard,dashboard,share,history,ledger,catalog,course:courseDetail,confirm:confirmScreen,success,mycourses,overview,program,rules,pricing,campaigns,students,review,analytics,audit:auditScreen,arch};
+const isCur=k=>S.screen===k||(k==='catalog'&&['course','confirm','success'].includes(S.screen));
+const navBtns=()=>NAV[S.role].map(([k,l])=>`<button type="button" data-act="go" data-arg="${k}"${isCur(k)?' aria-current="page"':''}>${l}</button>`).join('');
+function rail(){
+ if(S.role==='student'){const b=bal(ME());return `<div class="rb stack"><p class="small muted" style="font-weight:600">Your points</p><p class="n" style="font-size:30px;font-weight:600;line-height:1">${fmt(b.available)}</p><p class="tiny muted"><span class="n">${fmt(b.pending)}</span> pending</p><div style="border-top:1px solid var(--line);padding-top:10px">${goalBlock(b)}</div></div><div class="rb stack small"><p style="font-weight:700">Your code</p><p class="n" style="font-size:18px;letter-spacing:.04em">${ME().code}</p><button class="btn sm" data-act="go" data-arg="share">Share options</button></div><div class="rb small stack"><p style="font-weight:700">Across DEL this week</p><p class="ink2"><span class="n">38</span> learners joined through a friend's code and <span class="n">11</span> courses were unlocked with points.</p><p class="tiny muted">Platform-wide totals only.</p></div>`}
+ if(S.role==='admin'){const held=S.reviews.filter(r=>r.status==='held').length;return `<div class="rb small stack"><p style="font-weight:700">Program</p><p><span class="tag ${S.program.status==='enabled'?'m':'a'}">${S.program.status}</span></p><p class="ink2">Rules v<span class="n">${S.rules.v}</span> · Bands v<span class="n">${S.bandsV}</span> · ${S.basis} basis</p></div><div class="rb small stack"><p style="font-weight:700">Review queue</p><p class="ink2"><span class="n">${held}</span> held</p><button class="btn sm" data-act="go" data-arg="review">Open queue</button></div>`}
+ return `<div class="rb stack small"><p style="font-weight:700">New here?</p><p class="ink2">Join free, learn free, and share your own code if you like.</p><button class="btn sm primary" data-act="go" data-arg="register">Join free</button></div>`;
+}
+function shell(content){
+ const role=S.role;
+ if(S.design===2){const b=role==='student'?bal(ME()):null;return `<div class="d2"><header class="mast gut"><div class="mtop">${logo()}<span class="ctx">${CTX[role]} · DEL Rewards</span>${b?`<button class="bal" data-act="go" data-arg="ledger"><span class="sr">Available points: </span>${fmt(b.available)} pts</button>`:''}</div><nav class="nav" aria-label="${CTX[role]}">${navBtns()}</nav></header><main id="main" class="main gut"><div class="col">${content}</div></main></div>`}
+ if(S.design===3){const b=role==='student'?bal(ME()):null;return `<div class="d3"><header class="top gut">${logo()}<div class="srch"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg><label class="sr" for="g-q">Search rewards</label><input class="inp" id="g-q" data-ch="globalQ" placeholder="Search courses you can unlock" value="${esc(S.ui.q)}"></div>${b?`<button class="pill" data-act="go" data-arg="ledger">${fmt(b.available)} pts</button>`:role==='visitor'?'<button class="btn sm primary" data-act="go" data-arg="register">Join free</button>':''}</header><nav class="chips gut" aria-label="${CTX[role]}">${navBtns()}</nav><main id="main" class="main gut"><div class="lay"><div style="min-width:0">${content}</div><aside class="rail" aria-label="Summary">${rail()}</aside></div></main></div>`}
+ return `<div class="d1"><div class="shell"><aside class="side">${logo()}<p class="ctx">${CTX[role]}</p><nav class="nav" aria-label="${CTX[role]}">${navBtns()}</nav><p class="back small"><button class="link" data-act="go" data-arg="home">← Back to marketplace</button></p></aside><main id="main" class="main gut">${content}</main></div></div>`;
+}
+function effTheme(){return S.theme||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')}
+function reviewBar(){
+ return `<div class="rbar gut" role="region" aria-label="Design review controls"><div class="rrow"><span class="rl">DEL Rewards · design review</span>
+ <div class="grp"><span>Design</span>${seg('design',S.design,[[1,'1 Modern'],[2,'2 Premium'],[3,'3 Community']],'Design')}</div>
+ <div class="grp"><span>Role</span>${seg('role',S.role,[['visitor','Visitor'],['student','Student'],['admin','Super Admin']],'Role')}</div>
+ <button class="btn sm" data-act="theme">${effTheme()==='dark'?'Light':'Dark'} theme</button>
+ <button class="btn sm" data-act="go" data-arg="arch"${S.screen==='arch'?' aria-current="page"':''}>Architecture & integration</button>
+ <button class="btn sm" data-act="reset">Reset demo</button></div>
+ <p class="rnote">Interactive mock with <strong>demo data</strong> only. No real accounts, points, payments or courses are touched. State is kept in this browser and cleared by Reset demo.</p>
+ <details><summary>Why Design 1 is recommended</summary><p>Design 1 lives inside the Student Studio sidebar students already know (rule: every studio uses AppShell), so DEL Rewards feels like part of the platform rather than a promotion. It keeps balances, goal and activity calm and readable, scales to the Super Admin screens without a second layout, and has the least new UI to build and test. Design 2's hero meter suits a later launch moment; Design 3 is strongest on discovery but pushes the catalogue harder than a no-pressure program should.</p></details></div>`;
+}
+let lastScreen=null;
+function render(nav){
+ const ae=document.activeElement;let fk=null;
+ if(ae&&ae!==document.body){fk=ae.id?{id:ae.id}:ae.dataset&&ae.dataset.act?{act:ae.dataset.act,arg:ae.dataset.arg}:null}
+ logoN=0;
+ const t=S.theme;if(t)document.documentElement.setAttribute('data-theme',t);else document.documentElement.removeAttribute('data-theme');
+ const fn=SCREENS[S.screen]||SCREENS[DEFAULT_SCREEN[S.role]];
+ document.getElementById('app').innerHTML=reviewBar()+shell(fn());
+ save();
+ const changed=nav||lastScreen!==S.screen;lastScreen=S.screen;
+ if(changed){const h=document.getElementById('main-h');if(nav&&h){h.focus({preventScroll:true});window.scrollTo(0,0)}}
+ else if(fk){let el=null;if(fk.id)el=document.getElementById(fk.id);else el=document.querySelector(`[data-act="${fk.act}"]${fk.arg!=null?`[data-arg="${CSS.escape(fk.arg)}"]`:''}`);if(el)el.focus({preventScroll:true})}
+}
+let toastT;function toast(m){const t=document.getElementById('toast');t.textContent=m;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>{t.hidden=true},3600)}
+const note=(k,m,bad)=>{S.ui.note={k,m,bad}};
+
+/* ---------------- actions ---------------- */
+function setBalance(target){const me=ME(),d=target-bal(me).available;if(d){addRow(me,{type:'adjustment',pts:d,note:'Demo scenario adjustment',actor:'Super Admin (demo)'});audit('Points adjustment',`DEL-X7K92 ${d>0?'+':''}${d}: Demo scenario adjustment`)}}
+function doRedeem(){
+ const Q=S.quote;if(!Q)return 'none';
+ if(S.redemptions[Q.key]){Q.dups=(Q.dups||0)+1;if(S.success&&S.success.key===Q.key)S.success.dup=true;return 'dup'}
+ const q=quoteFor(Q.cid),price=basisPrice(Q.cid);
+ if(!q.ok){Q.err=q.msg;return 'err'}
+ if(q.pts!==Q.pts||price!==Q.price||S.basis!==Q.basis){Q.stale=`It is now ${fmt(q.pts)} points (was ${fmt(Q.pts)}) on a ${S.basis} price of ${money(price)} (was ${money(Q.price)}).`;Q.pts=q.pts;Q.price=price;Q.basis=S.basis;return 'stale'}
+ if(S.program.status!=='enabled'||S.program.redemptionPaused){Q.err='Redemption is paused. Your points were not used.';return 'err'}
+ if(entitledBy(Q.cid)){Q.err='You already have full access to this course.';return 'err'}
+ const me=ME(),b=bal(me);if(b.available<Q.pts){Q.err=`Not enough points: ${fmt(b.available)} available, ${fmt(Q.pts)} needed.`;return 'err'}
+ const id='RDM-'+Math.random().toString(36).slice(2,8).toUpperCase(),exp=new Date(TODAY.getTime()+S.program.accessMonths*30.44*864e5).toISOString();
+ S.redemptions[Q.key]={id,cid:Q.cid,pts:Q.pts,at:nowISO()};
+ addRow(me,{type:'debit',pts:-Q.pts,note:`Unlocked ${CBY[Q.cid].title} (${id})`});
+ const e=S.enroll[Q.cid]||(S.enroll[Q.cid]={src:{},progress:0});const promo=!!e.src.campaign;e.src.reward={at:nowISO(),exp};
+ S.unlocks++;S.catalogValue+=S.prices[Q.cid].reg;
+ S.success={id,cid:Q.cid,pts:Q.pts,exp,promo,progress:e.progress,key:Q.key};return 'ok';
+}
+const ACT={
+ go:a=>{S.screen=a;S.ui.note=null;S.ui.copy=null;render(true)},
+ design:a=>{S.design=+a;render()},
+ role:a=>{S.role=a;S.screen=DEFAULT_SCREEN[a];S.ui.note=null;render(true)},
+ theme:()=>{S.theme=effTheme()==='dark'?'light':'dark';render()},
+ reset:()=>{const d=S.design,t=S.theme,r=S.role;try{localStorage.removeItem(KEY)}catch(e){}S=seed();S.design=d;S.theme=t;S.role=r;S.screen=DEFAULT_SCREEN[r];render(true);toast('Demo reset to its starting state')},
+ openCourse:a=>{S.ui.course=a;S.screen='course';S.ui.note=null;render(true)},
+ setGoal:a=>{S.goal=a;toast(`Goal set: ${CBY[a].title}`);render()},
+ clearFilters:()=>{S.ui.q='';S.ui.filter='all';render()},
+ ledgerFilter:a=>{S.ui.ledgerFilter=a;render()},
+ ledgerAll:()=>{S.ui.ledgerAll=!S.ui.ledgerAll;render()},
+ release:()=>{const n=releaseHolds();note('release',n?`Holds cleared: ${fmt(n)} points released. Referrals still in review stay pending.`:'Nothing to release: no pending awards past review.');if(S.screen==='rules')S.simLog.unshift({at:nowISO(),n:'—',ev:'reg',pts:n,msg:`Holds cleared, ${n} points released`,kind:n?'good':'zero'});render()},
+ backfill:()=>{note('backfill','Backfill re-run: 0 codes created, 9 existing codes unchanged. DEL-X7K92 kept.');render()},
+ copy:a=>{const el=document.getElementById(a);const v=el.value;const done=ok=>{S.ui.copy={ok,m:ok?'Copied to the clipboard.':'Copy isn\'t available here: the text is selected, press Ctrl+C or ⌘C.'};render();if(!ok){const e2=document.getElementById(a);e2.focus();e2.select()}};
+  const fallback=()=>{try{el.focus();el.select();done(document.execCommand('copy'))}catch(e){done(false)}};
+  if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(v).then(()=>done(true),fallback)}else fallback()},
+ nativeShare:()=>{try{navigator.share({title:'DevOps Easy Learning',text:document.getElementById('sh-msg').value}).catch(()=>{})}catch(e){}},
+ mockCheckout:a=>{note('checkout',a==='sub'?'Opens the existing All-Access subscription checkout. Unchanged by DEL Rewards and not part of this mock.':a==='cart'?'Adds the course to the existing cart. Unchanged by DEL Rewards and not part of this mock.':'Opens the existing checkout. Unchanged by DEL Rewards and not part of this mock.');render()},
+ enrolFree:()=>{S.enroll[S.ui.course]={src:{free:{at:nowISO()}},progress:0};toast('Enrolled for free');render()},
+ setBal:a=>{setBalance(+a);toast(`Demo balance set to ${fmt(+a)} (audited adjustment)`);render()},
+ startRedeem:()=>{const id=S.ui.course,q=quoteFor(id);if(!q.ok)return;S.quote={cid:id,pts:q.pts,price:basisPrice(id),basis:S.basis,key:'IK-'+Math.random().toString(36).slice(2,10).toUpperCase()};S.ui.note=null;S.screen='confirm';render(true)},
+ confirmRedeem:()=>{const r=doRedeem();if(r==='ok'||r==='dup'){S.screen='success';render(true)}else render()},
+ dblClick:()=>{const a=doRedeem();if(a==='ok'){doRedeem();S.screen='success';render(true)}else{note('confirm',a==='stale'?'The first request found changed terms, so nothing was deducted. Confirm the updated terms first.':'The first request was refused (see the message); nothing was deducted.');render()}},
+ stalePrice:()=>{const id=S.quote.cid,p=S.prices[id];p.reg+=2000;p.sell+=2000;audit('Course price changed',`${CBY[id].title}: +$20.00 (demo, during a redemption)`);note('confirm','Price raised by $20.00 in the catalogue. Now press Confirm: the server re-quotes before deducting anything.');render()},
+ verifyEmail:()=>{const r=S.reg.result;r.verified=true;if(r.referrer==='DEL-X7K92'){const n=S.nextLearner++;r.n=n;S.learners.push({n,at:nowISO(),verified:true,status:'validated',events:{}});award(n,'reg')}else if(r.referrer){const p=S.people.find(x=>x.code===r.referrer);if(p)p.refs++}render()},
+ regAgain:()=>{S.reg={link:S.reg.link,form:{},result:null,codeCheck:null,pendingInvalid:false};render(true)},
+ regLink:a=>{S.reg.link=a;S.reg.form.code=undefined;delete S.reg.form.code;S.reg.codeCheck=null;S.reg.pendingInvalid=false;render()},
+ checkCode:()=>{grabReg();const c=normCode(S.reg.form.code);S.reg.codeCheck=!c?{ok:false,msg:'Enter a code, or leave the field empty.'}:codeOwner(c)?{ok:true,msg:`${c} is valid.`}:{ok:false,msg:`We couldn't find ${c}. Codes look like DEL-X7K92. You can also leave it empty.`};render()},
+ fixCode:()=>{S.reg.pendingInvalid=false;render();const el=document.getElementById('rg-code');if(el){el.focus();el.select()}},
+ regNoCode:()=>{S.reg.form.code='';S.reg.pendingInvalid=false;submitReg(true)},
+ progStatus:a=>{const o=S.program.status;if(o===a)return;S.program.status=a;audit('Program status',`${o} → ${a}`);toast(`Program ${a}`);render()},
+ ruleExample:()=>{S.ruleDraft=JSON.parse(JSON.stringify(S.rules));[['reg',75],['comp',80],['purch',120],['sub',200]].forEach(([e,v])=>S.ruleDraft[e].pts=v);S.rulePreview=false;S.ruleErrors=[];render()},
+ rulePreview:()=>{S.ruleErrors=validateRules(S.ruleDraft);S.rulePreview=!S.ruleErrors.length;render()},
+ ruleDiscard:()=>{S.ruleDraft=null;S.rulePreview=false;S.ruleErrors=[];render()},
+ ruleSave:()=>{const D=S.ruleDraft,R=S.rules;const errs=validateRules(D);if(errs.length){S.ruleErrors=errs;render();return}
+  const v=R.v+1;EV.forEach(e=>{const nv=+D[e].pts;if(R[e].pts!==nv)audit(`Earning rule changed (v${v})`,`${RM[e].label}: ${R[e].pts} → ${nv} points`);if(R[e].on!==D[e].on)audit(`Earning rule ${D[e].on?'enabled':'disabled'} (v${v})`,RM[e].label);R[e]={on:D[e].on,pts:nv}});R.v=v;
+  S.ruleHistory.push({v,at:nowISO(),values:EV.map(e=>R[e].on?R[e].pts:'off').join(' · ')});S.ruleDraft=null;S.rulePreview=false;note('rules',`Saved as v${v}. New qualifying events use these values; earlier awards keep their versions.`);render()},
+ ruleReload:()=>{const o=load();if(o){S.rules=o.rules;S.ruleHistory=o.ruleHistory}S.ruleDraft=null;S.rulePreview=false;S.ruleErrors=[];note('rules',o?`Reloaded from saved settings: v${S.rules.v} (${EV.map(e=>S.rules[e].on?S.rules[e].pts:'off').join(' · ')}).`:'Storage unavailable in this browser; showing the in-memory settings.');render()},
+ sim:a=>{award(simSel(),a);render()},
+ simAll:()=>{const n=simSel();EV.forEach(e=>award(n,e));render()},
+ simNew:()=>{const n=S.nextLearner++;S.learners.push({n,at:nowISO(),verified:true,status:'validated',events:{}});S.ui.simLearner=n;S.simLog.unshift({at:nowISO(),n,ev:'reg',pts:0,msg:'New referred learner registered and verified (no award until the registration event)',kind:'zero'});render()},
+ simFail:()=>{S.simLog.unshift({at:nowISO(),n:simSel(),ev:'purch',pts:0,msg:'Failed payment: no order, no points',kind:'zero'});render()},
+ simTrial:()=>{S.simLog.unshift({at:nowISO(),n:simSel(),ev:'sub',pts:0,msg:'Free trial started: not a paid activation, no points',kind:'zero'});render()},
+ simRefund:()=>{const n=simSel(),me=ME(),ref=`A-${n}-purch`,st=awardState(me,ref),pr=me.ledger.find(r=>r.ref===ref&&r.type==='pending');
+  let msg;if(!st)msg='Refund recorded; no purchase award to reverse';else if(st==='pending'){addRow(me,{type:'reversal',pts:-pr.pts,learner:n,ev:'purch',ruleV:pr.ruleV,ref,from:'pending',note:'Order refunded inside the hold'});msg=`Refund inside the hold: pending ${pr.pts} reversed`}else if(st==='released'){if(bal(me).available>=pr.pts){addRow(me,{type:'reversal',pts:-pr.pts,learner:n,ev:'purch',ruleV:pr.ruleV,ref,from:'available',note:'Refund after release (approved terms)'});msg=`Refund after release: ${pr.pts} reversed from unspent points`}else msg='Refund after release, points already spent: flagged for review, no debt created'}else msg='Award already reversed';
+  if(st)S.revenue.sim-=3999;S.simLog.unshift({at:nowISO(),n,ev:'purch',pts:0,msg,kind:'bad'});render()},
+ bandAdd:()=>{draftBands();S.bandDraft.push({id:rid('b'),min:NaN,_min:'',max:null,pts:NaN,_pts:'',status:'active'});S.bandPreview=false;render()},
+ bandArchive:a=>{draftBands();S.bandDraft[+a].status='archived';S.bandPreview=false;render()},
+ bandRestore:a=>{draftBands();S.bandDraft[+a].status='disabled';S.bandPreview=false;render()},
+ bandValidate:()=>{S.bandErrors=validateBands(S.bandDraft);S.bandPreview=!S.bandErrors.length;if(S.bandPreview)note('bands','Valid. Check the affected courses below, then publish.');render()},
+ bandPublish:()=>{const errs=validateBands(S.bandDraft);if(errs.length){S.bandErrors=errs;S.bandPreview=false;render();return}
+  const before=S.bands.map(b=>`${money(b.min)}-${b.max==null?'∞':money(b.max)}:${b.pts}${b.status!=='active'?'('+b.status+')':''}`).join(', ');S.bands=S.bandDraft.map(b=>({id:b.id,min:b.min,max:b.max,pts:b.pts,status:b.status}));S.bandsV++;
+  audit(`Redemption bands v${S.bandsV} published`,`Was: ${before}`);S.bandDraft=null;S.bandPreview=false;note('bands',`Published v${S.bandsV}. Catalogue, course pages and new quotes use it now; past redemptions are unchanged.`);render()},
+ bandDiscard:()=>{S.bandDraft=null;S.bandErrors=[];S.bandPreview=false;render()},
+ bandReload:()=>{const o=load();if(o){S.bands=o.bands;S.bandsV=o.bandsV}S.bandDraft=null;S.bandErrors=[];S.bandPreview=false;note('bands',o?`Reloaded saved bands v${S.bandsV}.`:'Storage unavailable; showing in-memory bands.');render()},
+ basis:a=>{if(S.basis===a)return;audit('Price basis changed',`${S.basis} → ${a}`);S.basis=a;render()},
+ resetPrices:()=>{COURSES.forEach(c=>{S.prices[c.id]={reg:c.reg,sell:c.sell}});audit('Course prices restored','Demo prices');render()},
+ campSet:a=>{const [id,st]=a.split('|'),c=S.campaigns.find(x=>x.id===id);S.campErr='';if(st==='active'){const other=S.campaigns.find(x=>x.status==='active'&&x.id!==id);if(other){S.campErr=`“${other.name}” is active. Pause or end it first: multipliers never stack.`;render();return}}c.status=st;audit(`Campaign ${st}`,c.name);render()},
+ selStudent:a=>{S.ui.sel=a||null;S.ui.note=null;render();if(a){const d=document.getElementById('st-detail');if(d)d.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}},
+ revDecide:a=>{const [id,st]=a.split('|'),r=S.reviews.find(x=>x.id===id),inp=document.getElementById('rv-'+id),reason=(inp&&inp.value||'').trim();r.warn='';
+  if(reason.length<10){r.warn='Write a reason of at least 10 characters.';render();return}
+  if(st==='rejected'&&r.onlyNetwork&&/network|ip|wifi|wi-fi|household|same house/i.test(reason)){r.warn='The only signal here is a shared network, which is not a reason to reject. Approve it, or record other evidence you found.';render();return}
+  r.status=st;r.reason=reason;audit(`Referral ${st}`,`${r.id}: ${reason}`);
+  if(r.learner){const L=S.learners.find(l=>l.n===r.learner),me=ME();if(st==='approved'){L.status='validated';EV.forEach(e=>{const ref=`A-${L.n}-${e}`;if(awardState(me,ref)==='pending'){const pr=me.ledger.find(x=>x.ref===ref&&x.type==='pending');addRow(me,{type:'release',pts:pr.pts,learner:L.n,ev:e,ruleV:pr.ruleV,ref,note:'Approved in review'})}})}else{L.status='rejected';EV.forEach(e=>{const ref=`A-${L.n}-${e}`;if(awardState(me,ref)==='pending'){const pr=me.ledger.find(x=>x.ref===ref&&x.type==='pending');addRow(me,{type:'reversal',pts:-pr.pts,learner:L.n,ev:e,ruleV:pr.ruleV,ref,from:'pending',note:'Referral rejected in review'})}})}}
+  toast(`${r.id} ${st}`);render()},
+ range:a=>{S.ui.range=a;render()}
+};
+function simSel(){const el=document.getElementById('sim-l');return el?+el.value:S.learners[S.learners.length-1].n}
+function validateRules(D){const e=[];EV.forEach(k=>{const v=String(D[k].pts).trim();if(!/^-?\d+(\.\d+)?$/.test(v))e.push(`${RM[k].label}: enter a whole number of points.`);else if(+v<0)e.push(`${RM[k].label}: points can't be negative.`);else if(!Number.isInteger(+v))e.push(`${RM[k].label}: points must be a whole number.`);else if(+v>100000)e.push(`${RM[k].label}: that is above the 100,000 safety limit.`)});return e}
+function draftBands(){if(!S.bandDraft)S.bandDraft=S.bands.map(b=>Object.assign({},b))}
+const normCode=c=>String(c||'').trim().toUpperCase();
+const codeOwner=c=>S.people.find(p=>p.code===c);
+function grabReg(){const g=id=>{const el=document.getElementById(id);return el?el.value:''};S.reg.form={name:g('rg-name'),email:g('rg-email'),pw:g('rg-pw'),code:g('rg-code')}}
+function submitReg(skipCode){
+ const R=S.reg,f=R.form;R.err='';R.codeCheck=null;
+ const email=f.email.trim().toLowerCase();
+ if(!f.name.trim()){R.err='Enter your name.';return render()}
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){R.err='Enter a valid email address.';return render()}
+ if(EXISTING_EMAILS.includes(email)||S.regAccounts.includes(email)){R.err='An account with this email already exists. Sign in instead. Existing accounts can\'t be added as someone\'s referral.';return render()}
+ if(f.pw.length<12||!/[a-z]/i.test(f.pw)||!/\d/.test(f.pw)){R.err='Use a password of 12 or more characters with letters and numbers.';return render()}
+ const c=normCode(f.code);let referrer=null;
+ if(c&&!skipCode){if(!codeOwner(c)){R.pendingInvalid=c;return render()}referrer=c}
+ S.regAccounts.push(email);
+ let own;do{own='DEL-'+Array.from({length:5},()=>'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)]).join('')}while(codeOwner(own));
+ R.result={name:f.name.trim(),email,own,referrer,verified:false};R.pendingInvalid=false;R.form={};render(true);
+}
+const CH={
+ catF:el=>{S.ui.filter=el.value;render()},catS:el=>{S.ui.sort=el.value;render()},
+ globalQ:el=>{S.ui.q=el.value;if(S.role==='student'&&S.screen!=='catalog'){S.screen='catalog';render(true)}else render()},
+ ruleOn:el=>{if(!S.ruleDraft)S.ruleDraft=JSON.parse(JSON.stringify(S.rules));S.ruleDraft[el.dataset.arg].on=el.checked;S.rulePreview=false;render()},
+ rulePts:el=>{if(!S.ruleDraft)S.ruleDraft=JSON.parse(JSON.stringify(S.rules));S.ruleDraft[el.dataset.arg].pts=el.value.trim();S.rulePreview=false;S.ruleErrors=validateRules(S.ruleDraft);render()},
+ simLearner:el=>{S.ui.simLearner=+el.value},
+ band:el=>{draftBands();const [i,k]=el.dataset.arg.split('|'),b=S.bandDraft[+i],v=el.value.trim();
+  if(k==='pts'){b._pts=v;b.pts=/^-?\d+(\.\d+)?$/.test(v)?parseFloat(v):NaN}else{const m=parseMoney(v);b['_'+k]=v;b[k]=k==='max'&&v===''?null:m;if(k==='min'&&v==='')b.min=NaN}
+  S.bandPreview=false;S.bandErrors=[];render()},
+ bandOn:el=>{draftBands();S.bandDraft[+el.dataset.arg].status=el.checked?'active':'disabled';S.bandPreview=false;render()},
+ courseElig:el=>{const c=S.courseCfg[el.dataset.arg];c.eligible=el.checked;audit('Course eligibility',`${CBY[el.dataset.arg].title}: ${el.checked?'eligible':'not eligible'}`);render()},
+ override:el=>{const id=el.dataset.arg,v=el.value.trim(),c=S.courseCfg[id];if(v===''){if(c.override!=null)audit('Course override removed',CBY[id].title);c.override=null;note('course','Override removed.');return render()}
+  if(!/^\d+$/.test(v)||+v<1){note('course',`${CBY[id].title}: an override must be a whole number of at least 1 point.`,true);return render()}
+  audit('Course override set',`${CBY[id].title}: ${c.override??'bands'} → ${v} points`);c.override=+v;note('course',`${CBY[id].title} now needs ${fmt(+v)} points (override).`);render()},
+ sellPrice:el=>{const id=el.dataset.arg,m=parseMoney(el.value);if(m==null||Number.isNaN(m)){note('course','Enter a price like 39.99',true);return render()}const p=S.prices[id];if(m>p.reg){note('course','The selling price can\'t be above the regular price.',true);return render()}audit('Selling price changed (demo)',`${CBY[id].title}: ${money(p.sell)} → ${money(m)}`);p.sell=m;note('course',`${CBY[id].title} now sells at ${money(m)}.`);render()},
+ simPrice:el=>{S.ui.simPrice=el.value;render()},
+ progPause:el=>{const k=el.dataset.arg;S.program[k]=el.checked;audit(k==='earningPaused'?'Earning':'Redemption',el.checked?'paused':'resumed');render()}
+};
+const IN={
+ catQ:el=>{S.ui.q=el.value;const tmp=document.createElement('div');tmp.innerHTML=catalog();const nr=tmp.querySelector('#cat-results');document.getElementById('cat-results').replaceWith(nr);save()},
+ stQ:el=>{S.ui.stq=el.value;const tmp=document.createElement('div');tmp.innerHTML=students();document.getElementById('st-results').replaceWith(tmp.querySelector('#st-results'));save()}
+};
+document.addEventListener('click',e=>{const t=e.target.closest('[data-act]');if(!t||t.disabled)return;const f=ACT[t.dataset.act];if(f){e.preventDefault();f(t.dataset.arg,t)}});
+document.addEventListener('change',e=>{const t=e.target.closest('[data-ch]');if(t&&CH[t.dataset.ch])CH[t.dataset.ch](t)});
+document.addEventListener('input',e=>{const t=e.target.closest('[data-in]');if(t&&IN[t.dataset.in])IN[t.dataset.in](t)});
+document.addEventListener('submit',e=>{const f=e.target.dataset.form;if(!f)return;e.preventDefault();
+ if(f==='register'){grabReg();S.reg.pendingInvalid=false;submitReg(false)}
+ else if(f==='adjust'){const p=S.ui.sel&&P(S.ui.sel),v=document.getElementById('adj-pts').value.trim(),r=document.getElementById('adj-r').value.trim();
+  if(!/^[+-]?\d+$/.test(v)||+v===0){note('adj','Enter a whole number other than 0, like 50 or -25.',true);return render()}
+  if(r.length<10){note('adj','A reason of at least 10 characters is required.',true);return render()}
+  if(bal(p).available+(+v)<0){note('adj','That would make the available balance negative.',true);return render()}
+  addRow(p,{type:'adjustment',pts:+v,note:r,actor:'Super Admin (demo)'});audit('Points adjustment',`${p.code} ${+v>0?'+':''}${+v}: ${r}`);note('adj',`Recorded ${+v>0?'+':''}${v} points for ${p.code} and added to the audit log.`);render()}
+ else if(f==='campaign'){const g=id=>document.getElementById(id).value.trim();const name=g('cp-name'),st=g('cp-start'),en=g('cp-end'),mult=parseFloat(g('cp-mult')),bud=g('cp-budget'),scope=[...document.querySelectorAll('input[name="cp-scope"]:checked')].map(x=>x.value);
+  let err='';if(!name)err='Give the campaign a name.';else if(!st||!en||en<st)err='The end date must be on or after the start date.';else if(!(mult>=1.1&&mult<=3))err='The multiplier must be between 1.1 and 3.';else if(!/^\d+$/.test(bud)||+bud<1)err='The budget must be a whole number of points.';else if(!scope.length)err='Choose at least one earning rule.';
+  S.campErr=err;if(!err){S.campaigns.push({id:rid('c'),name,start:st,end:en,tz:g('cp-tz'),mult:Math.round(mult*100)/100,budget:+bud,used:0,scope,status:'draft'});audit('Campaign created (draft)',`${name}: × ${mult}, ${bud} pts budget`);toast('Campaign saved as draft')}render()}
+});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='g-q'){e.target.blur()}});
+try{matchMedia('(prefers-color-scheme: light)').addEventListener('change',()=>{if(!S.theme)render()})}catch(e){}
+render();
+})();
+</script>
+
+</head></html>
