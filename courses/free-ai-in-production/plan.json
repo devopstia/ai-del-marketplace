@@ -1,0 +1,117 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "AI in Production: The Big Picture",
+    "subtitle": "What it takes to run AI for real: the five disciplines, the LLM lifecycle, security, cost and operations. Free, about 65 minutes.",
+    "description": "What it takes to run AI for real: the five disciplines, the LLM lifecycle, security, cost and operations. Free, about 65 minutes.\n\n## Why this course\n- **Short and free:** each lesson is one idea, explained with animation and everyday examples.\n- **Quizzes with the answers explained**, so you know what stuck.\n- **A clear next step:** the last lesson shows the paid course that goes deeper, with in-depth explanations, hands-on demonstrations, practical labs and real-world projects (evaluation gates, LLM observability and cost control in the LLMOps section).\n\n## Who it's for\nAnyone curious about AI who wants to understand how it works before building with it. No coding needed.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-ai-in-production",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Tell DevOps, MLOps, LLMOps, AIOps and AgentOps apart",
+      "Explain why testing becomes evaluation for AI applications",
+      "Name the top security risks of LLM applications",
+      "Weigh managed against self-hosted models",
+      "Describe what AIOps does and where it pays off"
+    ],
+    "requirements": [
+      "No AI experience needed",
+      "A computer or phone with a web browser"
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Running AI, not just building it",
+      "lessons": [
+        {
+          "folder": "89-free-ai-production/00-fap-welcome",
+          "title": "Welcome: what you will understand by the end",
+          "summary": "A short, animated tour of the course: what changes when AI runs for real: evaluation, security, cost and operations, how lessons and quizzes work, and where it leads.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "26-llmops/01-llmops-01-five-disciplines"
+        },
+        {
+          "folder": "26-llmops/02-llmops-02-lifecycle"
+        },
+        {
+          "folder": "26-llmops/03-llmops-03-why-llmops"
+        }
+      ]
+    },
+    {
+      "title": "Day to day",
+      "lessons": [
+        {
+          "folder": "08-ai-production/19-r1-llmops-day-to-day"
+        },
+        {
+          "folder": "08-ai-production/21-r8-managed-or-self-hosted"
+        },
+        {
+          "folder": "02-ai-foundations/12-tm12-operating-securing"
+        }
+      ]
+    },
+    {
+      "title": "Security and operations",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/151-dso-owasp-llm"
+        },
+        {
+          "folder": "43-aiops-shared/31-aio-aiops-intro"
+        },
+        {
+          "folder": "43-aiops-shared/36-aio-mlops-vs-llmops"
+        },
+        {
+          "folder": "89-free-ai-production/99-fap-continue-learning",
+          "title": "Continue learning: AI for DevOps on AWS or Azure",
+          "summary": "A quick recap, then the next step. AI for DevOps on AWS or Azure goes deeper with more in-depth explanations, hands-on demonstrations, practical labs and real-world projects: evaluation gates, LLM observability and cost control in the LLMOps section.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Next step: evaluation gates, observability and cost control, hands-on",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "Next step: run AI in production on Azure, hands-on",
+      "label": "next"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "RAG Explained: How AI Uses Your Own Documents",
+    "subtitle": "Why AI makes things up, and how retrieval-augmented generation grounds its answers in your own documents. Concepts only, free, about 45 minutes.",
+    "description": "Why AI makes things up, and how retrieval-augmented generation grounds its answers in your own documents. Concepts only, free, about 45 minutes.\n\n## Why this course\n- **Short and free:** each lesson is one idea, explained with animation and everyday examples.\n- **Quizzes with the answers explained**, so you know what stuck.\n- **A clear next step:** the last lesson shows the paid course that goes deeper, with in-depth explanations, hands-on demonstrations, practical labs and real-world projects (a production-style RAG chatbot, then RAG on Amazon Bedrock Knowledge Bases or on Azure).\n\n## Who it's for\nAnyone curious about AI who wants to understand how it works before building with it. No coding needed.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-rag-explained",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain hallucinations and why grounding an answer helps",
+      "Describe how documents become chunks, embeddings and a searchable index",
+      "Compare keyword, vector and hybrid search",
+      "Choose between prompting, RAG and fine-tuning",
+      "Explain who builds a RAG system and who runs it"
+    ],
+    "requirements": [
+      "No AI experience needed",
+      "A computer or phone with a web browser"
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Why AI needs your documents",
+      "lessons": [
+        {
+          "folder": "88-free-rag/00-far-welcome",
+          "title": "Welcome: what you will understand by the end",
+          "summary": "A short, animated tour of the course: why AI makes things up and how RAG grounds answers in your own documents, how lessons and quizzes work, and where it leads.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "social/what-is-rag",
+          "title": "What is RAG? (1-minute short)",
+          "short": "RAG in 60 s",
+          "preview": true
+        },
+        {
+          "folder": "02-ai-foundations/05-tm5-answer-quality"
+        }
+      ]
+    },
+    {
+      "title": "How RAG works",
+      "lessons": [
+        {
+          "folder": "02-ai-foundations/06-tm6-rag-words-preparing"
+        },
+        {
+          "folder": "02-ai-foundations/07-tm7-embeddings-vectors"
+        },
+        {
+          "folder": "02-ai-foundations/08-tm8-rag-search-answer"
+        },
+        {
+          "folder": "02-ai-foundations/09-tm9-where-data-lives"
+        }
+      ]
+    },
+    {
+      "title": "RAG in the real world",
+      "lessons": [
+        {
+          "folder": "07-building-rag/20-r7-one-architecture-three-implementations"
+        },
+        {
+          "folder": "46-prep-aif-c01/14-paif-customization-costs"
+        },
+        {
+          "folder": "08-ai-production/20-r6-who-builds-who-runs"
+        },
+        {
+          "folder": "88-free-rag/99-far-continue-learning",
+          "title": "Continue learning: AI for DevOps on AWS or Azure",
+          "summary": "A quick recap, then the next step. AI for DevOps on AWS or Azure goes deeper with more in-depth explanations, hands-on demonstrations, practical labs and real-world projects: a production-style RAG chatbot, then RAG on Amazon Bedrock Knowledge Bases or on Azure.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Next step: build a RAG chatbot and RAG on Amazon Bedrock",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "Next step: build a RAG chatbot and RAG on Azure",
+      "label": "next"
+    }
+  ]
+}

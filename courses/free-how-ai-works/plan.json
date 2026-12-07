@@ -1,0 +1,172 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "How AI Works: Models, Tokens and Context",
+    "subtitle": "The foundation every AI course builds on, in plain words: how models learn, how an LLM writes an answer, tokens, context windows and memory. Free, about 75 minutes.",
+    "description": "The foundation every AI course builds on, in plain words: how models learn, how an LLM writes an answer, tokens, context windows and memory. Free, about 75 minutes.\n\n## Why this course\n- **Short and free:** each lesson is one idea, explained with animation and everyday examples.\n- **Quizzes with the answers explained**, so you know what stuck.\n- **A clear next step:** the last lesson shows the paid course that goes deeper, with in-depth explanations, hands-on demonstrations, practical labs and real-world projects (real AI systems on AWS or Azure, or a recognised certification).\n\n## Who it's for\nAnyone curious about AI who wants to understand how it works before building with it. No coding needed.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-how-ai-works",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain AI, machine learning, deep learning and generative AI",
+      "Describe how a large language model produces an answer, word by word",
+      "Explain tokens, context windows and why long chats forget",
+      "Judge an AI answer and spot a hallucination",
+      "Explain how models are trained and fine-tuned, and the open, closed and local options"
+    ],
+    "requirements": [
+      "No AI experience needed",
+      "A computer or phone with a web browser"
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "From rules to AI",
+      "lessons": [
+        {
+          "folder": "86-free-how-ai-works/00-fah-welcome",
+          "title": "Welcome: what you will understand by the end",
+          "summary": "A short, animated tour of the course: how AI learns, how a language model writes an answer, and what tokens and context mean, how lessons and quizzes work, and where it leads.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "social/h3-01-what-is-an-llm-beginner",
+          "title": "What is an LLM? (1-minute short)",
+          "short": "LLM in 60 s",
+          "preview": true
+        },
+        {
+          "folder": "01-before-ai/01-computers-before-ai"
+        },
+        {
+          "folder": "01-before-ai/03-short-history-of-ai"
+        },
+        {
+          "folder": "01-before-ai/04-what-is-machine-learning"
+        },
+        {
+          "folder": "02-ai-foundations/01-tm1-big-words"
+        }
+      ]
+    },
+    {
+      "title": "How a language model thinks",
+      "lessons": [
+        {
+          "folder": "86-free-how-ai-works/06-fah-how-an-llm-works",
+          "title": "How a large language model actually works",
+          "summary": "Next-word prediction, what training on text means, and why a model sounds confident even when it is wrong.",
+          "short": "How an LLM works",
+          "planned": true
+        },
+        {
+          "folder": "02-ai-foundations/03-tm3-model-words"
+        },
+        {
+          "folder": "02-ai-foundations/04-tm4-talking-to-a-model"
+        },
+        {
+          "folder": "86-free-how-ai-works/09-fah-context-windows",
+          "title": "Context windows and memory: why long chats forget",
+          "summary": "What fits in a context window, what it costs, and how apps give AI a longer memory.",
+          "short": "Context windows",
+          "planned": true
+        },
+        {
+          "folder": "86-free-how-ai-works/10-fah-training-fine-tuning",
+          "title": "How models are trained and fine-tuned",
+          "summary": "Pre-training, fine-tuning and feedback, in everyday terms: where a model's knowledge comes from.",
+          "short": "Training",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Using AI well",
+      "lessons": [
+        {
+          "folder": "02-ai-foundations/05-tm5-answer-quality"
+        },
+        {
+          "folder": "social/myth-ai-knows-everything",
+          "title": "Myth: AI knows everything",
+          "short": "Myth"
+        },
+        {
+          "folder": "02-ai-foundations/07-tm7-embeddings-vectors"
+        },
+        {
+          "folder": "86-free-how-ai-works/14-fah-multimodal",
+          "title": "Images, voice and video: multimodal AI",
+          "summary": "One model that reads, sees and listens: what it is good at and where it still fails.",
+          "short": "Multimodal",
+          "planned": true
+        },
+        {
+          "folder": "86-free-how-ai-works/15-fah-open-closed-local",
+          "title": "Open, closed and local models",
+          "summary": "Who owns a model, what you can run yourself, and the privacy and cost trade-offs.",
+          "short": "Open vs closed",
+          "planned": true
+        },
+        {
+          "folder": "86-free-how-ai-works/16-fah-responsible-ai",
+          "title": "Bias, privacy and responsible AI",
+          "summary": "Where bias comes from, what to keep private, and simple habits for using AI responsibly.",
+          "short": "Responsible AI",
+          "planned": true
+        },
+        {
+          "folder": "86-free-how-ai-works/99-fah-continue-learning",
+          "title": "Continue learning: AI for DevOps, or the AWS AI Practitioner and Azure AI-901 exam prep courses",
+          "summary": "A quick recap, then the next step. AI for DevOps, or the AWS AI Practitioner and Azure AI-901 exam prep courses goes deeper with more in-depth explanations, hands-on demonstrations, practical labs and real-world projects: real AI systems on AWS or Azure, or a recognised certification.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Next step: from the concepts to real AI systems",
+      "label": "next"
+    },
+    {
+      "course": "prep-aif-c01",
+      "reason": "Next step: prepare for the AWS Certified AI Practitioner exam",
+      "label": "next"
+    },
+    {
+      "course": "prep-ai-901",
+      "reason": "Next step: prepare for the Microsoft Azure AI Fundamentals exam",
+      "label": "next"
+    }
+  ]
+}

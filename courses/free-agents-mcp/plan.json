@@ -1,0 +1,139 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "AI Agents & MCP Explained: How AI Agents Think, Act and Use Tools",
+    "subtitle": "What an AI agent really is, how it decides, uses tools and remembers, and why MCP became the standard way to connect AI to real systems. Free, about 70 minutes.",
+    "description": "What an AI agent really is, how it decides, uses tools and remembers, and why MCP became the standard way to connect AI to real systems. Free, about 70 minutes.\n\n## Why this course\n- **Short and free:** each lesson is one idea, explained with animation and everyday examples.\n- **Quizzes with the answers explained**, so you know what stuck.\n- **A clear next step:** the last lesson shows the paid course that goes deeper, with in-depth explanations, hands-on demonstrations, practical labs and real-world projects (agents that fix 502 errors, crash loops and Kubernetes workloads, and your own MCP server).\n\n## Who it's for\nAnyone curious about AI who wants to understand how it works before building with it. No coding needed.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-agents-mcp",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain the difference between an AI chatbot and an AI agent",
+      "Describe the agent loop: think, act with a tool, observe, repeat",
+      "Explain short-term and long-term agent memory",
+      "Explain what MCP is and what its tools, resources and prompts do",
+      "Name the guardrails that keep an agent safe and accountable"
+    ],
+    "requirements": [
+      "No AI experience needed",
+      "A computer or phone with a web browser"
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "What an AI agent is",
+      "lessons": [
+        {
+          "folder": "87-free-agents-mcp/00-faa-welcome",
+          "title": "Welcome: what you will understand by the end",
+          "summary": "A short, animated tour of the course: what an AI agent is, how it thinks, acts and remembers, and what MCP connects, how lessons and quizzes work, and where it leads.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "social/inside-an-ai-agent",
+          "title": "Inside an AI agent in 60 seconds",
+          "short": "Agent in 60 s",
+          "preview": true
+        },
+        {
+          "folder": "02-ai-foundations/10-tm10-agent-words"
+        },
+        {
+          "folder": "05-agents-rag-ideas/19-agent-vs-chatbot"
+        },
+        {
+          "folder": "87-free-agents-mcp/03-faa-tool-use",
+          "title": "Tool use and function calling: how an agent actually does things",
+          "summary": "How a model asks software to act, who really runs the tool, and why the result comes back into the conversation.",
+          "short": "Tool use",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "How agents work in practice",
+      "lessons": [
+        {
+          "folder": "05-agents-rag-ideas/20-s1-skill-based-agents"
+        },
+        {
+          "folder": "43-aiops-shared/28-aio-agent-state-memory"
+        },
+        {
+          "folder": "87-free-agents-mcp/05-faa-multi-agent",
+          "title": "Multi-agent systems: when several agents work together",
+          "summary": "A lead agent and specialists, handing work to each other, and the checks that keep them honest.",
+          "short": "Multi-agent",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "MCP: connecting AI to real systems",
+      "lessons": [
+        {
+          "folder": "20-mcp/01-m1-what-is-mcp"
+        },
+        {
+          "folder": "20-mcp/02-m2-inside-mcp"
+        }
+      ]
+    },
+    {
+      "title": "Running agents responsibly",
+      "lessons": [
+        {
+          "folder": "43-aiops-shared/22-aio-agentops-intro"
+        },
+        {
+          "folder": "05-agents-rag-ideas/21-r10-kagent-explained"
+        },
+        {
+          "folder": "87-free-agents-mcp/99-faa-continue-learning",
+          "title": "Continue learning: AI for DevOps on AWS or Azure",
+          "summary": "A quick recap, then the next step. AI for DevOps on AWS or Azure goes deeper with more in-depth explanations, hands-on demonstrations, practical labs and real-world projects: agents that fix 502 errors, crash loops and Kubernetes workloads, and your own MCP server.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Next step: build real agents and your own MCP server on AWS",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "Next step: build real agents and your own MCP server on Azure",
+      "label": "next"
+    }
+  ]
+}

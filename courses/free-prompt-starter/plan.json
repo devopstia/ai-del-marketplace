@@ -1,0 +1,133 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "Prompt Engineering Starter: Better Requests, Better Answers",
+    "subtitle": "Write clear requests that get useful answers: the four parts of a good prompt, examples, step-by-step reasoning and staying safe. Free, about 50 minutes.",
+    "description": "Write clear requests that get useful answers: the four parts of a good prompt, examples, step-by-step reasoning and staying safe. Free, about 50 minutes.\n\n## Why this course\n- **Short and free:** each lesson is one idea, explained with animation and everyday examples.\n- **Quizzes with the answers explained**, so you know what stuck.\n- **A clear next step:** the last lesson shows the paid course that goes deeper, with in-depth explanations, hands-on demonstrations, practical labs and real-world projects (instruction files for coding agents, agent settings and prompts inside real pipelines).\n\n## Who it's for\nAnyone curious about AI who wants to understand how it works before building with it. No coding needed.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-prompt-starter",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Write a clear prompt in four parts: role, task, context and format",
+      "Use examples, roles and structure to get better answers",
+      "Know when to ask for step-by-step reasoning, and what reasoning models change",
+      "Explain context engineering versus prompt engineering",
+      "Recognise prompt injection and avoid it"
+    ],
+    "requirements": [
+      "No AI experience needed",
+      "A computer or phone with a web browser"
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "The basics of a good request",
+      "lessons": [
+        {
+          "folder": "90-free-prompt-starter/00-fps-welcome",
+          "title": "Welcome: what you will understand by the end",
+          "summary": "A short, animated tour of the course: the four parts of a good request, examples, reasoning and staying safe, how lessons and quizzes work, and where it leads.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "02-ai-foundations/04-tm4-talking-to-a-model"
+        },
+        {
+          "folder": "90-free-prompt-starter/02-fps-four-parts",
+          "title": "A good prompt has four parts: role, task, context, format",
+          "summary": "Build one request step by step and watch the answer improve.",
+          "short": "Four parts",
+          "planned": true
+        },
+        {
+          "folder": "90-free-prompt-starter/03-fps-examples-roles",
+          "title": "Zero-shot, few-shot and roles: show the AI what good looks like",
+          "summary": "When to give examples, how many, and how a role changes the answer.",
+          "short": "Examples",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Thinking and context",
+      "lessons": [
+        {
+          "folder": "90-free-prompt-starter/04-fps-reasoning",
+          "title": "Step-by-step reasoning and thinking models",
+          "summary": "When to ask the AI to work it through, and what 'thinking' models do differently.",
+          "short": "Reasoning",
+          "planned": true
+        },
+        {
+          "folder": "90-free-prompt-starter/05-fps-context-engineering",
+          "title": "Context engineering: the right information, not more words",
+          "summary": "Choosing what the AI sees: documents, history and instructions, and what to leave out.",
+          "short": "Context",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Safe and professional prompting",
+      "lessons": [
+        {
+          "folder": "90-free-prompt-starter/06-fps-prompt-injection",
+          "title": "Prompt injection explained simply",
+          "summary": "How hidden instructions trick AI, with everyday examples, and the habits that keep you safe.",
+          "short": "Prompt injection",
+          "planned": true
+        },
+        {
+          "folder": "21-claude-code/01-cc1-claude-md-in-depth",
+          "title": "Instruction files: how teams give AI their standing rules",
+          "short": "Instruction files"
+        },
+        {
+          "folder": "90-free-prompt-starter/99-fps-continue-learning",
+          "title": "Continue learning: AI for DevOps on AWS or Azure",
+          "summary": "A quick recap, then the next step. AI for DevOps on AWS or Azure goes deeper with more in-depth explanations, hands-on demonstrations, practical labs and real-world projects: instruction files for coding agents, agent settings and prompts inside real pipelines.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Next step: prompts and instruction files for real DevOps work",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "Next step: prompts and instruction files for real DevOps work on Azure",
+      "label": "next"
+    }
+  ]
+}
