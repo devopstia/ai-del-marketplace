@@ -1,0 +1,141 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "AI .md Files Explained: Instructions, Skills and Memory for AI Agents",
+    "subtitle": "The plain-text files that tell AI agents how to work: instruction files, skills and memory, which tool reads which file, and how to write them well and safely. Free, about 60 minutes.",
+    "description": "The plain-text files that tell AI agents how to work: instruction files, skills and memory, which tool reads which file, and how to write them well and safely. Free, about 60 minutes.\n\n## Why this course\n- **Short and free:** each lesson is one idea, explained with animation and everyday examples.\n- **Quizzes with the answers explained**, so you know what stuck.\n- **A clear next step:** the last lesson shows the paid course that goes deeper, with in-depth explanations, hands-on demonstrations, practical labs and real-world projects (writing instruction files live, setting a coding agent's permissions and project settings, and agents with skills).\n\n## Who it's for\nAnyone curious about AI who wants to understand how it works before building with it. No coding needed.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-ai-md-files",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain what an instruction file is and why AI agents read it",
+      "Know which file each tool loads: AGENTS.md, CLAUDE.md, GEMINI.md and Copilot instructions",
+      "Package a repeatable workflow as a skill (SKILL.md)",
+      "Use a memory file so agents pick up where others stopped",
+      "Write short, specific, testable rules, and keep secrets out of files"
+    ],
+    "requirements": [
+      "No AI experience needed",
+      "A computer or phone with a web browser"
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "What AI instruction files are",
+      "lessons": [
+        {
+          "folder": "92-free-ai-md-files/00-fmd-welcome",
+          "title": "Welcome: what you will understand by the end",
+          "summary": "A short, animated tour of the course: the instruction, skill and memory files AI agents read, and how to write them well and safely, how lessons and quizzes work, and where it leads.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "92-free-ai-md-files/01-fmd-what-is-an-instruction-file",
+          "title": "What an instruction file is, and why AI agents read it",
+          "summary": "README for people, AGENTS.md for agents: how an agent loads its standing rules before it starts.",
+          "short": "Instruction files",
+          "planned": true
+        },
+        {
+          "folder": "92-free-ai-md-files/02-fmd-which-tool-reads-which",
+          "title": "AGENTS.md, CLAUDE.md, GEMINI.md and Copilot instructions: which tool reads which",
+          "summary": "Which file each tool loads automatically, where it lives, and how to share one set of rules (checked on the current docs).",
+          "short": "Which file",
+          "planned": true
+        },
+        {
+          "folder": "21-claude-code/01-cc1-claude-md-in-depth"
+        }
+      ]
+    },
+    {
+      "title": "Skills and memory",
+      "lessons": [
+        {
+          "folder": "92-free-ai-md-files/04-fmd-skill-files",
+          "title": "SKILL.md: packaging a repeatable workflow",
+          "summary": "Turning a task you repeat into a skill an agent can find and follow.",
+          "short": "Skills",
+          "planned": true
+        },
+        {
+          "folder": "05-agents-rag-ideas/20-s1-skill-based-agents"
+        },
+        {
+          "folder": "92-free-ai-md-files/06-fmd-memory-files",
+          "title": "MEMORY.md: what to remember, and how agents pick up where others stopped",
+          "summary": "What belongs in memory, what doesn't, and how several agents share it.",
+          "short": "Memory",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/28-aio-agent-state-memory"
+        }
+      ]
+    },
+    {
+      "title": "Writing them well and safely",
+      "lessons": [
+        {
+          "folder": "92-free-ai-md-files/08-fmd-good-instructions",
+          "title": "Writing good instruction files: short, specific, testable rules",
+          "summary": "A before-and-after rewrite of a real instruction file.",
+          "short": "Good rules",
+          "planned": true
+        },
+        {
+          "folder": "92-free-ai-md-files/09-fmd-security",
+          "title": "Keep secrets out, and spot prompt injection in files",
+          "summary": "Why keys never go in .md files, and how a file can try to trick an agent.",
+          "short": "Security",
+          "planned": true
+        },
+        {
+          "folder": "92-free-ai-md-files/99-fmd-continue-learning",
+          "title": "Continue learning: AI for DevOps on AWS or Azure",
+          "summary": "A quick recap, then the next step. AI for DevOps on AWS or Azure goes deeper with more in-depth explanations, hands-on demonstrations, practical labs and real-world projects: writing instruction files live, setting a coding agent's permissions and project settings, and agents with skills.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Next step: write and test instruction files and agent settings, hands-on",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "Next step: instruction files and coding-agent settings, hands-on",
+      "label": "next"
+    }
+  ]
+}

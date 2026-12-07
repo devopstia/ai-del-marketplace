@@ -129,6 +129,25 @@ COURSES = [
                    ("AI inside automation", [old("18-automation-n8n/01-n1-n8n-mattermost-explained"),
                                              new("91-free-ai-automation/05-fau-ai-steps", "Where AI fits in an automation: summarise, classify, suggest", "Adding an AI step safely, and where a human approves before anything changes.", "AI steps"),
                                              old("02-ai-foundations/10-tm10-agent-words"), old("05-agents-rag-ideas/20-s1-skill-based-agents"), "CLOSER"])]),
+    dict(slug="free-ai-md-files", what="the instruction, skill and memory files AI agents read, and how to write them well and safely", top="92-free-ai-md-files", prefix="fmd", template="blueprint-ai-md-files", priority=7,
+         title="AI .md Files Explained: Instructions, Skills and Memory for AI Agents",
+         subtitle="The plain-text files that tell AI agents how to work: instruction files, skills and memory, which tool reads which file, and how to write them well and safely. Free, about 60 minutes.",
+         objectives=["Explain what an instruction file is and why AI agents read it", "Know which file each tool loads: AGENTS.md, CLAUDE.md, GEMINI.md and Copilot instructions",
+                     "Package a repeatable workflow as a skill (SKILL.md)", "Use a memory file so agents pick up where others stopped", "Write short, specific, testable rules, and keep secrets out of files"],
+         related=[("ai-for-devops-aws", "Next step: write and test instruction files and agent settings, hands-on"), ("ai-for-devops-azure", "Next step: instruction files and coding-agent settings, hands-on")],
+         paid="AI for DevOps on AWS or Azure", adds="writing instruction files live, setting a coding agent's permissions and project settings, and agents with skills",
+         sections=[("What AI instruction files are", ["WELCOME",
+                     new("92-free-ai-md-files/01-fmd-what-is-an-instruction-file", "What an instruction file is, and why AI agents read it", "README for people, AGENTS.md for agents: how an agent loads its standing rules before it starts.", "Instruction files"),
+                     new("92-free-ai-md-files/02-fmd-which-tool-reads-which", "AGENTS.md, CLAUDE.md, GEMINI.md and Copilot instructions: which tool reads which", "Which file each tool loads automatically, where it lives, and how to share one set of rules (checked on the current docs).", "Which file"),
+                     old("21-claude-code/01-cc1-claude-md-in-depth")]),
+                   ("Skills and memory", [
+                     new("92-free-ai-md-files/04-fmd-skill-files", "SKILL.md: packaging a repeatable workflow", "Turning a task you repeat into a skill an agent can find and follow.", "Skills"),
+                     old("05-agents-rag-ideas/20-s1-skill-based-agents"),
+                     new("92-free-ai-md-files/06-fmd-memory-files", "MEMORY.md: what to remember, and how agents pick up where others stopped", "What belongs in memory, what doesn't, and how several agents share it.", "Memory"),
+                     old("43-aiops-shared/28-aio-agent-state-memory")]),
+                   ("Writing them well and safely", [
+                     new("92-free-ai-md-files/08-fmd-good-instructions", "Writing good instruction files: short, specific, testable rules", "A before-and-after rewrite of a real instruction file.", "Good rules"),
+                     new("92-free-ai-md-files/09-fmd-security", "Keep secrets out, and spot prompt injection in files", "Why keys never go in .md files, and how a file can try to trick an agent.", "Security"), "CLOSER"])]),
 ]
 
 
