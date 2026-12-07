@@ -383,6 +383,12 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     Course Materials dialog (buy → checkout, plans, continue). Campaign learners can always buy (course page shows price,
     Add to cart, Buy now); purchases, All-Access, assigned and free enrolments are never restricted.
 
+50. **Show how it works: animation, not boxes** (owner 2026-12-03, reinforced 2026-12-07, PERMANENT; docs/COURSE_STANDARD.md
+    §14, video repository rule 60 / VIDEO_PRODUCTION_STANDARDS §14). Every newly planned video, concept explanation before a
+    hands-on demo, and slide deck explains with meaningful, narration-synchronised animation (animated architecture, data
+    flowing, components interacting, processes executing in a real scenario), never rectangles or box/card grids. Course
+    specs must ask for it; a boxy concept segment fails review. Existing content is not modified or regenerated.
+
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).
 - After sign-in/registration use a full navigation (`window.location.assign`), not `router.push`: production Next.js may serve a

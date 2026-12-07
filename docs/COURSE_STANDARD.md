@@ -386,6 +386,18 @@ with the narration; vary the presentation style per concept; smooth, educational
 agents (e.g. the AI Engineering pilots) must ask for this. Scope: new videos only; nothing already planned, in production,
 ready, uploaded or live is modified or regenerated because of it.
 
+**Reinforced by the owner 2026-12-07 (PERMANENT; after reviewing the DevSecOps lab-setup lesson and its PDF):** the goal
+is that students **see how a technology works rather than read about how it works**.
+- Applies to **standalone concept videos AND the concept explanation at the start of every hands-on lesson**, and to the
+  matching **PowerPoint/PDF slides**: no rectangles or repetitive box/card layouts to explain a concept.
+- Use meaningful animation: animated architecture diagrams, dynamic illustrations, components that visibly talk to each
+  other, data/requests moving along their real path, processes executing step by step in a real-life scenario.
+- Show the mechanism, not the definition; animations are synchronised with the narration and build the idea progressively.
+- Be creative: invent new visual approaches or templates when a concept needs one; vary styles across a course.
+- Review gate: a concept segment or slide that explains with static boxes fails generation review and QA (send it back).
+- Scope: newly planned videos, presentations and labs only. **Existing content (including the lab-setup lesson the owner
+  reviewed) is fine and is not modified or regenerated.**
+
 ## §15 Concept first, then a demo lesson (owner 2026-12-03)
 Owner (relayed from the video team's session, 2026-12-03): "Concepts should have demo so that students will understand",
 refined the same day: "concept first and demo after". Concept lessons stay concept lessons; each course gets
