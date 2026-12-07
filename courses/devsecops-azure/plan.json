@@ -1341,7 +1341,7 @@
           "folder": "42-devsecops-azure/44-dsz-ransomware-checklist",
           "title": "Ransomware resilience checklist",
           "summary": "Apply the resilience basics. Checklist for ShopStack.",
-          "planned": true
+          "planned": false
         }
       ]
     },

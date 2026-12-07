@@ -1283,7 +1283,7 @@
           "folder": "41-devsecops-aws/34-dsa-what-to-enable",
           "title": "What to enable, when, and what it costs",
           "summary": "Plan monitoring by budget. Cost table, dated.",
-          "planned": true
+          "planned": false
         }
       ]
     },
