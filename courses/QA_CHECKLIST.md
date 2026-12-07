@@ -55,3 +55,5 @@ Before uploading a hands-on lesson, confirm its gate row includes the pacing ite
 
 ## Simple demonstrations (owner 2026-11-28, PERMANENT; AGENTS rule 48)
 Code labelled application (developers, high level) / DevOps (step by step) / shared; simplest app for the objective; simple → intermediate → advanced; simplicity checklist in the §6 gate. A published video replaced for a SIMPLIFICATION or RESTRUCTURING correction needs the owner's approval of the correction plan first; other corrections still replace once the gate passes.
+
+- **No social-media videos** (owner 2026-12-07, PERMANENT; AGENTS rule 51, COURSE_STANDARD §17): never upload or keep a vertical 9:16 video or anything from `videos/social/` in any course (trailer, cover video, intro or lesson, free or paid). Every lesson video is 16:9. The publisher refuses `social/` folders; plan a 16:9 replacement lesson instead.

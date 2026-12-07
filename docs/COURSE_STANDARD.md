@@ -422,3 +422,10 @@ apps) may be shown and shipped; only cloud **infrastructure** work and one-off c
 Owner decision Q-901-CLI-1 (2026-12-04): certification apps authenticate with the portal **key in `.env`**, not `az login`,
 so a certification course contains no CLI at all.
 (Video repository: AGENTS rule 62, video standards §16.)
+
+## §17 No social-media videos in courses (owner 2026-12-07, PERMANENT)
+Vertical 9:16 social videos (`videos/social/`) are never used on the marketplace: not as a trailer, cover video, intro or
+lesson, in free or paid courses. Every marketplace video is 16:9 and meets these standards; free courses get the same quality
+as paid ones. Where a course needs that idea, plan a proper 16:9 lesson (CR + fixed folder). `tools/mcp-server` refuses any
+`social/` folder in a plan. The social workflow stays separate and its originals are never deleted.
+

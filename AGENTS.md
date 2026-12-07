@@ -389,6 +389,10 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     flowing, components interacting, processes executing in a real scenario), never rectangles or box/card grids. Course
     specs must ask for it; a boxy concept segment fails review. Existing content is not modified or regenerated.
 
+51. **Social-media videos are never used on the marketplace** (owner 2026-12-07, PERMANENT, MANDATORY; video repository
+    rule 65). Vertical 9:16 videos from `videos/social/` are never a course trailer, cover video, intro or lesson, in free or
+    paid courses. Marketplace videos are 16:9 and meet the course standards; free courses get the same quality as paid ones.
+    The publisher refuses any `social/` folder; replacements are planned as 16:9 lessons. Social originals are never deleted.
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).
 - After sign-in/registration use a full navigation (`window.location.assign`), not `router.push`: production Next.js may serve a

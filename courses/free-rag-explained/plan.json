@@ -41,9 +41,11 @@
           "preview": true
         },
         {
-          "folder": "social/what-is-rag",
-          "title": "What is RAG? (1-minute short)",
-          "short": "RAG in 60 s",
+          "folder": "88-free-rag/01-far-what-is-rag",
+          "title": "What is RAG? An AI that looks things up before it answers",
+          "summary": "The same question answered without and with your documents, and why the second answer can be trusted.",
+          "short": "What is RAG",
+          "planned": true,
           "preview": true
         },
         {

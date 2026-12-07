@@ -41,12 +41,6 @@
           "preview": true
         },
         {
-          "folder": "social/h3-01-what-is-an-llm-beginner",
-          "title": "What is an LLM? (1-minute short)",
-          "short": "LLM in 60 s",
-          "preview": true
-        },
-        {
           "folder": "01-before-ai/01-computers-before-ai",
           "title": "How computers solved problems before AI"
         },
@@ -106,9 +100,11 @@
           "title": "Hallucinations, grounding and judging AI answers"
         },
         {
-          "folder": "social/myth-ai-knows-everything",
-          "title": "Myth: AI knows everything",
-          "short": "Myth"
+          "folder": "86-free-how-ai-works/12-fah-hallucinations",
+          "title": "AI hallucinations: why AI can sound sure and still be wrong",
+          "summary": "Where made-up answers come from, how to spot them, and how to check an answer before you rely on it.",
+          "short": "Hallucinations",
+          "planned": true
         },
         {
           "folder": "02-ai-foundations/07-tm7-embeddings-vectors",

@@ -562,6 +562,8 @@ export async function publish(planPath: string, opts: { /** Send full quiz banks
     if (l.planned && !f.video) f.problems = f.problems.filter((p) => p !== 'no video' && !p.startsWith('folder not found'));
     // Mock exam lessons (certification prep) are quiz-only: their content is mock-exams/<name>.json (mockfile.ts).
     if (isMockLesson(l.folder)) f.problems = f.problems.filter((p) => p !== 'no video' && !p.startsWith('folder not found') && !p.startsWith('no '));
+    // Social-media videos (vertical 9:16, videos/social/) are never used on the marketplace (owner 2026-12-07, PERMANENT).
+    if (/(^|\/)social\//.test(l.folder)) f.problems.push('social-media video: never used on the marketplace (owner 2026-12-07); use a 16:9 course lesson');
     inventory.set(l.folder, f);
     f.problems.forEach((p) => issues.push(`${l.folder}: ${p}`));
   }

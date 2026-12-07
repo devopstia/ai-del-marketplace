@@ -269,3 +269,5 @@ Check every lesson against its course's level before placing it. An **absolute-b
 `courses/aie-*`) fails review if it uses an unexplained term, a terminal, code, an install or a paid account, or skips a
 click; send it back with the exact moment. Don't place a lesson for absolute beginners because its title says
 "Introduction" or "Beginner".
+
+- **No social-media videos** (owner 2026-12-07, PERMANENT; AGENTS rule 51, COURSE_STANDARD §17): never upload or keep a vertical 9:16 video or anything from `videos/social/` in any course (trailer, cover video, intro or lesson, free or paid). Every lesson video is 16:9. The publisher refuses `social/` folders; plan a 16:9 replacement lesson instead.

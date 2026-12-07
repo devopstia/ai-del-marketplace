@@ -41,9 +41,11 @@
           "preview": true
         },
         {
-          "folder": "social/inside-an-ai-agent",
-          "title": "Inside an AI agent in 60 seconds",
-          "short": "Agent in 60 s",
+          "folder": "87-free-agents-mcp/01-faa-inside-an-agent",
+          "title": "Inside an AI agent: what happens when you give it a task",
+          "summary": "Follow one request through an agent, step by step: the plan, the tool call, the result and the answer.",
+          "short": "Inside an agent",
+          "planned": true,
           "preview": true
         },
         {
