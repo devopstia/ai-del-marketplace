@@ -41,7 +41,8 @@
           "preview": true
         },
         {
-          "folder": "02-ai-foundations/04-tm4-talking-to-a-model"
+          "folder": "02-ai-foundations/04-tm4-talking-to-a-model",
+          "title": "Prompts, tokens, context windows and temperature"
         },
         {
           "folder": "90-free-prompt-starter/02-fps-four-parts",

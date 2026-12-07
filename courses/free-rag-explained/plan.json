@@ -47,7 +47,8 @@
           "preview": true
         },
         {
-          "folder": "02-ai-foundations/05-tm5-answer-quality"
+          "folder": "02-ai-foundations/05-tm5-answer-quality",
+          "title": "Hallucinations, grounding and judging AI answers"
         }
       ]
     },
@@ -55,16 +56,20 @@
       "title": "How RAG works",
       "lessons": [
         {
-          "folder": "02-ai-foundations/06-tm6-rag-words-preparing"
+          "folder": "02-ai-foundations/06-tm6-rag-words-preparing",
+          "title": "Preparing knowledge for RAG: parsing, chunks and indexing"
         },
         {
-          "folder": "02-ai-foundations/07-tm7-embeddings-vectors"
+          "folder": "02-ai-foundations/07-tm7-embeddings-vectors",
+          "title": "Embeddings and vectors: matching meaning, not words"
         },
         {
-          "folder": "02-ai-foundations/08-tm8-rag-search-answer"
+          "folder": "02-ai-foundations/08-tm8-rag-search-answer",
+          "title": "RAG search: keyword, vector, hybrid and reranking"
         },
         {
-          "folder": "02-ai-foundations/09-tm9-where-data-lives"
+          "folder": "02-ai-foundations/09-tm9-where-data-lives",
+          "title": "Where RAG data lives: object storage and vector databases"
         }
       ]
     },
@@ -72,13 +77,16 @@
       "title": "RAG in the real world",
       "lessons": [
         {
-          "folder": "07-building-rag/20-r7-one-architecture-three-implementations"
+          "folder": "07-building-rag/20-r7-one-architecture-three-implementations",
+          "title": "One RAG architecture, three implementations"
         },
         {
-          "folder": "46-prep-aif-c01/14-paif-customization-costs"
+          "folder": "46-prep-aif-c01/14-paif-customization-costs",
+          "title": "Prompting, RAG, fine-tuning or pre-training: what each costs"
         },
         {
-          "folder": "08-ai-production/20-r6-who-builds-who-runs"
+          "folder": "08-ai-production/20-r6-who-builds-who-runs",
+          "title": "Who builds a RAG system, and who runs it"
         },
         {
           "folder": "88-free-rag/99-far-continue-learning",

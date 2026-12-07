@@ -41,13 +41,16 @@
           "preview": true
         },
         {
-          "folder": "26-llmops/01-llmops-01-five-disciplines"
+          "folder": "26-llmops/01-llmops-01-five-disciplines",
+          "title": "DevOps, MLOps, LLMOps, AIOps and AgentOps: one story, five disciplines"
         },
         {
-          "folder": "26-llmops/02-llmops-02-lifecycle"
+          "folder": "26-llmops/02-llmops-02-lifecycle",
+          "title": "The LLM application lifecycle: why testing becomes evaluation"
         },
         {
-          "folder": "26-llmops/03-llmops-03-why-llmops"
+          "folder": "26-llmops/03-llmops-03-why-llmops",
+          "title": "What LLMOps is, and why your next AI app needs it"
         }
       ]
     },
@@ -55,13 +58,16 @@
       "title": "Day to day",
       "lessons": [
         {
-          "folder": "08-ai-production/19-r1-llmops-day-to-day"
+          "folder": "08-ai-production/19-r1-llmops-day-to-day",
+          "title": "LLMOps day to day: what you manage once an AI app is live"
         },
         {
-          "folder": "08-ai-production/21-r8-managed-or-self-hosted"
+          "folder": "08-ai-production/21-r8-managed-or-self-hosted",
+          "title": "Managed AI or self-hosted: Bedrock, Foundry or Ollama"
         },
         {
-          "folder": "02-ai-foundations/12-tm12-operating-securing"
+          "folder": "02-ai-foundations/12-tm12-operating-securing",
+          "title": "Operating and securing AI in production"
         }
       ]
     },
@@ -69,13 +75,16 @@
       "title": "Security and operations",
       "lessons": [
         {
-          "folder": "40-devsecops-shared/151-dso-owasp-llm"
+          "folder": "40-devsecops-shared/151-dso-owasp-llm",
+          "title": "The OWASP Top 10 for LLM applications"
         },
         {
-          "folder": "43-aiops-shared/31-aio-aiops-intro"
+          "folder": "43-aiops-shared/31-aio-aiops-intro",
+          "title": "AIOps: what it is, what it isn't, and where it pays off"
         },
         {
-          "folder": "43-aiops-shared/36-aio-mlops-vs-llmops"
+          "folder": "43-aiops-shared/36-aio-mlops-vs-llmops",
+          "title": "MLOps vs LLMOps: what carries over and what doesn't"
         },
         {
           "folder": "89-free-ai-production/99-fap-continue-learning",

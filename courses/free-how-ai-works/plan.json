@@ -47,16 +47,20 @@
           "preview": true
         },
         {
-          "folder": "01-before-ai/01-computers-before-ai"
+          "folder": "01-before-ai/01-computers-before-ai",
+          "title": "How computers solved problems before AI"
         },
         {
-          "folder": "01-before-ai/03-short-history-of-ai"
+          "folder": "01-before-ai/03-short-history-of-ai",
+          "title": "A short history of AI, from rules to agents"
         },
         {
-          "folder": "01-before-ai/04-what-is-machine-learning"
+          "folder": "01-before-ai/04-what-is-machine-learning",
+          "title": "What machine learning is: a spam filter, step by step"
         },
         {
-          "folder": "02-ai-foundations/01-tm1-big-words"
+          "folder": "02-ai-foundations/01-tm1-big-words",
+          "title": "AI, machine learning, deep learning and generative AI"
         }
       ]
     },
@@ -71,10 +75,12 @@
           "planned": true
         },
         {
-          "folder": "02-ai-foundations/03-tm3-model-words"
+          "folder": "02-ai-foundations/03-tm3-model-words",
+          "title": "Models: parameters, training, inference and model cards"
         },
         {
-          "folder": "02-ai-foundations/04-tm4-talking-to-a-model"
+          "folder": "02-ai-foundations/04-tm4-talking-to-a-model",
+          "title": "Prompts, tokens, context windows and temperature"
         },
         {
           "folder": "86-free-how-ai-works/09-fah-context-windows",
@@ -96,7 +102,8 @@
       "title": "Using AI well",
       "lessons": [
         {
-          "folder": "02-ai-foundations/05-tm5-answer-quality"
+          "folder": "02-ai-foundations/05-tm5-answer-quality",
+          "title": "Hallucinations, grounding and judging AI answers"
         },
         {
           "folder": "social/myth-ai-knows-everything",
@@ -104,7 +111,8 @@
           "short": "Myth"
         },
         {
-          "folder": "02-ai-foundations/07-tm7-embeddings-vectors"
+          "folder": "02-ai-foundations/07-tm7-embeddings-vectors",
+          "title": "Embeddings and vectors: matching meaning, not words"
         },
         {
           "folder": "86-free-how-ai-works/14-fah-multimodal",

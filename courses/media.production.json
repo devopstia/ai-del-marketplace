@@ -8126,6 +8126,36 @@
       "courses": [
         "devsecops-azure"
       ]
+    },
+    "fb14ff17443daffc88012990d50208e318f39037c398edee9d68552e5514e605": {
+      "kind": "video",
+      "assetId": "63e5b8cc-18c8-41ec-9879-25d83f2796ce",
+      "name": "inside-an-ai-agent-in-60-seconds.mp4",
+      "at": "2026-12-07T17:13:06.836Z",
+      "courses": [
+        "free-agents-mcp"
+      ],
+      "status": "processing"
+    },
+    "d3701a268bbb5672cc76ca689ff995fc1c515a3ef0780d3bdc89ec87b50815fa": {
+      "kind": "video",
+      "assetId": "6e3323df-1c38-4385-b588-a3862bf63e3a",
+      "name": "what-is-rag-1-minute-short.mp4",
+      "at": "2026-12-07T17:13:18.711Z",
+      "courses": [
+        "free-rag-explained"
+      ],
+      "status": "processing"
+    },
+    "07290d7bb2691c93323d52f5f346836548b352d0a7f03cd65c919d8b88bbccef": {
+      "kind": "video",
+      "assetId": "3b2ef2ff-3aa1-4e00-90c0-492e36333b4c",
+      "name": "what-is-an-llm-1-minute-short.mp4",
+      "at": "2026-12-07T17:13:33.038Z",
+      "courses": [
+        "free-how-ai-works"
+      ],
+      "status": "processing"
     }
   }
 }

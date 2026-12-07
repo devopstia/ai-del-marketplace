@@ -47,10 +47,12 @@
           "preview": true
         },
         {
-          "folder": "02-ai-foundations/10-tm10-agent-words"
+          "folder": "02-ai-foundations/10-tm10-agent-words",
+          "title": "AI agents: tools, the agent loop, memory and guardrails"
         },
         {
-          "folder": "05-agents-rag-ideas/19-agent-vs-chatbot"
+          "folder": "05-agents-rag-ideas/19-agent-vs-chatbot",
+          "title": "AI chatbot versus AI agent, side by side"
         },
         {
           "folder": "87-free-agents-mcp/03-faa-tool-use",
@@ -65,10 +67,12 @@
       "title": "How agents work in practice",
       "lessons": [
         {
-          "folder": "05-agents-rag-ideas/20-s1-skill-based-agents"
+          "folder": "05-agents-rag-ideas/20-s1-skill-based-agents",
+          "title": "Skill-based agents: one job, clear limits"
         },
         {
-          "folder": "43-aiops-shared/28-aio-agent-state-memory"
+          "folder": "43-aiops-shared/28-aio-agent-state-memory",
+          "title": "Agent memory, state and data retention"
         },
         {
           "folder": "87-free-agents-mcp/05-faa-multi-agent",
@@ -83,10 +87,12 @@
       "title": "MCP: connecting AI to real systems",
       "lessons": [
         {
-          "folder": "20-mcp/01-m1-what-is-mcp"
+          "folder": "20-mcp/01-m1-what-is-mcp",
+          "title": "What MCP is and why every platform adopted it"
         },
         {
-          "folder": "20-mcp/02-m2-inside-mcp"
+          "folder": "20-mcp/02-m2-inside-mcp",
+          "title": "Inside MCP: tools, resources, prompts and transports"
         }
       ]
     },
@@ -94,10 +100,12 @@
       "title": "Running agents responsibly",
       "lessons": [
         {
-          "folder": "43-aiops-shared/22-aio-agentops-intro"
+          "folder": "43-aiops-shared/22-aio-agentops-intro",
+          "title": "AgentOps: what changes when AI can act"
         },
         {
-          "folder": "05-agents-rag-ideas/21-r10-kagent-explained"
+          "folder": "05-agents-rag-ideas/21-r10-kagent-explained",
+          "title": "AI agents inside Kubernetes with kagent"
         },
         {
           "folder": "87-free-agents-mcp/99-faa-continue-learning",

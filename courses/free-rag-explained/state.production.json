@@ -1,0 +1,20 @@
+{
+  "sections": {
+    "Why AI needs your documents": "005514cb-157c-4ca9-a7e2-1d0cbf2da069"
+  },
+  "lessons": {
+    "88-free-rag/00-far-welcome": "ba50e4cd-862d-496c-a4ba-1b81b70f1db2",
+    "social/what-is-rag": "8dd580ca-3c52-4894-9cac-7eb3757dd448"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {
+    "d3701a268bbb5672cc76ca689ff995fc1c515a3ef0780d3bdc89ec87b50815fa": {
+      "kind": "video",
+      "assetId": "6e3323df-1c38-4385-b588-a3862bf63e3a",
+      "name": "what-is-rag-1-minute-short.mp4",
+      "at": "2026-12-07T17:13:18.701Z"
+    }
+  },
+  "courseId": "04c8a927-3766-4462-96ad-a67bbe14c30d"
+}

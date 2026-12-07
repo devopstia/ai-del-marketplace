@@ -151,6 +151,23 @@ COURSES = [
 ]
 
 
+def known_titles():
+    """Titles of existing videos, taken from the courses that already use them (reused lessons keep their title)."""
+    import glob
+    t = {}
+    for p in sorted(glob.glob(os.path.join(ROOT, "*", "plan.json"))):
+        if "/free-" in p:
+            continue
+        for sec in json.load(open(p)).get("sections", []):
+            for l in sec.get("lessons", []):
+                if l.get("folder") and l.get("title"):
+                    t.setdefault(l["folder"], l["title"])
+    return t
+
+
+TITLES = known_titles()
+
+
 def build(c):
     sections = []
     for title, lessons in c["sections"]:
@@ -161,6 +178,8 @@ def build(c):
             elif l == "CLOSER":
                 out.append(closer(c["top"], c["prefix"], c["paid"], c["adds"]))
             else:
+                if not l.get("title"):
+                    l = {**l, "title": TITLES[l["folder"]]}
                 out.append(l)
         sections.append({"title": title, "lessons": out})
     desc = (f"{c['subtitle']}\n\n## Why this course\n- **Short and free:** each lesson is one idea, explained with animation and everyday examples.\n"

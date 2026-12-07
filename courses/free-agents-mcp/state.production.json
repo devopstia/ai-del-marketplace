@@ -1,0 +1,20 @@
+{
+  "sections": {
+    "What an AI agent is": "b7c2b7ca-3edf-4c8f-9f6d-3433eeeb77b9"
+  },
+  "lessons": {
+    "87-free-agents-mcp/00-faa-welcome": "c8bbc997-25dd-4764-82d3-4686bef27b08",
+    "social/inside-an-ai-agent": "e3f61d8f-5bd8-4c2b-9f48-2a1bd1a1dd18"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {
+    "fb14ff17443daffc88012990d50208e318f39037c398edee9d68552e5514e605": {
+      "kind": "video",
+      "assetId": "63e5b8cc-18c8-41ec-9879-25d83f2796ce",
+      "name": "inside-an-ai-agent-in-60-seconds.mp4",
+      "at": "2026-12-07T17:13:06.829Z"
+    }
+  },
+  "courseId": "b091e92a-eda4-4bd5-ad46-36e57974205b"
+}

@@ -1,0 +1,20 @@
+{
+  "sections": {
+    "From rules to AI": "da8634a4-fd05-4d9e-a06d-a627aa4feca0"
+  },
+  "lessons": {
+    "86-free-how-ai-works/00-fah-welcome": "8bb84d3e-7d1d-4e95-afe9-c1f04a464e6b",
+    "social/h3-01-what-is-an-llm-beginner": "d5c85f54-0471-4b08-a326-6186989cf24b"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {
+    "07290d7bb2691c93323d52f5f346836548b352d0a7f03cd65c919d8b88bbccef": {
+      "kind": "video",
+      "assetId": "3b2ef2ff-3aa1-4e00-90c0-492e36333b4c",
+      "name": "what-is-an-llm-1-minute-short.mp4",
+      "at": "2026-12-07T17:13:33.031Z"
+    }
+  },
+  "courseId": "0c2d56ad-aa5b-4ed6-821b-076e47e7df89"
+}
