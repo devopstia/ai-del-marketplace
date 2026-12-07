@@ -26,10 +26,37 @@
     "02-ai-foundations/12-tm12-operating-securing": "9553e0da-913c-44ff-9f9f-0cd9a4933026",
     "40-devsecops-shared/151-dso-owasp-llm": "8c77c6f6-8e81-4f52-b255-10ee1d61b979",
     "43-aiops-shared/31-aio-aiops-intro": "491529fa-897a-4006-8c98-18cf69a40767",
-    "43-aiops-shared/36-aio-mlops-vs-llmops": "1f00238c-d19f-4f55-afec-e253ea67d6cb"
+    "43-aiops-shared/36-aio-mlops-vs-llmops": "1f00238c-d19f-4f55-afec-e253ea67d6cb",
+    "89-free-ai-production/00-fap-welcome": "56713806-e973-4f89-919d-3eeb879911c1",
+    "89-free-ai-production/99-fap-continue-learning": "b8360592-c639-434f-a89e-99f7fcd8a9c0"
   },
   "articles": {},
-  "files": {},
+  "files": {
+    "88839d5527119a7e012b0c48eb5dd5cd3c6e54509dfa9c26832ac74a28ae8cdc": {
+      "kind": "video",
+      "assetId": "c7543a0e-ee3a-4ed2-a2d4-9fa5b3b2f3fe",
+      "name": "welcome-what-you-will-understand-by-the-end.mp4",
+      "at": "2026-12-07T21:19:37.591Z"
+    },
+    "240aa239eba71b24e404c3c587363a7c0a6917a4602bb8a6ed32d3be8fc7c465": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d1638200-d92b-4873-b1a3-d806762dc2eb/resources/4b11dc19-4a40-48ce-986b-28738cbdc393/welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "name": "welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "at": "2026-12-07T21:19:38.579Z"
+    },
+    "9d2f045f024483a2d8baff5bcba21a85554e0e13726efe0f65eaae193e513740": {
+      "kind": "video",
+      "assetId": "cb4de4f3-ffd7-429e-9007-fb60643dfe82",
+      "name": "continue-learning-ai-for-devops-on-aws-or-azure.mp4",
+      "at": "2026-12-07T21:19:57.035Z"
+    },
+    "002da99a730fe8fb7ee0cd883a702511fbd64063a29d44b24b8714f92c8b1535": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d1638200-d92b-4873-b1a3-d806762dc2eb/resources/5b59ea9f-e5b3-45cd-a63c-e1bfeea7666e/continue-learning-ai-for-devops-on-aws-or-azure-slides.pdf",
+      "name": "continue-learning-ai-for-devops-on-aws-or-azure-slides.pdf",
+      "at": "2026-12-07T21:19:57.768Z"
+    }
+  },
   "courseId": "d1638200-d92b-4873-b1a3-d806762dc2eb",
   "captions": {
     "fc67c806-ae75-47d9-ab1a-3027f775f624": "68cde47120941ab29606b8ac1d5717083734700e4c27007bf999354ff89c6e2f",
@@ -40,7 +67,9 @@
     "b743ec1c-1315-40a7-9014-1f62e5e05044": "d85eacfccb6cace33547afafe68fcd8fafbefa7d655f651c18eefce0c0387193",
     "28adb838-d8dc-4e90-bf64-5506793bd17d": "01e6a48cde8835930646b2a09a15a9e2d1ff587f37ce03ef5b6225601c9b7398",
     "88e038a1-adee-4b3d-a08d-ac33e4eb159b": "37254fc42f15f2ce550c1be035c849c0938abf296507a27d0acb8efef8d81ee1",
-    "f222a60a-d1a5-48a5-a7d5-870ded025fd3": "3505a0720037807411e9126e7dc9d29e0b946b48a25c978b331a6366d78e26c5"
+    "f222a60a-d1a5-48a5-a7d5-870ded025fd3": "3505a0720037807411e9126e7dc9d29e0b946b48a25c978b331a6366d78e26c5",
+    "c7543a0e-ee3a-4ed2-a2d4-9fa5b3b2f3fe": "47f5eb29469ba72e521642824ba5b16184bc90e6df63a46aa9c38e26b70e02b7",
+    "cb4de4f3-ffd7-429e-9007-fb60643dfe82": "39cbff83b47347d567dd8a3bdb7803835ec5a4a5cd116100ee4bfe71b4759997"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -53,7 +82,9 @@
     "02-ai-foundations/12-tm12-operating-securing#slides": "4f2de30a6b640a739ed1336f69d6fa0610d85e530adc49bbbae4f30d0f3e4993",
     "40-devsecops-shared/151-dso-owasp-llm#slides": "066133c0ae20cbb5fc50a8387fcf33b27205f5c0a4828f891ca114d277121d51",
     "43-aiops-shared/31-aio-aiops-intro#slides": "de986f3050e23eb39381b830cf0bbd6cc2c19aea93a1d88c80274d7702f589ae",
-    "43-aiops-shared/36-aio-mlops-vs-llmops#slides": "f6abf18c9a3a9e61b696bd4bfce8eca1c7c63b6ff6aa07e015c23c06f739b026"
+    "43-aiops-shared/36-aio-mlops-vs-llmops#slides": "f6abf18c9a3a9e61b696bd4bfce8eca1c7c63b6ff6aa07e015c23c06f739b026",
+    "89-free-ai-production/00-fap-welcome#slides": "240aa239eba71b24e404c3c587363a7c0a6917a4602bb8a6ed32d3be8fc7c465",
+    "89-free-ai-production/99-fap-continue-learning#slides": "002da99a730fe8fb7ee0cd883a702511fbd64063a29d44b24b8714f92c8b1535"
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -64,6 +95,8 @@
     "02-ai-foundations/12-tm12-operating-securing": "2aceada9e6d3d163d3d3ed805480b0c826134615c8d82f186c601808f5829a45",
     "40-devsecops-shared/151-dso-owasp-llm": "94fd3640f1c44bc741734f0157edd40a4e0caf286bc8c30b0f1f560974a0b5ce",
     "43-aiops-shared/31-aio-aiops-intro": "003d13a997b310c7a295c5b712c85415f13ba96ac582ef9755e59a361fbe11cf",
-    "43-aiops-shared/36-aio-mlops-vs-llmops": "6f96eb6a71adc99babaab2cd72a270b6d11f588ade210edb53c1dc2d3dde695e"
+    "43-aiops-shared/36-aio-mlops-vs-llmops": "6f96eb6a71adc99babaab2cd72a270b6d11f588ade210edb53c1dc2d3dde695e",
+    "89-free-ai-production/00-fap-welcome": "fcedd4ff48411b5fdf4b83ef4645f8a3ab574f17cb35fef94dcbdd4990afe1eb",
+    "89-free-ai-production/99-fap-continue-learning": "5e67df7df87b5bd663539445a3ade0c3a163e62838575e3d56e40b9650ce171b"
   }
 }

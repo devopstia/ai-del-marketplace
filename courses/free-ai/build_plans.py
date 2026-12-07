@@ -172,6 +172,7 @@ def known_titles():
 TITLES = known_titles()
 
 
+LAUNCHED = {"free-ai-in-production"}  # launched by the owner 2026-12-07
 READY = {"89-free-ai-production/00-fap-welcome", "89-free-ai-production/99-fap-continue-learning", "86-free-how-ai-works/06-fah-how-an-llm-works", "87-free-agents-mcp/00-faa-welcome", "87-free-agents-mcp/99-faa-continue-learning"}  # QA PASS (lesson exists): planned flag off
 
 
@@ -200,7 +201,7 @@ def build(c):
         "environment": "staging", "apiUrl": "https://staging.ai-devopseasylearning.com/api", "provider": "DevOps Easy Learning", "instructorName": "DevOps Easy Learning",
         "sourceDir": SOURCE,
         "course": {"title": c["title"], "subtitle": c["subtitle"], "description": desc, "level": "beginner", "language": "en", "categorySlug": "ai-foundations",
-                   "cover": c["template"], "quizzes": "from-captions", "objectives": c["objectives"], "requirements": REQ, "priceCents": 0, "comingSoon": True},
+                   "cover": c["template"], "quizzes": "from-captions", "objectives": c["objectives"], "requirements": REQ, "priceCents": 0, "comingSoon": c["slug"] not in LAUNCHED},
         "sections": sections,
         "environments": {"staging": {"apiUrl": "https://staging.ai-devopseasylearning.com/api", "priceCents": 0}, "production": {"apiUrl": "https://ai-devopseasylearning.com/api", "priceCents": 0}},
         "intro": {"folderPattern": "(^|/)00-", "section": 0, "promo": False},

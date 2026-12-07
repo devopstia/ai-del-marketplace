@@ -8395,6 +8395,44 @@
         "devsecops-aws",
         "devsecops-azure"
       ]
+    },
+    "88839d5527119a7e012b0c48eb5dd5cd3c6e54509dfa9c26832ac74a28ae8cdc": {
+      "kind": "video",
+      "assetId": "c7543a0e-ee3a-4ed2-a2d4-9fa5b3b2f3fe",
+      "name": "welcome-what-you-will-understand-by-the-end.mp4",
+      "at": "2026-12-07T21:19:37.608Z",
+      "courses": [
+        "free-ai-in-production"
+      ],
+      "status": "ready"
+    },
+    "240aa239eba71b24e404c3c587363a7c0a6917a4602bb8a6ed32d3be8fc7c465": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d1638200-d92b-4873-b1a3-d806762dc2eb/resources/4b11dc19-4a40-48ce-986b-28738cbdc393/welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "name": "welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "at": "2026-12-07T21:19:38.587Z",
+      "courses": [
+        "free-ai-in-production"
+      ]
+    },
+    "9d2f045f024483a2d8baff5bcba21a85554e0e13726efe0f65eaae193e513740": {
+      "kind": "video",
+      "assetId": "cb4de4f3-ffd7-429e-9007-fb60643dfe82",
+      "name": "continue-learning-ai-for-devops-on-aws-or-azure.mp4",
+      "at": "2026-12-07T21:19:57.042Z",
+      "courses": [
+        "free-ai-in-production"
+      ],
+      "status": "ready"
+    },
+    "002da99a730fe8fb7ee0cd883a702511fbd64063a29d44b24b8714f92c8b1535": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d1638200-d92b-4873-b1a3-d806762dc2eb/resources/5b59ea9f-e5b3-45cd-a63c-e1bfeea7666e/continue-learning-ai-for-devops-on-aws-or-azure-slides.pdf",
+      "name": "continue-learning-ai-for-devops-on-aws-or-azure-slides.pdf",
+      "at": "2026-12-07T21:19:57.787Z",
+      "courses": [
+        "free-ai-in-production"
+      ]
     }
   }
 }
