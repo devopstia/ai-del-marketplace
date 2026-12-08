@@ -139,7 +139,7 @@
           "title": "Hands-on: defence in depth on ShopStack",
           "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
           "short": "defence in depth on ShopStack",
-          "planned": true
+          "planned": false
         }
       ]
     },
