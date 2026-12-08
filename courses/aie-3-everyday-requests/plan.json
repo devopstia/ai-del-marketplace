@@ -112,7 +112,7 @@
           "folder": "34-aie-3-everyday-requests/08-summarise-translate",
           "title": "Summarise, explain and translate",
           "summary": "Turn a long text into a short summary, ask for a simpler explanation, and translate a message.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "34-aie-3-everyday-requests/09-plan-your-week",
