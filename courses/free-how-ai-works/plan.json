@@ -116,8 +116,7 @@
           "folder": "86-free-how-ai-works/15-fah-open-closed-local",
           "title": "Open, closed and local models",
           "summary": "Who owns a model, what you can run yourself, and the privacy and cost trade-offs.",
-          "short": "Open vs closed",
-          "planned": true
+          "short": "Open vs closed"
         },
         {
           "folder": "86-free-how-ai-works/16-fah-responsible-ai",
