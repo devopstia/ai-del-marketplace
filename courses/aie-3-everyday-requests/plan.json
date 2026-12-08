@@ -63,7 +63,7 @@
           "folder": "34-aie-3-everyday-requests/01-better-question",
           "title": "Same AI, better question",
           "summary": "The same assistant gives a vague answer to a vague question and a great one to a clear question; see both side by side.",
-          "planned": true,
+          "planned": false,
           "preview": true
         },
         {
@@ -89,7 +89,7 @@
           "folder": "34-aie-3-everyday-requests/05-improve-the-answer",
           "title": "Make the answer better: ask again, or let it ask you questions",
           "summary": "How to improve an answer step by step, and how to let the AI ask you questions first.",
-          "planned": true
+          "planned": false
         }
       ]
     },
@@ -100,13 +100,13 @@
           "folder": "34-aie-3-everyday-requests/06-photos-and-documents",
           "title": "Photos and documents: understand a letter, a form or a menu",
           "summary": "Take a photo of a letter, a form or a menu and ask the AI to explain it, without sharing private details.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "34-aie-3-everyday-requests/07-emails-and-letters",
           "title": "Write an email or letter that sounds like you",
           "summary": "Write a clear email or letter in your own voice, and check it before you send it.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "34-aie-3-everyday-requests/08-summarise-translate",

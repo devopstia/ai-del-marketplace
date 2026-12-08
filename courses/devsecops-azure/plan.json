@@ -399,7 +399,7 @@
           "folder": "40-devsecops-shared/37-dso-trivy-grype-fs",
           "title": "Scan dependencies with Trivy and Grype",
           "summary": "Scan the repo and compare two scanners. Same project, two reports, why they differ.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/38-dso-dependency-check",
