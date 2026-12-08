@@ -18,7 +18,9 @@ order and targeted corrections), video repository rules 57 (owner reviews findin
   https://claude.ai/artifact/ACQHke42ZhMnGq4JT9Q4ks
 - **Owner decision 2026-12-08:** approved "replace only the wrong sentences, keep the picture".
 - **Status:** video team building the sentence-only correction tool; older sources forced onto the shared dictionary and the
-  speech check tightened; **pilot of 3 videos** (aie-1 ai-words, paif-cert-and-audience, one AWS demo) goes to the owner first.
+  speech check tightened; pilot of 3 videos (aie-1 ai-words, paif-cert-and-audience, n11 n8n AWS demo) **approved by the owner
+  2026-12-08 ("Those looks great")**; rollout running, live courses first; RAG spelled R-A-G left as is; slide-scene pushes up to
+  ~0.6 s allowed, live demos never pushed.
 
 ## Track 2: course introductions and trailers (AGENTS rule 52)
 - **Owner decision 2026-12-08:** every NEW trailer, cover video and welcome is animation-led, never a screenshot tour, any
