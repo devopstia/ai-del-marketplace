@@ -1,0 +1,178 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "AI for Small Business for Beginners: Marketing, Design and Customer Service",
+    "subtitle": "Use free AI tools to run your small business better: a brand kit, a month of social posts, flyers and product photos, customer replies and an FAQ, and one task automated safely.",
+    "description": "Use free AI tools to run your small business better: a brand kit, a month of social posts, flyers and product photos, customer replies and an FAQ, and one task automated safely.\n\n## Why this course\n- **Made for beginners:** 15 focused lessons, every step shown and every term explained.\n- **Quizzes with the answers explained**, and a certificate when you finish.\n- **Real projects and templates you keep.**\n\n## Who it's for\nSmall business owners, shopkeepers, freelancers and market sellers who are new to AI. A phone or a computer and free accounts are enough.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-ai-small-business-beginners",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Create a simple brand kit and a month of social posts",
+      "Make flyers, price lists, product photos and descriptions",
+      "Answer customers faster with an FAQ and a ready-made answer bank",
+      "Write quotes and polite payment reminders, and automate one task safely",
+      "Decide what is worth paying for and what to keep free"
+    ],
+    "requirements": [
+      "Free Canva and Claude (18+) accounts; Gemini or Copilot as an alternative",
+      "A phone or a computer with a web browser",
+      "No design or AI experience needed"
+    ],
+    "priceCents": 3999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Your brand",
+      "lessons": [
+        {
+          "folder": "103-ai-small-business/00-asb-welcome",
+          "title": "Welcome: what you will make for your business",
+          "short": "Intro",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "103-ai-small-business/01-asb-one-page-plan",
+          "title": "Your business on one page, with AI",
+          "short": "Plan",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "103-ai-small-business/02-asb-brand-kit",
+          "title": "A simple brand kit: colours, fonts and your voice",
+          "short": "Brand kit",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Marketing",
+      "lessons": [
+        {
+          "folder": "103-ai-small-business/03-asb-month-of-posts",
+          "title": "A month of social posts in one afternoon",
+          "short": "Posts",
+          "planned": true
+        },
+        {
+          "folder": "103-ai-small-business/04-asb-flyers-menus",
+          "title": "Flyers, menus and price lists",
+          "short": "Flyers",
+          "planned": true
+        },
+        {
+          "folder": "103-ai-small-business/05-asb-product-photos",
+          "title": "Product photos and descriptions that sell",
+          "short": "Products",
+          "planned": true
+        },
+        {
+          "folder": "103-ai-small-business/06-asb-promo-slides",
+          "title": "A short promo video or slides",
+          "short": "Promo",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Customers",
+      "lessons": [
+        {
+          "folder": "103-ai-small-business/07-asb-customer-replies",
+          "title": "Customer replies: WhatsApp, email and reviews",
+          "short": "Replies",
+          "planned": true
+        },
+        {
+          "folder": "103-ai-small-business/08-asb-faq-answer-bank",
+          "title": "An FAQ and a ready-made answer bank",
+          "short": "FAQ",
+          "planned": true
+        },
+        {
+          "folder": "103-ai-small-business/09-asb-quotes-reminders",
+          "title": "Quotes, invoices and polite payment reminders",
+          "short": "Quotes",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Work smarter",
+      "lessons": [
+        {
+          "folder": "103-ai-small-business/10-asb-website-text",
+          "title": "Text for your web page or online shop",
+          "short": "Web text",
+          "planned": true
+        },
+        {
+          "folder": "103-ai-small-business/11-asb-automate-one-task",
+          "title": "Automate one task safely: scheduled posts",
+          "short": "Automate",
+          "planned": true
+        },
+        {
+          "folder": "103-ai-small-business/12-asb-pay-or-free",
+          "title": "What to pay for and what to keep free",
+          "short": "Costs",
+          "planned": true
+        },
+        {
+          "folder": "103-ai-small-business/13-asb-launch-kit",
+          "title": "Final project: your business launch kit",
+          "short": "Launch kit",
+          "planned": true
+        },
+        {
+          "folder": "103-ai-small-business/99-asb-continue-learning",
+          "title": "Continue learning: where to go next",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 3999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 3999
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "free-how-ai-works",
+      "reason": "Free: how the AI behind these tools works",
+      "label": "next"
+    },
+    {
+      "course": "n8n-automation",
+      "reason": "Next step: automate more of your business with n8n",
+      "label": "next"
+    },
+    {
+      "course": "prep-ai-901",
+      "reason": "Next step: the Azure AI Fundamentals exam",
+      "label": "next"
+    }
+  ]
+}

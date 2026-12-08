@@ -1,0 +1,194 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "AI at Work for Beginners: Real Projects with Gemini Notebook, Copilot, Claude and Perplexity",
+    "subtitle": "Do real office work with free AI tools: a researched report with sources, spreadsheet analysis, a slide deck, meeting notes to an action plan and a week of email, with templates you keep.",
+    "description": "Do real office work with free AI tools: a researched report with sources, spreadsheet analysis, a slide deck, meeting notes to an action plan and a week of email, with templates you keep.\n\n## Why this course\n- **Made for beginners:** 16 focused lessons, every step shown and every term explained.\n- **Quizzes with the answers explained**, and a certificate when you finish.\n- **Real projects and templates you keep.**\n\n## Who it's for\nOffice workers, managers, students and job seekers who are new to AI and want to save hours every week. Free tool accounts are enough.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-ai-at-work-beginners",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Choose the right AI tool for each work task and keep confidential data safe",
+      "Research a topic with sources and write a checked report",
+      "Analyse a spreadsheet and present the results in charts and slides",
+      "Turn meetings into action plans and handle a week of email faster",
+      "Build your own prompt and template library and a weekly AI routine"
+    ],
+    "requirements": [
+      "Free accounts: Google, Microsoft, Claude (18+) and Perplexity (optional)",
+      "A computer with a web browser",
+      "No AI experience needed (the free tool courses help but are not required)"
+    ],
+    "priceCents": 4999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Your AI toolkit",
+      "lessons": [
+        {
+          "folder": "101-ai-at-work/00-aw-welcome",
+          "title": "Welcome: what you will produce in this course",
+          "short": "Intro",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "101-ai-at-work/01-aw-toolkit",
+          "title": "Your AI toolkit: which tool for which job",
+          "short": "Toolkit",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "101-ai-at-work/02-aw-safe-habits",
+          "title": "Safe work habits: confidential data, company rules and checking",
+          "short": "Safe habits",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project 1: a researched report",
+      "lessons": [
+        {
+          "folder": "101-ai-at-work/03-aw-research",
+          "title": "Research a topic with sources you can check",
+          "short": "Research",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-at-work/04-aw-notebook",
+          "title": "Build a notebook from your sources",
+          "short": "Notebook",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-at-work/05-aw-write-report",
+          "title": "Write the report and check every claim",
+          "short": "Report",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project 2: numbers that tell a story",
+      "lessons": [
+        {
+          "folder": "101-ai-at-work/06-aw-spreadsheet",
+          "title": "Clean and analyse a spreadsheet with AI",
+          "short": "Spreadsheet",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-at-work/07-aw-charts-summary",
+          "title": "Charts and a one-page summary for your manager",
+          "short": "Charts",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project 3: present it",
+      "lessons": [
+        {
+          "folder": "101-ai-at-work/08-aw-slides",
+          "title": "A slide deck from your report",
+          "short": "Slides",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-at-work/09-aw-rehearse",
+          "title": "Speaker notes and rehearsing out loud with AI",
+          "short": "Rehearse",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project 4: meetings and email",
+      "lessons": [
+        {
+          "folder": "101-ai-at-work/10-aw-meetings",
+          "title": "Meeting notes to an action plan",
+          "short": "Meetings",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-at-work/11-aw-email-week",
+          "title": "A week of email: replies, follow-ups and difficult messages",
+          "short": "Email",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Make it a habit",
+      "lessons": [
+        {
+          "folder": "101-ai-at-work/12-aw-template-library",
+          "title": "Your prompt and template library",
+          "short": "Templates",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-at-work/13-aw-weekly-routine",
+          "title": "A weekly AI routine that saves hours",
+          "short": "Routine",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-at-work/14-aw-final-project",
+          "title": "Final project: a complete briefing pack",
+          "short": "Final project",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-at-work/99-aw-continue-learning",
+          "title": "Continue learning: where to go next",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 4999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 4999
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "free-how-ai-works",
+      "reason": "Free: understand how the AI behind these tools works",
+      "label": "next"
+    },
+    {
+      "course": "prep-ai-901",
+      "reason": "Next step: the Azure AI Fundamentals exam",
+      "label": "next"
+    },
+    {
+      "course": "prep-aif-c01",
+      "reason": "Next step: the AWS AI Practitioner exam",
+      "label": "next"
+    }
+  ]
+}

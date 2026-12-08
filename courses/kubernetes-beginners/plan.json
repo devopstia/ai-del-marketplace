@@ -1,0 +1,269 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "Kubernetes for Beginners: Deploy Your First App to a Cluster with AI",
+    "subtitle": "Set up a Kubernetes lab, learn the core ideas, work with kubectl and K9s, run Pods and ship your first app with a Deployment and a Service.",
+    "description": "Set up a Kubernetes lab, learn the core ideas, work with kubectl and K9s, run Pods and ship your first app with a Deployment and a Service.\n\n## Why this course\n- **Made for beginners:** 27 focused lessons, every step shown and every term explained.\n- **Quizzes with the answers explained**, and a certificate when you finish.\n- **A clear next step:** the last lesson shows how AI-Powered Kubernetes Masterclass: From Beginner to Advanced takes you further.\n\n## Who it's for\nTechnical beginners who know basic containers and want their first real Kubernetes deployment.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "kubernetes",
+    "cover": "blueprint-kubernetes-beginners",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain what Kubernetes does and its main parts",
+      "Work with a cluster using kubectl, K9s and manifests",
+      "Run and troubleshoot Pods",
+      "Deploy and expose an app with a Deployment and a Service"
+    ],
+    "requirements": [
+      "Basic Docker knowledge (Docker for Beginners is enough)",
+      "A computer that can run a local cluster (shown step by step)",
+      "No Kubernetes experience needed"
+    ],
+    "priceCents": 1999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Welcome and your Kubernetes lab",
+      "lessons": [
+        {
+          "folder": "100-beginner-courses/kubernetes/00-welcome",
+          "title": "Welcome: what you'll be able to do",
+          "summary": "What this beginner course covers, who it is for, and the first real result you will have by the end.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "52-kubernetes/01-k8s-working-safely",
+          "title": "Working safely: disposable clusters, costs and AI ground rules",
+          "short": "Working safely",
+          "summary": "Why every lab runs on a cluster you can throw away, which labs cost money and how to stop them, and what never goes to an AI model: kubeconfigs, tokens, Secrets and private logs.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "52-kubernetes/02-k8s-workstation-setup",
+          "title": "Set up your workstation: VS Code, Docker, kubectl, kind and Minikube",
+          "short": "Set up your workstation",
+          "summary": "Install and check every tool the local labs use on Windows (WSL), macOS or Linux, with the tested versions, the VM alternative and the hardware each lab profile needs.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/03-k8s-ai-assistants",
+          "title": "Your AI assistants for the labs: chat, VS Code and a CLI agent",
+          "short": "Your AI assistants",
+          "summary": "Set up the AI tools the course uses, with a free or local option, read-only defaults and a first prompt that gives context and constraints. AI drafts; you check and decide.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Kubernetes foundations",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/04-k8s-why-kubernetes",
+          "title": "From containers to orchestration: the problems Kubernetes solves",
+          "short": "Why Kubernetes",
+          "summary": "What breaks when you run containers by hand on several servers, and how desired state, scheduling and self-healing answer it. Includes an AI analogy that is wrong, and why.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/05-k8s-container-recap",
+          "title": "Container recap for Kubernetes: images, processes, logs and exit codes",
+          "short": "Container recap",
+          "summary": "The container ideas Kubernetes relies on, in one short recap: images and tags, a process per container, logs and exit codes. The Docker masterclass covers containers in depth.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/06-k8s-first-website",
+          "title": "Your first cluster: run a website on Kubernetes and open it in the browser",
+          "short": "Your first cluster",
+          "summary": "Create a local cluster, deploy the QuickNotes website, expose it and open it in the browser, then read what Kubernetes created for you.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/07-k8s-reconciliation",
+          "title": "Self-healing in action: delete a Pod and watch Kubernetes replace it",
+          "short": "Self-healing in action",
+          "summary": "Remove a running Pod, watch the controller replace it and follow the events that explain each step. Your first look at desired state against actual state.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/08-k8s-architecture",
+          "title": "Inside a cluster: API server, etcd, scheduler, controllers and kubelet",
+          "short": "Inside a cluster",
+          "summary": "Tour the control plane and the nodes on a live cluster, see each component running and what happens to your apps when one of them stops.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/09-k8s-request-lifecycle",
+          "title": "Follow one request: what happens when you apply a Deployment",
+          "short": "Follow one request",
+          "summary": "Trace kubectl apply through authentication, admission, etcd, the controllers, the scheduler and the kubelet, then check an AI-drawn diagram against the real events.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Work with clusters: kubectl, K9s and manifests",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/10-k8s-kubeconfig-contexts",
+          "title": "kubeconfig, contexts and namespaces: always know where you are",
+          "short": "kubeconfig and contexts",
+          "summary": "Read a kubeconfig, switch clusters and namespaces safely and set up your prompt so a command never lands on the wrong cluster.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/11-k8s-read-a-cluster",
+          "title": "Read a cluster with get, describe, logs and events",
+          "short": "Read a cluster",
+          "summary": "The four commands you use every day, what each output means, and a plain-language question turned into read-only kubectl by AI, checked flag by flag.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/12-k8s-jsonpath-selectors",
+          "title": "Output formats, JSONPath, labels and selectors",
+          "short": "JSONPath and selectors",
+          "summary": "Get exactly the field you need with -o wide, YAML, JSONPath and custom columns, and select resources by label.",
+          "planned": true
+        },
+        {
+          "folder": "28-k9s/02-k9s-02-interface",
+          "title": "The K9s screen: command mode, help, status colours and essential keys",
+          "short": "The K9s screen",
+          "summary": "The layout of the K9s screen, command mode, the help menu, status colours and the keys you will use every day. From the free K9s Masterclass."
+        },
+        {
+          "folder": "28-k9s/03-k9s-03-navigation",
+          "title": "Jump to any resource in K9s in a few keys",
+          "short": "K9s navigation",
+          "summary": "Move between pods, deployments, services, StatefulSets, DaemonSets, ConfigMaps, Secrets, Jobs, nodes and events with K9s commands and aliases. From the free K9s Masterclass."
+        },
+        {
+          "folder": "52-kubernetes/13-k8s-yaml-manifests",
+          "title": "Anatomy of a manifest: apiVersion, kind, metadata, spec; labels and annotations",
+          "short": "Anatomy of a manifest",
+          "summary": "Write a Pod manifest from an empty file in VS Code, add labels, annotations and a namespace, and use kubectl explain instead of guessing fields.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/14-k8s-spec-status-validate",
+          "title": "spec versus status, dry-run and diff: catch AI-invented fields before they apply",
+          "short": "spec, status and validation",
+          "summary": "Compare what you asked for with what the cluster reports, preview changes with server-side dry-run and diff, and reject an AI manifest that uses a field that does not exist.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Pods",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/19-k8s-pods",
+          "title": "Pods: single and multi-container, and why you rarely create them directly",
+          "short": "Pods",
+          "summary": "Run single and multi-container Pods, share a volume and the network between containers, and see why Deployments create Pods for you.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/20-k8s-init-sidecars",
+          "title": "Init containers and native sidecars",
+          "short": "Init containers and sidecars",
+          "summary": "Wait for a dependency with an init container and run a log shipper as a native sidecar. Then repair an init container that blocks the app from starting.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/21-k8s-pod-lifecycle",
+          "title": "Pod lifecycle: phases, restart policy, exit codes and termination",
+          "short": "Pod lifecycle",
+          "summary": "Follow a Pod from Pending to Succeeded or Failed, read restart counts and exit codes, and predict what each restart policy will do.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/22-k8s-debug-pods",
+          "title": "Debug a running Pod with kubectl debug and ephemeral containers",
+          "short": "Debug a running Pod",
+          "summary": "Attach a debug container to a minimal image, inspect processes and the network, and copy a Pod to test a fix without touching the original.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Deployments and Services",
+      "lessons": [
+        {
+          "folder": "52-kubernetes/23-k8s-deployments",
+          "title": "Deployments and ReplicaSets: declare the app, let the controller run it",
+          "short": "Deployments",
+          "summary": "Create a Deployment for QuickNotes, read the ReplicaSet it manages and scale it up and down.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/24-k8s-rolling-updates",
+          "title": "Rolling updates, rollout history and rollback",
+          "short": "Rolling updates and rollback",
+          "summary": "Release a new version with maxSurge and maxUnavailable, read the rollout history, and roll back a release that fails. AI proposes a rollback plan; you test it.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/25-k8s-services-clusterip",
+          "title": "Services, ClusterIP and EndpointSlices: how traffic finds your Pods",
+          "short": "Services and ClusterIP",
+          "summary": "Connect the QuickNotes website to its API through a Service, see how selectors, ports and EndpointSlices fit together, and when a headless or ExternalName Service is the right tool.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/26-k8s-nodeport-loadbalancer",
+          "title": "NodePort and LoadBalancer Services on a local cluster",
+          "short": "NodePort and LoadBalancer",
+          "summary": "Expose an app outside the cluster with NodePort and with a local LoadBalancer, and learn what a cloud load balancer adds.",
+          "planned": true
+        },
+        {
+          "folder": "52-kubernetes/27-k8s-service-no-endpoints",
+          "title": "Fix a Service with no endpoints, with AI as a checked second opinion",
+          "short": "Fix a Service with no endpoints",
+          "summary": "The website stops answering. Inspect labels, selectors and EndpointSlices, ask AI for a hypothesis from sanitised evidence, reject its unrelated change, fix the selector and prove it in the browser.",
+          "planned": true
+        },
+        {
+          "folder": "100-beginner-courses/kubernetes/99-continue-learning",
+          "title": "Continue learning: AI-Powered Kubernetes Masterclass: From Beginner to Advanced",
+          "summary": "A recap of what you can do now, and how the full course, AI-Powered Kubernetes Masterclass: From Beginner to Advanced, takes you further with advanced topics, more labs and real projects.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "kubernetes-masterclass",
+      "reason": "Next step: the full course, AI-Powered Kubernetes Masterclass: From Beginner to Advanced",
+      "label": "next"
+    }
+  ]
+}

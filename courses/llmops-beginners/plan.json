@@ -1,0 +1,269 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "LLMOps for Beginners: Take Your First AI App to Production",
+    "subtitle": "Move from DevOps to AI operations: what changes when the app is an AI, how to test quality before users see it, and how to run a first AI app on Amazon Bedrock.",
+    "description": "Move from DevOps to AI operations: what changes when the app is an AI, how to test quality before users see it, and how to run a first AI app on Amazon Bedrock.\n\n## Why this course\n- **Made for beginners:** 28 focused lessons, every step shown and every term explained.\n- **Quizzes with the answers explained**, and a certificate when you finish.\n- **A clear next step:** the last lesson shows how AI-Powered LLMOps, AgentOps and AIOps on AWS: Run AI Systems in Production takes you further.\n\n## Who it's for\nDevOps and cloud engineers at the start of AI operations, who can deploy a normal app and want to run an AI one.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "cloud-ai",
+    "cover": "blueprint-llmops-beginners",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain what changes when you operate an AI application",
+      "Take an AI demo through the steps to production",
+      "Evaluate quality before release",
+      "Run and monitor a first AI app on Amazon Bedrock"
+    ],
+    "requirements": [
+      "Basic DevOps knowledge: deploying an app, logs and CI/CD",
+      "An AWS account for the hands-on lessons",
+      "No AI operations experience needed"
+    ],
+    "priceCents": 1999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Welcome and your AI operations lab",
+      "lessons": [
+        {
+          "folder": "100-beginner-courses/llmops/00-welcome",
+          "title": "Welcome: what you'll be able to do",
+          "summary": "What this beginner course covers, who it is for, and the first real result you will have by the end.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "43-aiops-shared/01-aio-meet-assistops",
+          "title": "Meet AssistOps: the AI system you will run in production",
+          "summary": "Run AssistOps locally (a RAG help assistant + an on-call ops agent) and see what is missing for production. docker compose up: assistant, agent, Qdrant, Ollama; the 'production gaps' checklist.",
+          "short": "Meet AssistOps",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "43-aiops-shared/02-aio-lab-setup",
+          "title": "Set up the lab: Docker, Ollama, Langfuse, Prometheus and Grafana",
+          "summary": "Install and verify the local stack on Windows (WSL2), macOS or Linux, with a VM alternative. Every service healthy; budget cap and .env set, never committed.",
+          "short": "Set up the lab",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/03-aio-ops-scorecard",
+          "title": "The production-readiness scorecard: one page, every gap",
+          "summary": "Run the scorecard and read the baseline. make scorecard: evals, tracing, cost, guardrails, agent limits, alerts; baseline saved.",
+          "short": "The production-readiness scorecard",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/04-aio-working-safely",
+          "title": "Working safely with AI systems: data, keys, cost and people",
+          "summary": "Follow the course's data, key and cost rules. Redaction before any model call; synthetic data; human approval for actions. \"An AI assistant with a spending cap\" means an assistant account with a hard monthly budget limit, so a mistake can't run up a large bill.",
+          "short": "Working safely with AI systems",
+          "planned": false
+        }
+      ]
+    },
+    {
+      "title": "From DevOps to AI operations",
+      "lessons": [
+        {
+          "folder": "26-llmops/01-llmops-01-five-disciplines",
+          "title": "DevOps, MLOps, LLMOps, AIOps and AgentOps: one story, five disciplines",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "DevOps, MLOps, LLMOps, AIOps and AgentOps"
+        },
+        {
+          "folder": "26-llmops/02-llmops-02-lifecycle",
+          "title": "The LLM application lifecycle: why testing becomes evaluation",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "The LLM application lifecycle"
+        },
+        {
+          "folder": "26-llmops/03-llmops-03-why-llmops",
+          "title": "What LLMOps is, and why your next AI app needs it",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "What LLMOps is, and why your"
+        },
+        {
+          "folder": "08-ai-production/19-r1-llmops-day-to-day",
+          "title": "LLMOps day to day: what you manage once an AI app is live",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "LLMOps day to day"
+        },
+        {
+          "folder": "08-ai-production/20-r6-who-builds-who-runs",
+          "title": "Who builds and who runs AI applications",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "Who builds and who runs AI"
+        },
+        {
+          "folder": "43-aiops-shared/05-aio-ai-sre",
+          "title": "SRE for AI systems: SLIs and SLOs for quality, latency and cost",
+          "summary": "Define SLIs/SLOs that include answer quality and cost. AssistOps SLO sheet: groundedness ≥ 90%, p95 latency, cost per answer.",
+          "short": "SRE for AI systems",
+          "planned": false
+        }
+      ]
+    },
+    {
+      "title": "LLMOps: from demo to production",
+      "lessons": [
+        {
+          "folder": "26-llmops/04-llmops-04-project1-ollama-app",
+          "title": "Project 1: run an LLM chatbot locally, then switch to the cloud by configuration",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "Project 1"
+        },
+        {
+          "folder": "26-llmops/05-llmops-05-project1b-production-ready",
+          "title": "Project 1b: from demo to production-ready, with an evaluation gate",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "Project 1b"
+        },
+        {
+          "folder": "26-llmops/06-llmops-06-prompt-versions",
+          "title": "Prompt versions: pin, compare, promote and roll back",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "Prompt versions"
+        },
+        {
+          "folder": "43-aiops-shared/06-aio-model-versions",
+          "title": "Model versions, upgrades and fallbacks without surprises",
+          "summary": "Pin model versions, plan an upgrade and add a fallback. Model upgrade run through the eval set before switching; fallback on timeout.",
+          "short": "Model versions, upgrades and fallbacks without",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/07-aio-config-secrets",
+          "title": "Configuration, keys and environments for AI apps",
+          "summary": "Separate config per environment and keep keys out of code. dev/stage/prod .env profiles, key from a secret store, startup validation.",
+          "short": "Configuration, keys and environments for AI",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Evaluation: prove quality before users see it",
+      "lessons": [
+        {
+          "folder": "26-llmops/07-llmops-07-evaluation-promptfoo",
+          "title": "LLM evaluation explained: golden sets, LLM-as-judge and hallucination tests",
+          "summary": "Build an evaluation suite. promptfoo suite over AssistOps answers.",
+          "short": "LLM evaluation explained",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/08-llmops-08-eval-gate-github-actions",
+          "title": "An evaluation gate in GitHub Actions that blocks a bad prompt",
+          "summary": "Block regressions in CI. Pull request fails on a weaker prompt.",
+          "short": "An evaluation gate in GitHub Actions",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/09-llmops-09-rag-evaluation-ragas",
+          "title": "Evaluate a RAG app: retrieval and faithfulness with Ragas",
+          "summary": "Measure retrieval and faithfulness. Ragas scores before and after a chunking fix.",
+          "short": "Evaluate a RAG app",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/08-aio-judge-calibration",
+          "title": "Calibrate LLM-as-judge with human review",
+          "summary": "Check a judge against human labels and fix its prompt. Judge vs 30 human labels; agreement from 70% to 90%.",
+          "short": "Calibrate LLM-as-judge with human review",
+          "planned": true
+        },
+        {
+          "folder": "43-aiops-shared/09-aio-online-evals",
+          "title": "Online evaluation and user feedback in production",
+          "summary": "Sample live traffic for scoring and collect feedback. Langfuse scores on 5% of traces; thumbs-down triage.",
+          "short": "Online evaluation and user feedback in",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "LLMOps on Amazon Bedrock",
+      "lessons": [
+        {
+          "folder": "16-cloud-labs/04-bedrock-chatbot-live",
+          "title": "Recap: Amazon Bedrock with least privilege",
+          "summary": "Recall or watch the existing lesson in this course's context. Existing lesson, unchanged.",
+          "short": "Amazon Bedrock with least privilege"
+        },
+        {
+          "folder": "44-aiops-aws/01-aia-model-access-quotas",
+          "title": "Amazon Bedrock model access, quotas and inference profiles",
+          "summary": "Choose models and capacity correctly. Quota check, throttling handled.",
+          "short": "Amazon Bedrock model access, quotas and",
+          "planned": true
+        },
+        {
+          "folder": "44-aiops-aws/02-aia-prompt-management",
+          "title": "Prompt management and evaluations in Amazon Bedrock",
+          "summary": "Version prompts and run managed evaluations. Two prompt versions evaluated in the console and by API.",
+          "short": "Prompt management and evaluations in Amazon",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/11-llmops-11-bedrock-cloudwatch",
+          "title": "Monitor Bedrock apps with CloudWatch: invocations, tokens, latency, alarms and cost",
+          "summary": "Monitor the cloud model. Dashboard and alarm on tokens and latency.",
+          "short": "Monitor Bedrock apps with CloudWatch",
+          "planned": false
+        },
+        {
+          "folder": "44-aiops-aws/03-aia-managed-guardrails",
+          "title": "Bedrock Guardrails in front of AssistOps",
+          "summary": "Add the cloud's managed guardrails. Unsafe input blocked, logged, tested.",
+          "short": "Bedrock Guardrails in front of AssistOps",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/16-llmops-16-project2-bedrock",
+          "title": "Project: LLMOps with Amazon Bedrock, end to end",
+          "summary": "Run AssistOps on the cloud model end to end. Evals, tracing, guardrails, cost on the cloud.",
+          "short": "Project LLMOps with Amazon Bedrock, end",
+          "planned": true
+        },
+        {
+          "folder": "100-beginner-courses/llmops/99-continue-learning",
+          "title": "Continue learning: AI-Powered LLMOps, AgentOps and AIOps on AWS: Run AI Systems in Production",
+          "summary": "A recap of what you can do now, and how the full course, AI-Powered LLMOps, AgentOps and AIOps on AWS: Run AI Systems in Production, takes you further with advanced topics, more labs and real projects.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "aiops-aws",
+      "reason": "Next step: the full course, AI-Powered LLMOps, AgentOps and AIOps on AWS: Run AI Systems in Production",
+      "label": "next"
+    }
+  ]
+}

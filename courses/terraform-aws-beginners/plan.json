@@ -1,0 +1,221 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "Terraform on AWS for Beginners: Your First Infrastructure as Code with AI",
+    "subtitle": "Understand Infrastructure as Code, set up your workstation, learn the Terraform language and workflow, and use variables and outputs to build your first AWS resources safely.",
+    "description": "Understand Infrastructure as Code, set up your workstation, learn the Terraform language and workflow, and use variables and outputs to build your first AWS resources safely.\n\n## Why this course\n- **Made for beginners:** 24 focused lessons, every step shown and every term explained.\n- **Quizzes with the answers explained**, and a certificate when you finish.\n- **A clear next step:** the last lesson shows how AI-Powered Terraform on AWS: From Beginner to Advanced takes you further.\n\n## Who it's for\nTechnical beginners: IT staff and career changers who click in the AWS console today and want to write it as code.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "infrastructure-as-code",
+    "cover": "blueprint-terraform-aws-beginners",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain Infrastructure as Code and why teams use it",
+      "Set up Terraform, the AWS CLI and an editor",
+      "Write, plan and apply a first Terraform configuration",
+      "Use variables and outputs, and destroy what you created"
+    ],
+    "requirements": [
+      "An AWS account (you destroy every resource at the end)",
+      "Comfortable typing commands in a terminal (shown step by step)",
+      "No Terraform experience needed"
+    ],
+    "priceCents": 1499,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Welcome and safe set-up",
+      "lessons": [
+        {
+          "folder": "100-beginner-courses/terraform-aws/00-welcome",
+          "title": "Welcome: what you'll be able to do",
+          "summary": "What this beginner course covers, who it is for, and the first real result you will have by the end.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "29-terraform-aws/01-tfa-training-account-safely",
+          "title": "Your training account, safely: budgets, MFA and the cleanup habit",
+          "summary": "Turn on MFA and avoid long-lived admin keys, create a budget alert below the training budget and find and delete leftover resources.",
+          "planned": true,
+          "preview": true
+        }
+      ]
+    },
+    {
+      "title": "Why Infrastructure as Code",
+      "lessons": [
+        {
+          "folder": "27-terraform-shared/01-tf-click-ops-to-code",
+          "title": "From click-ops to code: how infrastructure used to be managed",
+          "short": "Click-ops to code",
+          "summary": "Tickets, console clicks and the three problems they cause: drift, slowness and no history. Then the same environment rebuilt from code, on your own computer."
+        },
+        {
+          "folder": "27-terraform-shared/02-tf-what-is-iac",
+          "title": "What Infrastructure as Code is and why it pays off",
+          "short": "What IaC is",
+          "summary": "A clear definition, the benefits that pay for it, and three of them proven live: rebuild after a disaster, two identical environments, and a risky change caught in a Git diff."
+        },
+        {
+          "folder": "27-terraform-shared/03-tf-iac-tools-compared",
+          "title": "IaC tools compared: Terraform, OpenTofu, CloudFormation, Bicep and Pulumi",
+          "summary": "Single-cloud tools against multi-cloud ones, what changed with Terraform's licence in 2023, where OpenTofu fits, which tool suits which team, and the same bucket written in four of them.",
+          "short": "IaC tools compared"
+        }
+      ]
+    },
+    {
+      "title": "Set up your workstation",
+      "lessons": [
+        {
+          "folder": "27-terraform-shared/04-tf-vs-code-terraform-extensions",
+          "title": "VS Code and the Terraform extensions",
+          "summary": "Install the HashiCorp Terraform extension, turn on format-on-save and use completion and hover docs.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/05-tf-install-terraform-right-way",
+          "title": "Install Terraform the right way: versions, tfenv and Docker",
+          "summary": "Install a pinned Terraform version on Windows, macOS or Linux, switch versions with tfenv and run Terraform in Docker.",
+          "planned": true
+        },
+        {
+          "folder": "29-terraform-aws/02-tfa-cloud-cli-credentials",
+          "title": "Your cloud CLI and credentials",
+          "summary": "Install the cloud CLI, sign in without long-lived admin keys and check which identity Terraform will use.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "The Terraform language and workflow",
+      "lessons": [
+        {
+          "folder": "27-terraform-shared/06-tf-hcl",
+          "title": "HCL: blocks, arguments and resources",
+          "summary": "Read a resource block (type, local name, arguments), tell blocks, arguments and expressions apart and explain what tags/labels are for."
+        },
+        {
+          "folder": "27-terraform-shared/07-tf-core-workflow",
+          "title": "The core workflow: init, fmt, validate, plan, apply, destroy",
+          "summary": "Run the six core commands in order, read a plan's create/change/destroy summary and destroy safely.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/08-tf-comments-code-style",
+          "title": "Comments and code style",
+          "summary": "Use #, // and /* */ comments, comment out a block safely and keep comments useful."
+        },
+        {
+          "folder": "27-terraform-shared/09-tf-terraform-files-project-layout",
+          "title": "Terraform files and project layout",
+          "summary": "Split a configuration into main, variables, outputs and versions files, explain terraform.tfvars and the .terraform folder and write a .gitignore for Terraform."
+        },
+        {
+          "folder": "29-terraform-aws/03-tfa-providers-version-constraints",
+          "title": "Providers and version constraints",
+          "summary": "Declare required_version and required_providers, use ~>, >= and exact constraints and explain the provider's role between Terraform and the API."
+        },
+        {
+          "folder": "27-terraform-shared/10-tf-dependency-lock-file",
+          "title": "The dependency lock file",
+          "summary": "Explain what .terraform.lock.hcl records, commit it and upgrade providers with init -upgrade."
+        },
+        {
+          "folder": "29-terraform-aws/04-tfa-first-resources-cloud",
+          "title": "Your first resources on the cloud",
+          "summary": "Create, change and destroy a first real resource, find it in the console and read the plan for a change versus a replacement.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Variables and outputs",
+      "lessons": [
+        {
+          "folder": "27-terraform-shared/12-tf-input-variables-types-tfvars-files",
+          "title": "Input variables, types and .tfvars files",
+          "summary": "Declare variables with type, default and description, pass values with -var, -var-file and TF_VAR_ and explain variable precedence."
+        },
+        {
+          "folder": "27-terraform-shared/13-tf-locals",
+          "title": "Locals: name an expression once",
+          "summary": "Define locals, use them to avoid repetition and choose between a variable and a local.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/14-tf-string-number-bool-variables",
+          "title": "String, number and bool variables",
+          "summary": "Use string, number and bool types, turn a resource on or off with a bool and catch wrong types early."
+        },
+        {
+          "folder": "27-terraform-shared/15-tf-collections",
+          "title": "Collections: list, set and tuple",
+          "summary": "Use list, set and tuple variables, explain order and duplicates and pick the right collection.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/16-tf-structures",
+          "title": "Structures: map, object, any and optional attributes",
+          "summary": "Use map, object and map(object) types, make object attributes optional with defaults and explain why any should be rare.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/17-tf-outputs",
+          "title": "Outputs: share results",
+          "summary": "Declare outputs, read them with terraform output (-raw, -json) and mark an output sensitive.",
+          "planned": true
+        },
+        {
+          "folder": "27-terraform-shared/18-tf-variable-validation-sensitive-values",
+          "title": "Variable validation and sensitive values",
+          "summary": "Write validation blocks with clear error messages, validate with regex, contains and length and mark inputs sensitive.",
+          "planned": true
+        },
+        {
+          "folder": "29-terraform-aws/08-tfa-variables-practice-cloud",
+          "title": "Variables in practice on the cloud",
+          "summary": "Drive a real resource from variables and tfvars per environment, use a map of objects to create differently sized machines and keep secrets out of tfvars in Git.",
+          "planned": true
+        },
+        {
+          "folder": "100-beginner-courses/terraform-aws/99-continue-learning",
+          "title": "Continue learning: AI-Powered Terraform on AWS: From Beginner to Advanced",
+          "summary": "A recap of what you can do now, and how the full course, AI-Powered Terraform on AWS: From Beginner to Advanced, takes you further with advanced topics, more labs and real projects.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 1499
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 1499
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "terraform-aws",
+      "reason": "Next step: the full course, AI-Powered Terraform on AWS: From Beginner to Advanced",
+      "label": "next"
+    }
+  ]
+}

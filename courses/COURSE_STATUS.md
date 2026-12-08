@@ -163,3 +163,18 @@ At launch (only after the owner's OK): F11 + F12 + intro pass QA and are uploade
 | Run AI on Your Own Computer (technical beginner) | `courses/free-local-ai` | 3 | 10 | planned; requested |
 AI code editor course: PARKED (owner 2026-12-08). Covers: branch `feat/free-tool-covers` (not yet released); the courses are
 created on production as Coming soon after the covers are released.
+
+## Paid beginner courses (owner approved 2026-12-08; Coming soon): plans `courses/beginners/build_plans.py`
+| Course | Price | Lessons | Ready | Reuses |
+|---|---|---|---|---|
+| AI for DevOps on AWS for Beginners | $19.99 | 19 | 17 | AI for DevOps on AWS, modules 1–5 |
+| AI for DevOps on Azure for Beginners | $19.99 | 19 | 17 | AI for DevOps on Azure, modules 1–5 |
+| Docker for Beginners | $19.99 | 24 | 0 | Docker masterclass, modules 1–5 |
+| Kubernetes for Beginners | $19.99 | 27 | 2 | Kubernetes masterclass, modules 1–3, 5–6 |
+| Terraform on AWS for Beginners | $14.99 | 24 | 10 | Terraform on AWS, modules 1–4, 6 |
+| Terraform on Azure for Beginners | $14.99 | 24 | 11 | Terraform on Azure, modules 1–4, 6 |
+| LLMOps for Beginners | $19.99 | 28 | 12 | AIOps on AWS, modules 2–6 |
+| AI at Work for Beginners | $49.99 | 16 | 0 | new |
+| Private AI for Beginners | $49.99 | 15 | 0 | new |
+| AI for Small Business for Beginners | $39.99 | 15 | 0 | new |
+No DevSecOps beginner course (owner 2026-12-08). Launch offers later via campaigns; upgrade credit not built (needs pricing approval).

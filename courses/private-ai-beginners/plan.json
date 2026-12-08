@@ -1,0 +1,177 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "Private AI for Beginners: Run and Build with Local Models on Your Computer",
+    "subtitle": "Go beyond chatting with local models: compare them, build a private document assistant, a small app on the local API, run it in Docker and share it safely with a small team. Nothing leaves your computer.",
+    "description": "Go beyond chatting with local models: compare them, build a private document assistant, a small app on the local API, run it in Docker and share it safely with a small team. Nothing leaves your computer.\n\n## Why this course\n- **Made for beginners:** 15 focused lessons, every step shown and every term explained.\n- **Quizzes with the answers explained**, and a certificate when you finish.\n- **Real projects and templates you keep.**\n\n## Who it's for\nTechnical beginners: IT staff, developers and professionals with confidential data who want private AI they control.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-private-ai-beginners",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Set up a private AI lab and choose models by testing them yourself",
+      "Build a private document assistant and a small app on the local API",
+      "Run it in Docker and share it safely on a local network",
+      "Customise models, test their quality and keep them secure and licensed"
+    ],
+    "requirements": [
+      "A Windows, Mac or Linux computer with at least 16 GB of memory (8 GB works with the smallest models)",
+      "Comfortable installing apps and typing commands (shown step by step)",
+      "Run AI on Your Own Computer (free) is recommended first"
+    ],
+    "priceCents": 4999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Your private AI lab",
+      "lessons": [
+        {
+          "folder": "102-private-ai/00-pai-welcome",
+          "title": "Welcome: private AI you control",
+          "short": "Intro",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "102-private-ai/01-pai-lab-setup",
+          "title": "Your private AI lab: hardware check and installs",
+          "short": "Lab",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "102-private-ai/02-pai-compare-models",
+          "title": "Choose models by testing them yourself",
+          "short": "Compare",
+          "planned": true
+        },
+        {
+          "folder": "102-private-ai/03-pai-system-prompts",
+          "title": "Prompts and system prompts for local models",
+          "short": "Prompts",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Build with it",
+      "lessons": [
+        {
+          "folder": "102-private-ai/04-pai-document-assistant",
+          "title": "A private document assistant in LM Studio",
+          "short": "Documents",
+          "planned": true
+        },
+        {
+          "folder": "102-private-ai/05-pai-python-qa",
+          "title": "Build your own document Q&A with Python and the local API",
+          "short": "Python Q&A",
+          "planned": true
+        },
+        {
+          "folder": "102-private-ai/06-pai-web-app",
+          "title": "A small web app that talks to your local model",
+          "short": "Web app",
+          "planned": true
+        },
+        {
+          "folder": "102-private-ai/07-pai-docker",
+          "title": "Run it in Docker",
+          "short": "Docker",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Share and improve it",
+      "lessons": [
+        {
+          "folder": "102-private-ai/08-pai-share-network",
+          "title": "Share it on your home or office network safely",
+          "short": "Share",
+          "planned": true
+        },
+        {
+          "folder": "102-private-ai/09-pai-customise",
+          "title": "Customise a model: parameters and model files",
+          "short": "Customise",
+          "planned": true
+        },
+        {
+          "folder": "102-private-ai/10-pai-vision-speech",
+          "title": "Vision and speech models on your computer",
+          "short": "Vision and speech",
+          "planned": true
+        },
+        {
+          "folder": "102-private-ai/11-pai-evaluate",
+          "title": "Test quality with a small evaluation set",
+          "short": "Evaluate",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Run it responsibly",
+      "lessons": [
+        {
+          "folder": "102-private-ai/12-pai-licences-security",
+          "title": "Licences, security and updates",
+          "short": "Security",
+          "planned": true
+        },
+        {
+          "folder": "102-private-ai/13-pai-final-project",
+          "title": "Final project: a private assistant for a small team",
+          "short": "Final project",
+          "planned": true
+        },
+        {
+          "folder": "102-private-ai/99-pai-continue-learning",
+          "title": "Continue learning: from your computer to the cloud",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 4999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 4999
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "free-how-ai-works",
+      "reason": "Free: how models work, before you run them",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Next step: build AI systems in the cloud on AWS",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "Next step: build AI systems in the cloud on Azure",
+      "label": "next"
+    }
+  ]
+}

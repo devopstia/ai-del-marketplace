@@ -1,0 +1,250 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "Docker for Beginners: Build and Run Your First Containers with AI",
+    "subtitle": "Set up a Docker lab, understand containers and images, use the Docker CLI every day and write your first Dockerfiles, with an AI assistant explaining every step.",
+    "description": "Set up a Docker lab, understand containers and images, use the Docker CLI every day and write your first Dockerfiles, with an AI assistant explaining every step.\n\n## Why this course\n- **Made for beginners:** 24 focused lessons, every step shown and every term explained.\n- **Quizzes with the answers explained**, and a certificate when you finish.\n- **A clear next step:** the last lesson shows how AI-Powered Docker and Container Engineering: From Beginner to Production takes you further.\n\n## Who it's for\nTechnical beginners: developers, IT staff and career changers who are new to containers.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "containers",
+    "cover": "blueprint-docker-beginners",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain containers, images and layers",
+      "Run, inspect and clean up containers with the Docker CLI",
+      "Write and improve a Dockerfile",
+      "Use an AI assistant to explain and fix Docker errors"
+    ],
+    "requirements": [
+      "A Windows, Mac or Linux computer that can run Docker",
+      "Comfortable typing commands in a terminal (shown step by step)",
+      "No container experience needed"
+    ],
+    "priceCents": 1999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Welcome and your Docker lab",
+      "lessons": [
+        {
+          "folder": "100-beginner-courses/docker/00-welcome",
+          "title": "Welcome: what you'll be able to do",
+          "summary": "What this beginner course covers, who it is for, and the first real result you will have by the end.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "53-docker/01-dk-lab-setup",
+          "title": "Set up your Docker lab: Docker Engine on Linux, Docker Desktop or WSL2",
+          "short": "Set up your Docker lab",
+          "summary": "Install a supported Docker Engine on a clean Linux VM (or Docker Desktop / WSL2), check the versions and run hello-world; the VM alternative for every lab.",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "53-docker/02-dk-course-app",
+          "title": "Meet the course app: a tiny HTTP API and its database",
+          "short": "Meet the course app",
+          "summary": "Tour the small API and PostgreSQL database used in every module; which part is application code (developers) and which is container configuration (you).",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/03-dk-ai-safely",
+          "title": "Using AI in this course: it drafts, you verify, secrets never leave",
+          "short": "Using AI safely in this course",
+          "summary": "How every module uses an AI assistant (Claude Code, Codex or a free mock): sanitized inputs, no credentials, every answer tested, and the manual fallback.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Container foundations",
+      "lessons": [
+        {
+          "folder": "53-docker/04-dk-why-containers",
+          "title": "Why containers: the 'works on my machine' problem, solved",
+          "short": "Why containers",
+          "summary": "The packaging and environment problems containers solve, shown by running the same app on two machines with and without a container.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/05-dk-process-vs-container",
+          "title": "A process vs a container: what isolation really means",
+          "short": "Process vs container",
+          "summary": "Run the app as a plain process and as a container, then compare what each can see: processes, files, network and hostname.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/06-dk-containers-vs-vms",
+          "title": "Containers vs virtual machines: measure the difference",
+          "short": "Containers vs VMs",
+          "summary": "Start the same service in a VM and a container and measure start time, memory and disk; when a VM is still the right tool.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/07-dk-first-container",
+          "title": "Run your first container: a pinned web server",
+          "short": "Run your first container",
+          "summary": "Pull and run a web server pinned to a version, publish its port, open it in the browser and stop it cleanly.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/08-dk-lifecycle-exit-codes",
+          "title": "The container lifecycle: create, start, stop, kill and exit codes",
+          "short": "Lifecycle and exit codes",
+          "summary": "Walk a container through every state, read exit codes 0, 1, 137 and 143 and explain what each tells you.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "The Docker CLI, day to day",
+      "lessons": [
+        {
+          "folder": "53-docker/09-dk-cli-contexts",
+          "title": "The Docker CLI: commands, help and contexts",
+          "short": "The Docker CLI and contexts",
+          "summary": "Find any command with --help, understand the management-command layout and switch between engines with docker context.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/10-dk-manage-containers",
+          "title": "Manage containers: names, labels, filters, restart and remove",
+          "short": "Manage containers",
+          "summary": "Name and label containers, filter docker ps, restart and remove them, and format output for scripts.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/11-dk-logs-exec-inspect",
+          "title": "Logs, exec and inspect: look inside a running container",
+          "short": "Logs, exec and inspect",
+          "summary": "Follow logs, open a shell with exec, read docker inspect with --format and copy files in and out.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/12-dk-cleanup-disk",
+          "title": "Keep your machine clean: disk usage, prune and what's safe to delete",
+          "short": "Clean up safely",
+          "summary": "Read docker system df, prune stopped containers, dangling images and build cache, and keep the volumes you need.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Images and layers",
+      "lessons": [
+        {
+          "folder": "53-docker/13-dk-what-is-an-image",
+          "title": "What an image is: layers, config and history",
+          "short": "What an image is",
+          "summary": "Inspect an image's layers and config with docker image inspect and history, and see how containers share read-only layers.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/14-dk-tags-digests",
+          "title": "Tags vs digests: why 'latest' bites, and how to pin",
+          "short": "Tags vs digests",
+          "summary": "Watch a tag move under you, pull the same image by digest and decide when to pin tags and when to pin digests.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/15-dk-base-images",
+          "title": "Choosing a base image: official, slim, Alpine and distroless",
+          "short": "Choosing a base image",
+          "summary": "Compare the same app on four base images for size, tools, libc and vulnerabilities, and pick one for development and production.",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Writing Dockerfiles",
+      "lessons": [
+        {
+          "folder": "53-docker/16-dk-first-dockerfile",
+          "title": "Containerize a tiny web app: your first Dockerfile",
+          "short": "Your first Dockerfile",
+          "summary": "Write a Dockerfile for the course API, build it, run it and test it in the browser.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/17-dk-dockerfile-instructions",
+          "title": "Dockerfile instructions explained: FROM, RUN, COPY, ENV, WORKDIR, EXPOSE, ARG",
+          "short": "Dockerfile instructions",
+          "summary": "Every common instruction, what it changes in the image and the mistakes each one invites.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/18-dk-entrypoint-cmd-signals",
+          "title": "ENTRYPOINT vs CMD, shell vs exec form, and stopping cleanly",
+          "short": "ENTRYPOINT, CMD and signals",
+          "summary": "Combine ENTRYPOINT and CMD, see why shell form ignores SIGTERM, and make the app stop in seconds instead of ten.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/19-dk-build-context",
+          "title": "Build context and .dockerignore: faster builds, no leaked files",
+          "short": "Build context and .dockerignore",
+          "summary": "Measure the context sent to the builder, find the .env and .git that slipped in, and fix it with .dockerignore.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/20-dk-nonroot-healthcheck",
+          "title": "Run as a non-root user and add a HEALTHCHECK",
+          "short": "Non-root user and HEALTHCHECK",
+          "summary": "Create a user, fix file ownership, add a health check and watch docker ps report healthy and unhealthy.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/21-dk-build-cache",
+          "title": "The build cache: order instructions so rebuilds take seconds",
+          "short": "The build cache",
+          "summary": "Break the cache on purpose, read which step invalidated it and reorder the Dockerfile so code changes rebuild fast.",
+          "planned": true
+        },
+        {
+          "folder": "53-docker/22-dk-ai-review-dockerfile",
+          "title": "AI drafts a Dockerfile: review it line by line and catch what's wrong",
+          "short": "AI-drafted Dockerfile review",
+          "summary": "Ask an AI assistant for a Dockerfile, then check it against the build, a scan and this module's rules; find and fix the wrong recommendation.",
+          "planned": true
+        },
+        {
+          "folder": "100-beginner-courses/docker/99-continue-learning",
+          "title": "Continue learning: AI-Powered Docker and Container Engineering: From Beginner to Production",
+          "summary": "A recap of what you can do now, and how the full course, AI-Powered Docker and Container Engineering: From Beginner to Production, takes you further with advanced topics, more labs and real projects.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "docker-masterclass",
+      "reason": "Next step: the full course, AI-Powered Docker and Container Engineering: From Beginner to Production",
+      "label": "next"
+    }
+  ]
+}
