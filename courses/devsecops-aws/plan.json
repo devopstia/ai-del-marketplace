@@ -843,7 +843,7 @@
           "title": "Hands-on: harden the front door and read real DNS records",
           "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
           "short": "harden the front door and read real DNS records",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/86-dso-mtls-mesh",
