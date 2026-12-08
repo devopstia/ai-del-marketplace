@@ -1,0 +1,267 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "DevSecOps on Azure for Beginners: Secure Your First App and Pipeline with AI",
+    "subtitle": "Set up a safe security lab, learn the DevSecOps basics, model threats with AI, speak the language of security scores and frameworks, and fix the OWASP Top 10 in real code.",
+    "description": "Set up a safe security lab, learn the DevSecOps basics, model threats with AI, speak the language of security scores and frameworks, and fix the OWASP Top 10 in real code.\n\n## Why this course\n- **Made for beginners:** 30 focused lessons, every step shown and every term explained.\n- **Quizzes with the answers explained**, and a certificate when you finish.\n- **A clear next step:** the last lesson shows how AI-Powered DevSecOps on Azure: From Beginner to Advanced takes you further.\n\n## Who it's for\nTechnical beginners: developers, DevOps and IT staff starting with security. For complete beginners to IT, take the free Security Fundamentals course first.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "security",
+    "cover": "blueprint-devsecops-azure-beginners",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain DevSecOps and where security fits in delivery",
+      "Build a simple threat model with an AI assistant",
+      "Read CVEs, CVSS scores and the main security frameworks",
+      "Find and fix OWASP Top 10 issues in real code"
+    ],
+    "requirements": [
+      "Comfortable with a computer and a terminal (shown step by step)",
+      "An Azure account for the lab (you delete resources at the end)",
+      "No security experience needed"
+    ],
+    "priceCents": 1999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Welcome and your security lab",
+      "lessons": [
+        {
+          "folder": "100-beginner-courses/devsecops-azure/00-welcome",
+          "title": "Welcome: what you'll be able to do",
+          "summary": "What this beginner course covers, who it is for, and the first real result you will have by the end.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "40-devsecops-shared/01-dso-meet-shopstack",
+          "title": "Meet ShopStack: the insecure app you will secure",
+          "summary": "Run the deliberately insecure ShopStack locally and list what is wrong with it. docker compose up; tour web, API, worker, Postgres, Redis; spot a leaked key and a root container.",
+          "preview": true
+        },
+        {
+          "folder": "40-devsecops-shared/02-dso-lab-setup",
+          "title": "Set up your lab: Docker, VS Code, kind and your AI assistant",
+          "summary": "Install the lab toolchain on Windows (WSL2), macOS or Linux, with a VM alternative. Install and verify every tool; Ollama model or BYO key in .env (never committed).",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/03-dso-scoreboard",
+          "title": "The security debt scoreboard: every scanner, one number",
+          "summary": "Run the scoreboard and read the first findings by category. make score: secrets, code, deps, containers, IaC, Kubernetes; baseline saved.",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/04-dso-working-safely",
+          "title": "Working safely: authorized labs, synthetic data and AI with sanitized input",
+          "summary": "Follow the lab's legal and safety rules and the AI redaction habit. What we test and where; the redact script before any AI call.",
+          "planned": false
+        }
+      ]
+    },
+    {
+      "title": "DevSecOps fundamentals",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/05-dso-devops-vs-devsecops",
+          "title": "DevOps and DevSecOps: what changes and why",
+          "summary": "Explain DevSecOps as shared responsibility across the pipeline. ShopStack's pipeline drawn with the missing security steps. SAST, DAST and SBOM are named here and explained in their own lessons later in the course.",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/06-dso-secure-sdlc",
+          "title": "The secure SDLC: shift left and shift right",
+          "summary": "Place each security practice in the lifecycle. Animated lifecycle with ShopStack's findings placed on it.",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/07-dso-cia-defense-zero-trust",
+          "title": "CIA, defence in depth and Zero Trust in a real system",
+          "summary": "Apply CIA, layered defences and Zero Trust to ShopStack. Map each layer of ShopStack and the controls it lacks.",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/08-dso-who-owns-what",
+          "title": "Who owns what: engineers, security and the business",
+          "summary": "Assign security responsibilities realistically. RACI for ShopStack's findings.",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/09-dso-ai-teammate",
+          "title": "AI as a security teammate: what it can and can't do",
+          "summary": "Use AI to review a Dockerfile and confirm with a scanner. AI review of ShopStack's Dockerfile, Hadolint confirms two of its five claims.",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/09d-dso-demo-defence-in-depth",
+          "title": "Hands-on: defence in depth on ShopStack",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "defence in depth on ShopStack",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Threat modeling with AI",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/10-dso-threat-modeling-intro",
+          "title": "Threat modeling: thinking like an attacker, defensively",
+          "summary": "Explain why and when to threat model. Four questions: what are we building, what can go wrong, what do we do, did we do well.",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/11-dso-data-flow-diagram",
+          "title": "Draw ShopStack's data flows and trust boundaries",
+          "summary": "Build a DFD with trust boundaries. Threat Dragon diagram of ShopStack.",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/12-dso-stride-with-ai",
+          "title": "STRIDE on ShopStack, with AI drafting and humans deciding",
+          "summary": "Produce and review a STRIDE threat list. AI draft vs team review: kept, changed, rejected.",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/13-dso-threats-to-backlog",
+          "title": "From threats to backlog: security requirements and abuse cases",
+          "summary": "Turn threats into tickets, requirements and tests. Three threats become user stories with acceptance tests.",
+          "planned": false
+        }
+      ]
+    },
+    {
+      "title": "Security vocabulary, scoring and frameworks",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/14-dso-cve-cwe-cvss-epss",
+          "title": "CVE, CWE, CVSS, EPSS and KEV: prioritising what matters",
+          "summary": "Prioritise findings using CVSS, EPSS and the KEV list. Rank ten real CVEs from ShopStack's dependencies. Note: for jackson-databind 2.13.x the fix for CVE-2022-42003 is 2.13.4.2; the 2.12.7.1 shown in the table is the fix on the 2.12 line.",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/15-dso-scanner-map",
+          "title": "SAST, DAST, SCA, IaC and secret scanning: which finds what",
+          "summary": "Choose the right scanner for each risk. Map each ShopStack finding to the scanner that catches it.",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/16-dso-sbom-vex",
+          "title": "SBOM and VEX: knowing what's inside and what really affects you",
+          "summary": "Explain SBOM formats and how VEX reduces noise. One SBOM, one VEX statement, the scan result before and after.",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/17-dso-frameworks",
+          "title": "OWASP, CIS, NIST SSDF, SLSA and OpenSSF: which framework for what",
+          "summary": "Use the right framework for code, systems, process and supply chain. Framework map for ShopStack.",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/18-dso-gates-exceptions",
+          "title": "Security gates, exceptions and risk acceptance",
+          "summary": "Design gates and a documented exception process. Exception record with owner and expiry.",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/18d-dso-demo-cve-to-priority",
+          "title": "Hands-on: one finding from CVE to priority with CVSS, EPSS, KEV and VEX",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "one finding from CVE to priority with CVSS, EPSS, KEV and VE",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/18e-dso-demo-five-scanners",
+          "title": "Hands-on: five scanners, five kinds of findings",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "five scanners, five kinds of findings",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/18f-dso-demo-gate-exception",
+          "title": "Hands-on: a security gate, and an exception that expires",
+          "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
+          "short": "a security gate, and an exception that expires",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Secure coding and the OWASP Top 10",
+      "lessons": [
+        {
+          "folder": "40-devsecops-shared/19-dso-owasp-top10-tour",
+          "title": "The OWASP Top 10, found in ShopStack",
+          "summary": "Recognise the Top 10 categories in real code. Each category located in ShopStack.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/20-dso-injection",
+          "title": "Injection and input validation: fix it with a test",
+          "summary": "Fix SQL injection with parameterised queries and validation. Failing test, the fix, the test passes, the scanner agrees.",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/21-dso-access-control",
+          "title": "Broken access control and IDOR",
+          "summary": "Enforce object-level authorisation. Another user's order blocked, with a test.",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/22-dso-auth-sessions",
+          "title": "Authentication, sessions and password storage",
+          "summary": "Store passwords with a modern hash and secure sessions. MD5 replaced by Argon2id; cookie flags set.",
+          "planned": false
+        },
+        {
+          "folder": "40-devsecops-shared/23-dso-misconfiguration-headers",
+          "title": "Security misconfiguration and security headers",
+          "summary": "Harden defaults and add security headers. ZAP baseline before and after.",
+          "planned": true
+        },
+        {
+          "folder": "40-devsecops-shared/24-dso-ai-secure-code-review",
+          "title": "AI-assisted secure code review, proved by tests",
+          "summary": "Use AI review on a pull request and verify each claim. AI comments vs test results vs Semgrep.",
+          "planned": false
+        },
+        {
+          "folder": "100-beginner-courses/devsecops-azure/99-continue-learning",
+          "title": "Continue learning: AI-Powered DevSecOps on Azure: From Beginner to Advanced",
+          "summary": "A recap of what you can do now, and how the full course, AI-Powered DevSecOps on Azure: From Beginner to Advanced, takes you further with advanced topics, more labs and real projects.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "devsecops-azure",
+      "reason": "Next step: the full course, AI-Powered DevSecOps on Azure: From Beginner to Advanced",
+      "label": "next"
+    }
+  ]
+}

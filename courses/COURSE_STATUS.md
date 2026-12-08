@@ -177,4 +177,4 @@ created on production as Coming soon after the covers are released.
 | AI at Work for Beginners | $49.99 | 16 | 0 | new |
 | Private AI for Beginners | $49.99 | 15 | 0 | new |
 | AI for Small Business for Beginners | $39.99 | 15 | 0 | new |
-No DevSecOps beginner course (owner 2026-12-08). Launch offers later via campaigns; upgrade credit not built (needs pricing approval).
+DevSecOps on AWS and on Azure for Beginners added later the same day ($19.99; 30 lessons, 23 ready; modules 2–5 and 7). Launch offers later via campaigns; upgrade credit not built (needs pricing approval).

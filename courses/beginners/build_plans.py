@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Paid beginner courses (owner 2026-12-08: "Okay create those with cover"; titles with "for Beginners", prices approved).
+"""Paid beginner courses (owner 2026-12-08; DevSecOps beginners added the same day, "go with recommendations": "Okay create those with cover"; titles with "for Beginners", prices approved).
 
 Two kinds:
 1. "<Tech> for Beginners": the first modules of a full course, REUSING its lessons by folder (same videos, never
@@ -73,6 +73,20 @@ FROM_PARENT = [
          objectives=["Explain what changes when you operate an AI application", "Take an AI demo through the steps to production",
                      "Evaluate quality before release", "Run and monitor a first AI app on Amazon Bedrock"],
          req=["Basic DevOps knowledge: deploying an app, logs and CI/CD", "An AWS account for the hands-on lessons", "No AI operations experience needed"]),
+    dict(slug="devsecops-aws-beginners", parent="devsecops-aws", take=[1, 2, 3, 4, 6], cover="blueprint-devsecops-aws-beginners", price=1999,
+         title="DevSecOps on AWS for Beginners: Secure Your First App and Pipeline with AI",
+         subtitle="Set up a safe security lab, learn the DevSecOps basics, model threats with AI, speak the language of security scores and frameworks, and fix the OWASP Top 10 in real code.",
+         who="Technical beginners: developers, DevOps and IT staff starting with security. For complete beginners to IT, take the free Security Fundamentals course first.",
+         objectives=["Explain DevSecOps and where security fits in delivery", "Build a simple threat model with an AI assistant",
+                     "Read CVEs, CVSS scores and the main security frameworks", "Find and fix OWASP Top 10 issues in real code"],
+         req=["Comfortable with a computer and a terminal (shown step by step)", "An AWS account for the lab (you delete resources at the end)", "No security experience needed"]),
+    dict(slug="devsecops-azure-beginners", parent="devsecops-azure", take=[1, 2, 3, 4, 6], cover="blueprint-devsecops-azure-beginners", price=1999,
+         title="DevSecOps on Azure for Beginners: Secure Your First App and Pipeline with AI",
+         subtitle="Set up a safe security lab, learn the DevSecOps basics, model threats with AI, speak the language of security scores and frameworks, and fix the OWASP Top 10 in real code.",
+         who="Technical beginners: developers, DevOps and IT staff starting with security. For complete beginners to IT, take the free Security Fundamentals course first.",
+         objectives=["Explain DevSecOps and where security fits in delivery", "Build a simple threat model with an AI assistant",
+                     "Read CVEs, CVSS scores and the main security frameworks", "Find and fix OWASP Top 10 issues in real code"],
+         req=["Comfortable with a computer and a terminal (shown step by step)", "An Azure account for the lab (you delete resources at the end)", "No security experience needed"]),
 ]
 
 NEW = [
