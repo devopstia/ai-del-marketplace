@@ -769,7 +769,7 @@
           "title": "Hands-on: a risk register from a real evaluation failure",
           "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
           "short": "a risk register from a real evaluation failure",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "43-aiops-shared/42-aio-frameworks-engineers",
