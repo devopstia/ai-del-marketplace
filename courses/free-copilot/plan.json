@@ -1,0 +1,153 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "Microsoft Copilot for Beginners: Everyday Tasks at Home and Work",
+    "subtitle": "Use the free Copilot app on the web, your phone and Windows: chat, voice, images, files and web pages, plus what Copilot in Word, Excel and Outlook adds with Microsoft 365. Free, about 50 minutes.",
+    "description": "Use the free Copilot app on the web, your phone and Windows: chat, voice, images, files and web pages, plus what Copilot in Word, Excel and Outlook adds with Microsoft 365. Free, about 50 minutes.\n\n## Why this course\n- **Short and free:** 10 short videos, every click shown and every word explained.\n- **No paid subscription needed:** every step uses the free plan; anything paid is labelled and optional.\n- **Quizzes with the answers explained**, so you know what stuck.\n- **A clear next step:** the last lesson points to the Azure AI-901 exam prep and AI for DevOps on Azure, with in-depth explanations, hands-on demonstrations, practical labs and real-world projects.\n\n## Who it's for\nWindows and Office users, office workers and students with a free Microsoft account (13+).",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-copilot-everyday",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Use the Copilot app on the web, a phone and Windows",
+      "Chat, get web answers with sources, and use voice and the camera",
+      "Create images and summarise files and web pages",
+      "Know what Copilot in Word, Excel and Outlook adds, and that it needs Microsoft 365",
+      "Set your privacy options and manage your history"
+    ],
+    "requirements": [
+      "A free Microsoft account (age 13 or over)",
+      "A computer or phone with a web browser",
+      "Copilot in Word, Excel and Outlook needs a Microsoft 365 plan (one optional, watch-only lesson)"
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Copilot every day",
+      "lessons": [
+        {
+          "folder": "95-free-copilot/00-fcp-welcome",
+          "title": "Welcome: Copilot in your day",
+          "summary": "What you will be able to do with the free Copilot app.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "95-free-copilot/01-fcp-one-app",
+          "title": "The one Copilot app: web, phone and Windows",
+          "summary": "Where to find it, signing in, and the same chat on every device.",
+          "short": "The app",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "95-free-copilot/02-fcp-first-chat",
+          "title": "Your first chat and web answers with sources",
+          "summary": "Ask, follow up, open the sources and start a new chat.",
+          "short": "First chat",
+          "planned": true
+        },
+        {
+          "folder": "95-free-copilot/03-fcp-voice-vision",
+          "title": "Talk to it and show it: voice, camera and screen",
+          "summary": "Ask out loud, point the camera at a label, and share a screen safely.",
+          "short": "Voice and vision",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Getting things done",
+      "lessons": [
+        {
+          "folder": "95-free-copilot/04-fcp-images",
+          "title": "Create images and edit them",
+          "summary": "Describe an image, refine it, and what you may use it for.",
+          "short": "Images",
+          "planned": true
+        },
+        {
+          "folder": "95-free-copilot/05-fcp-files",
+          "title": "Summarise a file and draft from it",
+          "summary": "Upload a document, get a summary, and turn it into an email.",
+          "short": "Files",
+          "planned": true
+        },
+        {
+          "folder": "95-free-copilot/06-fcp-edge",
+          "title": "Copilot in the Edge browser: summarise any page",
+          "summary": "Summarise a long article and ask questions about the page you're on.",
+          "short": "Edge",
+          "planned": true
+        },
+        {
+          "folder": "95-free-copilot/07-fcp-office-apps",
+          "title": "Copilot in Word, Excel and Outlook (needs Microsoft 365)",
+          "summary": "Watch-only: drafting in Word, a formula in Excel, a reply in Outlook, and which plan includes it.",
+          "short": "Office apps",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Safe use",
+      "lessons": [
+        {
+          "folder": "95-free-copilot/08-fcp-privacy",
+          "title": "Privacy, age rules and your history",
+          "summary": "Privacy settings, deleting history, and the rules for younger users.",
+          "short": "Privacy",
+          "planned": true
+        },
+        {
+          "folder": "95-free-copilot/99-fcp-continue-learning",
+          "title": "Continue learning: from using Copilot to the AI behind it",
+          "summary": "A recap, then the next step: the Azure AI-901 exam prep and AI for DevOps on Azure.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "prep-ai-901",
+      "reason": "Next step: prepare for the Microsoft Azure AI Fundamentals exam",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "Next step: from using AI tools to building real AI systems on Azure",
+      "label": "next"
+    },
+    {
+      "course": "free-how-ai-works",
+      "reason": "Free: understand how the AI behind these tools works",
+      "label": "next"
+    }
+  ]
+}

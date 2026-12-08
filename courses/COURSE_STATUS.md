@@ -150,3 +150,16 @@ with code + README + `.env.example`, slides, quiz.
 Checked now: page text matches the curriculum (all 7 "What you'll learn" points have a lesson; glossary PDF in F01, checklist PDF in F12, HTTPS card in F06; "about 80 minutes" = 63 min live + F11 6:41 + F12 6:04 + ~3 min intro); 3 free previews; 3 related courses; sharing banner set; F11 captions free of links to unreleased AIE lessons.
 At launch (only after the owner's OK): F11 + F12 + intro pass QA and are uploaded; intro scored ≥90/100 (INTRO_VIDEOS.md); remove the "**Coming soon.** …" paragraph from the description and set `course.comingSoon: false`; sync; submit + approve; check the page, a preview and the sharing card as a visitor; "Notify me" sends one launch email.
 
+
+## Free AI tool courses (owner approved 2026-12-08): 7 courses, 69 planned lessons, CR-1417 … CR-1485
+| Course | Plan | Wave | Lessons | Status |
+|---|---|---|---|---|
+| Gemini Notebook for Beginners (formerly NotebookLM) | `courses/free-gemini-notebook` | 1 | 10 | planned; requested from the video team |
+| Perplexity Explained: AI Search You Can Check | `courses/free-perplexity` | 1 | 9 | planned; requested |
+| Microsoft Copilot for Beginners | `courses/free-copilot` | 1 | 10 | planned; requested |
+| Canva AI for Beginners | `courses/free-canva-ai` | 2 | 10 | planned; requested |
+| Claude for Everyday Work (18+) | `courses/free-claude` | 2 | 10 | planned; requested |
+| Meta Muse Explained | `courses/free-meta-muse` | 2 | 10 | planned; requested |
+| Run AI on Your Own Computer (technical beginner) | `courses/free-local-ai` | 3 | 10 | planned; requested |
+AI code editor course: PARKED (owner 2026-12-08). Covers: branch `feat/free-tool-covers` (not yet released); the courses are
+created on production as Coming soon after the covers are released.

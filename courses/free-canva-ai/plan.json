@@ -1,0 +1,148 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "Canva AI for Beginners: Posters, Posts and Slides",
+    "subtitle": "Design posters, social posts and presentations by describing what you want, then edit them like a pro, using only free Canva tools. Free, about 50 minutes.",
+    "description": "Design posters, social posts and presentations by describing what you want, then edit them like a pro, using only free Canva tools. Free, about 50 minutes.\n\n## Why this course\n- **Short and free:** 10 short videos, every click shown and every word explained.\n- **No paid subscription needed:** every step uses the free plan; anything paid is labelled and optional.\n- **Quizzes with the answers explained**, so you know what stuck.\n- **A clear next step:** the last lesson points to How AI Works, then the Azure AI-901 exam prep, with in-depth explanations, hands-on demonstrations, practical labs and real-world projects.\n\n## Who it's for\nSmall business owners, teachers, students and creators who need good-looking designs fast. A free Canva account is enough (13+).",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-canva-ai",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Describe a design and get an editable poster",
+      "Write and fix the words with AI",
+      "Create and edit an image",
+      "Build a presentation from one prompt and resize a post for every platform",
+      "Spot Pro-only tools, stay within the free AI uses, and know who owns AI images"
+    ],
+    "requirements": [
+      "A free Canva account (age 13 or over; under 18 with a parent's consent)",
+      "A computer or phone with a web browser",
+      "No design or AI experience needed"
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Design by describing",
+      "lessons": [
+        {
+          "folder": "96-free-canva-ai/00-fca-welcome",
+          "title": "Welcome: design without being a designer",
+          "summary": "What you will be able to make with Canva AI on the free plan.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "96-free-canva-ai/01-fca-what-it-does",
+          "title": "What Canva AI does, the Pro crown and your free AI uses",
+          "summary": "A tour of the AI tools, how to spot the Pro crown, and the free allowance.",
+          "short": "What it does",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "96-free-canva-ai/02-fca-describe-a-poster",
+          "title": "Describe a poster and get an editable design",
+          "summary": "Write the request, pick a result, and change text, colours and pictures.",
+          "short": "Poster",
+          "planned": true
+        },
+        {
+          "folder": "96-free-canva-ai/03-fca-write-with-ai",
+          "title": "Write the words with AI and fix the tone",
+          "summary": "Draft headlines and captions, then make them shorter, friendlier or more formal.",
+          "short": "Words",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Make more",
+      "lessons": [
+        {
+          "folder": "96-free-canva-ai/04-fca-images",
+          "title": "Create an image and edit it",
+          "summary": "Generate an image, remove what you don't want, and place it in a design.",
+          "short": "Images",
+          "planned": true
+        },
+        {
+          "folder": "96-free-canva-ai/05-fca-presentation",
+          "title": "A presentation from one prompt",
+          "summary": "Describe a talk and get slides, then fix the order and the wording.",
+          "short": "Slides",
+          "planned": true
+        },
+        {
+          "folder": "96-free-canva-ai/06-fca-social-sizes",
+          "title": "One post, every social size (the free way)",
+          "summary": "Make a post for Instagram, Facebook and WhatsApp without the Pro resize.",
+          "short": "Social sizes",
+          "planned": true
+        },
+        {
+          "folder": "96-free-canva-ai/07-fca-translate-rights",
+          "title": "Translate a design, and who owns AI images",
+          "summary": "Translate a poster and what the terms say about using AI images.",
+          "short": "Translate",
+          "planned": true
+        },
+        {
+          "folder": "96-free-canva-ai/08-fca-share-print",
+          "title": "Share, download and print",
+          "summary": "Share a link, download the right file type, and print it well.",
+          "short": "Share",
+          "planned": true
+        },
+        {
+          "folder": "96-free-canva-ai/99-fca-continue-learning",
+          "title": "Continue learning: the AI behind the designs",
+          "summary": "A recap, then the next step: How AI Works (free), and the Azure AI-901 exam prep.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "free-how-ai-works",
+      "reason": "Free: understand how the AI behind these tools works",
+      "label": "next"
+    },
+    {
+      "course": "prep-ai-901",
+      "reason": "Next step: prepare for the Microsoft Azure AI Fundamentals exam",
+      "label": "next"
+    },
+    {
+      "course": "prep-aif-c01",
+      "reason": "Next step: prepare for the AWS Certified AI Practitioner exam",
+      "label": "next"
+    }
+  ]
+}

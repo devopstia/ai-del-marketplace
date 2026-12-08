@@ -1,0 +1,141 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "Perplexity Explained: AI Search You Can Check",
+    "subtitle": "Search with AI and see the sources behind every answer: ask, follow up, open the citations and check a claim step by step. No account needed. Free, about 40 minutes.",
+    "description": "Search with AI and see the sources behind every answer: ask, follow up, open the citations and check a claim step by step. No account needed. Free, about 40 minutes.\n\n## Why this course\n- **Short and free:** 9 short videos, every click shown and every word explained.\n- **No paid subscription needed:** every step uses the free plan; anything paid is labelled and optional.\n- **Quizzes with the answers explained**, so you know what stuck.\n- **A clear next step:** the last lesson points to How AI Works, then AI for DevOps on AWS or Azure, with in-depth explanations, hands-on demonstrations, practical labs and real-world projects.\n\n## Who it's for\nAnyone who searches the web and wants answers they can verify: learners, parents, journalists, small business owners.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-perplexity",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain the difference between a search engine, a chat assistant and AI search",
+      "Search without an account and read the numbered sources behind an answer",
+      "Ask follow-up questions and choose where the search looks",
+      "Fact-check a claim step by step and spot weak sources",
+      "Use files, photos and Spaces within the free plan, and the Comet browser with care"
+    ],
+    "requirements": [
+      "No account needed to start (a free account keeps your history)",
+      "A computer or phone with a web browser",
+      "No AI experience needed"
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Search that shows its sources",
+      "lessons": [
+        {
+          "folder": "94-free-perplexity/00-fpx-welcome",
+          "title": "Welcome: answers with their sources",
+          "summary": "What you will be able to do: search with AI and check every answer.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "94-free-perplexity/01-fpx-search-vs-chat",
+          "title": "Search engine, chat assistant or AI search: the difference",
+          "summary": "One question three ways, animated: a list of links, an answer from memory, an answer built from sources.",
+          "short": "The difference",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "94-free-perplexity/02-fpx-first-search",
+          "title": "Your first search, no account needed",
+          "summary": "Every click on the web and the phone app: ask, read the answer, start again.",
+          "short": "First search",
+          "planned": true
+        },
+        {
+          "folder": "94-free-perplexity/03-fpx-read-sources",
+          "title": "Read the sources: open the numbered citations and check them",
+          "summary": "Open each citation, find the sentence it supports, and notice when it doesn't.",
+          "short": "Sources",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Check before you trust",
+      "lessons": [
+        {
+          "folder": "94-free-perplexity/04-fpx-follow-ups-focus",
+          "title": "Follow-up questions and choosing where it searches",
+          "summary": "Ask follow-ups, narrow the search to academic, video or discussion sources.",
+          "short": "Follow-ups",
+          "planned": true
+        },
+        {
+          "folder": "94-free-perplexity/05-fpx-fact-check",
+          "title": "Fact-check a news claim step by step",
+          "summary": "Take a real-looking claim, compare sources, and decide: true, false or not proven.",
+          "short": "Fact-check",
+          "planned": true
+        },
+        {
+          "folder": "94-free-perplexity/06-fpx-files-spaces",
+          "title": "Upload a file or a photo, and Spaces (free limits)",
+          "summary": "Ask about a PDF or a photo, keep research together in a Space, and what the free plan allows.",
+          "short": "Files and Spaces",
+          "planned": true
+        },
+        {
+          "folder": "94-free-perplexity/07-fpx-comet-browser",
+          "title": "The Comet browser: what it can see, and careful use",
+          "summary": "What an AI browser can read and do, the permissions it asks for, and safe settings. Optional.",
+          "short": "Comet",
+          "planned": true
+        },
+        {
+          "folder": "94-free-perplexity/99-fpx-continue-learning",
+          "title": "Continue learning: why AI can be wrong, and where to go next",
+          "summary": "A recap, then the next step: How AI Works (free) explains why AI answers can be wrong, and AI for DevOps goes deeper.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "free-how-ai-works",
+      "reason": "Free: understand how the AI behind these tools works",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Next step: from using AI tools to building real AI systems on AWS",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "Next step: from using AI tools to building real AI systems on Azure",
+      "label": "next"
+    }
+  ]
+}

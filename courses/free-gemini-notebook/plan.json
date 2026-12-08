@@ -1,0 +1,153 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "Gemini Notebook for Beginners: Study and Research with Your Own Documents",
+    "subtitle": "Turn your notes, PDFs, websites and videos into a research assistant that answers from your sources and shows where each answer came from. Formerly NotebookLM. Free, about 50 minutes.",
+    "description": "Turn your notes, PDFs, websites and videos into a research assistant that answers from your sources and shows where each answer came from. Formerly NotebookLM. Free, about 50 minutes.\n\n## Why this course\n- **Short and free:** 10 short videos, every click shown and every word explained.\n- **No paid subscription needed:** every step uses the free plan; anything paid is labelled and optional.\n- **Quizzes with the answers explained**, so you know what stuck.\n- **A clear next step:** the last lesson points to RAG Explained, then the AWS AI Practitioner or Azure AI-901 exam prep, with in-depth explanations, hands-on demonstrations, practical labs and real-world projects.\n\n## Who it's for\nStudents, job seekers and professionals who want answers from their own documents, with the source shown. A free Google account is enough (13+).",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-notebooklm",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Create a notebook and add sources: PDFs, websites, YouTube videos and Google Docs",
+      "Ask questions and check every answer against its numbered citations",
+      "Make Audio Overviews, quizzes, flashcards and mind maps to study faster",
+      "Create reports, slide decks and Video Overviews from your sources",
+      "Decide what is safe to upload and work within the free limits"
+    ],
+    "requirements": [
+      "A free Google account (age 13 or over)",
+      "A computer or phone with a web browser",
+      "No AI experience needed"
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Your research assistant",
+      "lessons": [
+        {
+          "folder": "93-free-gemini-notebook/00-fgn-welcome",
+          "title": "Welcome: your own research assistant",
+          "summary": "What you will be able to do: answers from your own sources, with the source shown.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "93-free-gemini-notebook/01-fgn-what-it-is",
+          "title": "What Gemini Notebook is (formerly NotebookLM), and why it answers from your sources",
+          "summary": "The same question in a normal chat and in a notebook, animated: one guesses, the other quotes your documents.",
+          "short": "What it is",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "93-free-gemini-notebook/02-fgn-first-notebook",
+          "title": "Create your first notebook and add sources",
+          "summary": "Every click: sign in, new notebook, add a PDF, a website, a YouTube video and a Google Doc.",
+          "short": "First notebook",
+          "planned": true
+        },
+        {
+          "folder": "93-free-gemini-notebook/03-fgn-ask-and-check",
+          "title": "Ask questions and check every citation",
+          "summary": "Ask, open the numbered citations, find the exact passage, and catch an answer that goes beyond the source.",
+          "short": "Ask and check",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Study and create",
+      "lessons": [
+        {
+          "folder": "93-free-gemini-notebook/04-fgn-audio-overviews",
+          "title": "Audio Overviews: turn your notes into a podcast",
+          "summary": "Create, play and customise an audio summary; when it helps and what it can get wrong.",
+          "short": "Audio",
+          "planned": true
+        },
+        {
+          "folder": "93-free-gemini-notebook/05-fgn-study-tools",
+          "title": "Study tools: quizzes, flashcards and mind maps",
+          "summary": "Turn a chapter into a quiz, flashcards and a mind map, then study with them.",
+          "short": "Study tools",
+          "planned": true
+        },
+        {
+          "folder": "93-free-gemini-notebook/06-fgn-reports-slides-video",
+          "title": "Reports, slide decks and Video Overviews",
+          "summary": "Make a briefing report, a slide deck and a Video Overview from the same sources.",
+          "short": "Reports",
+          "planned": true
+        },
+        {
+          "folder": "93-free-gemini-notebook/07-fgn-gemini-app-phone",
+          "title": "Use your notebooks in the Gemini app and on your phone",
+          "summary": "Open the same notebook in the Gemini app and the phone, and keep it in sync.",
+          "short": "On your phone",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Safe and smart",
+      "lessons": [
+        {
+          "folder": "93-free-gemini-notebook/08-fgn-privacy-limits",
+          "title": "Privacy and limits: what to upload and what never to",
+          "summary": "Personal documents, work files and IDs: what is safe, sharing a notebook, and the free plan limits.",
+          "short": "Privacy",
+          "planned": true
+        },
+        {
+          "folder": "93-free-gemini-notebook/99-fgn-continue-learning",
+          "title": "Continue learning: how this works, and where it leads",
+          "summary": "A recap, then the next step: RAG Explained (free) shows how answers from your documents work, and the AWS AI Practitioner and Azure AI-901 prep courses go further.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "free-rag-explained",
+      "reason": "Free: how AI answers from your own documents, explained",
+      "label": "next"
+    },
+    {
+      "course": "prep-aif-c01",
+      "reason": "Next step: prepare for the AWS Certified AI Practitioner exam",
+      "label": "next"
+    },
+    {
+      "course": "prep-ai-901",
+      "reason": "Next step: prepare for the Microsoft Azure AI Fundamentals exam",
+      "label": "next"
+    }
+  ]
+}

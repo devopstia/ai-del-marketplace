@@ -1,0 +1,153 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "Meta Muse Explained: The Personal Agent and the Models",
+    "subtitle": "What Meta's Muse is: the personal agent that acts for you and the model family behind it. Try it, stay in control, and choose the right assistant. Free, about 55 minutes.",
+    "description": "What Meta's Muse is: the personal agent that acts for you and the model family behind it. Try it, stay in control, and choose the right assistant. Free, about 55 minutes.\n\n## Why this course\n- **Short and free:** 10 short videos, every click shown and every word explained.\n- **No paid subscription needed:** every step uses the free plan; anything paid is labelled and optional.\n- **Quizzes with the answers explained**, so you know what stuck.\n- **A clear next step:** the last lesson points to AI Agents & MCP Explained, then AI for DevOps on AWS or Azure, with in-depth explanations, hands-on demonstrations, practical labs and real-world projects.\n\n## Who it's for\nAnyone curious about Meta's new AI: everyday Facebook, Instagram and WhatsApp users and professionals choosing an assistant.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-meta-muse",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain the difference between the Muse agent and the Muse models",
+      "Have a useful conversation with Muse in Meta AI",
+      "Explain how a personal agent plans, acts and asks for approval",
+      "Set permissions and approvals so an agent never acts without you",
+      "Explain what open models are and choose between Muse, ChatGPT, Gemini and Claude"
+    ],
+    "requirements": [
+      "A free Meta account",
+      "A computer or phone with a web browser",
+      "The Muse agent works in the US and Canada only; everyone else follows that lesson by watching"
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "What Muse is",
+      "lessons": [
+        {
+          "folder": "98-free-meta-muse/00-fmu-welcome",
+          "title": "Welcome: what you'll be able to do",
+          "summary": "A short tour of the course: the agent, the models, staying in control.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "98-free-meta-muse/01-fmu-two-things",
+          "title": "One name, two things: the Muse agent and the Muse models",
+          "summary": "Animated: the models are the brain, the agent is the helper that uses it to act.",
+          "short": "Two things",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "98-free-meta-muse/02-fmu-the-models",
+          "title": "Meet the models: Wonder, Spark, Ember and Glimmer",
+          "summary": "Big and small, fast and deep, closed and open, with one everyday task through each.",
+          "short": "The models",
+          "planned": true
+        },
+        {
+          "folder": "98-free-meta-muse/03-fmu-first-conversation",
+          "title": "Your first conversation with Muse in Meta AI",
+          "summary": "Every click on the web and the phone: ask, follow up, fix a weak answer, check a fact.",
+          "short": "First chat",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "The personal agent",
+      "lessons": [
+        {
+          "folder": "98-free-meta-muse/04-fmu-how-agents-work",
+          "title": "How a personal agent works",
+          "summary": "Animated loop: understand, plan, open the browser, act, check, ask you first.",
+          "short": "How agents work",
+          "planned": true
+        },
+        {
+          "folder": "98-free-meta-muse/05-fmu-agent-demo",
+          "title": "Watch the Muse agent do a real task (US and Canada)",
+          "summary": "A safe everyday task that stops for your approval before sending. Watch-only outside the US and Canada.",
+          "short": "Agent demo",
+          "planned": true
+        },
+        {
+          "folder": "98-free-meta-muse/06-fmu-stay-in-control",
+          "title": "Staying in control: permissions, approvals and your data",
+          "summary": "What never to hand over, where your data goes, and how to stop and remove access.",
+          "short": "Control",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Choosing well",
+      "lessons": [
+        {
+          "folder": "98-free-meta-muse/07-fmu-open-models",
+          "title": "Open models: what Glimmer and Spark Open mean for you",
+          "summary": "What open weights means and why companies run models themselves; nothing to install.",
+          "short": "Open models",
+          "planned": true
+        },
+        {
+          "folder": "98-free-meta-muse/08-fmu-choose-assistant",
+          "title": "Muse, ChatGPT, Gemini or Claude: choosing the right assistant",
+          "summary": "The same three tasks side by side, with the check date on screen.",
+          "short": "Choosing",
+          "planned": true
+        },
+        {
+          "folder": "98-free-meta-muse/99-fmu-continue-learning",
+          "title": "Continue learning: from agents you use to agents you build",
+          "summary": "A recap, then the next step: AI Agents & MCP Explained (free), then AI for DevOps on AWS or Azure.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "free-agents-mcp",
+      "reason": "Free: how AI agents think, act and use tools",
+      "label": "next"
+    },
+    {
+      "course": "free-how-ai-works",
+      "reason": "Free: understand how the AI behind these tools works",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Next step: from using AI tools to building real AI systems on AWS",
+      "label": "next"
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "Run AI on Your Own Computer: Free, Private and Offline",
+    "subtitle": "Download free AI models and run them on your own laptop with LM Studio and Ollama: private, offline and no account. Pick a model your computer can handle and chat with your own documents. Free, about 60 minutes.",
+    "description": "Download free AI models and run them on your own laptop with LM Studio and Ollama: private, offline and no account. Pick a model your computer can handle and chat with your own documents. Free, about 60 minutes.\n\n## Why this course\n- **Short and free:** 10 short videos, every click shown and every word explained.\n- **No paid subscription needed:** every step uses the free plan; anything paid is labelled and optional.\n- **Quizzes with the answers explained**, so you know what stuck.\n- **A clear next step:** the last lesson points to AI for DevOps on AWS or Azure, with in-depth explanations, hands-on demonstrations, practical labs and real-world projects.\n\n## Who it's for\nPeople who want private AI that works offline: professionals with confidential documents, IT staff and future developers. Technical beginner.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-local-ai",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain why and when to run AI locally: privacy, offline use and cost",
+      "Choose a model size your computer can run",
+      "Install LM Studio and Ollama and chat offline",
+      "Try different open models and chat with your own documents privately",
+      "Download models safely and understand their licences"
+    ],
+    "requirements": [
+      "A Windows, Mac or Linux computer with at least 8 GB of memory",
+      "Several GB of free disk space and a connection for the downloads",
+      "Comfortable installing an app; no coding needed"
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Why local AI",
+      "lessons": [
+        {
+          "folder": "99-free-local-ai/00-flo-welcome",
+          "title": "Welcome: AI that never leaves your computer",
+          "summary": "What you will be able to do, and what your computer needs.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "99-free-local-ai/01-flo-why-local",
+          "title": "Why run AI locally: privacy, offline, cost",
+          "summary": "Animated: where your words go with an online assistant, and where they stay with a local one.",
+          "short": "Why local",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "99-free-local-ai/02-flo-model-sizes",
+          "title": "Model sizes in plain words: picking a model your laptop can run",
+          "summary": "Parameters, quantised files and memory, with a simple table for choosing.",
+          "short": "Model sizes",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Hands-on",
+      "lessons": [
+        {
+          "folder": "99-free-local-ai/03-flo-lm-studio",
+          "title": "Install LM Studio and chat offline",
+          "summary": "Every click: install, download a small model, turn off Wi-Fi and chat.",
+          "short": "LM Studio",
+          "planned": true
+        },
+        {
+          "folder": "99-free-local-ai/04-flo-ollama",
+          "title": "The Ollama desktop app",
+          "summary": "Install Ollama, pick a model in the app, and compare it with LM Studio.",
+          "short": "Ollama",
+          "planned": true
+        },
+        {
+          "folder": "99-free-local-ai/05-flo-other-models",
+          "title": "Try other models: Gemma, Qwen, Llama and Muse Glimmer",
+          "summary": "Small models side by side; Muse Glimmer only on bigger machines.",
+          "short": "Other models",
+          "planned": true
+        },
+        {
+          "folder": "99-free-local-ai/06-flo-your-documents",
+          "title": "Chat with your own documents, privately",
+          "summary": "Add a PDF and ask questions without anything leaving the computer.",
+          "short": "Your documents",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Going further, safely",
+      "lessons": [
+        {
+          "folder": "99-free-local-ai/07-flo-local-api",
+          "title": "A first look at the local API (optional)",
+          "summary": "One command shows how apps talk to a local model.",
+          "short": "Local API",
+          "planned": true
+        },
+        {
+          "folder": "99-free-local-ai/08-flo-safe-downloads",
+          "title": "Safe downloads: where models come from and their licences",
+          "summary": "Trusted sources, file sizes, licences that limit use, and deleting models.",
+          "short": "Safe downloads",
+          "planned": true
+        },
+        {
+          "folder": "99-free-local-ai/99-flo-continue-learning",
+          "title": "Continue learning: from running models to building with them",
+          "summary": "A recap, then the next step: AI for DevOps on AWS or Azure.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "free-how-ai-works",
+      "reason": "Free: understand how the AI behind these tools works",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Next step: from using AI tools to building real AI systems on AWS",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "Next step: from using AI tools to building real AI systems on Azure",
+      "label": "next"
+    }
+  ]
+}

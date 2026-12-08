@@ -1,0 +1,153 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "Claude for Everyday Work: Writing, Documents and Analysis",
+    "subtitle": "Use Claude's free plan to write better emails, understand long documents, analyse a spreadsheet and make documents you can share, safely. For adults (18+). Free, about 50 minutes.",
+    "description": "Use Claude's free plan to write better emails, understand long documents, analyse a spreadsheet and make documents you can share, safely. For adults (18+). Free, about 50 minutes.\n\n## Why this course\n- **Short and free:** 10 short videos, every click shown and every word explained.\n- **No paid subscription needed:** every step uses the free plan; anything paid is labelled and optional.\n- **Quizzes with the answers explained**, so you know what stuck.\n- **A clear next step:** the last lesson points to How AI Works, then AI for DevOps on AWS or Azure, with in-depth explanations, hands-on demonstrations, practical labs and real-world projects.\n\n## Who it's for\nAdults who write, read long documents or work with numbers: office staff, students over 18, small business owners.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-claude-everyday",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Sign up, understand the free plan's limits and set the privacy option",
+      "Write and rewrite emails and letters in the right tone",
+      "Summarise and question a long PDF",
+      "Analyse a small spreadsheet and make a chart and a shareable document",
+      "Use projects, memory and web search, and check what it tells you"
+    ],
+    "requirements": [
+      "A free Claude account (age 18 or over)",
+      "A computer or phone with a web browser",
+      "No AI experience needed"
+    ],
+    "priceCents": 0,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Getting started",
+      "lessons": [
+        {
+          "folder": "97-free-claude/00-fcl-welcome",
+          "title": "Welcome: an assistant for reading and writing",
+          "summary": "What you will be able to do with Claude's free plan.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "97-free-claude/01-fcl-sign-up-privacy",
+          "title": "Sign up, the free plan and the privacy setting",
+          "summary": "Create the account, see the limits, and choose whether your chats help train models.",
+          "short": "Sign up",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "97-free-claude/02-fcl-emails-letters",
+          "title": "Write better emails and letters, and change the tone",
+          "summary": "Draft, shorten, make it polite or firm, and check the facts you gave it.",
+          "short": "Writing",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Documents and numbers",
+      "lessons": [
+        {
+          "folder": "97-free-claude/03-fcl-long-documents",
+          "title": "Long documents: upload a PDF, summarise it, ask questions",
+          "summary": "Summarise a long report, find the parts that matter, and ask for the page.",
+          "short": "Documents",
+          "planned": true
+        },
+        {
+          "folder": "97-free-claude/04-fcl-spreadsheet",
+          "title": "Analyse a small spreadsheet and make a chart",
+          "summary": "Upload a small table, ask questions, and get a chart you can read.",
+          "short": "Spreadsheet",
+          "planned": true
+        },
+        {
+          "folder": "97-free-claude/05-fcl-make-documents",
+          "title": "Make a document or a simple page you can share",
+          "summary": "Turn your notes into a clean document or a one-page guide, and share it.",
+          "short": "Make documents",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Work smarter, safely",
+      "lessons": [
+        {
+          "folder": "97-free-claude/06-fcl-projects-memory",
+          "title": "Projects and memory: keep your work together",
+          "summary": "Group chats and files in a project, and what memory remembers about you.",
+          "short": "Projects",
+          "planned": true
+        },
+        {
+          "folder": "97-free-claude/07-fcl-search-check",
+          "title": "Web search, and checking what it tells you",
+          "summary": "Turn on web search, open the sources, and catch a confident mistake.",
+          "short": "Search",
+          "planned": true
+        },
+        {
+          "folder": "97-free-claude/08-fcl-voice-phone",
+          "title": "Voice and the phone app",
+          "summary": "Talk to Claude and continue a chat on your phone.",
+          "short": "Voice",
+          "planned": true
+        },
+        {
+          "folder": "97-free-claude/99-fcl-continue-learning",
+          "title": "Continue learning: how AI assistants work, and where to go next",
+          "summary": "A recap, then the next step: How AI Works (free), then AI for DevOps on AWS or Azure.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 0
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 0
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "free-how-ai-works",
+      "reason": "Free: understand how the AI behind these tools works",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Next step: from using AI tools to building real AI systems on AWS",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "Next step: from using AI tools to building real AI systems on Azure",
+      "label": "next"
+    }
+  ]
+}
