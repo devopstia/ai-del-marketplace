@@ -193,7 +193,8 @@ held to a higher visual and marketing standard than ordinary lessons. Never a st
   phone, tablet and desktop, fullscreen and captions available.
 
 **Visual standard for new introductions (owner 2026-12-08, PERMANENT, MANDATORY; AGENTS rule 52; video repository
-rule 66).** Applies to every newly planned public trailer, cover video and welcome lesson; existing ones are kept unchanged.
+rule 66).** Applies to every newly planned public trailer, cover video and welcome lesson, and (owner 2026-12-08) to every existing
+one: published intros are replaced progressively, the current one staying online until its new version is approved.
 The first video is the potential student's first impression: plan it as an instructor (what they will learn and be able
 to do) and as a marketer (why this course is worth their time).
 - **Animation first:** professional animation, dynamic illustrations and visual storytelling carry the video. Animate what

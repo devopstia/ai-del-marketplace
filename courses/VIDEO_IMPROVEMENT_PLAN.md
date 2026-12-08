@@ -23,10 +23,16 @@ order and targeted corrections), video repository rules 57 (owner reviews findin
   ~0.6 s allowed, live demos never pushed.
 
 ## Track 2: course introductions and trailers (AGENTS rule 52)
-- **Owner decision 2026-12-08:** every NEW trailer, cover video and welcome is animation-led, never a screenshot tour, any
-  screenshot whole and readable, in sync with the narration, correct American English. **Existing intros are kept unchanged.**
-- **Status:** in the standards (marketplace rule 52, COURSE_STANDARD §4a; video rule 66, standards §19); the video team is
-  adding an `intro-visuals` gate. Applies now to the beginner and free tool course welcomes being made.
+- **Owner decisions 2026-12-08:** every new trailer, cover video and welcome is animation-led (never a screenshot tour, any
+  screenshot whole and readable, in sync, correct American English). After watching the first two (AWS and Azure for
+  Beginners welcomes): **"These look great … we need to fix the ones that were published as well"**: all published intros
+  are replaced in the new style; the current one stays online until the new one is approved.
+- **Published intros to replace (25 in 17 live courses), in this order:** AI for DevOps AWS (welcome + trailer), AI for DevOps
+  Azure (welcome + trailer), AIF-C01 prep (welcome/trailer 00a + promo trailer), AI-901 prep (welcome), n8n (welcome), Intro to AI
+  for DevOps (welcome + trailer), Security Fundamentals (welcome + trailer), AI for Everyone 1, 2, 3 (welcome + trailer each),
+  VS Code (welcome + trailer), K9s (welcome), How AI Works, Agents & MCP, RAG Explained, AI in Production (welcomes).
+- **Status:** requested from the video team; gate `intro-visuals` (video rule 66) applies; each new intro scored ≥ 90 in
+  `courses/INTRO_VIDEOS.md` and shown to the owner before it replaces the old one.
 
 ## Track 3: in-video quizzes that reveal the answer before the pause (AGENTS rule 53)
 - **Correct order:** question and all choices, nothing highlighted → pause to think → reveal and highlight the correct answer

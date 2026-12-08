@@ -7,7 +7,8 @@ Weights: coverage 20 · visual/animation 20 · marketing 15 · projects 15 · na
 
 **From 2026-12-08 (owner; AGENTS rule 52, §4a "Visual standard for new introductions"), for newly planned intros and trailers only:**
 visual/animation scores 0 for a screenshot-led video, and any cut-off or unreadable screenshot, visuals out of sync with the
-words, or a mispronounced term (AI, AWS, product names) fails the intro regardless of the total. Existing intros keep their score.
+words, or a mispronounced term (AI, AWS, product names) fails the intro regardless of the total. **Owner 2026-12-08: existing intros
+are replaced too** (25 published welcomes and trailers in 17 live courses; list in courses/VIDEO_IMPROVEMENT_PLAN.md track 2).
 
 ## Audit 2026-11-28 (frames sampled across each video, captions read against the curriculum)
 

@@ -396,8 +396,9 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
 52. **The first video of every course: animation-first, premium, never cut-off screenshots** (owner 2026-12-08, PERMANENT,
     MANDATORY; docs/COURSE_STANDARD.md §4a "Visual standard for new introductions"; video repository AGENTS rule 66 and
     VIDEO_PRODUCTION_STANDARDS). Applies to every NEWLY planned course trailer, cover video and introduction (lesson `role:
-    "intro"`, `promo-trailer`). **All existing intros and trailers are kept unchanged** (owner: "retain all existing course
-    cover and introductory videos for now"). The first video is the student's first impression, so it is made from both an
+    "intro"`, `promo-trailer`). **Existing intros and trailers are replaced too** (owner 2026-12-08, after watching the first
+    two: "we need to fix the one that was published as well"): each published course gets a new-style welcome and trailer;
+    the current one stays online until the new one is approved, then replaces it in the same lesson (progress kept). The first video is the student's first impression, so it is made from both an
     instructor's and a marketing perspective:
     - professional animation, dynamic illustrations and visual storytelling instead of static screenshots; animate what
       students will learn, what they will build and the practical skills they will gain;
