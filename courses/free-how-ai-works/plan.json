@@ -110,10 +110,9 @@
         },
         {
           "folder": "86-free-how-ai-works/14-fah-multimodal",
-          "title": "86-free-how-ai-works/12-fah-hallucinations",
-          "summary": "Images, voice and video: multimodal AI",
-          "short": "One model that reads, sees and listens: what it is good at and where it still fails.",
-          "role": "Multimodal"
+          "title": "Images, voice and video: multimodal AI",
+          "summary": "One model that reads, sees and listens: what it is good at and where it still fails.",
+          "short": "Multimodal"
         },
         {
           "folder": "86-free-how-ai-works/15-fah-open-closed-local",
