@@ -15,7 +15,7 @@ import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCE = "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos"
 # Owner 2026-12-07 ("a"): tm5 is reused unchanged in RAG Explained; its invented example differs from the real policy in the next lessons.
-TM5_NOTE = "How to get better answers from AI. Note: this lesson uses an invented example; the next lessons use a real company policy, where the answer is different."
+TM5_NOTE = "Why AI answers can be wrong, how grounding helps, and how to judge an answer. Note: this lesson uses an invented example; the next lessons use a real company policy, where the answer is different."
 REQ = ["No AI experience needed", "A computer or phone with a web browser"]
 
 
