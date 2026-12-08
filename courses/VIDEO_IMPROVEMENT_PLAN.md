@@ -31,7 +31,17 @@ order and targeted corrections), video repository rules 57 (owner reviews findin
   → explain why.
 - **Owner decision 2026-12-08:** find every affected video (published ones included), correct only the quiz segments, keep
   the existing videos online until the corrected versions are approved.
-- **Status:** read-only assessment running; the list and the targeted-fix approach go to the owner before any change.
+- **Found** (2026-12-08, read-only sweep with frame checks): **45 uploaded videos, all in live courses**; data and timestamps in
+  `courses/quiz-reveal/`. Class A (19 videos, 76 quiz scenes, built before 2026-11-25): the correct option is drawn as a
+  raised white card from the first frame and the answer comes 0.55 s after the question. Class B2 (19 AIF-C01 drills of
+  2026-12-01): question 3 has no thinking time. Class B1 (3 AI-901 drills, waived 2026-12-02): cards flip to the answer while
+  the question is read. Class C (4 Security Fundamentals practice scenes): answers 0.55 s after the question. The 1,084 quiz
+  scenes built since the fix are clean.
+- **Decision (owner's standing "go with recommendations", 2026-12-08):** fix all four classes by re-recording ONLY the quiz
+  scene(s) and re-assembling (no new narration where avoidable: class A uses a two-line quiz variant with 5 s of silent
+  thinking time on the existing audio; B1/B2 re-record one scene; C a small countdown change). The B1 waiver is lifted by the
+  new rule 53. Pilot first (one class A, one B2, one C video) for the owner to watch; existing videos stay online until each
+  corrected version is approved; captions re-uploaded with each video.
 
 ## Track 4: stale or contradictory scenes from partial re-records (R-STALETAKE-SYS-1)
 - AIOps frameworks evidence (CR-1375): clean-up re-recorded, QA PASS, replaces the uploaded version at the next sign-in.
