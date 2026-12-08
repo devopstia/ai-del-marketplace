@@ -410,6 +410,18 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
       "AWS" = A-W-S), verified by the pronunciation gate and by listening before approval.
     QA fails a new intro that is screenshot-led, shows any cut-off or unreadable screenshot, or has visuals out of sync with the
     words; the score in `courses/INTRO_VIDEOS.md` (minimum 90) counts this under visual/animation.
+53. **In-video quizzes never reveal the answer early; correct only what is wrong** (owner 2026-12-08, PERMANENT, MANDATORY;
+    docs/COURSE_STANDARD.md §8a "In-video questions" and §8h "Targeted corrections"; video repository AGENTS rule 67 and
+    VIDEO_PRODUCTION_STANDARDS). Every question asked inside a video follows this order: (1) the question and ALL answer
+    choices appear with nothing highlighted, marked, coloured, ticked or hinted (and the narration does not name the answer);
+    (2) a pause long enough to read, think and choose; (3) only after the pause the correct answer is revealed and highlighted;
+    (4) a clear explanation of why it is correct. QA fails any video whose correct choice is distinguishable before the pause
+    ends. **Targeted corrections first** (owner, same day: "correct only the affected sections instead of regenerating entire
+    videos"): a defect in a delivered video (a quiz reveal, a mispronounced term, a stale scene) is fixed by rebuilding only
+    the affected scene, line or segment and keeping the rest of the video (narration, animations, demonstrations) unchanged;
+    a full regeneration needs a stated reason. **The published video stays available until the corrected version has been
+    reviewed and approved by the owner**, then it replaces the old one in the same lesson (progress kept). The plan and status
+    live in `courses/VIDEO_IMPROVEMENT_PLAN.md`.
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).
 - After sign-in/registration use a full navigation (`window.location.assign`), not `router.push`: production Next.js may serve a

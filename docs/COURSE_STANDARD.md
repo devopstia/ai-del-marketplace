@@ -309,6 +309,11 @@ foundation, applied, advanced.
 and educational, never silly), the correct answer, why it is correct, why **each** wrong option is wrong, a takeaway or
 best practice, a practical example where useful, and the lesson timestamp where the point is taught.
 
+**In-video questions (owner 2026-12-08, PERMANENT; AGENTS rule 53).** A question asked inside a video shows the question and
+all choices with NOTHING highlighted or hinted (narration included), then pauses long enough to read, think and choose, and
+only then reveals and highlights the correct answer, followed by a clear explanation of why it is correct. A video whose
+correct choice can be told apart before the pause ends fails QA, whatever else it does well.
+
 **Assessment levels**
 - Lesson quiz: after each lesson that teaches something checkable (spoken in-video questions may be a subset of it).
 - **Module assessment**: 15–30 questions over the whole module, at its end ("Module <n> assessment").
@@ -379,6 +384,15 @@ containers, sign-in and CI/CD next; AI features and payments after; Kubernetes l
 site. Students review AI-generated code for security before it ships. Templates have distinct identities and only
 original or licensed assets. Payments only in Stripe test mode. **Entrepreneurship is taught honestly:** skills,
 costs and responsibilities (security, privacy, accessibility, maintenance), never promised income.
+
+## 8h. Targeted corrections of delivered videos (owner 2026-12-08, PERMANENT; AGENTS rule 53)
+
+Fix only what is wrong. A defect in a delivered or published video (an early quiz reveal, a mispronounced term, a stale or
+contradictory scene, a wrong caption) is corrected by rebuilding only the affected scene, sentence or segment; the rest of the
+video (narration, animations, demonstrations) is kept as it is. A full regeneration needs a stated reason (for example the
+defect runs through most of the video). The published video stays online until the corrected version is reviewed and
+approved by the owner; then it replaces the old file in the same lesson (same lesson id, learners' progress kept) in every
+course that uses it. Plan and status: `courses/VIDEO_IMPROVEMENT_PLAN.md`.
 
 ## 9. Before students see it: three reviews
 - **Instructor:** sound, logically ordered, accurate, practical; every promise ("download the lab") kept.

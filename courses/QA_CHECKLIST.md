@@ -24,6 +24,8 @@ course's report before saying "done", submitting for review, or closing a conten
 - [ ] Two free previews: the intro (or overview) and the most convincing hands-on demo; they play signed out.
 - [ ] Introduction video meets standard §4a: scored ≥ 90/100 in `courses/INTRO_VIDEOS.md`, covers the current curriculum, plays signed out as the first preview with the enrol / start-free action.
 - [ ] **New** trailer / cover video / welcome (planned from 2026-12-08; AGENTS rule 52, §4a visual standard): animation-led, not a screenshot tour; any screenshot shows the whole page, scaled and readable, never cut off; visuals in sync with the narration; value and outcomes clear; American English with every acronym pronounced correctly (pronunciation gate PASS and listened to). Existing intros are not re-checked against this.
+- [ ] In-video questions (AGENTS rule 53): question and all choices first with nothing highlighted or hinted; a real pause to think; the correct answer highlighted only AFTER the pause; then the explanation. Check by pausing at the start of the pause: the correct choice must not stand out.
+- [ ] A corrected video (rule 53 / §8h) changed only the affected scene or sentence, was approved by the owner, and replaced the old file in the same lesson in every course that uses it.
 - [ ] Quizzes meet §8a: question count fits each lesson's content and length, every option explained, timestamps valid, module and final assessments present (`courses/QUIZ_AUDIT.md`).
 - [ ] Cover from a matching template; readable; nothing covers its title.
 - [ ] Price right (owner's decision); category right.
