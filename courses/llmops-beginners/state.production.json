@@ -48,10 +48,24 @@
     "26-llmops/05-llmops-05-project1b-production-ready": "ff3892e3-45e8-40cd-990b-6f2e58827ca8",
     "26-llmops/06-llmops-06-prompt-versions": "5d5f0916-d1db-4583-9409-14efa1c7b6c4",
     "16-cloud-labs/04-bedrock-chatbot-live": "f774dd9b-625f-48cc-833b-0ccdf3b76704",
-    "26-llmops/11-llmops-11-bedrock-cloudwatch": "071fec95-dcec-4cb8-a305-1c51f04a8129"
+    "26-llmops/11-llmops-11-bedrock-cloudwatch": "071fec95-dcec-4cb8-a305-1c51f04a8129",
+    "100-beginner-courses/llmops/99-continue-learning": "4719713c-ce85-49e8-9518-fceb1da8606c"
   },
   "articles": {},
-  "files": {},
+  "files": {
+    "d61d09ff9106e8c23adf41d0d2dd5c292602647032d6913bf1e598b5eecfad5b": {
+      "kind": "video",
+      "assetId": "e7e4eeb7-63d0-4ea9-bb0a-246d2909d85c",
+      "name": "continue-learning-ai-powered-llmops-agentops-and-aiops-on-aws-run-ai-systems-in-.mp4",
+      "at": "2026-12-08T20:59:04.372Z"
+    },
+    "12d3c8d03ff3e20e5ef2201a621d09ec6324daeb79d01c31cd3df868e0077551": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/f4dbf7ae-086f-466b-a5d7-a1ccf0d97b93/continue-learning-ai-powered-llmops-agentops-and-aiops-on-aws-run-ai-systems-in--slides.pdf",
+      "name": "continue-learning-ai-powered-llmops-agentops-and-aiops-on-aws-run-ai-systems-in--slides.pdf",
+      "at": "2026-12-08T20:59:05.781Z"
+    }
+  },
   "courseId": "a86c91da-0e51-4cbe-b1d4-d4178160a610",
   "captions": {
     "f647f7ca-c9f9-424f-9744-9b40b402cec6": "56ca6198a87b21990eff8773b229b4df0c1603b2e964820a2ef32bd8bcd19989",
@@ -65,7 +79,9 @@
     "f7a2000a-8cad-493a-a4c7-a18f3e478826": "8ba95b767eb35ae060e9d410ad6930beca2dba9baea8b694c5249075c02d1276",
     "989e6720-9d13-4500-9977-196d5a261d16": "6dda8cda6f37e81d0a73f8b004d392a94ab8c6d4160ba75c6421e5870fb7fde1",
     "dd2aaea7-2568-4026-af6b-cb1212395bef": "c4f5a0abf23eedf485077629331fb47efa243fee2c3f2b44a63d0965368e0ff0",
-    "ce22cc07-5543-4e2a-9ffc-29051a9b8009": "154698051ce0495a1a023f761cec338b649dda84451e75bb5beb20c2b1c33fa8"
+    "ce22cc07-5543-4e2a-9ffc-29051a9b8009": "154698051ce0495a1a023f761cec338b649dda84451e75bb5beb20c2b1c33fa8",
+    "6c1f8eee-e8e2-4dd4-a9bd-d521ec2ccd62": "b3c84287cb5db59954449ceaa22bc5dedc4569ec962bb631b1f88cbf16ab30d1",
+    "e7e4eeb7-63d0-4ea9-bb0a-246d2909d85c": "c5536f179aa7ad52ca7f68f77da74aade2a6e761a1b95e72aeab7f30137e3d57"
   },
   "resources": {
     "43-aiops-shared/04-aio-working-safely#slides": "f0e0d91ec621210b04ff4410704611cd50975712342127c28042944b8d2bbb3c",
@@ -86,7 +102,8 @@
     "16-cloud-labs/04-bedrock-chatbot-live#slides": "18493ecd25a73915a5f4e9e9400679543b2167a5a647e92e183dd450175c1466",
     "16-cloud-labs/04-bedrock-chatbot-live#labs": "871bac1694932b57dcd1a88918ada2d0d79429313926ce34d7af6f8c3c2e12e6",
     "26-llmops/11-llmops-11-bedrock-cloudwatch#slides": "9d862c1cef5867ac991071fa0e622bc71829e687d8965d7d99bceb8b54cb190e",
-    "26-llmops/11-llmops-11-bedrock-cloudwatch#labs": "f08897085ac32610474969c6ea7a98edaabb2cf35e1f1df34e056b0d5e21e5a6"
+    "26-llmops/11-llmops-11-bedrock-cloudwatch#labs": "f08897085ac32610474969c6ea7a98edaabb2cf35e1f1df34e056b0d5e21e5a6",
+    "100-beginner-courses/llmops/99-continue-learning#slides": "12d3c8d03ff3e20e5ef2201a621d09ec6324daeb79d01c31cd3df868e0077551"
   },
   "quizFiles": {
     "43-aiops-shared/04-aio-working-safely": "664b8aeec57836b40822e1d5294246dfb056945fab1f8e75b45853d81792ea5d",
@@ -100,6 +117,7 @@
     "26-llmops/05-llmops-05-project1b-production-ready": "74869bb34cd979aeb9288ffc507a3ca890a4d54900220f5cbecb01da15582bbd",
     "26-llmops/06-llmops-06-prompt-versions": "a08ffd42b6079f4c1da06bfe8de8d3ecdc94cc84042612c39e2d30eecbce082e",
     "16-cloud-labs/04-bedrock-chatbot-live": "86f09b782e80a161f419cc6b61de32234f6b758af558a242915c322a1ef1f3f6",
-    "26-llmops/11-llmops-11-bedrock-cloudwatch": "e8f3728d5e5975a5c2128c4df792f2c71ca6f042a91ded6269e1cab37f80c712"
+    "26-llmops/11-llmops-11-bedrock-cloudwatch": "e8f3728d5e5975a5c2128c4df792f2c71ca6f042a91ded6269e1cab37f80c712",
+    "100-beginner-courses/llmops/99-continue-learning": "4679976c015e8f26c044fb417cf4cd072753cf144442f7205807f58a4f9ce66d"
   }
 }

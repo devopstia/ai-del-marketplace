@@ -9971,6 +9971,197 @@
         "aie-1-first-conversation"
       ],
       "status": "ready"
+    },
+    "695cc049cd25c267d1c5130d72ca4eb2a5b1eb5662d8113073fcdf80266f87a6": {
+      "kind": "video",
+      "assetId": "10a48be7-58ee-4f8a-bd17-067db71154fb",
+      "name": "hands-on-a-security-gate-and-an-exception-that-expires.mp4",
+      "at": "2026-12-08T20:54:25.442Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "4603a0446657bbca1a076991869bebd9295e5f54c5077475ce511a6172f5bd1d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/fe2ae62a-a61f-43d5-a5a2-ef26f9eca2f1/hands-on-a-security-gate-and-an-exception-that-expires-slides.pdf",
+      "name": "hands-on-a-security-gate-and-an-exception-that-expires-slides.pdf",
+      "at": "2026-12-08T20:54:26.845Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
+      ]
+    },
+    "0cc2d07a4100be01b5da25986f9538b1909e0c2fd3c7ee29a40a16514f0344c0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/45f346c8-ae98-4116-8fcf-4bab3275e6cd/hands-on-a-security-gate-and-an-exception-that-expires-lab.zip",
+      "name": "hands-on-a-security-gate-and-an-exception-that-expires-lab.zip",
+      "at": "2026-12-08T20:54:27.159Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
+      ]
+    },
+    "8679ff0f7f7414c72796dae6e58299d1543bfb18c88e17997201c8be919026c0": {
+      "kind": "video",
+      "assetId": "6c1f8eee-e8e2-4dd4-a9bd-d521ec2ccd62",
+      "name": "recap-amazon-bedrock-with-least-privilege.mp4",
+      "at": "2026-12-08T20:55:58.919Z",
+      "courses": [
+        "devsecops-aws",
+        "llmops-beginners",
+        "cloud-engineering-aws",
+        "ai-for-devops-aws",
+        "ai-devops-aws-beginners"
+      ],
+      "status": "ready"
+    },
+    "c67257a8c70ea0701b46d8b81d781a18221fe38fd16f52dee51a22e43cfa9234": {
+      "kind": "video",
+      "assetId": "9fbba9fc-8f37-48a1-87e9-751c53494023",
+      "name": "continue-learning-ai-powered-terraform-on-aws-from-beginner-to-advanced.mp4",
+      "at": "2026-12-08T20:58:23.112Z",
+      "courses": [
+        "terraform-aws-beginners"
+      ],
+      "status": "ready"
+    },
+    "e4c6654b36380d421cd4c4517c71c043168f2df48cd776220c11a02904d6d70a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/89f962b6-cb30-44bb-8fc9-123b5006e021/resources/97ac942e-8d9d-4bab-8a88-c1c39dcc9a37/continue-learning-ai-powered-terraform-on-aws-from-beginner-to-advanced-slides.pdf",
+      "name": "continue-learning-ai-powered-terraform-on-aws-from-beginner-to-advanced-slides.pdf",
+      "at": "2026-12-08T20:58:23.891Z",
+      "courses": [
+        "terraform-aws-beginners"
+      ]
+    },
+    "a49009fbfa898f262076fa1ab7b950e21ada3609d76ef10849b0f690a43456ab": {
+      "kind": "video",
+      "assetId": "ad959544-51e2-43eb-8144-9622278d894e",
+      "name": "continue-learning-ai-powered-terraform-on-azure-from-beginner-to-advanced.mp4",
+      "at": "2026-12-08T20:58:44.231Z",
+      "courses": [
+        "terraform-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "4c55ef8f584aacb434dd469105bbd676782aea5eb1238d2bf3dcf27c1ace667c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/0d1c64a5-25be-4bb5-bf9c-deb4693b8394/continue-learning-ai-powered-terraform-on-azure-from-beginner-to-advanced-slides.pdf",
+      "name": "continue-learning-ai-powered-terraform-on-azure-from-beginner-to-advanced-slides.pdf",
+      "at": "2026-12-08T20:58:44.997Z",
+      "courses": [
+        "terraform-azure-beginners"
+      ]
+    },
+    "d61d09ff9106e8c23adf41d0d2dd5c292602647032d6913bf1e598b5eecfad5b": {
+      "kind": "video",
+      "assetId": "e7e4eeb7-63d0-4ea9-bb0a-246d2909d85c",
+      "name": "continue-learning-ai-powered-llmops-agentops-and-aiops-on-aws-run-ai-systems-in-.mp4",
+      "at": "2026-12-08T20:59:04.375Z",
+      "courses": [
+        "llmops-beginners"
+      ],
+      "status": "ready"
+    },
+    "12d3c8d03ff3e20e5ef2201a621d09ec6324daeb79d01c31cd3df868e0077551": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/f4dbf7ae-086f-466b-a5d7-a1ccf0d97b93/continue-learning-ai-powered-llmops-agentops-and-aiops-on-aws-run-ai-systems-in--slides.pdf",
+      "name": "continue-learning-ai-powered-llmops-agentops-and-aiops-on-aws-run-ai-systems-in--slides.pdf",
+      "at": "2026-12-08T20:59:05.783Z",
+      "courses": [
+        "llmops-beginners"
+      ]
+    },
+    "0d92ca3ec1612ab11b671301f451097e160e652d0bfd5de0cd5aed6424c662ce": {
+      "kind": "video",
+      "assetId": "203c1225-1dc7-4149-aa4e-b92212e89490",
+      "name": "amazon-bedrock-explained.mp4",
+      "at": "2026-12-08T20:59:41.189Z",
+      "courses": [
+        "cloud-engineering-aws",
+        "ai-for-devops-aws",
+        "ai-devops-aws-beginners"
+      ],
+      "status": "ready"
+    },
+    "57216eea5dbe56433998d6adb2591c3a12f65e3580cf70fc86abe72414ec3a9f": {
+      "kind": "video",
+      "assetId": "1a75c8e8-2474-4e1a-932b-a73b7f535a40",
+      "name": "build-a-rag-system-on-aws-with-bedrock-knowledge-bases.mp4",
+      "at": "2026-12-08T21:00:58.613Z",
+      "courses": [
+        "cloud-engineering-aws",
+        "ai-for-devops-aws",
+        "prep-aip-c01"
+      ],
+      "status": "ready"
+    },
+    "c9d9cd1c5c4837d870189334fda49347fd17a0aedf6919aae18cfd5cd71b9a0c": {
+      "kind": "video",
+      "assetId": "76d850e2-e942-4235-9f39-b876a50a582e",
+      "name": "bring-aws-alarms-and-s3-events-into-your-team-chat.mp4",
+      "at": "2026-12-08T21:05:59.131Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "e5e05c94a75df98d1645fe74f8c5a2a14f86af65d341cf710eafa28a426e1689": {
+      "kind": "video",
+      "assetId": "307cf9fd-868f-47ee-a964-dd4174cab428",
+      "name": "objectives-domains-and-weights-walked-through-on-the-official-exam-guide.mp4",
+      "at": "2026-12-08T21:16:59.299Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "b13973ff1059aac18b2ef33814a71f9ae4c536d27e2d6ac49ba682671321cab1": {
+      "kind": "video",
+      "assetId": "c2e58430-2b5d-4ea9-ae5a-4d12f2d6f271",
+      "name": "exam-format-scoring-registration-and-the-official-preparation-resources.mp4",
+      "at": "2026-12-08T21:17:46.854Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "0bd96f67e0d1f67c18c664731eb605e4585d2af26e74608938477f4a1b83edd9": {
+      "kind": "video",
+      "assetId": "f6882a37-9ad1-4ca1-b1e8-c5f864e97e2e",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist.mp4",
+      "at": "2026-12-08T21:18:16.192Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "52715bd0d4d982492d21b814c3ba2eb5745880e751d8a29962cf2c75de306877": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/e6bed2c5-dd1c-4ebf-b3fc-7c6463823f26/create-and-test-a-single-agent-in-the-foundry-portal-then-a-client-app-for-it-lab.zip",
+      "name": "create-and-test-a-single-agent-in-the-foundry-portal-then-a-client-app-for-it-lab.zip",
+      "at": "2026-12-08T21:18:30.493Z",
+      "courses": [
+        "prep-ai-901"
+      ]
+    },
+    "25fc148a58284be959a2745cea52c30a413eb3527ab78049c4d40973573b0456": {
+      "kind": "video",
+      "assetId": "4049f81e-e643-4cae-bef6-aa52a2bd8e93",
+      "name": "readiness-review-weak-areas-last-week-plan-and-exam-day-checklist.mp4",
+      "at": "2026-12-08T21:19:15.890Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
     }
   }
 }

@@ -375,6 +375,36 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/d59287d1-6469-44bc-8c6a-38b4a377e28e/vision-in-foundry-images-in-prompts-generating-images-a-vision-app-lab.zip",
       "name": "vision-in-foundry-images-in-prompts-generating-images-a-vision-app-lab.zip",
       "at": "2026-12-06T13:29:07.744Z"
+    },
+    "e5e05c94a75df98d1645fe74f8c5a2a14f86af65d341cf710eafa28a426e1689": {
+      "kind": "video",
+      "assetId": "307cf9fd-868f-47ee-a964-dd4174cab428",
+      "name": "objectives-domains-and-weights-walked-through-on-the-official-exam-guide.mp4",
+      "at": "2026-12-08T21:16:59.293Z"
+    },
+    "b13973ff1059aac18b2ef33814a71f9ae4c536d27e2d6ac49ba682671321cab1": {
+      "kind": "video",
+      "assetId": "c2e58430-2b5d-4ea9-ae5a-4d12f2d6f271",
+      "name": "exam-format-scoring-registration-and-the-official-preparation-resources.mp4",
+      "at": "2026-12-08T21:17:46.849Z"
+    },
+    "0bd96f67e0d1f67c18c664731eb605e4585d2af26e74608938477f4a1b83edd9": {
+      "kind": "video",
+      "assetId": "f6882a37-9ad1-4ca1-b1e8-c5f864e97e2e",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist.mp4",
+      "at": "2026-12-08T21:18:16.187Z"
+    },
+    "52715bd0d4d982492d21b814c3ba2eb5745880e751d8a29962cf2c75de306877": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6/resources/e6bed2c5-dd1c-4ebf-b3fc-7c6463823f26/create-and-test-a-single-agent-in-the-foundry-portal-then-a-client-app-for-it-lab.zip",
+      "name": "create-and-test-a-single-agent-in-the-foundry-portal-then-a-client-app-for-it-lab.zip",
+      "at": "2026-12-08T21:18:30.489Z"
+    },
+    "25fc148a58284be959a2745cea52c30a413eb3527ab78049c4d40973573b0456": {
+      "kind": "video",
+      "assetId": "4049f81e-e643-4cae-bef6-aa52a2bd8e93",
+      "name": "readiness-review-weak-areas-last-week-plan-and-exam-day-checklist.mp4",
+      "at": "2026-12-08T21:19:15.880Z"
     }
   },
   "courseId": "b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6",
@@ -405,7 +435,11 @@
     "81e3be4d-2cb6-498d-bf14-0bbe5b7fb831": "98011b5b47c23fd887e490909e59b8748085ac2e38f32d0e1c7bc665caee8a2a",
     "11586455-cf3c-4285-9237-bfe5daa58154": "80c356ce8c5fd6695d84fb75e777444e21224354d8660339ec06382d6f6bd120",
     "61d52216-46dd-40c5-9283-3f7c2eb4162f": "ea10ad8f0c5b6eaf4970157234b5e4d211470a56fae8bcc769a0aa30bfc24bc8",
-    "cb22639a-508f-41e1-afc8-86d9ed2ce098": "0c62e7a45dfff021eebed757c4a11f97016332af9e94d3d677b1a8097ab64097"
+    "cb22639a-508f-41e1-afc8-86d9ed2ce098": "0c62e7a45dfff021eebed757c4a11f97016332af9e94d3d677b1a8097ab64097",
+    "307cf9fd-868f-47ee-a964-dd4174cab428": "ec9045f0626e1aaf8f54f6bfb17555bd58f7246b31057ab861a82c806347fec9",
+    "c2e58430-2b5d-4ea9-ae5a-4d12f2d6f271": "b2fb24e20fab20783333e7dbee3a40ef692a26b54136129d6d986cbccc8d2f9d",
+    "f6882a37-9ad1-4ca1-b1e8-c5f864e97e2e": "0edf23574b86b90e3155317d704c60843cf5734c92cdd11849d032199c63f48e",
+    "4049f81e-e643-4cae-bef6-aa52a2bd8e93": "d913b3955ae7aa95763aac158be97e18918265cb84a7ee36bec3eaedbaf90ff0"
   },
   "resources": {
     "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
@@ -426,10 +460,10 @@
     "47-prep-ai-901/07-p901-system-user-prompts#slides": "d4ddde9747649bdd3ef759e1cfd98bf18ce472112733be319f7b0dfb8d9745c4",
     "47-prep-ai-901/07-p901-system-user-prompts#labs": "d77fb9c21b938278e110c2300da10a27be3f55ce69b8c3ffada41fd58014a3a8",
     "47-prep-ai-901/15-p901-readiness-review#slides": "d8d649eef73af1496a002dec30a8a18711d04d4eeebad4cd83d4eb0a3c57b1f9",
-    "47-prep-ai-901/09-p901-foundry-agent#labs": "ece03034e018a213f71951a0a120132461bb4d3171ce0b51719be936a3630cf7",
+    "47-prep-ai-901/09-p901-foundry-agent#labs": "52715bd0d4d982492d21b814c3ba2eb5745880e751d8a29962cf2c75de306877",
     "47-prep-ai-901/09-p901-foundry-agent#slides": "54ca3fc2ef0d8cc393475b2cd6afdd923bba58bcdbd6bb7628adfadaa13c9ed0",
     "47-prep-ai-901/13-p901-content-understanding#slides": "b64795b2d2359087a5d69468da862e87b134a52eddb48a8cd141258a4ed06dbc",
-    "47-prep-ai-901/13-p901-content-understanding#labs": "ca1e909e28d2e6276d261406173858aa99d7f23463e03c5ba090e06b61ce4361",
+    "47-prep-ai-901/13-p901-content-understanding#labs": "8ff5bebdea17a5b0984213aac02a8b17bc7098e781c6106f85f9e24eb012686b",
     "47-prep-ai-901/08-p901-foundry-sdk-chat#slides": "5cb179edc95280b42d8b6270ea62e8db808892a5ccfedaa491b86f4f995486b9",
     "47-prep-ai-901/08-p901-foundry-sdk-chat#labs": "9a9f01b468f8c31ec3c4f8d54319e8ff6066b22af1dd0d79c1b50d01107efffa",
     "47-prep-ai-901/10-p901-text-analysis-app#slides": "6f0aca1119b60c89289fbbb4ee3f6d188dad6e9f697eeee6e3b3baa11f12aa64",
@@ -463,7 +497,7 @@
     "47-prep-ai-901/06-p901-vision-extraction-concepts": "889cd5e656f92ad621660b001b8f7906f78ab388bc6bdaff0ea02e33d7cd86c5",
     "47-prep-ai-901/07-p901-system-user-prompts": "9b5f5902b7318e9455a96516463a8a481236b5bdc53ceb3c5b106bbb5cd0c46f",
     "47-prep-ai-901/15-p901-readiness-review": "6175b0c7d86605ddd3b7fe5f2f466fed70f12f705a74d83c750e2851c17ecad3",
-    "47-prep-ai-901/09-p901-foundry-agent": "eb61c6b8d4a0f8a216976d7fc1390588a6722182d7c9f58e0d069073bd74ad49",
+    "47-prep-ai-901/09-p901-foundry-agent": "97a2b6a08613cdfc9b2eac0ae8460cb6f5317a368975ee9ce4e3d361df62cbe8",
     "47-prep-ai-901/13-p901-content-understanding": "e7a5dfc31034182d72f238046a6d11b2b70b50f53ded966fbc0078eb67555ea8",
     "47-prep-ai-901/08-p901-foundry-sdk-chat": "38b227dbea4d00c874c083826f0c5d20361b1a02adb004479b9a9f00449cb076",
     "47-prep-ai-901/10-p901-text-analysis-app": "e7124d6fa27156e54f6347e64c61f2bbd71a3670bc2bbe478cd550b3eba2783b",

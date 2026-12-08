@@ -338,7 +338,8 @@
     "40-devsecops-shared/44-dso-hadolint": "fd0259a7-8f61-42e9-aeeb-5f9dd7feb2cf",
     "40-devsecops-shared/18d-dso-demo-cve-to-priority": "bb65b4b3-e37b-42d2-a13c-886a2d93d9b1",
     "40-devsecops-shared/85d-dso-demo-front-door-dns": "af1bca18-fbe9-4fbf-afd5-87f7f3bd5dd6",
-    "40-devsecops-shared/18e-dso-demo-five-scanners": "342dd041-5610-4f4d-b047-7e97a1c7e5c2"
+    "40-devsecops-shared/18e-dso-demo-five-scanners": "342dd041-5610-4f4d-b047-7e97a1c7e5c2",
+    "40-devsecops-shared/18f-dso-demo-gate-exception": "c94ad2e7-dad4-4abe-a9e9-3cdabbd96a5c"
   },
   "articles": {},
   "files": {
@@ -478,7 +479,8 @@
     "a1dfef14-4fda-4836-ade9-d69e37c83ba4": "f42b103d27b90b8350fa5f950e2ce98484d4b208b9e4c7849fde51116e1ae850",
     "77ef6635-5bb0-42ae-98b0-b3e2f51142bb": "9c58db7515c0966a117009dc51f021b229a8a2a1d1b42ffdf006cf733e45a88f",
     "659b9278-d172-4e03-a073-6b8a9bdbc3cb": "1c83c254ba94e9a1e9c9e8fa094fc33d39692aa080c6dab1039631f9f80eadff",
-    "11544990-cfc8-46b3-88d5-59c7e568f6d6": "9bee1bc42087329ba75f848278027b33255f4c49fdca074653cb5e46195814c6"
+    "11544990-cfc8-46b3-88d5-59c7e568f6d6": "9bee1bc42087329ba75f848278027b33255f4c49fdca074653cb5e46195814c6",
+    "10a48be7-58ee-4f8a-bd17-067db71154fb": "0234cf39f62d004c9ca1442bbcc9b83ea2bcb110b35efac84b911c99d36bbe08"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
@@ -571,7 +573,9 @@
     "40-devsecops-shared/85d-dso-demo-front-door-dns#slides": "d9291a103c507d81227e86a2b83255482bbfacb4de7ab05559a801957aa17a05",
     "40-devsecops-shared/85d-dso-demo-front-door-dns#labs": "38b8f8f07f3a09a47dfc2b9ea550618c36d759d869ab5ed451a7345110c04533",
     "40-devsecops-shared/18e-dso-demo-five-scanners#slides": "19a2b100bffe452d73773b00f678c6e703f6b0415963747f759650f73a059924",
-    "40-devsecops-shared/18e-dso-demo-five-scanners#labs": "52ea665b7e3860f51a0a8b9e12a48ae7c78430f77421dd4075a054ea85282cf0"
+    "40-devsecops-shared/18e-dso-demo-five-scanners#labs": "52ea665b7e3860f51a0a8b9e12a48ae7c78430f77421dd4075a054ea85282cf0",
+    "40-devsecops-shared/18f-dso-demo-gate-exception#slides": "4603a0446657bbca1a076991869bebd9295e5f54c5077475ce511a6172f5bd1d",
+    "40-devsecops-shared/18f-dso-demo-gate-exception#labs": "0cc2d07a4100be01b5da25986f9538b1909e0c2fd3c7ee29a40a16514f0344c0"
   },
   "quizFiles": {
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
@@ -642,6 +646,7 @@
     "40-devsecops-shared/44-dso-hadolint": "7263da25ac32ae2dc7da704803fa5047a98cd747492607af8e9cb1d9d58b67eb",
     "40-devsecops-shared/18d-dso-demo-cve-to-priority": "b967094d3d7f73983b80f683b74b9f5e80687937b3de2123080c5f8f701abec3",
     "40-devsecops-shared/85d-dso-demo-front-door-dns": "ed87b1cc1c8fa74ea2a7fe286ceef63994f4363fa19737b409c4c61aec3bf66e",
-    "40-devsecops-shared/18e-dso-demo-five-scanners": "7f9d3a834685571f3b863de7065bb3fa78153b581856fa953c8495a4e0664c29"
+    "40-devsecops-shared/18e-dso-demo-five-scanners": "7f9d3a834685571f3b863de7065bb3fa78153b581856fa953c8495a4e0664c29",
+    "40-devsecops-shared/18f-dso-demo-gate-exception": "e0a81c6d349bca271c54bfb2851eb6af173a5c1b568f737552d98f6793d49835"
   }
 }

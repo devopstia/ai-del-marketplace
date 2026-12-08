@@ -63,7 +63,8 @@
     "40-devsecops-shared/22-dso-auth-sessions": "b3b354bd-2fb5-40cb-aa1b-92ecd9e1a99d",
     "40-devsecops-shared/24-dso-ai-secure-code-review": "66f2860f-5122-490d-990e-05bee3715c0b",
     "100-beginner-courses/devsecops-aws/99-continue-learning": "611d11d6-465d-4551-a306-60f8e39b5801",
-    "40-devsecops-shared/18e-dso-demo-five-scanners": "e5e527c2-f7be-44bc-81ed-35eb668ea50e"
+    "40-devsecops-shared/18e-dso-demo-five-scanners": "e5e527c2-f7be-44bc-81ed-35eb668ea50e",
+    "40-devsecops-shared/18f-dso-demo-gate-exception": "1e37698d-c238-4f0c-8b39-3131985ac0f7"
   },
   "articles": {},
   "files": {
@@ -106,7 +107,8 @@
     "2162b325-e302-440e-b753-b29f89b0094c": "9776eb0bede5e672f6b576e870ae7f241cca58c80f39bbbe92a1bd82df37e0bb",
     "c98073b1-dc09-49e3-bb98-823177ecc2f6": "aa2a4d7e021389c5b24e91f70c2f996126e33a7f48202fffca43609a626b01da",
     "a0ddddbe-8316-4129-a322-4e4a56b4bf24": "3f84af141d02ccfe27ab9d15ec05bfce334f502cbdc7c809b1935df9ae4ba091",
-    "11544990-cfc8-46b3-88d5-59c7e568f6d6": "9bee1bc42087329ba75f848278027b33255f4c49fdca074653cb5e46195814c6"
+    "11544990-cfc8-46b3-88d5-59c7e568f6d6": "9bee1bc42087329ba75f848278027b33255f4c49fdca074653cb5e46195814c6",
+    "10a48be7-58ee-4f8a-bd17-067db71154fb": "0234cf39f62d004c9ca1442bbcc9b83ea2bcb110b35efac84b911c99d36bbe08"
   },
   "resources": {
     "40-devsecops-shared/01-dso-meet-shopstack#slides": "1f82f99a12a7489a916d0c7cf89041ffd861e9221f0bca398c2b540165f8ebec",
@@ -146,7 +148,9 @@
     "40-devsecops-shared/24-dso-ai-secure-code-review#labs": "c6b30826aac49045f9338f253f3d238f568971426251465853642149d90c01de",
     "100-beginner-courses/devsecops-aws/99-continue-learning#slides": "7c54c8082518da3421aba85f48793f83df766fa6968cff01bc7fb58ff1494a7a",
     "40-devsecops-shared/18e-dso-demo-five-scanners#slides": "19a2b100bffe452d73773b00f678c6e703f6b0415963747f759650f73a059924",
-    "40-devsecops-shared/18e-dso-demo-five-scanners#labs": "52ea665b7e3860f51a0a8b9e12a48ae7c78430f77421dd4075a054ea85282cf0"
+    "40-devsecops-shared/18e-dso-demo-five-scanners#labs": "52ea665b7e3860f51a0a8b9e12a48ae7c78430f77421dd4075a054ea85282cf0",
+    "40-devsecops-shared/18f-dso-demo-gate-exception#slides": "4603a0446657bbca1a076991869bebd9295e5f54c5077475ce511a6172f5bd1d",
+    "40-devsecops-shared/18f-dso-demo-gate-exception#labs": "0cc2d07a4100be01b5da25986f9538b1909e0c2fd3c7ee29a40a16514f0344c0"
   },
   "quizFiles": {
     "40-devsecops-shared/01-dso-meet-shopstack": "ad4b4d73701b69bf61c265587d4dc552b2ccebd552582c335023d40e4bb64afd",
@@ -173,6 +177,7 @@
     "40-devsecops-shared/22-dso-auth-sessions": "13e3be03dbed6f3d55e3f73c2a3208fc2fa494e8fa542f5258788d2d5202dee3",
     "40-devsecops-shared/24-dso-ai-secure-code-review": "a824c163e79c2706289a41e093232335db27f83bb3016e332fefc4fd5bb4dd35",
     "100-beginner-courses/devsecops-aws/99-continue-learning": "800e14d95a006908f26cee6eb6c0d7d7eded24275f6fc31a8451aa0e19bc1911",
-    "40-devsecops-shared/18e-dso-demo-five-scanners": "7f9d3a834685571f3b863de7065bb3fa78153b581856fa953c8495a4e0664c29"
+    "40-devsecops-shared/18e-dso-demo-five-scanners": "7f9d3a834685571f3b863de7065bb3fa78153b581856fa953c8495a4e0664c29",
+    "40-devsecops-shared/18f-dso-demo-gate-exception": "e0a81c6d349bca271c54bfb2851eb6af173a5c1b568f737552d98f6793d49835"
   }
 }
