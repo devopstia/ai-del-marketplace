@@ -35,6 +35,9 @@ test('PowerPoint without a PDF is a problem to fix, not something to upload', as
 test('SRT becomes WebVTT; learner-facing names are clean', () => {
   assert.equal(toVtt('﻿1\r\n00:00:01,000 --> 00:00:02,500\r\nHi\r\n'), 'WEBVTT\n\n1\n00:00:01.000 --> 00:00:02.500\nHi\n');
   assert.equal(toVtt('WEBVTT\n\nx'), 'WEBVTT\n\nx\n');
+  // R-SRT1000-SYS-1: a millisecond field of 1000 carries into the next second instead of producing an invalid cue.
+  assert.equal(toVtt('1\n00:05:17,500 --> 00:05:18,1000\nEnd\n'), 'WEBVTT\n\n1\n00:05:17.500 --> 00:05:19.000\nEnd\n');
+  assert.equal(toVtt('1\n00:59:59,1000 --> 01:00:01,000\nX\n'), 'WEBVTT\n\n1\n01:00:00.000 --> 01:00:01.000\nX\n');
   assert.equal(slug('Errors, retries and debugging'), 'errors-retries-and-debugging');
 });
 

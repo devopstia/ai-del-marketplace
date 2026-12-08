@@ -32,8 +32,16 @@ export const isVideo = (file: string) => contentTypeOf(file).startsWith('video/'
 export function toVtt(text: string): string {
   const t = text.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n').trim();
   if (t.startsWith('WEBVTT')) return t + '\n';
-  const body = t.replace(/(\d{2}:\d{2}:\d{2}),(\d{3})/g, '$1.$2');
+  const body = t.replace(/(\d{2}):(\d{2}):(\d{2}),(\d{3,4})/g, (_m, h, m, s, ms) => vttTime(+h, +m, +s, +ms));
   return `WEBVTT\n\n${body}\n`;
+}
+
+/** One SRT time as a WebVTT time. Carries an out-of-range millisecond field ("00:05:18,1000" from older caption builds,
+ *  R-SRT1000-SYS-1) into the next second, so no cue is dropped by the player. */
+export function vttTime(h: number, m: number, s: number, ms: number): string {
+  const total = ((h * 60 + m) * 60 + s) * 1000 + ms;
+  const p = (n: number, w = 2) => String(n).padStart(w, '0');
+  return `${p(Math.floor(total / 3600000))}:${p(Math.floor(total / 60000) % 60)}:${p(Math.floor(total / 1000) % 60)}.${p(total % 1000, 3)}`;
 }
 
 export interface UploadProgress { file: string; partNumber: number; partCount: number }
