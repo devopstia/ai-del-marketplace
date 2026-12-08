@@ -36,7 +36,6 @@
           "title": "Welcome: what you will understand by the end",
           "summary": "A short, animated tour of the course: how AI learns, how a language model writes an answer, and what tokens and context mean, how lessons and quizzes work, and where it leads.",
           "short": "Welcome",
-          "planned": true,
           "role": "intro",
           "preview": true
         },
