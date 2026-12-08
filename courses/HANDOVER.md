@@ -16,6 +16,16 @@ in a chat or a context window.
 5. **Before you stop:** update `COURSE_STATUS.md`, the request statuses, `LESSONS_LEARNED.md`; commit; say in your final
    message what is waiting and on whom.
 
+## Now (2026-12-08): new courses, and the standard for every new first video
+- **New courses planned:** 7 free AI tool courses (`courses/free-ai/build_tool_plans.py`, CR-1417…1485; AI code editor parked) and
+  12 paid beginner courses (`courses/beginners/build_plans.py`, CR-1486…1549; titles say "for Beginners"; the seven "<Tech> for
+  Beginners" reuse their full course's lessons). All Coming soon.
+- **Every NEW trailer, cover video and welcome follows AGENTS rule 52 / COURSE_STANDARD §4a "Visual standard for new
+  introductions":** animation-led storytelling, never a screenshot tour, any screenshot whole and readable (never cut off),
+  visuals in sync with the words, value and outcomes clear, American English with AI = A-I and AWS = A-W-S. Existing intros are
+  kept unchanged. Older videos' pronunciation is being ASSESSED only (owner 2026-12-08): nothing is re-voiced until the owner
+  approves the recommendations.
+
 ## Now (2026-11-28): AI for Everyone, free courses for absolute beginners
 - Eight free courses (0 optional warm-up, 1–3 core path, 4–7 electives), 67 lessons, about 5.6 h; plan, folders and the
   reuse map in `courses/ai-for-everyone/AI_FOR_EVERYONE_PLAN.md`; requests CR-600–CR-682; plans `courses/aie-*/plan.json`
