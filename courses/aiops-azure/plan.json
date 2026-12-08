@@ -580,7 +580,7 @@
           "title": "Hands-on: an agent registry and its quarterly review",
           "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
           "short": "an agent registry and its quarterly review",
-          "planned": true
+          "planned": false
         }
       ]
     },
