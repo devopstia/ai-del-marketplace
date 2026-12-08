@@ -1,0 +1,23 @@
+{
+  "sections": {
+    "Copilot every day": "d78afc3c-65c3-46db-8324-c80e2af6f7aa",
+    "Getting things done": "c0c084cf-250f-42b0-8544-6bb60f88f05b",
+    "Safe use": "0ef8a784-a8b4-4b52-ac41-f533aedfd37f"
+  },
+  "lessons": {
+    "95-free-copilot/00-fcp-welcome": "6906f5bd-a5aa-4a55-9c95-58f31af7045a",
+    "95-free-copilot/01-fcp-one-app": "6357bf50-9daa-42e0-b3e6-b9067c604948",
+    "95-free-copilot/02-fcp-first-chat": "c993c0af-a80b-4304-904f-25498a820a93",
+    "95-free-copilot/03-fcp-voice-vision": "70697745-8724-4a94-bcd8-723b2f4e1b3e",
+    "95-free-copilot/04-fcp-images": "15535baa-ddee-4820-b786-99151700dcfd",
+    "95-free-copilot/05-fcp-files": "49a4d021-559c-4cd7-83ae-c499cde16820",
+    "95-free-copilot/06-fcp-edge": "6a74abe1-8f79-4c9b-bf35-8a8b31f56c10",
+    "95-free-copilot/07-fcp-office-apps": "0d5ef538-24e4-4506-b6b8-6c6efdedb4e2",
+    "95-free-copilot/08-fcp-privacy": "52a77984-201f-4e3b-ad87-933c4b876964",
+    "95-free-copilot/99-fcp-continue-learning": "71131012-78a8-4a58-9ae9-4eab2c7ac4ab"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "659b7714-5934-4b10-b1ee-80af5f15a312"
+}

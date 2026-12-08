@@ -1,0 +1,32 @@
+{
+  "sections": {
+    "Your AI toolkit": "478f175e-9334-4d43-b624-f4aa7346aefc",
+    "Project 1: a researched report": "800e9c23-566b-468a-9845-8646c7977133",
+    "Project 2: numbers that tell a story": "6f669a91-d28c-43c9-b375-8efc66f1cfec",
+    "Project 3: present it": "94c6e82e-9090-46e1-82fd-e3ed3bddb449",
+    "Project 4: meetings and email": "c1a76b5b-7113-4cd8-b5e8-1f8fa3fe2111",
+    "Make it a habit": "bf0e5dde-c7b0-45e0-84cb-f2271832800c"
+  },
+  "lessons": {
+    "101-ai-at-work/00-aw-welcome": "84c51242-70a5-4a08-830b-0292e2f03cf8",
+    "101-ai-at-work/01-aw-toolkit": "32e8b7b7-59f7-4d46-831d-a2fa3c40a3c2",
+    "101-ai-at-work/02-aw-safe-habits": "b8673b4c-6519-4840-939d-378041c6570e",
+    "101-ai-at-work/03-aw-research": "b8bd2be2-8376-47b6-8bb5-98ca670f6223",
+    "101-ai-at-work/04-aw-notebook": "9e896054-f423-40a4-b5de-5bbfe207a831",
+    "101-ai-at-work/05-aw-write-report": "40e6765f-0a08-4d45-baa7-5b05c2603b7b",
+    "101-ai-at-work/06-aw-spreadsheet": "21498b5f-604b-4277-8a91-63760fe2dff9",
+    "101-ai-at-work/07-aw-charts-summary": "b2781b79-0276-489e-ba42-eb99e9836b32",
+    "101-ai-at-work/08-aw-slides": "00ada2af-fe2a-484f-8a58-22fef9de899c",
+    "101-ai-at-work/09-aw-rehearse": "9b469a11-d254-4ef2-890a-5620c0312108",
+    "101-ai-at-work/10-aw-meetings": "330f4401-25a6-4de1-99ab-f9cd15b5a8d7",
+    "101-ai-at-work/11-aw-email-week": "01a638bd-9da5-4e1f-90e9-fed7742b17a8",
+    "101-ai-at-work/12-aw-template-library": "b0440f02-1aa0-44df-98c1-2b8abff8c31d",
+    "101-ai-at-work/13-aw-weekly-routine": "a9273829-f97f-4a87-ba12-5abc2a602ea5",
+    "101-ai-at-work/14-aw-final-project": "614d8309-d731-41d8-b766-8cd38cd4da03",
+    "101-ai-at-work/99-aw-continue-learning": "afbb886e-44d3-4ef9-80e8-e789be46638e"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "b71a0ca9-3bcb-4e8b-a79f-d20950d8f348"
+}

@@ -1,0 +1,29 @@
+{
+  "sections": {
+    "Your private AI lab": "5a98dbb7-08f4-4172-a8d3-4be4084da601",
+    "Build with it": "b0577fe5-3133-42ae-820f-2a6f875e8216",
+    "Share and improve it": "3e28871b-f47f-4b5b-8380-ab9d79f4f9bb",
+    "Run it responsibly": "07a6452c-c8a7-4a3e-afa5-eabc0e67085b"
+  },
+  "lessons": {
+    "102-private-ai/00-pai-welcome": "460cc78a-f0eb-49ec-8f83-90d46fea3e02",
+    "102-private-ai/01-pai-lab-setup": "98245a82-1c43-48a0-a8ab-847498ebc915",
+    "102-private-ai/02-pai-compare-models": "ecb3004e-4ae1-460c-bf11-f6c8984f813f",
+    "102-private-ai/03-pai-system-prompts": "34c7db3f-e41b-44ab-a3ea-d4c67ea0332a",
+    "102-private-ai/04-pai-document-assistant": "28675e96-8679-4977-93f1-e9d68a6d3351",
+    "102-private-ai/05-pai-python-qa": "df646a50-0fb3-47c7-b1b2-0375f275bbcc",
+    "102-private-ai/06-pai-web-app": "9d3d2e52-05ba-4f70-95f2-5e4d4e318f78",
+    "102-private-ai/07-pai-docker": "62b664e0-c425-4efe-88be-4ea3291f1250",
+    "102-private-ai/08-pai-share-network": "b5a29e95-4b59-41af-b38e-bb7f18c89e82",
+    "102-private-ai/09-pai-customise": "68e9bb68-8016-40e0-b6e6-bb96ec941ed5",
+    "102-private-ai/10-pai-vision-speech": "d385fc19-4699-49d5-abaf-764f188536a6",
+    "102-private-ai/11-pai-evaluate": "a2703d83-2e19-478c-809f-310855e6ef64",
+    "102-private-ai/12-pai-licences-security": "f30225fb-c937-4c0c-9f63-2aceb97c6096",
+    "102-private-ai/13-pai-final-project": "d268c044-95cb-481e-afe6-4086dc79db29",
+    "102-private-ai/99-pai-continue-learning": "cd575597-21fd-410e-8a5b-1c336942bf9c"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "5925b21c-acbd-4222-a9dd-d036d38eaab1"
+}

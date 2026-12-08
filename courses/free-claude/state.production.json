@@ -1,0 +1,23 @@
+{
+  "sections": {
+    "Getting started": "39d0e700-bdf2-4a68-b5a1-5a95c207fc6c",
+    "Documents and numbers": "34d51a89-2d1d-443f-8281-d1dbd30cbafd",
+    "Work smarter, safely": "a6e6371c-102d-48fd-a16e-b58b10c2c9a9"
+  },
+  "lessons": {
+    "97-free-claude/00-fcl-welcome": "3de6b896-d1c1-4ecb-88b1-c78686c746e5",
+    "97-free-claude/01-fcl-sign-up-privacy": "7b105273-bfbe-4fb6-a57b-4f59376a9d42",
+    "97-free-claude/02-fcl-emails-letters": "6f53ee3a-0a57-40f9-acf3-c721f51da074",
+    "97-free-claude/03-fcl-long-documents": "0e5a035a-fb02-4311-8e78-405476c2e866",
+    "97-free-claude/04-fcl-spreadsheet": "764e50c7-bc75-40bf-9862-533066885d00",
+    "97-free-claude/05-fcl-make-documents": "c2f34bbe-c52c-4f04-8185-0191ce09e9d2",
+    "97-free-claude/06-fcl-projects-memory": "ac386c6d-0585-450c-8a70-11561384f19c",
+    "97-free-claude/07-fcl-search-check": "fffa27f3-302d-4b04-bf98-d9fe60d319e4",
+    "97-free-claude/08-fcl-voice-phone": "b5c4a212-cf82-4c0a-b4b9-c7cd05db2145",
+    "97-free-claude/99-fcl-continue-learning": "3e995024-28ab-4e26-baef-5c11df42bd6a"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "5e151fcf-789b-4333-9a24-a5e740048ed9"
+}

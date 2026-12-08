@@ -1,0 +1,23 @@
+{
+  "sections": {
+    "What Muse is": "4c9e1840-7893-4fe5-90e9-25fdadc7b394",
+    "The personal agent": "aa9d573b-5c66-4850-8b95-afb6e4ee3b9e",
+    "Choosing well": "b79b9779-7872-43b3-b937-66c136172576"
+  },
+  "lessons": {
+    "98-free-meta-muse/00-fmu-welcome": "bc792bc0-82ca-497f-b07f-47b323f90210",
+    "98-free-meta-muse/01-fmu-two-things": "ee239dd7-1ec8-4d5f-b79e-81b725df8666",
+    "98-free-meta-muse/02-fmu-the-models": "bbd35e4a-b661-493c-852c-9d2ee6995c0f",
+    "98-free-meta-muse/03-fmu-first-conversation": "f9b8f746-e2bb-4948-aa12-2cc0bbb4e1ae",
+    "98-free-meta-muse/04-fmu-how-agents-work": "8f08ce02-f63d-4f61-8fd0-4c0762fbf98d",
+    "98-free-meta-muse/05-fmu-agent-demo": "14eb05f3-2ad5-4e0c-98cb-6cb34cdbff1d",
+    "98-free-meta-muse/06-fmu-stay-in-control": "fd555a06-2b87-42f2-b80b-74a0acbee441",
+    "98-free-meta-muse/07-fmu-open-models": "c082f25c-85bd-4858-adb6-401def4e5c9d",
+    "98-free-meta-muse/08-fmu-choose-assistant": "2ffa0355-af9f-4264-b212-4faf1a537c03",
+    "98-free-meta-muse/99-fmu-continue-learning": "b3997de4-e7a0-4abb-85a3-8a5a1dee5118"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "674c9b0d-bb83-4106-aff0-55b4cb9ffdcc"
+}

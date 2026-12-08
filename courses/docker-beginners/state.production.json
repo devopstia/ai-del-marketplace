@@ -1,0 +1,39 @@
+{
+  "sections": {
+    "Welcome and your Docker lab": "6f672963-a4b3-42f9-92a2-d4a3ac17e96f",
+    "Container foundations": "426fe6e4-354a-4c2b-9120-5d120f9ca82d",
+    "The Docker CLI, day to day": "9b54d6e4-2760-462f-978e-9a3af8e969b5",
+    "Images and layers": "68dbaaf1-4d2b-45a0-83a6-518d1c3c1885",
+    "Writing Dockerfiles": "d59097ce-1890-4eed-9e89-d5d0874ee6fb"
+  },
+  "lessons": {
+    "100-beginner-courses/docker/00-welcome": "f2bb13db-45a3-4702-af99-88842c9d58da",
+    "53-docker/01-dk-lab-setup": "5888dc53-599f-44eb-abcc-2daa96b4d0e4",
+    "53-docker/02-dk-course-app": "2a754751-5bb9-4f6c-bf36-d730be4f2954",
+    "53-docker/03-dk-ai-safely": "589c3010-c943-4b9e-973a-b3162712a28d",
+    "53-docker/04-dk-why-containers": "610a327a-f5fe-409f-b5b1-565c8b613098",
+    "53-docker/05-dk-process-vs-container": "e4be985f-7364-4f1d-8fba-e1243a72ba47",
+    "53-docker/06-dk-containers-vs-vms": "c71692df-6854-4d4d-b3bb-1f894c8bf245",
+    "53-docker/07-dk-first-container": "0c0eb4f2-9727-49d7-829a-6fd5291e83d3",
+    "53-docker/08-dk-lifecycle-exit-codes": "d3da59d8-67ff-49f7-94c0-b313f21094cd",
+    "53-docker/09-dk-cli-contexts": "63e3fa1c-6e13-41bd-93d3-2ae84fe252f8",
+    "53-docker/10-dk-manage-containers": "5d611968-f1cf-4dd9-9299-47ac39d994c4",
+    "53-docker/11-dk-logs-exec-inspect": "ac8dcc8a-fca4-420c-b7b0-c35cd2afce2d",
+    "53-docker/12-dk-cleanup-disk": "468f4ec5-139e-4512-8cc2-9377c3b296d9",
+    "53-docker/13-dk-what-is-an-image": "3858c6c8-eba0-4ad8-bd6a-517a87e20961",
+    "53-docker/14-dk-tags-digests": "c53fc14e-852b-436c-b739-77932726f7b5",
+    "53-docker/15-dk-base-images": "70e88af0-0770-4a65-b276-ade97a46509c",
+    "53-docker/16-dk-first-dockerfile": "8bd7c87d-a530-4ed5-aaa6-70f830d047a4",
+    "53-docker/17-dk-dockerfile-instructions": "a5193001-0461-46e3-9a6f-0cd5df3d6407",
+    "53-docker/18-dk-entrypoint-cmd-signals": "9dc026c4-2b52-4d44-8778-b4a6f793081c",
+    "53-docker/19-dk-build-context": "1f92d7f9-e85d-4756-a71f-7e8f15c18d69",
+    "53-docker/20-dk-nonroot-healthcheck": "98c3e319-ea68-4600-a7f5-32d66e73f23f",
+    "53-docker/21-dk-build-cache": "952828d3-9e74-42c2-b06b-09bbee2743fe",
+    "53-docker/22-dk-ai-review-dockerfile": "7b16addd-7b07-42a6-9b8f-1a7b42cf8cbb",
+    "100-beginner-courses/docker/99-continue-learning": "e959e6d1-f5a0-406b-a9c1-64a54c6315bb"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "00966760-d9b2-40e5-a54d-cae3fdd2b8f9"
+}

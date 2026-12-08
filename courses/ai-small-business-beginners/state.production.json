@@ -1,0 +1,29 @@
+{
+  "sections": {
+    "Your brand": "5b83dc6f-bb42-4236-8bdb-52043aace0d0",
+    "Marketing": "fd223e76-36e9-4acf-be7c-a2a0a39a511c",
+    "Customers": "7eacc14a-9b1f-44b6-8921-badb48c65c36",
+    "Work smarter": "e78891f9-c705-4320-847c-7fd33f69fda8"
+  },
+  "lessons": {
+    "103-ai-small-business/00-asb-welcome": "2799ac93-3a1e-49df-88d6-1be0fd2b5ba0",
+    "103-ai-small-business/01-asb-one-page-plan": "27a53d38-e683-4acb-89a5-0703e9b77927",
+    "103-ai-small-business/02-asb-brand-kit": "a2acf20c-70ab-4cc7-841a-b4476393d75f",
+    "103-ai-small-business/03-asb-month-of-posts": "d6beea98-dd8e-4388-80ed-bef17cbed3e8",
+    "103-ai-small-business/04-asb-flyers-menus": "869a78d9-2f6b-44db-82de-75db223d1261",
+    "103-ai-small-business/05-asb-product-photos": "f3fb1bdf-d21b-489e-baee-fc8870bad402",
+    "103-ai-small-business/06-asb-promo-slides": "0e1dfa7b-de3f-46ed-a2be-63bc32fa50ec",
+    "103-ai-small-business/07-asb-customer-replies": "9add7c16-24b5-4388-baac-2e8aa05d5403",
+    "103-ai-small-business/08-asb-faq-answer-bank": "47c8ec56-9a80-4ede-920d-114c0f62aa1e",
+    "103-ai-small-business/09-asb-quotes-reminders": "b21599ee-4444-4a53-8abf-2e992c0b95b5",
+    "103-ai-small-business/10-asb-website-text": "61815437-1dee-4d62-93b2-54c8dc342233",
+    "103-ai-small-business/11-asb-automate-one-task": "23efcdaf-2719-4f3c-8ded-49824ab90efb",
+    "103-ai-small-business/12-asb-pay-or-free": "4701fef9-3ea0-4369-a0d5-99efd130ff21",
+    "103-ai-small-business/13-asb-launch-kit": "7fc940ff-ad68-4ed8-a7b1-8aade67d0839",
+    "103-ai-small-business/99-asb-continue-learning": "f156e0cf-43ae-4f4b-91c2-135c74d965b7"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "b522d7e1-61ee-4118-9606-09e413d94d19"
+}

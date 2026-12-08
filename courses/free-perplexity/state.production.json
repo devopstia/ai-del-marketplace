@@ -1,0 +1,21 @@
+{
+  "sections": {
+    "Search that shows its sources": "18b0c7c6-62e5-4c89-a21a-a9a9bcb4a60e",
+    "Check before you trust": "9a708ddf-1e66-484f-9f1e-7740d76fbe08"
+  },
+  "lessons": {
+    "94-free-perplexity/00-fpx-welcome": "b8cbbb22-4a4e-4341-bf7c-fc11e2096c85",
+    "94-free-perplexity/01-fpx-search-vs-chat": "1d27e598-508b-4312-98fc-5b29f36bf7a8",
+    "94-free-perplexity/02-fpx-first-search": "e7d66d35-7aef-44cd-b002-2c3c6ec5add1",
+    "94-free-perplexity/03-fpx-read-sources": "ae944531-754a-4f76-b4cb-903a24ef115b",
+    "94-free-perplexity/04-fpx-follow-ups-focus": "68dc7ea3-1bb1-41e8-aa8d-a28c6bb965d4",
+    "94-free-perplexity/05-fpx-fact-check": "6815dfae-569e-46f1-8feb-096973b69c83",
+    "94-free-perplexity/06-fpx-files-spaces": "49dedf6a-310c-4282-b2b4-cf0d39414846",
+    "94-free-perplexity/07-fpx-comet-browser": "e93a5f1b-d1f4-4ccd-9169-029fbf87ffdd",
+    "94-free-perplexity/99-fpx-continue-learning": "b5be0de3-bc39-47f4-b019-53381d08e8a4"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "4e880a27-1afb-4a96-8f7c-f43389a6033e"
+}

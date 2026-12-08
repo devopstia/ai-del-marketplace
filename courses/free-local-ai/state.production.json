@@ -1,0 +1,23 @@
+{
+  "sections": {
+    "Why local AI": "15dc7df3-ebd2-4b8b-a7a2-49240253c5fe",
+    "Hands-on": "e5ca1cd6-9369-42d4-a431-937faa233ffe",
+    "Going further, safely": "26ffde0c-48f4-49c0-b7f3-b93139eae18d"
+  },
+  "lessons": {
+    "99-free-local-ai/00-flo-welcome": "be591d16-e697-4c0c-989c-7d99dace655f",
+    "99-free-local-ai/01-flo-why-local": "b77f8fee-7eb4-4b99-9275-e36e7df6421f",
+    "99-free-local-ai/02-flo-model-sizes": "5ae16914-0a53-4d3c-bacb-581edb123b9b",
+    "99-free-local-ai/03-flo-lm-studio": "dd4a29a1-f80c-4098-8f18-5a5bb293265a",
+    "99-free-local-ai/04-flo-ollama": "2b6d65aa-a57d-4f64-a03a-531c6a51a38c",
+    "99-free-local-ai/05-flo-other-models": "712e9c87-6729-4c58-ad0f-dccf6a58d9d8",
+    "99-free-local-ai/06-flo-your-documents": "a4733da9-6302-4507-8142-0fab75c44eb6",
+    "99-free-local-ai/07-flo-local-api": "bc8ad0ad-2fa4-47ad-98db-4a2a6fef82ec",
+    "99-free-local-ai/08-flo-safe-downloads": "40d9497d-90fd-4656-8df2-f436b9395596",
+    "99-free-local-ai/99-flo-continue-learning": "05407788-2606-496f-b787-1b442355b1fc"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "9b209de5-3980-43d3-b772-1f5fcd205cf5"
+}

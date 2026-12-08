@@ -1,0 +1,23 @@
+{
+  "sections": {
+    "Your research assistant": "cf77c904-ebb2-4b92-833e-1658c6a9b53d",
+    "Study and create": "fbf58ff1-3e74-4cbb-a59f-2edf17213f19",
+    "Safe and smart": "d8a7dbe9-93b9-4c4e-96b3-1f51dffe16c2"
+  },
+  "lessons": {
+    "93-free-gemini-notebook/00-fgn-welcome": "4af0515a-c1bb-4cfc-997d-3374fba91a0a",
+    "93-free-gemini-notebook/01-fgn-what-it-is": "d1573e9c-4ed1-4c2c-8ea0-ad20345b7e66",
+    "93-free-gemini-notebook/02-fgn-first-notebook": "db23d8b7-76a4-4b64-acd0-740885a26680",
+    "93-free-gemini-notebook/03-fgn-ask-and-check": "790198ee-af2b-4540-8f6a-9c4e8e4f5412",
+    "93-free-gemini-notebook/04-fgn-audio-overviews": "2c81255d-a104-4fb1-bc57-fafdcb9d9628",
+    "93-free-gemini-notebook/05-fgn-study-tools": "e13d8cf7-da2d-4996-b301-889821e7fccb",
+    "93-free-gemini-notebook/06-fgn-reports-slides-video": "70763d40-c682-4a21-90f9-3b64b867cbb9",
+    "93-free-gemini-notebook/07-fgn-gemini-app-phone": "7491feb3-f53c-4fc1-92a1-4ef248191ff4",
+    "93-free-gemini-notebook/08-fgn-privacy-limits": "ebdf349b-f90f-418e-a9ac-38e70b606f3b",
+    "93-free-gemini-notebook/99-fgn-continue-learning": "b552a92e-b672-4748-ab19-8f9f0af340dd"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "8d9b300f-2fb6-4db2-b7b6-41580283eaa3"
+}

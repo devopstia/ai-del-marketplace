@@ -1,0 +1,63 @@
+{
+  "sections": {
+    "Welcome and your Kubernetes lab": "03a1e7b9-d27c-4221-9137-89a475c86b2c",
+    "Kubernetes foundations": "dffd81fa-dbcb-4281-b5f5-a8ec8f868274",
+    "Work with clusters: kubectl, K9s and manifests": "2d3d0abd-ec97-48dc-9d9c-585582439b35",
+    "Pods": "02a27340-6c10-4b92-87d4-ac62f03d6a10",
+    "Deployments and Services": "91181420-56fe-4a90-a2ce-e25bbaff9f1c"
+  },
+  "lessons": {
+    "100-beginner-courses/kubernetes/00-welcome": "b26798a7-7142-4ce7-98af-37efaecf9f5a",
+    "52-kubernetes/01-k8s-working-safely": "cd53b138-8af5-4209-a4aa-22b762c6a6ff",
+    "52-kubernetes/02-k8s-workstation-setup": "9bbde72a-65ec-4684-bd5b-76ae72e4ca12",
+    "52-kubernetes/03-k8s-ai-assistants": "7306058d-0f26-4cc9-9393-d4d9105412bf",
+    "52-kubernetes/04-k8s-why-kubernetes": "908f6867-7ad9-4c76-8a62-2ba81a5084b7",
+    "52-kubernetes/05-k8s-container-recap": "4ce270fb-3a1e-423b-bf9b-22c752504589",
+    "52-kubernetes/06-k8s-first-website": "0d0dac56-6913-49b8-a015-df5d6dc75e2a",
+    "52-kubernetes/07-k8s-reconciliation": "173f64d4-9c75-4c96-8f07-d7d5aaefe7b4",
+    "52-kubernetes/08-k8s-architecture": "58937a9b-efcb-4d90-89ac-5e5cccc9f019",
+    "52-kubernetes/09-k8s-request-lifecycle": "592f44c8-3eb6-4a1c-a8ba-810b5dee875b",
+    "52-kubernetes/10-k8s-kubeconfig-contexts": "791d730a-562c-475d-87d6-bf895676306d",
+    "52-kubernetes/11-k8s-read-a-cluster": "082cc053-e5bc-4aea-a8bd-33430b3079e2",
+    "52-kubernetes/12-k8s-jsonpath-selectors": "03be1678-e6f8-4c57-8267-19c4cb2895f0",
+    "28-k9s/02-k9s-02-interface": "e6317d27-46fe-4398-ab0b-8aeace2f9d76",
+    "28-k9s/03-k9s-03-navigation": "b77dd2ce-c2ba-4d91-a158-2d97a9098ad7",
+    "52-kubernetes/13-k8s-yaml-manifests": "77dbf654-9508-49b4-9fe7-b584dab4ef48",
+    "52-kubernetes/14-k8s-spec-status-validate": "c4d2b678-3a8a-41bd-b433-0def99f6b2b8",
+    "52-kubernetes/19-k8s-pods": "33023cff-ccef-4d7d-aec3-0c8e6723ce0e",
+    "52-kubernetes/20-k8s-init-sidecars": "95ccc087-cacf-42fb-9886-24a843804cf7",
+    "52-kubernetes/21-k8s-pod-lifecycle": "6d2ebd23-2eff-4b4f-9304-542c31748c18",
+    "52-kubernetes/22-k8s-debug-pods": "a06239f3-4462-465a-8b86-6cdfa6871d07",
+    "52-kubernetes/23-k8s-deployments": "2d453895-b338-4d11-90fa-ed86be7b9d94",
+    "52-kubernetes/24-k8s-rolling-updates": "30949614-15b0-40a2-921e-fa49506b9f1f",
+    "52-kubernetes/25-k8s-services-clusterip": "4480582a-b072-4805-a3fc-02fbd95b498a",
+    "52-kubernetes/26-k8s-nodeport-loadbalancer": "3eee68b3-2bfa-4aa7-b483-8646c8734c96",
+    "52-kubernetes/27-k8s-service-no-endpoints": "9de07bce-8fea-49d1-b82b-850f41a1ad9a",
+    "100-beginner-courses/kubernetes/99-continue-learning": "155ea412-8de9-4a76-94b5-46b97dc6195b"
+  },
+  "quizzes": {
+    "28-k9s/02-k9s-02-interface": "4a03aa85-5806-4b07-9afe-b4d7977d60d2",
+    "28-k9s/03-k9s-03-navigation": "93780e14-4ae0-4376-aaee-db5bbd61cfd9"
+  },
+  "articles": {},
+  "files": {},
+  "courseId": "1448eca3-3bab-43ec-bb4b-5671591b20c5",
+  "captions": {
+    "cbaad22f-23ce-40d1-9d55-7a7eef3e6e46": "ee311076ddad51a729223137f695e66c8ac0f00c90b31c858a1c02fbf8decdee",
+    "539daf69-c0e4-49d5-89c9-175141050523": "813e6ee0a2b43e94dd11541534549023101d44cba48cc09f17e211ff3a8fb65d"
+  },
+  "resources": {
+    "28-k9s/02-k9s-02-interface#slides": "505dc77c1230edd8de565b63533871a57f609abe29dd28bf919858c9df9b977d",
+    "28-k9s/02-k9s-02-interface#labs": "fbb7230448b79efb0f188feb01ed8c259c4b5635c7123644fe1df27410b69746",
+    "28-k9s/02-k9s-02-interface#extra:K9s Essential Shortcuts (PDF, A4)": "c43b1bbcaa4139f60943634a1ca4553726bdf38515bb9cd7949337b28ce83a11",
+    "28-k9s/02-k9s-02-interface#extra:K9s Essential Shortcuts (PDF, Letter)": "4bd6c6e881feaa1405942d81a72a806d5cc881bfd1d114c020583c8d982e02ac",
+    "28-k9s/03-k9s-03-navigation#slides": "576fe26d51e82e1b773e459258d7335d662b232406ded16ef6218d01cb185a8a",
+    "28-k9s/03-k9s-03-navigation#labs": "fbb7230448b79efb0f188feb01ed8c259c4b5635c7123644fe1df27410b69746",
+    "28-k9s/03-k9s-03-navigation#extra:K9s Resource Navigation (PDF, A4)": "5785ae9462a1261122e424aabf2f5906d82810c35b5ea04d8b941051085d4a43",
+    "28-k9s/03-k9s-03-navigation#extra:K9s Resource Navigation (PDF, Letter)": "be2103939ccf8223f5e79a66e95ebbb4ac62a2b6b4d4bbf0e8864b1c602101b4"
+  },
+  "quizFiles": {
+    "28-k9s/02-k9s-02-interface": "e4b41378b66b6e3d5bd57feb1768543762322ecd36416fa246407023b6b90efa",
+    "28-k9s/03-k9s-03-navigation": "3197f935c7b246103c48db9968051f735093c2dc30a8cb1591925c35b1dc39ce"
+  }
+}

@@ -6,8 +6,8 @@
   "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
   "course": {
     "title": "Private AI for Beginners: Run and Build with Local Models on Your Computer",
-    "subtitle": "Go beyond chatting with local models: compare them, build a private document assistant, a small app on the local API, run it in Docker and share it safely with a small team. Nothing leaves your computer.",
-    "description": "Go beyond chatting with local models: compare them, build a private document assistant, a small app on the local API, run it in Docker and share it safely with a small team. Nothing leaves your computer.\n\n## Why this course\n- **Made for beginners:** 15 focused lessons, every step shown and every term explained.\n- **Quizzes with the answers explained**, and a certificate when you finish.\n- **Real projects and templates you keep.**\n\n## Who it's for\nTechnical beginners: IT staff, developers and professionals with confidential data who want private AI they control.",
+    "subtitle": "Go beyond chatting with local models: compare them, build a private document assistant and a small app, run it in Docker and share it safely with a team. Nothing leaves your computer.",
+    "description": "Go beyond chatting with local models: compare them, build a private document assistant and a small app, run it in Docker and share it safely with a team. Nothing leaves your computer.\n\n## Why this course\n- **Made for beginners:** 15 focused lessons, every step shown and every term explained.\n- **Quizzes with the answers explained**, and a certificate when you finish.\n- **Real projects and templates you keep.**\n\n## Who it's for\nTechnical beginners: IT staff, developers and professionals with confidential data who want private AI they control.",
     "level": "beginner",
     "language": "en",
     "categorySlug": "ai-foundations",

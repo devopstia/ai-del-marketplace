@@ -107,7 +107,7 @@ NEW = [
                    ("Make it a habit", [("12", "template-library", "Your prompt and template library", "Templates"), ("13", "weekly-routine", "A weekly AI routine that saves hours", "Routine"), ("14", "final-project", "Final project: a complete briefing pack", "Final project"), ("99", "continue-learning", "Continue learning: where to go next", "Continue learning")])]),
     dict(slug="private-ai-beginners", top="102-private-ai", prefix="pai", cover="blueprint-private-ai-beginners", price=4999, category="ai-foundations",
          title="Private AI for Beginners: Run and Build with Local Models on Your Computer",
-         subtitle="Go beyond chatting with local models: compare them, build a private document assistant, a small app on the local API, run it in Docker and share it safely with a small team. Nothing leaves your computer.",
+         subtitle="Go beyond chatting with local models: compare them, build a private document assistant and a small app, run it in Docker and share it safely with a team. Nothing leaves your computer.",
          who="Technical beginners: IT staff, developers and professionals with confidential data who want private AI they control.",
          objectives=["Set up a private AI lab and choose models by testing them yourself", "Build a private document assistant and a small app on the local API",
                      "Run it in Docker and share it safely on a local network", "Customise models, test their quality and keep them secure and licensed"],

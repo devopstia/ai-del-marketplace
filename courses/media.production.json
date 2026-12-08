@@ -9,7 +9,9 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "free-how-ai-works"
+        "free-how-ai-works",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -22,7 +24,9 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "free-how-ai-works"
+        "free-how-ai-works",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ]
     },
     "c97468c1536d4a6e78545dd6e489a3c9495047d5e93e881dc2e27e53db7e339f": {
@@ -34,7 +38,9 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "free-how-ai-works"
+        "free-how-ai-works",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -47,7 +53,9 @@
         "intro-ai-for-devops",
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "free-how-ai-works"
+        "free-how-ai-works",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ]
     },
     "00c4fc64969ed02d51ff297bd79c6083edf7c228a9b0abc741dee01c37d88143": {
@@ -60,7 +68,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "prep-aif-c01",
-        "free-how-ai-works"
+        "free-how-ai-works",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -74,7 +84,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "prep-aif-c01",
-        "free-how-ai-works"
+        "free-how-ai-works",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ]
     },
     "97e1d01fb12b68d3fdcfd9ae0ff3def04c44fed9fe1e4ea90597730c8b11a176": {
@@ -88,7 +100,9 @@
         "ai-for-devops-azure",
         "prep-aif-c01",
         "prep-ai-901",
-        "free-how-ai-works"
+        "free-how-ai-works",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -103,7 +117,9 @@
         "ai-for-devops-azure",
         "prep-aif-c01",
         "prep-ai-901",
-        "free-how-ai-works"
+        "free-how-ai-works",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ]
     },
     "c91ce9dae9816d8544d027689fcdba540cdc6ea5697f596be92994233b1bf496": {
@@ -182,7 +198,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -194,7 +212,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ]
     },
     "ffdaf9cd2a0aefb59aa94e91865fa8a274ab1521cfc752201565921486d8fe86": {
@@ -207,7 +227,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "prep-ai-901",
-        "free-how-ai-works"
+        "free-how-ai-works",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -221,7 +243,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "prep-ai-901",
-        "free-how-ai-works"
+        "free-how-ai-works",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ]
     },
     "c00d39d1271d8c1fd4cd11343411ebb3a641c95f4380c13cf23204e3b1844604": {
@@ -236,7 +260,9 @@
         "prep-aif-c01",
         "prep-ai-901",
         "free-how-ai-works",
-        "free-prompt-starter"
+        "free-prompt-starter",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -252,7 +278,9 @@
         "prep-aif-c01",
         "prep-ai-901",
         "free-how-ai-works",
-        "free-prompt-starter"
+        "free-prompt-starter",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ]
     },
     "f02a2341cf282519535d498c57ef25db59a813d9190092e29bd59d251f982576": {
@@ -266,7 +294,9 @@
         "ai-for-devops-azure",
         "prep-aif-c01",
         "free-rag-explained",
-        "free-how-ai-works"
+        "free-how-ai-works",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -281,7 +311,9 @@
         "ai-for-devops-azure",
         "prep-aif-c01",
         "free-rag-explained",
-        "free-how-ai-works"
+        "free-how-ai-works",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ]
     },
     "c398f47c5db0028390b50992899d503b421b39d683bc63ac5dd1f12399f2bd0a": {
@@ -398,7 +430,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -410,7 +444,9 @@
       "courses": [
         "intro-ai-for-devops",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ]
     },
     "4d4f9dab231e27397375f9dd3540fb39262c5a1c7f1589e61fa2d766cc4542c8": {
@@ -562,7 +598,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "prep-aif-c01",
-        "prep-ai-901"
+        "prep-ai-901",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -576,7 +614,9 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "prep-aif-c01",
-        "prep-ai-901"
+        "prep-ai-901",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ]
     },
     "0bce3cd22cf820bbc83f34de60541b94a1e3d63a28b3cbe7e86d76393d00d91e": {
@@ -749,7 +789,9 @@
         "agents-cli",
         "bash-python-automation-masterclass",
         "free-prompt-starter",
-        "free-ai-md-files"
+        "free-ai-md-files",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -765,7 +807,9 @@
         "agents-cli",
         "bash-python-automation-masterclass",
         "free-prompt-starter",
-        "free-ai-md-files"
+        "free-ai-md-files",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ]
     },
     "bbe8ccf0d19672d25d780568daa34ef4f54c0a3ee7166665db475ef58a87caff": {
@@ -776,7 +820,9 @@
       "courses": [
         "vscode-masterclass",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -788,7 +834,9 @@
       "courses": [
         "vscode-masterclass",
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ]
     },
     "c0198710f201711eb793dda1d2585246406a6f67cb1e646497709b52e06a8a2c": {
@@ -813,7 +861,9 @@
         "ai-for-devops-azure",
         "agents-cli",
         "kubernetes-masterclass",
-        "bash-python-automation-masterclass"
+        "bash-python-automation-masterclass",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -828,7 +878,9 @@
         "ai-for-devops-azure",
         "agents-cli",
         "kubernetes-masterclass",
-        "bash-python-automation-masterclass"
+        "bash-python-automation-masterclass",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ]
     },
     "af3f61053582393e0ff75343bc66275d5732968e4de558582dd97ad0171104cc": {
@@ -842,7 +894,9 @@
         "ai-for-devops-azure",
         "agents-cli",
         "kubernetes-masterclass",
-        "bash-python-automation-masterclass"
+        "bash-python-automation-masterclass",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ]
     },
     "93b5668cfc2fcb517143d14aad42b900527403f3b1b39ff8ef2181574fb0fb92": {
@@ -852,7 +906,8 @@
       "at": "2026-11-27T06:53:28.943Z",
       "courses": [
         "ai-for-devops-aws",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "ai-devops-aws-beginners"
       ],
       "status": "ready"
     },
@@ -863,7 +918,8 @@
       "at": "2026-11-27T06:53:29.985Z",
       "courses": [
         "ai-for-devops-aws",
-        "prep-aif-c01"
+        "prep-aif-c01",
+        "ai-devops-aws-beginners"
       ]
     },
     "fdc7804478e1ed6ab2fde66e33c34cbd8f5d85073e150f3c2ff27eb334f8dabe": {
@@ -874,7 +930,8 @@
       "courses": [
         "ai-for-devops-aws",
         "prep-aif-c01",
-        "cloud-engineering-aws"
+        "cloud-engineering-aws",
+        "ai-devops-aws-beginners"
       ],
       "status": "ready"
     },
@@ -886,7 +943,8 @@
       "courses": [
         "ai-for-devops-aws",
         "prep-aif-c01",
-        "cloud-engineering-aws"
+        "cloud-engineering-aws",
+        "ai-devops-aws-beginners"
       ]
     },
     "da4ebfdd6b9f1905edfa2b7f968f1a36f3af10cec90ab65cb1ea806003bb0c51": {
@@ -926,7 +984,9 @@
         "ai-for-devops-aws",
         "devsecops-aws",
         "aiops-aws",
-        "cloud-engineering-aws"
+        "cloud-engineering-aws",
+        "ai-devops-aws-beginners",
+        "llmops-beginners"
       ],
       "status": "ready"
     },
@@ -939,7 +999,9 @@
         "ai-for-devops-aws",
         "devsecops-aws",
         "aiops-aws",
-        "cloud-engineering-aws"
+        "cloud-engineering-aws",
+        "ai-devops-aws-beginners",
+        "llmops-beginners"
       ]
     },
     "871bac1694932b57dcd1a88918ada2d0d79429313926ce34d7af6f8c3c2e12e6": {
@@ -951,7 +1013,9 @@
         "ai-for-devops-aws",
         "devsecops-aws",
         "aiops-aws",
-        "cloud-engineering-aws"
+        "cloud-engineering-aws",
+        "ai-devops-aws-beginners",
+        "llmops-beginners"
       ]
     },
     "99cb778d22e858d5badcde698e3e671a4dc76359951fa891d4008d7d2ece3bd0": {
@@ -1247,7 +1311,8 @@
         "ai-for-devops-azure",
         "aiops-aws",
         "aiops-azure",
-        "free-ai-in-production"
+        "free-ai-in-production",
+        "llmops-beginners"
       ],
       "status": "ready"
     },
@@ -1261,7 +1326,8 @@
         "ai-for-devops-azure",
         "aiops-aws",
         "aiops-azure",
-        "free-ai-in-production"
+        "free-ai-in-production",
+        "llmops-beginners"
       ]
     },
     "bbcfb3687adea99fcb52d59f206afa4c85d412483dc048c6a81a8e0811963c78": {
@@ -1274,7 +1340,8 @@
         "ai-for-devops-azure",
         "aiops-aws",
         "aiops-azure",
-        "free-rag-explained"
+        "free-rag-explained",
+        "llmops-beginners"
       ],
       "status": "ready"
     },
@@ -1288,7 +1355,8 @@
         "ai-for-devops-azure",
         "aiops-aws",
         "aiops-azure",
-        "free-rag-explained"
+        "free-rag-explained",
+        "llmops-beginners"
       ]
     },
     "bcf79e95b624063084e39f151e51558bcdbd8affd5d4c72ab5fc69a1430a0adc": {
@@ -1297,7 +1365,8 @@
       "name": "the-azure-ai-services-map.mp4",
       "at": "2026-11-27T06:59:35.638Z",
       "courses": [
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "ai-devops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -1307,7 +1376,8 @@
       "name": "the-azure-ai-services-map-slides.pdf",
       "at": "2026-11-27T06:59:36.599Z",
       "courses": [
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "ai-devops-azure-beginners"
       ]
     },
     "292ec10dc87f07ebcb6c8799864d5cdfd20c468e81019b1964eae5d14bb7986d": {
@@ -1318,7 +1388,8 @@
       "courses": [
         "ai-for-devops-azure",
         "prep-ai-103",
-        "cloud-engineering-azure"
+        "cloud-engineering-azure",
+        "ai-devops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -1330,7 +1401,8 @@
       "courses": [
         "ai-for-devops-azure",
         "prep-ai-103",
-        "cloud-engineering-azure"
+        "cloud-engineering-azure",
+        "ai-devops-azure-beginners"
       ]
     },
     "ec933e97731251ab86c0158fcd7382888faafba6c88fa4d78926a8df329791e5": {
@@ -1343,7 +1415,8 @@
         "devsecops-azure",
         "aiops-azure",
         "prep-ai-901",
-        "cloud-engineering-azure"
+        "cloud-engineering-azure",
+        "ai-devops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -1357,7 +1430,8 @@
         "devsecops-azure",
         "aiops-azure",
         "prep-ai-901",
-        "cloud-engineering-azure"
+        "cloud-engineering-azure",
+        "ai-devops-azure-beginners"
       ]
     },
     "4ad00e1b1382faef1e7051c1505ceec44fbd3cca09ae2fa4a86905f4e50677b6": {
@@ -1976,7 +2050,8 @@
         "ai-for-devops-azure",
         "aiops-aws",
         "aiops-azure",
-        "free-ai-in-production"
+        "free-ai-in-production",
+        "llmops-beginners"
       ],
       "status": "ready"
     },
@@ -1990,7 +2065,8 @@
         "ai-for-devops-azure",
         "aiops-aws",
         "aiops-azure",
-        "free-ai-in-production"
+        "free-ai-in-production",
+        "llmops-beginners"
       ]
     },
     "811fefbbadec76d194139411ed0d5ea9a90f8ce806bc781a947647a2d9ec9221": {
@@ -2022,7 +2098,8 @@
         "ai-for-devops-azure",
         "aiops-aws",
         "aiops-azure",
-        "free-ai-in-production"
+        "free-ai-in-production",
+        "llmops-beginners"
       ],
       "status": "ready"
     },
@@ -2036,7 +2113,8 @@
         "ai-for-devops-azure",
         "aiops-aws",
         "aiops-azure",
-        "free-ai-in-production"
+        "free-ai-in-production",
+        "llmops-beginners"
       ]
     },
     "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503": {
@@ -2050,7 +2128,8 @@
         "intro-ai-for-devops",
         "aiops-aws",
         "aiops-azure",
-        "free-ai-in-production"
+        "free-ai-in-production",
+        "llmops-beginners"
       ]
     },
     "d844b93e45179928e7ac34cc65da7810fb5f216e7f3eb76edcc3a79a2ddfe754": {
@@ -2060,7 +2139,9 @@
       "at": "2026-11-28T03:02:25.640Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ],
       "status": "ready"
     },
@@ -2071,7 +2152,9 @@
       "at": "2026-11-28T03:02:28.939Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "56854db9d06e16041f0625c790bbdb44246fe2d8288db5dd9fc59073f62a80f9": {
@@ -2093,7 +2176,9 @@
         "terraform-aws",
         "terraform-azure",
         "cloud-engineering-aws",
-        "cloud-engineering-azure"
+        "cloud-engineering-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ],
       "status": "ready"
     },
@@ -2106,7 +2191,9 @@
         "terraform-aws",
         "terraform-azure",
         "cloud-engineering-aws",
-        "cloud-engineering-azure"
+        "cloud-engineering-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "78104afdbb8e77926a8d05c20280a0435a565be63256551d86c72e4e5648f632": {
@@ -2337,7 +2424,8 @@
       "at": "2026-11-28T13:04:44.076Z",
       "courses": [
         "k9s",
-        "kubernetes-masterclass"
+        "kubernetes-masterclass",
+        "kubernetes-beginners"
       ]
     },
     "4bd6c6e881feaa1405942d81a72a806d5cc881bfd1d114c020583c8d982e02ac": {
@@ -2347,7 +2435,8 @@
       "at": "2026-11-28T13:04:44.405Z",
       "courses": [
         "k9s",
-        "kubernetes-masterclass"
+        "kubernetes-masterclass",
+        "kubernetes-beginners"
       ]
     },
     "0a2e4ae35a10822fce59c7e16e47f6ae4285f89f7e53fb08d8bab5ce7c56b33e": {
@@ -2376,7 +2465,8 @@
       "at": "2026-11-28T13:04:55.645Z",
       "courses": [
         "k9s",
-        "kubernetes-masterclass"
+        "kubernetes-masterclass",
+        "kubernetes-beginners"
       ]
     },
     "be2103939ccf8223f5e79a66e95ebbb4ac62a2b6b4d4bbf0e8864b1c602101b4": {
@@ -2386,7 +2476,8 @@
       "at": "2026-11-28T13:04:56.028Z",
       "courses": [
         "k9s",
-        "kubernetes-masterclass"
+        "kubernetes-masterclass",
+        "kubernetes-beginners"
       ]
     },
     "d47cb92dff04420954f0e9e6f357f865b09822be1c8ae93e1c2413301ef90549": {
@@ -2684,7 +2775,8 @@
         "aiops-aws",
         "aiops-azure",
         "kubernetes-masterclass",
-        "docker-masterclass"
+        "docker-masterclass",
+        "llmops-beginners"
       ],
       "status": "ready"
     },
@@ -2699,7 +2791,8 @@
         "aiops-aws",
         "aiops-azure",
         "kubernetes-masterclass",
-        "docker-masterclass"
+        "docker-masterclass",
+        "llmops-beginners"
       ]
     },
     "3784cf07de46bf38987a4f5a3d9720b4113f31253cadf04a3e8def26797526d9": {
@@ -2723,7 +2816,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "llmops-beginners"
       ],
       "status": "ready"
     },
@@ -2736,7 +2830,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "llmops-beginners"
       ]
     },
     "326fac90a6bcc39a311fa43d4eb0dce45dce5ed56e6dc4525a95d3582257f05c": {
@@ -2748,7 +2843,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "llmops-beginners"
       ]
     },
     "5bbb2baee951cb554bdc5bc9f3802aa92966b1bd6abe04bf76c1e00e06f3d120": {
@@ -2762,7 +2858,8 @@
         "aiops-aws",
         "aiops-azure",
         "prep-aip-c01",
-        "prep-ai-103"
+        "prep-ai-103",
+        "llmops-beginners"
       ],
       "status": "ready"
     },
@@ -2777,7 +2874,8 @@
         "aiops-aws",
         "aiops-azure",
         "prep-aip-c01",
-        "prep-ai-103"
+        "prep-ai-103",
+        "llmops-beginners"
       ]
     },
     "844bdeb552d3cb7b5b8a5aa7ac1bf12e89981249d57093d85b7cd75cfa11ccc2": {
@@ -2791,7 +2889,8 @@
         "aiops-aws",
         "aiops-azure",
         "prep-aip-c01",
-        "prep-ai-103"
+        "prep-ai-103",
+        "llmops-beginners"
       ]
     },
     "82e7e3c90802ef10e6aa97c3f2bb83069e44279c77e7f924346a36ef21e35687": {
@@ -2803,7 +2902,8 @@
         "intro-ai-for-devops",
         "aiops-aws",
         "aiops-azure",
-        "free-ai-in-production"
+        "free-ai-in-production",
+        "llmops-beginners"
       ],
       "status": "ready"
     },
@@ -2816,7 +2916,8 @@
         "intro-ai-for-devops",
         "aiops-aws",
         "aiops-azure",
-        "free-ai-in-production"
+        "free-ai-in-production",
+        "llmops-beginners"
       ]
     },
     "60c412129d69c484da92184e8fe2ad8b2cf973a74bd3659eb882f380e142675c": {
@@ -3177,7 +3278,9 @@
       "courses": [
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "vscode-masterclass"
+        "vscode-masterclass",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ]
     },
     "8bf70102374379247b610c5a09b157c23c9b052764e5a7e1f91229e982b31922": {
@@ -3353,7 +3456,8 @@
         "aiops-aws",
         "aiops-azure",
         "kubernetes-masterclass",
-        "docker-masterclass"
+        "docker-masterclass",
+        "llmops-beginners"
       ]
     },
     "133da56ff9c3d19996341053cfefbc0012b656112c21e519ad186449c26f2b98": {
@@ -3366,7 +3470,8 @@
         "aiops-azure",
         "devsecops-azure",
         "prep-ai-901",
-        "cloud-engineering-azure"
+        "cloud-engineering-azure",
+        "ai-devops-azure-beginners"
       ]
     },
     "564d39a99b7883f6a9a0a3a5dafd97fee01f6dcd57ceeccbe906616b560b39f3": {
@@ -3642,7 +3747,9 @@
       "at": "2026-11-29T20:04:57.539Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "405aeb8eceb2c93cb618b9b117d713ec59c7c8855c5e8c2ed30bfbe680435e18": {
@@ -3654,7 +3761,9 @@
         "terraform-aws",
         "terraform-azure",
         "cloud-engineering-aws",
-        "cloud-engineering-azure"
+        "cloud-engineering-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "6bbed63d75a8d053a79b227008ba0f255fc3da570f95071cd009003160d3037d": {
@@ -3694,7 +3803,9 @@
       "at": "2026-11-29T20:05:21.700Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ],
       "status": "ready"
     },
@@ -3705,7 +3816,9 @@
       "at": "2026-11-29T20:05:22.778Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "c3a13543449a243aa75059d92e33b7a6e202a7dd8ce4146e1d1b0155a1abc86e": {
@@ -3715,7 +3828,9 @@
       "at": "2026-11-29T20:05:23.025Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "d6f9b2a9a4c1c9331a36db7d907581b54fbe3e099ff33da2169919e0df258b94": {
@@ -3735,7 +3850,9 @@
       "at": "2026-11-29T20:05:34.124Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ],
       "status": "ready"
     },
@@ -3746,7 +3863,9 @@
       "at": "2026-11-29T20:05:35.023Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "56fbe9dfc1cac12c9793cf3a312755a509978c51e234247771c34f89e5100fab": {
@@ -3756,7 +3875,9 @@
       "at": "2026-11-29T20:05:35.300Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "67449c1cc4f4f32e1bd3db10c2a80dad816379bb92d10d7e988c527617c08713": {
@@ -3775,7 +3896,8 @@
       "name": "providers-and-version-constraints.mp4",
       "at": "2026-11-29T20:05:59.124Z",
       "courses": [
-        "terraform-aws"
+        "terraform-aws",
+        "terraform-aws-beginners"
       ],
       "status": "ready"
     },
@@ -3785,7 +3907,8 @@
       "name": "providers-and-version-constraints-slides.pdf",
       "at": "2026-11-29T20:06:00.297Z",
       "courses": [
-        "terraform-aws"
+        "terraform-aws",
+        "terraform-aws-beginners"
       ]
     },
     "678bd248a566dce3cb9d28031ad267781190996d5c755d0881f5ac11dce08916": {
@@ -3794,7 +3917,8 @@
       "name": "providers-and-version-constraints-lab.zip",
       "at": "2026-11-29T20:06:00.565Z",
       "courses": [
-        "terraform-aws"
+        "terraform-aws",
+        "terraform-aws-beginners"
       ]
     },
     "296e09b3332c501e8e2e09adf4472a7fec5af59fe4c77b1dec36ceed747dc3ee": {
@@ -3814,7 +3938,9 @@
       "at": "2026-11-29T20:06:13.115Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ],
       "status": "ready"
     },
@@ -3825,7 +3951,9 @@
       "at": "2026-11-29T20:06:14.052Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "5ed94d336d250b4b919c6eda066b8022220b7136d9d0f7b14c7265c708bdbfb2": {
@@ -3835,7 +3963,9 @@
       "at": "2026-11-29T20:06:14.325Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "82080efc023f93ffafff808b14956859ae085f1755ba2735d538fbcfc3121842": {
@@ -3855,7 +3985,9 @@
       "at": "2026-11-29T20:06:24.138Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ],
       "status": "ready"
     },
@@ -3866,7 +3998,9 @@
       "at": "2026-11-29T20:06:24.967Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "e4c8e69b655431856a8ac318588343a96a9a053332d051156bca18222a737e88": {
@@ -3876,7 +4010,9 @@
       "at": "2026-11-29T20:06:25.234Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "f01aa88207aff8518536092ce0341a3c22d5a86034a81138e428ea3d51243f98": {
@@ -4060,7 +4196,8 @@
       "at": "2026-11-30T01:23:00.566Z",
       "courses": [
         "k9s",
-        "kubernetes-masterclass"
+        "kubernetes-masterclass",
+        "kubernetes-beginners"
       ]
     },
     "5d629d6ca9ef4370570d5989f1e64e22b4bb89ba533527b6cc48b6539698d416": {
@@ -4239,7 +4376,8 @@
       "at": "2026-11-30T11:57:47.101Z",
       "courses": [
         "k9s",
-        "kubernetes-masterclass"
+        "kubernetes-masterclass",
+        "kubernetes-beginners"
       ],
       "status": "ready"
     },
@@ -4250,7 +4388,8 @@
       "at": "2026-11-30T11:57:48.094Z",
       "courses": [
         "k9s",
-        "kubernetes-masterclass"
+        "kubernetes-masterclass",
+        "kubernetes-beginners"
       ]
     },
     "740a34f9c6e95ce765a2dfc6739eac95826c5364cd858b1fffb18b4c0e38d480": {
@@ -4260,7 +4399,8 @@
       "at": "2026-11-30T11:57:58.909Z",
       "courses": [
         "k9s",
-        "kubernetes-masterclass"
+        "kubernetes-masterclass",
+        "kubernetes-beginners"
       ],
       "status": "ready"
     },
@@ -4271,7 +4411,8 @@
       "at": "2026-11-30T11:57:59.842Z",
       "courses": [
         "k9s",
-        "kubernetes-masterclass"
+        "kubernetes-masterclass",
+        "kubernetes-beginners"
       ]
     },
     "bb4637dc80cce5f3d064f9c8488395204d8cac0739c956789d138fe09bd5331e": {
@@ -4453,7 +4594,9 @@
       "at": "2026-11-30T22:29:12.350Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -4464,7 +4607,9 @@
       "at": "2026-11-30T22:29:13.711Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "e5ccbb45d03adae14158dc325ba5bdb07b1fa2cd1997d0d7aa04fad2b9a3663f": {
@@ -4490,7 +4635,9 @@
         "observability-sre-masterclass",
         "cloud-engineering-aws",
         "cloud-engineering-azure",
-        "bash-python-automation-masterclass"
+        "bash-python-automation-masterclass",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -4507,7 +4654,9 @@
         "observability-sre-masterclass",
         "cloud-engineering-aws",
         "cloud-engineering-azure",
-        "bash-python-automation-masterclass"
+        "bash-python-automation-masterclass",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ]
     },
     "b5af6d6adcfe151fd3b837c94197cfb6ea7b74520ab27fe659037b2b8c98a547": {
@@ -4523,7 +4672,9 @@
         "observability-sre-masterclass",
         "cloud-engineering-aws",
         "cloud-engineering-azure",
-        "bash-python-automation-masterclass"
+        "bash-python-automation-masterclass",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners"
       ]
     },
     "d84bbc4736cf58e49eed995c56a2116cb9cd6cad237ef3058bdc5ad0c369b89c": {
@@ -4535,7 +4686,9 @@
         "terraform-aws",
         "terraform-azure",
         "cloud-engineering-aws",
-        "cloud-engineering-azure"
+        "cloud-engineering-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ],
       "status": "ready"
     },
@@ -4548,7 +4701,9 @@
         "terraform-aws",
         "terraform-azure",
         "cloud-engineering-aws",
-        "cloud-engineering-azure"
+        "cloud-engineering-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "f553a4b55d3fa55e6f4b6a0dd009b702615cbcbf5f705d97c079134585e1cfc8": {
@@ -4560,7 +4715,9 @@
         "terraform-aws",
         "terraform-azure",
         "cloud-engineering-aws",
-        "cloud-engineering-azure"
+        "cloud-engineering-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "80c9737d5c18ba63146dac9b6ffac6b2c28f57c75eb9efc84ff80aa24a877d2a": {
@@ -4909,7 +5066,9 @@
       "at": "2026-12-02T03:19:24.966Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ],
       "status": "ready"
     },
@@ -4920,7 +5079,9 @@
       "at": "2026-12-02T03:19:26.085Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "dc0e12e4a67cc3898aac46076c529829a3a773df73453a4033a375892016aefe": {
@@ -4930,7 +5091,9 @@
       "at": "2026-12-02T03:19:26.571Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "72640c0225257c7d9c9a4a534def541f57f037cfb792d4ee9f9b77b04a3f597b": {
@@ -4940,7 +5103,9 @@
       "at": "2026-12-02T03:19:42.690Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ],
       "status": "ready"
     },
@@ -4951,7 +5116,9 @@
       "at": "2026-12-02T03:19:43.830Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "80edd3d13b9c1e3b108698a8e9eb06b0d5c2ba40c4c7ff2b32cb9df51d6e1cb3": {
@@ -4961,7 +5128,9 @@
       "at": "2026-12-02T03:19:44.887Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
       ]
     },
     "a7fde72f33b51f5a68cbd49ffd9f70a9fe76f0a7cc4ea227c146ec6022b2ca78": {
@@ -5292,7 +5461,8 @@
       "name": "providers-and-version-constraints.mp4",
       "at": "2026-12-02T03:27:36.850Z",
       "courses": [
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-azure-beginners"
       ],
       "status": "ready"
     },
@@ -5302,7 +5472,8 @@
       "name": "providers-and-version-constraints-slides.pdf",
       "at": "2026-12-02T03:27:38.096Z",
       "courses": [
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-azure-beginners"
       ]
     },
     "8537786be79ef09ceb008221c38c22252270c0229b384237ba0949b49ee43627": {
@@ -5311,7 +5482,8 @@
       "name": "providers-and-version-constraints-lab.zip",
       "at": "2026-12-02T03:27:38.362Z",
       "courses": [
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-azure-beginners"
       ]
     },
     "db4725aeb00956426aa8027b16d51532b0ceb57eda243dff92fe965abafcb1fc": {
@@ -5864,7 +6036,8 @@
       "courses": [
         "aiops-aws",
         "prep-aip-c01",
-        "observability-sre-masterclass"
+        "observability-sre-masterclass",
+        "llmops-beginners"
       ],
       "status": "ready"
     },
@@ -5876,7 +6049,8 @@
       "courses": [
         "aiops-aws",
         "prep-aip-c01",
-        "observability-sre-masterclass"
+        "observability-sre-masterclass",
+        "llmops-beginners"
       ]
     },
     "f08897085ac32610474969c6ea7a98edaabb2cf35e1f1df34e056b0d5e21e5a6": {
@@ -5887,7 +6061,8 @@
       "courses": [
         "aiops-aws",
         "prep-aip-c01",
-        "observability-sre-masterclass"
+        "observability-sre-masterclass",
+        "llmops-beginners"
       ]
     },
     "d2517bed04ff94378d1ad0ae37702cedf14c49ed9eb46a8664efadb776fd474f": {
@@ -5897,7 +6072,9 @@
       "at": "2026-12-03T12:10:55.106Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -5908,7 +6085,9 @@
       "at": "2026-12-03T12:10:56.832Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "8f2157ac4afb74ee5593cf627dc22dda04304d937bab8660c2c0e0dd398a6f61": {
@@ -5991,7 +6170,9 @@
       "at": "2026-12-03T18:38:31.603Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -6002,7 +6183,9 @@
       "at": "2026-12-03T18:38:32.663Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "b5b17c286a8acf45b2c8590a6cf0ec9d9aa888ee544f3b29bf6ef67430431e34": {
@@ -6012,7 +6195,9 @@
       "at": "2026-12-03T18:38:45.604Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -6023,7 +6208,9 @@
       "at": "2026-12-03T18:38:46.561Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "b6964521a1044d39007820b822f816490289993b60d247047aca3d5b679bc325": {
@@ -6033,7 +6220,9 @@
       "at": "2026-12-03T18:38:57.668Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -6044,7 +6233,9 @@
       "at": "2026-12-03T18:38:58.525Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "f407f104995989ce38b1445ac125ee0f4410007ed765cb91d70437f038730306": {
@@ -6075,7 +6266,9 @@
       "at": "2026-12-03T18:39:24.497Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -6086,7 +6279,9 @@
       "at": "2026-12-03T18:39:25.579Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "7797e88926d793108adb900c27b8bdee8a5dec30aa6104b48b4ee9f82e6fbc54": {
@@ -6096,7 +6291,9 @@
       "at": "2026-12-03T18:39:41.141Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -6107,7 +6304,9 @@
       "at": "2026-12-03T18:39:42.334Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "a7c67a32e52cb899a26669192f5966e0932b936f2f550269acf90cfc350f42c9": {
@@ -6117,7 +6316,9 @@
       "at": "2026-12-03T18:39:54.516Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -6128,7 +6329,9 @@
       "at": "2026-12-03T18:39:55.492Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "3a1d49de6e892f1eff4554521090b920eb6ff60fbcbea01558b385af194bb8c2": {
@@ -6159,7 +6362,9 @@
       "at": "2026-12-03T18:40:21.387Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -6170,7 +6375,9 @@
       "at": "2026-12-03T18:40:22.325Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "c456218084b023d534f135ef6a3fdbca76033453b4570e87ed52e2d8c248cf36": {
@@ -6180,7 +6387,9 @@
       "at": "2026-12-03T18:40:33.777Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -6191,7 +6400,9 @@
       "at": "2026-12-03T18:40:34.724Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "b41184f536748f6741c261d65323d3458a3f4c30d459294b8a7d72a279eab1fb": {
@@ -6300,7 +6511,9 @@
       "at": "2026-12-03T20:47:28.203Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -6311,7 +6524,9 @@
       "at": "2026-12-03T20:47:29.246Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "0f7207417cf26c5e5d56ba9b768fca211c54cf368e1e021a6f479bdb1d2b6ec7": {
@@ -6331,7 +6546,9 @@
       "at": "2026-12-03T20:47:45.748Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -6342,7 +6559,9 @@
       "at": "2026-12-03T20:47:46.722Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "e5446085474b379ddd0f54e0e9d2a39179aba3a808b0519e1a04fce2225946ef": {
@@ -6352,7 +6571,9 @@
       "at": "2026-12-03T20:48:00.976Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -6363,7 +6584,9 @@
       "at": "2026-12-03T20:48:02.004Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "16ef76d0f5bfc40aee611824fd15a876a2a006886f4501a08af6328c22ef3966": {
@@ -6373,7 +6596,9 @@
       "at": "2026-12-03T20:48:15.674Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -6384,7 +6609,9 @@
       "at": "2026-12-03T20:48:16.720Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "c4191db861497a9e59e671d01da57c3de13376fd26351c2a1059f0314c3f3472": {
@@ -6457,7 +6684,8 @@
       "at": "2026-12-03T20:50:42.503Z",
       "courses": [
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "llmops-beginners"
       ],
       "status": "ready"
     },
@@ -6468,7 +6696,8 @@
       "at": "2026-12-03T20:50:43.594Z",
       "courses": [
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "llmops-beginners"
       ]
     },
     "76995cf1b7088be0f464aca8b8bb121a4d8889ec798b322344035da22e36ba19": {
@@ -6479,7 +6708,8 @@
       "courses": [
         "aiops-aws",
         "aiops-azure",
-        "observability-sre-masterclass"
+        "observability-sre-masterclass",
+        "llmops-beginners"
       ],
       "status": "ready"
     },
@@ -6491,7 +6721,8 @@
       "courses": [
         "aiops-aws",
         "aiops-azure",
-        "observability-sre-masterclass"
+        "observability-sre-masterclass",
+        "llmops-beginners"
       ]
     },
     "418656e3abca95ef70c1d3046bc75ad912c6c67f926ee4fd8683471ad7ba7541": {
@@ -7057,7 +7288,9 @@
       "at": "2026-12-04T10:52:37.867Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -7068,7 +7301,9 @@
       "at": "2026-12-04T10:52:38.990Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "1db409910b80d61a76b3c4eb76ba7bf4ffcf5037ef020ab2a617af34947e4d84": {
@@ -7409,7 +7644,8 @@
       "name": "your-first-resources-on-the-cloud.mp4",
       "at": "2026-12-04T22:05:08.680Z",
       "courses": [
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-azure-beginners"
       ],
       "status": "ready"
     },
@@ -7419,7 +7655,8 @@
       "name": "your-first-resources-on-the-cloud-slides.pdf",
       "at": "2026-12-04T22:05:09.885Z",
       "courses": [
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-azure-beginners"
       ]
     },
     "332d8e11079e7112f2de44704f337e4be02977bf2f5622f4142bd921d9cb2cd6": {
@@ -7428,7 +7665,8 @@
       "name": "your-first-resources-on-the-cloud-lab.zip",
       "at": "2026-12-04T22:05:10.161Z",
       "courses": [
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-azure-beginners"
       ]
     },
     "2a0baede01e7b77c5c0c72b62658ec97ab07af68b4b27b7eda02fa2f92877e24": {
@@ -7695,7 +7933,9 @@
       "at": "2026-12-06T13:16:13.837Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "9c9c1afa2c9a56bc11c91df43e2ea39c865b8af6cd6c308dcf334037e6e84b1d": {
@@ -7705,7 +7945,9 @@
       "at": "2026-12-06T13:16:16.808Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "bf319a603e1d5253855c9d46daa4223c6e17a2c770abbe4d78662ddba15a2642": {
@@ -7715,7 +7957,9 @@
       "at": "2026-12-06T13:16:18.879Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "05e1bc339756fbeaf7adb752e6e700995f0016f349d327cd99c03f7b9d4a56c6": {
@@ -7725,7 +7969,9 @@
       "at": "2026-12-06T13:16:27.924Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "1a4655c14614b68d9c17955ac2893712615e532de028ac64446b3e4bbebe989d": {
@@ -7735,7 +7981,9 @@
       "at": "2026-12-06T13:17:01.941Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -7746,7 +7994,9 @@
       "at": "2026-12-06T13:17:03.530Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "d14248509dff38d3a11cc104929e2fed1cc617480e5c7cc64c75f5e97fd3d92a": {
@@ -7756,7 +8006,9 @@
       "at": "2026-12-06T13:17:03.889Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "067dadcf0fbc9c8b3349dd46ed3318f945acab0cfcd2256766911e83e7941713": {
@@ -8279,7 +8531,9 @@
       "at": "2026-12-07T17:18:49.547Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -8290,7 +8544,9 @@
       "at": "2026-12-07T17:18:52.112Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "74610989f4010607578ded336c49017568b9715d44c58879ebdbabbab6d81ae2": {
@@ -8300,7 +8556,9 @@
       "at": "2026-12-07T17:18:52.489Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "d0055690b17d88bea080de9ed4d2b8b755ae36973dee849c8850786f952a4268": {
@@ -8310,7 +8568,9 @@
       "at": "2026-12-07T17:20:00.397Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -8321,7 +8581,9 @@
       "at": "2026-12-07T17:20:02.288Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "29b83719c9ad72e8dac4a2326d591dcc397853123d303a0ec9569edd5aaa526b": {
@@ -8331,7 +8593,9 @@
       "at": "2026-12-07T17:20:02.654Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "9c43f4a18b5592bbb2854f522cffa9ac80250a436b51a8ff92b6739db415b672": {
@@ -8341,7 +8605,9 @@
       "at": "2026-12-07T17:20:52.474Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -8352,7 +8618,9 @@
       "at": "2026-12-07T17:20:54.683Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "3813cf1a64f974d291fdfc951d2be17895d968563b18d278cc250f8492e8ec4d": {
@@ -8362,7 +8630,9 @@
       "at": "2026-12-07T17:20:55.009Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "b4a090fd0ae99c4ec22c82eb6f347839cb103e2af2131b56b51996b2ca7fa81c": {
@@ -8372,7 +8642,9 @@
       "at": "2026-12-07T17:21:21.212Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -8383,7 +8655,9 @@
       "at": "2026-12-07T17:21:22.525Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "048833abf1a1be8713b62367ea1311cc413fc00b47b08a0e2148e2232f7b3865": {
@@ -8393,7 +8667,9 @@
       "at": "2026-12-07T17:21:22.895Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "88839d5527119a7e012b0c48eb5dd5cd3c6e54509dfa9c26832ac74a28ae8cdc": {
@@ -8678,7 +8954,9 @@
       "at": "2026-12-08T05:55:27.092Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -8689,7 +8967,9 @@
       "at": "2026-12-08T05:55:28.516Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "18e8c13bb27071a5b5979bc68dd7d5ad4ed70a45bf0eaa2c3188b6b401b3f43b": {
@@ -8699,7 +8979,9 @@
       "at": "2026-12-08T05:55:28.879Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "e3d3f85e053fea5653a0954ca3bf130a2ed0440060f9970efc24566ca45255aa": {
@@ -8709,7 +8991,9 @@
       "at": "2026-12-08T05:55:59.130Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -8720,7 +9004,9 @@
       "at": "2026-12-08T05:56:00.568Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "c6b30826aac49045f9338f253f3d238f568971426251465853642149d90c01de": {
@@ -8730,7 +9016,9 @@
       "at": "2026-12-08T05:56:00.916Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "742f1a6a05a3dc57f5a68f37a94eeea7fab6b7ef587951d62fa1fe7be4024755": {
@@ -9443,7 +9731,9 @@
       "at": "2026-12-08T17:57:42.819Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -9454,7 +9744,9 @@
       "at": "2026-12-08T17:57:44.325Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "8bf4a547095b5cad0ed3674c7cac09a63440e581594bdc32fa898e4810e0c0ed": {
@@ -9464,7 +9756,9 @@
       "at": "2026-12-08T17:57:44.712Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
       ]
     },
     "2375cb2ea9d79bd859d28ac0e26526557e28709a28e9174b8e92b3fea863311e": {

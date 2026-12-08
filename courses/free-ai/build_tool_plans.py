@@ -169,7 +169,7 @@ COURSES = [
              ("99", "continue-learning", "Continue learning: from agents you use to agents you build", "A recap, then the next step: AI Agents & MCP Explained (free), then AI for DevOps on AWS or Azure.", "Continue learning")])]),
     dict(slug="free-local-ai", top="99-free-local-ai", prefix="flo", cover="blueprint-local-ai", wave=3, level="beginner",
          title="Run AI on Your Own Computer: Free, Private and Offline",
-         subtitle="Download free AI models and run them on your own laptop with LM Studio and Ollama: private, offline and no account. Pick a model your computer can handle and chat with your own documents. Free, about 60 minutes.",
+         subtitle="Run free AI models on your own laptop with LM Studio and Ollama: private, offline, no account. Pick a model your computer can handle and chat with your documents. Free, about 60 minutes.",
          who="People who want private AI that works offline: professionals with confidential documents, IT staff and future developers. Technical beginner.",
          objectives=["Explain why and when to run AI locally: privacy, offline use and cost",
                      "Choose a model size your computer can run",
