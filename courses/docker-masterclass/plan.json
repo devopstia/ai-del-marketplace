@@ -523,7 +523,7 @@
           "title": "Lint Dockerfiles with Hadolint",
           "short": "Lint Dockerfiles with Hadolint",
           "summary": "Add Hadolint locally and in CI. Hadolint rules failing then passing. Shared with the DevSecOps courses.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/47-dso-trivy-image",

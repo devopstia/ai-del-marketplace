@@ -446,7 +446,7 @@
           "folder": "40-devsecops-shared/44-dso-hadolint",
           "title": "Lint Dockerfiles with Hadolint",
           "summary": "Add Hadolint locally and in CI. Hadolint rules failing then passing.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/45-dso-build-secrets",

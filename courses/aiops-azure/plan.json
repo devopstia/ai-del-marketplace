@@ -783,7 +783,7 @@
           "title": "Hands-on: from NIST AI RMF and the EU AI Act to evidence",
           "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
           "short": "from NIST AI RMF and the EU AI Act to evidence",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "43-aiops-shared/43-aio-ops-review",
@@ -797,7 +797,7 @@
           "title": "Hands-on: the weekly AI operations review page",
           "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
           "short": "the weekly AI operations review page",
-          "planned": true
+          "planned": false
         }
       ]
     },
