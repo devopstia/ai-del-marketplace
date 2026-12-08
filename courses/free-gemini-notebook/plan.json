@@ -46,7 +46,6 @@
           "title": "What Gemini Notebook is (formerly NotebookLM), and why it answers from your sources",
           "summary": "The same question in a normal chat and in a notebook, animated: one guesses, the other quotes your documents.",
           "short": "What it is",
-          "planned": true,
           "preview": true
         },
         {

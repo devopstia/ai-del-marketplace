@@ -15,7 +15,7 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCE = "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos"
-READY: set[str] = set()  # QA PASS folders: planned flag off
+READY: set[str] = {"93-free-gemini-notebook/01-fgn-what-it-is", "95-free-copilot/01-fcp-one-app"}  # QA PASS folders: planned flag off
 
 AWS = ("ai-for-devops-aws", "Next step: from using AI tools to building real AI systems on AWS")
 AZURE = ("ai-for-devops-azure", "Next step: from using AI tools to building real AI systems on Azure")

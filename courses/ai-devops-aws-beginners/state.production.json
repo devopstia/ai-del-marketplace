@@ -44,10 +44,37 @@
     "17-cloud-ai/03-choosing-ai-service": "5d20de47-0af8-4804-8c04-641ad6bb8a0e",
     "17-cloud-ai/04-amazon-bedrock-explained": "1fc407b6-0cbc-4ce5-bf1d-9053ed604e2e",
     "16-cloud-labs/01-cloud-cli-setup-live": "7a17742a-f74a-433a-be90-6ef497322b1b",
-    "16-cloud-labs/04-bedrock-chatbot-live": "89d39b89-4629-4c1d-bc7b-d8b9751bde6b"
+    "16-cloud-labs/04-bedrock-chatbot-live": "89d39b89-4629-4c1d-bc7b-d8b9751bde6b",
+    "100-beginner-courses/ai-devops-aws/00-welcome": "91c3e19b-e97f-40e0-a567-a32861ecd72b",
+    "100-beginner-courses/ai-devops-aws/99-continue-learning": "e8f47b3b-2d22-4dfc-a502-d03d5aa7e107"
   },
   "articles": {},
-  "files": {},
+  "files": {
+    "4ee13890988bdbb959264699ea7ac6225a4852acbbc4b6785db8700e05564dd1": {
+      "kind": "video",
+      "assetId": "b46b2a39-1bb3-4c55-ac08-d3765b6e374c",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-08T19:41:52.136Z"
+    },
+    "72edbb0e7b6d94cdb0cf218e4a42f135ca2e441d137051d0124f4f80f4f61f48": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e6ffc281-86a0-490e-b1af-f513629ff721/resources/1c3ce76d-f68a-4a33-8186-05e7a895b30b/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-08T19:41:52.714Z"
+    },
+    "08d583dbf81aed766acd8c6de0b19ebb2bbdefbbd8e06a277c8033d47b1013f6": {
+      "kind": "video",
+      "assetId": "c0aee2a3-f51f-4490-8e28-7158c657f861",
+      "name": "continue-learning-ai-for-devops-on-aws-from-fundamentals-to-production.mp4",
+      "at": "2026-12-08T19:42:19.878Z"
+    },
+    "afabde4db5bef78ce86f237e572be688721c0084be8a839a220c939b4d94d196": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e6ffc281-86a0-490e-b1af-f513629ff721/resources/ecc9b47d-bb39-4b2a-bc43-9f7e09bedf4c/continue-learning-ai-for-devops-on-aws-from-fundamentals-to-production-slides.pdf",
+      "name": "continue-learning-ai-for-devops-on-aws-from-fundamentals-to-production-slides.pdf",
+      "at": "2026-12-08T19:42:20.603Z"
+    }
+  },
   "courseId": "e6ffc281-86a0-490e-b1af-f513629ff721",
   "captions": {
     "36d700e4-9105-42f9-bd46-33f0dae0ba8f": "6cb583c3eb77a264059c5da8b61f4ee895fcf89e114a237d9ec00e0d99ad5f02",
@@ -66,7 +93,9 @@
     "a81d0abd-4e95-4745-a588-23c043f83d84": "6fd68038921c9d50250d3b4878d92d601d2de0970608e9485d845ed823fb43ae",
     "71772f4d-a52e-42bc-bf2c-9b3024d20e82": "7786a747fe378637c7a9396f6aeb506cda8c447c851ef8301af97443ed48decd",
     "6fb57767-c76e-4bda-8beb-13364bb7dc32": "5f2d86769c1c84807296be1f9b3c5f9a50de657c12ed4890d817e23e96b3d7a1",
-    "dd2aaea7-2568-4026-af6b-cb1212395bef": "c4f5a0abf23eedf485077629331fb47efa243fee2c3f2b44a63d0965368e0ff0"
+    "dd2aaea7-2568-4026-af6b-cb1212395bef": "c4f5a0abf23eedf485077629331fb47efa243fee2c3f2b44a63d0965368e0ff0",
+    "b46b2a39-1bb3-4c55-ac08-d3765b6e374c": "daa096faaa44a2175d7e1a18e6c11bca4e5ca3a59292d5bd97bedb1b68db8664",
+    "c0aee2a3-f51f-4490-8e28-7158c657f861": "468d12df54138e993d66cff49cf274f37b21d744459c81f2733bad8cb623f797"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -89,7 +118,9 @@
     "16-cloud-labs/01-cloud-cli-setup-live#slides": "e0648f0af003ca367b2dff5a622331e709526b6aeef6abee882532a8626e8c32",
     "16-cloud-labs/01-cloud-cli-setup-live#labs": "b5af6d6adcfe151fd3b837c94197cfb6ea7b74520ab27fe659037b2b8c98a547",
     "16-cloud-labs/04-bedrock-chatbot-live#slides": "18493ecd25a73915a5f4e9e9400679543b2167a5a647e92e183dd450175c1466",
-    "16-cloud-labs/04-bedrock-chatbot-live#labs": "871bac1694932b57dcd1a88918ada2d0d79429313926ce34d7af6f8c3c2e12e6"
+    "16-cloud-labs/04-bedrock-chatbot-live#labs": "871bac1694932b57dcd1a88918ada2d0d79429313926ce34d7af6f8c3c2e12e6",
+    "100-beginner-courses/ai-devops-aws/00-welcome#slides": "72edbb0e7b6d94cdb0cf218e4a42f135ca2e441d137051d0124f4f80f4f61f48",
+    "100-beginner-courses/ai-devops-aws/99-continue-learning#slides": "afabde4db5bef78ce86f237e572be688721c0084be8a839a220c939b4d94d196"
   },
   "quizFiles": {
     "01-before-ai/01-computers-before-ai": "f8e05c94bc7905cbc0ceaa4d41b1c11941831aa4d9b8eff1d8cba6dfb6ff515f",
@@ -108,6 +139,8 @@
     "17-cloud-ai/03-choosing-ai-service": "90f0eed183d0b1e8c1d2e47ae68e987bb2133452e9c1346f5387bab9fb86b662",
     "17-cloud-ai/04-amazon-bedrock-explained": "43eb2badf53597b8966b8de8da92e388cda1003bccb146998b1e0db59b714a21",
     "16-cloud-labs/01-cloud-cli-setup-live": "7d1b4ba7e63343aae94002575ee6d779c58c7157f38bd0af65f7cc0173f3a930",
-    "16-cloud-labs/04-bedrock-chatbot-live": "86f09b782e80a161f419cc6b61de32234f6b758af558a242915c322a1ef1f3f6"
+    "16-cloud-labs/04-bedrock-chatbot-live": "86f09b782e80a161f419cc6b61de32234f6b758af558a242915c322a1ef1f3f6",
+    "100-beginner-courses/ai-devops-aws/00-welcome": "4e1709238f03398338e9d04d958fadb5e3c12b5f27b40a55d5d4aa36ff4b0f64",
+    "100-beginner-courses/ai-devops-aws/99-continue-learning": "e053e73d34941db283e39b7faf0816055da78db91c0f7e92eed8284accfba92f"
   }
 }

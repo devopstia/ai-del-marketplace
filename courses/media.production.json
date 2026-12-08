@@ -9791,6 +9791,186 @@
         "devsecops-aws",
         "devsecops-azure"
       ]
+    },
+    "4ee13890988bdbb959264699ea7ac6225a4852acbbc4b6785db8700e05564dd1": {
+      "kind": "video",
+      "assetId": "b46b2a39-1bb3-4c55-ac08-d3765b6e374c",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-08T19:41:52.147Z",
+      "courses": [
+        "ai-devops-aws-beginners"
+      ],
+      "status": "ready"
+    },
+    "72edbb0e7b6d94cdb0cf218e4a42f135ca2e441d137051d0124f4f80f4f61f48": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e6ffc281-86a0-490e-b1af-f513629ff721/resources/1c3ce76d-f68a-4a33-8186-05e7a895b30b/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-08T19:41:52.719Z",
+      "courses": [
+        "ai-devops-aws-beginners"
+      ]
+    },
+    "08d583dbf81aed766acd8c6de0b19ebb2bbdefbbd8e06a277c8033d47b1013f6": {
+      "kind": "video",
+      "assetId": "c0aee2a3-f51f-4490-8e28-7158c657f861",
+      "name": "continue-learning-ai-for-devops-on-aws-from-fundamentals-to-production.mp4",
+      "at": "2026-12-08T19:42:19.883Z",
+      "courses": [
+        "ai-devops-aws-beginners"
+      ],
+      "status": "ready"
+    },
+    "afabde4db5bef78ce86f237e572be688721c0084be8a839a220c939b4d94d196": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e6ffc281-86a0-490e-b1af-f513629ff721/resources/ecc9b47d-bb39-4b2a-bc43-9f7e09bedf4c/continue-learning-ai-for-devops-on-aws-from-fundamentals-to-production-slides.pdf",
+      "name": "continue-learning-ai-for-devops-on-aws-from-fundamentals-to-production-slides.pdf",
+      "at": "2026-12-08T19:42:20.607Z",
+      "courses": [
+        "ai-devops-aws-beginners"
+      ]
+    },
+    "be79c32c111072cf617e0c41e680e29058debff7ad414a6c1cc51465c6717a80": {
+      "kind": "video",
+      "assetId": "11a1d5dd-dc1a-4666-9a45-648b87a6ef8e",
+      "name": "continue-learning-ai-for-devops-on-azure-from-fundamentals-to-production.mp4",
+      "at": "2026-12-08T19:42:43.817Z",
+      "courses": [
+        "ai-devops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "f1430959608108bfff0713570eabc1ee3a10aa3f2df2d392b31e4e4e262736da": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d054d3bc-fbc5-40f0-86c4-042f987876f5/resources/ae65f73d-2406-4cc2-8be5-4fe71c32df6c/continue-learning-ai-for-devops-on-azure-from-fundamentals-to-production-slides.pdf",
+      "name": "continue-learning-ai-for-devops-on-azure-from-fundamentals-to-production-slides.pdf",
+      "at": "2026-12-08T19:42:44.520Z",
+      "courses": [
+        "ai-devops-azure-beginners"
+      ]
+    },
+    "4286b6fedfb6d9cb3f11ce62d5fbf8f79d33a5a2f036816179ed409753d1a9bb": {
+      "kind": "video",
+      "assetId": "a0ddddbe-8316-4129-a322-4e4a56b4bf24",
+      "name": "continue-learning-ai-powered-devsecops-on-aws-from-beginner-to-advanced.mp4",
+      "at": "2026-12-08T19:43:15.044Z",
+      "courses": [
+        "devsecops-aws-beginners"
+      ],
+      "status": "ready"
+    },
+    "7c54c8082518da3421aba85f48793f83df766fa6968cff01bc7fb58ff1494a7a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/76804a23-7a05-406f-8668-5502cfc07733/resources/a27bc17d-2d5c-4c91-8e21-cc9449cfba00/continue-learning-ai-powered-devsecops-on-aws-from-beginner-to-advanced-slides.pdf",
+      "name": "continue-learning-ai-powered-devsecops-on-aws-from-beginner-to-advanced-slides.pdf",
+      "at": "2026-12-08T19:43:15.732Z",
+      "courses": [
+        "devsecops-aws-beginners"
+      ]
+    },
+    "6a6db93a0c950b7658daa4cdd55def6e4dab54499df676fdffafd47b02e4b80a": {
+      "kind": "video",
+      "assetId": "6fcd09a4-0148-4457-82d2-2d3601a92109",
+      "name": "continue-learning-ai-powered-devsecops-on-azure-from-beginner-to-advanced.mp4",
+      "at": "2026-12-08T19:43:53.108Z",
+      "courses": [
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "5a52ca12a03d832f95ce7d98fa59698f91a0b8025bbd6b71981dbcb97d973d34": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/361a84a9-24a0-4e5f-8a41-dcd1dc448473/resources/9ba6d711-b4a6-475c-9109-468ab8261faf/continue-learning-ai-powered-devsecops-on-azure-from-beginner-to-advanced-slides.pdf",
+      "name": "continue-learning-ai-powered-devsecops-on-azure-from-beginner-to-advanced-slides.pdf",
+      "at": "2026-12-08T19:43:53.854Z",
+      "courses": [
+        "devsecops-azure-beginners"
+      ]
+    },
+    "cd4fd72ac4af51a4c5beab65a0837fff219b50d3febc24539a886e45c7229c3d": {
+      "kind": "video",
+      "assetId": "11544990-cfc8-46b3-88d5-59c7e568f6d6",
+      "name": "hands-on-five-scanners-five-kinds-of-findings.mp4",
+      "at": "2026-12-08T19:45:20.772Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "19a2b100bffe452d73773b00f678c6e703f6b0415963747f759650f73a059924": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/b4b97fd5-d051-4d26-9423-7fc4836cd358/hands-on-five-scanners-five-kinds-of-findings-slides.pdf",
+      "name": "hands-on-five-scanners-five-kinds-of-findings-slides.pdf",
+      "at": "2026-12-08T19:45:22.712Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
+      ]
+    },
+    "52ea665b7e3860f51a0a8b9e12a48ae7c78430f77421dd4075a054ea85282cf0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/635f7c42-7e91-4b5b-b1a7-c17ca8ca0657/hands-on-five-scanners-five-kinds-of-findings-lab.zip",
+      "name": "hands-on-five-scanners-five-kinds-of-findings-lab.zip",
+      "at": "2026-12-08T19:45:23.023Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
+      ]
+    },
+    "9c98c8c5209b92bed9861e3f2a38f0865d354e6e10f21764a19a16f81c552519": {
+      "kind": "video",
+      "assetId": "ce7b78c6-e0c5-46d7-a394-735ec7dcbedc",
+      "name": "what-gemini-notebook-is-formerly-notebooklm-and-why-it-answers-from-your-sources.mp4",
+      "at": "2026-12-08T19:49:43.053Z",
+      "courses": [
+        "free-gemini-notebook"
+      ],
+      "status": "ready"
+    },
+    "9de6021432a55777d508c5c43411d9297a156b51d550721bc5a6b9a7f2afb83e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/8d9b300f-2fb6-4db2-b7b6-41580283eaa3/resources/22d2b973-ca7e-490c-b105-ebec89661a0c/what-gemini-notebook-is-formerly-notebooklm-and-why-it-answers-from-your-sources-slides.pdf",
+      "name": "what-gemini-notebook-is-formerly-notebooklm-and-why-it-answers-from-your-sources-slides.pdf",
+      "at": "2026-12-08T19:49:45.400Z",
+      "courses": [
+        "free-gemini-notebook"
+      ]
+    },
+    "0e658732391b86a069b0b36e69d3d30123ee319408a3dd42364405f43d1c6c42": {
+      "kind": "video",
+      "assetId": "97ac34ba-2ddc-4f56-bbe2-5870e5ec4880",
+      "name": "the-one-copilot-app-web-phone-and-windows.mp4",
+      "at": "2026-12-08T19:50:00.867Z",
+      "courses": [
+        "free-copilot"
+      ],
+      "status": "ready"
+    },
+    "59587004150809951ca08311764fc4a76710509a8504426c8488324c403bea51": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/659b7714-5934-4b10-b1ee-80af5f15a312/resources/db3c4484-8a25-437e-8675-763bc393d5ff/the-one-copilot-app-web-phone-and-windows-slides.pdf",
+      "name": "the-one-copilot-app-web-phone-and-windows-slides.pdf",
+      "at": "2026-12-08T19:50:02.241Z",
+      "courses": [
+        "free-copilot"
+      ]
+    },
+    "d574f71b50a34ead90e1182f73c5ec5fc7838cae3badc6186894e29081c80ffb": {
+      "kind": "video",
+      "assetId": "daadfda5-b129-4ee8-b12c-00a9cd002ba6",
+      "name": "the-ai-words-youll-hear-in-plain-language.mp4",
+      "at": "2026-12-08T19:51:22.706Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "ready"
     }
   }
 }

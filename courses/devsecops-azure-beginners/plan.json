@@ -182,7 +182,7 @@
           "title": "Hands-on: five scanners, five kinds of findings",
           "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
           "short": "five scanners, five kinds of findings",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/18f-dso-demo-gate-exception",

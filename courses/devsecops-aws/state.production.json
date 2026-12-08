@@ -337,7 +337,8 @@
     "40-devsecops-shared/37-dso-trivy-grype-fs": "dea3bee4-b58c-4eec-829f-78ef1ba374a9",
     "40-devsecops-shared/44-dso-hadolint": "7cc74045-c01b-4680-aa88-8077002c56a2",
     "40-devsecops-shared/18d-dso-demo-cve-to-priority": "af97aa41-f919-4cb8-a6b6-26c0f835db0e",
-    "40-devsecops-shared/85d-dso-demo-front-door-dns": "da2bd4bf-6257-443b-a7ba-ec5dfaea5aa7"
+    "40-devsecops-shared/85d-dso-demo-front-door-dns": "da2bd4bf-6257-443b-a7ba-ec5dfaea5aa7",
+    "40-devsecops-shared/18e-dso-demo-five-scanners": "ee741ae7-2091-480d-9d99-647adaad6557"
   },
   "articles": {},
   "files": {
@@ -1258,6 +1259,24 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/54c16a88-ad7b-4bc1-a439-5cd8fd2ac65a/hands-on-harden-the-front-door-and-read-real-dns-records-lab.zip",
       "name": "hands-on-harden-the-front-door-and-read-real-dns-records-lab.zip",
       "at": "2026-12-08T17:59:01.945Z"
+    },
+    "cd4fd72ac4af51a4c5beab65a0837fff219b50d3febc24539a886e45c7229c3d": {
+      "kind": "video",
+      "assetId": "11544990-cfc8-46b3-88d5-59c7e568f6d6",
+      "name": "hands-on-five-scanners-five-kinds-of-findings.mp4",
+      "at": "2026-12-08T19:45:20.762Z"
+    },
+    "19a2b100bffe452d73773b00f678c6e703f6b0415963747f759650f73a059924": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/b4b97fd5-d051-4d26-9423-7fc4836cd358/hands-on-five-scanners-five-kinds-of-findings-slides.pdf",
+      "name": "hands-on-five-scanners-five-kinds-of-findings-slides.pdf",
+      "at": "2026-12-08T19:45:22.681Z"
+    },
+    "52ea665b7e3860f51a0a8b9e12a48ae7c78430f77421dd4075a054ea85282cf0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/635f7c42-7e91-4b5b-b1a7-c17ca8ca0657/hands-on-five-scanners-five-kinds-of-findings-lab.zip",
+      "name": "hands-on-five-scanners-five-kinds-of-findings-lab.zip",
+      "at": "2026-12-08T19:45:23.018Z"
     }
   },
   "courseId": "2c46ad54-474e-428c-978e-7b095fe0118c",
@@ -1334,7 +1353,8 @@
     "d91d8709-8bbb-4b48-8617-6efde70e11a2": "300447608fc1f6d1e96dfe1847707decf20aa92ffa330593bd692918b9415449",
     "a1dfef14-4fda-4836-ade9-d69e37c83ba4": "f42b103d27b90b8350fa5f950e2ce98484d4b208b9e4c7849fde51116e1ae850",
     "77ef6635-5bb0-42ae-98b0-b3e2f51142bb": "9c58db7515c0966a117009dc51f021b229a8a2a1d1b42ffdf006cf733e45a88f",
-    "659b9278-d172-4e03-a073-6b8a9bdbc3cb": "1c83c254ba94e9a1e9c9e8fa094fc33d39692aa080c6dab1039631f9f80eadff"
+    "659b9278-d172-4e03-a073-6b8a9bdbc3cb": "1c83c254ba94e9a1e9c9e8fa094fc33d39692aa080c6dab1039631f9f80eadff",
+    "11544990-cfc8-46b3-88d5-59c7e568f6d6": "9bee1bc42087329ba75f848278027b33255f4c49fdca074653cb5e46195814c6"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
@@ -1425,7 +1445,9 @@
     "40-devsecops-shared/18d-dso-demo-cve-to-priority#slides": "b8ef0ab8018a30d82e3dc00efc24e7d72482862edbf7c6e331d260232e25ebdf",
     "40-devsecops-shared/18d-dso-demo-cve-to-priority#labs": "8bf4a547095b5cad0ed3674c7cac09a63440e581594bdc32fa898e4810e0c0ed",
     "40-devsecops-shared/85d-dso-demo-front-door-dns#slides": "d9291a103c507d81227e86a2b83255482bbfacb4de7ab05559a801957aa17a05",
-    "40-devsecops-shared/85d-dso-demo-front-door-dns#labs": "38b8f8f07f3a09a47dfc2b9ea550618c36d759d869ab5ed451a7345110c04533"
+    "40-devsecops-shared/85d-dso-demo-front-door-dns#labs": "38b8f8f07f3a09a47dfc2b9ea550618c36d759d869ab5ed451a7345110c04533",
+    "40-devsecops-shared/18e-dso-demo-five-scanners#slides": "19a2b100bffe452d73773b00f678c6e703f6b0415963747f759650f73a059924",
+    "40-devsecops-shared/18e-dso-demo-five-scanners#labs": "52ea665b7e3860f51a0a8b9e12a48ae7c78430f77421dd4075a054ea85282cf0"
   },
   "quizFiles": {
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
@@ -1495,6 +1517,7 @@
     "40-devsecops-shared/37-dso-trivy-grype-fs": "5972ed3cd612efcf92ea13901438aad87a38791a3949cb3470bea03c90e704b4",
     "40-devsecops-shared/44-dso-hadolint": "7263da25ac32ae2dc7da704803fa5047a98cd747492607af8e9cb1d9d58b67eb",
     "40-devsecops-shared/18d-dso-demo-cve-to-priority": "b967094d3d7f73983b80f683b74b9f5e80687937b3de2123080c5f8f701abec3",
-    "40-devsecops-shared/85d-dso-demo-front-door-dns": "ed87b1cc1c8fa74ea2a7fe286ceef63994f4363fa19737b409c4c61aec3bf66e"
+    "40-devsecops-shared/85d-dso-demo-front-door-dns": "ed87b1cc1c8fa74ea2a7fe286ceef63994f4363fa19737b409c4c61aec3bf66e",
+    "40-devsecops-shared/18e-dso-demo-five-scanners": "7f9d3a834685571f3b863de7065bb3fa78153b581856fa953c8495a4e0664c29"
   }
 }

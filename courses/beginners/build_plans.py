@@ -19,6 +19,7 @@ import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCE = "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos"
 TOP = "100-beginner-courses"
+LAUNCHED = {"ai-devops-aws-beginners"}  # owner-approved launches (2026-12-08: AWS for Beginners)
 READY: set[str] = {"100-beginner-courses/ai-devops-aws/00-welcome", "100-beginner-courses/ai-devops-aws/99-continue-learning", "100-beginner-courses/ai-devops-azure/99-continue-learning", "100-beginner-courses/devsecops-aws/99-continue-learning", "100-beginner-courses/devsecops-azure/99-continue-learning"}  # QA PASS folders of the NEW lessons: planned flag off
 ENVS = {"staging": {"apiUrl": "https://staging.ai-devopseasylearning.com/api"}, "production": {"apiUrl": "https://ai-devopseasylearning.com/api"}}
 
@@ -182,7 +183,7 @@ def build_from_parent(c):
     n = sum(len(s["lessons"]) for s in sections)
     course = {"title": c["title"], "subtitle": c["subtitle"], "description": desc(c, n, full), "level": "beginner", "language": "en",
               "categorySlug": pc.get("categorySlug"), "cover": c["cover"], "quizzes": pc.get("quizzes", "from-captions"),
-              "objectives": c["objectives"], "requirements": c["req"], "priceCents": c["price"], "comingSoon": True}
+              "objectives": c["objectives"], "requirements": c["req"], "priceCents": c["price"], "comingSoon": c["slug"] not in LAUNCHED}
     plan = base(c, course, sections, [(c["parent"], f"Next step: the full course, {full}")], None)
     if parent.get("sourceDir") and parent["sourceDir"] != SOURCE:
         plan["sourceDir"] = parent["sourceDir"]
@@ -202,7 +203,7 @@ def build_new(c):
     n = sum(len(s["lessons"]) for s in sections)
     course = {"title": c["title"], "subtitle": c["subtitle"], "description": desc(c, n), "level": "beginner", "language": "en",
               "categorySlug": c["category"], "cover": c["cover"], "quizzes": "from-captions", "objectives": c["objectives"],
-              "requirements": c["req"], "priceCents": c["price"], "comingSoon": True}
+              "requirements": c["req"], "priceCents": c["price"], "comingSoon": c["slug"] not in LAUNCHED}
     return base(c, course, sections, c["related"], None)
 
 

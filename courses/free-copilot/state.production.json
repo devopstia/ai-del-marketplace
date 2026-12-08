@@ -16,8 +16,32 @@
     "95-free-copilot/08-fcp-privacy": "52a77984-201f-4e3b-ad87-933c4b876964",
     "95-free-copilot/99-fcp-continue-learning": "71131012-78a8-4a58-9ae9-4eab2c7ac4ab"
   },
-  "quizzes": {},
+  "quizzes": {
+    "95-free-copilot/01-fcp-one-app": "38d9191a-4c7a-4fbe-b6f9-b928fa5e135f"
+  },
   "articles": {},
-  "files": {},
-  "courseId": "659b7714-5934-4b10-b1ee-80af5f15a312"
+  "files": {
+    "0e658732391b86a069b0b36e69d3d30123ee319408a3dd42364405f43d1c6c42": {
+      "kind": "video",
+      "assetId": "97ac34ba-2ddc-4f56-bbe2-5870e5ec4880",
+      "name": "the-one-copilot-app-web-phone-and-windows.mp4",
+      "at": "2026-12-08T19:50:00.855Z"
+    },
+    "59587004150809951ca08311764fc4a76710509a8504426c8488324c403bea51": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/659b7714-5934-4b10-b1ee-80af5f15a312/resources/db3c4484-8a25-437e-8675-763bc393d5ff/the-one-copilot-app-web-phone-and-windows-slides.pdf",
+      "name": "the-one-copilot-app-web-phone-and-windows-slides.pdf",
+      "at": "2026-12-08T19:50:02.231Z"
+    }
+  },
+  "courseId": "659b7714-5934-4b10-b1ee-80af5f15a312",
+  "captions": {
+    "97ac34ba-2ddc-4f56-bbe2-5870e5ec4880": "0e8370b8af5a83a78644c21fd6849ad65bfd22e68e02e4f5a80051f22639c92a"
+  },
+  "resources": {
+    "95-free-copilot/01-fcp-one-app#slides": "59587004150809951ca08311764fc4a76710509a8504426c8488324c403bea51"
+  },
+  "quizFiles": {
+    "95-free-copilot/01-fcp-one-app": "cace2630c28f68356448fbe631f82f27c0d6b05735f4a825f646ab7da30c2741"
+  }
 }
