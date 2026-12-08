@@ -14,6 +14,8 @@ import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCE = "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos"
+# Owner 2026-12-07 ("a"): tm5 is reused unchanged in RAG Explained; its invented example differs from the real policy in the next lessons.
+TM5_NOTE = "How to get better answers from AI. Note: this lesson uses an invented example; the next lessons use a real company policy, where the answer is different."
 REQ = ["No AI experience needed", "A computer or phone with a web browser"]
 
 
@@ -26,8 +28,10 @@ def new(folder, title, summary, short, role=None, preview=False):
     return l
 
 
-def old(folder, title=None, short=None, preview=False):
+def old(folder, title=None, short=None, preview=False, summary=None):
     l = {"folder": folder}
+    if summary:
+        l["summary"] = summary
     if title:
         l["title"] = title
     if short:
@@ -71,7 +75,7 @@ COURSES = [
                      "Compare keyword, vector and hybrid search", "Choose between prompting, RAG and fine-tuning", "Explain who builds a RAG system and who runs it"],
          related=[("ai-for-devops-aws", "Next step: build a RAG chatbot and RAG on Amazon Bedrock"), ("ai-for-devops-azure", "Next step: build a RAG chatbot and RAG on Azure")],
          paid="AI for DevOps on AWS or Azure", adds="a production-style RAG chatbot, then RAG on Amazon Bedrock Knowledge Bases or on Azure",
-         sections=[("Why AI needs your documents", ["WELCOME", new("88-free-rag/01-far-what-is-rag", "What is RAG? An AI that looks things up before it answers", "The same question answered without and with your documents, and why the second answer can be trusted.", "What is RAG", preview=True), old("02-ai-foundations/05-tm5-answer-quality")]),
+         sections=[("Why AI needs your documents", ["WELCOME", new("88-free-rag/01-far-what-is-rag", "What is RAG? An AI that looks things up before it answers", "The same question answered without and with your documents, and why the second answer can be trusted.", "What is RAG", preview=True), old("02-ai-foundations/05-tm5-answer-quality", summary=TM5_NOTE)]),
                    ("How RAG works", [old("02-ai-foundations/06-tm6-rag-words-preparing"), old("02-ai-foundations/07-tm7-embeddings-vectors"), old("02-ai-foundations/08-tm8-rag-search-answer"), old("02-ai-foundations/09-tm9-where-data-lives")]),
                    ("RAG in the real world", [old("07-building-rag/20-r7-one-architecture-three-implementations"), old("46-prep-aif-c01/14-paif-customization-costs"), old("08-ai-production/20-r6-who-builds-who-runs"), "CLOSER"])]),
     dict(slug="free-ai-in-production", what="what changes when AI runs for real: evaluation, security, cost and operations", top="89-free-ai-production", prefix="fap", template="blueprint-ai-in-production", priority=3,

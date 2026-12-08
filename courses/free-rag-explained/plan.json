@@ -48,6 +48,7 @@
         },
         {
           "folder": "02-ai-foundations/05-tm5-answer-quality",
+          "summary": "How to get better answers from AI. Note: this lesson uses an invented example; the next lessons use a real company policy, where the answer is different.",
           "title": "Hallucinations, grounding and judging AI answers"
         }
       ]
