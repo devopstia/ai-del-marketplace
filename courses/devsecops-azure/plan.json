@@ -676,7 +676,7 @@
           "title": "Hands-on: watch a TLS and an mTLS handshake with curl",
           "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
           "short": "watch a TLS and an mTLS handshake with curl",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/68-dso-formats",
