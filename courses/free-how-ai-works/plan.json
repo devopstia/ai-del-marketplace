@@ -85,8 +85,7 @@
           "folder": "86-free-how-ai-works/10-fah-training-fine-tuning",
           "title": "How models are trained and fine-tuned",
           "summary": "Pre-training, fine-tuning and feedback, in everyday terms: where a model's knowledge comes from.",
-          "short": "Training",
-          "planned": true
+          "short": "Training"
         }
       ]
     },
