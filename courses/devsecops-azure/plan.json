@@ -306,7 +306,7 @@
           "folder": "40-devsecops-shared/24-dso-ai-secure-code-review",
           "title": "AI-assisted secure code review, proved by tests",
           "summary": "Use AI review on a pull request and verify each claim. AI comments vs test results vs Semgrep.",
-          "planned": true
+          "planned": false
         }
       ]
     },
