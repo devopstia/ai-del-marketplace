@@ -102,7 +102,7 @@ COURSES = [
                                                     new("86-free-how-ai-works/09-fah-context-windows", "Context windows and memory: why long chats forget", "What fits in a context window, what it costs, and how apps give AI a longer memory.", "Context windows"),
                                                     new("86-free-how-ai-works/10-fah-training-fine-tuning", "How models are trained and fine-tuned", "Pre-training, fine-tuning and feedback, in everyday terms: where a model's knowledge comes from.", "Training")]),
                    ("Using AI well", [old("02-ai-foundations/05-tm5-answer-quality"), new("86-free-how-ai-works/12-fah-hallucinations", "AI hallucinations: why AI can sound sure and still be wrong", "Where made-up answers come from, how to spot them, and how to check an answer before you rely on it.", "Hallucinations"), old("02-ai-foundations/07-tm7-embeddings-vectors"),
-                                      new("86-free-how-ai-works/14-fah-multimodal", "Images, voice and video: multimodal AI", "One model that reads, sees and listens: what it is good at and where it still fails.", "Multimodal"),
+                                      new("86-free-how-ai-works/14-fah-multimodal", "86-free-how-ai-works/12-fah-hallucinations", "Images, voice and video: multimodal AI", "One model that reads, sees and listens: what it is good at and where it still fails.", "Multimodal"),
                                       new("86-free-how-ai-works/15-fah-open-closed-local", "Open, closed and local models", "Who owns a model, what you can run yourself, and the privacy and cost trade-offs.", "Open vs closed"),
                                       new("86-free-how-ai-works/16-fah-responsible-ai", "Bias, privacy and responsible AI", "Where bias comes from, what to keep private, and simple habits for using AI responsibly.", "Responsible AI"), "CLOSER"])]),
     dict(slug="free-prompt-starter", what="the four parts of a good request, examples, reasoning and staying safe", top="90-free-prompt-starter", prefix="fps", template="blueprint-prompt-starter", priority=5,
@@ -177,7 +177,7 @@ TITLES = known_titles()
 
 
 LAUNCHED = {"free-ai-in-production", "free-agents-mcp", "free-rag-explained"}  # AI in Production launched 2026-12-07; Agents & MCP (owner via the video agent) and RAG Explained ("a") launch at the next sign-in
-READY = {"89-free-ai-production/00-fap-welcome", "89-free-ai-production/99-fap-continue-learning", "86-free-how-ai-works/06-fah-how-an-llm-works", "87-free-agents-mcp/00-faa-welcome", "87-free-agents-mcp/99-faa-continue-learning", "87-free-agents-mcp/01-faa-inside-an-agent", "87-free-agents-mcp/03-faa-tool-use", "86-free-how-ai-works/14-fah-multimodal", "88-free-rag/00-far-welcome", "88-free-rag/01-far-what-is-rag", "88-free-rag/99-far-continue-learning", "87-free-agents-mcp/05-faa-multi-agent"}  # QA PASS (lesson exists): planned flag off
+READY = {"89-free-ai-production/00-fap-welcome", "89-free-ai-production/99-fap-continue-learning", "86-free-how-ai-works/06-fah-how-an-llm-works", "87-free-agents-mcp/00-faa-welcome", "87-free-agents-mcp/99-faa-continue-learning", "87-free-agents-mcp/01-faa-inside-an-agent", "87-free-agents-mcp/03-faa-tool-use", "86-free-how-ai-works/14-fah-multimodal", "86-free-how-ai-works/12-fah-hallucinations", "88-free-rag/00-far-welcome", "88-free-rag/01-far-what-is-rag", "88-free-rag/99-far-continue-learning", "87-free-agents-mcp/05-faa-multi-agent"}  # QA PASS (lesson exists): planned flag off
 
 
 def build(c):

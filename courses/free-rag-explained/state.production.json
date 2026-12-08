@@ -25,7 +25,10 @@
     "02-ai-foundations/09-tm9-where-data-lives": "cc8fc6f7-ff67-4ece-a7e2-603eef49fa9a",
     "07-building-rag/20-r7-one-architecture-three-implementations": "1cb12e44-d68a-4482-b208-56423bb197c6",
     "46-prep-aif-c01/14-paif-customization-costs": "b931377c-b429-4f0e-8f84-856e6dda4b6c",
-    "08-ai-production/20-r6-who-builds-who-runs": "04760471-bdcb-4f9d-bb80-f2ca96530232"
+    "08-ai-production/20-r6-who-builds-who-runs": "04760471-bdcb-4f9d-bb80-f2ca96530232",
+    "88-free-rag/00-far-welcome": "1c962721-edaf-4600-b961-210d27af00cd",
+    "88-free-rag/01-far-what-is-rag": "89a23671-dcd5-447a-be87-1b9138022af3",
+    "88-free-rag/99-far-continue-learning": "e3e643b2-6f14-425b-b50a-1f8d551b12ee"
   },
   "articles": {},
   "files": {
@@ -34,18 +37,57 @@
       "assetId": "6e3323df-1c38-4385-b588-a3862bf63e3a",
       "name": "what-is-rag-1-minute-short.mp4",
       "at": "2026-12-07T17:13:18.701Z"
+    },
+    "aff38f79a614e8b9338d9039b69530b87c0af427bd66dc4fe1a365e64d95f10e": {
+      "kind": "video",
+      "assetId": "acfc2dfc-a1dc-4a4e-9f09-9fed95c20ccf",
+      "name": "welcome-what-you-will-understand-by-the-end.mp4",
+      "at": "2026-12-08T05:50:28.618Z"
+    },
+    "3c720075179210d7f72d30a9f4d9db299084b06f37fcb85486565a4ad28f85e9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/04c8a927-3766-4462-96ad-a67bbe14c30d/resources/98fc3e5c-7115-47c8-aaad-d82deb101e8e/welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "name": "welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "at": "2026-12-08T05:50:29.692Z"
+    },
+    "0e47dddc1220228d75b26ec8992719a32a6746e49318d6a1fd334d04c61836bc": {
+      "kind": "video",
+      "assetId": "fc8864ad-9940-412b-b28c-9939100829cf",
+      "name": "what-is-rag-an-ai-that-looks-things-up-before-it-answers.mp4",
+      "at": "2026-12-08T05:50:49.365Z"
+    },
+    "ba937807f0c0ed45d14fe8f1d91b22efa2694421d73bb3f6f86f1c77e4706f4a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/04c8a927-3766-4462-96ad-a67bbe14c30d/resources/b9d9ec57-e2fa-47bc-ad42-4ea88871f471/what-is-rag-an-ai-that-looks-things-up-before-it-answers-slides.pdf",
+      "name": "what-is-rag-an-ai-that-looks-things-up-before-it-answers-slides.pdf",
+      "at": "2026-12-08T05:50:50.472Z"
+    },
+    "37ac438b668bc67a7822002028c21e043ea8746558af493c1df0b7954668963d": {
+      "kind": "video",
+      "assetId": "fd899459-2caa-4a4c-84f1-32773e2345ae",
+      "name": "continue-learning-ai-for-devops-on-aws-or-azure.mp4",
+      "at": "2026-12-08T05:51:04.894Z"
+    },
+    "2c328850421af666edf4bfba295ce8857334e301519ebb659697bf8f869f58e9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/04c8a927-3766-4462-96ad-a67bbe14c30d/resources/422ca4b1-d635-48e3-8716-4b427b644160/continue-learning-ai-for-devops-on-aws-or-azure-slides.pdf",
+      "name": "continue-learning-ai-for-devops-on-aws-or-azure-slides.pdf",
+      "at": "2026-12-08T05:51:05.585Z"
     }
   },
   "courseId": "04c8a927-3766-4462-96ad-a67bbe14c30d",
   "captions": {
-    "ae6a8932-2d22-414c-9a02-302345195b01": "5c856c9d68788020f2c5ed9487e384a76f57a18c16caadcd80478c36c185aa7b",
+    "ae6a8932-2d22-414c-9a02-302345195b01": "c6b3e2267786f318620be1487b63385ad819f9053c14cc96415c012a5a029a37",
     "099da352-dcc7-4c6f-acbb-045beec0db33": "1ba453ae51be1fb93dca3f4736be4ed60f95d5309ad44eede6bafee20fd8da22",
     "fd6ea384-6da6-42ae-827f-58b2837e1c04": "19f340f3313312ebb8952d8ae46f0730ab9937f2d8a64f55c45b1e844cc2d104",
     "a1cece0d-3b69-4e18-b755-d8bc44ecdb36": "71c817c5c5cab6badd5a11c5ef99f30144770bca13ff0051ab1e53b95fd50b00",
     "aa5fcd0b-9f57-4efe-a3d4-8172adfd66f8": "173a6dca212c2a25e60842066caac60a48842b3c96eea1dd7803d26ad1bf3045",
     "b536f9a6-5dba-4f59-8abb-641680611ad9": "189f916f5dacb5bb752e43559675cf289c1da369ea828bc493a45b153acd31f4",
     "800d43ad-e507-4ff3-bfd5-e0810ed4d7ef": "6c3352ede216e871bb8abdf18c988f66de87f247c40877f6377beaf1eb9c0a26",
-    "0d5e450d-230d-4b23-a8a8-3072ec49420a": "e2206d7c474ad2f961d5dc9cac2f6f14bfb86a8469482f735800725196775084"
+    "0d5e450d-230d-4b23-a8a8-3072ec49420a": "e2206d7c474ad2f961d5dc9cac2f6f14bfb86a8469482f735800725196775084",
+    "acfc2dfc-a1dc-4a4e-9f09-9fed95c20ccf": "d201dc8ae474192548a8b241ed90057b16cef64218d5cb1d93aa3af5e1aa0c9c",
+    "fc8864ad-9940-412b-b28c-9939100829cf": "dc3b299c541aa07f42a1e90eae98dabbaea56af237530ed8aa8838fd38f356af",
+    "fd899459-2caa-4a4c-84f1-32773e2345ae": "f0a553526f1c5f2d784658a1d739f90df2927164b0498b11d4fa2af4821f0e86"
   },
   "resources": {
     "02-ai-foundations/05-tm5-answer-quality#slides": "dc174e86fd53665693fdbd6af4ac9b297be3ca855aa50f001a57ceddae77624e",
@@ -55,7 +97,10 @@
     "02-ai-foundations/09-tm9-where-data-lives#slides": "c4e3d573143dee99b70a5e2767e01eb26a50d316412aabb23ae173e04ab8e2b3",
     "07-building-rag/20-r7-one-architecture-three-implementations#slides": "2ae8f4b4d8b19a88601d8595bf59a6a374616992b3ebf0db2e43756f258714e2",
     "46-prep-aif-c01/14-paif-customization-costs#slides": "affa7fcc08cda59723e44aee2665933a2db27405c4d267b9f092424ae2ef732c",
-    "08-ai-production/20-r6-who-builds-who-runs#slides": "0ee32539219e6814f8124ba2cae784b8ce43e2377377fde3cec9375c8c214c7e"
+    "08-ai-production/20-r6-who-builds-who-runs#slides": "0ee32539219e6814f8124ba2cae784b8ce43e2377377fde3cec9375c8c214c7e",
+    "88-free-rag/00-far-welcome#slides": "3c720075179210d7f72d30a9f4d9db299084b06f37fcb85486565a4ad28f85e9",
+    "88-free-rag/01-far-what-is-rag#slides": "ba937807f0c0ed45d14fe8f1d91b22efa2694421d73bb3f6f86f1c77e4706f4a",
+    "88-free-rag/99-far-continue-learning#slides": "2c328850421af666edf4bfba295ce8857334e301519ebb659697bf8f869f58e9"
   },
   "quizFiles": {
     "02-ai-foundations/05-tm5-answer-quality": "2702711e1093157415ec36d61f91c226bca117fa61b89647dca315163a9f34ea",
@@ -65,7 +110,10 @@
     "02-ai-foundations/09-tm9-where-data-lives": "9591680962cd20a44c8f7699219df42093311a4a817696f274f652c3c11f9e27",
     "07-building-rag/20-r7-one-architecture-three-implementations": "72efaaefe9f822dd0cb4ee018ff4e67b370220b13d3af5266b1dbbfedd888c68",
     "46-prep-aif-c01/14-paif-customization-costs": "cf6eb3f2663bf7ca23083aedbdb4485c73661669b12c1493095a8f70e36e9e73",
-    "08-ai-production/20-r6-who-builds-who-runs": "019f1be0970e24e70180be5e6ae1965de8a77e63f67058d46908b185faf90688"
+    "08-ai-production/20-r6-who-builds-who-runs": "019f1be0970e24e70180be5e6ae1965de8a77e63f67058d46908b185faf90688",
+    "88-free-rag/00-far-welcome": "897c01199bcb3e6421368fec8b4933cb0e0711b83454ef8fc30f9d5dc193598e",
+    "88-free-rag/01-far-what-is-rag": "d4015fa4e878a020f674775ebb5c57abbab2408ce3b6e3be14ad71a4912e8ad3",
+    "88-free-rag/99-far-continue-learning": "9822cc5fd6d464768d3fc6dfcb1c3d591fc97e418240eb5decaff3e405714a8e"
   },
   "assessments": {}
 }

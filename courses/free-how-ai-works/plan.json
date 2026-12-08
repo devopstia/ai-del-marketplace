@@ -102,8 +102,7 @@
           "folder": "86-free-how-ai-works/12-fah-hallucinations",
           "title": "AI hallucinations: why AI can sound sure and still be wrong",
           "summary": "Where made-up answers come from, how to spot them, and how to check an answer before you rely on it.",
-          "short": "Hallucinations",
-          "planned": true
+          "short": "Hallucinations"
         },
         {
           "folder": "02-ai-foundations/07-tm7-embeddings-vectors",
@@ -111,9 +110,10 @@
         },
         {
           "folder": "86-free-how-ai-works/14-fah-multimodal",
-          "title": "Images, voice and video: multimodal AI",
-          "summary": "One model that reads, sees and listens: what it is good at and where it still fails.",
-          "short": "Multimodal"
+          "title": "86-free-how-ai-works/12-fah-hallucinations",
+          "summary": "Images, voice and video: multimodal AI",
+          "short": "One model that reads, sees and listens: what it is good at and where it still fails.",
+          "role": "Multimodal"
         },
         {
           "folder": "86-free-how-ai-works/15-fah-open-closed-local",

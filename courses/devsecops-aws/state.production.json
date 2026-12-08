@@ -329,7 +329,10 @@
     "40-devsecops-shared/02-dso-lab-setup": "4bf47ab5-85e7-4e09-b983-46d343355bee",
     "40-devsecops-shared/12-dso-stride-with-ai": "e54d45ed-7f5f-4840-9aa2-c04e5dcb1174",
     "40-devsecops-shared/20-dso-injection": "bbe4ae73-17c7-4bbc-98f4-c2a025f8771b",
-    "40-devsecops-shared/21-dso-access-control": "e568d313-dac3-4051-8172-addda9c74c99"
+    "40-devsecops-shared/21-dso-access-control": "e568d313-dac3-4051-8172-addda9c74c99",
+    "40-devsecops-shared/22-dso-auth-sessions": "d6c477e8-65c2-46a7-a6f0-a85273bf7f45",
+    "40-devsecops-shared/24-dso-ai-secure-code-review": "7acea7a9-883c-4417-9dff-1dde3870a240",
+    "40-devsecops-shared/67d-dso-demo-tls-handshake": "8b279d58-8a4d-4377-8ada-0399bffce82e"
   },
   "articles": {},
   "files": {
@@ -1106,17 +1109,71 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/318bac1d-1b3c-41d5-b823-2deac8d89a5f/broken-access-control-and-idor-lab.zip",
       "name": "broken-access-control-and-idor-lab.zip",
       "at": "2026-12-07T17:21:22.886Z"
+    },
+    "af2632d6dd82cec855c34ed3921c641f105d5a84f7903ab771442757f6b092d7": {
+      "kind": "video",
+      "assetId": "2162b325-e302-440e-b753-b29f89b0094c",
+      "name": "authentication-sessions-and-password-storage.mp4",
+      "at": "2026-12-08T05:55:27.082Z"
+    },
+    "df6aeeb7bdcee7ee1120c466699a00873cfbb6bf2c405b5c41dd04b4eebbd877": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/6e4cc52d-336c-4332-88f5-8a25c152689c/authentication-sessions-and-password-storage-slides.pdf",
+      "name": "authentication-sessions-and-password-storage-slides.pdf",
+      "at": "2026-12-08T05:55:28.483Z"
+    },
+    "18e8c13bb27071a5b5979bc68dd7d5ad4ed70a45bf0eaa2c3188b6b401b3f43b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/b3907a46-d622-45a5-b030-d1fe87f197eb/authentication-sessions-and-password-storage-lab.zip",
+      "name": "authentication-sessions-and-password-storage-lab.zip",
+      "at": "2026-12-08T05:55:28.871Z"
+    },
+    "e3d3f85e053fea5653a0954ca3bf130a2ed0440060f9970efc24566ca45255aa": {
+      "kind": "video",
+      "assetId": "c98073b1-dc09-49e3-bb98-823177ecc2f6",
+      "name": "ai-assisted-secure-code-review-proved-by-tests.mp4",
+      "at": "2026-12-08T05:55:59.124Z"
+    },
+    "50fc0a3bde6b35cbb132c9ecb07dcdb7f9841d61bed922ed624afbe582ffda8d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/f29870d9-f574-4aae-a298-f2299a178b2f/ai-assisted-secure-code-review-proved-by-tests-slides.pdf",
+      "name": "ai-assisted-secure-code-review-proved-by-tests-slides.pdf",
+      "at": "2026-12-08T05:56:00.529Z"
+    },
+    "c6b30826aac49045f9338f253f3d238f568971426251465853642149d90c01de": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/b4903fc9-ea43-423e-8275-02a4a1e22b54/ai-assisted-secure-code-review-proved-by-tests-lab.zip",
+      "name": "ai-assisted-secure-code-review-proved-by-tests-lab.zip",
+      "at": "2026-12-08T05:56:00.904Z"
+    },
+    "742f1a6a05a3dc57f5a68f37a94eeea7fab6b7ef587951d62fa1fe7be4024755": {
+      "kind": "video",
+      "assetId": "8cef13c5-e255-40db-87c2-5bb225295356",
+      "name": "hands-on-watch-a-tls-and-an-mtls-handshake-with-curl.mp4",
+      "at": "2026-12-08T05:56:50.918Z"
+    },
+    "821800ef36653e2d134e5f7d12307cb8c3e12c4060f0c1cb98e18b8e4d407a66": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/2244fde1-88cf-4743-abad-8932354057da/hands-on-watch-a-tls-and-an-mtls-handshake-with-curl-slides.pdf",
+      "name": "hands-on-watch-a-tls-and-an-mtls-handshake-with-curl-slides.pdf",
+      "at": "2026-12-08T05:56:52.101Z"
+    },
+    "9eb651f1401487890a74ef85a80bf915db35f14cc79b3856ae2b3d8a9f60a314": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/b2e52e84-a3ee-4661-87be-90df44564d86/hands-on-watch-a-tls-and-an-mtls-handshake-with-curl-lab.zip",
+      "name": "hands-on-watch-a-tls-and-an-mtls-handshake-with-curl-lab.zip",
+      "at": "2026-12-08T05:56:52.400Z"
     }
   },
   "courseId": "2c46ad54-474e-428c-978e-7b095fe0118c",
   "captions": {
-    "76339c51-5fc3-4ad3-99a6-353428d5b2e6": "de0b5199fbdd3dd41fe3f717a0d036499dce1c54c7bf319a3a837b76f2697f89",
+    "76339c51-5fc3-4ad3-99a6-353428d5b2e6": "713d693674b0a0710db5512a9d016a4e06ced8b9fc105692f9659cdbc2df5df8",
     "dd2aaea7-2568-4026-af6b-cb1212395bef": "c4f5a0abf23eedf485077629331fb47efa243fee2c3f2b44a63d0965368e0ff0",
     "1bca329b-6c6a-4ab9-ad19-520600cd0751": "ab58d66d3748d79ee2bdb6b8e0d6d249326d9e3b6325a89bf0d7b757553cfcd8",
     "83fed391-7516-47e0-a4b2-348b32b304f6": "4ddcc0f654c65b57e41339a60ea1ab11b655c3b6d61aa6ca6ba036800088e645",
     "b743ec1c-1315-40a7-9014-1f62e5e05044": "d85eacfccb6cace33547afafe68fcd8fafbefa7d655f651c18eefce0c0387193",
     "78d31b73-eee0-414d-8be3-5bce24c7738b": "cc1346cb9d2f6de24c84e94e279a7eb9049b4b7574a7200dba2b46207e2ba6f5",
-    "9b787281-3409-4cc5-83ae-aff0dfee3aba": "4560c14d1b515d7f6e2e7f9960921fce67b8c5443ca93da40b04385c84380785",
+    "9b787281-3409-4cc5-83ae-aff0dfee3aba": "b67f571f31f226e5b87d14efe4e5ad553acf0ec719daeb531e37a8846029ec7b",
     "ec4336b3-eb3b-446d-864c-33587b6f1751": "fa519703d43f18799ce21f70834282d55f393425d8d563ad80c8e047ce4c71d8",
     "73326db5-302a-41aa-97e8-0d2542d09e00": "819966bffb2a639c9268db29cbf8e317a621e1e688a1a930024039487f69b591",
     "20208d73-cf14-4a74-b777-5c42f2dbec00": "ebf3806970421036271f69f411a8b1f501e4a1ab4e9b917c69dfeb0c0a20838f",
@@ -1127,7 +1184,7 @@
     "3693499f-d617-4a10-835f-700419e6b74c": "4e30d31c78b10a5f4c180f05cc56cf022082073675447c49177c443e5331284e",
     "0888e3d9-7c13-43e6-b97f-3cb4f0340ea4": "27b0ad29749c16d8916ca392cd6bfebf6858579d934ea41ea9ff769d917c0628",
     "ef60b555-29d7-48ee-bde4-b0a8e53c7a4d": "d614499633d5f9df9319d977851b93f6d9b279c0ef26bce5c1f16eac1518d574",
-    "e1deb185-57bb-4f0e-9d1e-3619a7caf1c2": "4894c818dfc627c4f2ffa7fe1de0823343554da891f5c69d3e6b81bab55e6bf7",
+    "e1deb185-57bb-4f0e-9d1e-3619a7caf1c2": "b503d6dfb93845a8d0b6b3f86973ec279a16ddc38690c9dfa5253a8494fbbec1",
     "13b3bf3b-c7d9-4ae9-a6e4-e6c5414f7576": "5aa69e3ecf7a5c599f519f542ef33b5fb70bb9c8b67c626f3424d2a0d74bdaf4",
     "6aefa000-8b44-43f8-96ae-e85ab2249c49": "7db2121af6a104074cacceb982697f6fe731f01502e2dc2c00233cf15c76910a",
     "382a10ab-7515-484a-92bc-bb49c8b02430": "726fc207272c7651255f8e47519042ca3c6ebb6f1ea641c069c7f8f6d1f79fa0",
@@ -1145,7 +1202,7 @@
     "6e781ff5-4d47-49b4-8948-71623cb6db4a": "71676a313618577092bfe53a03d48820f0717d87a831afbc29ec9bb386a340df",
     "956a0b2f-3b9c-4605-b0a7-4b92642b15e7": "3d74d545879fa5099993501710764f548d4643591c87990fb352d229e2d4c994",
     "8801ee81-d839-4e54-8f43-2fe1bb459e47": "d712452fddac9f77bfc5ce412c0106bdff1851e2f6ace1d97cc63e4e8cc0c7c8",
-    "12c34ed0-b74c-4556-8395-c2b3864c0ef2": "22120fcaea4ed5ad321416d98b34a1f61f264ee318c05e46d8978c9678cd7301",
+    "12c34ed0-b74c-4556-8395-c2b3864c0ef2": "ee78a5f502e6e826c67e6b8da7fdf43a3182cb389ef0c4595b5e8103f307b262",
     "096b949c-1470-4c9e-9ba6-f26a56c8c1ab": "e2ee587ade65181760c61bf405803e705e9323743767cc993303d504ae1a024a",
     "151ed9fc-6914-4a49-b2d3-1480ba542231": "fb74f9b8fda74882e443e02625af4311534e78c343344ded50907f59f4657608",
     "b61ab407-40d9-43bd-bb9c-7b01f6739f7a": "5dd0404f5ac474d8a44539112c5777f8497c3e1235bdaacfaf1237fc9e3b7574",
@@ -1160,7 +1217,7 @@
     "911daa72-dcc3-4597-acaf-00a6c6747107": "a799d5650116e4848cd64da2eeeb01837ee3e5e657fff7ea8be43583f03ccf5b",
     "1a48438e-d0be-4178-a01a-2947ca4189cb": "86092004cf4eb7229b56cdd25893640ee2d139f4db3b44f8ea8dda1c100658fd",
     "a8ec9750-8e0b-42ea-8c3b-ff9db01cf554": "ed81a94cdaa79835d76092e5582f4c4bf01f4f07362eed3cce296dab3d11a9ae",
-    "baf8f7dd-bb91-4dc9-9be9-c5f6cc6e6194": "14d2f207b69cf26a0f118f091765d34636962c9637e6afa6ce3458f08e4e850d",
+    "baf8f7dd-bb91-4dc9-9be9-c5f6cc6e6194": "30ca9402d4efc7408043a053eb9701e7de533b1041c2bb3d054017908daa7a44",
     "e2c255fe-737a-4409-9760-d099a4674e56": "f610e8853493c0c39fd1278f37caeb7b6fc602cb7872004485c0c00e6933d84d",
     "205ed255-4581-4b55-a5fc-bee9bde9de96": "ee5712e46e17d4b38586e4668b71e262a1b1868949126f497a9322fbee075da5",
     "aa54c164-fd7b-4b88-b405-de6f45d1016f": "5334e3f5d60919a53f98ff80705ef1c670fdb8aca260cc9bde4a1ef74eb6ceca",
@@ -1174,7 +1231,10 @@
     "9e1ecb3b-7db2-4e00-b1dd-173657dde373": "fd054c0e21f02a856ee217324e0a55caf4c5aade940f67fc59c056848c6cd143",
     "7a699c2f-2143-425e-9b41-240baf3a1f08": "d2eb646325307f8f6c8c370425b5c61cfbfb624cf2022c5d788ca65d0243da00",
     "2b7fc965-784d-4414-a48e-774949705095": "afeeab98ec697fa4e194c73aef0c66b73fe440422f3feb0d89c13b8189417c0d",
-    "3caa6def-434b-4c3c-9ff9-9c4669194970": "6e2380753482068616f3686bdd7aa6dbeb94158df2343476a9bd2a244aaeb0b9"
+    "3caa6def-434b-4c3c-9ff9-9c4669194970": "6e2380753482068616f3686bdd7aa6dbeb94158df2343476a9bd2a244aaeb0b9",
+    "2162b325-e302-440e-b753-b29f89b0094c": "9776eb0bede5e672f6b576e870ae7f241cca58c80f39bbbe92a1bd82df37e0bb",
+    "c98073b1-dc09-49e3-bb98-823177ecc2f6": "aa2a4d7e021389c5b24e91f70c2f996126e33a7f48202fffca43609a626b01da",
+    "8cef13c5-e255-40db-87c2-5bb225295356": "25aecd863e513f3b18d5338d30f16bb55b7d0ccd06db6346c7cdf892f00f207c"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
@@ -1249,7 +1309,13 @@
     "40-devsecops-shared/20-dso-injection#slides": "98542c65fec91ea901f896027677a1a85c0829ce7de54533af72a8a5613b604c",
     "40-devsecops-shared/20-dso-injection#labs": "3813cf1a64f974d291fdfc951d2be17895d968563b18d278cc250f8492e8ec4d",
     "40-devsecops-shared/21-dso-access-control#slides": "2b2571704e488019be591342ebdffba3acbc5c35b801f7b6dd1fbc2587743eaa",
-    "40-devsecops-shared/21-dso-access-control#labs": "048833abf1a1be8713b62367ea1311cc413fc00b47b08a0e2148e2232f7b3865"
+    "40-devsecops-shared/21-dso-access-control#labs": "048833abf1a1be8713b62367ea1311cc413fc00b47b08a0e2148e2232f7b3865",
+    "40-devsecops-shared/22-dso-auth-sessions#slides": "df6aeeb7bdcee7ee1120c466699a00873cfbb6bf2c405b5c41dd04b4eebbd877",
+    "40-devsecops-shared/22-dso-auth-sessions#labs": "18e8c13bb27071a5b5979bc68dd7d5ad4ed70a45bf0eaa2c3188b6b401b3f43b",
+    "40-devsecops-shared/24-dso-ai-secure-code-review#slides": "50fc0a3bde6b35cbb132c9ecb07dcdb7f9841d61bed922ed624afbe582ffda8d",
+    "40-devsecops-shared/24-dso-ai-secure-code-review#labs": "c6b30826aac49045f9338f253f3d238f568971426251465853642149d90c01de",
+    "40-devsecops-shared/67d-dso-demo-tls-handshake#slides": "821800ef36653e2d134e5f7d12307cb8c3e12c4060f0c1cb98e18b8e4d407a66",
+    "40-devsecops-shared/67d-dso-demo-tls-handshake#labs": "9eb651f1401487890a74ef85a80bf915db35f14cc79b3856ae2b3d8a9f60a314"
   },
   "quizFiles": {
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
@@ -1311,6 +1377,9 @@
     "40-devsecops-shared/02-dso-lab-setup": "d910b29331e95d3c3cdb681ecbc737e20286bf6130ed99d037bbcf01c1518e56",
     "40-devsecops-shared/12-dso-stride-with-ai": "e1d39c6a3bb894220d7804315d86ee74201568d78e0c4840f57795658913b236",
     "40-devsecops-shared/20-dso-injection": "26859c2f314f2afdb49b298839384b4ac608e9a26e9eb881bd00375df1bf044e",
-    "40-devsecops-shared/21-dso-access-control": "ec27eb4ba840f4d51fdc14ac68ccebf36faa80cf364192da7e00f463760d3767"
+    "40-devsecops-shared/21-dso-access-control": "ec27eb4ba840f4d51fdc14ac68ccebf36faa80cf364192da7e00f463760d3767",
+    "40-devsecops-shared/22-dso-auth-sessions": "13e3be03dbed6f3d55e3f73c2a3208fc2fa494e8fa542f5258788d2d5202dee3",
+    "40-devsecops-shared/24-dso-ai-secure-code-review": "a824c163e79c2706289a41e093232335db27f83bb3016e332fefc4fd5bb4dd35",
+    "40-devsecops-shared/67d-dso-demo-tls-handshake": "9ec1138c15dcfaea2891a9e20a326910f9e1ececb01fc453b635627c25085ac9"
   }
 }

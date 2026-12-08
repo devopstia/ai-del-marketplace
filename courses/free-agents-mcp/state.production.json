@@ -30,7 +30,10 @@
     "43-aiops-shared/22-aio-agentops-intro": "2a507a68-a555-49c5-a669-9089006021a6",
     "05-agents-rag-ideas/21-r10-kagent-explained": "d4cf80df-8aab-47c2-962f-120b402e4720",
     "87-free-agents-mcp/00-faa-welcome": "15ce7ee4-da83-4843-a10c-93c089ae00dc",
-    "87-free-agents-mcp/99-faa-continue-learning": "e70f2e1d-114e-46f5-aaee-4bd75d9d64d1"
+    "87-free-agents-mcp/99-faa-continue-learning": "e70f2e1d-114e-46f5-aaee-4bd75d9d64d1",
+    "87-free-agents-mcp/01-faa-inside-an-agent": "02d11773-b423-4d38-bde9-e25daa85c776",
+    "87-free-agents-mcp/03-faa-tool-use": "6f12631a-dcc7-42e9-a48e-f083b266efee",
+    "87-free-agents-mcp/05-faa-multi-agent": "0e5bc08e-e1c8-44c4-bada-833a298aa372"
   },
   "articles": {},
   "files": {
@@ -63,20 +66,59 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b091e92a-eda4-4bd5-ad46-36e57974205b/resources/f070760d-dcd3-40db-8fb9-b3d0d91b43a4/continue-learning-ai-for-devops-on-aws-or-azure-slides.pdf",
       "name": "continue-learning-ai-for-devops-on-aws-or-azure-slides.pdf",
       "at": "2026-12-07T21:21:19.181Z"
+    },
+    "0009a0211f0528cdd8d3aff88a327a1769dbddfeec1747122eecc05edd1dc31a": {
+      "kind": "video",
+      "assetId": "982bca94-8ff9-4473-9e4a-f994df14c37e",
+      "name": "inside-an-ai-agent-what-happens-when-you-give-it-a-task.mp4",
+      "at": "2026-12-08T05:51:46.716Z"
+    },
+    "f96fea8fd87cfd41ae4865c5a73982f92201679b9189d629dddd5e4d96d54523": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b091e92a-eda4-4bd5-ad46-36e57974205b/resources/1803f3f5-109c-4010-beba-3fa2055982a7/inside-an-ai-agent-what-happens-when-you-give-it-a-task-slides.pdf",
+      "name": "inside-an-ai-agent-what-happens-when-you-give-it-a-task-slides.pdf",
+      "at": "2026-12-08T05:51:47.808Z"
+    },
+    "d4adafdc1b1827b932b2729154ffc3366cccc78f5cc514a433c5e0b09dc03ce9": {
+      "kind": "video",
+      "assetId": "d80398de-9404-4a2c-ae1f-d5604d50acdd",
+      "name": "tool-use-and-function-calling-how-an-agent-actually-does-things.mp4",
+      "at": "2026-12-08T05:52:08.275Z"
+    },
+    "c2680d45ff15f1fb417ba36bf30479e0a00c4bc29dca5ea0246269190bc6ab8e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b091e92a-eda4-4bd5-ad46-36e57974205b/resources/39de401c-7c6f-4833-9d62-5aae83f00cad/tool-use-and-function-calling-how-an-agent-actually-does-things-slides.pdf",
+      "name": "tool-use-and-function-calling-how-an-agent-actually-does-things-slides.pdf",
+      "at": "2026-12-08T05:52:09.634Z"
+    },
+    "c8030a8a70bb2b0980c78097fc54451d49008b66e23f911884d5d1d49d3c74b4": {
+      "kind": "video",
+      "assetId": "403c7ffd-8b3e-4079-a4c6-e4515b16b045",
+      "name": "multi-agent-systems-when-several-agents-work-together.mp4",
+      "at": "2026-12-08T05:52:28.841Z"
+    },
+    "c8fdd572e208543c67841b644d4bebc9a0f60665d3fbef09781161d527ff7237": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b091e92a-eda4-4bd5-ad46-36e57974205b/resources/479f5149-af42-440f-9b11-20d6c1839f95/multi-agent-systems-when-several-agents-work-together-slides.pdf",
+      "name": "multi-agent-systems-when-several-agents-work-together-slides.pdf",
+      "at": "2026-12-08T05:52:29.876Z"
     }
   },
   "courseId": "b091e92a-eda4-4bd5-ad46-36e57974205b",
   "captions": {
     "37d92889-5ef4-4500-b120-f7db262fcd3d": "8c6bf7418f855db35e0c0dc0b4b9d7d6057a6f73cfcf325eed845aec0d59324d",
     "cc7bb0a6-7cf1-4f46-bb2a-b0540aa25c3a": "41eb397a395a66bca3c1bfb2715c82be17725b496b4b1b8fe2feffd3623a5ef6",
-    "a6cc2b7b-a49b-43ac-b42c-61320af0455c": "b4d9b575dbcdce9d1a8e2a95df1681de5d46ce5015299b909d211bf4d557bcb0",
+    "a6cc2b7b-a49b-43ac-b42c-61320af0455c": "928e8bb4640932590746cea9e104308755d0bd7d7bad018ab90002d655f1ee78",
     "1b406f4a-d4c7-4c90-8ea4-2a5aea3eaec4": "f84238f78bff6f500e1d84f4b4dac248bd122246d0416188f2bc77bf601ad68b",
     "78d31b73-eee0-414d-8be3-5bce24c7738b": "cc1346cb9d2f6de24c84e94e279a7eb9049b4b7574a7200dba2b46207e2ba6f5",
     "9beb9cc4-926f-4d96-904e-744245ecfbbe": "39b149ad8d93e097df8ba0f210263520f1515e62efc644cb3e37f94115c4de8d",
     "94c615a4-5c48-417c-a84d-a7f22bd0359a": "693eff41b8d21ed656f373e4a32683d1a4137595c47137a8d0300bfcd5f495b9",
     "6633d30f-a778-4523-9844-4d2dc4a09520": "8f95739a3beabce1e2e832cb6d371fe483656b0c34a5106f7f4cf8729b292b1f",
     "43bb553e-94c2-4091-8314-2bb0a30709ad": "fa658ce6eaa06287dc20730625d270e594183111216a192f73efb4a23ec5b6a0",
-    "98f62d57-b0ac-4895-95b2-02d2f5eedfb3": "f5c65c021164759d1edc1453fb0d59d81a04ec7a55e6af6b1234bba1a55ad39a"
+    "98f62d57-b0ac-4895-95b2-02d2f5eedfb3": "f5c65c021164759d1edc1453fb0d59d81a04ec7a55e6af6b1234bba1a55ad39a",
+    "982bca94-8ff9-4473-9e4a-f994df14c37e": "b055feeab05be39d433990a1fa7bde39850e87614a52c04917d454df5d291e76",
+    "d80398de-9404-4a2c-ae1f-d5604d50acdd": "4e1a73c791012d887970a5f26b2243e37fd8965ea9f54985937c216e8f7b5f4c",
+    "403c7ffd-8b3e-4079-a4c6-e4515b16b045": "e4608a97a89476724376e12e606c72813ea9b56f8941a61e03f14cbfe1bb4717"
   },
   "resources": {
     "02-ai-foundations/10-tm10-agent-words#slides": "8d59395c83d17bc058992db030e6d7fcfc62071ffb1f2aae4cd965970af7f2cc",
@@ -89,7 +131,10 @@
     "43-aiops-shared/22-aio-agentops-intro#slides": "26a59bcd683a404d730e18830505c2cfb42e4e48531452f5fcb8e13a02b7fe08",
     "05-agents-rag-ideas/21-r10-kagent-explained#slides": "9dea588fc69ca436689058719162eee1b9621e1f132e1fcc99d072694eae9437",
     "87-free-agents-mcp/00-faa-welcome#slides": "0a8edcf92d06bac677d48e4dc92f58c1bd95362206fb54cf58a32e5dfc629e36",
-    "87-free-agents-mcp/99-faa-continue-learning#slides": "a151ba7dbd0e231154d4198eff137a199e6aa7ae4723387f76ab3deb92b6f207"
+    "87-free-agents-mcp/99-faa-continue-learning#slides": "a151ba7dbd0e231154d4198eff137a199e6aa7ae4723387f76ab3deb92b6f207",
+    "87-free-agents-mcp/01-faa-inside-an-agent#slides": "f96fea8fd87cfd41ae4865c5a73982f92201679b9189d629dddd5e4d96d54523",
+    "87-free-agents-mcp/03-faa-tool-use#slides": "c2680d45ff15f1fb417ba36bf30479e0a00c4bc29dca5ea0246269190bc6ab8e",
+    "87-free-agents-mcp/05-faa-multi-agent#slides": "c8fdd572e208543c67841b644d4bebc9a0f60665d3fbef09781161d527ff7237"
   },
   "quizFiles": {
     "02-ai-foundations/10-tm10-agent-words": "1783ff9859d4c1842cdb45c8d897009b57f385b0303270b0228e430573aef778",
@@ -101,7 +146,10 @@
     "43-aiops-shared/22-aio-agentops-intro": "0a3ab258346bad72ebb0b5b9a1e72012679c8696c13a5a4e6f8ed7dfbcef5610",
     "05-agents-rag-ideas/21-r10-kagent-explained": "50859399691100f531b7bc7b1c87272343ba861c300bb27363841d1ac2b9ea88",
     "87-free-agents-mcp/00-faa-welcome": "e5d95e719e020502685905633ff48be6838abc2c2c5ad3656446f0c8e9009db9",
-    "87-free-agents-mcp/99-faa-continue-learning": "5e7dc102d45c6517ef1f912a88957c1556a24c0c3a3996a8c0ffde2d08e758de"
+    "87-free-agents-mcp/99-faa-continue-learning": "5e7dc102d45c6517ef1f912a88957c1556a24c0c3a3996a8c0ffde2d08e758de",
+    "87-free-agents-mcp/01-faa-inside-an-agent": "5b8ce4f98c943afadc859afdd28eacaad1b6a33a44be28fb2001cbceaa6775bc",
+    "87-free-agents-mcp/03-faa-tool-use": "d123166225d7886247af766025e29f03c65d5cade4b0f82c694c5d5c417472af",
+    "87-free-agents-mcp/05-faa-multi-agent": "38e1dfec07c440564dddccbd65081c323c8f72a9880d1f5dd810ae0fd3e29a7a"
   },
   "assessments": {}
 }

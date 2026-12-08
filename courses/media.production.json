@@ -8537,6 +8537,232 @@
       "courses": [
         "aiops-aws"
       ]
+    },
+    "aff38f79a614e8b9338d9039b69530b87c0af427bd66dc4fe1a365e64d95f10e": {
+      "kind": "video",
+      "assetId": "acfc2dfc-a1dc-4a4e-9f09-9fed95c20ccf",
+      "name": "welcome-what-you-will-understand-by-the-end.mp4",
+      "at": "2026-12-08T05:50:28.630Z",
+      "courses": [
+        "free-rag-explained"
+      ],
+      "status": "ready"
+    },
+    "3c720075179210d7f72d30a9f4d9db299084b06f37fcb85486565a4ad28f85e9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/04c8a927-3766-4462-96ad-a67bbe14c30d/resources/98fc3e5c-7115-47c8-aaad-d82deb101e8e/welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "name": "welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "at": "2026-12-08T05:50:29.706Z",
+      "courses": [
+        "free-rag-explained"
+      ]
+    },
+    "0e47dddc1220228d75b26ec8992719a32a6746e49318d6a1fd334d04c61836bc": {
+      "kind": "video",
+      "assetId": "fc8864ad-9940-412b-b28c-9939100829cf",
+      "name": "what-is-rag-an-ai-that-looks-things-up-before-it-answers.mp4",
+      "at": "2026-12-08T05:50:49.376Z",
+      "courses": [
+        "free-rag-explained"
+      ],
+      "status": "ready"
+    },
+    "ba937807f0c0ed45d14fe8f1d91b22efa2694421d73bb3f6f86f1c77e4706f4a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/04c8a927-3766-4462-96ad-a67bbe14c30d/resources/b9d9ec57-e2fa-47bc-ad42-4ea88871f471/what-is-rag-an-ai-that-looks-things-up-before-it-answers-slides.pdf",
+      "name": "what-is-rag-an-ai-that-looks-things-up-before-it-answers-slides.pdf",
+      "at": "2026-12-08T05:50:50.481Z",
+      "courses": [
+        "free-rag-explained"
+      ]
+    },
+    "37ac438b668bc67a7822002028c21e043ea8746558af493c1df0b7954668963d": {
+      "kind": "video",
+      "assetId": "fd899459-2caa-4a4c-84f1-32773e2345ae",
+      "name": "continue-learning-ai-for-devops-on-aws-or-azure.mp4",
+      "at": "2026-12-08T05:51:04.921Z",
+      "courses": [
+        "free-rag-explained"
+      ],
+      "status": "ready"
+    },
+    "2c328850421af666edf4bfba295ce8857334e301519ebb659697bf8f869f58e9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/04c8a927-3766-4462-96ad-a67bbe14c30d/resources/422ca4b1-d635-48e3-8716-4b427b644160/continue-learning-ai-for-devops-on-aws-or-azure-slides.pdf",
+      "name": "continue-learning-ai-for-devops-on-aws-or-azure-slides.pdf",
+      "at": "2026-12-08T05:51:05.605Z",
+      "courses": [
+        "free-rag-explained"
+      ]
+    },
+    "0009a0211f0528cdd8d3aff88a327a1769dbddfeec1747122eecc05edd1dc31a": {
+      "kind": "video",
+      "assetId": "982bca94-8ff9-4473-9e4a-f994df14c37e",
+      "name": "inside-an-ai-agent-what-happens-when-you-give-it-a-task.mp4",
+      "at": "2026-12-08T05:51:46.725Z",
+      "courses": [
+        "free-agents-mcp"
+      ],
+      "status": "ready"
+    },
+    "f96fea8fd87cfd41ae4865c5a73982f92201679b9189d629dddd5e4d96d54523": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b091e92a-eda4-4bd5-ad46-36e57974205b/resources/1803f3f5-109c-4010-beba-3fa2055982a7/inside-an-ai-agent-what-happens-when-you-give-it-a-task-slides.pdf",
+      "name": "inside-an-ai-agent-what-happens-when-you-give-it-a-task-slides.pdf",
+      "at": "2026-12-08T05:51:47.814Z",
+      "courses": [
+        "free-agents-mcp"
+      ]
+    },
+    "d4adafdc1b1827b932b2729154ffc3366cccc78f5cc514a433c5e0b09dc03ce9": {
+      "kind": "video",
+      "assetId": "d80398de-9404-4a2c-ae1f-d5604d50acdd",
+      "name": "tool-use-and-function-calling-how-an-agent-actually-does-things.mp4",
+      "at": "2026-12-08T05:52:08.289Z",
+      "courses": [
+        "free-agents-mcp"
+      ],
+      "status": "ready"
+    },
+    "c2680d45ff15f1fb417ba36bf30479e0a00c4bc29dca5ea0246269190bc6ab8e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b091e92a-eda4-4bd5-ad46-36e57974205b/resources/39de401c-7c6f-4833-9d62-5aae83f00cad/tool-use-and-function-calling-how-an-agent-actually-does-things-slides.pdf",
+      "name": "tool-use-and-function-calling-how-an-agent-actually-does-things-slides.pdf",
+      "at": "2026-12-08T05:52:09.666Z",
+      "courses": [
+        "free-agents-mcp"
+      ]
+    },
+    "c8030a8a70bb2b0980c78097fc54451d49008b66e23f911884d5d1d49d3c74b4": {
+      "kind": "video",
+      "assetId": "403c7ffd-8b3e-4079-a4c6-e4515b16b045",
+      "name": "multi-agent-systems-when-several-agents-work-together.mp4",
+      "at": "2026-12-08T05:52:28.847Z",
+      "courses": [
+        "free-agents-mcp"
+      ],
+      "status": "ready"
+    },
+    "c8fdd572e208543c67841b644d4bebc9a0f60665d3fbef09781161d527ff7237": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b091e92a-eda4-4bd5-ad46-36e57974205b/resources/479f5149-af42-440f-9b11-20d6c1839f95/multi-agent-systems-when-several-agents-work-together-slides.pdf",
+      "name": "multi-agent-systems-when-several-agents-work-together-slides.pdf",
+      "at": "2026-12-08T05:52:29.885Z",
+      "courses": [
+        "free-agents-mcp"
+      ]
+    },
+    "529617cbc9103b23fa98a589cf238dcc2babfd2336aff2e2e510b4bcd86dc097": {
+      "kind": "video",
+      "assetId": "549d8644-457a-451e-ae42-0f99ee81ef1d",
+      "name": "images-voice-and-video-multimodal-ai.mp4",
+      "at": "2026-12-08T05:53:48.605Z",
+      "courses": [
+        "free-how-ai-works"
+      ],
+      "status": "ready"
+    },
+    "bdc1fc7200a353ea3d4fa3c62d4c84c983c6a19c77e74a7e7bb311601605d052": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/0c2d56ad-aa5b-4ed6-821b-076e47e7df89/resources/58a739ba-9a42-44cc-88d3-f7101a5fbbb5/images-voice-and-video-multimodal-ai-slides.pdf",
+      "name": "images-voice-and-video-multimodal-ai-slides.pdf",
+      "at": "2026-12-08T05:53:49.941Z",
+      "courses": [
+        "free-how-ai-works"
+      ]
+    },
+    "af2632d6dd82cec855c34ed3921c641f105d5a84f7903ab771442757f6b092d7": {
+      "kind": "video",
+      "assetId": "2162b325-e302-440e-b753-b29f89b0094c",
+      "name": "authentication-sessions-and-password-storage.mp4",
+      "at": "2026-12-08T05:55:27.092Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "df6aeeb7bdcee7ee1120c466699a00873cfbb6bf2c405b5c41dd04b4eebbd877": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/6e4cc52d-336c-4332-88f5-8a25c152689c/authentication-sessions-and-password-storage-slides.pdf",
+      "name": "authentication-sessions-and-password-storage-slides.pdf",
+      "at": "2026-12-08T05:55:28.516Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "18e8c13bb27071a5b5979bc68dd7d5ad4ed70a45bf0eaa2c3188b6b401b3f43b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/b3907a46-d622-45a5-b030-d1fe87f197eb/authentication-sessions-and-password-storage-lab.zip",
+      "name": "authentication-sessions-and-password-storage-lab.zip",
+      "at": "2026-12-08T05:55:28.879Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "e3d3f85e053fea5653a0954ca3bf130a2ed0440060f9970efc24566ca45255aa": {
+      "kind": "video",
+      "assetId": "c98073b1-dc09-49e3-bb98-823177ecc2f6",
+      "name": "ai-assisted-secure-code-review-proved-by-tests.mp4",
+      "at": "2026-12-08T05:55:59.130Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "50fc0a3bde6b35cbb132c9ecb07dcdb7f9841d61bed922ed624afbe582ffda8d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/f29870d9-f574-4aae-a298-f2299a178b2f/ai-assisted-secure-code-review-proved-by-tests-slides.pdf",
+      "name": "ai-assisted-secure-code-review-proved-by-tests-slides.pdf",
+      "at": "2026-12-08T05:56:00.568Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "c6b30826aac49045f9338f253f3d238f568971426251465853642149d90c01de": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/b4903fc9-ea43-423e-8275-02a4a1e22b54/ai-assisted-secure-code-review-proved-by-tests-lab.zip",
+      "name": "ai-assisted-secure-code-review-proved-by-tests-lab.zip",
+      "at": "2026-12-08T05:56:00.916Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "742f1a6a05a3dc57f5a68f37a94eeea7fab6b7ef587951d62fa1fe7be4024755": {
+      "kind": "video",
+      "assetId": "8cef13c5-e255-40db-87c2-5bb225295356",
+      "name": "hands-on-watch-a-tls-and-an-mtls-handshake-with-curl.mp4",
+      "at": "2026-12-08T05:56:50.931Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "821800ef36653e2d134e5f7d12307cb8c3e12c4060f0c1cb98e18b8e4d407a66": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/2244fde1-88cf-4743-abad-8932354057da/hands-on-watch-a-tls-and-an-mtls-handshake-with-curl-slides.pdf",
+      "name": "hands-on-watch-a-tls-and-an-mtls-handshake-with-curl-slides.pdf",
+      "at": "2026-12-08T05:56:52.108Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "9eb651f1401487890a74ef85a80bf915db35f14cc79b3856ae2b3d8a9f60a314": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/b2e52e84-a3ee-4661-87be-90df44564d86/hands-on-watch-a-tls-and-an-mtls-handshake-with-curl-lab.zip",
+      "name": "hands-on-watch-a-tls-and-an-mtls-handshake-with-curl-lab.zip",
+      "at": "2026-12-08T05:56:52.408Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
     }
   }
 }
