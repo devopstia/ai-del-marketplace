@@ -236,8 +236,7 @@
           "folder": "100-beginner-courses/devsecops-aws/99-continue-learning",
           "title": "Continue learning: AI-Powered DevSecOps on AWS: From Beginner to Advanced",
           "summary": "A recap of what you can do now, and how the full course, AI-Powered DevSecOps on AWS: From Beginner to Advanced, takes you further with advanced topics, more labs and real projects.",
-          "short": "Continue learning",
-          "planned": true
+          "short": "Continue learning"
         }
       ]
     }

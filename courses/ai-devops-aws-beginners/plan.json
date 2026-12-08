@@ -36,7 +36,6 @@
           "title": "Welcome: what you'll be able to do",
           "summary": "What this beginner course covers, who it is for, and the first real result you will have by the end.",
           "short": "Welcome",
-          "planned": true,
           "role": "intro",
           "preview": true
         },
@@ -167,8 +166,7 @@
           "folder": "100-beginner-courses/ai-devops-aws/99-continue-learning",
           "title": "Continue learning: AI for DevOps on AWS: From Fundamentals to Production",
           "summary": "A recap of what you can do now, and how the full course, AI for DevOps on AWS: From Fundamentals to Production, takes you further with advanced topics, more labs and real projects.",
-          "short": "Continue learning",
-          "planned": true
+          "short": "Continue learning"
         }
       ]
     }

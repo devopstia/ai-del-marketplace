@@ -19,7 +19,7 @@ import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCE = "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos"
 TOP = "100-beginner-courses"
-READY: set[str] = set()  # QA PASS folders of the NEW lessons: planned flag off
+READY: set[str] = {"100-beginner-courses/ai-devops-aws/00-welcome", "100-beginner-courses/ai-devops-aws/99-continue-learning", "100-beginner-courses/ai-devops-azure/99-continue-learning", "100-beginner-courses/devsecops-aws/99-continue-learning", "100-beginner-courses/devsecops-azure/99-continue-learning"}  # QA PASS folders of the NEW lessons: planned flag off
 ENVS = {"staging": {"apiUrl": "https://staging.ai-devopseasylearning.com/api"}, "production": {"apiUrl": "https://ai-devopseasylearning.com/api"}}
 
 # slug, parent plan, sections of the parent to reuse, cover key, price, title, subtitle, objectives, requirements, who
