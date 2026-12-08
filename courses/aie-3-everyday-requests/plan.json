@@ -83,7 +83,7 @@
           "folder": "34-aie-3-everyday-requests/04-example-and-role",
           "title": "Show an example, give it a role",
           "summary": "Show the AI an example of what you want, or ask it to answer as a teacher, a doctor's receptionist or a friend.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "34-aie-3-everyday-requests/05-improve-the-answer",
