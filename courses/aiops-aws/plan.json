@@ -559,7 +559,7 @@
           "title": "Hands-on: agent state, long-term memory and a retention job",
           "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
           "short": "agent state, long-term memory and a retention job",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "43-aiops-shared/29-aio-agent-incident",
