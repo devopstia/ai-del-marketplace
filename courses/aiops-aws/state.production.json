@@ -172,7 +172,8 @@
     "44-aiops-aws/11-aia-ml-platform-tour": "55218248-a7f9-451e-8417-d3452041e7f2",
     "43-aiops-shared/41d-aio-demo-risk-register": "c26a2003-4b0b-4d52-997c-6c5578325fa3",
     "43-aiops-shared/42d-aio-demo-frameworks-evidence": "704ba893-4fc3-4823-bc0d-8d2bce3fdf1c",
-    "43-aiops-shared/43d-aio-demo-ops-review": "7888e0c7-0470-4875-8134-a199a4b361a3"
+    "43-aiops-shared/43d-aio-demo-ops-review": "7888e0c7-0470-4875-8134-a199a4b361a3",
+    "43-aiops-shared/28d-aio-demo-state-memory": "d40617bb-aeaf-4644-8580-3f8f4e4a3e7f"
   },
   "articles": {},
   "files": {
@@ -499,6 +500,24 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/eaec1525-6b5b-4dc8-b0f5-ec15b397373e/hands-on-the-weekly-ai-operations-review-page-lab.zip",
       "name": "hands-on-the-weekly-ai-operations-review-page-lab.zip",
       "at": "2026-12-08T13:37:09.007Z"
+    },
+    "d2a2beeac9235f0510fbd317ab43806653eac621a5ed5ae5e4bb2a776b2d7655": {
+      "kind": "video",
+      "assetId": "a93b44bd-05a6-4c5e-9f09-91483a1cb653",
+      "name": "hands-on-agent-state-long-term-memory-and-a-retention-job.mp4",
+      "at": "2026-12-08T17:53:22.096Z"
+    },
+    "15acbb53d9d954d6b8a80d4270d7a4c3b0a30356d7eceacd76904cc204e1bb83": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/8f6bdc4b-e205-41ab-b175-fda528cdccc1/hands-on-agent-state-long-term-memory-and-a-retention-job-slides.pdf",
+      "name": "hands-on-agent-state-long-term-memory-and-a-retention-job-slides.pdf",
+      "at": "2026-12-08T17:53:23.849Z"
+    },
+    "40203c2e089756fb60216c983774428c1049f71a48847cf6e07cc0adf1725229": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/6c9d493c-ca07-4208-a47e-6aaff32b9dfb/hands-on-agent-state-long-term-memory-and-a-retention-job-lab.zip",
+      "name": "hands-on-agent-state-long-term-memory-and-a-retention-job-lab.zip",
+      "at": "2026-12-08T17:53:24.249Z"
     }
   },
   "courseId": "467611f7-2202-4cc3-a8a5-af697b9acd4f",
@@ -546,7 +565,8 @@
     "731f7b54-fe7c-42e8-84f4-c2c0cbcaa829": "a199a1ca780672bcb35290b1ca863a972ca58f11cb3574ea5dbcb86cbca62e95",
     "0855ffa7-92fa-46a0-b853-012b5e2a5051": "6890a9d37860e5ec08f561b66884c1f9e396270a21736ff5373bb8c7e71daf93",
     "f2b44c56-5ff1-48fd-9ff0-476d7ae75d9e": "fca197c0ef0765cfc2a6d35cba6b984f91e922edf426ce09340a000585b84475",
-    "022ab2b0-2f3b-4fec-b6b7-45e8d68a7c72": "1b024c9f19084adc537d449de1c6e9df3e7eb76e3194f1a40a3c7be572c551c1"
+    "022ab2b0-2f3b-4fec-b6b7-45e8d68a7c72": "1b024c9f19084adc537d449de1c6e9df3e7eb76e3194f1a40a3c7be572c551c1",
+    "a93b44bd-05a6-4c5e-9f09-91483a1cb653": "033ea553c96e5be79c0157f5aa0882a12b516e60c843345e95ccf059e30a0c4c"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -610,7 +630,9 @@
     "43-aiops-shared/42d-aio-demo-frameworks-evidence#slides": "e50d77549f61c0ca3f24e7eb92a7a49a4140de7f8d6b37abe7e2bc4086026872",
     "43-aiops-shared/42d-aio-demo-frameworks-evidence#labs": "ffd8fc9a9210a0dc0c4ab28054c8ed79b7198fbcb448094b3c5e287fea931c21",
     "43-aiops-shared/43d-aio-demo-ops-review#slides": "534442ced7e19509da70b94c9f2e1fb8e0f3ae5f19849db1269a7f071a7faa9f",
-    "43-aiops-shared/43d-aio-demo-ops-review#labs": "89dbbc218a0ddda6880fd8f0761825d41ec0551a0b621f80dbe77f4a7e10fb3a"
+    "43-aiops-shared/43d-aio-demo-ops-review#labs": "89dbbc218a0ddda6880fd8f0761825d41ec0551a0b621f80dbe77f4a7e10fb3a",
+    "43-aiops-shared/28d-aio-demo-state-memory#slides": "15acbb53d9d954d6b8a80d4270d7a4c3b0a30356d7eceacd76904cc204e1bb83",
+    "43-aiops-shared/28d-aio-demo-state-memory#labs": "40203c2e089756fb60216c983774428c1049f71a48847cf6e07cc0adf1725229"
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -655,6 +677,7 @@
     "44-aiops-aws/11-aia-ml-platform-tour": "c4539ac22217990ddf7b74ff477b07555f1a818d77e19af3961ab78eb6d4f049",
     "43-aiops-shared/41d-aio-demo-risk-register": "a5410dc5f97e2cc5ebbe13c11efc45e0c16c8ccc0c5b704b033089c0de6361fe",
     "43-aiops-shared/42d-aio-demo-frameworks-evidence": "cdae28e071a53c942199c844b4e0ca1f2b6b1285ffb9e5e2f53c345937941f95",
-    "43-aiops-shared/43d-aio-demo-ops-review": "24345d411fe9d13096c5aec0ab0cf964ea5ecc01cf7258fc2f276704110a8166"
+    "43-aiops-shared/43d-aio-demo-ops-review": "24345d411fe9d13096c5aec0ab0cf964ea5ecc01cf7258fc2f276704110a8166",
+    "43-aiops-shared/28d-aio-demo-state-memory": "d0502ffc4c1fb14ee14331589c7ebd25739b4e45a939f68f75e365fcdbb61221"
   }
 }

@@ -45,7 +45,7 @@ order and targeted corrections), video repository rules 57 (owner reviews findin
 
 ## Track 4: stale or contradictory scenes from partial re-records (R-STALETAKE-SYS-1)
 - AIOps frameworks evidence (CR-1375): clean-up re-recorded, QA PASS, replaces the uploaded version at the next sign-in.
-- AIOps ops review (CR-1376): clean-up re-recorded, in QA.
-- AWS and Azure CLI setup (16-cloud-labs/01): fix needs parts 18–20 (live Azure device-code sign-in); **owner to choose (a)
-  fix or (b) keep**.
+- AIOps ops review (CR-1376): clean-up re-recorded, QA PASS (minor R-1376-1: 6 s empty editor at 6:25, kit fix for new builds).
+- AWS and Azure CLI setup (16-cloud-labs/01): fix parts 18–20 (owner's standing "go with recommendations", option a); the
+  live Azure device-code step may need the owner to approve the code during recording.
 - K9s 07, K9s 08, AI-901 speech: kept as they are (owner 2026-12-08).

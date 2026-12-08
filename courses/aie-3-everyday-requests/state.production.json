@@ -25,7 +25,8 @@
     "34-aie-3-everyday-requests/01-better-question": "eccfbd9f-9877-4893-83c4-3099c544dd62",
     "34-aie-3-everyday-requests/05-improve-the-answer": "bb59acbe-4dd4-47b2-b714-c8ae9a48a2e8",
     "34-aie-3-everyday-requests/06-photos-and-documents": "6fad8b56-fb39-403e-a28e-74b346f8d5e9",
-    "34-aie-3-everyday-requests/07-emails-and-letters": "3203a3fa-6cdc-4f15-930f-9231d71446ef"
+    "34-aie-3-everyday-requests/07-emails-and-letters": "3203a3fa-6cdc-4f15-930f-9231d71446ef",
+    "34-aie-3-everyday-requests/10-which-assistant": "1757f4c2-73e7-44bc-aab2-14edc52ec6e5"
   },
   "articles": {},
   "files": {
@@ -148,6 +149,30 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/149bb837-bd83-4327-9521-327791fb6bd6/write-an-email-or-letter-that-sounds-like-you-slides.pdf",
       "name": "write-an-email-or-letter-that-sounds-like-you-slides.pdf",
       "at": "2026-12-08T13:35:08.354Z"
+    },
+    "ff3e37f016c5491ba645ddd03656c24bc2eda89344ab961a704706d8629312d2": {
+      "kind": "video",
+      "assetId": "f6c70410-b89c-4ed8-83a5-b17c4a445d55",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-08T17:50:57.046Z"
+    },
+    "f580a57d2f2b505fe58ba8994948b60255e92af703f39fe3856c572bd2aff5d9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/9381db37-cdf9-41fe-bb44-24a00e3d1a53/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-08T17:50:58.289Z"
+    },
+    "03b44696b2a1bb743d7608a99446638f13ed0803b4ea8a8c2795fed93fc65688": {
+      "kind": "video",
+      "assetId": "d6e15868-100e-400a-948a-dee84e08be0c",
+      "name": "which-free-assistant-the-big-ones-compared-simply.mp4",
+      "at": "2026-12-08T17:51:54.450Z"
+    },
+    "2cc844e47da03daa0b291e370af7bec149921598a6c7176b18417698da39f356": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/b56738f5-f700-4d21-866d-a279dfeebf86/which-free-assistant-the-big-ones-compared-simply-slides.pdf",
+      "name": "which-free-assistant-the-big-ones-compared-simply-slides.pdf",
+      "at": "2026-12-08T17:51:56.187Z"
     }
   },
   "courseId": "b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30",
@@ -160,7 +185,9 @@
     "58e9937f-7fb9-4c73-84dc-104f9c3a9d9f": "9cf6b6e4cd85cfe8627f6c1a66ba3b680b2a4ec620f8bfe525351023e3dcb04a",
     "fe45aa44-b10c-4c60-947a-c4275b6d0270": "bb38697fc81463c59f3675fcd86b7a57533c1a5dcd6b9045c88c40f86fed0e64",
     "e291dc2b-7a2d-41a3-83d7-3c8743fcdab6": "37ea27a994a36a30dddfc4134ca1288490626bce8b72ed485d69d26cc621da07",
-    "4733cb66-f8f5-441f-a0bf-608503c41980": "8475365a92b1090900413251f80d5911eb17a4ebc5aa3fc7d1fef4f24fa55e21"
+    "4733cb66-f8f5-441f-a0bf-608503c41980": "8475365a92b1090900413251f80d5911eb17a4ebc5aa3fc7d1fef4f24fa55e21",
+    "f6c70410-b89c-4ed8-83a5-b17c4a445d55": "8c44da0eba2b09c0833ef4e71eeca2f7f9983375ab51ac7602bbf1a65fb45fe3",
+    "d6e15868-100e-400a-948a-dee84e08be0c": "aa68e9b7576029369714ad4e9a87855f63753bd2a0ac1753b16d5b8c6d17bd6a"
   },
   "resources": {
     "34-aie-3-everyday-requests/02-two-people-same-ai#slides": "76f8fdea9340da9c92c9cceff413cd9854de47858e11d18ee1ba9755b2a8df37",
@@ -173,7 +200,9 @@
     "34-aie-3-everyday-requests/01-better-question#slides": "dd5fe45128c25e6bfea69ae7b9b9bc08fbec0e24fe4ed51d6bf98031a064b750",
     "34-aie-3-everyday-requests/05-improve-the-answer#slides": "144783edbdb5db20951aff60227757cf3f79a85db3193487129886bd6a87f443",
     "34-aie-3-everyday-requests/06-photos-and-documents#slides": "01a710001d62e5ef0805e3da007e07cea69d06f53e44d31eb9e3ba1ff273cb49",
-    "34-aie-3-everyday-requests/07-emails-and-letters#slides": "663bf6b5f45ae5e50d8c033ee4b76049153efc4dcb91a920851aa8b6655e115a"
+    "34-aie-3-everyday-requests/07-emails-and-letters#slides": "663bf6b5f45ae5e50d8c033ee4b76049153efc4dcb91a920851aa8b6655e115a",
+    "34-aie-3-everyday-requests/00-welcome#slides": "f580a57d2f2b505fe58ba8994948b60255e92af703f39fe3856c572bd2aff5d9",
+    "34-aie-3-everyday-requests/10-which-assistant#slides": "2cc844e47da03daa0b291e370af7bec149921598a6c7176b18417698da39f356"
   },
   "quizFiles": {
     "34-aie-3-everyday-requests/02-two-people-same-ai": "741cd5c7b6ce24b4baba6c94430419752c642cc2634fd0f97b5baa0d14b7fe40",
@@ -184,6 +213,7 @@
     "34-aie-3-everyday-requests/01-better-question": "17781b405087bcfd392a6c4b86489d2c80033adaf28af4fd51e8f5a90b00f5a8",
     "34-aie-3-everyday-requests/05-improve-the-answer": "7691c24d15aed3d138d6ea6af58817bac390d431a7c7617874854d78c0c1c840",
     "34-aie-3-everyday-requests/06-photos-and-documents": "41b43527851707049bd50596b2edcf7b3f6e0ae8467d1e63d21b00c3b352fa6c",
-    "34-aie-3-everyday-requests/07-emails-and-letters": "6325abbadfc386103204ad1bc9393ae93b9db40fff0a7fd3799e59fedaf34442"
+    "34-aie-3-everyday-requests/07-emails-and-letters": "6325abbadfc386103204ad1bc9393ae93b9db40fff0a7fd3799e59fedaf34442",
+    "34-aie-3-everyday-requests/10-which-assistant": "59445241e0cacda86200785b4727131326df39cfdba17b3e2f0c818b2f7f9331"
   }
 }
