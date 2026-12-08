@@ -79,8 +79,7 @@
           "folder": "86-free-how-ai-works/09-fah-context-windows",
           "title": "Context windows and memory: why long chats forget",
           "summary": "What fits in a context window, what it costs, and how apps give AI a longer memory.",
-          "short": "Context windows",
-          "planned": true
+          "short": "Context windows"
         },
         {
           "folder": "86-free-how-ai-works/10-fah-training-fine-tuning",
