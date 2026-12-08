@@ -210,7 +210,7 @@
           "title": "Hands-on: one finding from CVE to priority with CVSS, EPSS, KEV and VEX",
           "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
           "short": "one finding from CVE to priority with CVSS, EPSS, KEV and VE",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "40-devsecops-shared/18e-dso-demo-five-scanners",
