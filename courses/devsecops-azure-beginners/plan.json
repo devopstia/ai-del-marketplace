@@ -189,7 +189,7 @@
           "title": "Hands-on: a security gate, and an exception that expires",
           "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
           "short": "a security gate, and an exception that expires",
-          "planned": true
+          "planned": false
         }
       ]
     },

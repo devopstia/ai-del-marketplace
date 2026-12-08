@@ -238,8 +238,7 @@
           "folder": "100-beginner-courses/llmops/99-continue-learning",
           "title": "Continue learning: AI-Powered LLMOps, AgentOps and AIOps on AWS: Run AI Systems in Production",
           "summary": "A recap of what you can do now, and how the full course, AI-Powered LLMOps, AgentOps and AIOps on AWS: Run AI Systems in Production, takes you further with advanced topics, more labs and real projects.",
-          "short": "Continue learning",
-          "planned": true
+          "short": "Continue learning"
         }
       ]
     }
