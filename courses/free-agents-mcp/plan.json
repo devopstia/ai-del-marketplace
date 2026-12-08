@@ -25,7 +25,7 @@
       "A computer or phone with a web browser"
     ],
     "priceCents": 0,
-    "comingSoon": true
+    "comingSoon": false
   },
   "sections": [
     {
@@ -77,8 +77,7 @@
           "folder": "87-free-agents-mcp/05-faa-multi-agent",
           "title": "Multi-agent systems: when several agents work together",
           "summary": "A lead agent and specialists, handing work to each other, and the checks that keep them honest.",
-          "short": "Multi-agent",
-          "planned": true
+          "short": "Multi-agent"
         }
       ]
     },

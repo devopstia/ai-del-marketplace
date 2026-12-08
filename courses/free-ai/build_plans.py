@@ -176,8 +176,8 @@ def known_titles():
 TITLES = known_titles()
 
 
-LAUNCHED = {"free-ai-in-production"}  # launched by the owner 2026-12-07
-READY = {"89-free-ai-production/00-fap-welcome", "89-free-ai-production/99-fap-continue-learning", "86-free-how-ai-works/06-fah-how-an-llm-works", "87-free-agents-mcp/00-faa-welcome", "87-free-agents-mcp/99-faa-continue-learning", "87-free-agents-mcp/01-faa-inside-an-agent", "87-free-agents-mcp/03-faa-tool-use", "86-free-how-ai-works/14-fah-multimodal", "88-free-rag/00-far-welcome", "88-free-rag/01-far-what-is-rag", "88-free-rag/99-far-continue-learning"}  # QA PASS (lesson exists): planned flag off
+LAUNCHED = {"free-ai-in-production", "free-agents-mcp", "free-rag-explained"}  # AI in Production launched 2026-12-07; Agents & MCP (owner via the video agent) and RAG Explained ("a") launch at the next sign-in
+READY = {"89-free-ai-production/00-fap-welcome", "89-free-ai-production/99-fap-continue-learning", "86-free-how-ai-works/06-fah-how-an-llm-works", "87-free-agents-mcp/00-faa-welcome", "87-free-agents-mcp/99-faa-continue-learning", "87-free-agents-mcp/01-faa-inside-an-agent", "87-free-agents-mcp/03-faa-tool-use", "86-free-how-ai-works/14-fah-multimodal", "88-free-rag/00-far-welcome", "88-free-rag/01-far-what-is-rag", "88-free-rag/99-far-continue-learning", "87-free-agents-mcp/05-faa-multi-agent"}  # QA PASS (lesson exists): planned flag off
 
 
 def build(c):
