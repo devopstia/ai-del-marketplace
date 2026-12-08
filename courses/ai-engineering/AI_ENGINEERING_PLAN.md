@@ -134,7 +134,7 @@ Next: (1) covers for 01, 03, 04, 05 rendered with the cover code and shown to th
 course 01 pilot lessons once the current paid backlog allows (CONTENT_REQUESTS).
 
 ## 8. Progress (night of 2026-12-02)
-- Covers rendered with the cover code on branch `feat/ai-eng-covers` (del-release worktree /home/tia/work/del-aieng-covers,
+- Covers rendered with the cover code on branch `feat/ai-eng-covers` (del-release worktree /home/tia/work/worktrees/marketplace/del-aieng-covers,
   commit ade1396; 74 cover tests pass; not released). Review page: https://claude.ai/artifact/JcS8zfZdmM4Ama6esYbVN2.
   Shortened titles proposed for 04 ("AI Agent Engineering & Orchestration: From Beginner to Production Expert") and 05
   ("AI-Powered Full-Stack Development: For DevOps Engineers, Beginner to Production") so covers never show "…".

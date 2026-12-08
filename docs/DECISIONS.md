@@ -302,7 +302,7 @@ screen). docs/CERTIFICATES.md › Course completion, AGENTS rule 31.
 
 ## 2026-11-28 · Coming soon courses (owner: "Courses that are already planned should be seen at the frontend as coming soon")
 - Checkpoint: tag `checkpoint-2026-11-28-coming-soon` and branch `backup/pre-coming-soon-2026-11-28` at `df4cade`
-  (= release-2026-11-28-completion); work on `feat/coming-soon` (worktree /home/tia/work/del-comingsoon).
+  (= release-2026-11-28-completion); work on `feat/coming-soon` (worktree /home/tia/work/worktrees/marketplace/del-comingsoon).
 - A new course status `coming_soon` rather than a flag on published courses: every purchase and enrolment path already
   requires `published`, so a coming-soon course is refused everywhere by default; only the read paths (catalogue, page,
   search, previews, share banner) were opened. This replaces "never advertise unavailable content" only for courses

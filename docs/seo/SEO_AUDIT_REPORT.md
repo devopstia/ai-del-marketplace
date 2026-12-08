@@ -1,7 +1,7 @@
 # Technical SEO audit: ai-devopseasylearning.com (2026-11-30)
 
 Scope: read-only checks against production (https://ai-devopseasylearning.com) from one machine, one request at a time
-with 1 s pauses; code references are to the production repository `/home/tia/work/del-release` (commit `5bb2d48`).
+with 1 s pauses; code references are to the production repository `/home/tia/work/worktrees/marketplace/del-release` (commit `5bb2d48`).
 No code was changed, nothing deployed, no sign-in, no forms submitted. Google Search Console and Bing Webmaster data were
 **not available** (owner account needed), so nothing below is a measured Google index count.
 

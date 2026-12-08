@@ -1,6 +1,6 @@
 # SEO gap analysis (2026-11-30)
 
-Scope: read-only review of the production code in `/home/tia/work/del-release` (branch `main`, commit `5bb2d48`), the
+Scope: read-only review of the production code in `/home/tia/work/worktrees/marketplace/del-release` (branch `main`, commit `5bb2d48`), the
 live site https://ai-devopseasylearning.com (robots, sitemap, rendered HTML, public DNS), and Google / IndexNow / FTC /
 Trustpilot documentation. Nothing was changed or deployed. Paths below are relative to the release repository unless
 stated. Companion file in this folder: `SEO_KEYWORD_INVENTORY.md` (another agent).

@@ -423,6 +423,10 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     reviewed and approved by the owner**, then it replaces the old one in the same lesson (progress kept). The plan and status
     live in `courses/VIDEO_IMPROVEMENT_PLAN.md`.
 ## Known pitfalls
+- **Worktrees live in one folder** (owner 2026-12-08): `/home/tia/work/worktrees/marketplace/<name>` (e.g. `del-release` = main,
+  `del-pricing-polish` = the owner's local stack), Insurance Hub in `/home/tia/work/worktrees/insurance-hub/`, the video review copy in
+  `/home/tia/work/worktrees/ai-videos/`. Create new ones there (`git worktree add /home/tia/work/worktrees/marketplace/del-<topic> -b feat/<topic>`);
+  move with `git worktree move`, never `mv`. The main repositories and separate projects (brevo-campaigns, devops-work…) stay where they are.
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).
 - After sign-in/registration use a full navigation (`window.location.assign`), not `router.push`: production Next.js may serve a
   prefetched copy made while signed out (a cached redirect to /login).
