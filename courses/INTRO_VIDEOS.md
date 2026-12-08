@@ -5,6 +5,10 @@ Minimum 90/100; inaccurate claims, broken demos, poor audio, misleading descript
 
 Weights: coverage 20 · visual/animation 20 · marketing 15 · projects 15 · narration/audio 10 · engagement 10 · branding 5 · CTA 5.
 
+**From 2026-12-08 (owner; AGENTS rule 52, §4a "Visual standard for new introductions"), for newly planned intros and trailers only:**
+visual/animation scores 0 for a screenshot-led video, and any cut-off or unreadable screenshot, visuals out of sync with the
+words, or a mispronounced term (AI, AWS, product names) fails the intro regardless of the total. Existing intros keep their score.
+
 ## Audit 2026-11-28 (frames sampled across each video, captions read against the curriculum)
 
 | Course | Current intro | Length | Score | Verdict | Main gaps |

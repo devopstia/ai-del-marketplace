@@ -192,6 +192,24 @@ held to a higher visual and marketing standard than ordinary lessons. Never a st
   page (Preview this course), labelled as the course overview, with the enrol / start-free action next to it, on
   phone, tablet and desktop, fullscreen and captions available.
 
+**Visual standard for new introductions (owner 2026-12-08, PERMANENT, MANDATORY; AGENTS rule 52; video repository
+rule 66).** Applies to every newly planned public trailer, cover video and welcome lesson; existing ones are kept unchanged.
+The first video is the potential student's first impression: plan it as an instructor (what they will learn and be able
+to do) and as a marketer (why this course is worth their time).
+- **Animation first:** professional animation, dynamic illustrations and visual storytelling carry the video. Animate what
+  students will learn, what they will build and the practical skills they will gain; show workflows, architecture,
+  technology interactions and real-world use cases in motion (rule 50: never boxes or card grids).
+- **No screenshot tours:** never explain the course by showing pages one after another. Use a screenshot only when it is
+  truly needed, and then show the whole relevant page, properly scaled, readable at 1080p and never cropped or cut off.
+  Real footage of the actual project (a result running, a lab finishing) is welcome when it is legible.
+- **In sync:** every animation, highlight and caption appears on the words that describe it.
+- **Compelling:** state the value early, show the outcomes and the finished project, and end with the action the version
+  allows (trailer: start or enrol; welcome: "Let's begin with lesson 1").
+- **Voice:** consistent, professional American English; every acronym and product name pronounced correctly ("AI" = A-I,
+  "AWS" = A-W-S), using the shared pronunciation dictionary, checked by the pronunciation gate and by listening.
+- **Fails review:** screenshot-led structure, any cut-off or unreadable screenshot, visuals out of sync with the narration,
+  or a mispronounced term.
+
 ### 4b. Certification preparation courses (owner 2026-11-28, permanent, every current and future prep course)
 A prep course is mapped to the vendor's **official** objectives, not to our idea of the exam.
 1. **Module 0, before any technical lesson: the official exam, in a real browser.** Dedicated, detailed videos in which the

@@ -393,6 +393,23 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     rule 65). Vertical 9:16 videos from `videos/social/` are never a course trailer, cover video, intro or lesson, in free or
     paid courses. Marketplace videos are 16:9 and meet the course standards; free courses get the same quality as paid ones.
     The publisher refuses any `social/` folder; replacements are planned as 16:9 lessons. Social originals are never deleted.
+52. **The first video of every course: animation-first, premium, never cut-off screenshots** (owner 2026-12-08, PERMANENT,
+    MANDATORY; docs/COURSE_STANDARD.md §4a "Visual standard for new introductions"; video repository AGENTS rule 66 and
+    VIDEO_PRODUCTION_STANDARDS). Applies to every NEWLY planned course trailer, cover video and introduction (lesson `role:
+    "intro"`, `promo-trailer`). **All existing intros and trailers are kept unchanged** (owner: "retain all existing course
+    cover and introductory videos for now"). The first video is the student's first impression, so it is made from both an
+    instructor's and a marketing perspective:
+    - professional animation, dynamic illustrations and visual storytelling instead of static screenshots; animate what
+      students will learn, what they will build and the practical skills they will gain;
+    - show workflows, architecture, technology interactions and real-world use cases moving (rule 50: never boxes or card grids);
+    - never a tour of page screenshots to explain the course. A screenshot only when truly necessary: the whole relevant page
+      visible, properly scaled, readable at 1080p and never cropped or cut off;
+    - every animation and visual element synchronised with the narration;
+    - it communicates the course's value and learning outcomes and makes the viewer want to explore the course;
+    - consistent, professional American English pronunciation (video repository rule 64: shared dictionary, "AI" = A-I,
+      "AWS" = A-W-S), verified by the pronunciation gate and by listening before approval.
+    QA fails a new intro that is screenshot-led, shows any cut-off or unreadable screenshot, or has visuals out of sync with the
+    words; the score in `courses/INTRO_VIDEOS.md` (minimum 90) counts this under visual/animation.
 ## Known pitfalls
 - Use `127.0.0.1`, not `localhost` (cookies are shared by host between web :3000 and api :4000).
 - After sign-in/registration use a full navigation (`window.location.assign`), not `router.push`: production Next.js may serve a
