@@ -60,7 +60,7 @@ COURSES = [
          related=[("ai-for-devops-aws", "Next step: build real agents and your own MCP server on AWS"), ("ai-for-devops-azure", "Next step: build real agents and your own MCP server on Azure")],
          paid="AI for DevOps on AWS or Azure", adds="agents that fix 502 errors, crash loops and Kubernetes workloads, and your own MCP server",
          sections=[("What an AI agent is", [
-             "WELCOME", new("87-free-agents-mcp/01-faa-inside-an-agent", "87-free-agents-mcp/03-faa-tool-use", "Inside an AI agent: what happens when you give it a task", "Follow one request through an agent, step by step: the plan, the tool call, the result and the answer.", "Inside an agent", preview=True),
+             "WELCOME", new("87-free-agents-mcp/01-faa-inside-an-agent", "Inside an AI agent: what happens when you give it a task", "Follow one request through an agent, step by step: the plan, the tool call, the result and the answer.", "Inside an agent", preview=True),
              old("02-ai-foundations/10-tm10-agent-words"), old("05-agents-rag-ideas/19-agent-vs-chatbot"),
              new("87-free-agents-mcp/03-faa-tool-use", "Tool use and function calling: how an agent actually does things", "How a model asks software to act, who really runs the tool, and why the result comes back into the conversation.", "Tool use")]),
              ("How agents work in practice", [
@@ -177,7 +177,7 @@ TITLES = known_titles()
 
 
 LAUNCHED = {"free-ai-in-production"}  # launched by the owner 2026-12-07
-READY = {"89-free-ai-production/00-fap-welcome", "89-free-ai-production/99-fap-continue-learning", "86-free-how-ai-works/06-fah-how-an-llm-works", "87-free-agents-mcp/00-faa-welcome", "87-free-agents-mcp/99-faa-continue-learning", "87-free-agents-mcp/01-faa-inside-an-agent", "87-free-agents-mcp/03-faa-tool-use", "88-free-rag/00-far-welcome", "88-free-rag/01-far-what-is-rag", "88-free-rag/99-far-continue-learning"}  # QA PASS (lesson exists): planned flag off
+READY = {"89-free-ai-production/00-fap-welcome", "89-free-ai-production/99-fap-continue-learning", "86-free-how-ai-works/06-fah-how-an-llm-works", "87-free-agents-mcp/00-faa-welcome", "87-free-agents-mcp/99-faa-continue-learning", "87-free-agents-mcp/01-faa-inside-an-agent", "87-free-agents-mcp/03-faa-tool-use", "86-free-how-ai-works/14-fah-multimodal", "88-free-rag/00-far-welcome", "88-free-rag/01-far-what-is-rag", "88-free-rag/99-far-continue-learning"}  # QA PASS (lesson exists): planned flag off
 
 
 def build(c):

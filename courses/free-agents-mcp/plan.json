@@ -41,10 +41,9 @@
         },
         {
           "folder": "87-free-agents-mcp/01-faa-inside-an-agent",
-          "title": "87-free-agents-mcp/03-faa-tool-use",
-          "summary": "Inside an AI agent: what happens when you give it a task",
-          "short": "Follow one request through an agent, step by step: the plan, the tool call, the result and the answer.",
-          "role": "Inside an agent",
+          "title": "Inside an AI agent: what happens when you give it a task",
+          "summary": "Follow one request through an agent, step by step: the plan, the tool call, the result and the answer.",
+          "short": "Inside an agent",
           "preview": true
         },
         {
