@@ -36,7 +36,6 @@
           "title": "Welcome: what you will understand by the end",
           "summary": "A short, animated tour of the course: why AI makes things up and how RAG grounds answers in your own documents, how lessons and quizzes work, and where it leads.",
           "short": "Welcome",
-          "planned": true,
           "role": "intro",
           "preview": true
         },
@@ -45,7 +44,6 @@
           "title": "What is RAG? An AI that looks things up before it answers",
           "summary": "The same question answered without and with your documents, and why the second answer can be trusted.",
           "short": "What is RAG",
-          "planned": true,
           "preview": true
         },
         {
@@ -94,8 +92,7 @@
           "folder": "88-free-rag/99-far-continue-learning",
           "title": "Continue learning: AI for DevOps on AWS or Azure",
           "summary": "A quick recap, then the next step. AI for DevOps on AWS or Azure goes deeper with more in-depth explanations, hands-on demonstrations, practical labs and real-world projects: a production-style RAG chatbot, then RAG on Amazon Bedrock Knowledge Bases or on Azure.",
-          "short": "Continue learning",
-          "planned": true
+          "short": "Continue learning"
         }
       ]
     }
