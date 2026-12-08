@@ -9267,7 +9267,8 @@
       "at": "2026-12-08T13:39:26.754Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "docker-masterclass"
       ],
       "status": "ready"
     },
@@ -9278,7 +9279,8 @@
       "at": "2026-12-08T13:39:28.082Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "docker-masterclass"
       ]
     },
     "29c7ad0d36f9878775e18c5be9b3f08a1fc371e6a087af89ab44fa09084be978": {
@@ -9288,7 +9290,8 @@
       "at": "2026-12-08T13:39:28.586Z",
       "courses": [
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "docker-masterclass"
       ]
     },
     "ff3e37f016c5491ba645ddd03656c24bc2eda89344ab961a704706d8629312d2": {
@@ -9335,9 +9338,10 @@
       "name": "hands-on-agent-state-long-term-memory-and-a-retention-job.mp4",
       "at": "2026-12-08T17:53:22.120Z",
       "courses": [
-        "aiops-aws"
+        "aiops-aws",
+        "aiops-azure"
       ],
-      "status": "processing"
+      "status": "ready"
     },
     "15acbb53d9d954d6b8a80d4270d7a4c3b0a30356d7eceacd76904cc204e1bb83": {
       "kind": "resource",
@@ -9345,7 +9349,8 @@
       "name": "hands-on-agent-state-long-term-memory-and-a-retention-job-slides.pdf",
       "at": "2026-12-08T17:53:23.859Z",
       "courses": [
-        "aiops-aws"
+        "aiops-aws",
+        "aiops-azure"
       ]
     },
     "40203c2e089756fb60216c983774428c1049f71a48847cf6e07cc0adf1725229": {
@@ -9354,7 +9359,143 @@
       "name": "hands-on-agent-state-long-term-memory-and-a-retention-job-lab.zip",
       "at": "2026-12-08T17:53:24.267Z",
       "courses": [
-        "aiops-aws"
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "a37e07f0c1f089f1170bcb5aa918eea869c52577f905546abc222fe33fa239d7": {
+      "kind": "video",
+      "assetId": "947080e9-2817-4bec-b9a3-35d614dbb864",
+      "name": "hands-on-an-agent-registry-and-its-quarterly-review.mp4",
+      "at": "2026-12-08T17:53:53.327Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "3be2a4c1afa5ff0a8b81519f200e979e9caf292ff9539124476fbed5d8992802": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/5ac05ee2-09e5-4e46-9505-f30afd169b63/hands-on-an-agent-registry-and-its-quarterly-review-slides.pdf",
+      "name": "hands-on-an-agent-registry-and-its-quarterly-review-slides.pdf",
+      "at": "2026-12-08T17:53:54.926Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "1a7f7bdda299f319cfe7fcd7e4598b3b1de87d2c44468d7c0f0f91afd566ec7a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/76fb3406-efb3-42e5-a9c1-4ab4b5fbd9fa/hands-on-an-agent-registry-and-its-quarterly-review-lab.zip",
+      "name": "hands-on-an-agent-registry-and-its-quarterly-review-lab.zip",
+      "at": "2026-12-08T17:53:55.304Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "0ff7a144cef5b6db35d9353506873ddced6b63ad16aee32bc2a319d43ba1076a": {
+      "kind": "video",
+      "assetId": "f33a2ec9-890f-469c-b280-4d6570bcd91b",
+      "name": "hands-on-from-nist-ai-rmf-and-the-eu-ai-act-to-evidence.mp4",
+      "at": "2026-12-08T17:54:45.016Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "01bca71b0fd34d3c3fd46f8e717fbd401b7cee240e438b2d014e85adfca668c0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/ebfc67c3-fb6b-4fab-90e3-bd74c4f1d81e/hands-on-from-nist-ai-rmf-and-the-eu-ai-act-to-evidence-slides.pdf",
+      "name": "hands-on-from-nist-ai-rmf-and-the-eu-ai-act-to-evidence-slides.pdf",
+      "at": "2026-12-08T17:54:46.667Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "ea7ac668acd42d0661296b50c4df5c9ac068a2aaf7ca0dfab8e9c0fe530183f4": {
+      "kind": "video",
+      "assetId": "05edf5cb-dc81-494c-8094-b233932b2f76",
+      "name": "hands-on-the-weekly-ai-operations-review-page.mp4",
+      "at": "2026-12-08T17:55:32.931Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "b079fa5c84048dca8645e7585a372e5bf05ece63aa543da230397fc88e7a603b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/08487496-6331-41b8-ba48-cc18cd22c85f/hands-on-the-weekly-ai-operations-review-page-slides.pdf",
+      "name": "hands-on-the-weekly-ai-operations-review-page-slides.pdf",
+      "at": "2026-12-08T17:55:34.833Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "e1dd69cdb8bc7924bf0359a31455a4c1aea72872b4dab28fee6cba1e9b6ee707": {
+      "kind": "video",
+      "assetId": "77ef6635-5bb0-42ae-98b0-b3e2f51142bb",
+      "name": "hands-on-one-finding-from-cve-to-priority-with-cvss-epss-kev-and-vex.mp4",
+      "at": "2026-12-08T17:57:42.819Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "b8ef0ab8018a30d82e3dc00efc24e7d72482862edbf7c6e331d260232e25ebdf": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/f578f665-0b07-4460-b36c-91877e71e48b/hands-on-one-finding-from-cve-to-priority-with-cvss-epss-kev-and-vex-slides.pdf",
+      "name": "hands-on-one-finding-from-cve-to-priority-with-cvss-epss-kev-and-vex-slides.pdf",
+      "at": "2026-12-08T17:57:44.325Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "8bf4a547095b5cad0ed3674c7cac09a63440e581594bdc32fa898e4810e0c0ed": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/5fc8e501-3f87-432b-b43a-17a1f4fa8b93/hands-on-one-finding-from-cve-to-priority-with-cvss-epss-kev-and-vex-lab.zip",
+      "name": "hands-on-one-finding-from-cve-to-priority-with-cvss-epss-kev-and-vex-lab.zip",
+      "at": "2026-12-08T17:57:44.712Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "2375cb2ea9d79bd859d28ac0e26526557e28709a28e9174b8e92b3fea863311e": {
+      "kind": "video",
+      "assetId": "659b9278-d172-4e03-a073-6b8a9bdbc3cb",
+      "name": "hands-on-harden-the-front-door-and-read-real-dns-records.mp4",
+      "at": "2026-12-08T17:58:59.657Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "d9291a103c507d81227e86a2b83255482bbfacb4de7ab05559a801957aa17a05": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/9796731a-abcb-43e7-a585-68cdc705685e/hands-on-harden-the-front-door-and-read-real-dns-records-slides.pdf",
+      "name": "hands-on-harden-the-front-door-and-read-real-dns-records-slides.pdf",
+      "at": "2026-12-08T17:59:01.624Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "38b8f8f07f3a09a47dfc2b9ea550618c36d759d869ab5ed451a7345110c04533": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/54c16a88-ad7b-4bc1-a439-5cd8fd2ac65a/hands-on-harden-the-front-door-and-read-real-dns-records-lab.zip",
+      "name": "hands-on-harden-the-front-door-and-read-real-dns-records-lab.zip",
+      "at": "2026-12-08T17:59:01.966Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
       ]
     }
   }

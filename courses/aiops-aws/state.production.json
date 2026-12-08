@@ -173,7 +173,8 @@
     "43-aiops-shared/41d-aio-demo-risk-register": "c26a2003-4b0b-4d52-997c-6c5578325fa3",
     "43-aiops-shared/42d-aio-demo-frameworks-evidence": "704ba893-4fc3-4823-bc0d-8d2bce3fdf1c",
     "43-aiops-shared/43d-aio-demo-ops-review": "7888e0c7-0470-4875-8134-a199a4b361a3",
-    "43-aiops-shared/28d-aio-demo-state-memory": "d40617bb-aeaf-4644-8580-3f8f4e4a3e7f"
+    "43-aiops-shared/28d-aio-demo-state-memory": "d40617bb-aeaf-4644-8580-3f8f4e4a3e7f",
+    "43-aiops-shared/30d-aio-demo-agent-registry": "7e1ccf59-8b4b-4f0f-a42c-2f2c277c5d11"
   },
   "articles": {},
   "files": {
@@ -518,6 +519,48 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/6c9d493c-ca07-4208-a47e-6aaff32b9dfb/hands-on-agent-state-long-term-memory-and-a-retention-job-lab.zip",
       "name": "hands-on-agent-state-long-term-memory-and-a-retention-job-lab.zip",
       "at": "2026-12-08T17:53:24.249Z"
+    },
+    "a37e07f0c1f089f1170bcb5aa918eea869c52577f905546abc222fe33fa239d7": {
+      "kind": "video",
+      "assetId": "947080e9-2817-4bec-b9a3-35d614dbb864",
+      "name": "hands-on-an-agent-registry-and-its-quarterly-review.mp4",
+      "at": "2026-12-08T17:53:53.311Z"
+    },
+    "3be2a4c1afa5ff0a8b81519f200e979e9caf292ff9539124476fbed5d8992802": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/5ac05ee2-09e5-4e46-9505-f30afd169b63/hands-on-an-agent-registry-and-its-quarterly-review-slides.pdf",
+      "name": "hands-on-an-agent-registry-and-its-quarterly-review-slides.pdf",
+      "at": "2026-12-08T17:53:54.919Z"
+    },
+    "1a7f7bdda299f319cfe7fcd7e4598b3b1de87d2c44468d7c0f0f91afd566ec7a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/76fb3406-efb3-42e5-a9c1-4ab4b5fbd9fa/hands-on-an-agent-registry-and-its-quarterly-review-lab.zip",
+      "name": "hands-on-an-agent-registry-and-its-quarterly-review-lab.zip",
+      "at": "2026-12-08T17:53:55.298Z"
+    },
+    "0ff7a144cef5b6db35d9353506873ddced6b63ad16aee32bc2a319d43ba1076a": {
+      "kind": "video",
+      "assetId": "f33a2ec9-890f-469c-b280-4d6570bcd91b",
+      "name": "hands-on-from-nist-ai-rmf-and-the-eu-ai-act-to-evidence.mp4",
+      "at": "2026-12-08T17:54:45.003Z"
+    },
+    "01bca71b0fd34d3c3fd46f8e717fbd401b7cee240e438b2d014e85adfca668c0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/ebfc67c3-fb6b-4fab-90e3-bd74c4f1d81e/hands-on-from-nist-ai-rmf-and-the-eu-ai-act-to-evidence-slides.pdf",
+      "name": "hands-on-from-nist-ai-rmf-and-the-eu-ai-act-to-evidence-slides.pdf",
+      "at": "2026-12-08T17:54:46.661Z"
+    },
+    "ea7ac668acd42d0661296b50c4df5c9ac068a2aaf7ca0dfab8e9c0fe530183f4": {
+      "kind": "video",
+      "assetId": "05edf5cb-dc81-494c-8094-b233932b2f76",
+      "name": "hands-on-the-weekly-ai-operations-review-page.mp4",
+      "at": "2026-12-08T17:55:32.916Z"
+    },
+    "b079fa5c84048dca8645e7585a372e5bf05ece63aa543da230397fc88e7a603b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/08487496-6331-41b8-ba48-cc18cd22c85f/hands-on-the-weekly-ai-operations-review-page-slides.pdf",
+      "name": "hands-on-the-weekly-ai-operations-review-page-slides.pdf",
+      "at": "2026-12-08T17:55:34.828Z"
     }
   },
   "courseId": "467611f7-2202-4cc3-a8a5-af697b9acd4f",
@@ -566,7 +609,10 @@
     "0855ffa7-92fa-46a0-b853-012b5e2a5051": "6890a9d37860e5ec08f561b66884c1f9e396270a21736ff5373bb8c7e71daf93",
     "f2b44c56-5ff1-48fd-9ff0-476d7ae75d9e": "fca197c0ef0765cfc2a6d35cba6b984f91e922edf426ce09340a000585b84475",
     "022ab2b0-2f3b-4fec-b6b7-45e8d68a7c72": "1b024c9f19084adc537d449de1c6e9df3e7eb76e3194f1a40a3c7be572c551c1",
-    "a93b44bd-05a6-4c5e-9f09-91483a1cb653": "033ea553c96e5be79c0157f5aa0882a12b516e60c843345e95ccf059e30a0c4c"
+    "a93b44bd-05a6-4c5e-9f09-91483a1cb653": "033ea553c96e5be79c0157f5aa0882a12b516e60c843345e95ccf059e30a0c4c",
+    "947080e9-2817-4bec-b9a3-35d614dbb864": "1eeeeeaf8bf681689c1e916aa9eeab5a6945f4ce4eb157587a517722fbdc8b89",
+    "f33a2ec9-890f-469c-b280-4d6570bcd91b": "4d9cccfe608aacedc51b7fc1a1313d3a1dd44ddcedb1406b28f3e4d7ab81f91a",
+    "05edf5cb-dc81-494c-8094-b233932b2f76": "df69a5bfbdb024b0e83e788039d63744874121ca6d440837c3dcd2616c9159f4"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -627,12 +673,14 @@
     "44-aiops-aws/11-aia-ml-platform-tour#slides": "00e57d7fbbf08fe6f92d5590ff2b23ee322439e4352ffb653011caa9227b5dda",
     "43-aiops-shared/41d-aio-demo-risk-register#slides": "9e9961caf91cc760e7fc9d5e994ca4168850cbf8bb1740a184700c4d5b8547ba",
     "43-aiops-shared/41d-aio-demo-risk-register#labs": "1722b18ba2626b404eb33497c93e71e458b889a85dab596950ba863e69fcb22b",
-    "43-aiops-shared/42d-aio-demo-frameworks-evidence#slides": "e50d77549f61c0ca3f24e7eb92a7a49a4140de7f8d6b37abe7e2bc4086026872",
+    "43-aiops-shared/42d-aio-demo-frameworks-evidence#slides": "01bca71b0fd34d3c3fd46f8e717fbd401b7cee240e438b2d014e85adfca668c0",
     "43-aiops-shared/42d-aio-demo-frameworks-evidence#labs": "ffd8fc9a9210a0dc0c4ab28054c8ed79b7198fbcb448094b3c5e287fea931c21",
-    "43-aiops-shared/43d-aio-demo-ops-review#slides": "534442ced7e19509da70b94c9f2e1fb8e0f3ae5f19849db1269a7f071a7faa9f",
+    "43-aiops-shared/43d-aio-demo-ops-review#slides": "b079fa5c84048dca8645e7585a372e5bf05ece63aa543da230397fc88e7a603b",
     "43-aiops-shared/43d-aio-demo-ops-review#labs": "89dbbc218a0ddda6880fd8f0761825d41ec0551a0b621f80dbe77f4a7e10fb3a",
     "43-aiops-shared/28d-aio-demo-state-memory#slides": "15acbb53d9d954d6b8a80d4270d7a4c3b0a30356d7eceacd76904cc204e1bb83",
-    "43-aiops-shared/28d-aio-demo-state-memory#labs": "40203c2e089756fb60216c983774428c1049f71a48847cf6e07cc0adf1725229"
+    "43-aiops-shared/28d-aio-demo-state-memory#labs": "40203c2e089756fb60216c983774428c1049f71a48847cf6e07cc0adf1725229",
+    "43-aiops-shared/30d-aio-demo-agent-registry#slides": "3be2a4c1afa5ff0a8b81519f200e979e9caf292ff9539124476fbed5d8992802",
+    "43-aiops-shared/30d-aio-demo-agent-registry#labs": "1a7f7bdda299f319cfe7fcd7e4598b3b1de87d2c44468d7c0f0f91afd566ec7a"
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -676,8 +724,9 @@
     "40-devsecops-shared/151-dso-owasp-llm": "94fd3640f1c44bc741734f0157edd40a4e0caf286bc8c30b0f1f560974a0b5ce",
     "44-aiops-aws/11-aia-ml-platform-tour": "c4539ac22217990ddf7b74ff477b07555f1a818d77e19af3961ab78eb6d4f049",
     "43-aiops-shared/41d-aio-demo-risk-register": "a5410dc5f97e2cc5ebbe13c11efc45e0c16c8ccc0c5b704b033089c0de6361fe",
-    "43-aiops-shared/42d-aio-demo-frameworks-evidence": "cdae28e071a53c942199c844b4e0ca1f2b6b1285ffb9e5e2f53c345937941f95",
-    "43-aiops-shared/43d-aio-demo-ops-review": "24345d411fe9d13096c5aec0ab0cf964ea5ecc01cf7258fc2f276704110a8166",
-    "43-aiops-shared/28d-aio-demo-state-memory": "d0502ffc4c1fb14ee14331589c7ebd25739b4e45a939f68f75e365fcdbb61221"
+    "43-aiops-shared/42d-aio-demo-frameworks-evidence": "3158dd1a6e90aa7266ae8c2c86e38d0f4ec27f57ba89a3f535ba92fc3b985f3d",
+    "43-aiops-shared/43d-aio-demo-ops-review": "07b571464d2e825f27e7a5e825dabec02b68d5fff35e13d2d7ed277160443dc1",
+    "43-aiops-shared/28d-aio-demo-state-memory": "d0502ffc4c1fb14ee14331589c7ebd25739b4e45a939f68f75e365fcdbb61221",
+    "43-aiops-shared/30d-aio-demo-agent-registry": "65791e9eeef4e92fc1dad3c051ad237a7ab3072a9b99630df31115c389d23f1e"
   }
 }

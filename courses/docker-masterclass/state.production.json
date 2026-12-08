@@ -127,16 +127,18 @@
     "16-cloud-labs/01-cloud-cli-setup-live": "8a55b34e-c95f-48d0-be13-1670b90a12de",
     "26-llmops/04-llmops-04-project1-ollama-app": "a7c8e270-7f41-4e14-8fe6-e1e513086cb7",
     "16-cloud-labs/06-rag-stack-live": "ffe08d73-39b0-4cbb-ab11-26b694d37870",
-    "16-cloud-labs/10-s2-docker-skill-agents-live": "d216fe44-f243-42f8-acb6-b789d8bd4702"
+    "16-cloud-labs/10-s2-docker-skill-agents-live": "d216fe44-f243-42f8-acb6-b789d8bd4702",
+    "40-devsecops-shared/44-dso-hadolint": "a370c44e-6c10-4b5d-a632-c447402a1de6"
   },
   "articles": {},
   "files": {},
   "courseId": "7d529a5e-6ee4-435f-9485-c7c545f2391a",
   "captions": {
-    "6fb57767-c76e-4bda-8beb-13364bb7dc32": "1af40884cb0b027ee5e74d671ec136355d80bbda1d4b0a33ae1faeea5b890457",
+    "6fb57767-c76e-4bda-8beb-13364bb7dc32": "5f2d86769c1c84807296be1f9b3c5f9a50de657c12ed4890d817e23e96b3d7a1",
     "fdeb0e38-7c4e-407c-beb3-447a789d7c5b": "9d7bd75792df76d7da37cbd276b21a63039e7cf2bdb782f7d8ee753f35b380c5",
     "ce2a1d2f-acd2-47dd-97f7-2da9178f20ad": "646b0e726740859fa4021afe0a2d19fcdaf7c54d5d512172bc88174b8e1222be",
-    "951f5b37-6b2f-4bc3-8093-6806cb3bbfe8": "96e2771c9ebc329163fbc494369d0b99de74961fccb2297299d4bcaf9693f41d"
+    "951f5b37-6b2f-4bc3-8093-6806cb3bbfe8": "96e2771c9ebc329163fbc494369d0b99de74961fccb2297299d4bcaf9693f41d",
+    "a1dfef14-4fda-4836-ade9-d69e37c83ba4": "f42b103d27b90b8350fa5f950e2ce98484d4b208b9e4c7849fde51116e1ae850"
   },
   "resources": {
     "16-cloud-labs/01-cloud-cli-setup-live#slides": "e0648f0af003ca367b2dff5a622331e709526b6aeef6abee882532a8626e8c32",
@@ -146,12 +148,15 @@
     "16-cloud-labs/06-rag-stack-live#slides": "47e9a3567789e44f7bd52fa1cc425253ef53bc0f528ee576c58a84565dc1992d",
     "16-cloud-labs/06-rag-stack-live#labs": "c232cfb36ee901418b9437b92d2d6a922b6875cc44994216b19bd2c2e0717833",
     "16-cloud-labs/10-s2-docker-skill-agents-live#slides": "7d79925a9443fca6ce751ec58601752e9da4f9a1aeae1ad9053e4137fce81043",
-    "16-cloud-labs/10-s2-docker-skill-agents-live#labs": "cab23c9699e1e06adf7ae566240894de8caba658c9d49595cde9d66cca9ba265"
+    "16-cloud-labs/10-s2-docker-skill-agents-live#labs": "cab23c9699e1e06adf7ae566240894de8caba658c9d49595cde9d66cca9ba265",
+    "40-devsecops-shared/44-dso-hadolint#slides": "c0641094cd034c8ddc213e79928512b31916f0ad6a3eb78503aaec9c5dce7798",
+    "40-devsecops-shared/44-dso-hadolint#labs": "29c7ad0d36f9878775e18c5be9b3f08a1fc371e6a087af89ab44fa09084be978"
   },
   "quizFiles": {
-    "16-cloud-labs/01-cloud-cli-setup-live": "fe5014322e7fab1bd9de8c696936f23e5d22c5372d0e2dc1a391f3a02eb712cc",
+    "16-cloud-labs/01-cloud-cli-setup-live": "7d1b4ba7e63343aae94002575ee6d779c58c7157f38bd0af65f7cc0173f3a930",
     "26-llmops/04-llmops-04-project1-ollama-app": "ab06e924b8e1c14d1f726f721549b700d59b357c4bae2f83759ed675219daaa8",
     "16-cloud-labs/06-rag-stack-live": "fea21d74e0d7bbd35311ee222e9497dd0dd805ff71af13d2c4b1a4ea3e6986cf",
-    "16-cloud-labs/10-s2-docker-skill-agents-live": "501bd8f1800738f46e5503ceefefdda303bbfd058c792417898030a36e773b46"
+    "16-cloud-labs/10-s2-docker-skill-agents-live": "501bd8f1800738f46e5503ceefefdda303bbfd058c792417898030a36e773b46",
+    "40-devsecops-shared/44-dso-hadolint": "7263da25ac32ae2dc7da704803fa5047a98cd747492607af8e9cb1d9d58b67eb"
   }
 }
