@@ -129,8 +129,7 @@
           "folder": "86-free-how-ai-works/99-fah-continue-learning",
           "title": "Continue learning: AI for DevOps, or the AWS AI Practitioner and Azure AI-901 exam prep courses",
           "summary": "A quick recap, then the next step. AI for DevOps, or the AWS AI Practitioner and Azure AI-901 exam prep courses goes deeper with more in-depth explanations, hands-on demonstrations, practical labs and real-world projects: real AI systems on AWS or Azure, or a recognised certification.",
-          "short": "Continue learning",
-          "planned": true
+          "short": "Continue learning"
         }
       ]
     }
