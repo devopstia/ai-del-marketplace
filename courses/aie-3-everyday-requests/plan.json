@@ -55,7 +55,7 @@
           "folder": "34-aie-3-everyday-requests/00-welcome",
           "title": "Welcome: what you'll be able to do",
           "summary": "What this free course covers, who it is for, and the everyday requests you will be able to make by the end.",
-          "planned": true,
+          "planned": false,
           "role": "intro",
           "preview": true
         },
