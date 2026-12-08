@@ -332,7 +332,8 @@
     "40-devsecops-shared/21-dso-access-control": "e568d313-dac3-4051-8172-addda9c74c99",
     "40-devsecops-shared/22-dso-auth-sessions": "d6c477e8-65c2-46a7-a6f0-a85273bf7f45",
     "40-devsecops-shared/24-dso-ai-secure-code-review": "7acea7a9-883c-4417-9dff-1dde3870a240",
-    "40-devsecops-shared/67d-dso-demo-tls-handshake": "8b279d58-8a4d-4377-8ada-0399bffce82e"
+    "40-devsecops-shared/67d-dso-demo-tls-handshake": "8b279d58-8a4d-4377-8ada-0399bffce82e",
+    "40-devsecops-shared/65d-dso-demo-hashes-signatures": "698d810c-ba13-4a57-9e15-49830bd19ecb"
   },
   "articles": {},
   "files": {
@@ -1163,6 +1164,24 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/b2e52e84-a3ee-4661-87be-90df44564d86/hands-on-watch-a-tls-and-an-mtls-handshake-with-curl-lab.zip",
       "name": "hands-on-watch-a-tls-and-an-mtls-handshake-with-curl-lab.zip",
       "at": "2026-12-08T05:56:52.400Z"
+    },
+    "d99d89d8cdae6e2e6f8f0dd3ded7dcf2c1c230b75ea408227f2b9afcd077384e": {
+      "kind": "video",
+      "assetId": "0de933e4-b5c7-46f0-afa5-195261c84cc7",
+      "name": "hands-on-hashes-and-signatures-with-openssl.mp4",
+      "at": "2026-12-08T12:56:26.366Z"
+    },
+    "342363d04300845b2c41c9c931a0bee72db1d6106313ef7b039941d1e9572f74": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/527a6212-3ec7-4578-ae35-7891509ea349/hands-on-hashes-and-signatures-with-openssl-slides.pdf",
+      "name": "hands-on-hashes-and-signatures-with-openssl-slides.pdf",
+      "at": "2026-12-08T12:56:27.583Z"
+    },
+    "43d0ade35ff23f61485bf400c8b1a9b925977ea9fb97039c2257a516df3e2bfd": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/efc8db36-5a4c-4274-b082-2ceb904d81c6/hands-on-hashes-and-signatures-with-openssl-lab.zip",
+      "name": "hands-on-hashes-and-signatures-with-openssl-lab.zip",
+      "at": "2026-12-08T12:56:27.934Z"
     }
   },
   "courseId": "2c46ad54-474e-428c-978e-7b095fe0118c",
@@ -1234,7 +1253,8 @@
     "3caa6def-434b-4c3c-9ff9-9c4669194970": "6e2380753482068616f3686bdd7aa6dbeb94158df2343476a9bd2a244aaeb0b9",
     "2162b325-e302-440e-b753-b29f89b0094c": "9776eb0bede5e672f6b576e870ae7f241cca58c80f39bbbe92a1bd82df37e0bb",
     "c98073b1-dc09-49e3-bb98-823177ecc2f6": "aa2a4d7e021389c5b24e91f70c2f996126e33a7f48202fffca43609a626b01da",
-    "8cef13c5-e255-40db-87c2-5bb225295356": "25aecd863e513f3b18d5338d30f16bb55b7d0ccd06db6346c7cdf892f00f207c"
+    "8cef13c5-e255-40db-87c2-5bb225295356": "25aecd863e513f3b18d5338d30f16bb55b7d0ccd06db6346c7cdf892f00f207c",
+    "0de933e4-b5c7-46f0-afa5-195261c84cc7": "e412b570cfd5068c69c4251d5874f7ec5f1dd7fb4a64940b4a0b564c41d8f4d4"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
@@ -1315,7 +1335,9 @@
     "40-devsecops-shared/24-dso-ai-secure-code-review#slides": "50fc0a3bde6b35cbb132c9ecb07dcdb7f9841d61bed922ed624afbe582ffda8d",
     "40-devsecops-shared/24-dso-ai-secure-code-review#labs": "c6b30826aac49045f9338f253f3d238f568971426251465853642149d90c01de",
     "40-devsecops-shared/67d-dso-demo-tls-handshake#slides": "821800ef36653e2d134e5f7d12307cb8c3e12c4060f0c1cb98e18b8e4d407a66",
-    "40-devsecops-shared/67d-dso-demo-tls-handshake#labs": "9eb651f1401487890a74ef85a80bf915db35f14cc79b3856ae2b3d8a9f60a314"
+    "40-devsecops-shared/67d-dso-demo-tls-handshake#labs": "9eb651f1401487890a74ef85a80bf915db35f14cc79b3856ae2b3d8a9f60a314",
+    "40-devsecops-shared/65d-dso-demo-hashes-signatures#slides": "342363d04300845b2c41c9c931a0bee72db1d6106313ef7b039941d1e9572f74",
+    "40-devsecops-shared/65d-dso-demo-hashes-signatures#labs": "43d0ade35ff23f61485bf400c8b1a9b925977ea9fb97039c2257a516df3e2bfd"
   },
   "quizFiles": {
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
@@ -1380,6 +1402,7 @@
     "40-devsecops-shared/21-dso-access-control": "ec27eb4ba840f4d51fdc14ac68ccebf36faa80cf364192da7e00f463760d3767",
     "40-devsecops-shared/22-dso-auth-sessions": "13e3be03dbed6f3d55e3f73c2a3208fc2fa494e8fa542f5258788d2d5202dee3",
     "40-devsecops-shared/24-dso-ai-secure-code-review": "a824c163e79c2706289a41e093232335db27f83bb3016e332fefc4fd5bb4dd35",
-    "40-devsecops-shared/67d-dso-demo-tls-handshake": "9ec1138c15dcfaea2891a9e20a326910f9e1ececb01fc453b635627c25085ac9"
+    "40-devsecops-shared/67d-dso-demo-tls-handshake": "9ec1138c15dcfaea2891a9e20a326910f9e1ececb01fc453b635627c25085ac9",
+    "40-devsecops-shared/65d-dso-demo-hashes-signatures": "5e177400141e02611ef335e984cb5ac32a13d061d582c65082ebee4ee0726988"
   }
 }

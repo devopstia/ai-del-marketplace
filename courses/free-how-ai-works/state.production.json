@@ -33,7 +33,14 @@
     "02-ai-foundations/05-tm5-answer-quality": "bf0fd235-fd2a-48b0-bdc7-ba469048bd9e",
     "02-ai-foundations/07-tm7-embeddings-vectors": "cc76c71f-65e0-4592-8de6-031b528e42a4",
     "86-free-how-ai-works/06-fah-how-an-llm-works": "5c53027d-c4a0-46bd-8398-1ab4e7e0f949",
-    "86-free-how-ai-works/14-fah-multimodal": "3ae62482-38dd-4e51-9750-86669df9a542"
+    "86-free-how-ai-works/14-fah-multimodal": "3ae62482-38dd-4e51-9750-86669df9a542",
+    "86-free-how-ai-works/00-fah-welcome": "44586cab-454f-4402-91bc-2a3105d6e96f",
+    "86-free-how-ai-works/09-fah-context-windows": "f585f1c3-45a1-4fb8-9047-bfa7f44c30ed",
+    "86-free-how-ai-works/10-fah-training-fine-tuning": "062190eb-65de-4d1a-b22a-2f0d88336396",
+    "86-free-how-ai-works/12-fah-hallucinations": "c02efad6-83f2-4b7d-9eda-5c365dd9ed12",
+    "86-free-how-ai-works/15-fah-open-closed-local": "93e3e1cd-eb7b-44b4-8d63-9fc0f0730bc1",
+    "86-free-how-ai-works/16-fah-responsible-ai": "34cde9a1-ddbf-4c23-86c1-8c0aef0e89ae",
+    "86-free-how-ai-works/99-fah-continue-learning": "da828230-9aae-424a-a6de-35f184033101"
   },
   "articles": {},
   "files": {
@@ -72,6 +79,90 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/0c2d56ad-aa5b-4ed6-821b-076e47e7df89/resources/58a739ba-9a42-44cc-88d3-f7101a5fbbb5/images-voice-and-video-multimodal-ai-slides.pdf",
       "name": "images-voice-and-video-multimodal-ai-slides.pdf",
       "at": "2026-12-08T05:53:49.919Z"
+    },
+    "bc51224b3631e12788497e81725b4823af713d11a462a947d6b4aa4d8fb7c6e7": {
+      "kind": "video",
+      "assetId": "5c1475ce-4a14-4340-952f-5f16a6111186",
+      "name": "welcome-what-you-will-understand-by-the-end.mp4",
+      "at": "2026-12-08T12:48:43.372Z"
+    },
+    "b6d054649f54bd76c25b6018284f7266b2da1cab4a4d9aa418c9d657b31b1c37": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/0c2d56ad-aa5b-4ed6-821b-076e47e7df89/resources/a0705638-bda9-47ba-abce-743ee82c0355/welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "name": "welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "at": "2026-12-08T12:48:44.284Z"
+    },
+    "1102b41f71974dfe51fa462cc20d9cce4dc7db723da3753231bfb7909ff4af1f": {
+      "kind": "video",
+      "assetId": "ece594f2-bddd-48ff-99fc-aa71bd97457a",
+      "name": "context-windows-and-memory-why-long-chats-forget.mp4",
+      "at": "2026-12-08T12:49:04.370Z"
+    },
+    "a36f9954261126d4fb6cc8e5212d6ad42a8b16869993a06b357b940ed13a5232": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/0c2d56ad-aa5b-4ed6-821b-076e47e7df89/resources/4b7b1229-a724-4609-8f60-aecd954aa8d6/context-windows-and-memory-why-long-chats-forget-slides.pdf",
+      "name": "context-windows-and-memory-why-long-chats-forget-slides.pdf",
+      "at": "2026-12-08T12:49:05.315Z"
+    },
+    "2df3abbb2fd8d495272025501b746fb43625a2186d34103f77db2359baaac68e": {
+      "kind": "video",
+      "assetId": "81a11fb9-efc0-46e2-a0e3-97df2574808c",
+      "name": "how-models-are-trained-and-fine-tuned.mp4",
+      "at": "2026-12-08T12:49:18.625Z"
+    },
+    "77c19fa1d1cebdc3ca9b441b015350f324a6d1f980039326e65bb066cd4f82b5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/0c2d56ad-aa5b-4ed6-821b-076e47e7df89/resources/a1eab953-9c42-4c24-8d96-ff099012f525/how-models-are-trained-and-fine-tuned-slides.pdf",
+      "name": "how-models-are-trained-and-fine-tuned-slides.pdf",
+      "at": "2026-12-08T12:49:19.735Z"
+    },
+    "0355ea47fa10b6ba5e284fd298f770155e44e7f8f72ad5b4382781efda86ce18": {
+      "kind": "video",
+      "assetId": "95427418-639c-4e2b-b041-e7e412b526b2",
+      "name": "ai-hallucinations-why-ai-can-sound-sure-and-still-be-wrong.mp4",
+      "at": "2026-12-08T12:49:32.234Z"
+    },
+    "783a32c4f27b1135dea66430398f93537541182f04ba3f904e37039ba7b77260": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/0c2d56ad-aa5b-4ed6-821b-076e47e7df89/resources/23440542-0e34-4279-92d8-a7aedad366fb/ai-hallucinations-why-ai-can-sound-sure-and-still-be-wrong-slides.pdf",
+      "name": "ai-hallucinations-why-ai-can-sound-sure-and-still-be-wrong-slides.pdf",
+      "at": "2026-12-08T12:49:33.366Z"
+    },
+    "6241669a277ad4a39858877afcc1ddeb262c19d68a3f5b4e82f37afc5b930e64": {
+      "kind": "video",
+      "assetId": "75074255-b907-41b3-a1bf-3c68dd1eba22",
+      "name": "open-closed-and-local-models.mp4",
+      "at": "2026-12-08T12:49:46.013Z"
+    },
+    "96e91b48ac74afea620c0e8b2eb59e00ba027d43d1f081e847036d69778c2dca": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/0c2d56ad-aa5b-4ed6-821b-076e47e7df89/resources/85f5612d-189d-4d7d-8053-67410baef7b4/open-closed-and-local-models-slides.pdf",
+      "name": "open-closed-and-local-models-slides.pdf",
+      "at": "2026-12-08T12:49:46.938Z"
+    },
+    "f3a55c087135e671a2661755c7d63811eb4557be0ddcd62e17cdca5fca23077d": {
+      "kind": "video",
+      "assetId": "9ac14d5f-7bd5-441f-bcb2-de314e4b7f53",
+      "name": "bias-privacy-and-responsible-ai.mp4",
+      "at": "2026-12-08T12:50:00.810Z"
+    },
+    "fbd63fdac4ff0b668e9f597179e7352cbb0942fd880ea15dca35e7aeb8539a0f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/0c2d56ad-aa5b-4ed6-821b-076e47e7df89/resources/94b44cf3-e8f6-4ae7-8127-744cb7d4db9b/bias-privacy-and-responsible-ai-slides.pdf",
+      "name": "bias-privacy-and-responsible-ai-slides.pdf",
+      "at": "2026-12-08T12:50:02.072Z"
+    },
+    "c3a01bc7c13f6710f1bdd2d283d22e69d9fba3e5894a685ea78ade9e38018ca7": {
+      "kind": "video",
+      "assetId": "dfe53f4d-9548-4d05-8491-bff0361cdb19",
+      "name": "continue-learning-ai-for-devops-or-the-aws-ai-practitioner-and-azure-ai-901-exam.mp4",
+      "at": "2026-12-08T12:50:07.372Z"
+    },
+    "30c40b543ecadf32477afa7865e7065dfde28b0bfbc567e97c95cd437af4720b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/0c2d56ad-aa5b-4ed6-821b-076e47e7df89/resources/fb8840f6-db2b-467f-b25c-851e157d505a/continue-learning-ai-for-devops-or-the-aws-ai-practitioner-and-azure-ai-901-exam-slides.pdf",
+      "name": "continue-learning-ai-for-devops-or-the-aws-ai-practitioner-and-azure-ai-901-exam-slides.pdf",
+      "at": "2026-12-08T12:50:07.984Z"
     }
   },
   "courseId": "0c2d56ad-aa5b-4ed6-821b-076e47e7df89",
@@ -85,7 +176,14 @@
     "ae6a8932-2d22-414c-9a02-302345195b01": "c6b3e2267786f318620be1487b63385ad819f9053c14cc96415c012a5a029a37",
     "fd6ea384-6da6-42ae-827f-58b2837e1c04": "19f340f3313312ebb8952d8ae46f0730ab9937f2d8a64f55c45b1e844cc2d104",
     "fa28b739-929d-45e6-a3ae-4b4aaa928011": "22ddb14ab6d806f2e190e297d0d5d920a0992c07c201a1fd4c359d8c68cda3bc",
-    "549d8644-457a-451e-ae42-0f99ee81ef1d": "ac4af7e7e7257e5518cb3b34977e87d862440bd82e9fdbbba21c15b268c17992"
+    "549d8644-457a-451e-ae42-0f99ee81ef1d": "ac4af7e7e7257e5518cb3b34977e87d862440bd82e9fdbbba21c15b268c17992",
+    "5c1475ce-4a14-4340-952f-5f16a6111186": "b40952118f6f8b1c2abfb55b4f7d8325a02bd13e5a5b44a04ad6a7e788610a3b",
+    "ece594f2-bddd-48ff-99fc-aa71bd97457a": "6aa51d04412adb60b735cdfce3c28ef0d6e77aa1ab55cc429662b971012873cb",
+    "81a11fb9-efc0-46e2-a0e3-97df2574808c": "7360d87f9531ad5ea7b52273e9e2977035538c11b6b7c77b4349ca58656e2553",
+    "95427418-639c-4e2b-b041-e7e412b526b2": "5728244fe869892befd01646c1aed2313d6a5a5427e1dded4f5417570c47b0c1",
+    "75074255-b907-41b3-a1bf-3c68dd1eba22": "2cd94342a4b000340e2eac32ea332fea6d8831152ac6a0bd5ddd0682b454198f",
+    "9ac14d5f-7bd5-441f-bcb2-de314e4b7f53": "b0e925029d2132b2cdfa5caa8bc7a7b63feab4974fe137249c732c3705d478d0",
+    "dfe53f4d-9548-4d05-8491-bff0361cdb19": "4a5458f773b06440e398656985a24938dd053a0387d6423580e3f878653a6862"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -97,7 +195,14 @@
     "02-ai-foundations/05-tm5-answer-quality#slides": "dc174e86fd53665693fdbd6af4ac9b297be3ca855aa50f001a57ceddae77624e",
     "02-ai-foundations/07-tm7-embeddings-vectors#slides": "03d5204823a145071b66cfc47a370bb73792b1d18234d42c804885ef204dc35e",
     "86-free-how-ai-works/06-fah-how-an-llm-works#slides": "2836a2cf76e56ab09d48fe935fd6cf934cd008dd43d2bf13a9d8653afb97ecae",
-    "86-free-how-ai-works/14-fah-multimodal#slides": "bdc1fc7200a353ea3d4fa3c62d4c84c983c6a19c77e74a7e7bb311601605d052"
+    "86-free-how-ai-works/14-fah-multimodal#slides": "bdc1fc7200a353ea3d4fa3c62d4c84c983c6a19c77e74a7e7bb311601605d052",
+    "86-free-how-ai-works/00-fah-welcome#slides": "b6d054649f54bd76c25b6018284f7266b2da1cab4a4d9aa418c9d657b31b1c37",
+    "86-free-how-ai-works/09-fah-context-windows#slides": "a36f9954261126d4fb6cc8e5212d6ad42a8b16869993a06b357b940ed13a5232",
+    "86-free-how-ai-works/10-fah-training-fine-tuning#slides": "77c19fa1d1cebdc3ca9b441b015350f324a6d1f980039326e65bb066cd4f82b5",
+    "86-free-how-ai-works/12-fah-hallucinations#slides": "783a32c4f27b1135dea66430398f93537541182f04ba3f904e37039ba7b77260",
+    "86-free-how-ai-works/15-fah-open-closed-local#slides": "96e91b48ac74afea620c0e8b2eb59e00ba027d43d1f081e847036d69778c2dca",
+    "86-free-how-ai-works/16-fah-responsible-ai#slides": "fbd63fdac4ff0b668e9f597179e7352cbb0942fd880ea15dca35e7aeb8539a0f",
+    "86-free-how-ai-works/99-fah-continue-learning#slides": "30c40b543ecadf32477afa7865e7065dfde28b0bfbc567e97c95cd437af4720b"
   },
   "quizFiles": {
     "01-before-ai/01-computers-before-ai": "f8e05c94bc7905cbc0ceaa4d41b1c11941831aa4d9b8eff1d8cba6dfb6ff515f",
@@ -109,7 +214,14 @@
     "02-ai-foundations/05-tm5-answer-quality": "2702711e1093157415ec36d61f91c226bca117fa61b89647dca315163a9f34ea",
     "02-ai-foundations/07-tm7-embeddings-vectors": "d9130d19803834677840b9526434905de1f4945b48c30534fe556670f7336793",
     "86-free-how-ai-works/06-fah-how-an-llm-works": "48921764d01b82160b65c67efcb5b5c309e1a6d0fb58103eafca2b7e75c1a9f9",
-    "86-free-how-ai-works/14-fah-multimodal": "6665fa5dbebb6321807f39c672fae9376f1f4d164e9af9b7c8830684adb5202a"
+    "86-free-how-ai-works/14-fah-multimodal": "6665fa5dbebb6321807f39c672fae9376f1f4d164e9af9b7c8830684adb5202a",
+    "86-free-how-ai-works/00-fah-welcome": "25748eb81d3160e3fcc097a81dad7f466163573b5a5f78c6e6401e8b46f9e940",
+    "86-free-how-ai-works/09-fah-context-windows": "7bb4eacf4ec8c55ca1a47d9fe3f0f9f283663e50d49a90280615a852455c5e51",
+    "86-free-how-ai-works/10-fah-training-fine-tuning": "4926e11cdd9795af2b0f125b081fe2d3f308404129f5abda3bd5f6ecf52446ab",
+    "86-free-how-ai-works/12-fah-hallucinations": "a0228aae926175f81de893a3055f22d523af1920a9e0e6800d24660a62d48978",
+    "86-free-how-ai-works/15-fah-open-closed-local": "37bfac7e2ce85d8b70f62160b8e238a4ebdb5a94a444aba4d5ac89a818547f5b",
+    "86-free-how-ai-works/16-fah-responsible-ai": "c165593ee613bcb9e518042bff1be08a99d838ad60c61a16b0271cef9161c75f",
+    "86-free-how-ai-works/99-fah-continue-learning": "da5870203912dcc1cf14b2b2235ebd87654b8d58ed098167b5fa6f40349805a8"
   },
   "assessments": {}
 }

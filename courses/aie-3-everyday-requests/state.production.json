@@ -13,10 +13,113 @@
     "34-aie-3-everyday-requests/07-emails-and-letters": "1cf10f93-345d-4498-8ecf-29c99c4fed58",
     "34-aie-3-everyday-requests/08-summarise-translate": "1cd571b6-da95-442a-ad78-f3ed8e2d312d",
     "34-aie-3-everyday-requests/09-plan-your-week": "a2a51a74-2ad5-4356-a14e-0fb833ba3304",
-    "34-aie-3-everyday-requests/10-which-assistant": "f2ea2d89-0aa5-4688-9c14-071dc61f3ec9"
+    "34-aie-3-everyday-requests/10-which-assistant": "f2ea2d89-0aa5-4688-9c14-071dc61f3ec9",
+    "34-aie-3-everyday-requests/00-welcome": "6798a27e-934d-419f-8296-a3265c5c2298"
   },
-  "quizzes": {},
+  "quizzes": {
+    "34-aie-3-everyday-requests/02-two-people-same-ai": "39f7e777-5182-4c49-abe1-0d23ae1d1298",
+    "34-aie-3-everyday-requests/03-four-part-request": "90d30062-da99-46cb-96a3-fe4b05da70ed",
+    "34-aie-3-everyday-requests/04-example-and-role": "06e5bed9-00d8-4429-a31b-000d97b0204c",
+    "34-aie-3-everyday-requests/08-summarise-translate": "a8d44832-34bf-4dfd-b2c7-b9c8652da29c",
+    "34-aie-3-everyday-requests/09-plan-your-week": "362ee27e-9fcd-4011-ae52-d4227552b64a"
+  },
   "articles": {},
-  "files": {},
-  "courseId": "b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30"
+  "files": {
+    "e840e02cf9e46be9e6e98e7748cf8c6506249fefc155a69354e1849fbbf53af1": {
+      "kind": "video",
+      "assetId": "c2cb116a-9870-4823-a583-b231dae241ab",
+      "name": "two-people-same-ai-very-different-results.mp4",
+      "at": "2026-12-08T12:51:09.722Z"
+    },
+    "76f8fdea9340da9c92c9cceff413cd9854de47858e11d18ee1ba9755b2a8df37": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/ebdc8da8-bcf1-46ea-a1d6-0d28df7c685d/two-people-same-ai-very-different-results-slides.pdf",
+      "name": "two-people-same-ai-very-different-results-slides.pdf",
+      "at": "2026-12-08T12:51:10.707Z"
+    },
+    "c1cec73d72ecb3202702ef233d10d582eef5987ee1ac72ea6e509c0125125506": {
+      "kind": "video",
+      "assetId": "a646dba5-b10a-4407-bf41-b9cbfcb16ff7",
+      "name": "a-good-request-has-four-parts-who-you-are-what-you-want-the-background-the-forma.mp4",
+      "at": "2026-12-08T12:51:38.485Z"
+    },
+    "9b9c50daf8c6272475f4dbcdf553c9c14c4cad2ef9d5fd7f121e23f78499689d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/ee8d7b19-8a30-4330-a0eb-b3a395222600/a-good-request-has-four-parts-who-you-are-what-you-want-the-background-the-forma-slides.pdf",
+      "name": "a-good-request-has-four-parts-who-you-are-what-you-want-the-background-the-forma-slides.pdf",
+      "at": "2026-12-08T12:51:39.471Z"
+    },
+    "18a62e02a4da49ea740a6b9f10674e6498f9875cedf76596435362b6159626d5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/a30910e0-ec50-49a9-9129-8373252ae852/a-good-request-has-four-parts-who-you-are-what-you-want-the-background-the-forma-four-part-request-card-pdf-a4.pdf",
+      "name": "a-good-request-has-four-parts-who-you-are-what-you-want-the-background-the-forma-four-part-request-card-pdf-a4.pdf",
+      "at": "2026-12-08T12:51:39.875Z"
+    },
+    "fc677d811b9300c5a7ad04911e5d905c28227022146fcfa287aa21260d0fa985": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/68883877-2b49-4e2b-ab93-3b5494def5dd/a-good-request-has-four-parts-who-you-are-what-you-want-the-background-the-forma-four-part-request-card-pdf-letter.pdf",
+      "name": "a-good-request-has-four-parts-who-you-are-what-you-want-the-background-the-forma-four-part-request-card-pdf-letter.pdf",
+      "at": "2026-12-08T12:51:40.307Z"
+    },
+    "f7ae688c092919dd597f0b41caa46df86c731a7c360f227d1f6f06ff5f62ba82": {
+      "kind": "video",
+      "assetId": "d813f18c-c223-43c1-ba78-2b9372beab98",
+      "name": "show-an-example-give-it-a-role.mp4",
+      "at": "2026-12-08T12:52:06.219Z"
+    },
+    "85552d73ed1dd677d74490d013a76111a87dd1c57764002abe83be53a958182c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/de90bc9c-8ac4-4d6e-8306-215d2cf82979/show-an-example-give-it-a-role-slides.pdf",
+      "name": "show-an-example-give-it-a-role-slides.pdf",
+      "at": "2026-12-08T12:52:07.243Z"
+    },
+    "524ef4580197b3f37f8b1634b1a07fbf1e7b58b298f015016268584b46d233d5": {
+      "kind": "video",
+      "assetId": "40b921a8-7dce-43d3-ab29-38c8c1aab8ee",
+      "name": "summarise-explain-and-translate.mp4",
+      "at": "2026-12-08T12:52:40.616Z"
+    },
+    "72f211cb091cf82562ff5f61b0d4f6b58f2ed15358ee93332d88fa1d4bff4493": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/25663b77-19a0-43ca-a11d-bb6a405fa83b/summarise-explain-and-translate-slides.pdf",
+      "name": "summarise-explain-and-translate-slides.pdf",
+      "at": "2026-12-08T12:52:41.650Z"
+    },
+    "0af7bf9f4f0feefe80f33209f71d5b29728f2409403bc6bddfed439ca1b35f65": {
+      "kind": "video",
+      "assetId": "40e5ab32-81e5-49a1-b9c8-e64c72404f17",
+      "name": "plan-your-week-your-meals-and-your-budget.mp4",
+      "at": "2026-12-08T12:53:09.929Z"
+    },
+    "5a385600e2420d0a8b86655ba9d87e0b0d2af6943994df73187236c75051f9b2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/d786c7bd-7e8b-4518-b333-721b8a01d5ab/plan-your-week-your-meals-and-your-budget-slides.pdf",
+      "name": "plan-your-week-your-meals-and-your-budget-slides.pdf",
+      "at": "2026-12-08T12:53:11.132Z"
+    }
+  },
+  "courseId": "b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30",
+  "captions": {
+    "c2cb116a-9870-4823-a583-b231dae241ab": "917519d90c924dcf7ef1c990f2bbba5639b1181175733e0435905c492c5975a1",
+    "a646dba5-b10a-4407-bf41-b9cbfcb16ff7": "d8057964405f09eac12b1c7f5f149bc55502dfbf39fd7d7531f56b8706c23226",
+    "d813f18c-c223-43c1-ba78-2b9372beab98": "1003f816b1c88a921c54f529a3bffa9967dfec578acb7ef428a41abef09dbade",
+    "40b921a8-7dce-43d3-ab29-38c8c1aab8ee": "5335f78e35425b89973131ceb6d1ff1b870cb97ecaa23cd180b9c3f204814ba6",
+    "40e5ab32-81e5-49a1-b9c8-e64c72404f17": "7d4c4ae65cbe243865a8ae3a8d1c481fa3a448871377706b7b08b16179336f99"
+  },
+  "resources": {
+    "34-aie-3-everyday-requests/02-two-people-same-ai#slides": "76f8fdea9340da9c92c9cceff413cd9854de47858e11d18ee1ba9755b2a8df37",
+    "34-aie-3-everyday-requests/03-four-part-request#slides": "9b9c50daf8c6272475f4dbcdf553c9c14c4cad2ef9d5fd7f121e23f78499689d",
+    "34-aie-3-everyday-requests/03-four-part-request#extra:Four Part Request Card (PDF, A4)": "18a62e02a4da49ea740a6b9f10674e6498f9875cedf76596435362b6159626d5",
+    "34-aie-3-everyday-requests/03-four-part-request#extra:Four Part Request Card (PDF, Letter)": "fc677d811b9300c5a7ad04911e5d905c28227022146fcfa287aa21260d0fa985",
+    "34-aie-3-everyday-requests/04-example-and-role#slides": "85552d73ed1dd677d74490d013a76111a87dd1c57764002abe83be53a958182c",
+    "34-aie-3-everyday-requests/08-summarise-translate#slides": "72f211cb091cf82562ff5f61b0d4f6b58f2ed15358ee93332d88fa1d4bff4493",
+    "34-aie-3-everyday-requests/09-plan-your-week#slides": "5a385600e2420d0a8b86655ba9d87e0b0d2af6943994df73187236c75051f9b2"
+  },
+  "quizFiles": {
+    "34-aie-3-everyday-requests/02-two-people-same-ai": "741cd5c7b6ce24b4baba6c94430419752c642cc2634fd0f97b5baa0d14b7fe40",
+    "34-aie-3-everyday-requests/03-four-part-request": "3b1636e3f6093c300bc16aa615c9a913f701ef336faca34608f5fcc9000a579b",
+    "34-aie-3-everyday-requests/04-example-and-role": "7cc199f270d8edf05fb1985e9c75ed793a19c4433e7fe4be0f85aaa321e35a16",
+    "34-aie-3-everyday-requests/08-summarise-translate": "96ad648c468fefeb11bc6b469ca0a3177a7e634da653d70e85113b9e9eec65bb",
+    "34-aie-3-everyday-requests/09-plan-your-week": "67bf0382b48968a150e65d5de1d6e40e282ec76a4b1a04d001471ca4c7f387e7"
+  }
 }

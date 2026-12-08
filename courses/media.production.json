@@ -8763,6 +8763,333 @@
         "devsecops-aws",
         "devsecops-azure"
       ]
+    },
+    "bc51224b3631e12788497e81725b4823af713d11a462a947d6b4aa4d8fb7c6e7": {
+      "kind": "video",
+      "assetId": "5c1475ce-4a14-4340-952f-5f16a6111186",
+      "name": "welcome-what-you-will-understand-by-the-end.mp4",
+      "at": "2026-12-08T12:48:43.383Z",
+      "courses": [
+        "free-how-ai-works"
+      ],
+      "status": "ready"
+    },
+    "b6d054649f54bd76c25b6018284f7266b2da1cab4a4d9aa418c9d657b31b1c37": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/0c2d56ad-aa5b-4ed6-821b-076e47e7df89/resources/a0705638-bda9-47ba-abce-743ee82c0355/welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "name": "welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "at": "2026-12-08T12:48:44.292Z",
+      "courses": [
+        "free-how-ai-works"
+      ]
+    },
+    "1102b41f71974dfe51fa462cc20d9cce4dc7db723da3753231bfb7909ff4af1f": {
+      "kind": "video",
+      "assetId": "ece594f2-bddd-48ff-99fc-aa71bd97457a",
+      "name": "context-windows-and-memory-why-long-chats-forget.mp4",
+      "at": "2026-12-08T12:49:04.373Z",
+      "courses": [
+        "free-how-ai-works"
+      ],
+      "status": "ready"
+    },
+    "a36f9954261126d4fb6cc8e5212d6ad42a8b16869993a06b357b940ed13a5232": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/0c2d56ad-aa5b-4ed6-821b-076e47e7df89/resources/4b7b1229-a724-4609-8f60-aecd954aa8d6/context-windows-and-memory-why-long-chats-forget-slides.pdf",
+      "name": "context-windows-and-memory-why-long-chats-forget-slides.pdf",
+      "at": "2026-12-08T12:49:05.319Z",
+      "courses": [
+        "free-how-ai-works"
+      ]
+    },
+    "2df3abbb2fd8d495272025501b746fb43625a2186d34103f77db2359baaac68e": {
+      "kind": "video",
+      "assetId": "81a11fb9-efc0-46e2-a0e3-97df2574808c",
+      "name": "how-models-are-trained-and-fine-tuned.mp4",
+      "at": "2026-12-08T12:49:18.629Z",
+      "courses": [
+        "free-how-ai-works"
+      ],
+      "status": "ready"
+    },
+    "77c19fa1d1cebdc3ca9b441b015350f324a6d1f980039326e65bb066cd4f82b5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/0c2d56ad-aa5b-4ed6-821b-076e47e7df89/resources/a1eab953-9c42-4c24-8d96-ff099012f525/how-models-are-trained-and-fine-tuned-slides.pdf",
+      "name": "how-models-are-trained-and-fine-tuned-slides.pdf",
+      "at": "2026-12-08T12:49:19.741Z",
+      "courses": [
+        "free-how-ai-works"
+      ]
+    },
+    "0355ea47fa10b6ba5e284fd298f770155e44e7f8f72ad5b4382781efda86ce18": {
+      "kind": "video",
+      "assetId": "95427418-639c-4e2b-b041-e7e412b526b2",
+      "name": "ai-hallucinations-why-ai-can-sound-sure-and-still-be-wrong.mp4",
+      "at": "2026-12-08T12:49:32.242Z",
+      "courses": [
+        "free-how-ai-works"
+      ],
+      "status": "ready"
+    },
+    "783a32c4f27b1135dea66430398f93537541182f04ba3f904e37039ba7b77260": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/0c2d56ad-aa5b-4ed6-821b-076e47e7df89/resources/23440542-0e34-4279-92d8-a7aedad366fb/ai-hallucinations-why-ai-can-sound-sure-and-still-be-wrong-slides.pdf",
+      "name": "ai-hallucinations-why-ai-can-sound-sure-and-still-be-wrong-slides.pdf",
+      "at": "2026-12-08T12:49:33.382Z",
+      "courses": [
+        "free-how-ai-works"
+      ]
+    },
+    "6241669a277ad4a39858877afcc1ddeb262c19d68a3f5b4e82f37afc5b930e64": {
+      "kind": "video",
+      "assetId": "75074255-b907-41b3-a1bf-3c68dd1eba22",
+      "name": "open-closed-and-local-models.mp4",
+      "at": "2026-12-08T12:49:46.016Z",
+      "courses": [
+        "free-how-ai-works"
+      ],
+      "status": "ready"
+    },
+    "96e91b48ac74afea620c0e8b2eb59e00ba027d43d1f081e847036d69778c2dca": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/0c2d56ad-aa5b-4ed6-821b-076e47e7df89/resources/85f5612d-189d-4d7d-8053-67410baef7b4/open-closed-and-local-models-slides.pdf",
+      "name": "open-closed-and-local-models-slides.pdf",
+      "at": "2026-12-08T12:49:46.941Z",
+      "courses": [
+        "free-how-ai-works"
+      ]
+    },
+    "f3a55c087135e671a2661755c7d63811eb4557be0ddcd62e17cdca5fca23077d": {
+      "kind": "video",
+      "assetId": "9ac14d5f-7bd5-441f-bcb2-de314e4b7f53",
+      "name": "bias-privacy-and-responsible-ai.mp4",
+      "at": "2026-12-08T12:50:00.813Z",
+      "courses": [
+        "free-how-ai-works"
+      ],
+      "status": "ready"
+    },
+    "fbd63fdac4ff0b668e9f597179e7352cbb0942fd880ea15dca35e7aeb8539a0f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/0c2d56ad-aa5b-4ed6-821b-076e47e7df89/resources/94b44cf3-e8f6-4ae7-8127-744cb7d4db9b/bias-privacy-and-responsible-ai-slides.pdf",
+      "name": "bias-privacy-and-responsible-ai-slides.pdf",
+      "at": "2026-12-08T12:50:02.075Z",
+      "courses": [
+        "free-how-ai-works"
+      ]
+    },
+    "c3a01bc7c13f6710f1bdd2d283d22e69d9fba3e5894a685ea78ade9e38018ca7": {
+      "kind": "video",
+      "assetId": "dfe53f4d-9548-4d05-8491-bff0361cdb19",
+      "name": "continue-learning-ai-for-devops-or-the-aws-ai-practitioner-and-azure-ai-901-exam.mp4",
+      "at": "2026-12-08T12:50:07.375Z",
+      "courses": [
+        "free-how-ai-works"
+      ],
+      "status": "ready"
+    },
+    "30c40b543ecadf32477afa7865e7065dfde28b0bfbc567e97c95cd437af4720b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/0c2d56ad-aa5b-4ed6-821b-076e47e7df89/resources/fb8840f6-db2b-467f-b25c-851e157d505a/continue-learning-ai-for-devops-or-the-aws-ai-practitioner-and-azure-ai-901-exam-slides.pdf",
+      "name": "continue-learning-ai-for-devops-or-the-aws-ai-practitioner-and-azure-ai-901-exam-slides.pdf",
+      "at": "2026-12-08T12:50:07.993Z",
+      "courses": [
+        "free-how-ai-works"
+      ]
+    },
+    "e840e02cf9e46be9e6e98e7748cf8c6506249fefc155a69354e1849fbbf53af1": {
+      "kind": "video",
+      "assetId": "c2cb116a-9870-4823-a583-b231dae241ab",
+      "name": "two-people-same-ai-very-different-results.mp4",
+      "at": "2026-12-08T12:51:09.726Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ],
+      "status": "ready"
+    },
+    "76f8fdea9340da9c92c9cceff413cd9854de47858e11d18ee1ba9755b2a8df37": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/ebdc8da8-bcf1-46ea-a1d6-0d28df7c685d/two-people-same-ai-very-different-results-slides.pdf",
+      "name": "two-people-same-ai-very-different-results-slides.pdf",
+      "at": "2026-12-08T12:51:10.712Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ]
+    },
+    "c1cec73d72ecb3202702ef233d10d582eef5987ee1ac72ea6e509c0125125506": {
+      "kind": "video",
+      "assetId": "a646dba5-b10a-4407-bf41-b9cbfcb16ff7",
+      "name": "a-good-request-has-four-parts-who-you-are-what-you-want-the-background-the-forma.mp4",
+      "at": "2026-12-08T12:51:38.490Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ],
+      "status": "ready"
+    },
+    "9b9c50daf8c6272475f4dbcdf553c9c14c4cad2ef9d5fd7f121e23f78499689d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/ee8d7b19-8a30-4330-a0eb-b3a395222600/a-good-request-has-four-parts-who-you-are-what-you-want-the-background-the-forma-slides.pdf",
+      "name": "a-good-request-has-four-parts-who-you-are-what-you-want-the-background-the-forma-slides.pdf",
+      "at": "2026-12-08T12:51:39.476Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ]
+    },
+    "18a62e02a4da49ea740a6b9f10674e6498f9875cedf76596435362b6159626d5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/a30910e0-ec50-49a9-9129-8373252ae852/a-good-request-has-four-parts-who-you-are-what-you-want-the-background-the-forma-four-part-request-card-pdf-a4.pdf",
+      "name": "a-good-request-has-four-parts-who-you-are-what-you-want-the-background-the-forma-four-part-request-card-pdf-a4.pdf",
+      "at": "2026-12-08T12:51:39.880Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ]
+    },
+    "fc677d811b9300c5a7ad04911e5d905c28227022146fcfa287aa21260d0fa985": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/68883877-2b49-4e2b-ab93-3b5494def5dd/a-good-request-has-four-parts-who-you-are-what-you-want-the-background-the-forma-four-part-request-card-pdf-letter.pdf",
+      "name": "a-good-request-has-four-parts-who-you-are-what-you-want-the-background-the-forma-four-part-request-card-pdf-letter.pdf",
+      "at": "2026-12-08T12:51:40.319Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ]
+    },
+    "f7ae688c092919dd597f0b41caa46df86c731a7c360f227d1f6f06ff5f62ba82": {
+      "kind": "video",
+      "assetId": "d813f18c-c223-43c1-ba78-2b9372beab98",
+      "name": "show-an-example-give-it-a-role.mp4",
+      "at": "2026-12-08T12:52:06.225Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ],
+      "status": "ready"
+    },
+    "85552d73ed1dd677d74490d013a76111a87dd1c57764002abe83be53a958182c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/de90bc9c-8ac4-4d6e-8306-215d2cf82979/show-an-example-give-it-a-role-slides.pdf",
+      "name": "show-an-example-give-it-a-role-slides.pdf",
+      "at": "2026-12-08T12:52:07.248Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ]
+    },
+    "524ef4580197b3f37f8b1634b1a07fbf1e7b58b298f015016268584b46d233d5": {
+      "kind": "video",
+      "assetId": "40b921a8-7dce-43d3-ab29-38c8c1aab8ee",
+      "name": "summarise-explain-and-translate.mp4",
+      "at": "2026-12-08T12:52:40.619Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ],
+      "status": "ready"
+    },
+    "72f211cb091cf82562ff5f61b0d4f6b58f2ed15358ee93332d88fa1d4bff4493": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/25663b77-19a0-43ca-a11d-bb6a405fa83b/summarise-explain-and-translate-slides.pdf",
+      "name": "summarise-explain-and-translate-slides.pdf",
+      "at": "2026-12-08T12:52:41.657Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ]
+    },
+    "0af7bf9f4f0feefe80f33209f71d5b29728f2409403bc6bddfed439ca1b35f65": {
+      "kind": "video",
+      "assetId": "40e5ab32-81e5-49a1-b9c8-e64c72404f17",
+      "name": "plan-your-week-your-meals-and-your-budget.mp4",
+      "at": "2026-12-08T12:53:09.933Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ],
+      "status": "ready"
+    },
+    "5a385600e2420d0a8b86655ba9d87e0b0d2af6943994df73187236c75051f9b2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/d786c7bd-7e8b-4518-b333-721b8a01d5ab/plan-your-week-your-meals-and-your-budget-slides.pdf",
+      "name": "plan-your-week-your-meals-and-your-budget-slides.pdf",
+      "at": "2026-12-08T12:53:11.169Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ]
+    },
+    "c2febb004d32fa056905607646cd30532d164a754cec35ab30ef81ad1ed74a26": {
+      "kind": "video",
+      "assetId": "0855ffa7-92fa-46a0-b853-012b5e2a5051",
+      "name": "hands-on-a-risk-register-from-a-real-evaluation-failure.mp4",
+      "at": "2026-12-08T12:54:22.071Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "9e9961caf91cc760e7fc9d5e994ca4168850cbf8bb1740a184700c4d5b8547ba": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/693d53eb-494e-4f9f-a7e5-467d82c8b8a7/hands-on-a-risk-register-from-a-real-evaluation-failure-slides.pdf",
+      "name": "hands-on-a-risk-register-from-a-real-evaluation-failure-slides.pdf",
+      "at": "2026-12-08T12:54:23.302Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "1722b18ba2626b404eb33497c93e71e458b889a85dab596950ba863e69fcb22b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/b06a0317-fed1-483b-bc3c-4a460ebba6f1/hands-on-a-risk-register-from-a-real-evaluation-failure-lab.zip",
+      "name": "hands-on-a-risk-register-from-a-real-evaluation-failure-lab.zip",
+      "at": "2026-12-08T12:54:23.631Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "3dbf2d11126f90586145f23786ec3256f5f19ed089d8adb43133492e904dab49": {
+      "kind": "video",
+      "assetId": "ec1b3952-8bb9-4c49-b2af-e6fa417e4dc5",
+      "name": "azure-machine-learning-for-devops-engineers-pipelines-registry-monitoring.mp4",
+      "at": "2026-12-08T12:55:19.279Z",
+      "courses": [
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "c815cd7acc481cc8b3bed010507b910e74a07b054022c3973ed841483f868dc0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/93ca953d-8fb4-443a-8bfb-bc71d0d10743/resources/2d397cc0-2759-4e0f-8100-60231c691c9a/azure-machine-learning-for-devops-engineers-pipelines-registry-monitoring-slides.pdf",
+      "name": "azure-machine-learning-for-devops-engineers-pipelines-registry-monitoring-slides.pdf",
+      "at": "2026-12-08T12:55:20.816Z",
+      "courses": [
+        "aiops-azure"
+      ]
+    },
+    "d99d89d8cdae6e2e6f8f0dd3ded7dcf2c1c230b75ea408227f2b9afcd077384e": {
+      "kind": "video",
+      "assetId": "0de933e4-b5c7-46f0-afa5-195261c84cc7",
+      "name": "hands-on-hashes-and-signatures-with-openssl.mp4",
+      "at": "2026-12-08T12:56:26.371Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "342363d04300845b2c41c9c931a0bee72db1d6106313ef7b039941d1e9572f74": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/527a6212-3ec7-4578-ae35-7891509ea349/hands-on-hashes-and-signatures-with-openssl-slides.pdf",
+      "name": "hands-on-hashes-and-signatures-with-openssl-slides.pdf",
+      "at": "2026-12-08T12:56:27.589Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "43d0ade35ff23f61485bf400c8b1a9b925977ea9fb97039c2257a516df3e2bfd": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/efc8db36-5a4c-4274-b082-2ceb904d81c6/hands-on-hashes-and-signatures-with-openssl-lab.zip",
+      "name": "hands-on-hashes-and-signatures-with-openssl-lab.zip",
+      "at": "2026-12-08T12:56:27.939Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
     }
   }
 }

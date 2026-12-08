@@ -169,7 +169,8 @@
     "43-aiops-shared/42-aio-frameworks-engineers": "375d6930-bd28-480f-a6b0-b5d6e8d67c0b",
     "43-aiops-shared/36-aio-mlops-vs-llmops": "ac6a0931-9eb7-4432-b0ae-bfe7de8b3475",
     "40-devsecops-shared/151-dso-owasp-llm": "bf141250-c2f9-4bdd-bd64-05f80084b23b",
-    "44-aiops-aws/11-aia-ml-platform-tour": "55218248-a7f9-451e-8417-d3452041e7f2"
+    "44-aiops-aws/11-aia-ml-platform-tour": "55218248-a7f9-451e-8417-d3452041e7f2",
+    "43-aiops-shared/41d-aio-demo-risk-register": "c26a2003-4b0b-4d52-997c-6c5578325fa3"
   },
   "articles": {},
   "files": {
@@ -442,6 +443,24 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/c9fe72c4-28eb-43ef-bef7-43bcee4378cb/sagemaker-ai-for-devops-engineers-pipelines-registry-model-monitor-slides.pdf",
       "name": "sagemaker-ai-for-devops-engineers-pipelines-registry-model-monitor-slides.pdf",
       "at": "2026-12-07T21:25:36.928Z"
+    },
+    "c2febb004d32fa056905607646cd30532d164a754cec35ab30ef81ad1ed74a26": {
+      "kind": "video",
+      "assetId": "0855ffa7-92fa-46a0-b853-012b5e2a5051",
+      "name": "hands-on-a-risk-register-from-a-real-evaluation-failure.mp4",
+      "at": "2026-12-08T12:54:22.067Z"
+    },
+    "9e9961caf91cc760e7fc9d5e994ca4168850cbf8bb1740a184700c4d5b8547ba": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/693d53eb-494e-4f9f-a7e5-467d82c8b8a7/hands-on-a-risk-register-from-a-real-evaluation-failure-slides.pdf",
+      "name": "hands-on-a-risk-register-from-a-real-evaluation-failure-slides.pdf",
+      "at": "2026-12-08T12:54:23.297Z"
+    },
+    "1722b18ba2626b404eb33497c93e71e458b889a85dab596950ba863e69fcb22b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/b06a0317-fed1-483b-bc3c-4a460ebba6f1/hands-on-a-risk-register-from-a-real-evaluation-failure-lab.zip",
+      "name": "hands-on-a-risk-register-from-a-real-evaluation-failure-lab.zip",
+      "at": "2026-12-08T12:54:23.626Z"
     }
   },
   "courseId": "467611f7-2202-4cc3-a8a5-af697b9acd4f",
@@ -453,14 +472,14 @@
     "0d5e450d-230d-4b23-a8a8-3072ec49420a": "e2206d7c474ad2f961d5dc9cac2f6f14bfb86a8469482f735800725196775084",
     "fdeb0e38-7c4e-407c-beb3-447a789d7c5b": "9d7bd75792df76d7da37cbd276b21a63039e7cf2bdb782f7d8ee753f35b380c5",
     "f7a2000a-8cad-493a-a4c7-a18f3e478826": "8ba95b767eb35ae060e9d410ad6930beca2dba9baea8b694c5249075c02d1276",
-    "989e6720-9d13-4500-9977-196d5a261d16": "11778561b8e4ffa75d4096fbcad9c600eb824e493ecbb3d5b2e1470a34b78480",
+    "989e6720-9d13-4500-9977-196d5a261d16": "6dda8cda6f37e81d0a73f8b004d392a94ab8c6d4160ba75c6421e5870fb7fde1",
     "dd2aaea7-2568-4026-af6b-cb1212395bef": "c4f5a0abf23eedf485077629331fb47efa243fee2c3f2b44a63d0965368e0ff0",
     "b536f9a6-5dba-4f59-8abb-641680611ad9": "189f916f5dacb5bb752e43559675cf289c1da369ea828bc493a45b153acd31f4",
     "082edfed-907f-4b38-911b-13e317c43c56": "19323b5bc6e143ff97b25e2e5c615ceda1648ca347c38587496548b9add5e754",
     "b743ec1c-1315-40a7-9014-1f62e5e05044": "d85eacfccb6cace33547afafe68fcd8fafbefa7d655f651c18eefce0c0387193",
-    "a6cc2b7b-a49b-43ac-b42c-61320af0455c": "b4d9b575dbcdce9d1a8e2a95df1681de5d46ce5015299b909d211bf4d557bcb0",
+    "a6cc2b7b-a49b-43ac-b42c-61320af0455c": "928e8bb4640932590746cea9e104308755d0bd7d7bad018ab90002d655f1ee78",
     "78d31b73-eee0-414d-8be3-5bce24c7738b": "cc1346cb9d2f6de24c84e94e279a7eb9049b4b7574a7200dba2b46207e2ba6f5",
-    "76339c51-5fc3-4ad3-99a6-353428d5b2e6": "de0b5199fbdd3dd41fe3f717a0d036499dce1c54c7bf319a3a837b76f2697f89",
+    "76339c51-5fc3-4ad3-99a6-353428d5b2e6": "713d693674b0a0710db5512a9d016a4e06ced8b9fc105692f9659cdbc2df5df8",
     "bf9dfa13-2901-4d89-8a4a-aa813793e281": "8308a7c791509e6afe5726860ab7aa6738c57e20b48348e78861a39688310d19",
     "83fed391-7516-47e0-a4b2-348b32b304f6": "4ddcc0f654c65b57e41339a60ea1ab11b655c3b6d61aa6ca6ba036800088e645",
     "f9729cff-7398-4a28-9eab-722f8b424d33": "957cbd4bbc91641a839d20da11d75d0ce14ab32a4bffd07f7f15ce1c8faed92d",
@@ -469,7 +488,7 @@
     "4d378cc0-b6f4-4daa-8157-6bb8c8f92b0a": "d1c15102d14b7be0d00575fc40037a7781af9a22d65b492fba06847cd3b51395",
     "7eb1e823-2cbd-44cb-8d0b-d0da7e254421": "79d428f7256722aecacf2fc667af63d745004df6bdbc966a7ebb52aed532075a",
     "54779907-7e58-4f8a-9cb5-958f57b4a75b": "365010e984a5bd91bb25892a81b62a4777de1add9b749fbc172cb0650e7fbef4",
-    "9b787281-3409-4cc5-83ae-aff0dfee3aba": "4560c14d1b515d7f6e2e7f9960921fce67b8c5443ca93da40b04385c84380785",
+    "9b787281-3409-4cc5-83ae-aff0dfee3aba": "b67f571f31f226e5b87d14efe4e5ad553acf0ec719daeb531e37a8846029ec7b",
     "ce22cc07-5543-4e2a-9ffc-29051a9b8009": "154698051ce0495a1a023f761cec338b649dda84451e75bb5beb20c2b1c33fa8",
     "f647f7ca-c9f9-424f-9744-9b40b402cec6": "56ca6198a87b21990eff8773b229b4df0c1603b2e964820a2ef32bd8bcd19989",
     "ed158e5c-b1c8-4128-99e9-3366aca4272a": "e6b6bd360582b85d142810ba761e14cf4070c2d322d895994c6885af1a3502fd",
@@ -479,14 +498,15 @@
     "1b406f4a-d4c7-4c90-8ea4-2a5aea3eaec4": "f84238f78bff6f500e1d84f4b4dac248bd122246d0416188f2bc77bf601ad68b",
     "88e038a1-adee-4b3d-a08d-ac33e4eb159b": "37254fc42f15f2ce550c1be035c849c0938abf296507a27d0acb8efef8d81ee1",
     "f40c5241-801f-4e69-84f7-c39e106ab9c6": "4d1d08c12d0dcbabe88a26c533c6dbf8b4cfbe049677e634de96957c9c0aab42",
-    "7dd3ef6c-1d47-4aa7-ab4b-543e6d547f02": "a7214b018e99da912e20d6d1e9a24bcfa2eef76cd6661b65b718ea6665f72605",
+    "7dd3ef6c-1d47-4aa7-ab4b-543e6d547f02": "f71cc8c5ac77c0181fa012efd00673d956af44ac4e0af20ff8e29b355ca085ce",
     "6da163c2-9bab-4b1b-a388-a50a979b8a2f": "9b048e808ac09a226b79c7c3d8af38afda9c267c7cd8d233076b52146cb3648f",
     "f4108ec5-10b7-43e9-868e-e5f514f6e967": "bf45b8f4d8aec9e92ca32bf1234fbb4a6cc126be9aa1d10f5bb98160429193e1",
     "4f6c801b-1b0b-4e36-8122-84a2a2fcf538": "e671b11a485027dd6bcf15a941f6267aef447cc6a88144dd0472ae40236824ab",
     "4b063402-6ca7-41ec-aa87-0c9fa5c63522": "32ef2b9e6d6542af3f6e89611a490a5c0036b2f374a9065e99e7b7a2a981f1ce",
-    "f222a60a-d1a5-48a5-a7d5-870ded025fd3": "3505a0720037807411e9126e7dc9d29e0b946b48a25c978b331a6366d78e26c5",
+    "f222a60a-d1a5-48a5-a7d5-870ded025fd3": "88efbfac3276fad055fe4b342f0993c72f68b812c841a086c158bf1ab7782604",
     "28adb838-d8dc-4e90-bf64-5506793bd17d": "01e6a48cde8835930646b2a09a15a9e2d1ff587f37ce03ef5b6225601c9b7398",
-    "731f7b54-fe7c-42e8-84f4-c2c0cbcaa829": "a199a1ca780672bcb35290b1ca863a972ca58f11cb3574ea5dbcb86cbca62e95"
+    "731f7b54-fe7c-42e8-84f4-c2c0cbcaa829": "a199a1ca780672bcb35290b1ca863a972ca58f11cb3574ea5dbcb86cbca62e95",
+    "0855ffa7-92fa-46a0-b853-012b5e2a5051": "6890a9d37860e5ec08f561b66884c1f9e396270a21736ff5373bb8c7e71daf93"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -544,7 +564,9 @@
     "43-aiops-shared/42-aio-frameworks-engineers#slides": "d523000f802ecf158f807e708a800711d3a151de29c12c547a7523a9272f52d0",
     "43-aiops-shared/36-aio-mlops-vs-llmops#slides": "f6abf18c9a3a9e61b696bd4bfce8eca1c7c63b6ff6aa07e015c23c06f739b026",
     "40-devsecops-shared/151-dso-owasp-llm#slides": "066133c0ae20cbb5fc50a8387fcf33b27205f5c0a4828f891ca114d277121d51",
-    "44-aiops-aws/11-aia-ml-platform-tour#slides": "00e57d7fbbf08fe6f92d5590ff2b23ee322439e4352ffb653011caa9227b5dda"
+    "44-aiops-aws/11-aia-ml-platform-tour#slides": "00e57d7fbbf08fe6f92d5590ff2b23ee322439e4352ffb653011caa9227b5dda",
+    "43-aiops-shared/41d-aio-demo-risk-register#slides": "9e9961caf91cc760e7fc9d5e994ca4168850cbf8bb1740a184700c4d5b8547ba",
+    "43-aiops-shared/41d-aio-demo-risk-register#labs": "1722b18ba2626b404eb33497c93e71e458b889a85dab596950ba863e69fcb22b"
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -586,6 +608,7 @@
     "43-aiops-shared/42-aio-frameworks-engineers": "41e046131c0f0508f4589337fcccab9e52e41f42394416d1966841b36dd5ed68",
     "43-aiops-shared/36-aio-mlops-vs-llmops": "6f96eb6a71adc99babaab2cd72a270b6d11f588ade210edb53c1dc2d3dde695e",
     "40-devsecops-shared/151-dso-owasp-llm": "94fd3640f1c44bc741734f0157edd40a4e0caf286bc8c30b0f1f560974a0b5ce",
-    "44-aiops-aws/11-aia-ml-platform-tour": "c4539ac22217990ddf7b74ff477b07555f1a818d77e19af3961ab78eb6d4f049"
+    "44-aiops-aws/11-aia-ml-platform-tour": "c4539ac22217990ddf7b74ff477b07555f1a818d77e19af3961ab78eb6d4f049",
+    "43-aiops-shared/41d-aio-demo-risk-register": "a5410dc5f97e2cc5ebbe13c11efc45e0c16c8ccc0c5b704b033089c0de6361fe"
   }
 }

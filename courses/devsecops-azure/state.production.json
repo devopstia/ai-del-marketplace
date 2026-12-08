@@ -332,7 +332,8 @@
     "40-devsecops-shared/21-dso-access-control": "daf721b1-6126-48c3-952d-dcef8d859a95",
     "40-devsecops-shared/22-dso-auth-sessions": "380004d5-0b0c-42c7-a7d7-83c723efbefe",
     "40-devsecops-shared/24-dso-ai-secure-code-review": "c4b998a8-386f-45cd-ae52-40aa3dd4daaa",
-    "40-devsecops-shared/67d-dso-demo-tls-handshake": "bcca2a18-6a6d-4deb-99b7-9ffe96e6aee2"
+    "40-devsecops-shared/67d-dso-demo-tls-handshake": "bcca2a18-6a6d-4deb-99b7-9ffe96e6aee2",
+    "40-devsecops-shared/65d-dso-demo-hashes-signatures": "a903335e-3612-421a-b8d7-14916b276549"
   },
   "articles": {},
   "files": {
@@ -466,7 +467,8 @@
     "3caa6def-434b-4c3c-9ff9-9c4669194970": "6e2380753482068616f3686bdd7aa6dbeb94158df2343476a9bd2a244aaeb0b9",
     "2162b325-e302-440e-b753-b29f89b0094c": "9776eb0bede5e672f6b576e870ae7f241cca58c80f39bbbe92a1bd82df37e0bb",
     "c98073b1-dc09-49e3-bb98-823177ecc2f6": "aa2a4d7e021389c5b24e91f70c2f996126e33a7f48202fffca43609a626b01da",
-    "8cef13c5-e255-40db-87c2-5bb225295356": "25aecd863e513f3b18d5338d30f16bb55b7d0ccd06db6346c7cdf892f00f207c"
+    "8cef13c5-e255-40db-87c2-5bb225295356": "25aecd863e513f3b18d5338d30f16bb55b7d0ccd06db6346c7cdf892f00f207c",
+    "0de933e4-b5c7-46f0-afa5-195261c84cc7": "e412b570cfd5068c69c4251d5874f7ec5f1dd7fb4a64940b4a0b564c41d8f4d4"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
@@ -547,7 +549,9 @@
     "40-devsecops-shared/24-dso-ai-secure-code-review#slides": "50fc0a3bde6b35cbb132c9ecb07dcdb7f9841d61bed922ed624afbe582ffda8d",
     "40-devsecops-shared/24-dso-ai-secure-code-review#labs": "c6b30826aac49045f9338f253f3d238f568971426251465853642149d90c01de",
     "40-devsecops-shared/67d-dso-demo-tls-handshake#slides": "821800ef36653e2d134e5f7d12307cb8c3e12c4060f0c1cb98e18b8e4d407a66",
-    "40-devsecops-shared/67d-dso-demo-tls-handshake#labs": "9eb651f1401487890a74ef85a80bf915db35f14cc79b3856ae2b3d8a9f60a314"
+    "40-devsecops-shared/67d-dso-demo-tls-handshake#labs": "9eb651f1401487890a74ef85a80bf915db35f14cc79b3856ae2b3d8a9f60a314",
+    "40-devsecops-shared/65d-dso-demo-hashes-signatures#slides": "342363d04300845b2c41c9c931a0bee72db1d6106313ef7b039941d1e9572f74",
+    "40-devsecops-shared/65d-dso-demo-hashes-signatures#labs": "43d0ade35ff23f61485bf400c8b1a9b925977ea9fb97039c2257a516df3e2bfd"
   },
   "quizFiles": {
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
@@ -612,6 +616,7 @@
     "40-devsecops-shared/21-dso-access-control": "ec27eb4ba840f4d51fdc14ac68ccebf36faa80cf364192da7e00f463760d3767",
     "40-devsecops-shared/22-dso-auth-sessions": "13e3be03dbed6f3d55e3f73c2a3208fc2fa494e8fa542f5258788d2d5202dee3",
     "40-devsecops-shared/24-dso-ai-secure-code-review": "a824c163e79c2706289a41e093232335db27f83bb3016e332fefc4fd5bb4dd35",
-    "40-devsecops-shared/67d-dso-demo-tls-handshake": "9ec1138c15dcfaea2891a9e20a326910f9e1ececb01fc453b635627c25085ac9"
+    "40-devsecops-shared/67d-dso-demo-tls-handshake": "9ec1138c15dcfaea2891a9e20a326910f9e1ececb01fc453b635627c25085ac9",
+    "40-devsecops-shared/65d-dso-demo-hashes-signatures": "5e177400141e02611ef335e984cb5ac32a13d061d582c65082ebee4ee0726988"
   }
 }
