@@ -21,7 +21,11 @@
     "34-aie-3-everyday-requests/03-four-part-request": "90d30062-da99-46cb-96a3-fe4b05da70ed",
     "34-aie-3-everyday-requests/04-example-and-role": "06e5bed9-00d8-4429-a31b-000d97b0204c",
     "34-aie-3-everyday-requests/08-summarise-translate": "a8d44832-34bf-4dfd-b2c7-b9c8652da29c",
-    "34-aie-3-everyday-requests/09-plan-your-week": "362ee27e-9fcd-4011-ae52-d4227552b64a"
+    "34-aie-3-everyday-requests/09-plan-your-week": "362ee27e-9fcd-4011-ae52-d4227552b64a",
+    "34-aie-3-everyday-requests/01-better-question": "eccfbd9f-9877-4893-83c4-3099c544dd62",
+    "34-aie-3-everyday-requests/05-improve-the-answer": "bb59acbe-4dd4-47b2-b714-c8ae9a48a2e8",
+    "34-aie-3-everyday-requests/06-photos-and-documents": "6fad8b56-fb39-403e-a28e-74b346f8d5e9",
+    "34-aie-3-everyday-requests/07-emails-and-letters": "3203a3fa-6cdc-4f15-930f-9231d71446ef"
   },
   "articles": {},
   "files": {
@@ -96,6 +100,54 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/d786c7bd-7e8b-4518-b333-721b8a01d5ab/plan-your-week-your-meals-and-your-budget-slides.pdf",
       "name": "plan-your-week-your-meals-and-your-budget-slides.pdf",
       "at": "2026-12-08T12:53:11.132Z"
+    },
+    "ddcbfd6f82599ce0795bef98286686d1d01b6d80fb737eb46c8cec51516877b6": {
+      "kind": "video",
+      "assetId": "58e9937f-7fb9-4c73-84dc-104f9c3a9d9f",
+      "name": "same-ai-better-question.mp4",
+      "at": "2026-12-08T13:33:24.005Z"
+    },
+    "dd5fe45128c25e6bfea69ae7b9b9bc08fbec0e24fe4ed51d6bf98031a064b750": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/c7f9695b-b084-40aa-ba2d-06f549bce46e/same-ai-better-question-slides.pdf",
+      "name": "same-ai-better-question-slides.pdf",
+      "at": "2026-12-08T13:33:25.164Z"
+    },
+    "97bfb0eca2ab0d5ca4c204666ecc1127a9d3af9814507d7a40d081b3a3d2c5ca": {
+      "kind": "video",
+      "assetId": "fe45aa44-b10c-4c60-947a-c4275b6d0270",
+      "name": "make-the-answer-better-ask-again-or-let-it-ask-you-questions.mp4",
+      "at": "2026-12-08T13:34:05.137Z"
+    },
+    "144783edbdb5db20951aff60227757cf3f79a85db3193487129886bd6a87f443": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/8c09f1f6-0a3c-4b73-989b-0878091da558/make-the-answer-better-ask-again-or-let-it-ask-you-questions-slides.pdf",
+      "name": "make-the-answer-better-ask-again-or-let-it-ask-you-questions-slides.pdf",
+      "at": "2026-12-08T13:34:06.245Z"
+    },
+    "3cfd1ef44d3099a1eb1f921697eeb06de7d1544914410f0752496241dd2bb9bb": {
+      "kind": "video",
+      "assetId": "e291dc2b-7a2d-41a3-83d7-3c8743fcdab6",
+      "name": "photos-and-documents-understand-a-letter-a-form-or-a-menu.mp4",
+      "at": "2026-12-08T13:34:42.368Z"
+    },
+    "01a710001d62e5ef0805e3da007e07cea69d06f53e44d31eb9e3ba1ff273cb49": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/5ff89c0e-7be8-4f23-a162-523031db5db1/photos-and-documents-understand-a-letter-a-form-or-a-menu-slides.pdf",
+      "name": "photos-and-documents-understand-a-letter-a-form-or-a-menu-slides.pdf",
+      "at": "2026-12-08T13:34:43.486Z"
+    },
+    "8ebad06c3c3caff37ecbf6fe5f271ff202bb577ee5741577146403a63c680b03": {
+      "kind": "video",
+      "assetId": "4733cb66-f8f5-441f-a0bf-608503c41980",
+      "name": "write-an-email-or-letter-that-sounds-like-you.mp4",
+      "at": "2026-12-08T13:35:07.288Z"
+    },
+    "663bf6b5f45ae5e50d8c033ee4b76049153efc4dcb91a920851aa8b6655e115a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/149bb837-bd83-4327-9521-327791fb6bd6/write-an-email-or-letter-that-sounds-like-you-slides.pdf",
+      "name": "write-an-email-or-letter-that-sounds-like-you-slides.pdf",
+      "at": "2026-12-08T13:35:08.354Z"
     }
   },
   "courseId": "b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30",
@@ -104,7 +156,11 @@
     "a646dba5-b10a-4407-bf41-b9cbfcb16ff7": "d8057964405f09eac12b1c7f5f149bc55502dfbf39fd7d7531f56b8706c23226",
     "d813f18c-c223-43c1-ba78-2b9372beab98": "1003f816b1c88a921c54f529a3bffa9967dfec578acb7ef428a41abef09dbade",
     "40b921a8-7dce-43d3-ab29-38c8c1aab8ee": "5335f78e35425b89973131ceb6d1ff1b870cb97ecaa23cd180b9c3f204814ba6",
-    "40e5ab32-81e5-49a1-b9c8-e64c72404f17": "7d4c4ae65cbe243865a8ae3a8d1c481fa3a448871377706b7b08b16179336f99"
+    "40e5ab32-81e5-49a1-b9c8-e64c72404f17": "7d4c4ae65cbe243865a8ae3a8d1c481fa3a448871377706b7b08b16179336f99",
+    "58e9937f-7fb9-4c73-84dc-104f9c3a9d9f": "9cf6b6e4cd85cfe8627f6c1a66ba3b680b2a4ec620f8bfe525351023e3dcb04a",
+    "fe45aa44-b10c-4c60-947a-c4275b6d0270": "bb38697fc81463c59f3675fcd86b7a57533c1a5dcd6b9045c88c40f86fed0e64",
+    "e291dc2b-7a2d-41a3-83d7-3c8743fcdab6": "37ea27a994a36a30dddfc4134ca1288490626bce8b72ed485d69d26cc621da07",
+    "4733cb66-f8f5-441f-a0bf-608503c41980": "8475365a92b1090900413251f80d5911eb17a4ebc5aa3fc7d1fef4f24fa55e21"
   },
   "resources": {
     "34-aie-3-everyday-requests/02-two-people-same-ai#slides": "76f8fdea9340da9c92c9cceff413cd9854de47858e11d18ee1ba9755b2a8df37",
@@ -113,13 +169,21 @@
     "34-aie-3-everyday-requests/03-four-part-request#extra:Four Part Request Card (PDF, Letter)": "fc677d811b9300c5a7ad04911e5d905c28227022146fcfa287aa21260d0fa985",
     "34-aie-3-everyday-requests/04-example-and-role#slides": "85552d73ed1dd677d74490d013a76111a87dd1c57764002abe83be53a958182c",
     "34-aie-3-everyday-requests/08-summarise-translate#slides": "72f211cb091cf82562ff5f61b0d4f6b58f2ed15358ee93332d88fa1d4bff4493",
-    "34-aie-3-everyday-requests/09-plan-your-week#slides": "5a385600e2420d0a8b86655ba9d87e0b0d2af6943994df73187236c75051f9b2"
+    "34-aie-3-everyday-requests/09-plan-your-week#slides": "5a385600e2420d0a8b86655ba9d87e0b0d2af6943994df73187236c75051f9b2",
+    "34-aie-3-everyday-requests/01-better-question#slides": "dd5fe45128c25e6bfea69ae7b9b9bc08fbec0e24fe4ed51d6bf98031a064b750",
+    "34-aie-3-everyday-requests/05-improve-the-answer#slides": "144783edbdb5db20951aff60227757cf3f79a85db3193487129886bd6a87f443",
+    "34-aie-3-everyday-requests/06-photos-and-documents#slides": "01a710001d62e5ef0805e3da007e07cea69d06f53e44d31eb9e3ba1ff273cb49",
+    "34-aie-3-everyday-requests/07-emails-and-letters#slides": "663bf6b5f45ae5e50d8c033ee4b76049153efc4dcb91a920851aa8b6655e115a"
   },
   "quizFiles": {
     "34-aie-3-everyday-requests/02-two-people-same-ai": "741cd5c7b6ce24b4baba6c94430419752c642cc2634fd0f97b5baa0d14b7fe40",
     "34-aie-3-everyday-requests/03-four-part-request": "3b1636e3f6093c300bc16aa615c9a913f701ef336faca34608f5fcc9000a579b",
     "34-aie-3-everyday-requests/04-example-and-role": "7cc199f270d8edf05fb1985e9c75ed793a19c4433e7fe4be0f85aaa321e35a16",
     "34-aie-3-everyday-requests/08-summarise-translate": "96ad648c468fefeb11bc6b469ca0a3177a7e634da653d70e85113b9e9eec65bb",
-    "34-aie-3-everyday-requests/09-plan-your-week": "67bf0382b48968a150e65d5de1d6e40e282ec76a4b1a04d001471ca4c7f387e7"
+    "34-aie-3-everyday-requests/09-plan-your-week": "67bf0382b48968a150e65d5de1d6e40e282ec76a4b1a04d001471ca4c7f387e7",
+    "34-aie-3-everyday-requests/01-better-question": "17781b405087bcfd392a6c4b86489d2c80033adaf28af4fd51e8f5a90b00f5a8",
+    "34-aie-3-everyday-requests/05-improve-the-answer": "7691c24d15aed3d138d6ea6af58817bac390d431a7c7617874854d78c0c1c840",
+    "34-aie-3-everyday-requests/06-photos-and-documents": "41b43527851707049bd50596b2edcf7b3f6e0ae8467d1e63d21b00c3b352fa6c",
+    "34-aie-3-everyday-requests/07-emails-and-letters": "6325abbadfc386103204ad1bc9393ae93b9db40fff0a7fd3799e59fedaf34442"
   }
 }

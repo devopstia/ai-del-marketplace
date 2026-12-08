@@ -9090,6 +9090,206 @@
         "devsecops-aws",
         "devsecops-azure"
       ]
+    },
+    "ddcbfd6f82599ce0795bef98286686d1d01b6d80fb737eb46c8cec51516877b6": {
+      "kind": "video",
+      "assetId": "58e9937f-7fb9-4c73-84dc-104f9c3a9d9f",
+      "name": "same-ai-better-question.mp4",
+      "at": "2026-12-08T13:33:24.017Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ],
+      "status": "ready"
+    },
+    "dd5fe45128c25e6bfea69ae7b9b9bc08fbec0e24fe4ed51d6bf98031a064b750": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/c7f9695b-b084-40aa-ba2d-06f549bce46e/same-ai-better-question-slides.pdf",
+      "name": "same-ai-better-question-slides.pdf",
+      "at": "2026-12-08T13:33:25.179Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ]
+    },
+    "97bfb0eca2ab0d5ca4c204666ecc1127a9d3af9814507d7a40d081b3a3d2c5ca": {
+      "kind": "video",
+      "assetId": "fe45aa44-b10c-4c60-947a-c4275b6d0270",
+      "name": "make-the-answer-better-ask-again-or-let-it-ask-you-questions.mp4",
+      "at": "2026-12-08T13:34:05.150Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ],
+      "status": "ready"
+    },
+    "144783edbdb5db20951aff60227757cf3f79a85db3193487129886bd6a87f443": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/8c09f1f6-0a3c-4b73-989b-0878091da558/make-the-answer-better-ask-again-or-let-it-ask-you-questions-slides.pdf",
+      "name": "make-the-answer-better-ask-again-or-let-it-ask-you-questions-slides.pdf",
+      "at": "2026-12-08T13:34:06.250Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ]
+    },
+    "3cfd1ef44d3099a1eb1f921697eeb06de7d1544914410f0752496241dd2bb9bb": {
+      "kind": "video",
+      "assetId": "e291dc2b-7a2d-41a3-83d7-3c8743fcdab6",
+      "name": "photos-and-documents-understand-a-letter-a-form-or-a-menu.mp4",
+      "at": "2026-12-08T13:34:42.377Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ],
+      "status": "ready"
+    },
+    "01a710001d62e5ef0805e3da007e07cea69d06f53e44d31eb9e3ba1ff273cb49": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/5ff89c0e-7be8-4f23-a162-523031db5db1/photos-and-documents-understand-a-letter-a-form-or-a-menu-slides.pdf",
+      "name": "photos-and-documents-understand-a-letter-a-form-or-a-menu-slides.pdf",
+      "at": "2026-12-08T13:34:43.492Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ]
+    },
+    "8ebad06c3c3caff37ecbf6fe5f271ff202bb577ee5741577146403a63c680b03": {
+      "kind": "video",
+      "assetId": "4733cb66-f8f5-441f-a0bf-608503c41980",
+      "name": "write-an-email-or-letter-that-sounds-like-you.mp4",
+      "at": "2026-12-08T13:35:07.300Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ],
+      "status": "ready"
+    },
+    "663bf6b5f45ae5e50d8c033ee4b76049153efc4dcb91a920851aa8b6655e115a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/149bb837-bd83-4327-9521-327791fb6bd6/write-an-email-or-letter-that-sounds-like-you-slides.pdf",
+      "name": "write-an-email-or-letter-that-sounds-like-you-slides.pdf",
+      "at": "2026-12-08T13:35:08.366Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ]
+    },
+    "51aa46780dc2970089fbe7430f272301b302aee82ec0a2552a6e01176b0176dd": {
+      "kind": "video",
+      "assetId": "f2b44c56-5ff1-48fd-9ff0-476d7ae75d9e",
+      "name": "hands-on-from-nist-ai-rmf-and-the-eu-ai-act-to-evidence.mp4",
+      "at": "2026-12-08T13:36:37.993Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "e50d77549f61c0ca3f24e7eb92a7a49a4140de7f8d6b37abe7e2bc4086026872": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/6d6c92fe-0439-4ee5-a847-a461c48550a6/hands-on-from-nist-ai-rmf-and-the-eu-ai-act-to-evidence-slides.pdf",
+      "name": "hands-on-from-nist-ai-rmf-and-the-eu-ai-act-to-evidence-slides.pdf",
+      "at": "2026-12-08T13:36:39.585Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "ffd8fc9a9210a0dc0c4ab28054c8ed79b7198fbcb448094b3c5e287fea931c21": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/d949a130-c9b7-4a7b-b533-146d237925d2/hands-on-from-nist-ai-rmf-and-the-eu-ai-act-to-evidence-lab.zip",
+      "name": "hands-on-from-nist-ai-rmf-and-the-eu-ai-act-to-evidence-lab.zip",
+      "at": "2026-12-08T13:36:40.005Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "993662b0c96b5df7276d349230c976189b0578b7eab3d9fcd9c24fb487075b76": {
+      "kind": "video",
+      "assetId": "022ab2b0-2f3b-4fec-b6b7-45e8d68a7c72",
+      "name": "hands-on-the-weekly-ai-operations-review-page.mp4",
+      "at": "2026-12-08T13:37:07.229Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "534442ced7e19509da70b94c9f2e1fb8e0f3ae5f19849db1269a7f071a7faa9f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/bf500182-3ec1-46bb-a206-a6793ad8b0c6/hands-on-the-weekly-ai-operations-review-page-slides.pdf",
+      "name": "hands-on-the-weekly-ai-operations-review-page-slides.pdf",
+      "at": "2026-12-08T13:37:08.645Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "89dbbc218a0ddda6880fd8f0761825d41ec0551a0b621f80dbe77f4a7e10fb3a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/eaec1525-6b5b-4dc8-b0f5-ec15b397373e/hands-on-the-weekly-ai-operations-review-page-lab.zip",
+      "name": "hands-on-the-weekly-ai-operations-review-page-lab.zip",
+      "at": "2026-12-08T13:37:09.012Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "8b85e96d929dd64b016ddba6531697a0237d867d675dad46d653c3bcd54479e0": {
+      "kind": "video",
+      "assetId": "d91d8709-8bbb-4b48-8617-6efde70e11a2",
+      "name": "scan-dependencies-with-trivy-and-grype.mp4",
+      "at": "2026-12-08T13:39:09.795Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "b121b975d02d81a4cf348e79f2e400954c22d1431df2761a8eede89a5c658c20": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/c35b169a-4a5c-4b6f-978a-6baaf32b44f2/scan-dependencies-with-trivy-and-grype-slides.pdf",
+      "name": "scan-dependencies-with-trivy-and-grype-slides.pdf",
+      "at": "2026-12-08T13:39:10.982Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "bb903b8cf7159d3234a90c6011f05038a47e7671347346da6be3684089996091": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/f2e6bc1f-14b1-48a4-a8ab-c473814adf0e/scan-dependencies-with-trivy-and-grype-lab.zip",
+      "name": "scan-dependencies-with-trivy-and-grype-lab.zip",
+      "at": "2026-12-08T13:39:11.314Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "fedc4b20d742c78a42d291afe37258cf3b5e8fe56566a602b1ac5a76bfdf2dc5": {
+      "kind": "video",
+      "assetId": "a1dfef14-4fda-4836-ade9-d69e37c83ba4",
+      "name": "lint-dockerfiles-with-hadolint.mp4",
+      "at": "2026-12-08T13:39:26.754Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "c0641094cd034c8ddc213e79928512b31916f0ad6a3eb78503aaec9c5dce7798": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/486df05d-86ac-4a45-bdda-c90acb5f3c44/lint-dockerfiles-with-hadolint-slides.pdf",
+      "name": "lint-dockerfiles-with-hadolint-slides.pdf",
+      "at": "2026-12-08T13:39:28.082Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "29c7ad0d36f9878775e18c5be9b3f08a1fc371e6a087af89ab44fa09084be978": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/0420dd82-1bf3-4c36-8fd5-c377bfa8e3b8/lint-dockerfiles-with-hadolint-lab.zip",
+      "name": "lint-dockerfiles-with-hadolint-lab.zip",
+      "at": "2026-12-08T13:39:28.586Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
     }
   }
 }

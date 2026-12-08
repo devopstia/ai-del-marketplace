@@ -169,7 +169,9 @@
     "43-aiops-shared/36-aio-mlops-vs-llmops": "d249b40c-b9be-4bb9-bfe1-66d082ea8a31",
     "40-devsecops-shared/151-dso-owasp-llm": "dbd123af-616a-4530-b87f-d38e9a82da31",
     "45-aiops-azure/11-aiz-ml-platform-tour": "f73a555f-520d-4ad8-8614-02f38f2f385f",
-    "43-aiops-shared/41d-aio-demo-risk-register": "b7051e99-6071-4cba-a123-ae1beb12740c"
+    "43-aiops-shared/41d-aio-demo-risk-register": "b7051e99-6071-4cba-a123-ae1beb12740c",
+    "43-aiops-shared/42d-aio-demo-frameworks-evidence": "d799fc2d-9d48-4c77-9641-3104079aded9",
+    "43-aiops-shared/43d-aio-demo-ops-review": "b04ce662-d410-400d-93b9-bce0af2c8bd9"
   },
   "articles": {},
   "files": {
@@ -228,7 +230,9 @@
     "f222a60a-d1a5-48a5-a7d5-870ded025fd3": "88efbfac3276fad055fe4b342f0993c72f68b812c841a086c158bf1ab7782604",
     "28adb838-d8dc-4e90-bf64-5506793bd17d": "01e6a48cde8835930646b2a09a15a9e2d1ff587f37ce03ef5b6225601c9b7398",
     "ec1b3952-8bb9-4c49-b2af-e6fa417e4dc5": "cd9b25296052127a98a7941f17a2c41fe00a23bad59f3cc8ae4cc6917ce2ce58",
-    "0855ffa7-92fa-46a0-b853-012b5e2a5051": "6890a9d37860e5ec08f561b66884c1f9e396270a21736ff5373bb8c7e71daf93"
+    "0855ffa7-92fa-46a0-b853-012b5e2a5051": "6890a9d37860e5ec08f561b66884c1f9e396270a21736ff5373bb8c7e71daf93",
+    "f2b44c56-5ff1-48fd-9ff0-476d7ae75d9e": "fca197c0ef0765cfc2a6d35cba6b984f91e922edf426ce09340a000585b84475",
+    "022ab2b0-2f3b-4fec-b6b7-45e8d68a7c72": "1b024c9f19084adc537d449de1c6e9df3e7eb76e3194f1a40a3c7be572c551c1"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -286,7 +290,11 @@
     "40-devsecops-shared/151-dso-owasp-llm#slides": "066133c0ae20cbb5fc50a8387fcf33b27205f5c0a4828f891ca114d277121d51",
     "45-aiops-azure/11-aiz-ml-platform-tour#slides": "c815cd7acc481cc8b3bed010507b910e74a07b054022c3973ed841483f868dc0",
     "43-aiops-shared/41d-aio-demo-risk-register#slides": "9e9961caf91cc760e7fc9d5e994ca4168850cbf8bb1740a184700c4d5b8547ba",
-    "43-aiops-shared/41d-aio-demo-risk-register#labs": "1722b18ba2626b404eb33497c93e71e458b889a85dab596950ba863e69fcb22b"
+    "43-aiops-shared/41d-aio-demo-risk-register#labs": "1722b18ba2626b404eb33497c93e71e458b889a85dab596950ba863e69fcb22b",
+    "43-aiops-shared/42d-aio-demo-frameworks-evidence#slides": "e50d77549f61c0ca3f24e7eb92a7a49a4140de7f8d6b37abe7e2bc4086026872",
+    "43-aiops-shared/42d-aio-demo-frameworks-evidence#labs": "ffd8fc9a9210a0dc0c4ab28054c8ed79b7198fbcb448094b3c5e287fea931c21",
+    "43-aiops-shared/43d-aio-demo-ops-review#slides": "534442ced7e19509da70b94c9f2e1fb8e0f3ae5f19849db1269a7f071a7faa9f",
+    "43-aiops-shared/43d-aio-demo-ops-review#labs": "89dbbc218a0ddda6880fd8f0761825d41ec0551a0b621f80dbe77f4a7e10fb3a"
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -328,6 +336,8 @@
     "43-aiops-shared/36-aio-mlops-vs-llmops": "6f96eb6a71adc99babaab2cd72a270b6d11f588ade210edb53c1dc2d3dde695e",
     "40-devsecops-shared/151-dso-owasp-llm": "94fd3640f1c44bc741734f0157edd40a4e0caf286bc8c30b0f1f560974a0b5ce",
     "45-aiops-azure/11-aiz-ml-platform-tour": "9b2848833fa028267c0f7364e4ea3a585f63b5fc12803243c7c5ecb4b175a0b0",
-    "43-aiops-shared/41d-aio-demo-risk-register": "a5410dc5f97e2cc5ebbe13c11efc45e0c16c8ccc0c5b704b033089c0de6361fe"
+    "43-aiops-shared/41d-aio-demo-risk-register": "a5410dc5f97e2cc5ebbe13c11efc45e0c16c8ccc0c5b704b033089c0de6361fe",
+    "43-aiops-shared/42d-aio-demo-frameworks-evidence": "cdae28e071a53c942199c844b4e0ca1f2b6b1285ffb9e5e2f53c345937941f95",
+    "43-aiops-shared/43d-aio-demo-ops-review": "24345d411fe9d13096c5aec0ab0cf964ea5ecc01cf7258fc2f276704110a8166"
   }
 }
