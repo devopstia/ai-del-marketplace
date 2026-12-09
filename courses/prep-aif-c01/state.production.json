@@ -619,6 +619,108 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/1ee5626e-9835-4b2a-af09-8a758fc52eb2/hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-lab.zip",
       "name": "hands-on-compare-models-and-inference-parameters-in-the-amazon-bedrock-playgroun-lab.zip",
       "at": "2026-12-07T21:23:12.874Z"
+    },
+    "971a0f7579c8bf9bcbfa86df0f9895ec42187c8f5791323752e4f673949a26c0": {
+      "kind": "video",
+      "assetId": "5e390f28-4c4f-463a-a8d0-9e9a7f4f6bc5",
+      "name": "the-certification-and-who-it-is-for-on-the-official-certification-page.mp4",
+      "at": "2026-12-09T10:28:44.154Z"
+    },
+    "162fd25fb7cda635191338d540c1b95da3b589ac428fa527e51b620b29509840": {
+      "kind": "video",
+      "assetId": "733d0fcb-78ae-430c-9ab8-73f796ac5a88",
+      "name": "objectives-domains-and-weights-walked-through-on-the-official-exam-guide.mp4",
+      "at": "2026-12-09T10:29:28.889Z"
+    },
+    "03afa265737f1818c558808f61eb581363615f263ef897cbbcdaaf757c3a100f": {
+      "kind": "video",
+      "assetId": "126ee645-42b2-4c2d-a6b5-a809354fb48d",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist.mp4",
+      "at": "2026-12-09T10:29:56.117Z"
+    },
+    "76b4d656c57175b5b802d64fbca99b0c08c058e111290126d0e1dd1570ea0eaf": {
+      "kind": "video",
+      "assetId": "b74031a3-6bd7-448e-ac67-d4abdc49dff1",
+      "name": "learning-types-data-types-and-inference-options.mp4",
+      "at": "2026-12-09T10:30:20.973Z"
+    },
+    "bc6ba37554b4170fbab75a27282c04df284bce967824b51673fe99218377d1eb": {
+      "kind": "video",
+      "assetId": "e239c7d9-edd9-4592-a0b0-a7d5191ae1d0",
+      "name": "choosing-an-ml-technique-and-when-not-to-use-ai.mp4",
+      "at": "2026-12-09T10:30:46.411Z"
+    },
+    "65d91af62cbd51df347e767b2edf9a8ec81eda3ef11460f09d7096655812e8e2": {
+      "kind": "video",
+      "assetId": "5c038ab6-4e13-4830-a191-50c211b87ff6",
+      "name": "the-ml-pipeline-and-mlops-on-aws-stage-by-stage.mp4",
+      "at": "2026-12-09T10:31:29.295Z"
+    },
+    "e60ae2c561fdd63a3aa9d9084978e8120b0c7a4448e1be886d69d1d37bdea277": {
+      "kind": "video",
+      "assetId": "17a15267-f418-45e8-89a8-1ed358a7893f",
+      "name": "model-metrics-and-business-metrics-accuracy-precision-recall-f1.mp4",
+      "at": "2026-12-09T10:31:59.900Z"
+    },
+    "ba02eaf887ccbd575f7372111a9aec98a2f71cb138e0bc0f6c7c993d7e443316": {
+      "kind": "video",
+      "assetId": "9f2cfd17-780f-4160-bc3b-2c76d89f7c2f",
+      "name": "hands-on-measure-dataset-bias-with-the-metrics-sagemaker-clarify-reports-ci-and-.mp4",
+      "at": "2026-12-09T10:34:05.882Z"
+    },
+    "e88403c82baf532232f839b0ab74977a8cd1121be55b760055d0f614bb466341": {
+      "kind": "video",
+      "assetId": "8b293182-5c24-4a11-9419-908eacfc360d",
+      "name": "hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr.mp4",
+      "at": "2026-12-09T10:34:48.468Z"
+    },
+    "a84dcef8ccb4f1edd8639f44624263f5cef0e18ff5ad5d7cecf34fc58a879338": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/896750a7-059a-482a-931d-d01dfbd09835/hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr-slides.pdf",
+      "name": "hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr-slides.pdf",
+      "at": "2026-12-09T10:34:49.997Z"
+    },
+    "8eb575e3678206f07557d10d53ae84b3db187f105fee05b5a27ab62752dbf231": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/90773c86-7bb9-49a9-a598-7bbb1eb91aeb/hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr-lab.zip",
+      "name": "hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr-lab.zip",
+      "at": "2026-12-09T10:34:50.835Z"
+    },
+    "e27d42db4ad543c99209101726447ad96c84bf4b3d2acb7fab7a3863ba372f5d": {
+      "kind": "video",
+      "assetId": "37e32cf1-0336-4b4e-9970-74689fd81cd8",
+      "name": "readiness-review-weak-domains-last-week-plan-and-exam-day-checklist.mp4",
+      "at": "2026-12-09T10:35:24.525Z"
+    },
+    "eb9f8cca08ced491cf43fd08afe8c809c7f0d94a05bc1d84445c70011bebe1d8": {
+      "kind": "video",
+      "assetId": "b1062997-c049-4508-9c29-86a247723f56",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-09T10:35:36.765Z"
+    },
+    "bf7c776d6a48322751fbb8b73e422df7b21785bba76279667c1aef26e15305cb": {
+      "kind": "video",
+      "assetId": "414eb433-a05c-441e-9eb8-0c5aa8b0f313",
+      "name": "welcome-what-this-course-covers-and-how-it-gets-you-ready-for-aif-c01.mp4",
+      "at": "2026-12-09T10:39:58.662Z"
+    },
+    "0b46cade2fd9ceb8ce41d6b0c05f4d7b78de86ae469ea2f7afeaf075b83b46c4": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/7f3ac088-305c-4840-88c1-dde8856004e2/welcome-what-this-course-covers-and-how-it-gets-you-ready-for-aif-c01-slides.pdf",
+      "name": "welcome-what-this-course-covers-and-how-it-gets-you-ready-for-aif-c01-slides.pdf",
+      "at": "2026-12-09T10:40:00.059Z"
+    },
+    "2739780e69813473a247cc848eb4315542f39d58e5eed8166ccd932cb32ee175": {
+      "kind": "video",
+      "assetId": "86b4cbbd-916d-4f70-a15c-196820b0e8d0",
+      "name": "ai-machine-learning-deep-learning-and-generative-ai.mp4",
+      "at": "2026-12-09T10:40:25.501Z"
+    },
+    "5764298c158b24ec9c33c4567f8e8653b750b4ba16752989f446219e93a59947": {
+      "kind": "video",
+      "assetId": "5307233a-f601-491e-ba79-e69759b92cdb",
+      "name": "prompt-risks-and-amazon-bedrock-prompt-management.mp4",
+      "at": "2026-12-09T10:51:58.499Z"
     }
   },
   "courseId": "22949dd4-2f14-406c-89af-ecab785cc42d",
@@ -631,7 +733,7 @@
     "fd6ea384-6da6-42ae-827f-58b2837e1c04": "19f340f3313312ebb8952d8ae46f0730ab9937f2d8a64f55c45b1e844cc2d104",
     "37d92889-5ef4-4500-b120-f7db262fcd3d": "8c6bf7418f855db35e0c0dc0b4b9d7d6057a6f73cfcf325eed845aec0d59324d",
     "78d31b73-eee0-414d-8be3-5bce24c7738b": "cc1346cb9d2f6de24c84e94e279a7eb9049b4b7574a7200dba2b46207e2ba6f5",
-    "ae6a8932-2d22-414c-9a02-302345195b01": "5c856c9d68788020f2c5ed9487e384a76f57a18c16caadcd80478c36c185aa7b",
+    "ae6a8932-2d22-414c-9a02-302345195b01": "c6b3e2267786f318620be1487b63385ad819f9053c14cc96415c012a5a029a37",
     "71772f4d-a52e-42bc-bf2c-9b3024d20e82": "7786a747fe378637c7a9396f6aeb506cda8c447c851ef8301af97443ed48decd",
     "a81d0abd-4e95-4745-a588-23c043f83d84": "6fd68038921c9d50250d3b4878d92d601d2de0970608e9485d845ed823fb43ae",
     "55e1844e-cba4-4a3a-814b-3c833ad4b64a": "a18ab9b0cd551de311887009c54f26ba5cc4774264d007aed28701996bb486bd",
@@ -661,20 +763,37 @@
     "8241c679-6537-43de-a42a-9b3d291b7ee2": "77bff67497dcbc90d01deecccc28971b98d020afcbe5c9a690efcf66cfbad01b",
     "800d43ad-e507-4ff3-bfd5-e0810ed4d7ef": "6c3352ede216e871bb8abdf18c988f66de87f247c40877f6377beaf1eb9c0a26",
     "9f665f58-0291-4725-8c07-57aad46ffadf": "14334c22f15eeeeb6bd8e2b81ceb4b33e228080e8d6ed82541de06788f061da4",
-    "3af4f934-cbc8-4b28-bf31-a4251c2e9784": "5d1b714e0ddd5cd4fd1bd57d097eb880bde55a3ffeff7f08b5da48b56383a488",
+    "3af4f934-cbc8-4b28-bf31-a4251c2e9784": "4e891b55fdcb8204bb3744d0e1adda73774616782ae41c23c0a3fd84d9cf3b6d",
     "928a3b5b-6f46-4a2b-8898-645abe793781": "0f796aae331529592ecea7ed2053b126cbf103f15afdcae77458dba70d034a3d",
     "075fbd84-dbb1-4124-ac67-63a4ab184ad1": "774e3c99f0b64af548cdd5fb25a928b0c805edfe6590d653bf4e45c315a84594",
     "d88b5c18-edc6-4aeb-a54f-5708206bac13": "61573f780f1b3c67a94317889565f224d64eeb91a22258ec6c053c9c95060fbd",
     "f68e0a8c-275c-4fc2-8c2e-388b02ad8c09": "48b9e5aa9c5517e6835d0d7e0e2697857d8fcb242850b2ddc1e8dfb1162bb517",
     "5e18af58-eca4-40c4-8a69-1b0161dce871": "eead5e842b6fac83b584e98591e1de8c0350e4049b0597e3a85d593f4ecefd47",
-    "9a8cd64a-4d6a-44e5-a756-8bfda99f2b2c": "66fc04738dc317cf2c3f2625b0a067ea1c18afbfa28def1841d901454b998db4",
+    "9a8cd64a-4d6a-44e5-a756-8bfda99f2b2c": "7903ac93d174bf8c0aa55840573bacc4125020aa0f5dccc2bb7ed5999e6409ac",
     "7cf357de-cb73-49b6-8bd9-101438c1da37": "22c17f4a67f63078b380ab2aa391fdcccf84bf05be3ec355cf3032fdaa37a6c7",
     "b68c18a9-7a25-4c97-a145-4a0a961a76ed": "ce6b78984dda39e56c9169b19d1076b0552a33748888f34602dd82e9f1e82d5f",
     "42623c4c-b9b3-45b3-b9b3-0120352aef5b": "e2cba6bc46e54fa2f980973af24dcc01235ee20584c42bae913cbb9342e4126f",
     "c2ee7f85-e4a1-4d3f-913b-dd28fb236f37": "0b7fcb6dda80aa9c857d281c435b032bdc5307220def575ca3c57fdb98914770",
     "d8121e92-3343-4911-82cf-7090bdc35caf": "a794099afeb4d7491a3f8db0185a0e3b1be921c72e59283cbef2d8750c9a9871",
     "12c46bb3-325d-4414-b856-cc8811607bb0": "fed8ab54c0f022b2b6a0ec2d861b021c17ab26f025b285bd15be13e2897cece4",
-    "886a531e-1f23-41d9-b9da-027ee25bd6ae": "7bb1f847dadf0bc9e0d61084f153f7e69d2feeed3b64212e8dfe9262baa6da9f"
+    "886a531e-1f23-41d9-b9da-027ee25bd6ae": "7bb1f847dadf0bc9e0d61084f153f7e69d2feeed3b64212e8dfe9262baa6da9f",
+    "5e390f28-4c4f-463a-a8d0-9e9a7f4f6bc5": "23674a79497ecb2e3192d00f1ad5ce44f8e744443f270305175270fc3d99024a",
+    "733d0fcb-78ae-430c-9ab8-73f796ac5a88": "ddb04a77b171057b436b2554ea126febba36b666f3508273173b63150129c95c",
+    "126ee645-42b2-4c2d-a6b5-a809354fb48d": "207202fe944593fbd51e4cc06879c94c31416f8acec4e5ec0e04760b0c6aa2fd",
+    "b74031a3-6bd7-448e-ac67-d4abdc49dff1": "fdd45aa2edafe0cd0f452fbed05016bc09c19a64a5d522628455a50718d58ed7",
+    "e239c7d9-edd9-4592-a0b0-a7d5191ae1d0": "4dea75e71cc03627fa72d22432f501971abc00650e4e477f44b65b05378eab4a",
+    "5c038ab6-4e13-4830-a191-50c211b87ff6": "6821b2b66cdc205b8576fdb37a560bde6529c537829da151fb019dbbb0fcd1ea",
+    "17a15267-f418-45e8-89a8-1ed358a7893f": "e2d50d90d95abf590de22de045fc5a7fd1a2a18683c7ecf7ea7aeb4e178ac5ae",
+    "57d289fb-58a1-4f25-b2ed-b4e80dff3328": "484c11f2ad56d5bbc6c7e4e6dc022b80577b92a16dd417bf0f8e4de5ee208f59",
+    "203c1225-1dc7-4149-aa4e-b92212e89490": "039e2d2717b7b0bfb5eb307ccdd9b33ff621c411b9f3e672b74ce600e19333d3",
+    "1a75c8e8-2474-4e1a-932b-a73b7f535a40": "95af06aa2acec8df62626a370a0388f08bc3a917e9e5c866306d0ea10cfcb312",
+    "b9bdd209-5265-4880-b33d-6475232c5cb3": "c7fe3cb6787ca21c4721a79efd3f41ff5e4f5e6acca1198a1d49660dcd6038e3",
+    "9f2cfd17-780f-4160-bc3b-2c76d89f7c2f": "52775372d472cc2d111268099fd454f32d3021825d492cc80ff03a92d1c5eee7",
+    "8b293182-5c24-4a11-9419-908eacfc360d": "3537b0a579f9429b538f63b01a9fadd44fce0e0a82ec79b67f2cf78d5ebb0e9b",
+    "37e32cf1-0336-4b4e-9970-74689fd81cd8": "988eb57b064aa2cea81a19320d9db0795d18cdc68c39c3b7075627a4c9ad3086",
+    "414eb433-a05c-441e-9eb8-0c5aa8b0f313": "093ccc97fc853df050573ee51116877c1374869b438ccbbf7e5ea6f6d24d927b",
+    "86b4cbbd-916d-4f70-a15c-196820b0e8d0": "04cf347701a1a117486f56019b351a15aa04e5b916846aaa6a9a396ccc058869",
+    "5307233a-f601-491e-ba79-e69759b92cdb": "ad2924646e4b2cdd0fef7391ee825f637fd4825a0dbcaeabdd510941a69b5198"
   },
   "resources": {
     "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
@@ -712,7 +831,7 @@
     "46-prep-aif-c01/21-paif-responsible-ai-tools#slides": "08ac6c142ca69052d7f30473c46bacb7135a58f6f14d49ce206d7e3d4bff2eba",
     "46-prep-aif-c01/22-paif-transparency-explainability#slides": "e47481b65796c922d3bcd5173664b473ebfcdd3d226ee2594d4378632933c9c7",
     "46-prep-aif-c01/12-paif-inference-parameters#slides": "f4b5b984db2964dbdae5880176a3e2b43b8b03554bd08b33ecc7accdb762fd88",
-    "46-prep-aif-c01/00a-paif-course-trailer#slides": "7dd36d4b9a289b88d48aaabba29bd383e0691427cdb82c1797d44c4092217b36",
+    "46-prep-aif-c01/00a-paif-course-trailer#slides": "0b46cade2fd9ceb8ce41d6b0c05f4d7b78de86ae469ea2f7afeaf075b83b46c4",
     "46-prep-aif-c01/07-paif-model-metrics#slides": "ad5251c60cd6b47ecac3434b8dd935e2f7d0ac065ed312e9095d723f260bc598",
     "46-prep-aif-c01/13-paif-aws-vector-stores#slides": "33d9594cb3b43c1bc820f60f004bd77f02868993239c27998d3f3113cb1b01fe",
     "46-prep-aif-c01/14-paif-customization-costs#slides": "affa7fcc08cda59723e44aee2665933a2db27405c4d267b9f092424ae2ef732c",
@@ -729,8 +848,8 @@
     "46-prep-aif-c01/16a-paif-prompt-management-lab#labs": "c73f853d7905d3c65ef490b08a29caeb53965c5ee17b2ed4f916a6b536862721",
     "46-prep-aif-c01/20a-paif-clarify-bias-lab#slides": "7a43cbdb442ecef58685b3b62eece444cc92c7d3bbcddc88a8594bef653c62bc",
     "46-prep-aif-c01/20a-paif-clarify-bias-lab#labs": "613206ee98223b1dabd0334c62c4c310324435feb05811ba1f0b5b3a04421162",
-    "46-prep-aif-c01/21a-paif-guardrails-lab#slides": "bb172c3a6365f3f7e37f9501dd58517dd9866ef89447fabb6464e451786cacb8",
-    "46-prep-aif-c01/21a-paif-guardrails-lab#labs": "6d9dccf238cf34048692dcccf5ec37ccaa8fa68bdebe9b094adb19b7f818f3c1"
+    "46-prep-aif-c01/21a-paif-guardrails-lab#slides": "a84dcef8ccb4f1edd8639f44624263f5cef0e18ff5ad5d7cecf34fc58a879338",
+    "46-prep-aif-c01/21a-paif-guardrails-lab#labs": "8eb575e3678206f07557d10d53ae84b3db187f105fee05b5a27ab62752dbf231"
   },
   "quizFiles": {
     "02-ai-foundations/01-tm1-big-words": "e1152cbc5183bb6a9c4695c8d7cc4a7ef9b0bbc167243dedaa0ab85174fbe65c",
@@ -782,7 +901,7 @@
     "46-prep-aif-c01/12a-paif-bedrock-playground-lab": "f00a2287aadf6c9e0e3364769b67836b1fc26750d83d6cf4db3cc6bc88327470",
     "46-prep-aif-c01/16a-paif-prompt-management-lab": "d69c667876e263cc6a05ac197f6a0d6a629b157abdf2ad325aa734aeeb39829f",
     "46-prep-aif-c01/20a-paif-clarify-bias-lab": "300767f5eea2abbb16a5d5b8b0d2522d75208ddd79ccb4037b60b5931ce588f8",
-    "46-prep-aif-c01/21a-paif-guardrails-lab": "ef870b30133cff932786e5d27e94766c91bef5bc5271ee3af4ecbb1b28c0d65a"
+    "46-prep-aif-c01/21a-paif-guardrails-lab": "1e16ed545b0702f7b8335084b636144a348a06f3d107f4e53693b3e3d79cb5ff"
   },
   "assessments": {}
 }

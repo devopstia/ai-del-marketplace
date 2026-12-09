@@ -396,6 +396,30 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/d22c5ef4-b5ed-48f8-a545-1949189f2f25/ai-that-writes-code-why-it-can-be-insecure-and-how-teams-check-it-lab.zip",
       "name": "ai-that-writes-code-why-it-can-be-insecure-and-how-teams-check-it-lab.zip",
       "at": "2026-12-04T22:10:48.428Z"
+    },
+    "f06498b90989b82bfad655d00f766c4c2e18dfa59efa76d60ee51fe7a7cdc934": {
+      "kind": "video",
+      "assetId": "1feda581-5507-4554-81c4-7e8a7a28f575",
+      "name": "welcome-what-security-is-about-and-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-09T10:41:45.375Z"
+    },
+    "8d636481a163915d8a13270761c24aefdccdd35f3d9e154831186c68fa3776b8": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/16d14318-52f2-44aa-a43c-2badfc7e93bc/welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-09T10:41:46.412Z"
+    },
+    "fc627c444bbacc8df281fd0fb3c941bc78dbeae56328b914733a3baffa3d4735": {
+      "kind": "video",
+      "assetId": "5c1aeb91-7ead-4132-b911-86845b738fc2",
+      "name": "keep-it-private-correct-and-available.mp4",
+      "at": "2026-12-09T10:42:22.177Z"
+    },
+    "c61cbe06cb6db917fb83561967d75e0c5bebc92b85bc626ee0907a9f30c8477b": {
+      "kind": "video",
+      "assetId": "d31e082b-13d5-4af3-a7f2-017e7a2b3bdb",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-09T10:43:31.634Z"
     }
   },
   "courseId": "b47b2aea-9aa8-462f-843e-b71a640eaa4c",
@@ -403,10 +427,10 @@
     "0eed0b8c-bc5a-4ec9-9ad5-581e23ba12fd": "93322a8a796355ebf6d9e2dbf97cf31fabfa422a5eb4fe1609c847abe5cfb403",
     "a19d081c-8158-41be-9e4a-048c1cf1ba6d": "d06dc0d2a0869468a722a78ef7559d0912259ab08f79acdeebb51e768514c02b",
     "f5e4d245-b555-44fd-97db-5930ca31b3b0": "9d88571a0a0bbbeb737fcb2b003ab25382b401bd0d453439889b337186f3c15b",
-    "ad76f6cb-003d-4b0d-9c1a-2543d102b0f8": "40b54fa87203d736c15a74105f989f1f27206135d254802ea5fe44d565f46104",
+    "ad76f6cb-003d-4b0d-9c1a-2543d102b0f8": "8b01b5a141615112f5ccb075e6a57a168bab5395a9f2265b76c7304d79ce2adf",
     "bc66fb82-23eb-4aa8-bf03-b7036485ee66": "cf7390312ca9c664d878888b8439a8d6da1ffe48847cfa7ad85f54146c2b220a",
-    "d359d35d-aaec-4821-b3a6-451368a96316": "3a27426d44448b9b662f652bcc006eae3612eb2c108cf75aaf8e3998f966ff61",
-    "ac4749ec-e048-434d-9c59-5e41b14fe13f": "f6406c05f9087b99c80bb93f15d370e0475bad4330cc19de052a979ae323d4a6",
+    "d359d35d-aaec-4821-b3a6-451368a96316": "4a01876357a8d009ff9b3eeedde5fc78ec905e0f13178ef3790ed4c51a0c819c",
+    "ac4749ec-e048-434d-9c59-5e41b14fe13f": "d3d45027258a829dfd3724ea0d8e5aa76813baebad45a276e3757203ade37eb9",
     "852344ae-f398-45bb-9126-f442b30ad240": "311aeba6abdccad30c9657dae07310e76f5abb909af73045be6fbd2947f14564",
     "25c0a383-43f0-4e9e-a5f1-d0700db9cbf0": "536071ed9a79a0d15bc974ec5fd1e60eb42fbdfb761f64d18ed4698c1aaa3c1e",
     "cf701a5b-d22a-4a1d-998d-f1a47d7c6d3f": "fc15359b582bd94d69f08be6fbb408b760e38541af5efa2dcb50baae8c737a28",
@@ -422,7 +446,9 @@
     "7cef6298-521d-4253-890d-92d8575eeca2": "a62b2f22bd5dafb92f7ae67caf7198c5986042c9fef05ec51c01319b045a4b02",
     "1ea6c167-6883-473c-8961-da91458695d6": "dbc3dfd715881e6d11e0d18f4d9abc4046cb2ebb67cebcb77e625154d5a9c5c4",
     "e994b3c4-683b-44c3-9b21-16f5d26ce88d": "96a0fd4dc5a6ffdf81638dafac3e51a14a5b7c6f59c1a2925da0ae850cf70ee4",
-    "e1bde157-2379-4a86-a804-5aed8ec9c0d2": "d335cae5c9708e31d12f75c0d7d453b58004c4a87484e362917ff69cdbec1923"
+    "e1bde157-2379-4a86-a804-5aed8ec9c0d2": "d335cae5c9708e31d12f75c0d7d453b58004c4a87484e362917ff69cdbec1923",
+    "1feda581-5507-4554-81c4-7e8a7a28f575": "e92d92242de20ad82bc837c0ce779be2d248b12ff283ea54c7d952aa88152a82",
+    "5c1aeb91-7ead-4132-b911-86845b738fc2": "bc2d2d89d5b2c9b484c3f07cca8e244f3372a712ee96152344779ad6157779ee"
   },
   "resources": {
     "39-devsecops-foundations/01-dsf-what-security-means#slides": "a88a6cf29d58b6bd3cc71962e90b2e5a3b1ae8bbbe02d5d91d2d679445f84b75",
@@ -443,7 +469,7 @@
     "39-devsecops-foundations/12-dsf-checklist-next-steps#slides": "fdbddf378ea05a58c8a07aa2bef84e4f6988018747a9cfb78a448935db448d30",
     "39-devsecops-foundations/12-dsf-checklist-next-steps#extra:Everyday Security Checklist (PDF, A4)": "7998278f8ea97c6f2a42e498b122ae1be6b3d8024e9f665dec7f65419d6f7006",
     "39-devsecops-foundations/12-dsf-checklist-next-steps#extra:Everyday Security Checklist (PDF, Letter)": "dfb421c98af91cca9d324951d424d856bb6506e727dfef5a196529aff7dac364",
-    "39-devsecops-foundations/00-intro-devsecops-foundations#slides": "5ee56c3f2c3587fe346bf98862518a7c14f263ca588302fb90c061e246203ba5",
+    "39-devsecops-foundations/00-intro-devsecops-foundations#slides": "8d636481a163915d8a13270761c24aefdccdd35f3d9e154831186c68fa3776b8",
     "39-devsecops-foundations/13-dsf-ai-data-flow#slides": "901253ac5e0b11ac91cd8cddcf79593bc2be9ebb6f4261fd7ea866eb7758a810",
     "39-devsecops-foundations/13-dsf-ai-data-flow#labs": "7ce1289de2fc7c1553d9cb1b283b9b65a7e361b6c8a267d071e409837c3ac091",
     "39-devsecops-foundations/14-dsf-prompt-injection-basics#slides": "0c7ae873a40e82d8fa8b344fbb96bc7c867208a58a5fefb319fd6b2029e013da",
@@ -476,5 +502,6 @@
     "39-devsecops-foundations/16-dsf-ai-at-work": "0df0d0e62055704d768d850d429cb5d5b09230a6c8484c13f141a507dc98477e",
     "39-devsecops-foundations/17-dsf-ai-agents-permissions": "7770bed8e90c6f86a7eb57b5ad82d71035cdd9cf2e3695079421c7164e383b6d",
     "39-devsecops-foundations/18-dsf-ai-written-code": "698ae0284951416a9b914e8a618bf6f070e9688c4db46c628f088180491713bb"
-  }
+  },
+  "assessments": {}
 }

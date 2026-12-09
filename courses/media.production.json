@@ -10089,7 +10089,8 @@
       "courses": [
         "cloud-engineering-aws",
         "ai-for-devops-aws",
-        "ai-devops-aws-beginners"
+        "ai-devops-aws-beginners",
+        "prep-aif-c01"
       ],
       "status": "ready"
     },
@@ -10101,7 +10102,8 @@
       "courses": [
         "cloud-engineering-aws",
         "ai-for-devops-aws",
-        "prep-aip-c01"
+        "prep-aip-c01",
+        "prep-aif-c01"
       ],
       "status": "ready"
     },
@@ -10348,7 +10350,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "intro-ai-for-devops",
-        "free-agents-mcp"
+        "free-agents-mcp",
+        "prep-aif-c01"
       ],
       "status": "ready"
     },
@@ -10434,7 +10437,8 @@
         "cicd-gitops-masterclass",
         "free-agents-mcp",
         "devsecops-aws",
-        "devsecops-azure"
+        "devsecops-azure",
+        "prep-aif-c01"
       ],
       "status": "ready"
     },
@@ -11407,6 +11411,306 @@
         "aiops-azure",
         "llmops-beginners"
       ]
+    },
+    "971a0f7579c8bf9bcbfa86df0f9895ec42187c8f5791323752e4f673949a26c0": {
+      "kind": "video",
+      "assetId": "5e390f28-4c4f-463a-a8d0-9e9a7f4f6bc5",
+      "name": "the-certification-and-who-it-is-for-on-the-official-certification-page.mp4",
+      "at": "2026-12-09T10:28:44.161Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "162fd25fb7cda635191338d540c1b95da3b589ac428fa527e51b620b29509840": {
+      "kind": "video",
+      "assetId": "733d0fcb-78ae-430c-9ab8-73f796ac5a88",
+      "name": "objectives-domains-and-weights-walked-through-on-the-official-exam-guide.mp4",
+      "at": "2026-12-09T10:29:28.895Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "03afa265737f1818c558808f61eb581363615f263ef897cbbcdaaf757c3a100f": {
+      "kind": "video",
+      "assetId": "126ee645-42b2-4c2d-a6b5-a809354fb48d",
+      "name": "how-this-course-maps-to-every-official-objective-your-checklist.mp4",
+      "at": "2026-12-09T10:29:56.131Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "76b4d656c57175b5b802d64fbca99b0c08c058e111290126d0e1dd1570ea0eaf": {
+      "kind": "video",
+      "assetId": "b74031a3-6bd7-448e-ac67-d4abdc49dff1",
+      "name": "learning-types-data-types-and-inference-options.mp4",
+      "at": "2026-12-09T10:30:20.997Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "bc6ba37554b4170fbab75a27282c04df284bce967824b51673fe99218377d1eb": {
+      "kind": "video",
+      "assetId": "e239c7d9-edd9-4592-a0b0-a7d5191ae1d0",
+      "name": "choosing-an-ml-technique-and-when-not-to-use-ai.mp4",
+      "at": "2026-12-09T10:30:46.419Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "65d91af62cbd51df347e767b2edf9a8ec81eda3ef11460f09d7096655812e8e2": {
+      "kind": "video",
+      "assetId": "5c038ab6-4e13-4830-a191-50c211b87ff6",
+      "name": "the-ml-pipeline-and-mlops-on-aws-stage-by-stage.mp4",
+      "at": "2026-12-09T10:31:29.308Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "e60ae2c561fdd63a3aa9d9084978e8120b0c7a4448e1be886d69d1d37bdea277": {
+      "kind": "video",
+      "assetId": "17a15267-f418-45e8-89a8-1ed358a7893f",
+      "name": "model-metrics-and-business-metrics-accuracy-precision-recall-f1.mp4",
+      "at": "2026-12-09T10:31:59.928Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "ba02eaf887ccbd575f7372111a9aec98a2f71cb138e0bc0f6c7c993d7e443316": {
+      "kind": "video",
+      "assetId": "9f2cfd17-780f-4160-bc3b-2c76d89f7c2f",
+      "name": "hands-on-measure-dataset-bias-with-the-metrics-sagemaker-clarify-reports-ci-and-.mp4",
+      "at": "2026-12-09T10:34:05.896Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "e88403c82baf532232f839b0ab74977a8cd1121be55b760055d0f614bb466341": {
+      "kind": "video",
+      "assetId": "8b293182-5c24-4a11-9419-908eacfc360d",
+      "name": "hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr.mp4",
+      "at": "2026-12-09T10:34:48.481Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "a84dcef8ccb4f1edd8639f44624263f5cef0e18ff5ad5d7cecf34fc58a879338": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/896750a7-059a-482a-931d-d01dfbd09835/hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr-slides.pdf",
+      "name": "hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr-slides.pdf",
+      "at": "2026-12-09T10:34:50.022Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "8eb575e3678206f07557d10d53ae84b3db187f105fee05b5a27ab62752dbf231": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/90773c86-7bb9-49a9-a598-7bbb1eb91aeb/hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr-lab.zip",
+      "name": "hands-on-block-harmful-prompts-and-mask-personal-data-with-amazon-bedrock-guardr-lab.zip",
+      "at": "2026-12-09T10:34:50.843Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "e27d42db4ad543c99209101726447ad96c84bf4b3d2acb7fab7a3863ba372f5d": {
+      "kind": "video",
+      "assetId": "37e32cf1-0336-4b4e-9970-74689fd81cd8",
+      "name": "readiness-review-weak-domains-last-week-plan-and-exam-day-checklist.mp4",
+      "at": "2026-12-09T10:35:24.535Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "eb9f8cca08ced491cf43fd08afe8c809c7f0d94a05bc1d84445c70011bebe1d8": {
+      "kind": "video",
+      "assetId": "b1062997-c049-4508-9c29-86a247723f56",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-09T10:35:36.774Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "processing"
+    },
+    "bf7c776d6a48322751fbb8b73e422df7b21785bba76279667c1aef26e15305cb": {
+      "kind": "video",
+      "assetId": "414eb433-a05c-441e-9eb8-0c5aa8b0f313",
+      "name": "welcome-what-this-course-covers-and-how-it-gets-you-ready-for-aif-c01.mp4",
+      "at": "2026-12-09T10:39:58.706Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "0b46cade2fd9ceb8ce41d6b0c05f4d7b78de86ae469ea2f7afeaf075b83b46c4": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/22949dd4-2f14-406c-89af-ecab785cc42d/resources/7f3ac088-305c-4840-88c1-dde8856004e2/welcome-what-this-course-covers-and-how-it-gets-you-ready-for-aif-c01-slides.pdf",
+      "name": "welcome-what-this-course-covers-and-how-it-gets-you-ready-for-aif-c01-slides.pdf",
+      "at": "2026-12-09T10:40:00.079Z",
+      "courses": [
+        "prep-aif-c01"
+      ]
+    },
+    "2739780e69813473a247cc848eb4315542f39d58e5eed8166ccd932cb32ee175": {
+      "kind": "video",
+      "assetId": "86b4cbbd-916d-4f70-a15c-196820b0e8d0",
+      "name": "ai-machine-learning-deep-learning-and-generative-ai.mp4",
+      "at": "2026-12-09T10:40:25.514Z",
+      "courses": [
+        "prep-aif-c01",
+        "intro-ai-for-devops",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners",
+        "free-how-ai-works",
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "e5e94c4fa5b8eeff0a24a05ef192477b8e24dc48f587767d6dd6d4dc3a32fd02": {
+      "kind": "video",
+      "assetId": "a8f71e7e-f22d-47ce-94c1-b94c8adbcb1f",
+      "name": "welcome-what-youll-learn-in-introduction-to-ai-for-devops.mp4",
+      "at": "2026-12-09T10:40:57.228Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "8e0f8bf56c6d2d0cfd89159969e8e67832b0cb96684e9a10f844fea339cb1443": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e9cdf994-15c0-44ff-aeda-445d012b9bad/resources/45d732a8-d501-4d9e-9164-4793c5d8b38d/welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
+      "name": "welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
+      "at": "2026-12-09T10:40:58.182Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "fe34964e8c7b87e7d79fa93db2271bbfda3da903eacc0b5b650fd3c38f64f72d": {
+      "kind": "video",
+      "assetId": "00a2b809-184b-4ece-b81e-051aa8f7583c",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-09T10:41:29.429Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "processing"
+    },
+    "f06498b90989b82bfad655d00f766c4c2e18dfa59efa76d60ee51fe7a7cdc934": {
+      "kind": "video",
+      "assetId": "1feda581-5507-4554-81c4-7e8a7a28f575",
+      "name": "welcome-what-security-is-about-and-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-09T10:41:45.384Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "8d636481a163915d8a13270761c24aefdccdd35f3d9e154831186c68fa3776b8": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b47b2aea-9aa8-462f-843e-b71a640eaa4c/resources/16d14318-52f2-44aa-a43c-2badfc7e93bc/welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-security-is-about-and-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-09T10:41:46.419Z",
+      "courses": [
+        "devsecops-foundations"
+      ]
+    },
+    "fc627c444bbacc8df281fd0fb3c941bc78dbeae56328b914733a3baffa3d4735": {
+      "kind": "video",
+      "assetId": "5c1aeb91-7ead-4132-b911-86845b738fc2",
+      "name": "keep-it-private-correct-and-available.mp4",
+      "at": "2026-12-09T10:42:22.189Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "c61cbe06cb6db917fb83561967d75e0c5bebc92b85bc626ee0907a9f30c8477b": {
+      "kind": "video",
+      "assetId": "d31e082b-13d5-4af3-a7f2-017e7a2b3bdb",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-09T10:43:31.650Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "processing"
+    },
+    "8e47c6f8b651a924af29ce87f8e5d522728b5672707c1c73a1762d2cbc4cc119": {
+      "kind": "video",
+      "assetId": "23c4779b-cece-4f43-92e4-b421240090dd",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-aws.mp4",
+      "at": "2026-12-09T10:44:08.362Z",
+      "courses": [
+        "ai-for-devops-aws"
+      ],
+      "status": "ready"
+    },
+    "bb32528bd12a426114ab1560363ea58a0981f69f733f70c815045fac83c1845e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/7e3884c7-8566-4ddb-8d9a-475c7cb8b6aa/welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
+      "at": "2026-12-09T10:44:09.890Z",
+      "courses": [
+        "ai-for-devops-aws"
+      ]
+    },
+    "22622475246abed4e2fbe5ac6e66ae24c3f37e0dfe0a941872825cefb552f3de": {
+      "kind": "video",
+      "assetId": "737fa613-9aa3-47f1-9bc0-5137f82afcea",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-09T10:46:40.144Z",
+      "courses": [
+        "ai-for-devops-aws"
+      ],
+      "status": "processing"
+    },
+    "c52a5570c348d1178b7c75b8c619c6904009cb2448a9abb660e5623e6a36c735": {
+      "kind": "video",
+      "assetId": "88f3bcc3-dedd-4e4d-9486-75b64c9e6a9d",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-azure.mp4",
+      "at": "2026-12-09T10:47:19.822Z",
+      "courses": [
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "38212a4e12ba211f497aab45d011efeea871cdb42527d479e7bb74eaaa216383": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b9cb84d1-52e8-4188-a797-9488d0154b67/resources/fed8c60e-70ad-4c7b-b4e2-c9f28db5a250/welcome-what-youll-build-in-ai-for-devops-on-azure-slides.pdf",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-azure-slides.pdf",
+      "at": "2026-12-09T10:47:21.134Z",
+      "courses": [
+        "ai-for-devops-azure"
+      ]
+    },
+    "9c25672b4b9a3f74f833748694b685ae04b6ce57d822325ac5fc3907b700f33f": {
+      "kind": "video",
+      "assetId": "cd24f52d-83a7-4102-bb00-113d060a6568",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-09T10:50:06.696Z",
+      "courses": [
+        "ai-for-devops-azure"
+      ],
+      "status": "processing"
+    },
+    "5764298c158b24ec9c33c4567f8e8653b750b4ba16752989f446219e93a59947": {
+      "kind": "video",
+      "assetId": "5307233a-f601-491e-ba79-e69759b92cdb",
+      "name": "prompt-risks-and-amazon-bedrock-prompt-management.mp4",
+      "at": "2026-12-09T10:51:58.511Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
     }
   }
 }

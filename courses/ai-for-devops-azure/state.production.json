@@ -279,6 +279,24 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b9cb84d1-52e8-4188-a797-9488d0154b67/resources/60518918-9912-468a-9c9d-971e82e8ce65/deploy-your-first-model-in-microsoft-foundry-lab.zip",
       "name": "deploy-your-first-model-in-microsoft-foundry-lab.zip",
       "at": "2026-12-09T03:21:03.156Z"
+    },
+    "c52a5570c348d1178b7c75b8c619c6904009cb2448a9abb660e5623e6a36c735": {
+      "kind": "video",
+      "assetId": "88f3bcc3-dedd-4e4d-9486-75b64c9e6a9d",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-azure.mp4",
+      "at": "2026-12-09T10:47:19.812Z"
+    },
+    "38212a4e12ba211f497aab45d011efeea871cdb42527d479e7bb74eaaa216383": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b9cb84d1-52e8-4188-a797-9488d0154b67/resources/fed8c60e-70ad-4c7b-b4e2-c9f28db5a250/welcome-what-youll-build-in-ai-for-devops-on-azure-slides.pdf",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-azure-slides.pdf",
+      "at": "2026-12-09T10:47:21.124Z"
+    },
+    "9c25672b4b9a3f74f833748694b685ae04b6ce57d822325ac5fc3907b700f33f": {
+      "kind": "video",
+      "assetId": "cd24f52d-83a7-4102-bb00-113d060a6568",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-09T10:50:06.687Z"
     }
   },
   "courseId": "b9cb84d1-52e8-4188-a797-9488d0154b67",
@@ -372,7 +390,9 @@
     "934628c4-d121-484c-bbb6-044bc80100ce": "44867a3bf6df9e715eb980945feee54f0c9b8473bbc9e11c486b17618817dae2",
     "2bb9929a-adce-4efd-a76c-d115792fc224": "0691e99285508ad42da4583833d5138a0bccba8548f1b215e163b1313dbecdfa",
     "f3cb6691-2a3d-4603-b2d1-4a7e7ec52ba6": "7211622770103977e56f210fc071270ff92672bf0f7595543a4fee0c6345ca8a",
-    "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d"
+    "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d",
+    "88f3bcc3-dedd-4e4d-9486-75b64c9e6a9d": "a9ff362df62c39e7311f47e14e4ce590ff72092e4c943d8008f4d26c2171799f",
+    "86b4cbbd-916d-4f70-a15c-196820b0e8d0": "04cf347701a1a117486f56019b351a15aa04e5b916846aaa6a9a396ccc058869"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -454,7 +474,7 @@
     "26-llmops/05-llmops-05-project1b-production-ready#labs": "326fac90a6bcc39a311fa43d4eb0dce45dce5ed56e6dc4525a95d3582257f05c",
     "26-llmops/06-llmops-06-prompt-versions#slides": "ea977d59ddea23b0aa245dd5b064aa64064df5f25252cac06249ffdf21a82bce",
     "26-llmops/06-llmops-06-prompt-versions#labs": "1d39545d4bb554bf97a59ae6c6f62f9ddb862ad7fb75f95db86d7f8ad2e0a029",
-    "25-ai-devops-azure/00-intro-ai-for-devops-azure#slides": "988ccfe34caa606002816ed59bb6615531423f41465da5c17442549356f960f9",
+    "25-ai-devops-azure/00-intro-ai-for-devops-azure#slides": "38212a4e12ba211f497aab45d011efeea871cdb42527d479e7bb74eaaa216383",
     "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "725846fae60b8a436c7842a62acb15b7e731af4c9071d82a037fcef385b80eac",
     "26-llmops/07-llmops-07-evaluation-promptfoo#labs": "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986",
     "26-llmops/08-llmops-08-eval-gate-github-actions#slides": "1432339f1d67916ee637b3a3fa4d9cd2367688370933b3c13b66fb2e109fee1a",

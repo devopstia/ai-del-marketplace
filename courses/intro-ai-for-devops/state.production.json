@@ -385,6 +385,24 @@
       "assetId": "96fae129-8817-4123-88d2-87e17b7860db",
       "name": "your-next-step-in-ai-powered-devops.mp4",
       "at": "2026-12-09T02:47:25.912Z"
+    },
+    "e5e94c4fa5b8eeff0a24a05ef192477b8e24dc48f587767d6dd6d4dc3a32fd02": {
+      "kind": "video",
+      "assetId": "a8f71e7e-f22d-47ce-94c1-b94c8adbcb1f",
+      "name": "welcome-what-youll-learn-in-introduction-to-ai-for-devops.mp4",
+      "at": "2026-12-09T10:40:57.218Z"
+    },
+    "8e0f8bf56c6d2d0cfd89159969e8e67832b0cb96684e9a10f844fea339cb1443": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e9cdf994-15c0-44ff-aeda-445d012b9bad/resources/45d732a8-d501-4d9e-9164-4793c5d8b38d/welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
+      "name": "welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
+      "at": "2026-12-09T10:40:58.171Z"
+    },
+    "fe34964e8c7b87e7d79fa93db2271bbfda3da903eacc0b5b650fd3c38f64f72d": {
+      "kind": "video",
+      "assetId": "00a2b809-184b-4ece-b81e-051aa8f7583c",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-09T10:41:29.419Z"
     }
   },
   "courseId": "e9cdf994-15c0-44ff-aeda-445d012b9bad",
@@ -412,7 +430,9 @@
     "b9bdd209-5265-4880-b33d-6475232c5cb3": "c7fe3cb6787ca21c4721a79efd3f41ff5e4f5e6acca1198a1d49660dcd6038e3",
     "57d289fb-58a1-4f25-b2ed-b4e80dff3328": "484c11f2ad56d5bbc6c7e4e6dc022b80577b92a16dd417bf0f8e4de5ee208f59",
     "297f5dd6-9ca9-4ac4-bfb1-155baa69b1b7": "29cbbfabe31866c37281f9fd3d52bc7874f0e0ab4f0fbdc11a91d6e7a7e42984",
-    "96fae129-8817-4123-88d2-87e17b7860db": "c9705efce4ffe93dc0f074ba5a58795bfcb95e448bbe27aa376bdbbc0dd155a7"
+    "96fae129-8817-4123-88d2-87e17b7860db": "c9705efce4ffe93dc0f074ba5a58795bfcb95e448bbe27aa376bdbbc0dd155a7",
+    "a8f71e7e-f22d-47ce-94c1-b94c8adbcb1f": "ea2fd351dc17e547bcfcc4ba2677b306164f9022463f4766d5219c1e0db6d78d",
+    "86b4cbbd-916d-4f70-a15c-196820b0e8d0": "04cf347701a1a117486f56019b351a15aa04e5b916846aaa6a9a396ccc058869"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -433,7 +453,7 @@
     "23-intro-ai-devops/99-ai-next-step-recommendation#slides": "370dcdeee19eee0c17419adaccbeec697027a0579889963ab542aeacbbe78837",
     "26-llmops/03-llmops-03-why-llmops#slides": "6b2c6e5b0df9d502da42350b445018e7e41db8b64dcf4d9e2f8a05eea59952ca",
     "26-llmops/03-llmops-03-why-llmops#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503",
-    "23-intro-ai-devops/00-intro-ai-for-devops#slides": "4c2a395139abd863b34cac81469a0cff7672c4267279b0507a6d5a9dc76ca456"
+    "23-intro-ai-devops/00-intro-ai-for-devops#slides": "8e0f8bf56c6d2d0cfd89159969e8e67832b0cb96684e9a10f844fea339cb1443"
   },
   "quizFiles": {
     "01-before-ai/01-computers-before-ai": "f8e05c94bc7905cbc0ceaa4d41b1c11941831aa4d9b8eff1d8cba6dfb6ff515f",

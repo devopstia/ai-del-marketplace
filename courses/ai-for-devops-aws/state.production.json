@@ -759,6 +759,24 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/637450af-9f01-415f-b117-55d968c9e097/prompt-versions-pin-compare-promote-and-roll-back-lab.zip",
       "name": "prompt-versions-pin-compare-promote-and-roll-back-lab.zip",
       "at": "2026-12-09T03:20:21.621Z"
+    },
+    "8e47c6f8b651a924af29ce87f8e5d522728b5672707c1c73a1762d2cbc4cc119": {
+      "kind": "video",
+      "assetId": "23c4779b-cece-4f43-92e4-b421240090dd",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-aws.mp4",
+      "at": "2026-12-09T10:44:08.337Z"
+    },
+    "bb32528bd12a426114ab1560363ea58a0981f69f733f70c815045fac83c1845e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/7e3884c7-8566-4ddb-8d9a-475c7cb8b6aa/welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
+      "name": "welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
+      "at": "2026-12-09T10:44:09.876Z"
+    },
+    "22622475246abed4e2fbe5ac6e66ae24c3f37e0dfe0a941872825cefb552f3de": {
+      "kind": "video",
+      "assetId": "737fa613-9aa3-47f1-9bc0-5137f82afcea",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-09T10:46:40.126Z"
     }
   },
   "courseId": "b2375ce8-a6ef-480f-8ff2-8972362afb6e",
@@ -855,7 +873,9 @@
     "934628c4-d121-484c-bbb6-044bc80100ce": "44867a3bf6df9e715eb980945feee54f0c9b8473bbc9e11c486b17618817dae2",
     "2bb9929a-adce-4efd-a76c-d115792fc224": "0691e99285508ad42da4583833d5138a0bccba8548f1b215e163b1313dbecdfa",
     "f3cb6691-2a3d-4603-b2d1-4a7e7ec52ba6": "7211622770103977e56f210fc071270ff92672bf0f7595543a4fee0c6345ca8a",
-    "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d"
+    "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d",
+    "23c4779b-cece-4f43-92e4-b421240090dd": "6019b797c4ace978acfe79ef6a2aa4a954e5b5a4971a6490469bc2feff91fc6d",
+    "86b4cbbd-916d-4f70-a15c-196820b0e8d0": "04cf347701a1a117486f56019b351a15aa04e5b916846aaa6a9a396ccc058869"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -929,7 +949,7 @@
     "08-ai-production/21-r8-managed-or-self-hosted#slides": "e38d41a6ea21418d2b7a914ac0013be6ce15c1ff65abcb3c3cde45511e670f31",
     "02-ai-foundations/12-tm12-operating-securing#slides": "4f2de30a6b640a739ed1336f69d6fa0610d85e530adc49bbbae4f30d0f3e4993",
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
-    "24-ai-devops-aws/00-intro-ai-for-devops-aws#slides": "26657409ce5c30835c6274e590a6e3f8dcdfe1c61f7cbc1f544c0b921e64ad42",
+    "24-ai-devops-aws/00-intro-ai-for-devops-aws#slides": "bb32528bd12a426114ab1560363ea58a0981f69f733f70c815045fac83c1845e",
     "26-llmops/02-llmops-02-lifecycle#slides": "c138a6ab6d7b3be97434bdc1a3c911fcaa73867b267608f81c04c486073bb01d",
     "26-llmops/02-llmops-02-lifecycle#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503",
     "26-llmops/04-llmops-04-project1-ollama-app#slides": "a34e2a79ae702b1be79f8a34096d1ee3530fa0f7e796020d58af3a919802dc95",
