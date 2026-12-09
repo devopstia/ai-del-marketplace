@@ -11024,7 +11024,8 @@
       "courses": [
         "devsecops-azure",
         "devsecops-aws-beginners",
-        "devsecops-azure-beginners"
+        "devsecops-azure-beginners",
+        "devsecops-aws"
       ],
       "status": "ready"
     },
@@ -11064,6 +11065,51 @@
         "bash-python-automation-masterclass",
         "observability-sre-masterclass"
       ]
+    },
+    "95fdfa9e160e10ff6b0668ce5c1c5c8506a19a8fd1d9c3e0ea6923f70387a402": {
+      "kind": "video",
+      "assetId": "9521b906-3b7d-49b9-8bad-579b3711a3c9",
+      "name": "cve-cwe-cvss-epss-and-kev-prioritising-what-matters.mp4",
+      "at": "2026-12-09T06:46:44.884Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-aws-beginners",
+        "devsecops-azure",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "f3b94aeeb7db903f34153cb690e7279c090fe84bbc25d2396f652bb2bc44c526": {
+      "kind": "video",
+      "assetId": "2276ea56-85d5-47ae-a341-8b380d8866ed",
+      "name": "pki-root-and-intermediate-cas-chains-csrs-and-sans.mp4",
+      "at": "2026-12-09T06:47:28.725Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "773bf697eb726646821f2c52de27a6688e086f319fec16fa49dc3720e891a8f4": {
+      "kind": "video",
+      "assetId": "473c304e-f717-4086-b237-6d571f5c7b79",
+      "name": "choosing-ai-tools-for-security-work-cloud-or-local-and-your-data.mp4",
+      "at": "2026-12-09T06:48:02.538Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "f6fcb6afee6d12b4bf8c9114995624d9a7e36f8ac1ad8ee142d8279f5ee93be8": {
+      "kind": "video",
+      "assetId": "feef3739-ad59-49da-99f3-cdaed864559a",
+      "name": "dns-and-ingress-security.mp4",
+      "at": "2026-12-09T06:50:10.610Z",
+      "courses": [
+        "devsecops-azure"
+      ],
+      "status": "ready"
     }
   }
 }

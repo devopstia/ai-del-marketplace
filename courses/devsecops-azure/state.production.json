@@ -410,6 +410,12 @@
       "assetId": "7257b444-443a-496f-841c-aa3d20e23a23",
       "name": "sast-dast-sca-iac-and-secret-scanning-which-finds-what.mp4",
       "at": "2026-12-09T06:25:40.076Z"
+    },
+    "f6fcb6afee6d12b4bf8c9114995624d9a7e36f8ac1ad8ee142d8279f5ee93be8": {
+      "kind": "video",
+      "assetId": "feef3739-ad59-49da-99f3-cdaed864559a",
+      "name": "dns-and-ingress-security.mp4",
+      "at": "2026-12-09T06:50:10.605Z"
     }
   },
   "courseId": "fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1",
@@ -507,7 +513,11 @@
     "c72dc0f2-d026-4da2-990c-91d984db0d3a": "908e81a92d35f36996838cd3cba337c02f5d26cd29e7caec57722fac3f006658",
     "7257b444-443a-496f-841c-aa3d20e23a23": "3d74235149a93d63346c4e8d0fc0cfeb2f3df97e530b7f64fe01aafe8884d01f",
     "a192916c-c822-4496-b5de-663e50943f9b": "843ecb19a64a9a66b509adb2d5e3c5129e6fabfd1de15b977903067c25c4939b",
-    "d8fec9e1-3f92-49d4-94ed-9f9890789e1a": "f45eeb22896923827a0575925049cfadc5a73cb1ba0821618da9049fecadaa90"
+    "d8fec9e1-3f92-49d4-94ed-9f9890789e1a": "f45eeb22896923827a0575925049cfadc5a73cb1ba0821618da9049fecadaa90",
+    "9521b906-3b7d-49b9-8bad-579b3711a3c9": "1dc89b560d7486be5d422af37de1f48cc11ebadc34d653c311d33e7d1d5c4bc3",
+    "2276ea56-85d5-47ae-a341-8b380d8866ed": "d545f2d4327637c5746d1cc37c7c5bccde27f2a1b26182b546b836c98a86c4e1",
+    "feef3739-ad59-49da-99f3-cdaed864559a": "2a74bbbe0b17c731edb8dc1049265be5b28ff7e00af0b07e507e1367ca0bbe90",
+    "473c304e-f717-4086-b237-6d571f5c7b79": "f64b71cdaef214e2a1ed5652e09a3a37af75e2d93745ada1f1d93d048761b4ad"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
