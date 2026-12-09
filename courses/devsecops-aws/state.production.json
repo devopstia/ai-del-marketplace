@@ -1358,6 +1358,24 @@
       "assetId": "5d8fe5b2-165d-4137-b261-20d92cd8e508",
       "name": "ai-assisted-secure-code-review-proved-by-tests.mp4",
       "at": "2026-12-09T05:21:16.740Z"
+    },
+    "06682a70e04064212b17b44d69dda01412738b7e8c0434420537e7c2be1fa1bd": {
+      "kind": "video",
+      "assetId": "4709f92d-ab31-463f-9b0e-fe7b99ec486a",
+      "name": "set-up-your-lab-docker-vs-code-kind-and-your-ai-assistant.mp4",
+      "at": "2026-12-09T05:56:18.193Z"
+    },
+    "079440d3952fcdfffc663f4674fc1d137704ca49aabc03481448302e3aea6b64": {
+      "kind": "video",
+      "assetId": "576cb39f-e44a-4c4e-856d-7d22f4e5fd15",
+      "name": "draw-shopstacks-data-flows-and-trust-boundaries.mp4",
+      "at": "2026-12-09T05:56:51.086Z"
+    },
+    "911add607702ddff86b74339ff24f3fdca7bdcac7ac9bbf4c8eae0b1418d3d9a": {
+      "kind": "video",
+      "assetId": "5f56aeb3-ab29-4e89-a33b-9818339c4031",
+      "name": "broken-access-control-and-idor.mp4",
+      "at": "2026-12-09T05:57:21.801Z"
     }
   },
   "courseId": "2c46ad54-474e-428c-978e-7b095fe0118c",
@@ -1450,7 +1468,10 @@
     "409fe470-2f5b-47bd-9c8b-11b7e8129145": "dacc3f5a83d56a13482d284fef1b7a2af6cb4ac1c9630e7bef24fe68e23707d7",
     "46944ad9-679f-41b8-ab67-10c45df21d25": "ddb1d7d93f4d6ba0840343aac7b49d587e5314164eb13284b4f1c5ae7fa733f5",
     "a7445ddc-2738-40da-9bc6-da87d29352f3": "7b1baa0b630b3d06851f287b2f20dfb7478ec1b9bef3285410ca668b643a1b78",
-    "5d8fe5b2-165d-4137-b261-20d92cd8e508": "230899a687565ce97d6d30b5cd25c8bb5085277fa987663bb8f33e33f3ece539"
+    "5d8fe5b2-165d-4137-b261-20d92cd8e508": "230899a687565ce97d6d30b5cd25c8bb5085277fa987663bb8f33e33f3ece539",
+    "4709f92d-ab31-463f-9b0e-fe7b99ec486a": "ed56fba294ebd3f9666b6f3bc7471dc0cabe74436084213ecaacc08340d03957",
+    "576cb39f-e44a-4c4e-856d-7d22f4e5fd15": "8bc266d6196fa28b5298e18fa0daeed095c0e46c92a7bc9a25fb0700662dbe7b",
+    "5f56aeb3-ab29-4e89-a33b-9818339c4031": "3790ef08e4cb6b2f09aa7a9b834d5e0e7927a75765c4e179cce532def538aea8"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
