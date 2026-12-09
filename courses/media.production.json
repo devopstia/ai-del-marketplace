@@ -12088,6 +12088,40 @@
         "devsecops-aws",
         "devsecops-azure"
       ]
+    },
+    "90bb8ead46c2c22c370661fe356c86c69355b448a320cc0e72740d9573406ea6": {
+      "kind": "video",
+      "assetId": "a07df404-ec0d-4ead-bbd0-fa921dbdf3fe",
+      "name": "set-up-the-lab-docker-ollama-langfuse-prometheus-and-grafana.mp4",
+      "at": "2026-12-09T19:33:56.594Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ],
+      "status": "ready"
+    },
+    "15dc710bb74565c7bfcda4901e5a4803264f94a93255f5dcde0e186c50145367": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/82554e08-0569-478f-92de-04aafa91c9b3/set-up-the-lab-docker-ollama-langfuse-prometheus-and-grafana-slides.pdf",
+      "name": "set-up-the-lab-docker-ollama-langfuse-prometheus-and-grafana-slides.pdf",
+      "at": "2026-12-09T19:33:58.132Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ]
+    },
+    "69290a417f9a38dc53857cac8653b2b3bfd49741ee9bfdac2080a09fad3facbc": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/4538634d-65f6-4b4a-9670-4aa6b97dc83e/set-up-the-lab-docker-ollama-langfuse-prometheus-and-grafana-lab.zip",
+      "name": "set-up-the-lab-docker-ollama-langfuse-prometheus-and-grafana-lab.zip",
+      "at": "2026-12-09T19:33:58.415Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ]
     }
   }
 }

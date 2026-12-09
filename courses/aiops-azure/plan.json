@@ -88,8 +88,7 @@
           "folder": "43-aiops-shared/02-aio-lab-setup",
           "title": "Set up the lab: Docker, Ollama, Langfuse, Prometheus and Grafana",
           "summary": "Install and verify the local stack on Windows (WSL2), macOS or Linux, with a VM alternative. Every service healthy; budget cap and .env set, never committed.",
-          "short": "Set up the lab",
-          "planned": true
+          "short": "Set up the lab"
         },
         {
           "folder": "43-aiops-shared/03-aio-ops-scorecard",
