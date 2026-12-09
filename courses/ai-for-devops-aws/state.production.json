@@ -854,7 +854,8 @@
     "35c7024c-ecda-406c-b553-f41278e1686e": "4b952aef741b1c9c52d9dbee931c699d2a9cfd34123432f0f4bb0d0a086160a1",
     "934628c4-d121-484c-bbb6-044bc80100ce": "44867a3bf6df9e715eb980945feee54f0c9b8473bbc9e11c486b17618817dae2",
     "2bb9929a-adce-4efd-a76c-d115792fc224": "0691e99285508ad42da4583833d5138a0bccba8548f1b215e163b1313dbecdfa",
-    "f3cb6691-2a3d-4603-b2d1-4a7e7ec52ba6": "7211622770103977e56f210fc071270ff92672bf0f7595543a4fee0c6345ca8a"
+    "f3cb6691-2a3d-4603-b2d1-4a7e7ec52ba6": "7211622770103977e56f210fc071270ff92672bf0f7595543a4fee0c6345ca8a",
+    "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -943,7 +944,7 @@
     "26-llmops/08-llmops-08-eval-gate-github-actions#labs": "ae732ca6c1dcd7ce6a690b1652c209a84c11b71dc2aa60b5965e059da91402f9",
     "26-llmops/10-llmops-10-observability-langfuse-otel#slides": "ef021cda694b816b8b62f15058b35cef88a76374e4ae19d9225b8b1bafa7e796",
     "26-llmops/10-llmops-10-observability-langfuse-otel#labs": "79069cce6238f07e58ef22be9a565f82a131d013d70a8654612f6e5579e62895",
-    "16-cloud-labs/01-cloud-cli-setup-live#slides": "e0648f0af003ca367b2dff5a622331e709526b6aeef6abee882532a8626e8c32",
+    "16-cloud-labs/01-cloud-cli-setup-live#slides": "bf032d97220aa144293c0658ab110e11a10f884040a87ea31fdb684d7a999aac",
     "16-cloud-labs/01-cloud-cli-setup-live#labs": "b5af6d6adcfe151fd3b837c94197cfb6ea7b74520ab27fe659037b2b8c98a547"
   },
   "quizFiles": {
@@ -1018,7 +1019,7 @@
     "26-llmops/07-llmops-07-evaluation-promptfoo": "71d3e6ec13e3e1e7861faa09cd6bfe2f98e4db96e5b2b5ee47e95ba3a519a0e0",
     "26-llmops/08-llmops-08-eval-gate-github-actions": "582af131dc2b622e773b28104c79860470649bdf95b2fc05aa6132fac198075f",
     "26-llmops/10-llmops-10-observability-langfuse-otel": "ae6376a747009a842235cb59055f01bfed5237469f4b4b2959d4fb213b3f40db",
-    "16-cloud-labs/01-cloud-cli-setup-live": "7d1b4ba7e63343aae94002575ee6d779c58c7157f38bd0af65f7cc0173f3a930"
+    "16-cloud-labs/01-cloud-cli-setup-live": "b0c0f8391c403f0ab64544243a78cca2a7176a5587961ee8fca2cddaac7d6f32"
   },
   "assessments": {
     "module-1": "78d3a5f9-6311-4091-a98a-8d6f4ff59b08",

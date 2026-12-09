@@ -11027,6 +11027,43 @@
         "devsecops-azure-beginners"
       ],
       "status": "ready"
+    },
+    "968c9d986a1848251a0cfbeec1a3aef29b8caa7e4b054a7d2b967610386eb4e0": {
+      "kind": "video",
+      "assetId": "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3",
+      "name": "set-up-the-aws-and-azure-cli-for-the-labs.mp4",
+      "at": "2026-12-09T06:29:13.372Z",
+      "courses": [
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "cloud-engineering-aws",
+        "cloud-engineering-azure",
+        "docker-masterclass",
+        "kubernetes-masterclass",
+        "bash-python-automation-masterclass",
+        "observability-sre-masterclass"
+      ],
+      "status": "ready"
+    },
+    "bf032d97220aa144293c0658ab110e11a10f884040a87ea31fdb684d7a999aac": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e6ffc281-86a0-490e-b1af-f513629ff721/resources/36d628dd-c58f-4afb-9341-e90196e6bd96/set-up-the-aws-and-azure-cli-for-the-labs-slides.pdf",
+      "name": "set-up-the-aws-and-azure-cli-for-the-labs-slides.pdf",
+      "at": "2026-12-09T06:29:15.096Z",
+      "courses": [
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "cloud-engineering-aws",
+        "cloud-engineering-azure",
+        "docker-masterclass",
+        "kubernetes-masterclass",
+        "bash-python-automation-masterclass",
+        "observability-sre-masterclass"
+      ]
     }
   }
 }

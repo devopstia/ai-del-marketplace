@@ -148,10 +148,11 @@
     "5830c066-fdc9-4fe7-9d8b-846c45c82d49": "85bc372b2029cb85f0189427ce0e4da380baea1ea1bdcea25ac04cf73ba6a573",
     "a2d201e6-f8b2-49cb-9d50-45c46154e334": "4452ff61efeeb7fe4bdae049951dcafe6410b727a46652fe5a3b526e49ec0d85",
     "c31e16ef-b47d-41b2-b207-98d0f8a0b9a5": "570ca36494c376e6fce2ddf159de91310f472a3ca8c9055a060de8e8f3ab5963",
-    "9d6c317e-3a9c-470b-a756-479dae2280f2": "49571ef5530c394d32eef557991cdd7120b2e5bb91fa0be87700a5b61056eac6"
+    "9d6c317e-3a9c-470b-a756-479dae2280f2": "49571ef5530c394d32eef557991cdd7120b2e5bb91fa0be87700a5b61056eac6",
+    "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d"
   },
   "resources": {
-    "16-cloud-labs/01-cloud-cli-setup-live#slides": "e0648f0af003ca367b2dff5a622331e709526b6aeef6abee882532a8626e8c32",
+    "16-cloud-labs/01-cloud-cli-setup-live#slides": "bf032d97220aa144293c0658ab110e11a10f884040a87ea31fdb684d7a999aac",
     "16-cloud-labs/01-cloud-cli-setup-live#labs": "b5af6d6adcfe151fd3b837c94197cfb6ea7b74520ab27fe659037b2b8c98a547",
     "27-terraform-shared/02-tf-what-is-iac#slides": "ac3da9e74fccd32dc918c797c3d349ce2397a76f85d603130662d42c398b2de8",
     "27-terraform-shared/02-tf-what-is-iac#labs": "405aeb8eceb2c93cb618b9b117d713ec59c7c8855c5e8c2ed30bfbe680435e18",
@@ -165,7 +166,7 @@
     "40-devsecops-shared/67-dso-tls-mtls#slides": "43ca8360c0f5e2d88ebd29fc7cdb50d7209b6abd126f07a9b0da9e6dcd3185be"
   },
   "quizFiles": {
-    "16-cloud-labs/01-cloud-cli-setup-live": "7d1b4ba7e63343aae94002575ee6d779c58c7157f38bd0af65f7cc0173f3a930",
+    "16-cloud-labs/01-cloud-cli-setup-live": "b0c0f8391c403f0ab64544243a78cca2a7176a5587961ee8fca2cddaac7d6f32",
     "27-terraform-shared/02-tf-what-is-iac": "d359e6b2ec05a6f2bc8d531b4f8e0594da74ba6b21bc4c1b8da39466bdc7eeed",
     "27-terraform-shared/03-tf-iac-tools-compared": "94a637c6ab841b79ea63f6adca4ba7a4eaaad5b880be3a875861b9a418fba5f5",
     "17-cloud-ai/11-azure-ai-foundry-explained": "1698bac340ce00ab4f1597e84813b1f084debe0ed55ea6ce4b97e5c5096920bd",

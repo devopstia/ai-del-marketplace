@@ -157,7 +157,8 @@
     "0a40c06b-3d37-4f65-bff6-42f470f582ac": "12265de0c16e9338083fcd04a4c96bc1b9638b0e04c847d641b19d62c3fa30d1",
     "f930e783-7d10-4ca4-a3ea-d780b5dff445": "8f31416155f61c0bb6675cc1f4cca19c7211f054ac94d744357a0911ff2c3edd",
     "34a90826-6b1d-4c86-be1b-253a2efd3b2a": "9512f43ce89bc866c4b776bfc88d8f01948bbc3b25e394751b196d392c12f45b",
-    "6c342c9f-0534-40fc-b149-8f60908e8d2c": "185c7d496a2848a4ca24f4ad96282f3500f0b41b843a520e8388e9cb44f40464"
+    "6c342c9f-0534-40fc-b149-8f60908e8d2c": "185c7d496a2848a4ca24f4ad96282f3500f0b41b843a520e8388e9cb44f40464",
+    "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d"
   },
   "resources": {
     "28-k9s/02-k9s-02-interface#slides": "505dc77c1230edd8de565b63533871a57f609abe29dd28bf919858c9df9b977d",
@@ -168,7 +169,7 @@
     "28-k9s/03-k9s-03-navigation#labs": "fbb7230448b79efb0f188feb01ed8c259c4b5635c7123644fe1df27410b69746",
     "28-k9s/03-k9s-03-navigation#extra:K9s Resource Navigation (PDF, A4)": "5785ae9462a1261122e424aabf2f5906d82810c35b5ea04d8b941051085d4a43",
     "28-k9s/03-k9s-03-navigation#extra:K9s Resource Navigation (PDF, Letter)": "be2103939ccf8223f5e79a66e95ebbb4ac62a2b6b4d4bbf0e8864b1c602101b4",
-    "16-cloud-labs/01-cloud-cli-setup-live#slides": "e0648f0af003ca367b2dff5a622331e709526b6aeef6abee882532a8626e8c32",
+    "16-cloud-labs/01-cloud-cli-setup-live#slides": "bf032d97220aa144293c0658ab110e11a10f884040a87ea31fdb684d7a999aac",
     "16-cloud-labs/01-cloud-cli-setup-live#labs": "b5af6d6adcfe151fd3b837c94197cfb6ea7b74520ab27fe659037b2b8c98a547",
     "26-llmops/04-llmops-04-project1-ollama-app#slides": "a34e2a79ae702b1be79f8a34096d1ee3530fa0f7e796020d58af3a919802dc95",
     "26-llmops/04-llmops-04-project1-ollama-app#labs": "335e49aa0ea3e2e9b55f130a4acbcf49628999dce9ab95dca9facc588babd7b2",
@@ -185,7 +186,7 @@
   "quizFiles": {
     "28-k9s/02-k9s-02-interface": "e4b41378b66b6e3d5bd57feb1768543762322ecd36416fa246407023b6b90efa",
     "28-k9s/03-k9s-03-navigation": "3197f935c7b246103c48db9968051f735093c2dc30a8cb1591925c35b1dc39ce",
-    "16-cloud-labs/01-cloud-cli-setup-live": "7d1b4ba7e63343aae94002575ee6d779c58c7157f38bd0af65f7cc0173f3a930",
+    "16-cloud-labs/01-cloud-cli-setup-live": "b0c0f8391c403f0ab64544243a78cca2a7176a5587961ee8fca2cddaac7d6f32",
     "26-llmops/04-llmops-04-project1-ollama-app": "ab06e924b8e1c14d1f726f721549b700d59b357c4bae2f83759ed675219daaa8",
     "21-claude-code/03-cc2-claude-folder-live": "51f9dc24d9fc83a32dd44616075ed6ba3d37b8a67deb270d66a88dd8bd022396",
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",

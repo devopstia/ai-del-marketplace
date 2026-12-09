@@ -146,10 +146,11 @@
     "ce2a1d2f-acd2-47dd-97f7-2da9178f20ad": "646b0e726740859fa4021afe0a2d19fcdaf7c54d5d512172bc88174b8e1222be",
     "951f5b37-6b2f-4bc3-8093-6806cb3bbfe8": "96e2771c9ebc329163fbc494369d0b99de74961fccb2297299d4bcaf9693f41d",
     "a1dfef14-4fda-4836-ade9-d69e37c83ba4": "f42b103d27b90b8350fa5f950e2ce98484d4b208b9e4c7849fde51116e1ae850",
-    "34a90826-6b1d-4c86-be1b-253a2efd3b2a": "9512f43ce89bc866c4b776bfc88d8f01948bbc3b25e394751b196d392c12f45b"
+    "34a90826-6b1d-4c86-be1b-253a2efd3b2a": "9512f43ce89bc866c4b776bfc88d8f01948bbc3b25e394751b196d392c12f45b",
+    "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d"
   },
   "resources": {
-    "16-cloud-labs/01-cloud-cli-setup-live#slides": "e0648f0af003ca367b2dff5a622331e709526b6aeef6abee882532a8626e8c32",
+    "16-cloud-labs/01-cloud-cli-setup-live#slides": "bf032d97220aa144293c0658ab110e11a10f884040a87ea31fdb684d7a999aac",
     "16-cloud-labs/01-cloud-cli-setup-live#labs": "b5af6d6adcfe151fd3b837c94197cfb6ea7b74520ab27fe659037b2b8c98a547",
     "26-llmops/04-llmops-04-project1-ollama-app#slides": "a34e2a79ae702b1be79f8a34096d1ee3530fa0f7e796020d58af3a919802dc95",
     "26-llmops/04-llmops-04-project1-ollama-app#labs": "335e49aa0ea3e2e9b55f130a4acbcf49628999dce9ab95dca9facc588babd7b2",
@@ -161,7 +162,7 @@
     "40-devsecops-shared/44-dso-hadolint#labs": "29c7ad0d36f9878775e18c5be9b3f08a1fc371e6a087af89ab44fa09084be978"
   },
   "quizFiles": {
-    "16-cloud-labs/01-cloud-cli-setup-live": "7d1b4ba7e63343aae94002575ee6d779c58c7157f38bd0af65f7cc0173f3a930",
+    "16-cloud-labs/01-cloud-cli-setup-live": "b0c0f8391c403f0ab64544243a78cca2a7176a5587961ee8fca2cddaac7d6f32",
     "26-llmops/04-llmops-04-project1-ollama-app": "ab06e924b8e1c14d1f726f721549b700d59b357c4bae2f83759ed675219daaa8",
     "16-cloud-labs/06-rag-stack-live": "fea21d74e0d7bbd35311ee222e9497dd0dd805ff71af13d2c4b1a4ea3e6986cf",
     "16-cloud-labs/10-s2-docker-skill-agents-live": "501bd8f1800738f46e5503ceefefdda303bbfd058c792417898030a36e773b46",

@@ -164,10 +164,11 @@
     "e2c255fe-737a-4409-9760-d099a4674e56": "f610e8853493c0c39fd1278f37caeb7b6fc602cb7872004485c0c00e6933d84d",
     "203c1225-1dc7-4149-aa4e-b92212e89490": "039e2d2717b7b0bfb5eb307ccdd9b33ff621c411b9f3e672b74ce600e19333d3",
     "6c1f8eee-e8e2-4dd4-a9bd-d521ec2ccd62": "b3c84287cb5db59954449ceaa22bc5dedc4569ec962bb631b1f88cbf16ab30d1",
-    "1a75c8e8-2474-4e1a-932b-a73b7f535a40": "95af06aa2acec8df62626a370a0388f08bc3a917e9e5c866306d0ea10cfcb312"
+    "1a75c8e8-2474-4e1a-932b-a73b7f535a40": "95af06aa2acec8df62626a370a0388f08bc3a917e9e5c866306d0ea10cfcb312",
+    "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d"
   },
   "resources": {
-    "16-cloud-labs/01-cloud-cli-setup-live#slides": "e0648f0af003ca367b2dff5a622331e709526b6aeef6abee882532a8626e8c32",
+    "16-cloud-labs/01-cloud-cli-setup-live#slides": "bf032d97220aa144293c0658ab110e11a10f884040a87ea31fdb684d7a999aac",
     "16-cloud-labs/01-cloud-cli-setup-live#labs": "b5af6d6adcfe151fd3b837c94197cfb6ea7b74520ab27fe659037b2b8c98a547",
     "27-terraform-shared/02-tf-what-is-iac#slides": "ac3da9e74fccd32dc918c797c3d349ce2397a76f85d603130662d42c398b2de8",
     "27-terraform-shared/02-tf-what-is-iac#labs": "405aeb8eceb2c93cb618b9b117d713ec59c7c8855c5e8c2ed30bfbe680435e18",
@@ -182,7 +183,7 @@
     "41-devsecops-aws/12-dsa-sm-vs-ps#slides": "046a0306f947936cfab27fdf834f47bca2905fc96305d14ea0b66dc48dec0079"
   },
   "quizFiles": {
-    "16-cloud-labs/01-cloud-cli-setup-live": "7d1b4ba7e63343aae94002575ee6d779c58c7157f38bd0af65f7cc0173f3a930",
+    "16-cloud-labs/01-cloud-cli-setup-live": "b0c0f8391c403f0ab64544243a78cca2a7176a5587961ee8fca2cddaac7d6f32",
     "27-terraform-shared/02-tf-what-is-iac": "d359e6b2ec05a6f2bc8d531b4f8e0594da74ba6b21bc4c1b8da39466bdc7eeed",
     "27-terraform-shared/03-tf-iac-tools-compared": "94a637c6ab841b79ea63f6adca4ba7a4eaaad5b880be3a875861b9a418fba5f5",
     "17-cloud-ai/04-amazon-bedrock-explained": "43eb2badf53597b8966b8de8da92e388cda1003bccb146998b1e0db59b714a21",

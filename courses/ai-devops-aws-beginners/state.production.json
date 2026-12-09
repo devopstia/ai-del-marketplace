@@ -103,6 +103,18 @@
       "assetId": "2c9ce7c3-55ae-4597-846a-975ac17e10f0",
       "name": "write-instruction-files-for-a-coding-agent-live.mp4",
       "at": "2026-12-09T02:28:01.588Z"
+    },
+    "968c9d986a1848251a0cfbeec1a3aef29b8caa7e4b054a7d2b967610386eb4e0": {
+      "kind": "video",
+      "assetId": "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3",
+      "name": "set-up-the-aws-and-azure-cli-for-the-labs.mp4",
+      "at": "2026-12-09T06:29:13.365Z"
+    },
+    "bf032d97220aa144293c0658ab110e11a10f884040a87ea31fdb684d7a999aac": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e6ffc281-86a0-490e-b1af-f513629ff721/resources/36d628dd-c58f-4afb-9341-e90196e6bd96/set-up-the-aws-and-azure-cli-for-the-labs-slides.pdf",
+      "name": "set-up-the-aws-and-azure-cli-for-the-labs-slides.pdf",
+      "at": "2026-12-09T06:29:15.087Z"
     }
   },
   "courseId": "e6ffc281-86a0-490e-b1af-f513629ff721",
@@ -131,7 +143,8 @@
     "f930e783-7d10-4ca4-a3ea-d780b5dff445": "8f31416155f61c0bb6675cc1f4cca19c7211f054ac94d744357a0911ff2c3edd",
     "ef12de0a-b799-4f4e-bc08-50b61d7f9928": "daa096faaa44a2175d7e1a18e6c11bca4e5ca3a59292d5bd97bedb1b68db8664",
     "537a9d5f-317e-4a28-9588-584100aac2c7": "ee1260a9364132cd58ffa944ddfb7cd7ee978b3d39f103af9220ed260809317f",
-    "2c9ce7c3-55ae-4597-846a-975ac17e10f0": "58bb4225d1a9d8f01fedce7e7e9c40073e2f3fc63a26e5dbb0c34699f7be8753"
+    "2c9ce7c3-55ae-4597-846a-975ac17e10f0": "58bb4225d1a9d8f01fedce7e7e9c40073e2f3fc63a26e5dbb0c34699f7be8753",
+    "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -151,7 +164,7 @@
     "17-cloud-ai/01-aws-ai-services-map#slides": "32a484a0c63793bbb4742431e2f6c0905ddda96bb6db4be028947dd6459cece2",
     "17-cloud-ai/03-choosing-ai-service#slides": "0f9c47dc31969bf8eaec479bba5f994a86c088b21cfffbf124f8f31bf07d7f2b",
     "17-cloud-ai/04-amazon-bedrock-explained#slides": "6fba676ae5eab915078115193dae54130141dc91b4c1b25d2e003a5aeda6f96f",
-    "16-cloud-labs/01-cloud-cli-setup-live#slides": "e0648f0af003ca367b2dff5a622331e709526b6aeef6abee882532a8626e8c32",
+    "16-cloud-labs/01-cloud-cli-setup-live#slides": "bf032d97220aa144293c0658ab110e11a10f884040a87ea31fdb684d7a999aac",
     "16-cloud-labs/01-cloud-cli-setup-live#labs": "b5af6d6adcfe151fd3b837c94197cfb6ea7b74520ab27fe659037b2b8c98a547",
     "16-cloud-labs/04-bedrock-chatbot-live#slides": "18493ecd25a73915a5f4e9e9400679543b2167a5a647e92e183dd450175c1466",
     "16-cloud-labs/04-bedrock-chatbot-live#labs": "871bac1694932b57dcd1a88918ada2d0d79429313926ce34d7af6f8c3c2e12e6",
@@ -174,7 +187,7 @@
     "17-cloud-ai/01-aws-ai-services-map": "2445c614e5cd4656895ecb55629d8376027bba269398e6bbf28ab31b1edbfed5",
     "17-cloud-ai/03-choosing-ai-service": "90f0eed183d0b1e8c1d2e47ae68e987bb2133452e9c1346f5387bab9fb86b662",
     "17-cloud-ai/04-amazon-bedrock-explained": "43eb2badf53597b8966b8de8da92e388cda1003bccb146998b1e0db59b714a21",
-    "16-cloud-labs/01-cloud-cli-setup-live": "7d1b4ba7e63343aae94002575ee6d779c58c7157f38bd0af65f7cc0173f3a930",
+    "16-cloud-labs/01-cloud-cli-setup-live": "b0c0f8391c403f0ab64544243a78cca2a7176a5587961ee8fca2cddaac7d6f32",
     "16-cloud-labs/04-bedrock-chatbot-live": "86f09b782e80a161f419cc6b61de32234f6b758af558a242915c322a1ef1f3f6",
     "100-beginner-courses/ai-devops-aws/00-welcome": "4e1709238f03398338e9d04d958fadb5e3c12b5f27b40a55d5d4aa36ff4b0f64",
     "100-beginner-courses/ai-devops-aws/99-continue-learning": "e053e73d34941db283e39b7faf0816055da78db91c0f7e92eed8284accfba92f"
