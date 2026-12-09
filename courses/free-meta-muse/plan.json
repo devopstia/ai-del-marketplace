@@ -7,7 +7,7 @@
   "course": {
     "title": "Meta Muse Explained: The Personal Agent and the Models",
     "subtitle": "What Meta's Muse is: the personal agent that acts for you and the model family behind it. Try it, stay in control, and choose the right assistant. Free, about 55 minutes.",
-    "description": "What Meta's Muse is: the personal agent that acts for you and the model family behind it. Try it, stay in control, and choose the right assistant. Free, about 55 minutes.\n\n## Why this course\n- **Short and free:** 10 short videos, every click shown and every word explained.\n- **No paid subscription needed:** every step uses the free plan; anything paid is labelled and optional.\n- **Quizzes with the answers explained**, so you know what stuck.\n- **A clear next step:** the last lesson points to AI Agents & MCP Explained, then AI for DevOps on AWS or Azure, with in-depth explanations, hands-on demonstrations, practical labs and real-world projects.\n\n## Who it's for\nAnyone curious about Meta's new AI: everyday Facebook, Instagram and WhatsApp users and professionals choosing an assistant.",
+    "description": "What Meta's Muse is: the personal agent that acts for you and the model family behind it. Try it, stay in control, and choose the right assistant. Free, about 55 minutes.\n\n## Why this course\n- **Short and free:** 10 short videos, every click shown and every word explained.\n- **No paid subscription needed:** every step uses the free plan; anything paid is labelled and optional.\n- **Quizzes with the answers explained**, so you know what stuck.\n- **A clear next step:** the last lesson points to Use AI Safely, Talk to AI and How AI Works (all free), with in-depth explanations, hands-on demonstrations, practical labs and real-world projects.\n\n## Who it's for\nAnyone curious about Meta's new AI: everyday Facebook, Instagram and WhatsApp users and professionals choosing an assistant.",
     "level": "beginner",
     "language": "en",
     "categorySlug": "ai-foundations",
@@ -109,7 +109,7 @@
         {
           "folder": "98-free-meta-muse/99-fmu-continue-learning",
           "title": "Continue learning: from agents you use to agents you build",
-          "summary": "A recap, then the next step: AI Agents & MCP Explained (free), then AI for DevOps on AWS or Azure.",
+          "summary": "A recap, then the next step: Use AI Safely, Talk to AI and How AI Works (all free); AI Agents & MCP Explained for the curious.",
           "short": "Continue learning",
           "planned": true
         }
@@ -133,18 +133,18 @@
   },
   "related": [
     {
-      "course": "free-agents-mcp",
-      "reason": "Free: how AI agents think, act and use tools",
+      "course": "aie-2-safety",
+      "reason": "Free: use AI safely: privacy, scams and checking answers",
+      "label": "next"
+    },
+    {
+      "course": "aie-3-everyday-requests",
+      "reason": "Free: everyday requests that work",
       "label": "next"
     },
     {
       "course": "free-how-ai-works",
       "reason": "Free: understand how the AI behind these tools works",
-      "label": "next"
-    },
-    {
-      "course": "ai-for-devops-aws",
-      "reason": "Next step: from using AI tools to building real AI systems on AWS",
       "label": "next"
     }
   ]

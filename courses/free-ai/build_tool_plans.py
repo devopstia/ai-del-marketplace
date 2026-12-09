@@ -153,7 +153,7 @@ COURSES = [
                      "Set permissions and approvals so an agent never acts without you",
                      "Explain what open models are and choose between Muse, ChatGPT, Gemini and Claude"],
          req=["A free Muse account (phone number or e-mail, or your Meta account), 18 or over: Muse needs an adult (18+) account", "The Muse app (iPhone, Android, Mac), muse.ai in a web browser, or WhatsApp", "Muse is available in a growing list of countries (including the US, Canada, the UK, the EU, Australia and Singapore); where it isn't yet, follow the agent lessons by watching"],
-         related=[AGENTS, HOW, AWS], paid="AI Agents & MCP Explained, then AI for DevOps on AWS or Azure",
+         related=[("aie-2-safety", "Free: use AI safely: privacy, scams and checking answers"), ("aie-3-everyday-requests", "Free: everyday requests that work"), HOW], paid="Use AI Safely, Talk to AI and How AI Works (all free)",
          sections=[("What Muse is", [
              ("00", "welcome", "Welcome: what you'll be able to do", "A short tour of the course: the agent, the models, staying in control.", "Welcome"),
              ("01", "two-things", "One name, two things: the Muse agent and the Muse models", "Animated: the models are the brain, the agent is the helper that uses it to act.", "Two things"),
@@ -166,7 +166,7 @@ COURSES = [
              ("Choosing well", [
              ("07", "open-models", "Open models: what Muse Glimmer and Muse Spark Open mean for you", "What open weights means and why companies run models themselves; nothing to install.", "Open models"),
              ("08", "choose-assistant", "Muse, ChatGPT, Gemini or Claude: choosing the right assistant", "The same three tasks side by side, with the check date on screen.", "Choosing"),
-             ("99", "continue-learning", "Continue learning: from agents you use to agents you build", "A recap, then the next step: AI Agents & MCP Explained (free), then AI for DevOps on AWS or Azure.", "Continue learning")])]),
+             ("99", "continue-learning", "Continue learning: from agents you use to agents you build", "A recap, then the next step: Use AI Safely, Talk to AI and How AI Works (all free); AI Agents & MCP Explained for the curious.", "Continue learning")])]),
     dict(slug="free-local-ai", top="99-free-local-ai", prefix="flo", cover="blueprint-local-ai", wave=3, level="beginner",
          title="Run AI on Your Own Computer: Free, Private and Offline",
          subtitle="Run free AI models on your own laptop with LM Studio and Ollama: private, offline, no account. Pick a model your computer can handle and chat with your documents. Free, about 60 minutes.",
