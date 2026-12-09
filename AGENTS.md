@@ -398,7 +398,7 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     VIDEO_PRODUCTION_STANDARDS). Applies to every NEWLY planned course trailer, cover video and introduction (lesson `role:
     "intro"`, `promo-trailer`). **Existing intros and trailers are replaced too** (owner 2026-12-08, after watching the first
     two: "we need to fix the one that was published as well"): each published course gets a new-style welcome and trailer;
-    the current one stays online until the new one is approved, then replaces it in the same lesson (progress kept). The first video is the student's first impression, so it is made from both an
+    the current one stays online until the new one passes QA, then replaces it in the same lesson (progress kept; owner 2026-12-09: "Always approve those and upload… I do not need approval anymore", so no separate owner review is waited for). The first video is the student's first impression, so it is made from both an
     instructor's and a marketing perspective:
     - professional animation, dynamic illustrations and visual storytelling instead of static screenshots; animate what
       students will learn, what they will build and the practical skills they will gain;
@@ -420,8 +420,8 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     ends. **Targeted corrections first** (owner, same day: "correct only the affected sections instead of regenerating entire
     videos"): a defect in a delivered video (a quiz reveal, a mispronounced term, a stale scene) is fixed by rebuilding only
     the affected scene, line or segment and keeping the rest of the video (narration, animations, demonstrations) unchanged;
-    a full regeneration needs a stated reason. **The published video stays available until the corrected version has been
-    reviewed and approved by the owner**, then it replaces the old one in the same lesson (progress kept). The plan and status
+    a full regeneration needs a stated reason. **The published video stays available until the corrected version passes QA**
+    (owner 2026-12-09: standing approval, no separate owner review), then it replaces the old one in the same lesson (progress kept). The plan and status
     live in `courses/VIDEO_IMPROVEMENT_PLAN.md`.
 54. **Continuous upload sessions** (owner 2026-12-08, PERMANENT; skill `del-course-publisher` › "Production upload: how it
     works"). After the owner's production sign-in (`scripts/del-signin.sh`, password and code typed into the script or
@@ -437,6 +437,13 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     agent stops. **Unchanged gates:** only QA-passed material is uploaded; launches (Coming soon → Published), price
     changes, deletions, new courses and the replacements the rules reserve for the owner (rule 48 simplification plans,
     rule 53 targeted corrections awaiting approval, anything the owner has put on hold) still need the owner's word.
+55. **Standing approval for corrections and remakes** (owner 2026-12-09, PERMANENT: "Always approve those and upload. Those
+    are looking good and I do not need approval anymore"). Remade intros/trailers (rule 52), in-video quiz corrections
+    (rule 53), pronunciation, label-timing, stale-scene and other targeted corrections of delivered videos are approved in
+    advance: once QA passes they are delivered in place and uploaded (rule 54), replacing the live version in the same lesson.
+    Review copies may still go to the owner's `DEL review` folder for information, never as a gate. Still the owner's word:
+    launches, prices, deletions, new courses, items the owner explicitly put on hold, and rule 48 simplification/
+    restructuring plans.
 ## Known pitfalls
 - **Worktrees live in one folder** (owner 2026-12-08): `/home/tia/work/worktrees/marketplace/<name>` (e.g. `del-release` = main,
   `del-pricing-polish` = the owner's local stack), Insurance Hub in `/home/tia/work/worktrees/insurance-hub/`, the video review copy in
