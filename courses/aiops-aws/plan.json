@@ -242,6 +242,13 @@
           "planned": true
         },
         {
+          "folder": "44-aiops-aws/01a-aia-quota-alarm-drill",
+          "title": "A Bedrock quota alarm and a throttling drill",
+          "summary": "Create a CloudWatch alarm at 80% of the quota in the console, run a throttling drill (fails without retries, succeeds with them), clean up, then the same alarm with Terraform (optional) and destroy.",
+          "short": "Quota alarm drill",
+          "planned": true
+        },
+        {
           "folder": "44-aiops-aws/02-aia-prompt-management",
           "title": "Prompt management and evaluations in Amazon Bedrock",
           "summary": "Version prompts and run managed evaluations. Two prompt versions evaluated in the console and by API.",
