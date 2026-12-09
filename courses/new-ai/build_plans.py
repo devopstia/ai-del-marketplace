@@ -93,14 +93,14 @@ COURSES = [
     dict(slug="python-for-ai", top="102-python-for-ai", prefix="pya", cover="blueprint-python-for-ai", category="ai-foundations", level="beginner", price=2999,
          title="Python for AI from Zero: Your First AI Scripts, APIs and Data",
          subtitle="Learn Python from your very first line in a free browser notebook, then use it to read files, analyse data and call an AI model. No experience needed.",
-         who="Career changers and complete beginners heading into AI or DevOps. You have never written code; a computer with a browser and a free Google account are enough (18+ for Colab's AI features).",
+         who="Career changers and complete beginners heading into AI or DevOps. You have never written code; a computer with a browser and a free Google account are enough. You must be 18 or older (required by Google's Gemini API terms).",
          objectives=["Write and run Python in Google Colab, with nothing to install",
                      "Use variables, lists, dictionaries, loops and functions with confidence",
                      "Read CSV and text files and analyse them with pandas",
                      "Call an AI model from Python with a free Gemini API key kept secret",
                      "Build three small real projects: a document summariser, a feedback sorter and a chat assistant",
                      "Set up Python and VS Code on your own computer"],
-         req=["No coding experience needed", "A computer with a web browser", "A free Google account (18+ for Colab's AI features)"],
+         req=["No coding experience needed", "A computer with a web browser", "A free Google account; you must be 18 or older (required by Google's Gemini API terms)"],
          related=[INTRO, HOW, AWS], paid="Introduction to AI for DevOps, then AI for DevOps on AWS or Azure",
          sections=[
             ("Your first lines of Python", [

@@ -7,7 +7,7 @@
   "course": {
     "title": "Python for AI from Zero: Your First AI Scripts, APIs and Data",
     "subtitle": "Learn Python from your very first line in a free browser notebook, then use it to read files, analyse data and call an AI model. No experience needed.",
-    "description": "Learn Python from your very first line in a free browser notebook, then use it to read files, analyse data and call an AI model. No experience needed.\n\n## Why this course\n- **30 lessons in a learning order**, every step shown on screen and every term explained.\n- **Free tools wherever possible:** anything paid is labelled, with its cost, before you need it.\n- **Quizzes with every answer explained**, slides for every lesson and hands-on projects.\n- **A clear next step:** the last lesson points to Introduction to AI for DevOps, then AI for DevOps on AWS or Azure.\n\n## Who it's for\nCareer changers and complete beginners heading into AI or DevOps. You have never written code; a computer with a browser and a free Google account are enough (18+ for Colab's AI features).",
+    "description": "Learn Python from your very first line in a free browser notebook, then use it to read files, analyse data and call an AI model. No experience needed.\n\n## Why this course\n- **30 lessons in a learning order**, every step shown on screen and every term explained.\n- **Free tools wherever possible:** anything paid is labelled, with its cost, before you need it.\n- **Quizzes with every answer explained**, slides for every lesson and hands-on projects.\n- **A clear next step:** the last lesson points to Introduction to AI for DevOps, then AI for DevOps on AWS or Azure.\n\n## Who it's for\nCareer changers and complete beginners heading into AI or DevOps. You have never written code; a computer with a browser and a free Google account are enough. You must be 18 or older (required by Google's Gemini API terms).",
     "level": "beginner",
     "language": "en",
     "categorySlug": "ai-foundations",
@@ -24,7 +24,7 @@
     "requirements": [
       "No coding experience needed",
       "A computer with a web browser",
-      "A free Google account (18+ for Colab's AI features)"
+      "A free Google account; you must be 18 or older (required by Google's Gemini API terms)"
     ],
     "priceCents": 2999,
     "comingSoon": true
