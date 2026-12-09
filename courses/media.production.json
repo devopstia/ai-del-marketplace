@@ -12122,6 +12122,45 @@
         "aiops-azure",
         "llmops-beginners"
       ]
+    },
+    "65b6b90fc6606aa42a2124a396a3b0114cff4e8c71b74202bc6a5b1b3944cf7d": {
+      "kind": "video",
+      "assetId": "b6a29ae0-d24f-4238-82a3-6fb88d4e0e8b",
+      "name": "the-llm-application-lifecycle-why-testing-becomes-evaluation.mp4",
+      "at": "2026-12-09T19:42:13.308Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "free-ai-in-production",
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ],
+      "status": "ready"
+    },
+    "f734db980abf64ed5810a9021c8e8a8d8a4ba6e30ea6d52ee20b87a147240e0e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/cff8992b-b209-4db0-b253-f6fa60479a1d/the-llm-application-lifecycle-why-testing-becomes-evaluation-slides.pdf",
+      "name": "the-llm-application-lifecycle-why-testing-becomes-evaluation-slides.pdf",
+      "at": "2026-12-09T19:42:14.632Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "free-ai-in-production",
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ]
+    },
+    "d161842f5fad1a383cdae958eb689e9ec34633f2807f75e8a98aa5b00450c6fe": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/6f9c8cec-48f2-4051-a5f7-086a04035dff/llm-evaluation-explained-golden-sets-llm-as-judge-and-hallucination-tests-slides.pdf",
+      "name": "llm-evaluation-explained-golden-sets-llm-as-judge-and-hallucination-tests-slides.pdf",
+      "at": "2026-12-09T19:42:20.589Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ]
     }
   }
 }

@@ -73,11 +73,12 @@
     "b41cc0ae-406c-4a0b-a317-fe1b20434241": "a6fddc7d63ab405cd552a1294c5849d6e409418d9b93d508acd0c435012defc8",
     "297f5dd6-9ca9-4ac4-bfb1-155baa69b1b7": "29cbbfabe31866c37281f9fd3d52bc7874f0e0ab4f0fbdc11a91d6e7a7e42984",
     "42e58d12-8fd8-4e59-b1d6-81555fc99b3c": "f67e8d5166e1f3eb45ad0eb9f544e17d023639a556806aa3471a2d7a7edfb324",
-    "2e63c052-4837-4d52-8fdc-85df49ba6838": "1d75445d5335763f7b1e0b337de36b86c4e5637e3dbe76b59fd643400614edae"
+    "2e63c052-4837-4d52-8fdc-85df49ba6838": "1d75445d5335763f7b1e0b337de36b86c4e5637e3dbe76b59fd643400614edae",
+    "b6a29ae0-d24f-4238-82a3-6fb88d4e0e8b": "cdd96b8eed1e9630cf2915ad3d9b4a7235684855fc3e6db00874083ead969231"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
-    "26-llmops/02-llmops-02-lifecycle#slides": "c138a6ab6d7b3be97434bdc1a3c911fcaa73867b267608f81c04c486073bb01d",
+    "26-llmops/02-llmops-02-lifecycle#slides": "f734db980abf64ed5810a9021c8e8a8d8a4ba6e30ea6d52ee20b87a147240e0e",
     "26-llmops/02-llmops-02-lifecycle#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503",
     "26-llmops/03-llmops-03-why-llmops#slides": "6b2c6e5b0df9d502da42350b445018e7e41db8b64dcf4d9e2f8a05eea59952ca",
     "26-llmops/03-llmops-03-why-llmops#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503",
@@ -92,7 +93,7 @@
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
-    "26-llmops/02-llmops-02-lifecycle": "cda8cabad64c684656d48032c88dbfd3716773452a1685e6789632576c0f0949",
+    "26-llmops/02-llmops-02-lifecycle": "3d07f2b3088c20507bdf42a68a9aeae686f5fcb9a2e664e51c5990241a43138f",
     "26-llmops/03-llmops-03-why-llmops": "dcff36f74ae10eac0008ee87d79b7f2d42c438ae080d225a90becf65fba9e796",
     "08-ai-production/19-r1-llmops-day-to-day": "c4e1a7a31ab96744c627e27f8d6ea27b12ce8268e73cf2abb2655a77d5fb577e",
     "08-ai-production/21-r8-managed-or-self-hosted": "987696f5dc3f755f573b838ba8e27d9ba82a9c6f9ba88a12e2ad3cd99dcdbc6d",

@@ -399,7 +399,8 @@
     "4c1a8f7f-33ae-4609-9c1b-f821f6667bc1": "9a00724fdf49ca517c520c7b1ae9620b6faf18137c1177da4bb0d05510608dd3",
     "636943bc-5d46-4a27-b827-b93d1d100ff8": "bda24039dd4a0fe1ffaff3487303a2fbcbc406546328eed8109e840432531a4b",
     "2b651197-6dc0-4619-bd04-5af8c2df8913": "1d0fdd089446f17b0e66e4196c428aa9803b0834a1724ec905baf86f8af47061",
-    "bfe8ddfb-d86a-469c-b559-9cf8ccb13363": "6dd9462bcc39956b0f6eff659be295e8a72da1f69ddcec184541bd2dcef43dee"
+    "bfe8ddfb-d86a-469c-b559-9cf8ccb13363": "6dd9462bcc39956b0f6eff659be295e8a72da1f69ddcec184541bd2dcef43dee",
+    "b6a29ae0-d24f-4238-82a3-6fb88d4e0e8b": "cdd96b8eed1e9630cf2915ad3d9b4a7235684855fc3e6db00874083ead969231"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -473,7 +474,7 @@
     "08-ai-production/21-r8-managed-or-self-hosted#slides": "e38d41a6ea21418d2b7a914ac0013be6ce15c1ff65abcb3c3cde45511e670f31",
     "02-ai-foundations/12-tm12-operating-securing#slides": "4f2de30a6b640a739ed1336f69d6fa0610d85e530adc49bbbae4f30d0f3e4993",
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
-    "26-llmops/02-llmops-02-lifecycle#slides": "c138a6ab6d7b3be97434bdc1a3c911fcaa73867b267608f81c04c486073bb01d",
+    "26-llmops/02-llmops-02-lifecycle#slides": "f734db980abf64ed5810a9021c8e8a8d8a4ba6e30ea6d52ee20b87a147240e0e",
     "26-llmops/02-llmops-02-lifecycle#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503",
     "26-llmops/04-llmops-04-project1-ollama-app#slides": "a34e2a79ae702b1be79f8a34096d1ee3530fa0f7e796020d58af3a919802dc95",
     "26-llmops/04-llmops-04-project1-ollama-app#labs": "335e49aa0ea3e2e9b55f130a4acbcf49628999dce9ab95dca9facc588babd7b2",
@@ -482,7 +483,7 @@
     "26-llmops/06-llmops-06-prompt-versions#slides": "ea977d59ddea23b0aa245dd5b064aa64064df5f25252cac06249ffdf21a82bce",
     "26-llmops/06-llmops-06-prompt-versions#labs": "1d39545d4bb554bf97a59ae6c6f62f9ddb862ad7fb75f95db86d7f8ad2e0a029",
     "25-ai-devops-azure/00-intro-ai-for-devops-azure#slides": "38212a4e12ba211f497aab45d011efeea871cdb42527d479e7bb74eaaa216383",
-    "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "725846fae60b8a436c7842a62acb15b7e731af4c9071d82a037fcef385b80eac",
+    "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "d161842f5fad1a383cdae958eb689e9ec34633f2807f75e8a98aa5b00450c6fe",
     "26-llmops/07-llmops-07-evaluation-promptfoo#labs": "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986",
     "26-llmops/08-llmops-08-eval-gate-github-actions#slides": "1432339f1d67916ee637b3a3fa4d9cd2367688370933b3c13b66fb2e109fee1a",
     "26-llmops/08-llmops-08-eval-gate-github-actions#labs": "ae732ca6c1dcd7ce6a690b1652c209a84c11b71dc2aa60b5965e059da91402f9",
@@ -556,7 +557,7 @@
     "assessment:module-12": "3d623e724b5859464b4689ee9abe66b0e2c8ede5b287dc8e0b8d5d543803213f",
     "assessment:module-13": "ee6dd22e35adbcfee86ae3fcd0bd6e78c6c250b0cdd006cd1ee33376dcb8ccbc",
     "assessment:final": "f61fbe477c358aef5c7df6657a4e3b2b2cbc34fea1bc468111c248d5697eaedb",
-    "26-llmops/02-llmops-02-lifecycle": "cda8cabad64c684656d48032c88dbfd3716773452a1685e6789632576c0f0949",
+    "26-llmops/02-llmops-02-lifecycle": "3d07f2b3088c20507bdf42a68a9aeae686f5fcb9a2e664e51c5990241a43138f",
     "26-llmops/04-llmops-04-project1-ollama-app": "ab06e924b8e1c14d1f726f721549b700d59b357c4bae2f83759ed675219daaa8",
     "26-llmops/05-llmops-05-project1b-production-ready": "74869bb34cd979aeb9288ffc507a3ca890a4d54900220f5cbecb01da15582bbd",
     "26-llmops/06-llmops-06-prompt-versions": "a08ffd42b6079f4c1da06bfe8de8d3ecdc94cc84042612c39e2d30eecbce082e",
