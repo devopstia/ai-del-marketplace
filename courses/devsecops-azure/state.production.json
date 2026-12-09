@@ -416,6 +416,12 @@
       "assetId": "feef3739-ad59-49da-99f3-cdaed864559a",
       "name": "dns-and-ingress-security.mp4",
       "at": "2026-12-09T06:50:10.605Z"
+    },
+    "acadf99c59dcc7ff5083af4586229465ec2efae0a2ef9bc3018c35cff7274d64": {
+      "kind": "video",
+      "assetId": "452546ed-9249-40ef-bee7-73ebc35421ff",
+      "name": "shared-responsibility-on-azure.mp4",
+      "at": "2026-12-09T07:19:44.444Z"
     }
   },
   "courseId": "fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1",
@@ -517,7 +523,12 @@
     "9521b906-3b7d-49b9-8bad-579b3711a3c9": "1dc89b560d7486be5d422af37de1f48cc11ebadc34d653c311d33e7d1d5c4bc3",
     "2276ea56-85d5-47ae-a341-8b380d8866ed": "d545f2d4327637c5746d1cc37c7c5bccde27f2a1b26182b546b836c98a86c4e1",
     "feef3739-ad59-49da-99f3-cdaed864559a": "2a74bbbe0b17c731edb8dc1049265be5b28ff7e00af0b07e507e1367ca0bbe90",
-    "473c304e-f717-4086-b237-6d571f5c7b79": "f64b71cdaef214e2a1ed5652e09a3a37af75e2d93745ada1f1d93d048761b4ad"
+    "473c304e-f717-4086-b237-6d571f5c7b79": "f64b71cdaef214e2a1ed5652e09a3a37af75e2d93745ada1f1d93d048761b4ad",
+    "6c33a0be-564a-4c8a-8bf4-ae04142bfb19": "f96442ae4a184f59d4f7805036f0bd827b0e932848360556ea68e9751a2bb629",
+    "df7c6343-ac26-46ef-b1f6-bd5b436367dc": "a104242d863edfad7a53c7b3189527c1da2d64fc83995011c9dd505218f36766",
+    "452546ed-9249-40ef-bee7-73ebc35421ff": "b9946fb3c7566a708ecf3534e6a122455d2a65a683a335c95c15588c5f7a6008",
+    "4f7eb2d3-b863-490a-a5aa-5db82f696699": "6a85907bf477cf247d014dcc186dfe3cb47adff942fd34392207ff6794356991",
+    "a5519100-456e-430a-9dfa-9c69ede9ea28": "6d79406ffe4a808aa3ac5a7b0ef22d30632ba3ccf362edb2466df96d03768c02"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",

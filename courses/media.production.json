@@ -11107,6 +11107,74 @@
       "name": "dns-and-ingress-security.mp4",
       "at": "2026-12-09T06:50:10.610Z",
       "courses": [
+        "devsecops-azure",
+        "devsecops-aws"
+      ],
+      "status": "ready"
+    },
+    "e96ee0a5faaad39d118d7267da14110cf88d804c6d2c06559dc23bdefc1ca15b": {
+      "kind": "video",
+      "assetId": "3a4a3648-0434-4dea-bee2-8ed953eca9a7",
+      "name": "sagemaker-ai-for-devops-engineers-pipelines-registry-model-monitor.mp4",
+      "at": "2026-12-09T07:15:28.689Z",
+      "courses": [
+        "aiops-aws"
+      ],
+      "status": "ready"
+    },
+    "93e52f292aa4dfd975708bbf0f60943aaf90b18025f287d4f71d0e58e8c74c5c": {
+      "kind": "video",
+      "assetId": "6c33a0be-564a-4c8a-8bf4-ae04142bfb19",
+      "name": "the-security-debt-scoreboard-every-scanner-one-number.mp4",
+      "at": "2026-12-09T07:16:35.019Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-aws-beginners",
+        "devsecops-azure",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "b0bedbc6c04c7c3a105421547f7abb6380bb8f1f697dd2ba0dc75e7f2c7935b0": {
+      "kind": "video",
+      "assetId": "4f7eb2d3-b863-490a-a5aa-5db82f696699",
+      "name": "production-architecture-ha-auto-unseal-and-kubernetes-auth.mp4",
+      "at": "2026-12-09T07:17:11.962Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "5ad2b0aa1b20bb2bf2d0485d654482b0988a39fb73e48e3b0c68d59815fa61c6": {
+      "kind": "video",
+      "assetId": "a5519100-456e-430a-9dfa-9c69ede9ea28",
+      "name": "audit-logging-node-and-control-plane-security-upgrades.mp4",
+      "at": "2026-12-09T07:17:35.496Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "ea03c07aa2bf7512837b617e8130bf5a068412270b7bd273a17e51309dc1f91d": {
+      "kind": "video",
+      "assetId": "df7c6343-ac26-46ef-b1f6-bd5b436367dc",
+      "name": "cia-defence-in-depth-and-zero-trust-in-a-real-system.mp4",
+      "at": "2026-12-09T07:18:29.832Z",
+      "courses": [
+        "devsecops-aws-beginners",
+        "devsecops-azure",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "acadf99c59dcc7ff5083af4586229465ec2efae0a2ef9bc3018c35cff7274d64": {
+      "kind": "video",
+      "assetId": "452546ed-9249-40ef-bee7-73ebc35421ff",
+      "name": "shared-responsibility-on-azure.mp4",
+      "at": "2026-12-09T07:19:44.452Z",
+      "courses": [
         "devsecops-azure"
       ],
       "status": "ready"
