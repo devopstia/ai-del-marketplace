@@ -173,6 +173,12 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30/resources/b56738f5-f700-4d21-866d-a279dfeebf86/which-free-assistant-the-big-ones-compared-simply-slides.pdf",
       "name": "which-free-assistant-the-big-ones-compared-simply-slides.pdf",
       "at": "2026-12-08T17:51:56.187Z"
+    },
+    "f46382df04dcf6fa4246e8f479e0d587fd22f6b5da9d8eb81ddcb0034196b880": {
+      "kind": "video",
+      "assetId": "f4ce4491-f078-4065-87a4-0988327b81fa",
+      "name": "which-free-assistant-the-big-ones-compared-simply.mp4",
+      "at": "2026-12-09T17:34:51.098Z"
     }
   },
   "courseId": "b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30",
@@ -187,7 +193,8 @@
     "e291dc2b-7a2d-41a3-83d7-3c8743fcdab6": "37ea27a994a36a30dddfc4134ca1288490626bce8b72ed485d69d26cc621da07",
     "4733cb66-f8f5-441f-a0bf-608503c41980": "8475365a92b1090900413251f80d5911eb17a4ebc5aa3fc7d1fef4f24fa55e21",
     "f6c70410-b89c-4ed8-83a5-b17c4a445d55": "8c44da0eba2b09c0833ef4e71eeca2f7f9983375ab51ac7602bbf1a65fb45fe3",
-    "d6e15868-100e-400a-948a-dee84e08be0c": "aa68e9b7576029369714ad4e9a87855f63753bd2a0ac1753b16d5b8c6d17bd6a"
+    "d6e15868-100e-400a-948a-dee84e08be0c": "aa68e9b7576029369714ad4e9a87855f63753bd2a0ac1753b16d5b8c6d17bd6a",
+    "f4ce4491-f078-4065-87a4-0988327b81fa": "aa68e9b7576029369714ad4e9a87855f63753bd2a0ac1753b16d5b8c6d17bd6a"
   },
   "resources": {
     "34-aie-3-everyday-requests/02-two-people-same-ai#slides": "76f8fdea9340da9c92c9cceff413cd9854de47858e11d18ee1ba9755b2a8df37",

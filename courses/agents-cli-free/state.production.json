@@ -14,8 +14,32 @@
     "50-agents-cli-free/07-acf-website-with-agent": "b9df59f3-0b29-443b-9757-33475ed12940",
     "50-agents-cli-free/08-acf-next-steps": "429157e6-d543-4cf8-b035-5723844c3796"
   },
-  "quizzes": {},
+  "quizzes": {
+    "50-agents-cli-free/06-acf-master-and-sub-agents": "6ed59236-8dde-4391-85c3-2f2b23d76898"
+  },
   "articles": {},
-  "files": {},
-  "courseId": "9bc5d226-01e0-40d6-b551-f4a91f34ad49"
+  "files": {
+    "bd54bb1061fbbe75c3606a8fa4b5a3898a2809c4fe0ff6be4f70f3deda40e2c8": {
+      "kind": "video",
+      "assetId": "d0390156-68ad-4f0f-9fff-1425b240f439",
+      "name": "master-agents-and-sub-agents-explained.mp4",
+      "at": "2026-12-09T17:26:37.536Z"
+    },
+    "d0c4c40c925e396535963a12a9293173d57945e5d03f216309c5089d60286d8d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/1f3e4400-b45a-42b3-8078-e1344725ef99/master-agents-and-sub-agents-explained-slides.pdf",
+      "name": "master-agents-and-sub-agents-explained-slides.pdf",
+      "at": "2026-12-09T17:26:38.811Z"
+    }
+  },
+  "courseId": "9bc5d226-01e0-40d6-b551-f4a91f34ad49",
+  "captions": {
+    "d0390156-68ad-4f0f-9fff-1425b240f439": "51df1ecb854bd9de8019f6b4a47deaacf29596e484da0e4726d6456a05a0d75d"
+  },
+  "resources": {
+    "50-agents-cli-free/06-acf-master-and-sub-agents#slides": "d0c4c40c925e396535963a12a9293173d57945e5d03f216309c5089d60286d8d"
+  },
+  "quizFiles": {
+    "50-agents-cli-free/06-acf-master-and-sub-agents": "5be38f8819983d79204eae0608693a97cd23d379e880d4a0a14be7acdf8698d9"
+  }
 }

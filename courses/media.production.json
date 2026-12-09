@@ -8199,7 +8199,8 @@
       "name": "shared-responsibility-on-azure-slides.pdf",
       "at": "2026-12-06T13:22:08.562Z",
       "courses": [
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-azure-beginners"
       ]
     },
     "d64b5c43893ff1d156dd44642845618f857b329644effb9104c1a7fd663a9959": {
@@ -8396,7 +8397,8 @@
       "name": "conditional-access-mfa-and-privileged-access-for-people.mp4",
       "at": "2026-12-07T09:53:23.748Z",
       "courses": [
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -8406,7 +8408,8 @@
       "name": "conditional-access-mfa-and-privileged-access-for-people-slides.pdf",
       "at": "2026-12-07T09:53:25.217Z",
       "courses": [
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-azure-beginners"
       ]
     },
     "f913f4b26624c042fd3942cc21cfecedfa616bae33fae48741120d983c5df30c": {
@@ -8415,7 +8418,8 @@
       "name": "key-vault-secrets-keys-and-certificates.mp4",
       "at": "2026-12-07T09:53:57.332Z",
       "courses": [
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -8425,7 +8429,8 @@
       "name": "key-vault-secrets-keys-and-certificates-slides.pdf",
       "at": "2026-12-07T09:53:59.183Z",
       "courses": [
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-azure-beginners"
       ]
     },
     "8a1a27bf28763f498184344eb789cc49b836955b99db6b33b8e47de9f6872020": {
@@ -11180,7 +11185,8 @@
       "name": "shared-responsibility-on-azure.mp4",
       "at": "2026-12-09T07:19:44.452Z",
       "courses": [
-        "devsecops-azure"
+        "devsecops-azure",
+        "devsecops-azure-beginners"
       ],
       "status": "ready"
     },
@@ -11741,6 +11747,286 @@
       "courses": [
         "terraform-aws",
         "terraform-azure"
+      ]
+    },
+    "bd54bb1061fbbe75c3606a8fa4b5a3898a2809c4fe0ff6be4f70f3deda40e2c8": {
+      "kind": "video",
+      "assetId": "d0390156-68ad-4f0f-9fff-1425b240f439",
+      "name": "master-agents-and-sub-agents-explained.mp4",
+      "at": "2026-12-09T17:26:37.542Z",
+      "courses": [
+        "agents-cli-free"
+      ],
+      "status": "ready"
+    },
+    "d0c4c40c925e396535963a12a9293173d57945e5d03f216309c5089d60286d8d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/1f3e4400-b45a-42b3-8078-e1344725ef99/master-agents-and-sub-agents-explained-slides.pdf",
+      "name": "master-agents-and-sub-agents-explained-slides.pdf",
+      "at": "2026-12-09T17:26:38.820Z",
+      "courses": [
+        "agents-cli-free"
+      ]
+    },
+    "1b17610327e077b40a8f8c53055df3c841b7e4f96bc26eaee3526cac400f8c08": {
+      "kind": "video",
+      "assetId": "59ed616e-72b3-47bd-9775-738551b6a714",
+      "name": "continue-learning-ai-for-devops-on-aws-from-fundamentals-to-production.mp4",
+      "at": "2026-12-09T17:27:14.202Z",
+      "courses": [
+        "ai-devops-aws-beginners"
+      ],
+      "status": "ready"
+    },
+    "e94e3bb44ccc789b36f0c533f90e89a1832ff7010db9c00e0e958895cd413aaf": {
+      "kind": "video",
+      "assetId": "fda29956-c40d-4cba-8d22-570982f3a259",
+      "name": "preparing-knowledge-for-rag-parsing-chunks-and-indexing.mp4",
+      "at": "2026-12-09T17:28:16.209Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "free-rag-explained"
+      ],
+      "status": "ready"
+    },
+    "4e1a7c994f5f157abf17a5cc31d22c74041b882bf52cad7923222fca5ba84afa": {
+      "kind": "video",
+      "assetId": "c5af35ac-7fee-4c62-b45f-ef7900b4f173",
+      "name": "embeddings-and-vectors-matching-meaning-not-words.mp4",
+      "at": "2026-12-09T17:28:27.037Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "free-how-ai-works",
+        "free-rag-explained",
+        "intro-ai-for-devops",
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "61a595ac82a19ff0a172ac1c7abe3642e5713c27d04ec06f16e9e21264e6731a": {
+      "kind": "video",
+      "assetId": "1920ff06-f84f-44fc-83b7-e0658e3a9307",
+      "name": "ai-summaries-in-n8n-workflows-safely.mp4",
+      "at": "2026-12-09T17:29:36.439Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "5d9bb85bc5bba4a0e54afbe5b6b87ec83f7de643bef6f32f9552e7e501da5d51": {
+      "kind": "video",
+      "assetId": "4c1a8f7f-33ae-4609-9c1b-f821f6667bc1",
+      "name": "ai-incident-triage-ranked-hypotheses-a-human-confirms.mp4",
+      "at": "2026-12-09T17:30:27.993Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure",
+        "devsecops-aws",
+        "devsecops-azure",
+        "n8n-automation",
+        "observability-sre-masterclass"
+      ],
+      "status": "ready"
+    },
+    "87a5d717e71a963d9e2c4632b996848219876b989ba2d7829288d54ccde77ae6": {
+      "kind": "video",
+      "assetId": "636943bc-5d46-4a27-b827-b93d1d100ff8",
+      "name": "review-pull-requests-with-ai-a-human-still-decides.mp4",
+      "at": "2026-12-09T17:31:08.431Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "cicd-gitops-masterclass",
+        "devsecops-aws",
+        "devsecops-azure",
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "1f7ccc891ae233c82a029fa9abce5d4b66519cfd37329600058fd45d5d5e2af8": {
+      "kind": "video",
+      "assetId": "2b651197-6dc0-4619-bd04-5af8c2df8913",
+      "name": "project-1b-from-demo-to-production-ready-with-an-evaluation-gate.mp4",
+      "at": "2026-12-09T17:31:45.553Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ],
+      "status": "ready"
+    },
+    "b9df00439cc294dcd90396a74e18b70179aae918969175cafbade69b1aeac561": {
+      "kind": "video",
+      "assetId": "bfe8ddfb-d86a-469c-b559-9cf8ccb13363",
+      "name": "llm-evaluation-explained-golden-sets-llm-as-judge-and-hallucination-tests.mp4",
+      "at": "2026-12-09T17:32:12.173Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "f46382df04dcf6fa4246e8f479e0d587fd22f6b5da9d8eb81ddcb0034196b880": {
+      "kind": "video",
+      "assetId": "f4ce4491-f078-4065-87a4-0988327b81fa",
+      "name": "which-free-assistant-the-big-ones-compared-simply.mp4",
+      "at": "2026-12-09T17:34:51.104Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ],
+      "status": "ready"
+    },
+    "f5e83405d962ce8ac0207b25d4a467aa0dd932e0c1463f0bbe4486a457f0cee1": {
+      "kind": "video",
+      "assetId": "34e24eac-12a8-4d11-923d-f4533a25ca33",
+      "name": "meet-assistops-the-ai-system-you-will-run-in-production.mp4",
+      "at": "2026-12-09T17:35:22.457Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ],
+      "status": "ready"
+    },
+    "b6f4567b4588ee610bfc70f61439fe0f6cecb943e5351746136e8e92a7ea4fe5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/34163609-1e4b-4882-9b19-23a7abd83396/meet-assistops-the-ai-system-you-will-run-in-production-slides.pdf",
+      "name": "meet-assistops-the-ai-system-you-will-run-in-production-slides.pdf",
+      "at": "2026-12-09T17:35:23.666Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ]
+    },
+    "5163c6d85485320d3be2528631461ee1d1e5de814e33527cf5c919f549253c87": {
+      "kind": "video",
+      "assetId": "2e63c052-4837-4d52-8fdc-85df49ba6838",
+      "name": "what-llmops-is-and-why-your-next-ai-app-needs-it.mp4",
+      "at": "2026-12-09T17:35:35.725Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "free-ai-in-production",
+        "intro-ai-for-devops",
+        "llmops-beginners"
+      ],
+      "status": "ready"
+    },
+    "9a81a74b4009943c58008c08d9e7d9e8b266aa8ebcadbb05245a82a432b60110": {
+      "kind": "video",
+      "assetId": "e7df8f9d-fdf6-437c-832b-5c1e69c9139e",
+      "name": "configuration-keys-and-environments-for-ai-apps.mp4",
+      "at": "2026-12-09T17:36:05.469Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ],
+      "status": "ready"
+    },
+    "75ee086305e40fc589227c64100ee7e29d454314e390c7508bed3d2f6e038719": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/2685186f-800f-4b71-98c8-16fa534d8ff0/configuration-keys-and-environments-for-ai-apps-slides.pdf",
+      "name": "configuration-keys-and-environments-for-ai-apps-slides.pdf",
+      "at": "2026-12-09T17:36:06.800Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ]
+    },
+    "584467db4fa845ef8c5c19f8c7df8e02520314942590b372dd0f92ecfab44a31": {
+      "kind": "video",
+      "assetId": "79f0b9ef-be0b-4c5f-b5da-e4cdfdaa9e88",
+      "name": "working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input.mp4",
+      "at": "2026-12-09T17:38:01.613Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-aws-beginners",
+        "devsecops-azure",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "b6ec3bd22b29db57d18f379cfe813dbe726cd6fabf019d99cef702c5fd1b8bbf": {
+      "kind": "video",
+      "assetId": "a079de79-6a58-4a07-a195-6591a09c5bfc",
+      "name": "cia-defence-in-depth-and-zero-trust-in-a-real-system.mp4",
+      "at": "2026-12-09T17:38:16.495Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-aws-beginners",
+        "devsecops-azure",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "a16b332cfc1870ab7b879d02e904914d93185efeb3bdcabf4ecdd379b4adba6f": {
+      "kind": "video",
+      "assetId": "3feec77f-d746-444a-bb37-f6fb47336b16",
+      "name": "the-container-attack-surface.mp4",
+      "at": "2026-12-09T17:38:55.355Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "476d550f72740cce0bdc18c5f515e348d8c1db7e50a6517f8c784eb99a119767": {
+      "kind": "video",
+      "assetId": "007635e7-eca9-4a38-9424-b489aa0bff29",
+      "name": "what-gemini-notebook-is-formerly-notebooklm-and-why-it-answers-from-your-sources.mp4",
+      "at": "2026-12-09T17:42:00.319Z",
+      "courses": [
+        "free-gemini-notebook"
+      ],
+      "status": "ready"
+    },
+    "b9da128b5eabad22f7625f3d310beadb346ea9b839b2e9bbdf38006749c2e935": {
+      "kind": "video",
+      "assetId": "a32af021-af52-4be0-b948-2ab6de7ff94e",
+      "name": "one-name-two-things-the-muse-agent-and-the-muse-models.mp4",
+      "at": "2026-12-09T17:42:29.822Z",
+      "courses": [
+        "free-meta-muse"
+      ],
+      "status": "ready"
+    },
+    "63701feb2fde6d880f375c7473b5dc933ff82c991a9c455bfe7405543677aa87": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/ad3e0208-51aa-42a9-8c4c-1ca0113ba530/one-name-two-things-the-muse-agent-and-the-muse-models-slides.pdf",
+      "name": "one-name-two-things-the-muse-agent-and-the-muse-models-slides.pdf",
+      "at": "2026-12-09T17:42:30.836Z",
+      "courses": [
+        "free-meta-muse"
+      ]
+    },
+    "c0c36dd36bcd4730431353ee12f788974b10abb9e0471e9d4196fc16151d07e0": {
+      "kind": "video",
+      "assetId": "48865c08-2434-4946-bb1f-3e8458f2ccff",
+      "name": "how-a-personal-agent-works.mp4",
+      "at": "2026-12-09T17:42:42.558Z",
+      "courses": [
+        "free-meta-muse"
+      ],
+      "status": "ready"
+    },
+    "4732ace85cd5d71606440387ec2a1d976820e0a7045c52b9dcc2d367314685c7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/1cd2f22c-f4c4-4c4b-9887-7b1ae8aeb1b5/how-a-personal-agent-works-slides.pdf",
+      "name": "how-a-personal-agent-works-slides.pdf",
+      "at": "2026-12-09T17:42:43.705Z",
+      "courses": [
+        "free-meta-muse"
       ]
     }
   }

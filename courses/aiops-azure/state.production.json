@@ -252,7 +252,12 @@
     "42e58d12-8fd8-4e59-b1d6-81555fc99b3c": "f67e8d5166e1f3eb45ad0eb9f544e17d023639a556806aa3471a2d7a7edfb324",
     "771cf0bc-c70e-4ffb-b602-0a739a571156": "8b574333434d80a73d03ae0d56d54ac2e53701c82f29da3afa3df3baf157142c",
     "9c4f12c7-30eb-4191-92b0-255a49bde156": "c3fb762835bfd8f8d6af5855eb35e1a5e1ca4d5d9176e2f908ad4271655e89d2",
-    "80391e41-5d14-48d8-b9cd-6bc119bc918b": "e709051c526c029571d1f9298256b4c226eb39d4be06489eff2c53c8eb3a4d34"
+    "80391e41-5d14-48d8-b9cd-6bc119bc918b": "e709051c526c029571d1f9298256b4c226eb39d4be06489eff2c53c8eb3a4d34",
+    "34e24eac-12a8-4d11-923d-f4533a25ca33": "e709051c526c029571d1f9298256b4c226eb39d4be06489eff2c53c8eb3a4d34",
+    "2e63c052-4837-4d52-8fdc-85df49ba6838": "1d75445d5335763f7b1e0b337de36b86c4e5637e3dbe76b59fd643400614edae",
+    "2b651197-6dc0-4619-bd04-5af8c2df8913": "1d0fdd089446f17b0e66e4196c428aa9803b0834a1724ec905baf86f8af47061",
+    "e7df8f9d-fdf6-437c-832b-5c1e69c9139e": "c3fb762835bfd8f8d6af5855eb35e1a5e1ca4d5d9176e2f908ad4271655e89d2",
+    "4c1a8f7f-33ae-4609-9c1b-f821f6667bc1": "9a00724fdf49ca517c520c7b1ae9620b6faf18137c1177da4bb0d05510608dd3"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -319,9 +324,9 @@
     "43-aiops-shared/28d-aio-demo-state-memory#labs": "40203c2e089756fb60216c983774428c1049f71a48847cf6e07cc0adf1725229",
     "43-aiops-shared/30d-aio-demo-agent-registry#slides": "3be2a4c1afa5ff0a8b81519f200e979e9caf292ff9539124476fbed5d8992802",
     "43-aiops-shared/30d-aio-demo-agent-registry#labs": "1a7f7bdda299f319cfe7fcd7e4598b3b1de87d2c44468d7c0f0f91afd566ec7a",
-    "43-aiops-shared/07-aio-config-secrets#slides": "00ca46dabf255d630d4241fc34134a6abeca97656792f4a35a1e120eac4c4e2b",
+    "43-aiops-shared/07-aio-config-secrets#slides": "75ee086305e40fc589227c64100ee7e29d454314e390c7508bed3d2f6e038719",
     "43-aiops-shared/07-aio-config-secrets#labs": "a672ac0534444c1a0faef6cf74e377b04a8ec5c32d8e5f5594d0e45d77e35216",
-    "43-aiops-shared/01-aio-meet-assistops#slides": "409efded7517a6214ccbd2fba81a9268b27b4c41612a42b03364e77228b40320",
+    "43-aiops-shared/01-aio-meet-assistops#slides": "b6f4567b4588ee610bfc70f61439fe0f6cecb943e5351746136e8e92a7ea4fe5",
     "43-aiops-shared/01-aio-meet-assistops#labs": "6053f0ba39555fdb32df0bbdeafbd37553cbfa22d849cebca769325ff876d796"
   },
   "quizFiles": {
@@ -370,6 +375,6 @@
     "43-aiops-shared/28d-aio-demo-state-memory": "d0502ffc4c1fb14ee14331589c7ebd25739b4e45a939f68f75e365fcdbb61221",
     "43-aiops-shared/30d-aio-demo-agent-registry": "65791e9eeef4e92fc1dad3c051ad237a7ab3072a9b99630df31115c389d23f1e",
     "43-aiops-shared/07-aio-config-secrets": "b39a510c083b35ff1f958456af6b2c3ba507d73cd2dbe562f71c2906750275bd",
-    "43-aiops-shared/01-aio-meet-assistops": "6e27cf87a30ca1564da8c0af3239be2fdc3dc0d1174f7e8fd6298c5991a6ed69"
+    "43-aiops-shared/01-aio-meet-assistops": "7cd24bbf3582cf0e795abd1623739e800c4f878537403573ed4ebfe116027164"
   }
 }

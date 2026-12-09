@@ -1485,6 +1485,24 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/bfb0dddb-7bab-4668-acd6-339a27346915/a-secure-dockerfile-multi-stage-non-root-minimal-pinned-by-digest-lab.zip",
       "name": "a-secure-dockerfile-multi-stage-non-root-minimal-pinned-by-digest-lab.zip",
       "at": "2026-12-09T08:37:44.055Z"
+    },
+    "584467db4fa845ef8c5c19f8c7df8e02520314942590b372dd0f92ecfab44a31": {
+      "kind": "video",
+      "assetId": "79f0b9ef-be0b-4c5f-b5da-e4cdfdaa9e88",
+      "name": "working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input.mp4",
+      "at": "2026-12-09T17:38:01.607Z"
+    },
+    "b6ec3bd22b29db57d18f379cfe813dbe726cd6fabf019d99cef702c5fd1b8bbf": {
+      "kind": "video",
+      "assetId": "a079de79-6a58-4a07-a195-6591a09c5bfc",
+      "name": "cia-defence-in-depth-and-zero-trust-in-a-real-system.mp4",
+      "at": "2026-12-09T17:38:16.486Z"
+    },
+    "a16b332cfc1870ab7b879d02e904914d93185efeb3bdcabf4ecdd379b4adba6f": {
+      "kind": "video",
+      "assetId": "3feec77f-d746-444a-bb37-f6fb47336b16",
+      "name": "the-container-attack-surface.mp4",
+      "at": "2026-12-09T17:38:55.347Z"
     }
   },
   "courseId": "2c46ad54-474e-428c-978e-7b095fe0118c",
@@ -1601,7 +1619,12 @@
     "3fdd9bcf-349b-45b5-9f15-16ca43c240aa": "8e30f047c5a4d6b725bd8e64862c493255f4744e0e60a515e0d720351dfc4c9b",
     "3a7a3c74-34cb-49c4-9c89-c829c459bd65": "dfa17a5f881a1896e96708b4022ddafb614d048b832373ddfcdc751bc7d7937b",
     "b872fa88-6650-4c60-8dea-0043a9db2765": "0206ff94e163ad20a987527b47f855a450c8e0620ed7d3730837318da8af4afb",
-    "0c370e0e-1e52-4c94-abb7-4d5069c5f88d": "2fcc53cb7ff8b8e0cfd0fefa95dc4cf714c3ec38d6b014703fa6c3ccfbeb67b1"
+    "0c370e0e-1e52-4c94-abb7-4d5069c5f88d": "2fcc53cb7ff8b8e0cfd0fefa95dc4cf714c3ec38d6b014703fa6c3ccfbeb67b1",
+    "79f0b9ef-be0b-4c5f-b5da-e4cdfdaa9e88": "c6f9a892e80036a4411d8176e79857db52accc13f53c99833d25aa53048d0ad1",
+    "a079de79-6a58-4a07-a195-6591a09c5bfc": "d3728a2ed629d3280adfbc987d6dddd0b38d610bdb19dec5ab99c62bb693e843",
+    "3feec77f-d746-444a-bb37-f6fb47336b16": "336c4a7426799fdb0dc6109260687a3d7298f6c0efb152286a30ffc6dc7e8ebc",
+    "636943bc-5d46-4a27-b827-b93d1d100ff8": "bda24039dd4a0fe1ffaff3487303a2fbcbc406546328eed8109e840432531a4b",
+    "4c1a8f7f-33ae-4609-9c1b-f821f6667bc1": "9a00724fdf49ca517c520c7b1ae9620b6faf18137c1177da4bb0d05510608dd3"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",

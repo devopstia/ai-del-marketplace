@@ -115,6 +115,12 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e6ffc281-86a0-490e-b1af-f513629ff721/resources/36d628dd-c58f-4afb-9341-e90196e6bd96/set-up-the-aws-and-azure-cli-for-the-labs-slides.pdf",
       "name": "set-up-the-aws-and-azure-cli-for-the-labs-slides.pdf",
       "at": "2026-12-09T06:29:15.087Z"
+    },
+    "1b17610327e077b40a8f8c53055df3c841b7e4f96bc26eaee3526cac400f8c08": {
+      "kind": "video",
+      "assetId": "59ed616e-72b3-47bd-9775-738551b6a714",
+      "name": "continue-learning-ai-for-devops-on-aws-from-fundamentals-to-production.mp4",
+      "at": "2026-12-09T17:27:14.196Z"
     }
   },
   "courseId": "e6ffc281-86a0-490e-b1af-f513629ff721",
@@ -145,7 +151,8 @@
     "537a9d5f-317e-4a28-9588-584100aac2c7": "ee1260a9364132cd58ffa944ddfb7cd7ee978b3d39f103af9220ed260809317f",
     "2c9ce7c3-55ae-4597-846a-975ac17e10f0": "58bb4225d1a9d8f01fedce7e7e9c40073e2f3fc63a26e5dbb0c34699f7be8753",
     "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d",
-    "86b4cbbd-916d-4f70-a15c-196820b0e8d0": "04cf347701a1a117486f56019b351a15aa04e5b916846aaa6a9a396ccc058869"
+    "86b4cbbd-916d-4f70-a15c-196820b0e8d0": "04cf347701a1a117486f56019b351a15aa04e5b916846aaa6a9a396ccc058869",
+    "59ed616e-72b3-47bd-9775-738551b6a714": "468d12df54138e993d66cff49cf274f37b21d744459c81f2733bad8cb623f797"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",

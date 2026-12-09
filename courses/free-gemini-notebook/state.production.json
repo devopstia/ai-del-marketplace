@@ -32,11 +32,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/8d9b300f-2fb6-4db2-b7b6-41580283eaa3/resources/22d2b973-ca7e-490c-b105-ebec89661a0c/what-gemini-notebook-is-formerly-notebooklm-and-why-it-answers-from-your-sources-slides.pdf",
       "name": "what-gemini-notebook-is-formerly-notebooklm-and-why-it-answers-from-your-sources-slides.pdf",
       "at": "2026-12-08T19:49:45.395Z"
+    },
+    "476d550f72740cce0bdc18c5f515e348d8c1db7e50a6517f8c784eb99a119767": {
+      "kind": "video",
+      "assetId": "007635e7-eca9-4a38-9424-b489aa0bff29",
+      "name": "what-gemini-notebook-is-formerly-notebooklm-and-why-it-answers-from-your-sources.mp4",
+      "at": "2026-12-09T17:42:00.315Z"
     }
   },
   "courseId": "8d9b300f-2fb6-4db2-b7b6-41580283eaa3",
   "captions": {
-    "ce7b78c6-e0c5-46d7-a394-735ec7dcbedc": "44e986a4a8ec60acbc6c308f973f8805d2c5103ef0efcbf1454e03e39cd4f39e"
+    "ce7b78c6-e0c5-46d7-a394-735ec7dcbedc": "44e986a4a8ec60acbc6c308f973f8805d2c5103ef0efcbf1454e03e39cd4f39e",
+    "007635e7-eca9-4a38-9424-b489aa0bff29": "44e986a4a8ec60acbc6c308f973f8805d2c5103ef0efcbf1454e03e39cd4f39e"
   },
   "resources": {
     "93-free-gemini-notebook/01-fgn-what-it-is#slides": "9de6021432a55777d508c5c43411d9297a156b51d550721bc5a6b9a7f2afb83e"
