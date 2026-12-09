@@ -67,7 +67,8 @@
     "40-devsecops-shared/18f-dso-demo-gate-exception": "1e37698d-c238-4f0c-8b39-3131985ac0f7",
     "40-devsecops-shared/09d-dso-demo-defence-in-depth": "57d59c98-4e2e-4224-aba9-ad17e7a94e2b",
     "100-beginner-courses/devsecops-aws/00-welcome": "37eb32a6-6ff2-4265-8638-50e407a7c74c",
-    "40-devsecops-shared/23-dso-misconfiguration-headers": "bc02bdcb-0f31-4320-bcdf-90e17db15e89"
+    "40-devsecops-shared/23-dso-misconfiguration-headers": "bc02bdcb-0f31-4320-bcdf-90e17db15e89",
+    "40-devsecops-shared/19-dso-owasp-top10-tour": "695ee67e-a480-4b5c-b48d-32388cf656f4"
   },
   "articles": {},
   "files": {
@@ -166,6 +167,18 @@
       "assetId": "3aca6539-3f2d-4ca3-b173-5c6784f915ed",
       "name": "ai-as-a-security-teammate-what-it-can-and-cant-do.mp4",
       "at": "2026-12-09T21:08:26.316Z"
+    },
+    "f2e694b5fc50a9879cf729fd480f68077ea79e1dd6d43f98f4298e222020e6fc": {
+      "kind": "video",
+      "assetId": "72c2aa29-69cb-4b4b-b69b-ece5bff165fb",
+      "name": "the-owasp-top-10-found-in-shopstack.mp4",
+      "at": "2026-12-09T21:21:48.097Z"
+    },
+    "286b935d258d993d46670800203fd56804865b3b6b0255b274c695c268c3473c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/76804a23-7a05-406f-8668-5502cfc07733/resources/a3f96fae-dfff-4122-b8bb-894c8a859855/the-owasp-top-10-found-in-shopstack-slides.pdf",
+      "name": "the-owasp-top-10-found-in-shopstack-slides.pdf",
+      "at": "2026-12-09T21:21:49.129Z"
     }
   },
   "courseId": "76804a23-7a05-406f-8668-5502cfc07733",
@@ -220,7 +233,8 @@
     "1f596683-e758-473d-b6d3-96ef19d7fbf6": "c9c173aa096c4726441b27c78ec65e2809e5d540d5f54af318b4c5a09418b32d",
     "08c200f0-2cea-4210-ac95-82a24a841067": "fdbfb09fb1fe290e832f6012488a7007f0f76f0f7b62b9e0b7ebf45f83ad016b",
     "2f42b391-f1e4-4081-a4aa-0a3bcf804041": "4d04f372dfe9a8232e1b89a0fe885830c7f1deba5426868d26f16f66a79d60fd",
-    "3aca6539-3f2d-4ca3-b173-5c6784f915ed": "c01eb4bc2a589213a74c9a3a44b3aaaa219a003a85760e93cc873d1e206d7ffe"
+    "3aca6539-3f2d-4ca3-b173-5c6784f915ed": "c01eb4bc2a589213a74c9a3a44b3aaaa219a003a85760e93cc873d1e206d7ffe",
+    "72c2aa29-69cb-4b4b-b69b-ece5bff165fb": "b8f53ea38878e0120323740303b29e15a3a76a1587aec1075510c36d2ded42c3"
   },
   "resources": {
     "40-devsecops-shared/01-dso-meet-shopstack#slides": "1f82f99a12a7489a916d0c7cf89041ffd861e9221f0bca398c2b540165f8ebec",
@@ -267,7 +281,8 @@
     "40-devsecops-shared/09d-dso-demo-defence-in-depth#labs": "0d47bb1120a32b74d8c1853e208e62f65674fa5bffac1425975e90e510960dd8",
     "100-beginner-courses/devsecops-aws/00-welcome#slides": "90fb072f70b33bb6679e2c960ff5246e04a1e8d8ec8ab5c4a0a97708dbdc718b",
     "40-devsecops-shared/23-dso-misconfiguration-headers#slides": "2f93452dda711b0b78c37ca08f78129b6dcbc760d6ce255df55122d2cf0b9846",
-    "40-devsecops-shared/23-dso-misconfiguration-headers#labs": "80c7015ba7ebf994e0935f3f1ecc1a1c9a9555605d0eaf380e03eb7fbc2faf94"
+    "40-devsecops-shared/23-dso-misconfiguration-headers#labs": "80c7015ba7ebf994e0935f3f1ecc1a1c9a9555605d0eaf380e03eb7fbc2faf94",
+    "40-devsecops-shared/19-dso-owasp-top10-tour#slides": "286b935d258d993d46670800203fd56804865b3b6b0255b274c695c268c3473c"
   },
   "quizFiles": {
     "40-devsecops-shared/01-dso-meet-shopstack": "ad4b4d73701b69bf61c265587d4dc552b2ccebd552582c335023d40e4bb64afd",
@@ -298,6 +313,7 @@
     "40-devsecops-shared/18f-dso-demo-gate-exception": "e0a81c6d349bca271c54bfb2851eb6af173a5c1b568f737552d98f6793d49835",
     "40-devsecops-shared/09d-dso-demo-defence-in-depth": "e05ea545a8c4b61f9b22db6a0fc4fe80f94cce30a7a53f48addefd02e9c35916",
     "100-beginner-courses/devsecops-aws/00-welcome": "ddcf6337c4772a3199e43b2922e9450f08d2334118a589462cfa322c2dcc69b3",
-    "40-devsecops-shared/23-dso-misconfiguration-headers": "31af2868af7884a8345df396debf0083af2c47ba4ee6715f0f2dc1f457b3102a"
+    "40-devsecops-shared/23-dso-misconfiguration-headers": "31af2868af7884a8345df396debf0083af2c47ba4ee6715f0f2dc1f457b3102a",
+    "40-devsecops-shared/19-dso-owasp-top10-tour": "95d6c101a426a32e8c6d86bb57f265af9b870e981dbf973d3dfecb82b08245df"
   }
 }

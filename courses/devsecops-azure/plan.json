@@ -275,8 +275,7 @@
         {
           "folder": "40-devsecops-shared/19-dso-owasp-top10-tour",
           "title": "The OWASP Top 10, found in ShopStack",
-          "summary": "Recognise the Top 10 categories in real code. Each category located in ShopStack.",
-          "planned": true
+          "summary": "Recognise the Top 10 categories in real code. Each category located in ShopStack."
         },
         {
           "folder": "40-devsecops-shared/20-dso-injection",

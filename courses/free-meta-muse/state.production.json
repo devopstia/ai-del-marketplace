@@ -18,7 +18,8 @@
   },
   "quizzes": {
     "98-free-meta-muse/01-fmu-two-things": "1e198fdf-2ba7-4189-84ff-c0d47821f61a",
-    "98-free-meta-muse/04-fmu-how-agents-work": "a133ac30-0468-4693-8cf2-d1614b69de6c"
+    "98-free-meta-muse/04-fmu-how-agents-work": "a133ac30-0468-4693-8cf2-d1614b69de6c",
+    "98-free-meta-muse/07-fmu-open-models": "09da1572-f039-4cdb-8026-7a3b76b5f9a7"
   },
   "articles": {},
   "files": {
@@ -45,19 +46,34 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/1cd2f22c-f4c4-4c4b-9887-7b1ae8aeb1b5/how-a-personal-agent-works-slides.pdf",
       "name": "how-a-personal-agent-works-slides.pdf",
       "at": "2026-12-09T17:42:43.701Z"
+    },
+    "9ca65772ad742b4155230476a0a62a6edfb117b17449358881af23b38002b2b4": {
+      "kind": "video",
+      "assetId": "9e3448b1-31ee-4f74-b065-6d2270e35c1c",
+      "name": "open-models-what-muse-glimmer-and-muse-spark-open-mean-for-you.mp4",
+      "at": "2026-12-09T21:20:49.498Z"
+    },
+    "267592c79c3bca59d4717612fb87d0e3597991c4066d62f8a8bb22f8a3c05368": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/8b156ed4-7bb2-4091-aa21-b9f272270daf/open-models-what-muse-glimmer-and-muse-spark-open-mean-for-you-slides.pdf",
+      "name": "open-models-what-muse-glimmer-and-muse-spark-open-mean-for-you-slides.pdf",
+      "at": "2026-12-09T21:20:51.293Z"
     }
   },
   "courseId": "674c9b0d-bb83-4106-aff0-55b4cb9ffdcc",
   "captions": {
     "a32af021-af52-4be0-b948-2ab6de7ff94e": "616be1f7f428514796e9aef291ac9add5d719aede5c65ae2c4b9df5ae1539d26",
-    "48865c08-2434-4946-bb1f-3e8458f2ccff": "cdca8598f54e9ffced01e483dcbdea4ca8290724669570b60acda86bd18a3f41"
+    "48865c08-2434-4946-bb1f-3e8458f2ccff": "cdca8598f54e9ffced01e483dcbdea4ca8290724669570b60acda86bd18a3f41",
+    "9e3448b1-31ee-4f74-b065-6d2270e35c1c": "d8b21b1519a50e86b4bf1e76d2a6c6591e0648a914388a1347b599cedafeccbf"
   },
   "resources": {
     "98-free-meta-muse/01-fmu-two-things#slides": "63701feb2fde6d880f375c7473b5dc933ff82c991a9c455bfe7405543677aa87",
-    "98-free-meta-muse/04-fmu-how-agents-work#slides": "4732ace85cd5d71606440387ec2a1d976820e0a7045c52b9dcc2d367314685c7"
+    "98-free-meta-muse/04-fmu-how-agents-work#slides": "4732ace85cd5d71606440387ec2a1d976820e0a7045c52b9dcc2d367314685c7",
+    "98-free-meta-muse/07-fmu-open-models#slides": "267592c79c3bca59d4717612fb87d0e3597991c4066d62f8a8bb22f8a3c05368"
   },
   "quizFiles": {
     "98-free-meta-muse/01-fmu-two-things": "00b79c043cc1c0c61fbf4c9ce8d962e610bc87b469fdeb1bace7fa2e67659315",
-    "98-free-meta-muse/04-fmu-how-agents-work": "08f8360787c4108f1c289ab50e72c765916723f97a75d351e67bc2ae3a9fd4dd"
+    "98-free-meta-muse/04-fmu-how-agents-work": "08f8360787c4108f1c289ab50e72c765916723f97a75d351e67bc2ae3a9fd4dd",
+    "98-free-meta-muse/07-fmu-open-models": "1caa7f44d00ac093efa96822730c2eb12dfafef6968984a9097b6acc185718c0"
   }
 }

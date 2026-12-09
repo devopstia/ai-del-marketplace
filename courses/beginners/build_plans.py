@@ -19,7 +19,7 @@ import os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCE = "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos"
 TOP = "100-beginner-courses"
-LAUNCHED = {"ai-devops-aws-beginners", "ai-devops-azure-beginners"}  # owner-approved launches (2026-12-08: AWS for Beginners)
+LAUNCHED = {"ai-devops-aws-beginners", "ai-devops-azure-beginners", "devsecops-aws-beginners", "devsecops-azure-beginners"}  # owner-approved launches (2026-12-08: AWS for Beginners)
 READY: set[str] = {"100-beginner-courses/ai-devops-aws/00-welcome", "100-beginner-courses/ai-devops-aws/99-continue-learning", "100-beginner-courses/ai-devops-azure/00-welcome", "100-beginner-courses/ai-devops-azure/99-continue-learning", "100-beginner-courses/devsecops-aws/00-welcome", "100-beginner-courses/devsecops-aws/99-continue-learning", "100-beginner-courses/devsecops-azure/00-welcome", "100-beginner-courses/devsecops-azure/99-continue-learning", "100-beginner-courses/terraform-aws/99-continue-learning", "100-beginner-courses/terraform-azure/99-continue-learning", "100-beginner-courses/llmops/99-continue-learning"}  # QA PASS folders of the NEW lessons: planned flag off
 ENVS = {"staging": {"apiUrl": "https://staging.ai-devopseasylearning.com/api"}, "production": {"apiUrl": "https://ai-devopseasylearning.com/api"}}
 

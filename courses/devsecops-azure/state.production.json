@@ -564,7 +564,8 @@
     "4c1a8f7f-33ae-4609-9c1b-f821f6667bc1": "9a00724fdf49ca517c520c7b1ae9620b6faf18137c1177da4bb0d05510608dd3",
     "1f596683-e758-473d-b6d3-96ef19d7fbf6": "c9c173aa096c4726441b27c78ec65e2809e5d540d5f54af318b4c5a09418b32d",
     "2f42b391-f1e4-4081-a4aa-0a3bcf804041": "4d04f372dfe9a8232e1b89a0fe885830c7f1deba5426868d26f16f66a79d60fd",
-    "3aca6539-3f2d-4ca3-b173-5c6784f915ed": "c01eb4bc2a589213a74c9a3a44b3aaaa219a003a85760e93cc873d1e206d7ffe"
+    "3aca6539-3f2d-4ca3-b173-5c6784f915ed": "c01eb4bc2a589213a74c9a3a44b3aaaa219a003a85760e93cc873d1e206d7ffe",
+    "72c2aa29-69cb-4b4b-b69b-ece5bff165fb": "b8f53ea38878e0120323740303b29e15a3a76a1587aec1075510c36d2ded42c3"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
@@ -594,7 +595,7 @@
     "40-devsecops-shared/16-dso-sbom-vex#slides": "5320caa5b346dd3d8d17be03a919c6139b049412ceb271465e7d6006e85be90b",
     "40-devsecops-shared/17-dso-frameworks#slides": "9086d2b32ad88a418654568f5bc2a116f7883e4355f34ff89a84b686b318e39c",
     "40-devsecops-shared/18-dso-gates-exceptions#slides": "19dfe616092060b9314281725636b8401db04ae69352324a981f96811ca927ce",
-    "40-devsecops-shared/19-dso-owasp-top10-tour#slides": "0f9ad311cd96e6327edc3c6649d42a72d28a60718924d00f29d1a7ead1d7f547",
+    "40-devsecops-shared/19-dso-owasp-top10-tour#slides": "286b935d258d993d46670800203fd56804865b3b6b0255b274c695c268c3473c",
     "40-devsecops-shared/36-dso-dependency-risks#slides": "e915ec49d21202a7bff67ae9a0cd21cceeefd8ae8e784a3c8206afced94b5b7e",
     "40-devsecops-shared/04-dso-working-safely#slides": "69b5307f65f629c48689198d8bfcda7de804479d33ca7708e3b748ea46b094ed",
     "40-devsecops-shared/04-dso-working-safely#labs": "bf319a603e1d5253855c9d46daa4223c6e17a2c770abbe4d78662ddba15a2642",
@@ -691,7 +692,7 @@
     "40-devsecops-shared/16-dso-sbom-vex": "cf4539a1449260319125b8a65770af71c123d9fcb71bcb70c0e80c03e3e46a25",
     "40-devsecops-shared/17-dso-frameworks": "9dd87645e2f343a145c0c46978b36e20cbf47646c5dee2872e1dcbdc73856c30",
     "40-devsecops-shared/18-dso-gates-exceptions": "134b3bbfb06ffa690084da45f1462c28e7409df6962b33556f922c8e5a9a4f7c",
-    "40-devsecops-shared/19-dso-owasp-top10-tour": "1e0584f20d23b5b34c19c581840708f8e46b9f7bbd6646d72f2d54f077f9bdb2",
+    "40-devsecops-shared/19-dso-owasp-top10-tour": "95d6c101a426a32e8c6d86bb57f265af9b870e981dbf973d3dfecb82b08245df",
     "40-devsecops-shared/36-dso-dependency-risks": "31ecc4cc564741339b1dc431f4adfee2f958cb4b65a0abb3a991cd5f0ddf007d",
     "40-devsecops-shared/04-dso-working-safely": "29581124fd0119ad78c1816d15cba0c2dbfe93f455b6877cf1501c2871a19a69",
     "40-devsecops-shared/49-dso-what-secrets-are": "f6711d0b72050c811b1f185077b823489f223082a60773e8cecb14bf01f90254",

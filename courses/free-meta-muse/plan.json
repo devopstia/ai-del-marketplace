@@ -96,8 +96,7 @@
           "folder": "98-free-meta-muse/07-fmu-open-models",
           "title": "Open models: what Muse Glimmer and Muse Spark Open mean for you",
           "summary": "What open weights means and why companies run models themselves; nothing to install.",
-          "short": "Open models",
-          "planned": true
+          "short": "Open models"
         },
         {
           "folder": "98-free-meta-muse/08-fmu-choose-assistant",
