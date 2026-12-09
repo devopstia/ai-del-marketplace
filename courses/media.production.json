@@ -11216,6 +11216,77 @@
         "terraform-azure-beginners"
       ],
       "status": "ready"
+    },
+    "fb5924619a62845925d26ee2da7877577c241b84329523cce6e378ccaddb2de4": {
+      "kind": "video",
+      "assetId": "3fdd9bcf-349b-45b5-9f15-16ca43c240aa",
+      "name": "secrets-manager-vs-parameter-store.mp4",
+      "at": "2026-12-09T07:44:54.806Z",
+      "courses": [
+        "cloud-engineering-aws",
+        "devsecops-aws"
+      ],
+      "status": "ready"
+    },
+    "2d6c11b41884370a163d82d5229ab4dfc2c084a4faafbe1dca6a6a55bc5c9781": {
+      "kind": "video",
+      "assetId": "c2171486-4dfd-481e-a310-39f8fc0e97ed",
+      "name": "devops-and-devsecops-what-changes-and-why.mp4",
+      "at": "2026-12-09T07:45:38.201Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-aws-beginners",
+        "devsecops-azure",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "aae5f9331f1686cd9f4e8f97e8d90ad4fe1bb5585b1c2c5628fa455bfcf8417b": {
+      "kind": "video",
+      "assetId": "71af09b3-6e6d-4c25-b90c-4ce0a8189178",
+      "name": "threat-modeling-thinking-like-an-attacker-defensively.mp4",
+      "at": "2026-12-09T07:45:55.235Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-aws-beginners",
+        "devsecops-azure",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "9854c6ba3ab764e9724e3ec18bb4104a6c02d0371ab287bccfa30d2c3c5778d9": {
+      "kind": "video",
+      "assetId": "c448c528-5cf4-4b39-b198-80fe28d01963",
+      "name": "from-threats-to-backlog-security-requirements-and-abuse-cases.mp4",
+      "at": "2026-12-09T07:46:14.850Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-aws-beginners",
+        "devsecops-azure",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "0c604a13d921b6d780b3a70cb74ac3973dd0dfb07fa696b8c8c3d1d51a9011b7": {
+      "kind": "video",
+      "assetId": "7e60f502-8dc2-4f27-8cc7-709298e32127",
+      "name": "sast-explained-and-sonarqube-editions-compared.mp4",
+      "at": "2026-12-09T07:46:43.207Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "2143e4f2f822daf26810c18e18924ce70bec109ce1f5503ebd1abb3767a9e3f1": {
+      "kind": "video",
+      "assetId": "3a7a3c74-34cb-49c4-9c89-c829c459bd65",
+      "name": "posture-benchmarks-and-vulnerability-scanning-compared.mp4",
+      "at": "2026-12-09T07:49:29.461Z",
+      "courses": [
+        "devsecops-azure"
+      ],
+      "status": "ready"
     }
   }
 }

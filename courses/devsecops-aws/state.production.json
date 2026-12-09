@@ -1436,6 +1436,30 @@
       "assetId": "a5519100-456e-430a-9dfa-9c69ede9ea28",
       "name": "audit-logging-node-and-control-plane-security-upgrades.mp4",
       "at": "2026-12-09T07:17:35.488Z"
+    },
+    "2d6c11b41884370a163d82d5229ab4dfc2c084a4faafbe1dca6a6a55bc5c9781": {
+      "kind": "video",
+      "assetId": "c2171486-4dfd-481e-a310-39f8fc0e97ed",
+      "name": "devops-and-devsecops-what-changes-and-why.mp4",
+      "at": "2026-12-09T07:45:38.193Z"
+    },
+    "aae5f9331f1686cd9f4e8f97e8d90ad4fe1bb5585b1c2c5628fa455bfcf8417b": {
+      "kind": "video",
+      "assetId": "71af09b3-6e6d-4c25-b90c-4ce0a8189178",
+      "name": "threat-modeling-thinking-like-an-attacker-defensively.mp4",
+      "at": "2026-12-09T07:45:55.231Z"
+    },
+    "9854c6ba3ab764e9724e3ec18bb4104a6c02d0371ab287bccfa30d2c3c5778d9": {
+      "kind": "video",
+      "assetId": "c448c528-5cf4-4b39-b198-80fe28d01963",
+      "name": "from-threats-to-backlog-security-requirements-and-abuse-cases.mp4",
+      "at": "2026-12-09T07:46:14.841Z"
+    },
+    "0c604a13d921b6d780b3a70cb74ac3973dd0dfb07fa696b8c8c3d1d51a9011b7": {
+      "kind": "video",
+      "assetId": "7e60f502-8dc2-4f27-8cc7-709298e32127",
+      "name": "sast-explained-and-sonarqube-editions-compared.mp4",
+      "at": "2026-12-09T07:46:43.201Z"
     }
   },
   "courseId": "2c46ad54-474e-428c-978e-7b095fe0118c",
@@ -1544,7 +1568,12 @@
     "4f7eb2d3-b863-490a-a5aa-5db82f696699": "6a85907bf477cf247d014dcc186dfe3cb47adff942fd34392207ff6794356991",
     "a5519100-456e-430a-9dfa-9c69ede9ea28": "6d79406ffe4a808aa3ac5a7b0ef22d30632ba3ccf362edb2466df96d03768c02",
     "feef3739-ad59-49da-99f3-cdaed864559a": "2a74bbbe0b17c731edb8dc1049265be5b28ff7e00af0b07e507e1367ca0bbe90",
-    "df7c6343-ac26-46ef-b1f6-bd5b436367dc": "a104242d863edfad7a53c7b3189527c1da2d64fc83995011c9dd505218f36766"
+    "df7c6343-ac26-46ef-b1f6-bd5b436367dc": "a104242d863edfad7a53c7b3189527c1da2d64fc83995011c9dd505218f36766",
+    "c2171486-4dfd-481e-a310-39f8fc0e97ed": "3fbbb54832b8fa7061cfe03fd3f86ba32ef427b9a7169eb0538454dd9103e7ab",
+    "71af09b3-6e6d-4c25-b90c-4ce0a8189178": "4c0ec5599234b62ae13844db7444d5f012659db5a20b5d373919d2e62c89840b",
+    "c448c528-5cf4-4b39-b198-80fe28d01963": "f157d2e6a91c86dd4dc05735e25525fd1dfc7ef4f304e290e8c86c1e031c70f1",
+    "7e60f502-8dc2-4f27-8cc7-709298e32127": "8d9673de7b8400f508f13e071e179bebef0c8b98b38a4e6bc221069dd39aed0a",
+    "3fdd9bcf-349b-45b5-9f15-16ca43c240aa": "8e30f047c5a4d6b725bd8e64862c493255f4744e0e60a515e0d720351dfc4c9b"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",

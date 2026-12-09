@@ -156,6 +156,12 @@
       "assetId": "7d1e1483-3c36-48a2-857a-7704a783d33a",
       "name": "iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi.mp4",
       "at": "2026-12-09T07:27:51.849Z"
+    },
+    "fb5924619a62845925d26ee2da7877577c241b84329523cce6e378ccaddb2de4": {
+      "kind": "video",
+      "assetId": "3fdd9bcf-349b-45b5-9f15-16ca43c240aa",
+      "name": "secrets-manager-vs-parameter-store.mp4",
+      "at": "2026-12-09T07:44:54.798Z"
     }
   },
   "courseId": "3b8231f1-4996-4f99-8763-7064365c9d51",
@@ -172,7 +178,8 @@
     "6c1f8eee-e8e2-4dd4-a9bd-d521ec2ccd62": "b3c84287cb5db59954449ceaa22bc5dedc4569ec962bb631b1f88cbf16ab30d1",
     "1a75c8e8-2474-4e1a-932b-a73b7f535a40": "95af06aa2acec8df62626a370a0388f08bc3a917e9e5c866306d0ea10cfcb312",
     "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d",
-    "7d1e1483-3c36-48a2-857a-7704a783d33a": "f960bec78538f70624ce3b671dd1fbb68ace2df2b55d3a90183cbb6bfdf864f2"
+    "7d1e1483-3c36-48a2-857a-7704a783d33a": "f960bec78538f70624ce3b671dd1fbb68ace2df2b55d3a90183cbb6bfdf864f2",
+    "3fdd9bcf-349b-45b5-9f15-16ca43c240aa": "8e30f047c5a4d6b725bd8e64862c493255f4744e0e60a515e0d720351dfc4c9b"
   },
   "resources": {
     "16-cloud-labs/01-cloud-cli-setup-live#slides": "bf032d97220aa144293c0658ab110e11a10f884040a87ea31fdb684d7a999aac",
