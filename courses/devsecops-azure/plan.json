@@ -439,8 +439,7 @@
         {
           "folder": "40-devsecops-shared/43-dso-secure-dockerfile",
           "title": "A secure Dockerfile: multi-stage, non-root, minimal, pinned by digest",
-          "summary": "Rewrite ShopStack's Dockerfile securely. Image size and findings before/after.",
-          "planned": true
+          "summary": "Rewrite ShopStack's Dockerfile securely. Image size and findings before/after."
         },
         {
           "folder": "40-devsecops-shared/44-dso-hadolint",

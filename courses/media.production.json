@@ -11308,6 +11308,37 @@
         "devsecops-azure"
       ],
       "status": "ready"
+    },
+    "d3ce7f8c336690e6d2c24e88396f8a6e448b339ba3b0362b5e1ef5812fc3d5e8": {
+      "kind": "video",
+      "assetId": "0c370e0e-1e52-4c94-abb7-4d5069c5f88d",
+      "name": "a-secure-dockerfile-multi-stage-non-root-minimal-pinned-by-digest.mp4",
+      "at": "2026-12-09T08:37:42.480Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "c1383d3d3d98a16d1d4f7122e8d9817c9e658d13112cf8ce3f7bb1dcce13e38d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/bb66e117-841b-48e8-8407-8df64bfca159/a-secure-dockerfile-multi-stage-non-root-minimal-pinned-by-digest-slides.pdf",
+      "name": "a-secure-dockerfile-multi-stage-non-root-minimal-pinned-by-digest-slides.pdf",
+      "at": "2026-12-09T08:37:43.773Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "14d9df40f0ec36abe59058a493d71adbc00e2dc485c622520a5557c573d2f898": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/bfb0dddb-7bab-4668-acd6-339a27346915/a-secure-dockerfile-multi-stage-non-root-minimal-pinned-by-digest-lab.zip",
+      "name": "a-secure-dockerfile-multi-stage-non-root-minimal-pinned-by-digest-lab.zip",
+      "at": "2026-12-09T08:37:44.061Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
     }
   }
 }
