@@ -11284,6 +11284,27 @@
       "name": "posture-benchmarks-and-vulnerability-scanning-compared.mp4",
       "at": "2026-12-09T07:49:29.461Z",
       "courses": [
+        "devsecops-azure",
+        "devsecops-aws"
+      ],
+      "status": "ready"
+    },
+    "adcfb5457e39710f3889c176dfe6e607941bc9a2ace2be51cfa1d48c79a05a47": {
+      "kind": "video",
+      "assetId": "b872fa88-6650-4c60-8dea-0043a9db2765",
+      "name": "what-to-enable-when-and-what-it-costs.mp4",
+      "at": "2026-12-09T07:57:45.591Z",
+      "courses": [
+        "devsecops-aws"
+      ],
+      "status": "ready"
+    },
+    "254007cd3298a8f64f7509cd93a0496cfe836a93a65e75f594355373c5d69074": {
+      "kind": "video",
+      "assetId": "43d7d910-3b3f-4dad-9864-1856010fe664",
+      "name": "what-to-enable-when-and-what-it-costs.mp4",
+      "at": "2026-12-09T07:59:31.797Z",
+      "courses": [
         "devsecops-azure"
       ],
       "status": "ready"

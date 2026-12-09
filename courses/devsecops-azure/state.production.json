@@ -434,6 +434,12 @@
       "assetId": "3a7a3c74-34cb-49c4-9c89-c829c459bd65",
       "name": "posture-benchmarks-and-vulnerability-scanning-compared.mp4",
       "at": "2026-12-09T07:49:29.455Z"
+    },
+    "254007cd3298a8f64f7509cd93a0496cfe836a93a65e75f594355373c5d69074": {
+      "kind": "video",
+      "assetId": "43d7d910-3b3f-4dad-9864-1856010fe664",
+      "name": "what-to-enable-when-and-what-it-costs.mp4",
+      "at": "2026-12-09T07:59:31.791Z"
     }
   },
   "courseId": "fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1",
@@ -546,7 +552,8 @@
     "71af09b3-6e6d-4c25-b90c-4ce0a8189178": "4c0ec5599234b62ae13844db7444d5f012659db5a20b5d373919d2e62c89840b",
     "c448c528-5cf4-4b39-b198-80fe28d01963": "f157d2e6a91c86dd4dc05735e25525fd1dfc7ef4f304e290e8c86c1e031c70f1",
     "7e60f502-8dc2-4f27-8cc7-709298e32127": "8d9673de7b8400f508f13e071e179bebef0c8b98b38a4e6bc221069dd39aed0a",
-    "3a7a3c74-34cb-49c4-9c89-c829c459bd65": "dfa17a5f881a1896e96708b4022ddafb614d048b832373ddfcdc751bc7d7937b"
+    "3a7a3c74-34cb-49c4-9c89-c829c459bd65": "dfa17a5f881a1896e96708b4022ddafb614d048b832373ddfcdc751bc7d7937b",
+    "43d7d910-3b3f-4dad-9864-1856010fe664": "4c0916dbd477a5064d8dc220ca7cbd4af0bc3a127854726cff7d1546f920ee59"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",

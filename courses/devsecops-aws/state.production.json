@@ -1460,6 +1460,12 @@
       "assetId": "7e60f502-8dc2-4f27-8cc7-709298e32127",
       "name": "sast-explained-and-sonarqube-editions-compared.mp4",
       "at": "2026-12-09T07:46:43.201Z"
+    },
+    "adcfb5457e39710f3889c176dfe6e607941bc9a2ace2be51cfa1d48c79a05a47": {
+      "kind": "video",
+      "assetId": "b872fa88-6650-4c60-8dea-0043a9db2765",
+      "name": "what-to-enable-when-and-what-it-costs.mp4",
+      "at": "2026-12-09T07:57:45.583Z"
     }
   },
   "courseId": "2c46ad54-474e-428c-978e-7b095fe0118c",
@@ -1573,7 +1579,9 @@
     "71af09b3-6e6d-4c25-b90c-4ce0a8189178": "4c0ec5599234b62ae13844db7444d5f012659db5a20b5d373919d2e62c89840b",
     "c448c528-5cf4-4b39-b198-80fe28d01963": "f157d2e6a91c86dd4dc05735e25525fd1dfc7ef4f304e290e8c86c1e031c70f1",
     "7e60f502-8dc2-4f27-8cc7-709298e32127": "8d9673de7b8400f508f13e071e179bebef0c8b98b38a4e6bc221069dd39aed0a",
-    "3fdd9bcf-349b-45b5-9f15-16ca43c240aa": "8e30f047c5a4d6b725bd8e64862c493255f4744e0e60a515e0d720351dfc4c9b"
+    "3fdd9bcf-349b-45b5-9f15-16ca43c240aa": "8e30f047c5a4d6b725bd8e64862c493255f4744e0e60a515e0d720351dfc4c9b",
+    "3a7a3c74-34cb-49c4-9c89-c829c459bd65": "dfa17a5f881a1896e96708b4022ddafb614d048b832373ddfcdc751bc7d7937b",
+    "b872fa88-6650-4c60-8dea-0043a9db2765": "0206ff94e163ad20a987527b47f855a450c8e0620ed7d3730837318da8af4afb"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
