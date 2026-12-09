@@ -82,6 +82,8 @@ FROM_PARENT = [
                      "Read CVEs, CVSS scores and the main security frameworks", "Find and fix OWASP Top 10 issues in real code"],
          req=["Comfortable with a computer and a terminal (shown step by step)", "An AWS account for the lab (you delete resources at the end)", "No security experience needed"]),
     dict(slug="devsecops-azure-beginners", parent="devsecops-azure", take=[1, 2, 3, 4, 6], cover="blueprint-devsecops-azure-beginners", price=1999,
+         # Azure-specific beginner lessons (owner standing go-with-recommendations 2026-12-09: the shared sections had no Azure content)
+         extra=dict(after=4, title="Azure security essentials", folders=["42-devsecops-azure/02-dsz-shared-responsibility", "42-devsecops-azure/07-dsz-pim-mfa", "42-devsecops-azure/12-dsz-key-vault-basics"]),
          title="DevSecOps on Azure for Beginners: Secure Your First App and Pipeline with AI",
          subtitle="Set up a safe security lab, learn the DevSecOps basics, model threats with AI, speak the language of security scores and frameworks, and fix the OWASP Top 10 in real code.",
          who="Technical beginners: developers, DevOps and IT staff starting with security. For complete beginners to IT, take the free Security Fundamentals course first.",
@@ -176,6 +178,10 @@ def build_from_parent(c):
         if n == 0:
             lessons.insert(0, new_lesson(f"{TOP}/{key}/00-welcome", "Welcome: what you'll be able to do", f"What this beginner course covers, who it is for, and the first real result you will have by the end.", "Welcome", intro=True))
         sections.append({"title": sec["title"], "lessons": lessons})
+        ex = c.get("extra")
+        if ex and i == ex["after"]:
+            pool = {l["folder"]: l for ps in parent["sections"] for l in ps["lessons"]}
+            sections.append({"title": ex["title"], "lessons": [{k: v for k, v in pool[f].items() if k != "preview"} for f in ex["folders"]]})
     sections[-1]["lessons"].append(new_lesson(f"{TOP}/{key}/99-continue-learning", f"Continue learning: {full}", f"A recap of what you can do now, and how the full course, {full}, takes you further with advanced topics, more labs and real projects.", "Continue learning"))
     # two free previews: the welcome and the first real lesson
     first = next(l for l in sections[0]["lessons"] if l.get("role") != "intro")

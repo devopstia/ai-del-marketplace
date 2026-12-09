@@ -7,7 +7,7 @@
   "course": {
     "title": "DevSecOps on Azure for Beginners: Secure Your First App and Pipeline with AI",
     "subtitle": "Set up a safe security lab, learn the DevSecOps basics, model threats with AI, speak the language of security scores and frameworks, and fix the OWASP Top 10 in real code.",
-    "description": "Set up a safe security lab, learn the DevSecOps basics, model threats with AI, speak the language of security scores and frameworks, and fix the OWASP Top 10 in real code.\n\n## Why this course\n- **Made for beginners:** 30 focused lessons, every step shown and every term explained.\n- **Quizzes with the answers explained**, and a certificate when you finish.\n- **A clear next step:** the last lesson shows how AI-Powered DevSecOps on Azure: From Beginner to Advanced takes you further.\n\n## Who it's for\nTechnical beginners: developers, DevOps and IT staff starting with security. For complete beginners to IT, take the free Security Fundamentals course first.",
+    "description": "Set up a safe security lab, learn the DevSecOps basics, model threats with AI, speak the language of security scores and frameworks, and fix the OWASP Top 10 in real code.\n\n## Why this course\n- **Made for beginners:** 33 focused lessons, every step shown and every term explained.\n- **Quizzes with the answers explained**, and a certificate when you finish.\n- **A clear next step:** the last lesson shows how AI-Powered DevSecOps on Azure: From Beginner to Advanced takes you further.\n\n## Who it's for\nTechnical beginners: developers, DevOps and IT staff starting with security. For complete beginners to IT, take the free Security Fundamentals course first.",
     "level": "beginner",
     "language": "en",
     "categorySlug": "security",
@@ -189,6 +189,29 @@
           "title": "Hands-on: a security gate, and an exception that expires",
           "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
           "short": "a security gate, and an exception that expires",
+          "planned": false
+        }
+      ]
+    },
+    {
+      "title": "Azure security essentials",
+      "lessons": [
+        {
+          "folder": "42-devsecops-azure/02-dsz-shared-responsibility",
+          "title": "Shared responsibility on Azure",
+          "summary": "Know what Azure secures and what you secure. Responsibility map for ShopStack on Azure.",
+          "planned": false
+        },
+        {
+          "folder": "42-devsecops-azure/07-dsz-pim-mfa",
+          "title": "Conditional Access, MFA and privileged access for people",
+          "summary": "Protect human admin access. Conditional Access and PIM overview.",
+          "planned": false
+        },
+        {
+          "folder": "42-devsecops-azure/12-dsz-key-vault-basics",
+          "title": "Key Vault: secrets, keys and certificates",
+          "summary": "Understand Key Vault objects. Vault tour.",
           "planned": false
         }
       ]

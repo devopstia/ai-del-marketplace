@@ -7,7 +7,7 @@
   "course": {
     "title": "LLMOps for Beginners: Take Your First AI App to Production",
     "subtitle": "Move from DevOps to AI operations: what changes when the app is an AI, how to test quality before users see it, and how to run a first AI app on Amazon Bedrock.",
-    "description": "Move from DevOps to AI operations: what changes when the app is an AI, how to test quality before users see it, and how to run a first AI app on Amazon Bedrock.\n\n## Why this course\n- **Made for beginners:** 28 focused lessons, every step shown and every term explained.\n- **Quizzes with the answers explained**, and a certificate when you finish.\n- **A clear next step:** the last lesson shows how AI-Powered LLMOps, AgentOps and AIOps on AWS: Run AI Systems in Production takes you further.\n\n## Who it's for\nDevOps and cloud engineers at the start of AI operations, who can deploy a normal app and want to run an AI one.",
+    "description": "Move from DevOps to AI operations: what changes when the app is an AI, how to test quality before users see it, and how to run a first AI app on Amazon Bedrock.\n\n## Why this course\n- **Made for beginners:** 29 focused lessons, every step shown and every term explained.\n- **Quizzes with the answers explained**, and a certificate when you finish.\n- **A clear next step:** the last lesson shows how AI-Powered LLMOps, AgentOps and AIOps on AWS: Run AI Systems in Production takes you further.\n\n## Who it's for\nDevOps and cloud engineers at the start of AI operations, who can deploy a normal app and want to run an AI one.",
     "level": "beginner",
     "language": "en",
     "categorySlug": "cloud-ai",
@@ -202,6 +202,13 @@
           "title": "Amazon Bedrock model access, quotas and inference profiles",
           "summary": "Choose models and capacity correctly. Quota check, throttling handled.",
           "short": "Amazon Bedrock model access, quotas and",
+          "planned": true
+        },
+        {
+          "folder": "44-aiops-aws/01a-aia-quota-alarm-drill",
+          "title": "A Bedrock quota alarm and a throttling drill",
+          "summary": "Create a CloudWatch alarm at 80% of the quota in the console, run a throttling drill (fails without retries, succeeds with them), clean up, then the same alarm with Terraform (optional) and destroy.",
+          "short": "Quota alarm drill",
           "planned": true
         },
         {
