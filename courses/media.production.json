@@ -10968,6 +10968,65 @@
         "devsecops-azure-beginners"
       ],
       "status": "ready"
+    },
+    "f0223a29e62797074d65e0cd48165649ef0a31690dbf79a215fdb80fd972ba3c": {
+      "kind": "video",
+      "assetId": "c72dc0f2-d026-4da2-990c-91d984db0d3a",
+      "name": "working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input.mp4",
+      "at": "2026-12-09T06:22:33.519Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "bb59cfcf81ad43a4471f318f384abf0f9286d847d5997420cffd562a9f7243da": {
+      "kind": "video",
+      "assetId": "6e5fb999-bc9e-4875-b545-6226642026e9",
+      "name": "shared-responsibility-on-aws.mp4",
+      "at": "2026-12-09T06:23:06.051Z",
+      "courses": [
+        "devsecops-aws"
+      ],
+      "status": "ready"
+    },
+    "2778e5e3c35c393c5e536cc556750d85edd7ec6f339ab3e88baf44b5ee295eb9": {
+      "kind": "video",
+      "assetId": "a192916c-c822-4496-b5de-663e50943f9b",
+      "name": "injection-and-input-validation-fix-it-with-a-test.mp4",
+      "at": "2026-12-09T06:23:40.991Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "145be2d674262cb35821f3794a0ae5209edb418a5b18914cf0f833c7d0be6fee": {
+      "kind": "video",
+      "assetId": "d8fec9e1-3f92-49d4-94ed-9f9890789e1a",
+      "name": "public-vs-private-cas-and-self-signed-certificates.mp4",
+      "at": "2026-12-09T06:24:15.291Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "6bc96faded1609be568b45e11cd0d84682cb0384826b3d4fcfc3fcb51342697b": {
+      "kind": "video",
+      "assetId": "7257b444-443a-496f-841c-aa3d20e23a23",
+      "name": "sast-dast-sca-iac-and-secret-scanning-which-finds-what.mp4",
+      "at": "2026-12-09T06:25:40.081Z",
+      "courses": [
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
     }
   }
 }

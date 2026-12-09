@@ -404,6 +404,12 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1/resources/709aa84f-cce3-4439-b436-792e77287879/ransomware-resilience-checklist-slides.pdf",
       "name": "ransomware-resilience-checklist-slides.pdf",
       "at": "2026-12-07T09:54:59.059Z"
+    },
+    "6bc96faded1609be568b45e11cd0d84682cb0384826b3d4fcfc3fcb51342697b": {
+      "kind": "video",
+      "assetId": "7257b444-443a-496f-841c-aa3d20e23a23",
+      "name": "sast-dast-sca-iac-and-secret-scanning-which-finds-what.mp4",
+      "at": "2026-12-09T06:25:40.076Z"
     }
   },
   "courseId": "fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1",
@@ -497,7 +503,11 @@
     "5d8fe5b2-165d-4137-b261-20d92cd8e508": "230899a687565ce97d6d30b5cd25c8bb5085277fa987663bb8f33e33f3ece539",
     "4709f92d-ab31-463f-9b0e-fe7b99ec486a": "ed56fba294ebd3f9666b6f3bc7471dc0cabe74436084213ecaacc08340d03957",
     "576cb39f-e44a-4c4e-856d-7d22f4e5fd15": "8bc266d6196fa28b5298e18fa0daeed095c0e46c92a7bc9a25fb0700662dbe7b",
-    "5f56aeb3-ab29-4e89-a33b-9818339c4031": "3790ef08e4cb6b2f09aa7a9b834d5e0e7927a75765c4e179cce532def538aea8"
+    "5f56aeb3-ab29-4e89-a33b-9818339c4031": "3790ef08e4cb6b2f09aa7a9b834d5e0e7927a75765c4e179cce532def538aea8",
+    "c72dc0f2-d026-4da2-990c-91d984db0d3a": "908e81a92d35f36996838cd3cba337c02f5d26cd29e7caec57722fac3f006658",
+    "7257b444-443a-496f-841c-aa3d20e23a23": "3d74235149a93d63346c4e8d0fc0cfeb2f3df97e530b7f64fe01aafe8884d01f",
+    "a192916c-c822-4496-b5de-663e50943f9b": "843ecb19a64a9a66b509adb2d5e3c5129e6fabfd1de15b977903067c25c4939b",
+    "d8fec9e1-3f92-49d4-94ed-9f9890789e1a": "f45eeb22896923827a0575925049cfadc5a73cb1ba0821618da9049fecadaa90"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",

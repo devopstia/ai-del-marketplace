@@ -1376,6 +1376,30 @@
       "assetId": "5f56aeb3-ab29-4e89-a33b-9818339c4031",
       "name": "broken-access-control-and-idor.mp4",
       "at": "2026-12-09T05:57:21.801Z"
+    },
+    "f0223a29e62797074d65e0cd48165649ef0a31690dbf79a215fdb80fd972ba3c": {
+      "kind": "video",
+      "assetId": "c72dc0f2-d026-4da2-990c-91d984db0d3a",
+      "name": "working-safely-authorized-labs-synthetic-data-and-ai-with-sanitized-input.mp4",
+      "at": "2026-12-09T06:22:33.514Z"
+    },
+    "bb59cfcf81ad43a4471f318f384abf0f9286d847d5997420cffd562a9f7243da": {
+      "kind": "video",
+      "assetId": "6e5fb999-bc9e-4875-b545-6226642026e9",
+      "name": "shared-responsibility-on-aws.mp4",
+      "at": "2026-12-09T06:23:06.043Z"
+    },
+    "2778e5e3c35c393c5e536cc556750d85edd7ec6f339ab3e88baf44b5ee295eb9": {
+      "kind": "video",
+      "assetId": "a192916c-c822-4496-b5de-663e50943f9b",
+      "name": "injection-and-input-validation-fix-it-with-a-test.mp4",
+      "at": "2026-12-09T06:23:40.985Z"
+    },
+    "145be2d674262cb35821f3794a0ae5209edb418a5b18914cf0f833c7d0be6fee": {
+      "kind": "video",
+      "assetId": "d8fec9e1-3f92-49d4-94ed-9f9890789e1a",
+      "name": "public-vs-private-cas-and-self-signed-certificates.mp4",
+      "at": "2026-12-09T06:24:15.280Z"
     }
   },
   "courseId": "2c46ad54-474e-428c-978e-7b095fe0118c",
@@ -1471,7 +1495,11 @@
     "5d8fe5b2-165d-4137-b261-20d92cd8e508": "230899a687565ce97d6d30b5cd25c8bb5085277fa987663bb8f33e33f3ece539",
     "4709f92d-ab31-463f-9b0e-fe7b99ec486a": "ed56fba294ebd3f9666b6f3bc7471dc0cabe74436084213ecaacc08340d03957",
     "576cb39f-e44a-4c4e-856d-7d22f4e5fd15": "8bc266d6196fa28b5298e18fa0daeed095c0e46c92a7bc9a25fb0700662dbe7b",
-    "5f56aeb3-ab29-4e89-a33b-9818339c4031": "3790ef08e4cb6b2f09aa7a9b834d5e0e7927a75765c4e179cce532def538aea8"
+    "5f56aeb3-ab29-4e89-a33b-9818339c4031": "3790ef08e4cb6b2f09aa7a9b834d5e0e7927a75765c4e179cce532def538aea8",
+    "c72dc0f2-d026-4da2-990c-91d984db0d3a": "908e81a92d35f36996838cd3cba337c02f5d26cd29e7caec57722fac3f006658",
+    "6e5fb999-bc9e-4875-b545-6226642026e9": "c7e13e1451f1ca8e98e5fb744f3dd7d5bd294acc291c38c1c858c4b2b899cc88",
+    "a192916c-c822-4496-b5de-663e50943f9b": "843ecb19a64a9a66b509adb2d5e3c5129e6fabfd1de15b977903067c25c4939b",
+    "d8fec9e1-3f92-49d4-94ed-9f9890789e1a": "f45eeb22896923827a0575925049cfadc5a73cb1ba0821618da9049fecadaa90"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
