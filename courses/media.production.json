@@ -12190,6 +12190,43 @@
         "terraform-aws-beginners"
       ],
       "status": "ready"
+    },
+    "975c99baf8a517e30e1566ec7c921f746db8fc8bbff9e190de22d2da1ff69b70": {
+      "kind": "video",
+      "assetId": "2f42b391-f1e4-4081-a4aa-0a3bcf804041",
+      "name": "security-misconfiguration-and-security-headers.mp4",
+      "at": "2026-12-09T20:34:34.491Z",
+      "courses": [
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners",
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "2f93452dda711b0b78c37ca08f78129b6dcbc760d6ce255df55122d2cf0b9846": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/76804a23-7a05-406f-8668-5502cfc07733/resources/ea95ce11-335f-40f1-bc3b-2f2ec1a369d6/security-misconfiguration-and-security-headers-slides.pdf",
+      "name": "security-misconfiguration-and-security-headers-slides.pdf",
+      "at": "2026-12-09T20:34:36.060Z",
+      "courses": [
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners",
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "80c7015ba7ebf994e0935f3f1ecc1a1c9a9555605d0eaf380e03eb7fbc2faf94": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/76804a23-7a05-406f-8668-5502cfc07733/resources/5fba447e-ff3b-4f71-8adc-23988883d6fb/security-misconfiguration-and-security-headers-lab.zip",
+      "name": "security-misconfiguration-and-security-headers-lab.zip",
+      "at": "2026-12-09T20:34:36.346Z",
+      "courses": [
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners",
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
     }
   }
 }

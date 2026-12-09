@@ -66,7 +66,8 @@
     "40-devsecops-shared/18e-dso-demo-five-scanners": "e5e527c2-f7be-44bc-81ed-35eb668ea50e",
     "40-devsecops-shared/18f-dso-demo-gate-exception": "1e37698d-c238-4f0c-8b39-3131985ac0f7",
     "40-devsecops-shared/09d-dso-demo-defence-in-depth": "57d59c98-4e2e-4224-aba9-ad17e7a94e2b",
-    "100-beginner-courses/devsecops-aws/00-welcome": "37eb32a6-6ff2-4265-8638-50e407a7c74c"
+    "100-beginner-courses/devsecops-aws/00-welcome": "37eb32a6-6ff2-4265-8638-50e407a7c74c",
+    "40-devsecops-shared/23-dso-misconfiguration-headers": "bc02bdcb-0f31-4320-bcdf-90e17db15e89"
   },
   "articles": {},
   "files": {
@@ -141,6 +142,24 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/76804a23-7a05-406f-8668-5502cfc07733/resources/45e93fe5-e749-4557-987a-1c47b5f364b1/welcome-what-youll-be-able-to-do-slides.pdf",
       "name": "welcome-what-youll-be-able-to-do-slides.pdf",
       "at": "2026-12-09T20:11:26.860Z"
+    },
+    "975c99baf8a517e30e1566ec7c921f746db8fc8bbff9e190de22d2da1ff69b70": {
+      "kind": "video",
+      "assetId": "2f42b391-f1e4-4081-a4aa-0a3bcf804041",
+      "name": "security-misconfiguration-and-security-headers.mp4",
+      "at": "2026-12-09T20:34:34.482Z"
+    },
+    "2f93452dda711b0b78c37ca08f78129b6dcbc760d6ce255df55122d2cf0b9846": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/76804a23-7a05-406f-8668-5502cfc07733/resources/ea95ce11-335f-40f1-bc3b-2f2ec1a369d6/security-misconfiguration-and-security-headers-slides.pdf",
+      "name": "security-misconfiguration-and-security-headers-slides.pdf",
+      "at": "2026-12-09T20:34:36.053Z"
+    },
+    "80c7015ba7ebf994e0935f3f1ecc1a1c9a9555605d0eaf380e03eb7fbc2faf94": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/76804a23-7a05-406f-8668-5502cfc07733/resources/5fba447e-ff3b-4f71-8adc-23988883d6fb/security-misconfiguration-and-security-headers-lab.zip",
+      "name": "security-misconfiguration-and-security-headers-lab.zip",
+      "at": "2026-12-09T20:34:36.341Z"
     }
   },
   "courseId": "76804a23-7a05-406f-8668-5502cfc07733",
@@ -193,7 +212,8 @@
     "a079de79-6a58-4a07-a195-6591a09c5bfc": "d3728a2ed629d3280adfbc987d6dddd0b38d610bdb19dec5ab99c62bb693e843",
     "479a0ea8-4661-4520-a0a8-5cdff1c1c1cc": "3f84af141d02ccfe27ab9d15ec05bfce334f502cbdc7c809b1935df9ae4ba091",
     "1f596683-e758-473d-b6d3-96ef19d7fbf6": "c9c173aa096c4726441b27c78ec65e2809e5d540d5f54af318b4c5a09418b32d",
-    "08c200f0-2cea-4210-ac95-82a24a841067": "fdbfb09fb1fe290e832f6012488a7007f0f76f0f7b62b9e0b7ebf45f83ad016b"
+    "08c200f0-2cea-4210-ac95-82a24a841067": "fdbfb09fb1fe290e832f6012488a7007f0f76f0f7b62b9e0b7ebf45f83ad016b",
+    "2f42b391-f1e4-4081-a4aa-0a3bcf804041": "4d04f372dfe9a8232e1b89a0fe885830c7f1deba5426868d26f16f66a79d60fd"
   },
   "resources": {
     "40-devsecops-shared/01-dso-meet-shopstack#slides": "1f82f99a12a7489a916d0c7cf89041ffd861e9221f0bca398c2b540165f8ebec",
@@ -238,7 +258,9 @@
     "40-devsecops-shared/18f-dso-demo-gate-exception#labs": "0cc2d07a4100be01b5da25986f9538b1909e0c2fd3c7ee29a40a16514f0344c0",
     "40-devsecops-shared/09d-dso-demo-defence-in-depth#slides": "f9839df467e91b5ac93ae58ee858543ead1976036dccf92986a8081f13ac35a8",
     "40-devsecops-shared/09d-dso-demo-defence-in-depth#labs": "0d47bb1120a32b74d8c1853e208e62f65674fa5bffac1425975e90e510960dd8",
-    "100-beginner-courses/devsecops-aws/00-welcome#slides": "90fb072f70b33bb6679e2c960ff5246e04a1e8d8ec8ab5c4a0a97708dbdc718b"
+    "100-beginner-courses/devsecops-aws/00-welcome#slides": "90fb072f70b33bb6679e2c960ff5246e04a1e8d8ec8ab5c4a0a97708dbdc718b",
+    "40-devsecops-shared/23-dso-misconfiguration-headers#slides": "2f93452dda711b0b78c37ca08f78129b6dcbc760d6ce255df55122d2cf0b9846",
+    "40-devsecops-shared/23-dso-misconfiguration-headers#labs": "80c7015ba7ebf994e0935f3f1ecc1a1c9a9555605d0eaf380e03eb7fbc2faf94"
   },
   "quizFiles": {
     "40-devsecops-shared/01-dso-meet-shopstack": "ad4b4d73701b69bf61c265587d4dc552b2ccebd552582c335023d40e4bb64afd",
@@ -268,6 +290,7 @@
     "40-devsecops-shared/18e-dso-demo-five-scanners": "7f9d3a834685571f3b863de7065bb3fa78153b581856fa953c8495a4e0664c29",
     "40-devsecops-shared/18f-dso-demo-gate-exception": "e0a81c6d349bca271c54bfb2851eb6af173a5c1b568f737552d98f6793d49835",
     "40-devsecops-shared/09d-dso-demo-defence-in-depth": "e05ea545a8c4b61f9b22db6a0fc4fe80f94cce30a7a53f48addefd02e9c35916",
-    "100-beginner-courses/devsecops-aws/00-welcome": "ddcf6337c4772a3199e43b2922e9450f08d2334118a589462cfa322c2dcc69b3"
+    "100-beginner-courses/devsecops-aws/00-welcome": "ddcf6337c4772a3199e43b2922e9450f08d2334118a589462cfa322c2dcc69b3",
+    "40-devsecops-shared/23-dso-misconfiguration-headers": "31af2868af7884a8345df396debf0083af2c47ba4ee6715f0f2dc1f457b3102a"
   }
 }

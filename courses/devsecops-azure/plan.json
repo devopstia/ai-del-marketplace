@@ -299,8 +299,7 @@
         {
           "folder": "40-devsecops-shared/23-dso-misconfiguration-headers",
           "title": "Security misconfiguration and security headers",
-          "summary": "Harden defaults and add security headers. ZAP baseline before and after.",
-          "planned": true
+          "summary": "Harden defaults and add security headers. ZAP baseline before and after."
         },
         {
           "folder": "40-devsecops-shared/24-dso-ai-secure-code-review",

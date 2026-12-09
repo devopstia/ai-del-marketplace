@@ -342,7 +342,8 @@
     "40-devsecops-shared/18f-dso-demo-gate-exception": "c94ad2e7-dad4-4abe-a9e9-3cdabbd96a5c",
     "40-devsecops-shared/09d-dso-demo-defence-in-depth": "15648bf0-a8c7-4601-9a4a-0d6d613740ad",
     "40-devsecops-shared/81d-dso-demo-audit-log": "bdd9c4fc-3f6c-4428-b514-478cca962c20",
-    "40-devsecops-shared/43-dso-secure-dockerfile": "cca5052e-e801-4025-aee1-2bf8c8262952"
+    "40-devsecops-shared/43-dso-secure-dockerfile": "cca5052e-e801-4025-aee1-2bf8c8262952",
+    "40-devsecops-shared/23-dso-misconfiguration-headers": "a21662aa-d3ca-4364-a6fb-5cd8cf43baf4"
   },
   "articles": {},
   "files": {
@@ -561,7 +562,8 @@
     "3feec77f-d746-444a-bb37-f6fb47336b16": "336c4a7426799fdb0dc6109260687a3d7298f6c0efb152286a30ffc6dc7e8ebc",
     "636943bc-5d46-4a27-b827-b93d1d100ff8": "bda24039dd4a0fe1ffaff3487303a2fbcbc406546328eed8109e840432531a4b",
     "4c1a8f7f-33ae-4609-9c1b-f821f6667bc1": "9a00724fdf49ca517c520c7b1ae9620b6faf18137c1177da4bb0d05510608dd3",
-    "1f596683-e758-473d-b6d3-96ef19d7fbf6": "c9c173aa096c4726441b27c78ec65e2809e5d540d5f54af318b4c5a09418b32d"
+    "1f596683-e758-473d-b6d3-96ef19d7fbf6": "c9c173aa096c4726441b27c78ec65e2809e5d540d5f54af318b4c5a09418b32d",
+    "2f42b391-f1e4-4081-a4aa-0a3bcf804041": "4d04f372dfe9a8232e1b89a0fe885830c7f1deba5426868d26f16f66a79d60fd"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
@@ -662,7 +664,9 @@
     "40-devsecops-shared/81d-dso-demo-audit-log#slides": "2f2188db5b69ac898036341122b9ead8a2f912e950efb752883c4391ce71faae",
     "40-devsecops-shared/81d-dso-demo-audit-log#labs": "38eeab5831d0d8fd8275c1ef720b123df18ef1f469bbdd9f2e87ff0a77b74e44",
     "40-devsecops-shared/43-dso-secure-dockerfile#slides": "c1383d3d3d98a16d1d4f7122e8d9817c9e658d13112cf8ce3f7bb1dcce13e38d",
-    "40-devsecops-shared/43-dso-secure-dockerfile#labs": "14d9df40f0ec36abe59058a493d71adbc00e2dc485c622520a5557c573d2f898"
+    "40-devsecops-shared/43-dso-secure-dockerfile#labs": "14d9df40f0ec36abe59058a493d71adbc00e2dc485c622520a5557c573d2f898",
+    "40-devsecops-shared/23-dso-misconfiguration-headers#slides": "2f93452dda711b0b78c37ca08f78129b6dcbc760d6ce255df55122d2cf0b9846",
+    "40-devsecops-shared/23-dso-misconfiguration-headers#labs": "80c7015ba7ebf994e0935f3f1ecc1a1c9a9555605d0eaf380e03eb7fbc2faf94"
   },
   "quizFiles": {
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
@@ -737,6 +741,7 @@
     "40-devsecops-shared/18f-dso-demo-gate-exception": "e0a81c6d349bca271c54bfb2851eb6af173a5c1b568f737552d98f6793d49835",
     "40-devsecops-shared/09d-dso-demo-defence-in-depth": "e05ea545a8c4b61f9b22db6a0fc4fe80f94cce30a7a53f48addefd02e9c35916",
     "40-devsecops-shared/81d-dso-demo-audit-log": "10b31663d7c475c91a24324941aef7f0771c1d22ed9958ce86b9948208382b78",
-    "40-devsecops-shared/43-dso-secure-dockerfile": "bffebc212d12d52799876fa225bb1236fb9f537a6acc5842216668ea3120c3dd"
+    "40-devsecops-shared/43-dso-secure-dockerfile": "bffebc212d12d52799876fa225bb1236fb9f537a6acc5842216668ea3120c3dd",
+    "40-devsecops-shared/23-dso-misconfiguration-headers": "31af2868af7884a8345df396debf0083af2c47ba4ee6715f0f2dc1f457b3102a"
   }
 }
