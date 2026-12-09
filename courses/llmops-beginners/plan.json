@@ -145,8 +145,7 @@
           "folder": "43-aiops-shared/07-aio-config-secrets",
           "title": "Configuration, keys and environments for AI apps",
           "summary": "Separate config per environment and keep keys out of code. dev/stage/prod .env profiles, key from a secret store, startup validation.",
-          "short": "Configuration, keys and environments for AI",
-          "planned": true
+          "short": "Configuration, keys and environments for AI"
         }
       ]
     },

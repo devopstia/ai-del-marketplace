@@ -11339,6 +11339,40 @@
         "devsecops-aws",
         "devsecops-azure"
       ]
+    },
+    "f8ab095f5f5b005a54487f08559bcb94e7022c200beb634efd46d374ab084ab8": {
+      "kind": "video",
+      "assetId": "9c4f12c7-30eb-4191-92b0-255a49bde156",
+      "name": "configuration-keys-and-environments-for-ai-apps.mp4",
+      "at": "2026-12-09T08:54:34.217Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ],
+      "status": "ready"
+    },
+    "00ca46dabf255d630d4241fc34134a6abeca97656792f4a35a1e120eac4c4e2b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/05b2b0ee-5242-47ec-99f9-0d269cee581d/configuration-keys-and-environments-for-ai-apps-slides.pdf",
+      "name": "configuration-keys-and-environments-for-ai-apps-slides.pdf",
+      "at": "2026-12-09T08:54:35.519Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ]
+    },
+    "a672ac0534444c1a0faef6cf74e377b04a8ec5c32d8e5f5594d0e45d77e35216": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/8922b346-256c-4362-aa2b-dd0b57e055f0/configuration-keys-and-environments-for-ai-apps-lab.zip",
+      "name": "configuration-keys-and-environments-for-ai-apps-lab.zip",
+      "at": "2026-12-09T08:54:35.815Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ]
     }
   }
 }
