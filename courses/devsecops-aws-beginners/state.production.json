@@ -160,6 +160,12 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/76804a23-7a05-406f-8668-5502cfc07733/resources/5fba447e-ff3b-4f71-8adc-23988883d6fb/security-misconfiguration-and-security-headers-lab.zip",
       "name": "security-misconfiguration-and-security-headers-lab.zip",
       "at": "2026-12-09T20:34:36.341Z"
+    },
+    "cfc514547581ba7303b84ac83a6717fe30b4a7a0c655332e5fd7803b63f54036": {
+      "kind": "video",
+      "assetId": "3aca6539-3f2d-4ca3-b173-5c6784f915ed",
+      "name": "ai-as-a-security-teammate-what-it-can-and-cant-do.mp4",
+      "at": "2026-12-09T21:08:26.316Z"
     }
   },
   "courseId": "76804a23-7a05-406f-8668-5502cfc07733",
@@ -213,7 +219,8 @@
     "479a0ea8-4661-4520-a0a8-5cdff1c1c1cc": "3f84af141d02ccfe27ab9d15ec05bfce334f502cbdc7c809b1935df9ae4ba091",
     "1f596683-e758-473d-b6d3-96ef19d7fbf6": "c9c173aa096c4726441b27c78ec65e2809e5d540d5f54af318b4c5a09418b32d",
     "08c200f0-2cea-4210-ac95-82a24a841067": "fdbfb09fb1fe290e832f6012488a7007f0f76f0f7b62b9e0b7ebf45f83ad016b",
-    "2f42b391-f1e4-4081-a4aa-0a3bcf804041": "4d04f372dfe9a8232e1b89a0fe885830c7f1deba5426868d26f16f66a79d60fd"
+    "2f42b391-f1e4-4081-a4aa-0a3bcf804041": "4d04f372dfe9a8232e1b89a0fe885830c7f1deba5426868d26f16f66a79d60fd",
+    "3aca6539-3f2d-4ca3-b173-5c6784f915ed": "c01eb4bc2a589213a74c9a3a44b3aaaa219a003a85760e93cc873d1e206d7ffe"
   },
   "resources": {
     "40-devsecops-shared/01-dso-meet-shopstack#slides": "1f82f99a12a7489a916d0c7cf89041ffd861e9221f0bca398c2b540165f8ebec",
