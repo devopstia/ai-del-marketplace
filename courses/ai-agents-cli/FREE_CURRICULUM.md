@@ -13,7 +13,7 @@ Technical beginner (COURSE_STANDARD §1a). 9 lessons, 1 h 30 min. Checked 2026-1
 - Folder: `51-agents-cli/01-acl-chat-vs-agents` · 8 min · shared
 - Objective: Explain the difference: an agent reads your project, runs tools and changes files, with you approving
 - Hands-on: same question to a chat and to an agent on a tiny repo
-- Tools: browser, GitHub Copilot CLI (alternative: Gemini CLI with a free AI Studio API key)
+- Tools: browser, GitHub Copilot CLI (also named, not demonstrated: Antigravity CLI, Google's free CLI agent; Gemini CLI now needs a business licence or a paid API key)
 - Quiz: 5–8 questions (§8a) · PDF slides · no lab
 - Reuse: shared new recording · Status: planned, awaiting approval
 
@@ -35,9 +35,9 @@ Technical beginner (COURSE_STANDARD §1a). 9 lessons, 1 h 30 min. Checked 2026-1
 
 ### F04 Install your first AI CLI agent and finish a small task
 - Folder: `50-agents-cli-free/04-acf-first-cli-agent` · 15 min · lab
-- Objective: Install a CLI agent that has a free option (Copilot CLI with Copilot Free, or Gemini CLI with a free AI Studio API key), sign in safely and complete a bounded task you review in a diff
+- Objective: Install a CLI agent that has a free option (Copilot CLI with Copilot Free, or Antigravity CLI, Google's free CLI agent, named but not demonstrated), sign in safely and complete a bounded task you review in a diff
 - Hands-on: fix a typo bug + add one test in the starter repo, approve each step
-- Tools: GitHub Copilot CLI (Copilot Free) or Gemini CLI (free AI Studio API key)
+- Tools: GitHub Copilot CLI (Copilot Free) (Antigravity CLI named as Google's free option)
 - Quiz: 8–12 questions (§8a) · PDF slides · lab ZIP (StatusDesk at the right commit)
 - Reuse: new · Status: planned, awaiting approval
 
@@ -45,7 +45,7 @@ Technical beginner (COURSE_STANDARD §1a). 9 lessons, 1 h 30 min. Checked 2026-1
 - Folder: `50-agents-cli-free/05-acf-instructions-memory-skills` · 12 min · lab
 - Objective: Write a short AGENTS.md (Copilot CLI reads it, plus .github/copilot-instructions.md), close the session, start a fresh one and resume from your notes
 - Hands-on: fresh session continues the task from HANDOVER.md
-- Tools: GitHub Copilot CLI (alternative: Gemini CLI with a free AI Studio API key)
+- Tools: GitHub Copilot CLI (also named, not demonstrated: Antigravity CLI, Google's free CLI agent; Gemini CLI now needs a business licence or a paid API key)
 - Quiz: 8–12 questions (§8a) · PDF slides · lab ZIP (StatusDesk at the right commit)
 - Reuse: new · Status: planned, awaiting approval
 
@@ -61,7 +61,7 @@ Technical beginner (COURSE_STANDARD §1a). 9 lessons, 1 h 30 min. Checked 2026-1
 - Folder: `50-agents-cli-free/07-acf-website-with-agent` · 15 min · lab
 - Objective: Plan, build and verify a one-page site locally in the browser, then review what changed
 - Hands-on: a small status page built from a written plan; checked in the browser
-- Tools: GitHub Copilot CLI (alternative: Gemini CLI with a free AI Studio API key), browser
+- Tools: GitHub Copilot CLI (also named, not demonstrated: Antigravity CLI, Google's free CLI agent; Gemini CLI now needs a business licence or a paid API key), browser
 - Quiz: 8–12 questions (§8a) · PDF slides · lab ZIP (StatusDesk at the right commit)
 - Reuse: new · Status: planned, awaiting approval
 

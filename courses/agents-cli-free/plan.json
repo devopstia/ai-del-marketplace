@@ -42,7 +42,7 @@
     "requirements": [
       "A computer you can install software on (Windows, macOS or Linux)",
       "Comfortable using a computer; terminal and Git basics are taught",
-      "A free GitHub account (Copilot Free includes Copilot CLI), or a free Google AI Studio API key for Gemini CLI; limits explained in the course"
+      "A free GitHub account (Copilot Free includes Copilot CLI); limits explained in the course"
     ],
     "priceCents": 0,
     "comingSoon": true
@@ -85,7 +85,7 @@
         {
           "folder": "50-agents-cli-free/04-acf-first-cli-agent",
           "title": "Install your first AI CLI agent and finish a small task",
-          "summary": "Install a CLI agent that has a free option (Copilot CLI with Copilot Free, or Gemini CLI with a free AI Studio API key), sign in safely and complete a bounded task you review in a diff. Hands-on: fix a typo bug + add one test in the starter repo, approve each step.",
+          "summary": "Install a CLI agent that has a free option (Copilot CLI with Copilot Free, or Antigravity CLI, Google's free CLI agent, named but not demonstrated), sign in safely and complete a bounded task you review in a diff. Hands-on: fix a typo bug + add one test in the starter repo, approve each step.",
           "short": "Install your first AI CLI agent and finish a small task",
           "preview": true,
           "planned": true
