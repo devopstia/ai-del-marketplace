@@ -65,7 +65,8 @@
     "100-beginner-courses/devsecops-aws/99-continue-learning": "611d11d6-465d-4551-a306-60f8e39b5801",
     "40-devsecops-shared/18e-dso-demo-five-scanners": "e5e527c2-f7be-44bc-81ed-35eb668ea50e",
     "40-devsecops-shared/18f-dso-demo-gate-exception": "1e37698d-c238-4f0c-8b39-3131985ac0f7",
-    "40-devsecops-shared/09d-dso-demo-defence-in-depth": "57d59c98-4e2e-4224-aba9-ad17e7a94e2b"
+    "40-devsecops-shared/09d-dso-demo-defence-in-depth": "57d59c98-4e2e-4224-aba9-ad17e7a94e2b",
+    "100-beginner-courses/devsecops-aws/00-welcome": "37eb32a6-6ff2-4265-8638-50e407a7c74c"
   },
   "articles": {},
   "files": {
@@ -128,6 +129,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/76804a23-7a05-406f-8668-5502cfc07733/resources/06c0cf98-a400-4e4e-a3c2-29dcd7cc29bd/set-up-your-lab-docker-vs-code-kind-and-your-ai-assistant-slides.pdf",
       "name": "set-up-your-lab-docker-vs-code-kind-and-your-ai-assistant-slides.pdf",
       "at": "2026-12-09T19:29:01.115Z"
+    },
+    "a87c7e507993cf9476a9816799b361e61b8eff1b48654e3ecdc9b3a8c1bdce6d": {
+      "kind": "video",
+      "assetId": "08c200f0-2cea-4210-ac95-82a24a841067",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-09T20:11:25.851Z"
+    },
+    "90fb072f70b33bb6679e2c960ff5246e04a1e8d8ec8ab5c4a0a97708dbdc718b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/76804a23-7a05-406f-8668-5502cfc07733/resources/45e93fe5-e749-4557-987a-1c47b5f364b1/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-09T20:11:26.860Z"
     }
   },
   "courseId": "76804a23-7a05-406f-8668-5502cfc07733",
@@ -179,7 +192,8 @@
     "79f0b9ef-be0b-4c5f-b5da-e4cdfdaa9e88": "c6f9a892e80036a4411d8176e79857db52accc13f53c99833d25aa53048d0ad1",
     "a079de79-6a58-4a07-a195-6591a09c5bfc": "d3728a2ed629d3280adfbc987d6dddd0b38d610bdb19dec5ab99c62bb693e843",
     "479a0ea8-4661-4520-a0a8-5cdff1c1c1cc": "3f84af141d02ccfe27ab9d15ec05bfce334f502cbdc7c809b1935df9ae4ba091",
-    "1f596683-e758-473d-b6d3-96ef19d7fbf6": "c9c173aa096c4726441b27c78ec65e2809e5d540d5f54af318b4c5a09418b32d"
+    "1f596683-e758-473d-b6d3-96ef19d7fbf6": "c9c173aa096c4726441b27c78ec65e2809e5d540d5f54af318b4c5a09418b32d",
+    "08c200f0-2cea-4210-ac95-82a24a841067": "fdbfb09fb1fe290e832f6012488a7007f0f76f0f7b62b9e0b7ebf45f83ad016b"
   },
   "resources": {
     "40-devsecops-shared/01-dso-meet-shopstack#slides": "1f82f99a12a7489a916d0c7cf89041ffd861e9221f0bca398c2b540165f8ebec",
@@ -223,7 +237,8 @@
     "40-devsecops-shared/18f-dso-demo-gate-exception#slides": "4603a0446657bbca1a076991869bebd9295e5f54c5077475ce511a6172f5bd1d",
     "40-devsecops-shared/18f-dso-demo-gate-exception#labs": "0cc2d07a4100be01b5da25986f9538b1909e0c2fd3c7ee29a40a16514f0344c0",
     "40-devsecops-shared/09d-dso-demo-defence-in-depth#slides": "f9839df467e91b5ac93ae58ee858543ead1976036dccf92986a8081f13ac35a8",
-    "40-devsecops-shared/09d-dso-demo-defence-in-depth#labs": "0d47bb1120a32b74d8c1853e208e62f65674fa5bffac1425975e90e510960dd8"
+    "40-devsecops-shared/09d-dso-demo-defence-in-depth#labs": "0d47bb1120a32b74d8c1853e208e62f65674fa5bffac1425975e90e510960dd8",
+    "100-beginner-courses/devsecops-aws/00-welcome#slides": "90fb072f70b33bb6679e2c960ff5246e04a1e8d8ec8ab5c4a0a97708dbdc718b"
   },
   "quizFiles": {
     "40-devsecops-shared/01-dso-meet-shopstack": "ad4b4d73701b69bf61c265587d4dc552b2ccebd552582c335023d40e4bb64afd",
@@ -252,6 +267,7 @@
     "100-beginner-courses/devsecops-aws/99-continue-learning": "800e14d95a006908f26cee6eb6c0d7d7eded24275f6fc31a8451aa0e19bc1911",
     "40-devsecops-shared/18e-dso-demo-five-scanners": "7f9d3a834685571f3b863de7065bb3fa78153b581856fa953c8495a4e0664c29",
     "40-devsecops-shared/18f-dso-demo-gate-exception": "e0a81c6d349bca271c54bfb2851eb6af173a5c1b568f737552d98f6793d49835",
-    "40-devsecops-shared/09d-dso-demo-defence-in-depth": "e05ea545a8c4b61f9b22db6a0fc4fe80f94cce30a7a53f48addefd02e9c35916"
+    "40-devsecops-shared/09d-dso-demo-defence-in-depth": "e05ea545a8c4b61f9b22db6a0fc4fe80f94cce30a7a53f48addefd02e9c35916",
+    "100-beginner-courses/devsecops-aws/00-welcome": "ddcf6337c4772a3199e43b2922e9450f08d2334118a589462cfa322c2dcc69b3"
   }
 }

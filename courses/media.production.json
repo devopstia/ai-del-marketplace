@@ -12161,6 +12161,25 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure"
       ]
+    },
+    "a87c7e507993cf9476a9816799b361e61b8eff1b48654e3ecdc9b3a8c1bdce6d": {
+      "kind": "video",
+      "assetId": "08c200f0-2cea-4210-ac95-82a24a841067",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-09T20:11:25.858Z",
+      "courses": [
+        "devsecops-aws-beginners"
+      ],
+      "status": "ready"
+    },
+    "90fb072f70b33bb6679e2c960ff5246e04a1e8d8ec8ab5c4a0a97708dbdc718b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/76804a23-7a05-406f-8668-5502cfc07733/resources/45e93fe5-e749-4557-987a-1c47b5f364b1/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-09T20:11:26.869Z",
+      "courses": [
+        "devsecops-aws-beginners"
+      ]
     }
   }
 }
