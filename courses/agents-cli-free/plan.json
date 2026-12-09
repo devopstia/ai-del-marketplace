@@ -106,8 +106,7 @@
           "folder": "50-agents-cli-free/06-acf-master-and-sub-agents",
           "title": "Master agents and sub-agents, explained",
           "summary": "Explain delegation, task boundaries and why a person still reviews. Hands-on: watch a lead agent split a task and review results.",
-          "short": "Master agents and sub-agents, explained",
-          "planned": true
+          "short": "Master agents and sub-agents, explained"
         },
         {
           "folder": "50-agents-cli-free/07-acf-website-with-agent",
