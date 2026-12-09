@@ -71,8 +71,7 @@
           "folder": "98-free-meta-muse/04-fmu-how-agents-work",
           "title": "How a personal agent works",
           "summary": "Animated loop: understand, plan, open the browser, act, check, ask you first.",
-          "short": "How agents work",
-          "planned": true
+          "short": "How agents work"
         },
         {
           "folder": "98-free-meta-muse/05-fmu-agent-demo",
