@@ -600,6 +600,12 @@
       "assetId": "f647eee4-8cd6-4fb1-a5c9-b592021d0613",
       "name": "welcome-what-youll-build-in-this-course.mp4",
       "at": "2026-12-09T20:44:42.910Z"
+    },
+    "2606494bcc73975ece4a7458f51175ea42f7d07961ed0346d7a1cba8d13427c5": {
+      "kind": "video",
+      "assetId": "bad41168-ec1c-437d-afa1-f3e16530313c",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-09T22:16:10.141Z"
     }
   },
   "courseId": "bd30f93e-293d-42b4-89b8-121f1826531c",

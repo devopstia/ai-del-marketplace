@@ -12375,6 +12375,16 @@
         "prep-aif-c01"
       ],
       "status": "ready"
+    },
+    "2606494bcc73975ece4a7458f51175ea42f7d07961ed0346d7a1cba8d13427c5": {
+      "kind": "video",
+      "assetId": "bad41168-ec1c-437d-afa1-f3e16530313c",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-09T22:16:10.150Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "processing"
     }
   }
 }
