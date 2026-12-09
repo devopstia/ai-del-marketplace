@@ -36,7 +36,6 @@
           "title": "Welcome: what you'll be able to do",
           "summary": "What this beginner course covers, who it is for, and the first real result you will have by the end.",
           "short": "Welcome",
-          "planned": true,
           "role": "intro",
           "preview": true
         },

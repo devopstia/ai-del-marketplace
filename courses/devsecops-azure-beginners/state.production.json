@@ -73,7 +73,8 @@
     "42-devsecops-azure/02-dsz-shared-responsibility": "58b76b64-1e8f-4dcf-acd1-fd0abeb47ec3",
     "42-devsecops-azure/07-dsz-pim-mfa": "56f08690-212e-460d-886a-a568aa195c13",
     "42-devsecops-azure/12-dsz-key-vault-basics": "8aa3eaff-5daf-493b-a49d-04ed7f092f4a",
-    "40-devsecops-shared/23-dso-misconfiguration-headers": "1f708ca8-1be6-47c3-9bf8-8e8eb89b3ff0"
+    "40-devsecops-shared/23-dso-misconfiguration-headers": "1f708ca8-1be6-47c3-9bf8-8e8eb89b3ff0",
+    "100-beginner-courses/devsecops-azure/00-welcome": "cdc8e993-5706-4f4d-a733-06650de1a21f"
   },
   "articles": {},
   "files": {
@@ -88,6 +89,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/361a84a9-24a0-4e5f-8a41-dcd1dc448473/resources/9ba6d711-b4a6-475c-9109-468ab8261faf/continue-learning-ai-powered-devsecops-on-azure-from-beginner-to-advanced-slides.pdf",
       "name": "continue-learning-ai-powered-devsecops-on-azure-from-beginner-to-advanced-slides.pdf",
       "at": "2026-12-08T19:43:53.847Z"
+    },
+    "a98c6f113706bb89cf558de801ce780a7e0884af29810a3369619a0d5bd6681a": {
+      "kind": "video",
+      "assetId": "ec9bf7b6-06a5-489d-9212-e7f09f041b3e",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-09T20:58:27.041Z"
+    },
+    "a57ce4a840c2d6b93670274860caef1338e519279acb2cf792e92af1bcc73374": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/361a84a9-24a0-4e5f-8a41-dcd1dc448473/resources/27ce0e8c-4bc9-462b-99a5-37d7670703c8/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-09T20:58:27.974Z"
     }
   },
   "courseId": "361a84a9-24a0-4e5f-8a41-dcd1dc448473",
@@ -142,7 +155,8 @@
     "da5ae881-8470-4fbb-9840-c2e92fac3382": "c2f59bc673caf04e8b39731a812f1fe84c0a39d444086b5e359351e0f22e2991",
     "a608aaed-dc61-46c0-9113-a189b0ef12f8": "04c69f5cc63d6dac64ee1dfbb2c44ad341f612bd25299982c5da4f150ed8d099",
     "1f596683-e758-473d-b6d3-96ef19d7fbf6": "c9c173aa096c4726441b27c78ec65e2809e5d540d5f54af318b4c5a09418b32d",
-    "2f42b391-f1e4-4081-a4aa-0a3bcf804041": "4d04f372dfe9a8232e1b89a0fe885830c7f1deba5426868d26f16f66a79d60fd"
+    "2f42b391-f1e4-4081-a4aa-0a3bcf804041": "4d04f372dfe9a8232e1b89a0fe885830c7f1deba5426868d26f16f66a79d60fd",
+    "ec9bf7b6-06a5-489d-9212-e7f09f041b3e": "de5ccf1f1e14f70a3aed1a6fc52727bf45e67bb647f8bc3f8280b68066b2955b"
   },
   "resources": {
     "40-devsecops-shared/01-dso-meet-shopstack#slides": "1f82f99a12a7489a916d0c7cf89041ffd861e9221f0bca398c2b540165f8ebec",
@@ -191,7 +205,8 @@
     "42-devsecops-azure/07-dsz-pim-mfa#slides": "b9f2892b393afae1bb85badc496e0e7d4f6e3f91c5be44a28ad7b61c47af9fa2",
     "42-devsecops-azure/12-dsz-key-vault-basics#slides": "f0d46e32f0120891d0f021213477d3d6cc176bddd67eb1a1cf0d41995b36c0cf",
     "40-devsecops-shared/23-dso-misconfiguration-headers#slides": "2f93452dda711b0b78c37ca08f78129b6dcbc760d6ce255df55122d2cf0b9846",
-    "40-devsecops-shared/23-dso-misconfiguration-headers#labs": "80c7015ba7ebf994e0935f3f1ecc1a1c9a9555605d0eaf380e03eb7fbc2faf94"
+    "40-devsecops-shared/23-dso-misconfiguration-headers#labs": "80c7015ba7ebf994e0935f3f1ecc1a1c9a9555605d0eaf380e03eb7fbc2faf94",
+    "100-beginner-courses/devsecops-azure/00-welcome#slides": "a57ce4a840c2d6b93670274860caef1338e519279acb2cf792e92af1bcc73374"
   },
   "quizFiles": {
     "40-devsecops-shared/01-dso-meet-shopstack": "ad4b4d73701b69bf61c265587d4dc552b2ccebd552582c335023d40e4bb64afd",
@@ -224,6 +239,7 @@
     "42-devsecops-azure/02-dsz-shared-responsibility": "e077f07cb1f00aaba9ca7e2b4f50cb52fa93dfe784e7f9d83321cd724df48b0d",
     "42-devsecops-azure/07-dsz-pim-mfa": "78e7b308589f8c505f244535608ecc3a1815f61b07be47430ab1bc2d9a0d0923",
     "42-devsecops-azure/12-dsz-key-vault-basics": "9f2352c12908b69d16daf1fc72ee716904f2ebdaf6b5d4e65a22e3c95742d917",
-    "40-devsecops-shared/23-dso-misconfiguration-headers": "31af2868af7884a8345df396debf0083af2c47ba4ee6715f0f2dc1f457b3102a"
+    "40-devsecops-shared/23-dso-misconfiguration-headers": "31af2868af7884a8345df396debf0083af2c47ba4ee6715f0f2dc1f457b3102a",
+    "100-beginner-courses/devsecops-azure/00-welcome": "07626fc53931b20811060f9969620b72efacd039c8ad15a664df82f2718c55b1"
   }
 }

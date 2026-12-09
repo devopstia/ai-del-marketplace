@@ -12247,6 +12247,25 @@
         "n8n-automation"
       ],
       "status": "ready"
+    },
+    "a98c6f113706bb89cf558de801ce780a7e0884af29810a3369619a0d5bd6681a": {
+      "kind": "video",
+      "assetId": "ec9bf7b6-06a5-489d-9212-e7f09f041b3e",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-09T20:58:27.047Z",
+      "courses": [
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "a57ce4a840c2d6b93670274860caef1338e519279acb2cf792e92af1bcc73374": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/361a84a9-24a0-4e5f-8a41-dcd1dc448473/resources/27ce0e8c-4bc9-462b-99a5-37d7670703c8/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-09T20:58:27.979Z",
+      "courses": [
+        "devsecops-azure-beginners"
+      ]
     }
   }
 }
