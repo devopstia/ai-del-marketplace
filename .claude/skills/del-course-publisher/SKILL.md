@@ -48,8 +48,11 @@ final review below; only a super admin approves (Super Admin › Review queue).
     "sign in again": ask the owner to run the sign-in again, then re-run (nothing is lost). The studio has no server-side
     checksum de-duplication, so the state file's `files` map (sha256 → asset/storage key) is what prevents
     re-uploads: never delete `state.<env>.json`. The report's validation is computed by the publisher (no server-side
-    validation route in the studio). **At the end:** `! scripts/del-signin.sh --logout https://ai-devopseasylearning.com
-    <jar>` (or run it yourself: it signs out and deletes the jar).
+    validation route in the studio). **Keep the session open** (owner 2026-12-08, AGENTS rule 54): don't sign out after an
+    upload; for the session's authorised duration (~4 h) keep watching for newly QA-passed deliveries and upload them
+    with the same jar, then submit/approve live courses' revisions. Ask for a new sign-in only after a real 401 / "sign in
+    again"; no artificial keep-alive. Sign out (`scripts/del-signin.sh --logout https://ai-devopseasylearning.com <jar>`,
+    jar deleted) when the work is finished, the owner asks, or you stop.
   - **Agent key (staging, or when the owner asks for it):** Super Admin › AI agents, scopes `courses:read
     courses:write uploads submit`, ≤ 7 days, for the course's account; kept in the session scratchpad (`umask 077`),
     deleted at the end. On staging the admin can issue it through `/api/admin/agents/tokens`.
@@ -202,7 +205,9 @@ Follow this exactly; it is what worked.
 8. **Submit and approval:** the publisher submits (owner's approval to publish was given for this course); the owner
    approves in production's Super Admin › Review queue. Then the three reviews and browser QA (standard §9) on
    https://ai-devopseasylearning.com at 390/768/1440/1920, light and dark.
-9. **Clean up:** `scripts/del-signin.sh --logout /<scratchpad>/prod.jar` (signs out, deletes the jar). Never keep a
+9. **Keep going, then clean up** (AGENTS rule 54): while the session is open, upload each newly QA-passed delivery as it
+   arrives (same jar). When the session's work is finished, the owner asks, or you stop:
+   `scripts/del-signin.sh --logout /<scratchpad>/prod.jar` (signs out, deletes the jar). Never keep a
    production session or credentials in the repo, memory or reports.
 
 ## Catalogue courses: lessons from several folders, shared videos (owner 2026-11-27)

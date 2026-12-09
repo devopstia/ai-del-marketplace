@@ -423,6 +423,20 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     a full regeneration needs a stated reason. **The published video stays available until the corrected version has been
     reviewed and approved by the owner**, then it replaces the old one in the same lesson (progress kept). The plan and status
     live in `courses/VIDEO_IMPROVEMENT_PLAN.md`.
+54. **Continuous upload sessions** (owner 2026-12-08, PERMANENT; skill `del-course-publisher` › "Production upload: how it
+    works"). After the owner's production sign-in (`scripts/del-signin.sh`, password and code typed into the script or
+    pasted once by the owner, never written to any file), the upload agent **keeps the session open for its authorised
+    duration** (about 4 hours, within the API's inactivity and lifetime limits) and **does not sign out after each
+    upload**. While it is open, the agent keeps watching for newly delivered, QA-PASSED videos, captions, PDFs, lab ZIPs
+    and quizzes (video team messages, `docs/VIDEO_REVIEW_REPORT.md`, the delivery folders) and uploads them as soon as
+    they are ready, reusing the same session, without waiting to be asked; live courses get their draft revision
+    submitted and approved as usual. It asks for a new sign-in only when the session has actually ended (401 / "sign in
+    again"). Never extend or bypass the session limits (no artificial keep-alive traffic), never store passwords, codes,
+    cookies or tokens in instruction files, memory, reports or git (the cookie jar lives only in the session scratchpad,
+    `umask 077`), and sign out (`--logout`, jar deleted) when the session's work is finished, the owner asks, or the
+    agent stops. **Unchanged gates:** only QA-passed material is uploaded; launches (Coming soon → Published), price
+    changes, deletions, new courses and the replacements the rules reserve for the owner (rule 48 simplification plans,
+    rule 53 targeted corrections awaiting approval, anything the owner has put on hold) still need the owner's word.
 ## Known pitfalls
 - **Worktrees live in one folder** (owner 2026-12-08): `/home/tia/work/worktrees/marketplace/<name>` (e.g. `del-release` = main,
   `del-pricing-polish` = the owner's local stack), Insurance Hub in `/home/tia/work/worktrees/insurance-hub/`, the video review copy in

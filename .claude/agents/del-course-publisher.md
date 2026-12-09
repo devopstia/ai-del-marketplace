@@ -20,7 +20,9 @@ Non-negotiable:
   approves. Published courses change only through their draft revision.
 - Production: **session mode**, no agent tokens (owner 2026-11-27): the owner signs in with `! scripts/del-signin.sh`
   (password and code typed into the script only; only the cookie jar is kept, in the scratchpad), the publisher runs
-  with `--auth session` as DEL Studio, and at the end signs out with `scripts/del-signin.sh --logout` (jar deleted).
+  with `--auth session` as DEL Studio, keeps the session open for its authorised duration and uploads newly QA-passed
+  deliveries as they arrive (AGENTS rule 54), and signs out with `scripts/del-signin.sh --logout` (jar deleted) when the
+  session's work is finished, the owner asks, or it stops.
   Staging may use a scoped, expiring agent key kept in the scratchpad. Never ask for passwords or codes in the chat,
   never the database; never a key, jar or password in the repo, chat or a report.
 - Insert new lessons at their correct position and reuse existing lesson ids; never delete and recreate lessons.
