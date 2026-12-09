@@ -22,8 +22,8 @@
   },
   "course": {
     "title": "Prepare for the AWS Certified AI Practitioner (AIF-C01) Exam",
-    "subtitle": "Every official exam objective, taught with real AWS examples, domain practice sets and four timed mock exams",
-    "description": "This course prepares you for the **AWS Certified AI Practitioner (AIF-C01)** exam. It starts where the exam starts: we open the official certification page and exam guide together, then teach **every published exam objective**, domain by domain, with real demonstrations, a practice set after each domain and four timed mock exams written by us.\n\n**Who it's for:** Technical beginners: you use AI tools at work and want the AWS AI fundamentals certification. No machine-learning background needed.\n\n**The exam (official facts, checked 2026-11-28):** 90 minutes · 65 questions (50 scored, 15 unscored) · multiple choice and multiple response · scaled score 100–1,000, pass 700 · 100 USD. Always confirm on the official page before you book.\n\n*Independent course by DevOps Easy Learning. Not affiliated with, sponsored or endorsed by Amazon Web Services or Microsoft. AWS and Microsoft names are used only to identify the exams. No pass guarantee; all practice questions are written by us, never taken from real exams.*",
+    "subtitle": "All 69 official exam objectives, hands-on AWS labs and four timed mock exams",
+    "description": "This course prepares you for the **AWS Certified AI Practitioner (AIF-C01)** exam. It starts where the exam starts: we open the official certification page and exam guide together, then teach **every published exam objective**, domain by domain, with real demonstrations, four hands-on console labs, a quiz after every lesson and four timed mock exams written by us, plus a random practice exam from a separate 100-question pool.\n\n**Who it's for:** Technical beginners: you use AI tools at work and want the AWS AI fundamentals certification. No machine-learning background needed.\n\n**The exam (official facts, checked 2026-12-09 against exam guide version 1.2):** 90 minutes · 65 questions (50 scored, 15 unscored) · multiple choice and multiple response · scaled score 100–1,000, pass 700 · 100 USD. Always confirm on the official page before you book.\n\n*Independent course by DevOps Easy Learning. Not affiliated with, sponsored or endorsed by Amazon Web Services. The AWS name is used only to identify the exam. No pass guarantee; all practice questions are written by us, never taken from real exams.*",
     "level": "beginner",
     "language": "en",
     "categorySlug": "certification-prep",
@@ -31,7 +31,7 @@
     "objectives": [
       "Know exactly what the official exam covers, from the official page and exam guide",
       "Master every published objective, domain by domain",
-      "Practise with domain question sets and four timed mock exams",
+      "Practise with a quiz after every lesson, four timed mock exams and a random practice exam",
       "Walk into the exam with a checklist and a plan"
     ],
     "requirements": [
@@ -70,7 +70,6 @@
           "title": "The certification and who it is for, on the official certification page",
           "summary": "Official page: purpose, target candidate, recommended knowledge and prerequisites.",
           "short": "The certification and who it is for",
-          "preview": true,
           "role": "lesson"
         },
         {
@@ -90,8 +89,7 @@
           "folder": "46-prep-aif-c01/03-paif-course-map",
           "title": "How this course maps to every official objective (your checklist)",
           "summary": "Objective checklist PDF with the official objective ids.",
-          "short": "How this course maps to every official o",
-          "preview": true
+          "short": "How this course maps to every official o"
         }
       ]
     },
@@ -232,7 +230,8 @@
           "folder": "46-prep-aif-c01/12a-paif-bedrock-playground-lab",
           "title": "Hands-on: compare models and inference parameters in the Amazon Bedrock playground",
           "summary": "Lab: compare two models on one prompt, change temperature, top-p and max tokens, read token counts and estimate the cost per call; a least-privilege policy limits which models you can use.",
-          "short": "Bedrock playground lab"
+          "short": "Bedrock playground lab",
+          "preview": true
         },
         {
           "folder": "16-cloud-labs/08-aws-rag-live",
@@ -273,7 +272,7 @@
         {
           "folder": "46-prep-aif-c01/16a-paif-prompt-management-lab",
           "title": "Hands-on: save, version and test prompts with Amazon Bedrock Prompt Management",
-          "summary": "Lab: create a prompt with variables, publish version 1, call it, publish version 2 and compare, then remove every version with Terraform. Costs under a cent.",
+          "summary": "Lab: create a prompt with variables, publish version 1, test it, publish version 2 and compare the versions and two models side by side, then delete the prompt. All in the AWS console; costs under a cent.",
           "short": "Prompt Management lab"
         },
         {
@@ -320,7 +319,7 @@
         {
           "folder": "46-prep-aif-c01/21a-paif-guardrails-lab",
           "title": "Hands-on: block harmful prompts and mask personal data with Amazon Bedrock Guardrails",
-          "summary": "Lab: create a guardrail with a denied topic, prompt-attack filter and PII masking, test it in the console and from the CLI, then remove it with Terraform. Costs under a cent.",
+          "summary": "Lab: create a guardrail with a denied topic, prompt-attack filter and PII masking, test it in the console test pane and the playground, publish a version and read its trace, then delete it. All in the AWS console; costs a few cents at most.",
           "short": "Guardrails lab"
         },
         {

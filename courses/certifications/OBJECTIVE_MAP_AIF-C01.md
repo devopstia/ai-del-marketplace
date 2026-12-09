@@ -6,6 +6,8 @@ Official sources (checked 2026-11-28; objectives quoted briefly for mapping only
 - https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/aif-01-in-scope-services.html
 - https://docs.aws.amazon.com/aws-certification/latest/ai-practitioner-01/aif-01-out-of-scope-services.html
 
+**Re-verified 2026-12-09** against exam guide **version 1.2** (published 2026-10-29; revisions page lists 1.0, 1.1, 1.2): all 69 objective texts are identical to `generator/objectives.json`. Current coverage by the live prep course: 62 covered, 6 partly covered (1.1.2, 1.3.2, 1.3.3, 2.1.6, 2.2.2, 2.3.2), 1 missing (2.2.1); new lessons requested as CR-1623–1625. Details: `courses/prep-aif-c01/QUALITY_REVIEW_2026-12-09.md`. (The status columns below describe DEL's content before the prep course was built.)
+
 **69 official objectives.** Against DEL's existing content: 16 covered by recorded lessons, 24 partly covered, 12 covered by approved planned lessons, 17 gaps. The prep course teaches every one (last column).
 
 | Domain | Weight | Objectives | Covered | Partly | Planned | Gap |
