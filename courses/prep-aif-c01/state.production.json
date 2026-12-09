@@ -916,7 +916,18 @@
     "46-prep-aif-c01/12a-paif-bedrock-playground-lab": "f00a2287aadf6c9e0e3364769b67836b1fc26750d83d6cf4db3cc6bc88327470",
     "46-prep-aif-c01/16a-paif-prompt-management-lab": "d69c667876e263cc6a05ac197f6a0d6a629b157abdf2ad325aa734aeeb39829f",
     "46-prep-aif-c01/20a-paif-clarify-bias-lab": "300767f5eea2abbb16a5d5b8b0d2522d75208ddd79ccb4037b60b5931ce588f8",
-    "46-prep-aif-c01/21a-paif-guardrails-lab": "1e16ed545b0702f7b8335084b636144a348a06f3d107f4e53693b3e3d79cb5ff"
+    "46-prep-aif-c01/21a-paif-guardrails-lab": "1e16ed545b0702f7b8335084b636144a348a06f3d107f4e53693b3e3d79cb5ff",
+    "assessment:module-1": "bd7fcb01a1c0542ed06df2cd80fcbb8660a062fbd854004f0ca1dab2b3edb13a",
+    "assessment:module-2": "dbdb5a1d4f6e73b4b07a29294461a39f43e82c367a025af1239da3d55c6dfdfd",
+    "assessment:module-3": "6777359170cbb73788fae7c5470766000c997c775f52d5359aa7aff7e69a6951",
+    "assessment:module-4": "b3df82d27e483c8d7e18b312f290d9d39f0ba14740969ef6dbc275f31f230a9d",
+    "assessment:module-5": "dbcea28a99a46887dd2d26ad5cd34997472f1238039d4ae535c77e6aa0e33e38"
   },
-  "assessments": {}
+  "assessments": {
+    "module-1": "9d967609-77bf-49d2-b0de-161ee7effab5",
+    "module-2": "0e44d531-bc29-406e-ad26-cb46e729f3ed",
+    "module-3": "fbd07ab0-1e47-4a49-9088-c395196a9107",
+    "module-4": "e4aeeab7-9794-4be8-9b5c-9e842355ea96",
+    "module-5": "223427b8-8349-4b7a-89f0-60b8ed7295a5"
+  }
 }
