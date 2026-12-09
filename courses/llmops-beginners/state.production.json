@@ -50,7 +50,8 @@
     "16-cloud-labs/04-bedrock-chatbot-live": "f774dd9b-625f-48cc-833b-0ccdf3b76704",
     "26-llmops/11-llmops-11-bedrock-cloudwatch": "071fec95-dcec-4cb8-a305-1c51f04a8129",
     "100-beginner-courses/llmops/99-continue-learning": "4719713c-ce85-49e8-9518-fceb1da8606c",
-    "43-aiops-shared/07-aio-config-secrets": "f4fd9827-6ad5-4e9e-a6b5-ff2585511b40"
+    "43-aiops-shared/07-aio-config-secrets": "f4fd9827-6ad5-4e9e-a6b5-ff2585511b40",
+    "43-aiops-shared/01-aio-meet-assistops": "6a9e364e-4b3a-4477-84b3-04962edb236b"
   },
   "articles": {},
   "files": {
@@ -87,7 +88,8 @@
     "297f5dd6-9ca9-4ac4-bfb1-155baa69b1b7": "29cbbfabe31866c37281f9fd3d52bc7874f0e0ab4f0fbdc11a91d6e7a7e42984",
     "34a90826-6b1d-4c86-be1b-253a2efd3b2a": "9512f43ce89bc866c4b776bfc88d8f01948bbc3b25e394751b196d392c12f45b",
     "771cf0bc-c70e-4ffb-b602-0a739a571156": "8b574333434d80a73d03ae0d56d54ac2e53701c82f29da3afa3df3baf157142c",
-    "9c4f12c7-30eb-4191-92b0-255a49bde156": "c3fb762835bfd8f8d6af5855eb35e1a5e1ca4d5d9176e2f908ad4271655e89d2"
+    "9c4f12c7-30eb-4191-92b0-255a49bde156": "c3fb762835bfd8f8d6af5855eb35e1a5e1ca4d5d9176e2f908ad4271655e89d2",
+    "80391e41-5d14-48d8-b9cd-6bc119bc918b": "e709051c526c029571d1f9298256b4c226eb39d4be06489eff2c53c8eb3a4d34"
   },
   "resources": {
     "43-aiops-shared/04-aio-working-safely#slides": "f0e0d91ec621210b04ff4410704611cd50975712342127c28042944b8d2bbb3c",
@@ -111,7 +113,9 @@
     "26-llmops/11-llmops-11-bedrock-cloudwatch#labs": "f08897085ac32610474969c6ea7a98edaabb2cf35e1f1df34e056b0d5e21e5a6",
     "100-beginner-courses/llmops/99-continue-learning#slides": "12d3c8d03ff3e20e5ef2201a621d09ec6324daeb79d01c31cd3df868e0077551",
     "43-aiops-shared/07-aio-config-secrets#slides": "00ca46dabf255d630d4241fc34134a6abeca97656792f4a35a1e120eac4c4e2b",
-    "43-aiops-shared/07-aio-config-secrets#labs": "a672ac0534444c1a0faef6cf74e377b04a8ec5c32d8e5f5594d0e45d77e35216"
+    "43-aiops-shared/07-aio-config-secrets#labs": "a672ac0534444c1a0faef6cf74e377b04a8ec5c32d8e5f5594d0e45d77e35216",
+    "43-aiops-shared/01-aio-meet-assistops#slides": "409efded7517a6214ccbd2fba81a9268b27b4c41612a42b03364e77228b40320",
+    "43-aiops-shared/01-aio-meet-assistops#labs": "6053f0ba39555fdb32df0bbdeafbd37553cbfa22d849cebca769325ff876d796"
   },
   "quizFiles": {
     "43-aiops-shared/04-aio-working-safely": "664b8aeec57836b40822e1d5294246dfb056945fab1f8e75b45853d81792ea5d",
@@ -127,6 +131,7 @@
     "16-cloud-labs/04-bedrock-chatbot-live": "86f09b782e80a161f419cc6b61de32234f6b758af558a242915c322a1ef1f3f6",
     "26-llmops/11-llmops-11-bedrock-cloudwatch": "e8f3728d5e5975a5c2128c4df792f2c71ca6f042a91ded6269e1cab37f80c712",
     "100-beginner-courses/llmops/99-continue-learning": "4679976c015e8f26c044fb417cf4cd072753cf144442f7205807f58a4f9ce66d",
-    "43-aiops-shared/07-aio-config-secrets": "b39a510c083b35ff1f958456af6b2c3ba507d73cd2dbe562f71c2906750275bd"
+    "43-aiops-shared/07-aio-config-secrets": "b39a510c083b35ff1f958456af6b2c3ba507d73cd2dbe562f71c2906750275bd",
+    "43-aiops-shared/01-aio-meet-assistops": "6e27cf87a30ca1564da8c0af3239be2fdc3dc0d1174f7e8fd6298c5991a6ed69"
   }
 }

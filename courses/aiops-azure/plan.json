@@ -82,7 +82,6 @@
           "title": "Meet AssistOps: the AI system you will run in production",
           "summary": "Run AssistOps locally (a RAG help assistant + an on-call ops agent) and see what is missing for production. docker compose up: assistant, agent, Qdrant, Ollama; the 'production gaps' checklist.",
           "short": "Meet AssistOps",
-          "planned": true,
           "preview": true
         },
         {

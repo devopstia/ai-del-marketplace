@@ -11373,6 +11373,40 @@
         "aiops-azure",
         "llmops-beginners"
       ]
+    },
+    "155dedd558f251e73bda8a413674b5f8232e10c1f4da2b84ab7c3cd135d897aa": {
+      "kind": "video",
+      "assetId": "80391e41-5d14-48d8-b9cd-6bc119bc918b",
+      "name": "meet-assistops-the-ai-system-you-will-run-in-production.mp4",
+      "at": "2026-12-09T09:25:10.739Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ],
+      "status": "ready"
+    },
+    "409efded7517a6214ccbd2fba81a9268b27b4c41612a42b03364e77228b40320": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/3571fa14-ac0b-4d23-9235-a86916484ca8/meet-assistops-the-ai-system-you-will-run-in-production-slides.pdf",
+      "name": "meet-assistops-the-ai-system-you-will-run-in-production-slides.pdf",
+      "at": "2026-12-09T09:25:12.142Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ]
+    },
+    "6053f0ba39555fdb32df0bbdeafbd37553cbfa22d849cebca769325ff876d796": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/041c7ffd-27e4-4dc2-89bc-5d31ff58b6f1/meet-assistops-the-ai-system-you-will-run-in-production-lab.zip",
+      "name": "meet-assistops-the-ai-system-you-will-run-in-production-lab.zip",
+      "at": "2026-12-09T09:25:12.408Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ]
     }
   }
 }
