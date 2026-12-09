@@ -12346,6 +12346,25 @@
         "devsecops-aws",
         "devsecops-azure"
       ]
+    },
+    "0e415a6690ba10928f9f8ea3eb159dde7dea7edbb95a6cebbb102a767e57d9b8": {
+      "kind": "video",
+      "assetId": "ccc92e3d-457c-4032-8d23-e4ab68623988",
+      "name": "understanding-ai-cli-tools-which-one-and-what-it-costs.mp4",
+      "at": "2026-12-09T22:03:43.775Z",
+      "courses": [
+        "agents-cli-free"
+      ],
+      "status": "ready"
+    },
+    "4c214c8dd1bc8eefdc6ea22232f9c2d5e7e45449c50c2bca508e44f32809de16": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/1222271e-830e-4045-8818-fc5427db5e49/understanding-ai-cli-tools-which-one-and-what-it-costs-slides.pdf",
+      "name": "understanding-ai-cli-tools-which-one-and-what-it-costs-slides.pdf",
+      "at": "2026-12-09T22:03:45.309Z",
+      "courses": [
+        "agents-cli-free"
+      ]
     }
   }
 }

@@ -72,8 +72,7 @@
           "folder": "50-agents-cli-free/02-acf-understanding-cli-tools",
           "title": "Understanding AI CLI tools: which one, and what it costs",
           "summary": "Recognise the main CLI agents, what each needs (account, cost) and choose one honestly. Hands-on: a one-page comparison: free tiers, sign-in, platforms.",
-          "short": "Understanding AI CLI tools",
-          "planned": true
+          "short": "Understanding AI CLI tools"
         },
         {
           "folder": "50-agents-cli-free/03-acf-terminal-git-basics",
