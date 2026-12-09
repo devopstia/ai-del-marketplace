@@ -10788,6 +10788,48 @@
         "devsecops-aws",
         "devsecops-azure"
       ]
+    },
+    "62a67f41204c4ce9a1335868f293b6bc9672f4d7b05f85fae836d500d64a3b44": {
+      "kind": "video",
+      "assetId": "ea58bc3a-0d6c-48b5-903d-e54d7fb1eafa",
+      "name": "tour-n8n-and-build-your-first-workflows.mp4",
+      "at": "2026-12-09T04:02:54.179Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "f7690845b814f875c20b8dfb269f7cc91361d5d85755d4ef9a551bf869440e9d": {
+      "kind": "video",
+      "assetId": "e843e2b4-726d-4328-aa79-8aad82cbddea",
+      "name": "n8n-vocabulary-workflows-triggers-nodes-and-executions.mp4",
+      "at": "2026-12-09T04:03:24.698Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "0b83cee0bff42a00af78772d9c462838623fe01f11fb87a98d015a8255f615c7": {
+      "kind": "video",
+      "assetId": "7f1e7633-f49c-4d73-93e6-9292d9450236",
+      "name": "handle-failures-with-retries-fallbacks-and-debugging.mp4",
+      "at": "2026-12-09T04:04:13.672Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "47fba31e5d2e342f013a7123c19990ffe3097efa34adb2936511420bc7926010": {
+      "kind": "video",
+      "assetId": "2bb9929a-adce-4efd-a76c-d115792fc224",
+      "name": "add-ai-summaries-to-your-workflows-safely.mp4",
+      "at": "2026-12-09T04:05:08.915Z",
+      "courses": [
+        "n8n-automation",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
     }
   }
 }

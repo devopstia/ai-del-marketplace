@@ -558,6 +558,30 @@
       "assetId": "934628c4-d121-484c-bbb6-044bc80100ce",
       "name": "intelligent-alerting-grouping-suppression-and-urgency-scoring.mp4",
       "at": "2026-12-09T03:17:57.129Z"
+    },
+    "62a67f41204c4ce9a1335868f293b6bc9672f4d7b05f85fae836d500d64a3b44": {
+      "kind": "video",
+      "assetId": "ea58bc3a-0d6c-48b5-903d-e54d7fb1eafa",
+      "name": "tour-n8n-and-build-your-first-workflows.mp4",
+      "at": "2026-12-09T04:02:54.171Z"
+    },
+    "f7690845b814f875c20b8dfb269f7cc91361d5d85755d4ef9a551bf869440e9d": {
+      "kind": "video",
+      "assetId": "e843e2b4-726d-4328-aa79-8aad82cbddea",
+      "name": "n8n-vocabulary-workflows-triggers-nodes-and-executions.mp4",
+      "at": "2026-12-09T04:03:24.692Z"
+    },
+    "0b83cee0bff42a00af78772d9c462838623fe01f11fb87a98d015a8255f615c7": {
+      "kind": "video",
+      "assetId": "7f1e7633-f49c-4d73-93e6-9292d9450236",
+      "name": "handle-failures-with-retries-fallbacks-and-debugging.mp4",
+      "at": "2026-12-09T04:04:13.666Z"
+    },
+    "47fba31e5d2e342f013a7123c19990ffe3097efa34adb2936511420bc7926010": {
+      "kind": "video",
+      "assetId": "2bb9929a-adce-4efd-a76c-d115792fc224",
+      "name": "add-ai-summaries-to-your-workflows-safely.mp4",
+      "at": "2026-12-09T04:05:08.909Z"
     }
   },
   "courseId": "bd30f93e-293d-42b4-89b8-121f1826531c",
@@ -603,7 +627,11 @@
     "d74178f8-48eb-4a49-985d-c3dfe4436c70": "fe2662ed38caa2ff7856f30e2e6fe50c224680e0f4541eb8d1d9c0ec51af36f3",
     "6be96410-5071-423b-ac85-bc1ed49cb122": "ae39dc14a9806206cee5eb547c69b76c0a465736c0aef1db65fe227e35aac427",
     "67a2f199-fa11-42e3-8344-51c46cca6ad1": "0d49e31f3b6f20852ec858f0a934586e74bfa0fbef0bd1704bedf769249b31a3",
-    "934628c4-d121-484c-bbb6-044bc80100ce": "44867a3bf6df9e715eb980945feee54f0c9b8473bbc9e11c486b17618817dae2"
+    "934628c4-d121-484c-bbb6-044bc80100ce": "44867a3bf6df9e715eb980945feee54f0c9b8473bbc9e11c486b17618817dae2",
+    "ea58bc3a-0d6c-48b5-903d-e54d7fb1eafa": "7ca4c3d501ba4b88081f1f73a78b324b2296c779f93d7a71abacba29049a1231",
+    "e843e2b4-726d-4328-aa79-8aad82cbddea": "748ed577a2d041358203931ec0f340e6779f69588bfb0a18687c47a443e27dce",
+    "7f1e7633-f49c-4d73-93e6-9292d9450236": "0257d2d9befb52f3ac938a2a041922294c5a31c35472ece0627582385adee977",
+    "2bb9929a-adce-4efd-a76c-d115792fc224": "0691e99285508ad42da4583833d5138a0bccba8548f1b215e163b1313dbecdfa"
   },
   "resources": {
     "00-n0-n8n-course-intro#slides": "e05388d29ca14a2b260ab1f76f166704cc01e557da1b0a30f1388f6bb302df65",
