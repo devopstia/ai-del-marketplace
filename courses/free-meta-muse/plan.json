@@ -15,15 +15,15 @@
     "quizzes": "from-captions",
     "objectives": [
       "Explain the difference between the Muse agent and the Muse models",
-      "Have a useful conversation with Muse in Meta AI",
+      "Have a useful conversation with Muse",
       "Explain how a personal agent plans, acts and asks for approval",
       "Set permissions and approvals so an agent never acts without you",
       "Explain what open models are and choose between Muse, ChatGPT, Gemini and Claude"
     ],
     "requirements": [
-      "A free Meta account",
-      "A computer or phone with a web browser",
-      "The Muse agent works in the US and Canada only; everyone else follows that lesson by watching"
+      "A free Muse account (phone number or e-mail, or your Meta account), 18 or over: Muse needs an adult (18+) account",
+      "The Muse app (iPhone, Android, Mac), muse.ai in a web browser, or WhatsApp",
+      "Muse is available in a growing list of countries (including the US, Canada, the UK, the EU, Australia and Singapore); where it isn't yet, follow the agent lessons by watching"
     ],
     "priceCents": 0,
     "comingSoon": true
@@ -58,8 +58,8 @@
         },
         {
           "folder": "98-free-meta-muse/03-fmu-first-conversation",
-          "title": "Your first conversation with Muse in Meta AI",
-          "summary": "Every click on the web and the phone: ask, follow up, fix a weak answer, check a fact.",
+          "title": "Your first conversation with Muse",
+          "summary": "Every click in the Muse app and on muse.ai: ask, follow up, fix a weak answer, check a fact.",
           "short": "First chat",
           "planned": true
         }
@@ -77,8 +77,8 @@
         },
         {
           "folder": "98-free-meta-muse/05-fmu-agent-demo",
-          "title": "Watch the Muse agent do a real task (US and Canada)",
-          "summary": "A safe everyday task that stops for your approval before sending. Watch-only outside the US and Canada.",
+          "title": "Watch the Muse agent do a real task",
+          "summary": "A safe everyday task that stops for your approval before sending. Watch-only where Muse isn't available yet.",
           "short": "Agent demo",
           "planned": true
         },
@@ -96,7 +96,7 @@
       "lessons": [
         {
           "folder": "98-free-meta-muse/07-fmu-open-models",
-          "title": "Open models: what Glimmer and Spark Open mean for you",
+          "title": "Open models: what Muse Glimmer and Muse Spark Open mean for you",
           "summary": "What open weights means and why companies run models themselves; nothing to install.",
           "short": "Open models",
           "planned": true

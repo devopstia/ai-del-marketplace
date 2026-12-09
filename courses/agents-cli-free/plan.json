@@ -42,7 +42,7 @@
     "requirements": [
       "A computer you can install software on (Windows, macOS or Linux)",
       "Comfortable using a computer; terminal and Git basics are taught",
-      "A free account for the AI tool you choose (free tiers and limits explained)"
+      "A free GitHub account (Copilot Free includes Copilot CLI), or a free Google AI Studio API key for Gemini CLI; limits explained in the course"
     ],
     "priceCents": 0,
     "comingSoon": true
@@ -85,7 +85,7 @@
         {
           "folder": "50-agents-cli-free/04-acf-first-cli-agent",
           "title": "Install your first AI CLI agent and finish a small task",
-          "summary": "Install a CLI agent with a free tier, sign in safely and complete a bounded task you review in a diff. Hands-on: fix a typo bug + add one test in the starter repo, approve each step.",
+          "summary": "Install a CLI agent that has a free option (Copilot CLI with Copilot Free, or Gemini CLI with a free AI Studio API key), sign in safely and complete a bounded task you review in a diff. Hands-on: fix a typo bug + add one test in the starter repo, approve each step.",
           "short": "Install your first AI CLI agent and finish a small task",
           "preview": true,
           "planned": true
@@ -98,7 +98,7 @@
         {
           "folder": "50-agents-cli-free/05-acf-instructions-memory-skills",
           "title": "Instructions, memory and skills: make the agent remember your project",
-          "summary": "Write a short AGENTS.md / GEMINI.md, close the session, start a fresh one and resume from your notes. Hands-on: fresh session continues the task from HANDOVER.md.",
+          "summary": "Write a short AGENTS.md (Copilot CLI reads it, plus .github/copilot-instructions.md), close the session, start a fresh one and resume from your notes. Hands-on: fresh session continues the task from HANDOVER.md.",
           "short": "Instructions, memory and skills",
           "planned": true
         },
