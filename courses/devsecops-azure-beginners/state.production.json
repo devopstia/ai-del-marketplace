@@ -64,7 +64,8 @@
     "40-devsecops-shared/24-dso-ai-secure-code-review": "34754f55-091c-4a15-97be-7b3c192b9fd3",
     "100-beginner-courses/devsecops-azure/99-continue-learning": "7eadb66c-0880-403f-a7a2-7e06b5628624",
     "40-devsecops-shared/18e-dso-demo-five-scanners": "e9ab73f4-ae34-4685-ac7a-b8de7bdbd9b1",
-    "40-devsecops-shared/18f-dso-demo-gate-exception": "bdf9b6a2-7555-44fe-9248-574110ea3fd1"
+    "40-devsecops-shared/18f-dso-demo-gate-exception": "bdf9b6a2-7555-44fe-9248-574110ea3fd1",
+    "40-devsecops-shared/09d-dso-demo-defence-in-depth": "26e8625f-dea8-482c-95a3-51cb8bc9b972"
   },
   "articles": {},
   "files": {
@@ -108,7 +109,9 @@
     "c98073b1-dc09-49e3-bb98-823177ecc2f6": "aa2a4d7e021389c5b24e91f70c2f996126e33a7f48202fffca43609a626b01da",
     "6fcd09a4-0148-4457-82d2-2d3601a92109": "410a6aa7f9f802092adf1e1be8b1eec18560fcfe00d3a791cd3a99a18792a490",
     "11544990-cfc8-46b3-88d5-59c7e568f6d6": "9bee1bc42087329ba75f848278027b33255f4c49fdca074653cb5e46195814c6",
-    "10a48be7-58ee-4f8a-bd17-067db71154fb": "0234cf39f62d004c9ca1442bbcc9b83ea2bcb110b35efac84b911c99d36bbe08"
+    "10a48be7-58ee-4f8a-bd17-067db71154fb": "0234cf39f62d004c9ca1442bbcc9b83ea2bcb110b35efac84b911c99d36bbe08",
+    "3b10a4cb-ed12-442d-9ab1-e1167793ffbc": "f4eee9aa36121a0702bdf4f1a95b3f8140364dd7096590964ae66bc6a35a0014",
+    "b93b10eb-99c4-4811-8865-ff68da21d9cd": "d1b781b73ed4f16f2244fee77c5fd62177a074b72508de5edbddda8c1b3db07b"
   },
   "resources": {
     "40-devsecops-shared/01-dso-meet-shopstack#slides": "1f82f99a12a7489a916d0c7cf89041ffd861e9221f0bca398c2b540165f8ebec",
@@ -150,7 +153,9 @@
     "40-devsecops-shared/18e-dso-demo-five-scanners#slides": "19a2b100bffe452d73773b00f678c6e703f6b0415963747f759650f73a059924",
     "40-devsecops-shared/18e-dso-demo-five-scanners#labs": "52ea665b7e3860f51a0a8b9e12a48ae7c78430f77421dd4075a054ea85282cf0",
     "40-devsecops-shared/18f-dso-demo-gate-exception#slides": "4603a0446657bbca1a076991869bebd9295e5f54c5077475ce511a6172f5bd1d",
-    "40-devsecops-shared/18f-dso-demo-gate-exception#labs": "0cc2d07a4100be01b5da25986f9538b1909e0c2fd3c7ee29a40a16514f0344c0"
+    "40-devsecops-shared/18f-dso-demo-gate-exception#labs": "0cc2d07a4100be01b5da25986f9538b1909e0c2fd3c7ee29a40a16514f0344c0",
+    "40-devsecops-shared/09d-dso-demo-defence-in-depth#slides": "f9839df467e91b5ac93ae58ee858543ead1976036dccf92986a8081f13ac35a8",
+    "40-devsecops-shared/09d-dso-demo-defence-in-depth#labs": "0d47bb1120a32b74d8c1853e208e62f65674fa5bffac1425975e90e510960dd8"
   },
   "quizFiles": {
     "40-devsecops-shared/01-dso-meet-shopstack": "ad4b4d73701b69bf61c265587d4dc552b2ccebd552582c335023d40e4bb64afd",
@@ -178,6 +183,7 @@
     "40-devsecops-shared/24-dso-ai-secure-code-review": "a824c163e79c2706289a41e093232335db27f83bb3016e332fefc4fd5bb4dd35",
     "100-beginner-courses/devsecops-azure/99-continue-learning": "1a5dfea7f940bfdb4eb7fd7b320d76395a21cf95f6b64ad10c1e54829095b579",
     "40-devsecops-shared/18e-dso-demo-five-scanners": "7f9d3a834685571f3b863de7065bb3fa78153b581856fa953c8495a4e0664c29",
-    "40-devsecops-shared/18f-dso-demo-gate-exception": "e0a81c6d349bca271c54bfb2851eb6af173a5c1b568f737552d98f6793d49835"
+    "40-devsecops-shared/18f-dso-demo-gate-exception": "e0a81c6d349bca271c54bfb2851eb6af173a5c1b568f737552d98f6793d49835",
+    "40-devsecops-shared/09d-dso-demo-defence-in-depth": "e05ea545a8c4b61f9b22db6a0fc4fe80f94cce30a7a53f48addefd02e9c35916"
   }
 }

@@ -34,6 +34,12 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/44871dcd-145d-4f03-a47f-e600aa4dacc2/resources/5df444cf-ab70-40ca-af9d-e619777b513e/automation-and-chatops-vocabulary-slides.pdf",
       "name": "automation-and-chatops-vocabulary-slides.pdf",
       "at": "2026-12-07T17:16:34.123Z"
+    },
+    "d56d5fb63cf0c2c997908487126dee82c457e01113589d99c77677bdfb395ffb": {
+      "kind": "video",
+      "assetId": "8c82f44f-7612-4a03-b21d-5e2376f17a99",
+      "name": "how-n8n-and-mattermost-work-together-for-devops.mp4",
+      "at": "2026-12-09T02:50:31.136Z"
     }
   },
   "courseId": "44871dcd-145d-4f03-a47f-e600aa4dacc2",
@@ -42,7 +48,8 @@
     "6269a8bf-1f67-4435-b4d6-a0270b30eb6a": "6121ca0a6a75789e6107b5f2834ef87df50cf60ef70805a5ee09ce8cdbf8ea16",
     "45a5b21a-9955-4435-b160-a7fc3c00d6b5": "75414c95ac7ca52894806b7ea325be8314e743e2f5cb1723e4279302d08d61e4",
     "37d92889-5ef4-4500-b120-f7db262fcd3d": "8c6bf7418f855db35e0c0dc0b4b9d7d6057a6f73cfcf325eed845aec0d59324d",
-    "a6cc2b7b-a49b-43ac-b42c-61320af0455c": "b4d9b575dbcdce9d1a8e2a95df1681de5d46ce5015299b909d211bf4d557bcb0"
+    "a6cc2b7b-a49b-43ac-b42c-61320af0455c": "928e8bb4640932590746cea9e104308755d0bd7d7bad018ab90002d655f1ee78",
+    "8c82f44f-7612-4a03-b21d-5e2376f17a99": "5b3daa6acd1b911be45e9de9120a267ea9f6c778193b54481c908831b9dffc3d"
   },
   "resources": {
     "18-automation-n8n/05-nt1-n8n-words#slides": "8eab41adbc9b2f15a96589de73b086ac14bac637af067e5c275b02818624ff45",

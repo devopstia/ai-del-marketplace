@@ -669,6 +669,84 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/6ee800f0-8742-436d-883a-aa98ddfd7149/welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
       "name": "welcome-what-youll-build-in-ai-for-devops-on-aws-slides.pdf",
       "at": "2026-12-03T18:50:17.565Z"
+    },
+    "911fad70929af487075e643033103a47cf2c972618de04e6f415ae3bfc6fa437": {
+      "kind": "video",
+      "assetId": "5a00408d-155f-4d46-b874-32068a430936",
+      "name": "the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock.mp4",
+      "at": "2026-12-09T02:32:39.729Z"
+    },
+    "d12ba198aa2391a1afa44b483349fffae38751da26a53be05e32fe5fc603e6de": {
+      "kind": "video",
+      "assetId": "99c16561-02dc-4125-bb7e-e6fb55a96486",
+      "name": "publish-an-ai-assistants-help-site-on-amazon-s3.mp4",
+      "at": "2026-12-09T02:33:03.972Z"
+    },
+    "1a5214a28f312b00f9c4b99b2e715f7d95b5e5076e3bbd076c69fd115ebb41e0": {
+      "kind": "video",
+      "assetId": "b9bdd209-5265-4880-b33d-6475232c5cb3",
+      "name": "ai-chatbot-versus-ai-agent-side-by-side.mp4",
+      "at": "2026-12-09T02:34:11.346Z"
+    },
+    "0d62e51adccd3623cf64e4fb237a232468eb576c53fa395ae5bddf298ee868d9": {
+      "kind": "video",
+      "assetId": "6c342c9f-0534-40fc-b149-8f60908e8d2c",
+      "name": "an-ai-agent-that-fixes-kubernetes-workloads.mp4",
+      "at": "2026-12-09T02:34:36.241Z"
+    },
+    "bedf0ca787899f72bf7f7d13a2221b04a69f89a7ca8438200be1034fdb562674": {
+      "kind": "video",
+      "assetId": "9b3c64b8-2e65-4329-98c0-dc46280d8885",
+      "name": "where-ai-fits-in-a-cicd-pipeline.mp4",
+      "at": "2026-12-09T02:34:55.628Z"
+    },
+    "853a8c094974afacdf09335a1e8742d5a312c72936a20522906f2d6724becd9c": {
+      "kind": "video",
+      "assetId": "d74178f8-48eb-4a49-985d-c3dfe4436c70",
+      "name": "build-an-ai-ops-agent-in-n8n-with-tools-memory-and-guardrails.mp4",
+      "at": "2026-12-09T02:36:09.893Z"
+    },
+    "20c723ce7b586f0267bc4d9dd2c1ec9596d9549f1b6d552348a4c23f3d30c9f9": {
+      "kind": "video",
+      "assetId": "6be96410-5071-423b-ac85-bc1ed49cb122",
+      "name": "ai-in-cicd-explain-a-failed-pipeline-and-suggest-the-fix.mp4",
+      "at": "2026-12-09T02:36:48.293Z"
+    },
+    "d3f5a1ede85592501a4395a332b57299d31e178f4771dd00d9b7137f7c9276ec": {
+      "kind": "video",
+      "assetId": "67a2f199-fa11-42e3-8344-51c46cca6ad1",
+      "name": "review-pull-requests-with-ai-a-human-still-decides.mp4",
+      "at": "2026-12-09T02:37:26.559Z"
+    },
+    "f16aa858abb4aac1be9326c7d120aa373ba0c8838221293e746a29a375dad7a9": {
+      "kind": "video",
+      "assetId": "57d289fb-58a1-4f25-b2ed-b4e80dff3328",
+      "name": "what-mcp-is-and-why-every-platform-adopted-it.mp4",
+      "at": "2026-12-09T02:37:45.620Z"
+    },
+    "9e4ae67fc64a7cf7753e7d40bfbf1b4496a6f38442ca162df3f63f2b9fccca61": {
+      "kind": "video",
+      "assetId": "d9600392-70cd-4ea3-8c27-0e9d956550f0",
+      "name": "build-your-first-mcp-server-and-connect-real-agents.mp4",
+      "at": "2026-12-09T02:39:06.008Z"
+    },
+    "b4c785e9b8035b5ab0988bc2a00fe058eed13aff390224b3a90ed6b38e218c0f": {
+      "kind": "video",
+      "assetId": "b41cc0ae-406c-4a0b-a317-fe1b20434241",
+      "name": "devops-mlops-llmops-aiops-and-agentops-one-story-five-disciplines.mp4",
+      "at": "2026-12-09T02:39:38.175Z"
+    },
+    "5dd5d11b39810606712da410677d73c143eb5db5a57bf0c52b9b894f2686601d": {
+      "kind": "video",
+      "assetId": "1a3b26cd-6305-4ed7-b1c2-f78693f274a5",
+      "name": "llm-observability-with-langfuse-and-opentelemetry-trace-every-answer.mp4",
+      "at": "2026-12-09T02:40:16.947Z"
+    },
+    "1dc6797d57401075800cd569eeb4093968414ac1a2be7352f6124013707a8944": {
+      "kind": "video",
+      "assetId": "cf3e8213-fa4f-481a-b8a6-3af8d83a0e3f",
+      "name": "ai-incident-triage-ranked-hypotheses-a-human-confirms.mp4",
+      "at": "2026-12-09T02:58:20.505Z"
     }
   },
   "courseId": "b2375ce8-a6ef-480f-8ff2-8972362afb6e",
@@ -743,7 +821,25 @@
     "51a6f7ea-b77a-4bff-b855-31ec34f993ea": "154bd819280a6b581a508601d544df9a7e849f3c8551a923ca56a93bac1a6f4c",
     "203c1225-1dc7-4149-aa4e-b92212e89490": "039e2d2717b7b0bfb5eb307ccdd9b33ff621c411b9f3e672b74ce600e19333d3",
     "6c1f8eee-e8e2-4dd4-a9bd-d521ec2ccd62": "b3c84287cb5db59954449ceaa22bc5dedc4569ec962bb631b1f88cbf16ab30d1",
-    "1a75c8e8-2474-4e1a-932b-a73b7f535a40": "95af06aa2acec8df62626a370a0388f08bc3a917e9e5c866306d0ea10cfcb312"
+    "1a75c8e8-2474-4e1a-932b-a73b7f535a40": "95af06aa2acec8df62626a370a0388f08bc3a917e9e5c866306d0ea10cfcb312",
+    "537a9d5f-317e-4a28-9588-584100aac2c7": "ee1260a9364132cd58ffa944ddfb7cd7ee978b3d39f103af9220ed260809317f",
+    "2c9ce7c3-55ae-4597-846a-975ac17e10f0": "58bb4225d1a9d8f01fedce7e7e9c40073e2f3fc63a26e5dbb0c34699f7be8753",
+    "f930e783-7d10-4ca4-a3ea-d780b5dff445": "8f31416155f61c0bb6675cc1f4cca19c7211f054ac94d744357a0911ff2c3edd",
+    "5a00408d-155f-4d46-b874-32068a430936": "2520b784e3147032036f50b4e1633ebc99741097dd78c82810012a5b23319e7c",
+    "99c16561-02dc-4125-bb7e-e6fb55a96486": "793911af1c7bee2154c5041ae6195c385f7a579a9aaba0fa8571ea6ef057bb8e",
+    "b9bdd209-5265-4880-b33d-6475232c5cb3": "c7fe3cb6787ca21c4721a79efd3f41ff5e4f5e6acca1198a1d49660dcd6038e3",
+    "6c342c9f-0534-40fc-b149-8f60908e8d2c": "185c7d496a2848a4ca24f4ad96282f3500f0b41b843a520e8388e9cb44f40464",
+    "9b3c64b8-2e65-4329-98c0-dc46280d8885": "3368ff674e9263a3072a53efdcd8657231afe37994ea46427ab21c86d9eef639",
+    "d74178f8-48eb-4a49-985d-c3dfe4436c70": "fe2662ed38caa2ff7856f30e2e6fe50c224680e0f4541eb8d1d9c0ec51af36f3",
+    "6be96410-5071-423b-ac85-bc1ed49cb122": "ae39dc14a9806206cee5eb547c69b76c0a465736c0aef1db65fe227e35aac427",
+    "67a2f199-fa11-42e3-8344-51c46cca6ad1": "0d49e31f3b6f20852ec858f0a934586e74bfa0fbef0bd1704bedf769249b31a3",
+    "57d289fb-58a1-4f25-b2ed-b4e80dff3328": "484c11f2ad56d5bbc6c7e4e6dc022b80577b92a16dd417bf0f8e4de5ee208f59",
+    "d9600392-70cd-4ea3-8c27-0e9d956550f0": "83c9ef61eb4aeda60e94822a6e3fb80f8712f3d63eeae9ecbb6b128367e1ab3b",
+    "b41cc0ae-406c-4a0b-a317-fe1b20434241": "a6fddc7d63ab405cd552a1294c5849d6e409418d9b93d508acd0c435012defc8",
+    "34a90826-6b1d-4c86-be1b-253a2efd3b2a": "9512f43ce89bc866c4b776bfc88d8f01948bbc3b25e394751b196d392c12f45b",
+    "1a3b26cd-6305-4ed7-b1c2-f78693f274a5": "644077f45c7d20adf0136c5c0a03f0ffa7e1202eeaff531d77a9ec4c762967e1",
+    "cf3e8213-fa4f-481a-b8a6-3af8d83a0e3f": "5b99da1f9b1cfa77c59dda2d646be7370e0b6453daefc8f2596d0b4d1efb89c3",
+    "35c7024c-ecda-406c-b553-f41278e1686e": "4b952aef741b1c9c52d9dbee931c699d2a9cfd34123432f0f4bb0d0a086160a1"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",

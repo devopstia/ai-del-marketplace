@@ -10019,7 +10019,8 @@
         "llmops-beginners",
         "cloud-engineering-aws",
         "ai-for-devops-aws",
-        "ai-devops-aws-beginners"
+        "ai-devops-aws-beginners",
+        "aiops-aws"
       ],
       "status": "ready"
     },
@@ -10162,6 +10163,533 @@
         "prep-ai-901"
       ],
       "status": "ready"
+    },
+    "9056b6055abfc63023d6f41119ee6ce135e88ce1cd37c8ff1f9271449c3a06af": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e6ffc281-86a0-490e-b1af-f513629ff721/resources/c7354c81-57e8-42fe-926b-5d54708f3dec/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-09T02:17:52.129Z",
+      "courses": [
+        "ai-devops-aws-beginners"
+      ]
+    },
+    "8f82fdc0dd11004eab5ff350464799d791e892bf6cb5d2b31b3384392a7f5561": {
+      "kind": "video",
+      "assetId": "f930e783-7d10-4ca4-a3ea-d780b5dff445",
+      "name": "set-an-ai-coding-agents-permissions-and-project-settings.mp4",
+      "at": "2026-12-09T02:18:48.153Z",
+      "courses": [
+        "ai-devops-aws-beginners",
+        "kubernetes-masterclass",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "ai-devops-azure-beginners",
+        "agents-cli",
+        "bash-python-automation-masterclass",
+        "vscode-masterclass"
+      ],
+      "status": "ready"
+    },
+    "c177144e4a960335a9f961ff7ba42956218ad74148405fcc5059da74c4108151": {
+      "kind": "video",
+      "assetId": "34a90826-6b1d-4c86-be1b-253a2efd3b2a",
+      "name": "project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con.mp4",
+      "at": "2026-12-09T02:22:27.589Z",
+      "courses": [
+        "docker-masterclass",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners",
+        "kubernetes-masterclass"
+      ],
+      "status": "ready"
+    },
+    "d16ea98d5ec011f1ae3796abe261495efca11cc4e99f70178c9d52083c2b1e14": {
+      "kind": "video",
+      "assetId": "3cc1c5c1-7084-4060-a2e5-7425fc1ec6ba",
+      "name": "welcome-what-youll-learn-in-the-vs-code-masterclass.mp4",
+      "at": "2026-12-09T02:25:09.360Z",
+      "courses": [
+        "vscode-masterclass"
+      ],
+      "status": "ready"
+    },
+    "d9c3153ac1e549327b995b17eeb6b1bafd9482823105252d18dcc8e300f6566a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/c6d45976-d59a-436c-8a05-8b7802c4551c/resources/371cf827-7e66-4f40-9873-c84039fd931d/welcome-what-youll-learn-in-the-vs-code-masterclass-slides.pdf",
+      "name": "welcome-what-youll-learn-in-the-vs-code-masterclass-slides.pdf",
+      "at": "2026-12-09T02:25:10.572Z",
+      "courses": [
+        "vscode-masterclass"
+      ]
+    },
+    "3891a21ccee1252e38486517df30b4b8fc0e73940339d00fcaced38f548f51c8": {
+      "kind": "video",
+      "assetId": "ef12de0a-b799-4f4e-bc08-50b61d7f9928",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-09T02:26:38.168Z",
+      "courses": [
+        "ai-devops-aws-beginners"
+      ],
+      "status": "ready"
+    },
+    "ad6cb5ef16674d3785426ae8e2e40a9a8ef7faa77ff076f1f1cdb0a7ceea6a37": {
+      "kind": "video",
+      "assetId": "537a9d5f-317e-4a28-9588-584100aac2c7",
+      "name": "agent-instruction-files-in-depth-how-claudemd-tells-a-coding-agent-your-rules.mp4",
+      "at": "2026-12-09T02:27:13.400Z",
+      "courses": [
+        "ai-devops-aws-beginners",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "ai-devops-azure-beginners",
+        "agents-cli",
+        "bash-python-automation-masterclass",
+        "free-ai-md-files",
+        "free-prompt-starter",
+        "vscode-masterclass"
+      ],
+      "status": "ready"
+    },
+    "3717d3f63d827b03e103a0dc623775e203c225778c2e0eb72068ff4cd94bbeba": {
+      "kind": "video",
+      "assetId": "2c9ce7c3-55ae-4597-846a-975ac17e10f0",
+      "name": "write-instruction-files-for-a-coding-agent-live.mp4",
+      "at": "2026-12-09T02:28:01.595Z",
+      "courses": [
+        "ai-devops-aws-beginners",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "ai-devops-azure-beginners",
+        "vscode-masterclass"
+      ],
+      "status": "ready"
+    },
+    "ced53cc53512b86f2e2ea386ebfc30cb38a6390a82e98db3e576ca581aa44841": {
+      "kind": "video",
+      "assetId": "3b10a4cb-ed12-442d-9ab1-e1167793ffbc",
+      "name": "hands-on-defence-in-depth-on-shopstack.mp4",
+      "at": "2026-12-09T02:29:23.639Z",
+      "courses": [
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners",
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "f9839df467e91b5ac93ae58ee858543ead1976036dccf92986a8081f13ac35a8": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/76804a23-7a05-406f-8668-5502cfc07733/resources/32f5b5b7-1b91-4bdc-a700-fe4b85bebd4e/hands-on-defence-in-depth-on-shopstack-slides.pdf",
+      "name": "hands-on-defence-in-depth-on-shopstack-slides.pdf",
+      "at": "2026-12-09T02:29:25.004Z",
+      "courses": [
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners",
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "0d47bb1120a32b74d8c1853e208e62f65674fa5bffac1425975e90e510960dd8": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/76804a23-7a05-406f-8668-5502cfc07733/resources/499d35a9-5fd0-4684-ab7e-01537d921a8e/hands-on-defence-in-depth-on-shopstack-lab.zip",
+      "name": "hands-on-defence-in-depth-on-shopstack-lab.zip",
+      "at": "2026-12-09T02:29:25.324Z",
+      "courses": [
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners",
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "39034355768cc68f92b3f5ff966124c21722ff52416b6d322aebcbaa49375037": {
+      "kind": "video",
+      "assetId": "b93b10eb-99c4-4811-8865-ff68da21d9cd",
+      "name": "owasp-cis-nist-ssdf-slsa-and-openssf-which-framework-for-what.mp4",
+      "at": "2026-12-09T02:30:01.401Z",
+      "courses": [
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners",
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "911fad70929af487075e643033103a47cf2c972618de04e6f415ae3bfc6fa437": {
+      "kind": "video",
+      "assetId": "5a00408d-155f-4d46-b874-32068a430936",
+      "name": "the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock.mp4",
+      "at": "2026-12-09T02:32:39.748Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "d12ba198aa2391a1afa44b483349fffae38751da26a53be05e32fe5fc603e6de": {
+      "kind": "video",
+      "assetId": "99c16561-02dc-4125-bb7e-e6fb55a96486",
+      "name": "publish-an-ai-assistants-help-site-on-amazon-s3.mp4",
+      "at": "2026-12-09T02:33:03.980Z",
+      "courses": [
+        "ai-for-devops-aws"
+      ],
+      "status": "ready"
+    },
+    "1a5214a28f312b00f9c4b99b2e715f7d95b5e5076e3bbd076c69fd115ebb41e0": {
+      "kind": "video",
+      "assetId": "b9bdd209-5265-4880-b33d-6475232c5cb3",
+      "name": "ai-chatbot-versus-ai-agent-side-by-side.mp4",
+      "at": "2026-12-09T02:34:11.354Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "intro-ai-for-devops",
+        "free-agents-mcp"
+      ],
+      "status": "ready"
+    },
+    "0d62e51adccd3623cf64e4fb237a232468eb576c53fa395ae5bddf298ee868d9": {
+      "kind": "video",
+      "assetId": "6c342c9f-0534-40fc-b149-8f60908e8d2c",
+      "name": "an-ai-agent-that-fixes-kubernetes-workloads.mp4",
+      "at": "2026-12-09T02:34:36.251Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure",
+        "kubernetes-masterclass",
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "bedf0ca787899f72bf7f7d13a2221b04a69f89a7ca8438200be1034fdb562674": {
+      "kind": "video",
+      "assetId": "9b3c64b8-2e65-4329-98c0-dc46280d8885",
+      "name": "where-ai-fits-in-a-cicd-pipeline.mp4",
+      "at": "2026-12-09T02:34:55.635Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "cicd-gitops-masterclass"
+      ],
+      "status": "ready"
+    },
+    "853a8c094974afacdf09335a1e8742d5a312c72936a20522906f2d6724becd9c": {
+      "kind": "video",
+      "assetId": "d74178f8-48eb-4a49-985d-c3dfe4436c70",
+      "name": "build-an-ai-ops-agent-in-n8n-with-tools-memory-and-guardrails.mp4",
+      "at": "2026-12-09T02:36:09.899Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "20c723ce7b586f0267bc4d9dd2c1ec9596d9549f1b6d552348a4c23f3d30c9f9": {
+      "kind": "video",
+      "assetId": "6be96410-5071-423b-ac85-bc1ed49cb122",
+      "name": "ai-in-cicd-explain-a-failed-pipeline-and-suggest-the-fix.mp4",
+      "at": "2026-12-09T02:36:48.299Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "cicd-gitops-masterclass",
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "d3f5a1ede85592501a4395a332b57299d31e178f4771dd00d9b7137f7c9276ec": {
+      "kind": "video",
+      "assetId": "67a2f199-fa11-42e3-8344-51c46cca6ad1",
+      "name": "review-pull-requests-with-ai-a-human-still-decides.mp4",
+      "at": "2026-12-09T02:37:26.566Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "cicd-gitops-masterclass",
+        "devsecops-aws",
+        "devsecops-azure",
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "f16aa858abb4aac1be9326c7d120aa373ba0c8838221293e746a29a375dad7a9": {
+      "kind": "video",
+      "assetId": "57d289fb-58a1-4f25-b2ed-b4e80dff3328",
+      "name": "what-mcp-is-and-why-every-platform-adopted-it.mp4",
+      "at": "2026-12-09T02:37:45.741Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure",
+        "intro-ai-for-devops",
+        "cicd-gitops-masterclass",
+        "free-agents-mcp",
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "9e4ae67fc64a7cf7753e7d40bfbf1b4496a6f38442ca162df3f63f2b9fccca61": {
+      "kind": "video",
+      "assetId": "d9600392-70cd-4ea3-8c27-0e9d956550f0",
+      "name": "build-your-first-mcp-server-and-connect-real-agents.mp4",
+      "at": "2026-12-09T02:39:06.022Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "agents-cli",
+        "prep-aip-c01"
+      ],
+      "status": "ready"
+    },
+    "b4c785e9b8035b5ab0988bc2a00fe058eed13aff390224b3a90ed6b38e218c0f": {
+      "kind": "video",
+      "assetId": "b41cc0ae-406c-4a0b-a317-fe1b20434241",
+      "name": "devops-mlops-llmops-aiops-and-agentops-one-story-five-disciplines.mp4",
+      "at": "2026-12-09T02:39:38.187Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners",
+        "free-ai-in-production"
+      ],
+      "status": "ready"
+    },
+    "5dd5d11b39810606712da410677d73c143eb5db5a57bf0c52b9b894f2686601d": {
+      "kind": "video",
+      "assetId": "1a3b26cd-6305-4ed7-b1c2-f78693f274a5",
+      "name": "llm-observability-with-langfuse-and-opentelemetry-trace-every-answer.mp4",
+      "at": "2026-12-09T02:40:16.956Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure",
+        "observability-sre-masterclass"
+      ],
+      "status": "ready"
+    },
+    "e74f046109e962cee10083cb8ee57176d199d83fa2696ed6c8fc88ebc9f82df3": {
+      "kind": "video",
+      "assetId": "268a7b24-d512-4165-a340-86016b913d38",
+      "name": "the-azure-ai-services-map.mp4",
+      "at": "2026-12-09T02:41:17.687Z",
+      "courses": [
+        "ai-for-devops-azure",
+        "ai-devops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "f49c156d77215f9a7f5dd70d80c3a1e6506f7b77954f139a27f6a4b655776237": {
+      "kind": "video",
+      "assetId": "6afdb978-14d7-4491-ba38-971372ba921f",
+      "name": "deploy-a-full-stack-ai-chat-app-on-microsoft-foundry.mp4",
+      "at": "2026-12-09T02:42:00.450Z",
+      "courses": [
+        "ai-for-devops-azure",
+        "prep-ai-103"
+      ],
+      "status": "ready"
+    },
+    "89abd47af748eb005ec13807896a6f7144490da8a6dae63a5e075e064a9da7e3": {
+      "kind": "video",
+      "assetId": "9d6c317e-3a9c-470b-a756-479dae2280f2",
+      "name": "build-a-rag-system-on-azure-with-terraform.mp4",
+      "at": "2026-12-09T02:42:41.131Z",
+      "courses": [
+        "ai-for-devops-azure",
+        "cloud-engineering-azure",
+        "prep-ai-103"
+      ],
+      "status": "ready"
+    },
+    "1defacf6efcde988ac6bc8d844c28e38134ac77b727646ed353c4ed25d3ec8ce": {
+      "kind": "video",
+      "assetId": "35c7024c-ecda-406c-b553-f41278e1686e",
+      "name": "inside-mcp-tools-resources-prompts-and-transports.mp4",
+      "at": "2026-12-09T02:43:39.222Z",
+      "courses": [
+        "ai-for-devops-azure",
+        "free-agents-mcp",
+        "ai-for-devops-aws"
+      ],
+      "status": "ready"
+    },
+    "28f7f3f0299d666211579de7dbf18525baf1a88ced268ba2eb9f7c96263f625d": {
+      "kind": "video",
+      "assetId": "297f5dd6-9ca9-4ac4-bfb1-155baa69b1b7",
+      "name": "what-llmops-is-and-why-your-next-ai-app-needs-it.mp4",
+      "at": "2026-12-09T02:44:23.183Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "intro-ai-for-devops",
+        "llmops-beginners",
+        "free-ai-in-production"
+      ],
+      "status": "ready"
+    },
+    "21d09da4c6445530f8073a8c60573beb161fc14addc2d9dfa1b99892b3fe2a3f": {
+      "kind": "video",
+      "assetId": "a5c59b05-7f52-481a-8055-bc4a3d4f659e",
+      "name": "welcome-what-youll-learn-in-introduction-to-ai-for-devops.mp4",
+      "at": "2026-12-09T02:46:53.370Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "4c2a395139abd863b34cac81469a0cff7672c4267279b0507a6d5a9dc76ca456": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e9cdf994-15c0-44ff-aeda-445d012b9bad/resources/7b11696c-0f03-431b-8618-184810bd07ac/welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
+      "name": "welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
+      "at": "2026-12-09T02:46:54.188Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ]
+    },
+    "6f8bd850a17ae4b3239e40e4c31a6c541e7db89cda2cc43d69ccee85ba38f670": {
+      "kind": "video",
+      "assetId": "96fae129-8817-4123-88d2-87e17b7860db",
+      "name": "your-next-step-in-ai-powered-devops.mp4",
+      "at": "2026-12-09T02:47:25.917Z",
+      "courses": [
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "3f3d3d6402963254a4283372988f6b66483680519558d7e6804cdfb321c453a2": {
+      "kind": "video",
+      "assetId": "2538add0-2ea4-448b-9c9f-b0d3e41a62eb",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-09T02:48:14.713Z",
+      "courses": [
+        "ai-devops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "3aa8e46642c8533aa8f33db4a7e9748b2f50a987bf2c02efb26d4aa2cf1a8032": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d054d3bc-fbc5-40f0-86c4-042f987876f5/resources/6c69a9cf-fb63-429c-a51d-09393f90e348/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-09T02:48:15.673Z",
+      "courses": [
+        "ai-devops-azure-beginners"
+      ]
+    },
+    "d56d5fb63cf0c2c997908487126dee82c457e01113589d99c77677bdfb395ffb": {
+      "kind": "video",
+      "assetId": "8c82f44f-7612-4a03-b21d-5e2376f17a99",
+      "name": "how-n8n-and-mattermost-work-together-for-devops.mp4",
+      "at": "2026-12-09T02:50:31.140Z",
+      "courses": [
+        "free-ai-automation",
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "cb5e5e9b5575513594272f20c84b8c85a99cc32abc4975d691d83069fdbe940e": {
+      "kind": "video",
+      "assetId": "f51083c0-77b1-4226-9a3a-b79c2a5ba0a3",
+      "name": "cryptography-foundations-keys-hashes-and-signatures.mp4",
+      "at": "2026-12-09T02:53:33.949Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "ba963dfd2a97312b129f4a4aaea801fd5b15c9c0c73eb1d45ca77e1674c013a1": {
+      "kind": "video",
+      "assetId": "af0060de-0c10-4a58-9aa4-ca4bd7ac2157",
+      "name": "aws-private-ca-vs-cert-manager-with-openbao.mp4",
+      "at": "2026-12-09T02:53:59.500Z",
+      "courses": [
+        "devsecops-aws"
+      ],
+      "status": "ready"
+    },
+    "1dc6797d57401075800cd569eeb4093968414ac1a2be7352f6124013707a8944": {
+      "kind": "video",
+      "assetId": "cf3e8213-fa4f-481a-b8a6-3af8d83a0e3f",
+      "name": "ai-incident-triage-ranked-hypotheses-a-human-confirms.mp4",
+      "at": "2026-12-09T02:58:20.520Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "n8n-automation",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "d963e43205be1ef4c93a40905306aca8c9e943e4f7a8d9c40d7ebb351c0c7c95": {
+      "kind": "video",
+      "assetId": "519cb030-e88b-447d-b4f4-8a7be9329a88",
+      "name": "welcome-what-youll-build-in-this-course.mp4",
+      "at": "2026-12-09T03:00:19.745Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "e05388d29ca14a2b260ab1f76f166704cc01e557da1b0a30f1388f6bb302df65": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/45a6094f-4973-4ade-9f55-4d1147c7f1e8/welcome-what-youll-build-in-this-course-slides.pdf",
+      "name": "welcome-what-youll-build-in-this-course-slides.pdf",
+      "at": "2026-12-09T03:00:20.767Z",
+      "courses": [
+        "n8n-automation"
+      ]
+    },
+    "7f7288c6bbca5fec953a76ebab6c73a651fe84c002161ce798ee55679a941620": {
+      "kind": "video",
+      "assetId": "e1dfaa54-6ad1-4b3f-bc57-ee7b0db84612",
+      "name": "deploy-n8n-and-mattermost-with-docker-compose.mp4",
+      "at": "2026-12-09T03:01:17.554Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "d6674717a9155af28f66345fc454e1ada191d863f3bc57f52a1480af74a791dc": {
+      "kind": "video",
+      "assetId": "fadea0e5-e709-48b7-9fde-5fe788c6665e",
+      "name": "alert-on-kubernetes-problems-without-the-noise.mp4",
+      "at": "2026-12-09T03:02:18.164Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "0c14d0a4a06c00f3aa4a1f5635a6d6f8e780805658290c7f74bd240cfc874d7f": {
+      "kind": "video",
+      "assetId": "79b98b70-0370-48c1-9e5b-fada30a9046a",
+      "name": "schedule-a-morning-report-for-your-team.mp4",
+      "at": "2026-12-09T03:03:09.820Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "0a6a09f62a966b4c69c02346156da5297fa59d6f5ea598d205c7ee5a04a7784e": {
+      "kind": "video",
+      "assetId": "9eb3f974-6ff5-42be-8b47-01e689c229de",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-09T03:03:50.233Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "processing"
     }
   }
 }

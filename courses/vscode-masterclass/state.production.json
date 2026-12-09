@@ -123,6 +123,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/c6d45976-d59a-436c-8a05-8b7802c4551c/resources/46dcb0aa-acc9-4b8c-86b5-6d9bb27d2d19/welcome-what-youll-learn-in-the-vs-code-masterclass-slides.pdf",
       "name": "welcome-what-youll-learn-in-the-vs-code-masterclass-slides.pdf",
       "at": "2026-11-29T20:11:24.869Z"
+    },
+    "d16ea98d5ec011f1ae3796abe261495efca11cc4e99f70178c9d52083c2b1e14": {
+      "kind": "video",
+      "assetId": "3cc1c5c1-7084-4060-a2e5-7425fc1ec6ba",
+      "name": "welcome-what-youll-learn-in-the-vs-code-masterclass.mp4",
+      "at": "2026-12-09T02:25:09.259Z"
+    },
+    "d9c3153ac1e549327b995b17eeb6b1bafd9482823105252d18dcc8e300f6566a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/c6d45976-d59a-436c-8a05-8b7802c4551c/resources/371cf827-7e66-4f40-9873-c84039fd931d/welcome-what-youll-learn-in-the-vs-code-masterclass-slides.pdf",
+      "name": "welcome-what-youll-learn-in-the-vs-code-masterclass-slides.pdf",
+      "at": "2026-12-09T02:25:10.560Z"
     }
   },
   "courseId": "c6d45976-d59a-436c-8a05-8b7802c4551c",
@@ -136,7 +148,11 @@
     "ec5d4ad8-b853-4b9c-8b98-c9006286b066": "677e3318f3e41482ded0fa6f71d3d0ae3e1b0b97f57cb6d556728a5f39d0311a",
     "de729d8a-495d-4e61-90ea-faa36f323500": "b18daddb231884f43e647240a7c1f14a3aa1a7a0fc61812048be2d5d5fabac0c",
     "78b46ccb-6516-42f1-ab25-27f90221da9b": "df64e2bc9387671cbd2a6b05040e92d0a5bb967f5c2e806fef59503153818fe3",
-    "206f13f1-1edf-4608-92d3-7442215b1ba0": "b29741e3fd84e1f8b5b1075cdb6273f0b135355c1a072d4baf772a0e62a02f92"
+    "206f13f1-1edf-4608-92d3-7442215b1ba0": "b29741e3fd84e1f8b5b1075cdb6273f0b135355c1a072d4baf772a0e62a02f92",
+    "3cc1c5c1-7084-4060-a2e5-7425fc1ec6ba": "a60204a03645e4abb071a46e341c807cd857ea294341de4976cf418527c74ce7",
+    "537a9d5f-317e-4a28-9588-584100aac2c7": "ee1260a9364132cd58ffa944ddfb7cd7ee978b3d39f103af9220ed260809317f",
+    "2c9ce7c3-55ae-4597-846a-975ac17e10f0": "58bb4225d1a9d8f01fedce7e7e9c40073e2f3fc63a26e5dbb0c34699f7be8753",
+    "f930e783-7d10-4ca4-a3ea-d780b5dff445": "8f31416155f61c0bb6675cc1f4cca19c7211f054ac94d744357a0911ff2c3edd"
   },
   "resources": {
     "22-vscode/01-vsc-01-why-vscode#slides": "473cea0ed934b858e14ddc01eff0fe1140266f9ccf37b28445a9b593b51c1966",
@@ -149,7 +165,7 @@
     "21-claude-code/02-cc1-claude-md-live#labs": "0c50725558b3ee38fe843c15d566e9a6a5fcd66eb89f772b43201cd873a3952a",
     "21-claude-code/03-cc2-claude-folder-live#slides": "9a4e6435370ddd31548563bfa0dbdc769953ecf91e464f8ecd78f028e6f9308d",
     "21-claude-code/03-cc2-claude-folder-live#labs": "af3f61053582393e0ff75343bc66275d5732968e4de558582dd97ad0171104cc",
-    "22-vscode/00-vsc-00-course-intro#slides": "586610e9ed81da1d9065d02fd40ac611e405f839a43086fc477c5440a7ec9cb7"
+    "22-vscode/00-vsc-00-course-intro#slides": "d9c3153ac1e549327b995b17eeb6b1bafd9482823105252d18dcc8e300f6566a"
   },
   "quizFiles": {
     "22-vscode/01-vsc-01-why-vscode": "4bf0e1e92d01f162c5a3298c560e049a4cda0f5df425f1bbe88645b73daa5fd6",

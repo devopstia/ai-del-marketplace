@@ -45,7 +45,8 @@
     "17-cloud-ai/11-azure-ai-foundry-explained": "644c39f8-02bd-4372-b6c3-3e848a785839",
     "16-cloud-labs/01-cloud-cli-setup-live": "cf7e96da-4072-40ed-ab8e-70737d537773",
     "16-cloud-labs/03-azure-foundry-model-live": "5e17fd70-b065-4aed-9324-e1ee11c731bc",
-    "100-beginner-courses/ai-devops-azure/99-continue-learning": "f337d1a9-f676-4144-81d7-fcfabab424bf"
+    "100-beginner-courses/ai-devops-azure/99-continue-learning": "f337d1a9-f676-4144-81d7-fcfabab424bf",
+    "100-beginner-courses/ai-devops-azure/00-welcome": "b1e03e7d-6d9c-4b50-8cbb-761f39a2af34"
   },
   "articles": {},
   "files": {
@@ -60,6 +61,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d054d3bc-fbc5-40f0-86c4-042f987876f5/resources/ae65f73d-2406-4cc2-8be5-4fe71c32df6c/continue-learning-ai-for-devops-on-azure-from-fundamentals-to-production-slides.pdf",
       "name": "continue-learning-ai-for-devops-on-azure-from-fundamentals-to-production-slides.pdf",
       "at": "2026-12-08T19:42:44.515Z"
+    },
+    "3f3d3d6402963254a4283372988f6b66483680519558d7e6804cdfb321c453a2": {
+      "kind": "video",
+      "assetId": "2538add0-2ea4-448b-9c9f-b0d3e41a62eb",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-09T02:48:14.709Z"
+    },
+    "3aa8e46642c8533aa8f33db4a7e9748b2f50a987bf2c02efb26d4aa2cf1a8032": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d054d3bc-fbc5-40f0-86c4-042f987876f5/resources/6c69a9cf-fb63-429c-a51d-09393f90e348/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-09T02:48:15.668Z"
     }
   },
   "courseId": "d054d3bc-fbc5-40f0-86c4-042f987876f5",
@@ -81,7 +94,12 @@
     "201d58d6-eba3-4193-9555-c6a57b3735a2": "7db179812d15d1fefb877f560709c3037a693203b1007b6f8c0f7fdd5aaa1650",
     "6fb57767-c76e-4bda-8beb-13364bb7dc32": "5f2d86769c1c84807296be1f9b3c5f9a50de657c12ed4890d817e23e96b3d7a1",
     "5830c066-fdc9-4fe7-9d8b-846c45c82d49": "85bc372b2029cb85f0189427ce0e4da380baea1ea1bdcea25ac04cf73ba6a573",
-    "11a1d5dd-dc1a-4666-9a45-648b87a6ef8e": "8897e6a675b24edd0223022981ec99dca4c17bc115a6b9e2cf683e88ac11dab8"
+    "11a1d5dd-dc1a-4666-9a45-648b87a6ef8e": "8897e6a675b24edd0223022981ec99dca4c17bc115a6b9e2cf683e88ac11dab8",
+    "2538add0-2ea4-448b-9c9f-b0d3e41a62eb": "1f0758d976ecb35ff647b0e98ab5af16e86cbf54fd0c981d9e014bfaa545179f",
+    "537a9d5f-317e-4a28-9588-584100aac2c7": "ee1260a9364132cd58ffa944ddfb7cd7ee978b3d39f103af9220ed260809317f",
+    "2c9ce7c3-55ae-4597-846a-975ac17e10f0": "58bb4225d1a9d8f01fedce7e7e9c40073e2f3fc63a26e5dbb0c34699f7be8753",
+    "f930e783-7d10-4ca4-a3ea-d780b5dff445": "8f31416155f61c0bb6675cc1f4cca19c7211f054ac94d744357a0911ff2c3edd",
+    "268a7b24-d512-4165-a340-86016b913d38": "2cdd87af6e04dabe93a035e1d6ac29b34c5f730c88987b2219bda76675180c55"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -105,7 +123,8 @@
     "16-cloud-labs/01-cloud-cli-setup-live#labs": "b5af6d6adcfe151fd3b837c94197cfb6ea7b74520ab27fe659037b2b8c98a547",
     "16-cloud-labs/03-azure-foundry-model-live#slides": "82595dbc226820a053fe73aff899e9cb8e509c3b998d69cff83488a3968e7334",
     "16-cloud-labs/03-azure-foundry-model-live#labs": "133da56ff9c3d19996341053cfefbc0012b656112c21e519ad186449c26f2b98",
-    "100-beginner-courses/ai-devops-azure/99-continue-learning#slides": "f1430959608108bfff0713570eabc1ee3a10aa3f2df2d392b31e4e4e262736da"
+    "100-beginner-courses/ai-devops-azure/99-continue-learning#slides": "f1430959608108bfff0713570eabc1ee3a10aa3f2df2d392b31e4e4e262736da",
+    "100-beginner-courses/ai-devops-azure/00-welcome#slides": "3aa8e46642c8533aa8f33db4a7e9748b2f50a987bf2c02efb26d4aa2cf1a8032"
   },
   "quizFiles": {
     "01-before-ai/01-computers-before-ai": "f8e05c94bc7905cbc0ceaa4d41b1c11941831aa4d9b8eff1d8cba6dfb6ff515f",
@@ -125,6 +144,7 @@
     "17-cloud-ai/11-azure-ai-foundry-explained": "1698bac340ce00ab4f1597e84813b1f084debe0ed55ea6ce4b97e5c5096920bd",
     "16-cloud-labs/01-cloud-cli-setup-live": "7d1b4ba7e63343aae94002575ee6d779c58c7157f38bd0af65f7cc0173f3a930",
     "16-cloud-labs/03-azure-foundry-model-live": "575eb76578a22184c0e875c2c8833b89d067cb8c43fc84ba64e111e39bbc2927",
-    "100-beginner-courses/ai-devops-azure/99-continue-learning": "b6bb0f48eb1767f67e286be2a041e85fc4614e2816948d2a7743af6614cbf293"
+    "100-beginner-courses/ai-devops-azure/99-continue-learning": "b6bb0f48eb1767f67e286be2a041e85fc4614e2816948d2a7743af6614cbf293",
+    "100-beginner-courses/ai-devops-azure/00-welcome": "9cf40082986f6afd23156c7253cc9ff16c3030da7e2845a84336a450270106bd"
   }
 }

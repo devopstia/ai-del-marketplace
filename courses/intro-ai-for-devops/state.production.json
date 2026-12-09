@@ -367,6 +367,24 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e9cdf994-15c0-44ff-aeda-445d012b9bad/resources/5d8965c2-60d0-455c-9573-1b58b433ec09/welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
       "name": "welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
       "at": "2026-11-28T14:05:43.448Z"
+    },
+    "21d09da4c6445530f8073a8c60573beb161fc14addc2d9dfa1b99892b3fe2a3f": {
+      "kind": "video",
+      "assetId": "a5c59b05-7f52-481a-8055-bc4a3d4f659e",
+      "name": "welcome-what-youll-learn-in-introduction-to-ai-for-devops.mp4",
+      "at": "2026-12-09T02:46:53.363Z"
+    },
+    "4c2a395139abd863b34cac81469a0cff7672c4267279b0507a6d5a9dc76ca456": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e9cdf994-15c0-44ff-aeda-445d012b9bad/resources/7b11696c-0f03-431b-8618-184810bd07ac/welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
+      "name": "welcome-what-youll-learn-in-introduction-to-ai-for-devops-slides.pdf",
+      "at": "2026-12-09T02:46:54.184Z"
+    },
+    "6f8bd850a17ae4b3239e40e4c31a6c541e7db89cda2cc43d69ccee85ba38f670": {
+      "kind": "video",
+      "assetId": "96fae129-8817-4123-88d2-87e17b7860db",
+      "name": "your-next-step-in-ai-powered-devops.mp4",
+      "at": "2026-12-09T02:47:25.912Z"
     }
   },
   "courseId": "e9cdf994-15c0-44ff-aeda-445d012b9bad",
@@ -381,14 +399,20 @@
     "0e142a45-fbcc-4314-af21-3e740d0ff84a": "9e13ab188fc42e3f19a1618eeb6ce48dec993842a804ff8f762597a3bc8e090f",
     "a66a915d-6938-49c1-bafa-ce5156323e4f": "9e8c619b7f4aa7821c9d37bed21ee6ff7266c3e8a63d3a6396a3be7feb798ae3",
     "8e78cb0d-be51-466d-8fbe-0d399d0f9e97": "fdd16d0aad87ac54ffdd93843bdfa0eb31ddbc1578399d54f1908fdf1d16256e",
-    "ae6a8932-2d22-414c-9a02-302345195b01": "5c856c9d68788020f2c5ed9487e384a76f57a18c16caadcd80478c36c185aa7b",
+    "ae6a8932-2d22-414c-9a02-302345195b01": "c6b3e2267786f318620be1487b63385ad819f9053c14cc96415c012a5a029a37",
     "fd6ea384-6da6-42ae-827f-58b2837e1c04": "19f340f3313312ebb8952d8ae46f0730ab9937f2d8a64f55c45b1e844cc2d104",
     "37d92889-5ef4-4500-b120-f7db262fcd3d": "8c6bf7418f855db35e0c0dc0b4b9d7d6057a6f73cfcf325eed845aec0d59324d",
     "cc7bb0a6-7cf1-4f46-bb2a-b0540aa25c3a": "41eb397a395a66bca3c1bfb2715c82be17725b496b4b1b8fe2feffd3623a5ef6",
     "78d31b73-eee0-414d-8be3-5bce24c7738b": "cc1346cb9d2f6de24c84e94e279a7eb9049b4b7574a7200dba2b46207e2ba6f5",
     "3fb5a68e-1336-46ff-898c-063996dddba0": "f415692a8e76cc5d5d6342813bb076146c725a5a50de0c4bc0608779a753a4fa",
     "1b59df78-8ceb-415c-8777-d2d6768a1d82": "a4774f8708e44a5bbd150bd92c20e7bbbf51276b6cb6cceb02199b0c09ae6558",
-    "ef29e800-336c-452a-993e-916f10425051": "ec7eca79687754b04b0f6916739cadfdfc3507e4b7656f7bab5b7a46fe325918"
+    "ef29e800-336c-452a-993e-916f10425051": "ec7eca79687754b04b0f6916739cadfdfc3507e4b7656f7bab5b7a46fe325918",
+    "a5c59b05-7f52-481a-8055-bc4a3d4f659e": "7d79b6ff404fb543b6289f2addf4c436001da05f7264ba6b72485def0ed6b455",
+    "5a00408d-155f-4d46-b874-32068a430936": "2520b784e3147032036f50b4e1633ebc99741097dd78c82810012a5b23319e7c",
+    "b9bdd209-5265-4880-b33d-6475232c5cb3": "c7fe3cb6787ca21c4721a79efd3f41ff5e4f5e6acca1198a1d49660dcd6038e3",
+    "57d289fb-58a1-4f25-b2ed-b4e80dff3328": "484c11f2ad56d5bbc6c7e4e6dc022b80577b92a16dd417bf0f8e4de5ee208f59",
+    "297f5dd6-9ca9-4ac4-bfb1-155baa69b1b7": "29cbbfabe31866c37281f9fd3d52bc7874f0e0ab4f0fbdc11a91d6e7a7e42984",
+    "96fae129-8817-4123-88d2-87e17b7860db": "c9705efce4ffe93dc0f074ba5a58795bfcb95e448bbe27aa376bdbbc0dd155a7"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -409,7 +433,7 @@
     "23-intro-ai-devops/99-ai-next-step-recommendation#slides": "370dcdeee19eee0c17419adaccbeec697027a0579889963ab542aeacbbe78837",
     "26-llmops/03-llmops-03-why-llmops#slides": "6b2c6e5b0df9d502da42350b445018e7e41db8b64dcf4d9e2f8a05eea59952ca",
     "26-llmops/03-llmops-03-why-llmops#labs": "36cdb4cd7853d37dfb7f103b36c376891d1782908d114c34ec434f33f093d503",
-    "23-intro-ai-devops/00-intro-ai-for-devops#slides": "d5dd423a7ba0e3b5e833fb517bf4605980fcce7414505670a3be202b6b1bbc28"
+    "23-intro-ai-devops/00-intro-ai-for-devops#slides": "4c2a395139abd863b34cac81469a0cff7672c4267279b0507a6d5a9dc76ca456"
   },
   "quizFiles": {
     "01-before-ai/01-computers-before-ai": "f8e05c94bc7905cbc0ceaa4d41b1c11941831aa4d9b8eff1d8cba6dfb6ff515f",

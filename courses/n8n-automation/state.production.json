@@ -516,6 +516,42 @@
       "assetId": "76d850e2-e942-4235-9f39-b876a50a582e",
       "name": "bring-aws-alarms-and-s3-events-into-your-team-chat.mp4",
       "at": "2026-12-08T21:05:59.125Z"
+    },
+    "d963e43205be1ef4c93a40905306aca8c9e943e4f7a8d9c40d7ebb351c0c7c95": {
+      "kind": "video",
+      "assetId": "519cb030-e88b-447d-b4f4-8a7be9329a88",
+      "name": "welcome-what-youll-build-in-this-course.mp4",
+      "at": "2026-12-09T03:00:19.737Z"
+    },
+    "e05388d29ca14a2b260ab1f76f166704cc01e557da1b0a30f1388f6bb302df65": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/bd30f93e-293d-42b4-89b8-121f1826531c/resources/45a6094f-4973-4ade-9f55-4d1147c7f1e8/welcome-what-youll-build-in-this-course-slides.pdf",
+      "name": "welcome-what-youll-build-in-this-course-slides.pdf",
+      "at": "2026-12-09T03:00:20.761Z"
+    },
+    "7f7288c6bbca5fec953a76ebab6c73a651fe84c002161ce798ee55679a941620": {
+      "kind": "video",
+      "assetId": "e1dfaa54-6ad1-4b3f-bc57-ee7b0db84612",
+      "name": "deploy-n8n-and-mattermost-with-docker-compose.mp4",
+      "at": "2026-12-09T03:01:17.548Z"
+    },
+    "d6674717a9155af28f66345fc454e1ada191d863f3bc57f52a1480af74a791dc": {
+      "kind": "video",
+      "assetId": "fadea0e5-e709-48b7-9fde-5fe788c6665e",
+      "name": "alert-on-kubernetes-problems-without-the-noise.mp4",
+      "at": "2026-12-09T03:02:18.158Z"
+    },
+    "0c14d0a4a06c00f3aa4a1f5635a6d6f8e780805658290c7f74bd240cfc874d7f": {
+      "kind": "video",
+      "assetId": "79b98b70-0370-48c1-9e5b-fada30a9046a",
+      "name": "schedule-a-morning-report-for-your-team.mp4",
+      "at": "2026-12-09T03:03:09.809Z"
+    },
+    "0a6a09f62a966b4c69c02346156da5297fa59d6f5ea598d205c7ee5a04a7784e": {
+      "kind": "video",
+      "assetId": "9eb3f974-6ff5-42be-8b47-01e689c229de",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-09T03:03:50.222Z"
     }
   },
   "courseId": "bd30f93e-293d-42b4-89b8-121f1826531c",
@@ -551,10 +587,19 @@
     "9b787281-3409-4cc5-83ae-aff0dfee3aba": "b67f571f31f226e5b87d14efe4e5ad553acf0ec719daeb531e37a8846029ec7b",
     "bd2f5262-48e0-4974-a1f5-eccc177579c7": "267d2f87231e8404aa9a17cfed70d2eaff5796d901d2396b7b1010638bb9bd87",
     "825a32dd-7490-47ed-8908-bd48a583a9aa": "d5dfb6a6682b4b46aba0616e4bd9ec84be5066220e02aef5331d70cf7daa7602",
-    "76d850e2-e942-4235-9f39-b876a50a582e": "84ad0b4751ca25b6578f23dd06134f928686993c88862c76d4bf7d2bc12629be"
+    "76d850e2-e942-4235-9f39-b876a50a582e": "84ad0b4751ca25b6578f23dd06134f928686993c88862c76d4bf7d2bc12629be",
+    "519cb030-e88b-447d-b4f4-8a7be9329a88": "71b5e046c88f2aa61e406064657368c2f652ac49bf254f1cf111177105d9a0f7",
+    "8c82f44f-7612-4a03-b21d-5e2376f17a99": "5b3daa6acd1b911be45e9de9120a267ea9f6c778193b54481c908831b9dffc3d",
+    "e1dfaa54-6ad1-4b3f-bc57-ee7b0db84612": "ecbf83631d7306ca0110de80d88dad2871a9301e5cf7848b425f39bc0b11ee7e",
+    "fadea0e5-e709-48b7-9fde-5fe788c6665e": "77fd8f9f61a395f44066e0237dd7f0ac8b583c4d5789f6551d137dd07cef8640",
+    "79b98b70-0370-48c1-9e5b-fada30a9046a": "ebe05ab344dbe0d75894eeadadd729df76033dd26c825055e3cbf13bef8e5e4b",
+    "cf3e8213-fa4f-481a-b8a6-3af8d83a0e3f": "5b99da1f9b1cfa77c59dda2d646be7370e0b6453daefc8f2596d0b4d1efb89c3",
+    "d74178f8-48eb-4a49-985d-c3dfe4436c70": "fe2662ed38caa2ff7856f30e2e6fe50c224680e0f4541eb8d1d9c0ec51af36f3",
+    "6be96410-5071-423b-ac85-bc1ed49cb122": "ae39dc14a9806206cee5eb547c69b76c0a465736c0aef1db65fe227e35aac427",
+    "67a2f199-fa11-42e3-8344-51c46cca6ad1": "0d49e31f3b6f20852ec858f0a934586e74bfa0fbef0bd1704bedf769249b31a3"
   },
   "resources": {
-    "00-n0-n8n-course-intro#slides": "d577e1675f099b6305f3edbf1150e00ed7c920c2d010638d039aad0cdc7c26eb",
+    "00-n0-n8n-course-intro#slides": "e05388d29ca14a2b260ab1f76f166704cc01e557da1b0a30f1388f6bb302df65",
     "01-n1-n8n-mattermost-explained#slides": "a427dae1d6ddf632f0d7f74f886079599b97313bbff64d9b5b3cc38b35ea13de",
     "01-n1-n8n-mattermost-explained#labs": "b648c562fe50ee561c812d0bc74fd1028d5ce0f6080f4b8cd3285341455efbc1",
     "02-n2-deploy-n8n-mattermost-live#slides": "7e20db712de27e1b1f91c886058c84f031d14f7fb5561e85efef4e6fbe024976",

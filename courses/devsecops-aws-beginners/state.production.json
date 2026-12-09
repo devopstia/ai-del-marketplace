@@ -64,7 +64,8 @@
     "40-devsecops-shared/24-dso-ai-secure-code-review": "66f2860f-5122-490d-990e-05bee3715c0b",
     "100-beginner-courses/devsecops-aws/99-continue-learning": "611d11d6-465d-4551-a306-60f8e39b5801",
     "40-devsecops-shared/18e-dso-demo-five-scanners": "e5e527c2-f7be-44bc-81ed-35eb668ea50e",
-    "40-devsecops-shared/18f-dso-demo-gate-exception": "1e37698d-c238-4f0c-8b39-3131985ac0f7"
+    "40-devsecops-shared/18f-dso-demo-gate-exception": "1e37698d-c238-4f0c-8b39-3131985ac0f7",
+    "40-devsecops-shared/09d-dso-demo-defence-in-depth": "57d59c98-4e2e-4224-aba9-ad17e7a94e2b"
   },
   "articles": {},
   "files": {
@@ -79,6 +80,30 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/76804a23-7a05-406f-8668-5502cfc07733/resources/a27bc17d-2d5c-4c91-8e21-cc9449cfba00/continue-learning-ai-powered-devsecops-on-aws-from-beginner-to-advanced-slides.pdf",
       "name": "continue-learning-ai-powered-devsecops-on-aws-from-beginner-to-advanced-slides.pdf",
       "at": "2026-12-08T19:43:15.729Z"
+    },
+    "ced53cc53512b86f2e2ea386ebfc30cb38a6390a82e98db3e576ca581aa44841": {
+      "kind": "video",
+      "assetId": "3b10a4cb-ed12-442d-9ab1-e1167793ffbc",
+      "name": "hands-on-defence-in-depth-on-shopstack.mp4",
+      "at": "2026-12-09T02:29:23.604Z"
+    },
+    "f9839df467e91b5ac93ae58ee858543ead1976036dccf92986a8081f13ac35a8": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/76804a23-7a05-406f-8668-5502cfc07733/resources/32f5b5b7-1b91-4bdc-a700-fe4b85bebd4e/hands-on-defence-in-depth-on-shopstack-slides.pdf",
+      "name": "hands-on-defence-in-depth-on-shopstack-slides.pdf",
+      "at": "2026-12-09T02:29:24.983Z"
+    },
+    "0d47bb1120a32b74d8c1853e208e62f65674fa5bffac1425975e90e510960dd8": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/76804a23-7a05-406f-8668-5502cfc07733/resources/499d35a9-5fd0-4684-ab7e-01537d921a8e/hands-on-defence-in-depth-on-shopstack-lab.zip",
+      "name": "hands-on-defence-in-depth-on-shopstack-lab.zip",
+      "at": "2026-12-09T02:29:25.313Z"
+    },
+    "39034355768cc68f92b3f5ff966124c21722ff52416b6d322aebcbaa49375037": {
+      "kind": "video",
+      "assetId": "b93b10eb-99c4-4811-8865-ff68da21d9cd",
+      "name": "owasp-cis-nist-ssdf-slsa-and-openssf-which-framework-for-what.mp4",
+      "at": "2026-12-09T02:30:01.390Z"
     }
   },
   "courseId": "76804a23-7a05-406f-8668-5502cfc07733",
@@ -108,7 +133,9 @@
     "c98073b1-dc09-49e3-bb98-823177ecc2f6": "aa2a4d7e021389c5b24e91f70c2f996126e33a7f48202fffca43609a626b01da",
     "a0ddddbe-8316-4129-a322-4e4a56b4bf24": "3f84af141d02ccfe27ab9d15ec05bfce334f502cbdc7c809b1935df9ae4ba091",
     "11544990-cfc8-46b3-88d5-59c7e568f6d6": "9bee1bc42087329ba75f848278027b33255f4c49fdca074653cb5e46195814c6",
-    "10a48be7-58ee-4f8a-bd17-067db71154fb": "0234cf39f62d004c9ca1442bbcc9b83ea2bcb110b35efac84b911c99d36bbe08"
+    "10a48be7-58ee-4f8a-bd17-067db71154fb": "0234cf39f62d004c9ca1442bbcc9b83ea2bcb110b35efac84b911c99d36bbe08",
+    "3b10a4cb-ed12-442d-9ab1-e1167793ffbc": "f4eee9aa36121a0702bdf4f1a95b3f8140364dd7096590964ae66bc6a35a0014",
+    "b93b10eb-99c4-4811-8865-ff68da21d9cd": "d1b781b73ed4f16f2244fee77c5fd62177a074b72508de5edbddda8c1b3db07b"
   },
   "resources": {
     "40-devsecops-shared/01-dso-meet-shopstack#slides": "1f82f99a12a7489a916d0c7cf89041ffd861e9221f0bca398c2b540165f8ebec",
@@ -150,7 +177,9 @@
     "40-devsecops-shared/18e-dso-demo-five-scanners#slides": "19a2b100bffe452d73773b00f678c6e703f6b0415963747f759650f73a059924",
     "40-devsecops-shared/18e-dso-demo-five-scanners#labs": "52ea665b7e3860f51a0a8b9e12a48ae7c78430f77421dd4075a054ea85282cf0",
     "40-devsecops-shared/18f-dso-demo-gate-exception#slides": "4603a0446657bbca1a076991869bebd9295e5f54c5077475ce511a6172f5bd1d",
-    "40-devsecops-shared/18f-dso-demo-gate-exception#labs": "0cc2d07a4100be01b5da25986f9538b1909e0c2fd3c7ee29a40a16514f0344c0"
+    "40-devsecops-shared/18f-dso-demo-gate-exception#labs": "0cc2d07a4100be01b5da25986f9538b1909e0c2fd3c7ee29a40a16514f0344c0",
+    "40-devsecops-shared/09d-dso-demo-defence-in-depth#slides": "f9839df467e91b5ac93ae58ee858543ead1976036dccf92986a8081f13ac35a8",
+    "40-devsecops-shared/09d-dso-demo-defence-in-depth#labs": "0d47bb1120a32b74d8c1853e208e62f65674fa5bffac1425975e90e510960dd8"
   },
   "quizFiles": {
     "40-devsecops-shared/01-dso-meet-shopstack": "ad4b4d73701b69bf61c265587d4dc552b2ccebd552582c335023d40e4bb64afd",
@@ -178,6 +207,7 @@
     "40-devsecops-shared/24-dso-ai-secure-code-review": "a824c163e79c2706289a41e093232335db27f83bb3016e332fefc4fd5bb4dd35",
     "100-beginner-courses/devsecops-aws/99-continue-learning": "800e14d95a006908f26cee6eb6c0d7d7eded24275f6fc31a8451aa0e19bc1911",
     "40-devsecops-shared/18e-dso-demo-five-scanners": "7f9d3a834685571f3b863de7065bb3fa78153b581856fa953c8495a4e0664c29",
-    "40-devsecops-shared/18f-dso-demo-gate-exception": "e0a81c6d349bca271c54bfb2851eb6af173a5c1b568f737552d98f6793d49835"
+    "40-devsecops-shared/18f-dso-demo-gate-exception": "e0a81c6d349bca271c54bfb2851eb6af173a5c1b568f737552d98f6793d49835",
+    "40-devsecops-shared/09d-dso-demo-defence-in-depth": "e05ea545a8c4b61f9b22db6a0fc4fe80f94cce30a7a53f48addefd02e9c35916"
   }
 }
