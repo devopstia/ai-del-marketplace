@@ -12365,6 +12365,16 @@
       "courses": [
         "agents-cli-free"
       ]
+    },
+    "a7ce48a39fecc1e75c817873204f8dba6a1cf7126bac5618d85fb5c2abf4290b": {
+      "kind": "video",
+      "assetId": "2be40cd3-87d6-4c6c-827d-8af9adccd29a",
+      "name": "the-certification-and-who-it-is-for-on-the-official-certification-page.mp4",
+      "at": "2026-12-09T22:11:50.824Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
     }
   }
 }
