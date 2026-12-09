@@ -1,0 +1,37 @@
+{
+  "sections": {
+    "Data basics": "28fd15f5-41aa-4ed3-8f93-dda51035222c",
+    "Spreadsheets with AI help": "ae1338af-ad74-4bf7-83df-c117ac766a7a",
+    "Ask AI about your data": "6502d424-0cbb-4c59-a275-57e34b3df810",
+    "Python without coding": "9f8fde97-c1e9-43c5-9983-cfccece888c1",
+    "Trust and privacy": "65cd9630-cd6e-4acf-b07c-5ec92aafba67",
+    "Project": "6a013b97-9a7f-4fdd-8797-d19a5df8a4cf"
+  },
+  "lessons": {
+    "104-data-analysis-ai/00-daa-welcome": "c6d70b75-ef07-4ed7-9b95-329b70a5fbe7",
+    "104-data-analysis-ai/01-daa-what-data-is": "2efb3500-bedf-441c-8ecf-20ec68f0bffd",
+    "104-data-analysis-ai/02-daa-csv-files": "c26f2839-d3c7-490c-8188-948660c8ff4e",
+    "104-data-analysis-ai/03-daa-clean-data": "697a22cc-fc0c-43a3-838e-11235a7d3c56",
+    "104-data-analysis-ai/04-daa-formulas-explained": "fd5f684d-cc3e-4cc9-b975-0d2b6bc05780",
+    "104-data-analysis-ai/05-daa-write-formulas": "3e34e94f-b1f3-42fa-939d-316b7358bb16",
+    "104-data-analysis-ai/06-daa-pivot-tables": "be26c392-0a5a-44e3-be04-b32f73248238",
+    "104-data-analysis-ai/07-daa-charts": "568db231-16dd-4584-b797-4b62fd4bb103",
+    "104-data-analysis-ai/08-daa-excel-copilot": "65a169ba-0fab-48c6-9aca-eccf7e9fbad6",
+    "104-data-analysis-ai/09-daa-upload-ask": "68f8852b-5b90-4d1e-badf-965a717f03fc",
+    "104-data-analysis-ai/10-daa-check-answers": "44636a28-0694-4f79-be4f-950d89a09628",
+    "104-data-analysis-ai/11-daa-compare-assistants": "50b4e83a-c780-44b4-b855-9bc650f86781",
+    "104-data-analysis-ai/12-daa-colab-agent": "6f64b21c-a21f-4675-a43b-c73c07feae0a",
+    "104-data-analysis-ai/13-daa-read-the-code": "b65933bd-e711-4768-86a5-321da516c6a1",
+    "104-data-analysis-ai/14-daa-bigger-files": "2e37fdb6-e4b8-4a9d-a903-248bb0a17ff3",
+    "104-data-analysis-ai/15-daa-personal-data": "32947fe6-8796-44ed-b636-ed752bcf9693",
+    "104-data-analysis-ai/16-daa-bias-mistakes": "7389e8c8-b7a8-401a-9530-7b3df69834c5",
+    "104-data-analysis-ai/17-daa-project-data": "ba9c916e-d480-419d-9b4a-35695946d6b0",
+    "104-data-analysis-ai/18-daa-project-analysis": "3360fc70-cb2c-436f-9aab-e52aad786585",
+    "104-data-analysis-ai/19-daa-project-report": "01e577e5-f803-41d5-afc4-7420092ece35",
+    "104-data-analysis-ai/99-daa-continue-learning": "296bca64-b351-4f5e-bfcb-e905e658b1e7"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "6118f64c-f4d8-46f7-9c65-0b4dd55de148"
+}

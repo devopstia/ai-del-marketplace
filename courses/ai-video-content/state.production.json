@@ -1,0 +1,39 @@
+{
+  "sections": {
+    "Plan with AI": "a553f6ec-4a8a-47fe-be3a-d08ecdc90be8",
+    "Images": "c4486fb6-7c5c-4308-affd-1de2987828d3",
+    "Voice": "511628a4-c1c0-48c6-bb65-c35e3d8aa8e0",
+    "Video": "6e1ce4e3-bc40-41b2-a056-db88531a0ac0",
+    "Project and publishing": "a10e9a11-d4ad-4827-b220-02117e29fed5",
+    "Use it responsibly": "0da6b14e-7083-4e27-b95d-7cd18db981db"
+  },
+  "lessons": {
+    "105-ai-video-content/00-avc-welcome": "4177f66c-705f-4cb2-a102-5e0e413043f3",
+    "105-ai-video-content/01-avc-tools-map": "465bfd7a-2080-4986-8622-8fde45bb9a24",
+    "105-ai-video-content/02-avc-idea-audience": "170b0c5d-98fa-4f8c-9227-eb3903441ff1",
+    "105-ai-video-content/03-avc-script": "10b91620-2637-4714-9a48-f5241d105b0c",
+    "105-ai-video-content/04-avc-storyboard": "34dc9890-e69f-430e-b52f-17494e8347bb",
+    "105-ai-video-content/05-avc-canva-ai": "72510cde-443b-42e4-b7de-7b46a2e26215",
+    "105-ai-video-content/06-avc-social-posts": "0b147c64-e6fe-476e-91d4-36cabe70bd18",
+    "105-ai-video-content/07-avc-thumbnails": "5136b163-f7bf-4a36-9d92-bf672e1a7ad3",
+    "105-ai-video-content/08-avc-brand-kit": "92698418-dc2e-44ca-96bb-3ec342db5ea1",
+    "105-ai-video-content/09-avc-elevenlabs": "33141d61-95a5-4f8c-ab47-b5b3905a2bab",
+    "105-ai-video-content/10-avc-your-voice": "5b7f0cdd-7a23-4fa9-8a29-f8cd1c9c91ac",
+    "105-ai-video-content/11-avc-captions": "fe64b15d-9e28-4aa0-9236-f8d6ba77960c",
+    "105-ai-video-content/12-avc-google-vids": "ef3d38a7-f07b-4483-8a2e-4eeb4de2504e",
+    "105-ai-video-content/13-avc-capcut-basics": "0c36414b-58e5-4978-9ba8-9c86bfec886c",
+    "105-ai-video-content/14-avc-capcut-ai": "12d1b675-7d55-4d32-83d7-1de81f1118d2",
+    "105-ai-video-content/15-avc-formats": "07468f6a-f675-453b-8e13-d6acbb284d08",
+    "105-ai-video-content/16-avc-b-roll": "ee072ec2-8706-444f-8a76-e35a7fc9a71a",
+    "105-ai-video-content/17-avc-project-produce": "063f7139-b400-449e-8bf0-d461897125fd",
+    "105-ai-video-content/18-avc-publish": "95c3bd90-d490-46a3-9b1e-9f1081529c7c",
+    "105-ai-video-content/19-avc-results": "9b5d8007-4bf4-4ac6-815b-faa994d51d5f",
+    "105-ai-video-content/20-avc-consent-deepfakes": "dfb38675-cac8-4b6c-8e2e-f99d0f13e7d2",
+    "105-ai-video-content/21-avc-copyright-labels": "3767fa21-fab2-49e6-9d63-99d2b400fb9d",
+    "105-ai-video-content/99-avc-continue-learning": "5433008e-1707-4cd0-8283-63f3c3fca60e"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "c1510c1f-13fc-43ce-8815-a26418b2056d"
+}

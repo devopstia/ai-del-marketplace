@@ -1,0 +1,37 @@
+{
+  "sections": {
+    "Get started": "c0b40bfa-8f58-468a-9892-bb7621bfd636",
+    "Your first agent": "6aad70b0-b6f4-4821-9ef4-9a4a71f808d9",
+    "Conversations": "e71f5962-44e5-4392-8770-43cd16699a6c",
+    "Actions": "2f8da3dd-a25e-4aae-b507-cbe7e757b193",
+    "Publish and measure": "dd87067b-643f-4877-aa67-90ea102d17eb",
+    "Govern it": "9be2906d-5dce-4cca-82fa-76645e37743f"
+  },
+  "lessons": {
+    "108-copilot-studio/00-cps-welcome": "edc23a1c-fece-44a4-8424-66a87f688584",
+    "108-copilot-studio/01-cps-what-you-need": "da4f57f8-fffc-4ee7-92f2-a35723a4be0f",
+    "108-copilot-studio/02-cps-tour": "14dd88c0-d35f-4878-bbfc-44eea15693da",
+    "108-copilot-studio/03-cps-how-agents-work": "61a9cae1-cba0-4303-9c7f-5c9526ceb425",
+    "108-copilot-studio/04-cps-create-agent": "958ce489-55c9-4beb-b82c-6820d97a5160",
+    "108-copilot-studio/05-cps-knowledge": "f2df97d9-b668-46fb-8fb6-e257e3b7dca9",
+    "108-copilot-studio/06-cps-instructions": "bc63c5e9-a8b5-4c45-b329-a83a5b67fe1b",
+    "108-copilot-studio/07-cps-test": "64dae03c-2f5e-4d0f-b86e-51f40a3a5a81",
+    "108-copilot-studio/08-cps-topics": "229db470-cdd3-4792-804f-1ed2cc82a9c6",
+    "108-copilot-studio/09-cps-variables": "878bf734-b655-4d60-9296-95be0474eeea",
+    "108-copilot-studio/10-cps-handoff": "fca628bb-adcc-469f-b3c3-bb03d5e67ffd",
+    "108-copilot-studio/11-cps-power-automate": "c0b7b8ce-7c4d-410a-a70a-6b8a3d1238eb",
+    "108-copilot-studio/12-cps-connectors": "fe01e178-8ea0-42e9-86a0-cb2d70f773c5",
+    "108-copilot-studio/13-cps-autonomous": "c37990c5-284d-41a5-aacd-a946e5baf5a1",
+    "108-copilot-studio/14-cps-teams": "e7913c45-cd07-465a-a6e6-12bd922de681",
+    "108-copilot-studio/15-cps-website": "bd27d972-60c8-4818-ab9f-7287aae0e13e",
+    "108-copilot-studio/16-cps-analytics": "d2840095-ab73-4f27-af35-b42b229a4d32",
+    "108-copilot-studio/17-cps-data-policies": "495b140f-fc99-46a0-b256-0a6cd8fdc48a",
+    "108-copilot-studio/18-cps-costs": "382e1b14-ac02-423f-beef-f3ff04fb1f10",
+    "108-copilot-studio/19-cps-security": "731b741d-0d66-495b-bf0f-e142aee7ff7f",
+    "108-copilot-studio/99-cps-continue-learning": "97ecb61c-4739-4008-8683-94a8519e18cc"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "474a40e1-bab7-4014-87bd-e6b6219c675d"
+}

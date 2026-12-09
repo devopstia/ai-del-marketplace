@@ -1,0 +1,40 @@
+{
+  "sections": {
+    "Why governance": "3d9112c6-b27f-45a3-9cca-a96c6ab98046",
+    "The EU AI Act": "66762102-a256-4cfe-9d96-c80ebc90660a",
+    "Other frameworks": "6b4e05bc-95cd-4a54-b321-75c880e842a6",
+    "Your AI register and risk assessment": "020c6cd0-374c-438e-9e4d-04905a4dee13",
+    "Policies that work": "a72befc1-bea1-4068-b905-dbd4d4f01a40",
+    "Run it": "75ed2159-f617-46f8-9dfa-0bd6fad557f6"
+  },
+  "lessons": {
+    "106-ai-governance/00-gov-welcome": "924e2fa7-0572-4677-a983-46786657573b",
+    "106-ai-governance/01-gov-real-failures": "86933a09-b717-4a82-a60e-9c9b63bea221",
+    "106-ai-governance/02-gov-who-is-accountable": "95150c0e-d827-4b03-9c5f-5c2c43077079",
+    "106-ai-governance/03-gov-what-good-looks-like": "a3e3e399-5889-430e-8a91-bc512cb0ac20",
+    "106-ai-governance/04-gov-scope": "ac6a10e9-eaf5-409d-b6d7-8f1a59723c4b",
+    "106-ai-governance/05-gov-risk-levels": "eec149e0-c560-46b6-87be-8e4f54fdb311",
+    "106-ai-governance/06-gov-banned-uses": "9e052d88-2f62-46cd-bb5f-c261dc37c767",
+    "106-ai-governance/07-gov-high-risk": "bbd4a798-5326-4aad-aba3-b1cf5c95ae1d",
+    "106-ai-governance/08-gov-transparency": "675d89f8-ff2f-4151-97dd-91277777d646",
+    "106-ai-governance/09-gov-general-purpose": "bb718d2e-ce58-4738-9047-f73cea071576",
+    "106-ai-governance/10-gov-timeline": "8b324ab1-1b2e-4c7c-ba32-434f765037e2",
+    "106-ai-governance/11-gov-nist-ai-rmf": "c989938b-f8cf-4578-904d-76150d0cb66f",
+    "106-ai-governance/12-gov-iso-42001": "4be39c8f-6b47-422c-8be8-64e9cba182e5",
+    "106-ai-governance/13-gov-africa-and-more": "86d22abe-0c37-45dd-a894-d0f4fbdc817c",
+    "106-ai-governance/14-gov-inventory": "3beab2aa-3cf9-49d8-8978-5bd47162e2f8",
+    "106-ai-governance/15-gov-ai-register": "d0b88210-f1f3-49f7-91db-7d095d361afd",
+    "106-ai-governance/16-gov-risk-assessment": "1c8bbeff-fda2-4916-9abb-f21e1071687c",
+    "106-ai-governance/17-gov-acceptable-use": "4206f3eb-9161-443d-8261-87545d146fd1",
+    "106-ai-governance/18-gov-buying-ai": "d7bc9518-6f5b-4f3e-9cd7-df8f3f513268",
+    "106-ai-governance/19-gov-human-oversight": "55d0db7c-8f0b-4aeb-a970-8941419349d0",
+    "106-ai-governance/20-gov-monitoring": "edb63437-2f70-4f1f-831b-9b59b1a35a36",
+    "106-ai-governance/21-gov-incidents": "21506d8b-dd47-4b8b-a34a-1a4a02131d4b",
+    "106-ai-governance/22-gov-training-board": "6189e643-7001-45f3-87e2-50a20619ff03",
+    "106-ai-governance/99-gov-continue-learning": "8bfa8bf1-7d9a-4882-9e99-c441b15c0edd"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "7c79cba5-a230-4b5f-bdce-ebf06e8909d6"
+}

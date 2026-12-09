@@ -1,0 +1,40 @@
+{
+  "sections": {
+    "How AI builds apps": "efba3747-e39b-4e32-a89c-e92203ec678e",
+    "Plan your app": "0a82cbe2-df40-4eec-abc5-404019988a18",
+    "Build version 1": "71832b8c-601b-45ac-98e1-37ed94e982be",
+    "Change and fix it": "45003747-5d3f-4755-be7b-5f3059ca5b81",
+    "Safe for your users": "e0b4b023-f9f7-4986-9b6d-2cbd604d5c52",
+    "Launch": "40bfd11e-cb79-4599-a776-c080df82846d"
+  },
+  "lessons": {
+    "103-build-apps-ai/00-bap-welcome": "35282c42-6388-4210-96f2-b4acecf26720",
+    "103-build-apps-ai/01-bap-what-builders-do": "29ad6de4-63f8-4b8e-a7c5-b1fa2920c428",
+    "103-build-apps-ai/02-bap-tools-compared": "2e06ecd3-0d2a-41d8-9c19-afcad134b5db",
+    "103-build-apps-ai/03-bap-costs-limits": "bcc813a9-1fd3-449a-b554-ebc1f3bef48d",
+    "103-build-apps-ai/04-bap-idea": "9b6267b6-52fa-49b1-b28c-4465d0a3cb7d",
+    "103-build-apps-ai/05-bap-screens": "f2b765cb-4ef4-4cc1-a9be-2a711834e071",
+    "103-build-apps-ai/06-bap-spec-prompt": "3a9432ce-9ab3-4d49-927d-66909d86ee25",
+    "103-build-apps-ai/07-bap-ai-studio-build": "85b33cb9-c8bd-48f0-9c4f-4d6b9c7fb887",
+    "103-build-apps-ai/08-bap-read-result": "8c6af085-ac90-4114-940f-0b4018779bc7",
+    "103-build-apps-ai/09-bap-make-it-yours": "d286e999-0387-411b-940d-0bf32fc98077",
+    "103-build-apps-ai/10-bap-data": "ea19d333-154a-45d6-a511-499bbd947496",
+    "103-build-apps-ai/11-bap-change-requests": "d7c5d6c2-050c-4e03-b3af-8935e78158ba",
+    "103-build-apps-ai/12-bap-fix-bugs": "aabe8d81-8f8b-420f-8868-46c3d9ba4941",
+    "103-build-apps-ai/13-bap-versions": "8adb379a-2946-4dd7-8dfc-471da2b5c747",
+    "103-build-apps-ai/14-bap-test-like-a-user": "b4d76970-6c78-496d-8915-ddbe7f62b442",
+    "103-build-apps-ai/15-bap-secrets": "91cf562e-cbe0-4551-a179-fae81a506200",
+    "103-build-apps-ai/16-bap-sign-in": "cd97fd8d-7a28-43f3-bbb8-653a9bcf6a92",
+    "103-build-apps-ai/17-bap-privacy": "b72ffd00-671f-4c8e-b759-0ff91bfc9005",
+    "103-build-apps-ai/18-bap-publish": "729d2953-3907-4a6d-9796-46142d2a9fe4",
+    "103-build-apps-ai/19-bap-domain": "1e8c0c26-22ae-4578-ba13-a76ac70c76cd",
+    "103-build-apps-ai/20-bap-feedback": "e619d0ad-db90-4bba-9c24-d62eb832c1aa",
+    "103-build-apps-ai/21-bap-other-builders": "398d79c9-d21c-44a3-b0cd-772f2d5a7dad",
+    "103-build-apps-ai/22-bap-when-developer": "adc01e89-cd94-4381-a560-76deb358f2a6",
+    "103-build-apps-ai/99-bap-continue-learning": "9a403620-8566-4bc0-bcc0-1f5ee8445358"
+  },
+  "quizzes": {},
+  "articles": {},
+  "files": {},
+  "courseId": "03d8698e-a678-461b-9825-a8467b494ecd"
+}
