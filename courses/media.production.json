@@ -12028,6 +12028,29 @@
       "courses": [
         "free-meta-muse"
       ]
+    },
+    "0e41bda812cc4ff48a8572d25e019a75d5f06e89d09c88cb6dbd22899781d807": {
+      "kind": "video",
+      "assetId": "479a0ea8-4661-4520-a0a8-5cdff1c1c1cc",
+      "name": "continue-learning-ai-powered-devsecops-on-aws-from-beginner-to-advanced.mp4",
+      "at": "2026-12-09T17:58:30.091Z",
+      "courses": [
+        "devsecops-aws-beginners"
+      ],
+      "status": "ready"
+    },
+    "1e2fe14c63b30ed3c79c945804bc07c905842cba6228075a16c68952308d1eaf": {
+      "kind": "video",
+      "assetId": "1f596683-e758-473d-b6d3-96ef19d7fbf6",
+      "name": "set-up-your-lab-docker-vs-code-kind-and-your-ai-assistant.mp4",
+      "at": "2026-12-09T19:03:36.533Z",
+      "courses": [
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners",
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
     }
   }
 }

@@ -110,6 +110,18 @@
       "assetId": "df7c6343-ac26-46ef-b1f6-bd5b436367dc",
       "name": "cia-defence-in-depth-and-zero-trust-in-a-real-system.mp4",
       "at": "2026-12-09T07:18:29.826Z"
+    },
+    "0e41bda812cc4ff48a8572d25e019a75d5f06e89d09c88cb6dbd22899781d807": {
+      "kind": "video",
+      "assetId": "479a0ea8-4661-4520-a0a8-5cdff1c1c1cc",
+      "name": "continue-learning-ai-powered-devsecops-on-aws-from-beginner-to-advanced.mp4",
+      "at": "2026-12-09T17:58:30.086Z"
+    },
+    "1e2fe14c63b30ed3c79c945804bc07c905842cba6228075a16c68952308d1eaf": {
+      "kind": "video",
+      "assetId": "1f596683-e758-473d-b6d3-96ef19d7fbf6",
+      "name": "set-up-your-lab-docker-vs-code-kind-and-your-ai-assistant.mp4",
+      "at": "2026-12-09T19:03:36.526Z"
     }
   },
   "courseId": "76804a23-7a05-406f-8668-5502cfc07733",
@@ -159,7 +171,9 @@
     "71af09b3-6e6d-4c25-b90c-4ce0a8189178": "4c0ec5599234b62ae13844db7444d5f012659db5a20b5d373919d2e62c89840b",
     "c448c528-5cf4-4b39-b198-80fe28d01963": "f157d2e6a91c86dd4dc05735e25525fd1dfc7ef4f304e290e8c86c1e031c70f1",
     "79f0b9ef-be0b-4c5f-b5da-e4cdfdaa9e88": "c6f9a892e80036a4411d8176e79857db52accc13f53c99833d25aa53048d0ad1",
-    "a079de79-6a58-4a07-a195-6591a09c5bfc": "d3728a2ed629d3280adfbc987d6dddd0b38d610bdb19dec5ab99c62bb693e843"
+    "a079de79-6a58-4a07-a195-6591a09c5bfc": "d3728a2ed629d3280adfbc987d6dddd0b38d610bdb19dec5ab99c62bb693e843",
+    "479a0ea8-4661-4520-a0a8-5cdff1c1c1cc": "3f84af141d02ccfe27ab9d15ec05bfce334f502cbdc7c809b1935df9ae4ba091",
+    "1f596683-e758-473d-b6d3-96ef19d7fbf6": "c9c173aa096c4726441b27c78ec65e2809e5d540d5f54af318b4c5a09418b32d"
   },
   "resources": {
     "40-devsecops-shared/01-dso-meet-shopstack#slides": "1f82f99a12a7489a916d0c7cf89041ffd861e9221f0bca398c2b540165f8ebec",
