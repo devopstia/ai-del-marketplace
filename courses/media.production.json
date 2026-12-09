@@ -12279,6 +12279,29 @@
         "devsecops-azure"
       ],
       "status": "ready"
+    },
+    "a25a97b5e2e3f9e7b5765d8c0d9c5b1d05b323fe9b859a42e7d4bcc235c145db": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/e9cdf994-15c0-44ff-aeda-445d012b9bad/resources/00bb351c-d050-4795-b89d-60dc309c7448/ai-chatbot-versus-ai-agent-side-by-side-lab.zip",
+      "name": "ai-chatbot-versus-ai-agent-side-by-side-lab.zip",
+      "at": "2026-12-09T21:14:38.178Z",
+      "courses": [
+        "intro-ai-for-devops",
+        "prep-aif-c01",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "free-agents-mcp"
+      ]
+    },
+    "956b2df01dfa8b893fead4d14ebede4f98e2f2bc9224c0ece1a93312316e6e97": {
+      "kind": "video",
+      "assetId": "e011c2fc-24e8-41a7-bab2-6d3733f2927a",
+      "name": "exam-format-scoring-registration-and-the-official-preparation-resources.mp4",
+      "at": "2026-12-09T21:15:15.761Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
     }
   }
 }

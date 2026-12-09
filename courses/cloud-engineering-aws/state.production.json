@@ -202,7 +202,7 @@
     "27-terraform-shared/03-tf-iac-tools-compared": "94a637c6ab841b79ea63f6adca4ba7a4eaaad5b880be3a875861b9a418fba5f5",
     "17-cloud-ai/04-amazon-bedrock-explained": "43eb2badf53597b8966b8de8da92e388cda1003bccb146998b1e0db59b714a21",
     "16-cloud-labs/04-bedrock-chatbot-live": "86f09b782e80a161f419cc6b61de32234f6b758af558a242915c322a1ef1f3f6",
-    "16-cloud-labs/08-aws-rag-live": "9111f5e31878f22cebf3aa1c2118f60fc237a4cd32b479b7f0755ae113175763",
+    "16-cloud-labs/08-aws-rag-live": "cd9af6772a607ca0b8e4777e129a0e5ddab193cdcd26c7b16e6655af1e56b534",
     "40-devsecops-shared/67-dso-tls-mtls": "f4b69e04faaa376c44215555312e27423443767fab795cfb34a83fe317faadab",
     "41-devsecops-aws/12-dsa-sm-vs-ps": "99ada536115bdda32297e0819f202ae5deff04e7a01981442e23b56b43ebdbbf"
   }
