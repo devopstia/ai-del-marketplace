@@ -462,3 +462,16 @@ lesson, in free or paid courses. Every marketplace video is 16:9 and meets these
 as paid ones. Where a course needs that idea, plan a proper 16:9 lesson (CR + fixed folder). `tools/mcp-server` refuses any
 `social/` folder in a plan. The social workflow stays separate and its originals are never deleted.
 
+
+## §18 Manual cloud provisioning before Terraform automation (owner 2026-12-08, PERMANENT)
+In every course that is NOT a Terraform/IaC course, each NEWLY planned cloud lab has two paths:
+1. **Console first (primary):** explain, create the resources by hand in the AWS or Azure console, verify, clean up. The lab
+   must be completable this way alone.
+2. **Terraform second (optional):** the same infrastructure, explained, applied, verified and destroyed, with the full code
+   downloadable; recommend the Terraform courses to students who want more.
+
+The lab ZIP ships the console steps, the Terraform code, an architecture diagram, the permissions needed, verification,
+troubleshooting and clean-up for both paths, and both are tested. Exceptions: Terraform courses (Terraform first) and
+certification courses (console only, §16). QA fails an applicable new lab without a complete console path. Scope: newly
+planned labs only; nothing existing, planned in production, completed or published is changed. (Video repository: AGENTS
+rule 68, video standards §22.)
