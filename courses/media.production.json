@@ -12227,6 +12227,26 @@
         "devsecops-aws",
         "devsecops-azure"
       ]
+    },
+    "ea23f7ccd11a951e7b983144e8b2a67320fa9843de79f77bfeb9fe4381caa130": {
+      "kind": "video",
+      "assetId": "aaf22c7d-3b88-4b75-980e-b83be370a6ee",
+      "name": "the-certification-and-who-it-is-for-on-the-official-certification-page.mp4",
+      "at": "2026-12-09T20:43:12.242Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "ba2897552352b5b4f0ed5a5cb30cc11763044fd736f3a7eb3c86a2c4cca05b9d": {
+      "kind": "video",
+      "assetId": "f647eee4-8cd6-4fb1-a5c9-b592021d0613",
+      "name": "welcome-what-youll-build-in-this-course.mp4",
+      "at": "2026-12-09T20:44:42.919Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
     }
   }
 }

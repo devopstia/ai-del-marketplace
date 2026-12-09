@@ -594,6 +594,12 @@
       "assetId": "f3cb6691-2a3d-4603-b2d1-4a7e7ec52ba6",
       "name": "send-deployment-notifications-from-your-ci-pipeline.mp4",
       "at": "2026-12-09T04:57:21.382Z"
+    },
+    "ba2897552352b5b4f0ed5a5cb30cc11763044fd736f3a7eb3c86a2c4cca05b9d": {
+      "kind": "video",
+      "assetId": "f647eee4-8cd6-4fb1-a5c9-b592021d0613",
+      "name": "welcome-what-youll-build-in-this-course.mp4",
+      "at": "2026-12-09T20:44:42.910Z"
     }
   },
   "courseId": "bd30f93e-293d-42b4-89b8-121f1826531c",
@@ -648,7 +654,8 @@
     "f3cb6691-2a3d-4603-b2d1-4a7e7ec52ba6": "7211622770103977e56f210fc071270ff92672bf0f7595543a4fee0c6345ca8a",
     "1920ff06-f84f-44fc-83b7-e0658e3a9307": "2528d58a8086b29a6cb17ace971e20d7a0838b7d6f177d00cce43e273dd4cf4b",
     "4c1a8f7f-33ae-4609-9c1b-f821f6667bc1": "9a00724fdf49ca517c520c7b1ae9620b6faf18137c1177da4bb0d05510608dd3",
-    "636943bc-5d46-4a27-b827-b93d1d100ff8": "bda24039dd4a0fe1ffaff3487303a2fbcbc406546328eed8109e840432531a4b"
+    "636943bc-5d46-4a27-b827-b93d1d100ff8": "bda24039dd4a0fe1ffaff3487303a2fbcbc406546328eed8109e840432531a4b",
+    "f647eee4-8cd6-4fb1-a5c9-b592021d0613": "c38e75266e13e9db5d603faca8977be5e69d2098e8465e72d1b8d7b03f4b9cc4"
   },
   "resources": {
     "00-n0-n8n-course-intro#slides": "e05388d29ca14a2b260ab1f76f166704cc01e557da1b0a30f1388f6bb302df65",
