@@ -141,7 +141,8 @@
     "27-terraform-shared/08-tf-comments-code-style": "b525f6ce-6363-4597-92c9-80c95e0f022e",
     "29-terraform-aws/03-tfa-providers-version-constraints": "0915856c-56ee-428e-b3ca-0cad39eed7ce",
     "27-terraform-shared/12-tf-input-variables-types-tfvars-files": "3ea60ff0-2b17-4916-a415-a918d5121d2e",
-    "27-terraform-shared/14-tf-string-number-bool-variables": "ef4f96db-ecfc-4896-aecf-3149ebd89d03"
+    "27-terraform-shared/14-tf-string-number-bool-variables": "ef4f96db-ecfc-4896-aecf-3149ebd89d03",
+    "27-terraform-shared/11-tf-interpolation-format-function": "aad46861-4f5c-4264-87b6-eed2e33e086b"
   },
   "articles": {},
   "files": {
@@ -510,6 +511,24 @@
       "assetId": "414956a1-bc55-4f3e-aacb-d0fb406b42fd",
       "name": "providers-and-version-constraints.mp4",
       "at": "2026-12-09T05:02:49.951Z"
+    },
+    "4fd544c9ba5cb08958b3bd2302e826c5811afd2d7125f7c31d5e065d1054fd11": {
+      "kind": "video",
+      "assetId": "2f30ccde-b6b0-4324-a20f-c74b03090f61",
+      "name": "interpolation-and-the-format-function.mp4",
+      "at": "2026-12-09T11:02:31.104Z"
+    },
+    "5f40e77b700345689ddbf097cddf88d6d49b825ae3f83cd302a466246569c516": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/e8ef4af7-6738-4eba-90ac-8902236e7da5/interpolation-and-the-format-function-slides.pdf",
+      "name": "interpolation-and-the-format-function-slides.pdf",
+      "at": "2026-12-09T11:02:33.602Z"
+    },
+    "749b8ceb396cbb40c8172f2f327dfde449fe242f34a91186c67736795bd12805": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/5c814461-5996-40ce-8b8d-f3c901c4515d/interpolation-and-the-format-function-lab.zip",
+      "name": "interpolation-and-the-format-function-lab.zip",
+      "at": "2026-12-09T11:02:34.408Z"
     }
   },
   "courseId": "133e7748-a408-4985-99f9-e4c2e1e39464",
@@ -532,7 +551,8 @@
     "0e7bb7fb-f822-4465-9f7b-a2871c2f3c76": "07f4be9d0322efb279f149aeda3311eaa8fa21ffdf4cc381cd4c0c8fa2ebcbee",
     "6e0df79a-014c-46bf-a095-858cb1ddf6bc": "bd107d306bd0d6ad6238c70807978a0a9672a88cfd4b812a422f320dd575433d",
     "414956a1-bc55-4f3e-aacb-d0fb406b42fd": "b6d1c45c63dbe2ccef3d60eeac9760b4a4bb63f5b96f0d9686e8eb29ba45b737",
-    "7d1e1483-3c36-48a2-857a-7704a783d33a": "f960bec78538f70624ce3b671dd1fbb68ace2df2b55d3a90183cbb6bfdf864f2"
+    "7d1e1483-3c36-48a2-857a-7704a783d33a": "f960bec78538f70624ce3b671dd1fbb68ace2df2b55d3a90183cbb6bfdf864f2",
+    "2f30ccde-b6b0-4324-a20f-c74b03090f61": "7c7842eba0503e2a3348f563eb8ecb57ed2768f83ba8eaa7c99f89cdc40f9684"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
@@ -562,7 +582,9 @@
     "27-terraform-shared/12-tf-input-variables-types-tfvars-files#slides": "f07cc066dab50852e3ccf89258d1192ab8c8b00508ba7ad0313f284289e3a698",
     "27-terraform-shared/12-tf-input-variables-types-tfvars-files#labs": "5ed94d336d250b4b919c6eda066b8022220b7136d9d0f7b14c7265c708bdbfb2",
     "27-terraform-shared/14-tf-string-number-bool-variables#slides": "71fed8b2c551a164be5b3b933bdb186adcfdc0368b35a174899ccdb15293d702",
-    "27-terraform-shared/14-tf-string-number-bool-variables#labs": "e4c8e69b655431856a8ac318588343a96a9a053332d051156bca18222a737e88"
+    "27-terraform-shared/14-tf-string-number-bool-variables#labs": "e4c8e69b655431856a8ac318588343a96a9a053332d051156bca18222a737e88",
+    "27-terraform-shared/11-tf-interpolation-format-function#slides": "5f40e77b700345689ddbf097cddf88d6d49b825ae3f83cd302a466246569c516",
+    "27-terraform-shared/11-tf-interpolation-format-function#labs": "749b8ceb396cbb40c8172f2f327dfde449fe242f34a91186c67736795bd12805"
   },
   "quizFiles": {
     "27-terraform-shared/01-tf-click-ops-to-code": "8c894d8b9cbd511531bf852959d12e091722034c361e781de09f6226a66c4b71",
@@ -578,6 +600,7 @@
     "27-terraform-shared/08-tf-comments-code-style": "e9bed83e20f96387a3a3e8f25b03047ce0e81193e84a1512b01474c9eef03166",
     "29-terraform-aws/03-tfa-providers-version-constraints": "3b1d13da17708c53c6ce48b6e5232e4ce929a3708cc54767866697d2a79f325a",
     "27-terraform-shared/12-tf-input-variables-types-tfvars-files": "4fdfb1666dd2c0fa5fe32e5b8c2f5187839e03086c5f4e069dc68f1ed92904c2",
-    "27-terraform-shared/14-tf-string-number-bool-variables": "971e575a4d8fd267b553a547c95a50919b67ce02c8585f0ae659af5b247d138e"
+    "27-terraform-shared/14-tf-string-number-bool-variables": "971e575a4d8fd267b553a547c95a50919b67ce02c8585f0ae659af5b247d138e",
+    "27-terraform-shared/11-tf-interpolation-format-function": "2bf717ddd134ac5db8f09ae289369d30d5da65df2e8c317b01717d9868fb3cd3"
   }
 }

@@ -11711,6 +11711,37 @@
         "prep-aif-c01"
       ],
       "status": "ready"
+    },
+    "4fd544c9ba5cb08958b3bd2302e826c5811afd2d7125f7c31d5e065d1054fd11": {
+      "kind": "video",
+      "assetId": "2f30ccde-b6b0-4324-a20f-c74b03090f61",
+      "name": "interpolation-and-the-format-function.mp4",
+      "at": "2026-12-09T11:02:31.111Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "5f40e77b700345689ddbf097cddf88d6d49b825ae3f83cd302a466246569c516": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/e8ef4af7-6738-4eba-90ac-8902236e7da5/interpolation-and-the-format-function-slides.pdf",
+      "name": "interpolation-and-the-format-function-slides.pdf",
+      "at": "2026-12-09T11:02:33.611Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
+    },
+    "749b8ceb396cbb40c8172f2f327dfde449fe242f34a91186c67736795bd12805": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/5c814461-5996-40ce-8b8d-f3c901c4515d/interpolation-and-the-format-function-lab.zip",
+      "name": "interpolation-and-the-format-function-lab.zip",
+      "at": "2026-12-09T11:02:34.414Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure"
+      ]
     }
   }
 }

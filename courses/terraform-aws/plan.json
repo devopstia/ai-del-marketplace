@@ -177,8 +177,7 @@
         {
           "folder": "27-terraform-shared/11-tf-interpolation-format-function",
           "title": "Interpolation and the format function",
-          "summary": "Build strings with ${} interpolation, use format() with 1–4 arguments and apply a naming convention.",
-          "planned": true
+          "summary": "Build strings with ${} interpolation, use format() with 1–4 arguments and apply a naming convention."
         },
         {
           "folder": "29-terraform-aws/07-tfa-tags",
