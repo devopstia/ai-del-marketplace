@@ -531,7 +531,8 @@
     "a843652d-c0c6-4fe7-84fc-83e1c56bcf0a": "9cfba9edcc94ff1f8f8f3f69e9b77cefea556f861e635349e9fe6cacb4445923",
     "0e7bb7fb-f822-4465-9f7b-a2871c2f3c76": "07f4be9d0322efb279f149aeda3311eaa8fa21ffdf4cc381cd4c0c8fa2ebcbee",
     "6e0df79a-014c-46bf-a095-858cb1ddf6bc": "bd107d306bd0d6ad6238c70807978a0a9672a88cfd4b812a422f320dd575433d",
-    "414956a1-bc55-4f3e-aacb-d0fb406b42fd": "b6d1c45c63dbe2ccef3d60eeac9760b4a4bb63f5b96f0d9686e8eb29ba45b737"
+    "414956a1-bc55-4f3e-aacb-d0fb406b42fd": "b6d1c45c63dbe2ccef3d60eeac9760b4a4bb63f5b96f0d9686e8eb29ba45b737",
+    "7d1e1483-3c36-48a2-857a-7704a783d33a": "f960bec78538f70624ce3b671dd1fbb68ace2df2b55d3a90183cbb6bfdf864f2"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",

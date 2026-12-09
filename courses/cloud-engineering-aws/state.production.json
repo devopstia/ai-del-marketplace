@@ -150,6 +150,12 @@
       "assetId": "1a75c8e8-2474-4e1a-932b-a73b7f535a40",
       "name": "build-a-rag-system-on-aws-with-bedrock-knowledge-bases.mp4",
       "at": "2026-12-08T21:00:58.606Z"
+    },
+    "87652c35a559da54c5cb55f9832c422a45ab6cd1aee186a64a3f1d92b7a8e957": {
+      "kind": "video",
+      "assetId": "7d1e1483-3c36-48a2-857a-7704a783d33a",
+      "name": "iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi.mp4",
+      "at": "2026-12-09T07:27:51.849Z"
     }
   },
   "courseId": "3b8231f1-4996-4f99-8763-7064365c9d51",
@@ -165,7 +171,8 @@
     "203c1225-1dc7-4149-aa4e-b92212e89490": "039e2d2717b7b0bfb5eb307ccdd9b33ff621c411b9f3e672b74ce600e19333d3",
     "6c1f8eee-e8e2-4dd4-a9bd-d521ec2ccd62": "b3c84287cb5db59954449ceaa22bc5dedc4569ec962bb631b1f88cbf16ab30d1",
     "1a75c8e8-2474-4e1a-932b-a73b7f535a40": "95af06aa2acec8df62626a370a0388f08bc3a917e9e5c866306d0ea10cfcb312",
-    "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d"
+    "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d",
+    "7d1e1483-3c36-48a2-857a-7704a783d33a": "f960bec78538f70624ce3b671dd1fbb68ace2df2b55d3a90183cbb6bfdf864f2"
   },
   "resources": {
     "16-cloud-labs/01-cloud-cli-setup-live#slides": "bf032d97220aa144293c0658ab110e11a10f884040a87ea31fdb684d7a999aac",

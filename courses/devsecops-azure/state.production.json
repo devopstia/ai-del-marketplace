@@ -422,6 +422,12 @@
       "assetId": "452546ed-9249-40ef-bee7-73ebc35421ff",
       "name": "shared-responsibility-on-azure.mp4",
       "at": "2026-12-09T07:19:44.444Z"
+    },
+    "86a8e5fda7981e08f4b3825b9289d2a2f77ce9e2a44219a3cefe57cdd0e9750c": {
+      "kind": "video",
+      "assetId": "39111bfa-6491-4a47-8327-b1d8a73a5110",
+      "name": "ransomware-resilience-checklist.mp4",
+      "at": "2026-12-09T07:26:23.466Z"
     }
   },
   "courseId": "fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1",
@@ -528,7 +534,8 @@
     "df7c6343-ac26-46ef-b1f6-bd5b436367dc": "a104242d863edfad7a53c7b3189527c1da2d64fc83995011c9dd505218f36766",
     "452546ed-9249-40ef-bee7-73ebc35421ff": "b9946fb3c7566a708ecf3534e6a122455d2a65a683a335c95c15588c5f7a6008",
     "4f7eb2d3-b863-490a-a5aa-5db82f696699": "6a85907bf477cf247d014dcc186dfe3cb47adff942fd34392207ff6794356991",
-    "a5519100-456e-430a-9dfa-9c69ede9ea28": "6d79406ffe4a808aa3ac5a7b0ef22d30632ba3ccf362edb2466df96d03768c02"
+    "a5519100-456e-430a-9dfa-9c69ede9ea28": "6d79406ffe4a808aa3ac5a7b0ef22d30632ba3ccf362edb2466df96d03768c02",
+    "39111bfa-6491-4a47-8327-b1d8a73a5110": "987e5bc538f0277bf13589608f4f06b542fb2e069227d3925628f86ebbc856ad"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",

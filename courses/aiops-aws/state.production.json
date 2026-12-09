@@ -579,6 +579,12 @@
       "assetId": "3a4a3648-0434-4dea-bee2-8ed953eca9a7",
       "name": "sagemaker-ai-for-devops-engineers-pipelines-registry-model-monitor.mp4",
       "at": "2026-12-09T07:15:28.676Z"
+    },
+    "b15e7c5004053f9f07d25fc47aeb7bd7ca5ffa7364b3e9a65c07d46944130a88": {
+      "kind": "video",
+      "assetId": "771cf0bc-c70e-4ffb-b602-0a739a571156",
+      "name": "working-safely-with-ai-systems-data-keys-cost-and-people.mp4",
+      "at": "2026-12-09T07:21:38.494Z"
     }
   },
   "courseId": "467611f7-2202-4cc3-a8a5-af697b9acd4f",
@@ -641,7 +647,8 @@
     "934628c4-d121-484c-bbb6-044bc80100ce": "44867a3bf6df9e715eb980945feee54f0c9b8473bbc9e11c486b17618817dae2",
     "cf3e8213-fa4f-481a-b8a6-3af8d83a0e3f": "5b99da1f9b1cfa77c59dda2d646be7370e0b6453daefc8f2596d0b4d1efb89c3",
     "42e58d12-8fd8-4e59-b1d6-81555fc99b3c": "f67e8d5166e1f3eb45ad0eb9f544e17d023639a556806aa3471a2d7a7edfb324",
-    "3a4a3648-0434-4dea-bee2-8ed953eca9a7": "8b5a9d6c15b8c428b7e359344e5743a3b98d611b300a2da532cba352acff3c54"
+    "3a4a3648-0434-4dea-bee2-8ed953eca9a7": "8b5a9d6c15b8c428b7e359344e5743a3b98d611b300a2da532cba352acff3c54",
+    "771cf0bc-c70e-4ffb-b602-0a739a571156": "8b574333434d80a73d03ae0d56d54ac2e53701c82f29da3afa3df3baf157142c"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",

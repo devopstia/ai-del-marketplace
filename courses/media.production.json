@@ -11165,7 +11165,8 @@
       "courses": [
         "devsecops-aws-beginners",
         "devsecops-azure",
-        "devsecops-azure-beginners"
+        "devsecops-azure-beginners",
+        "devsecops-aws"
       ],
       "status": "ready"
     },
@@ -11176,6 +11177,43 @@
       "at": "2026-12-09T07:19:44.452Z",
       "courses": [
         "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "b15e7c5004053f9f07d25fc47aeb7bd7ca5ffa7364b3e9a65c07d46944130a88": {
+      "kind": "video",
+      "assetId": "771cf0bc-c70e-4ffb-b602-0a739a571156",
+      "name": "working-safely-with-ai-systems-data-keys-cost-and-people.mp4",
+      "at": "2026-12-09T07:21:38.502Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ],
+      "status": "ready"
+    },
+    "86a8e5fda7981e08f4b3825b9289d2a2f77ce9e2a44219a3cefe57cdd0e9750c": {
+      "kind": "video",
+      "assetId": "39111bfa-6491-4a47-8327-b1d8a73a5110",
+      "name": "ransomware-resilience-checklist.mp4",
+      "at": "2026-12-09T07:26:23.472Z",
+      "courses": [
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "87652c35a559da54c5cb55f9832c422a45ab6cd1aee186a64a3f1d92b7a8e957": {
+      "kind": "video",
+      "assetId": "7d1e1483-3c36-48a2-857a-7704a783d33a",
+      "name": "iac-tools-compared-terraform-opentofu-cloudformation-bicep-and-pulumi.mp4",
+      "at": "2026-12-09T07:27:51.854Z",
+      "courses": [
+        "cloud-engineering-aws",
+        "cloud-engineering-azure",
+        "terraform-aws",
+        "terraform-aws-beginners",
+        "terraform-azure",
+        "terraform-azure-beginners"
       ],
       "status": "ready"
     }
