@@ -10865,6 +10865,70 @@
         "terraform-aws-beginners"
       ],
       "status": "ready"
+    },
+    "385c18032b2c1cf16970c5785c184cbba36a6e4eda78a762d0f0d8f7d560e43e": {
+      "kind": "video",
+      "assetId": "409fe470-2f5b-47bd-9c8b-11b7e8129145",
+      "name": "meet-shopstack-the-insecure-app-you-will-secure.mp4",
+      "at": "2026-12-09T05:18:47.843Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "87f4c110c5cd3d0898bf0096c61662286dd562853cda48696079a4fb448c9f63": {
+      "kind": "video",
+      "assetId": "46944ad9-679f-41b8-ab67-10c45df21d25",
+      "name": "ai-as-a-security-teammate-what-it-can-and-cant-do.mp4",
+      "at": "2026-12-09T05:19:40.805Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "4ef9c84a4f4f0696466911991b5522f5c220ec8a2933274fa632d715be8ec543": {
+      "kind": "video",
+      "assetId": "a7445ddc-2738-40da-9bc6-da87d29352f3",
+      "name": "stride-on-shopstack-with-ai-drafting-and-humans-deciding.mp4",
+      "at": "2026-12-09T05:20:16.140Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "c29c7c3867de7379c796ea7fb7dda1ed2fec1b0da44036bf7358d84a980b2192": {
+      "kind": "video",
+      "assetId": "5d8fe5b2-165d-4137-b261-20d92cd8e508",
+      "name": "ai-assisted-secure-code-review-proved-by-tests.mp4",
+      "at": "2026-12-09T05:21:16.746Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure",
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "d7da16cf6ba26e1e764698d65b28a0e546baf8526fdd811de1185632d6595259": {
+      "kind": "video",
+      "assetId": "42e58d12-8fd8-4e59-b1d6-81555fc99b3c",
+      "name": "aiops-what-it-is-what-it-isnt-and-where-it-pays-off.mp4",
+      "at": "2026-12-09T05:25:20.501Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure",
+        "free-ai-in-production"
+      ],
+      "status": "ready"
     }
   }
 }

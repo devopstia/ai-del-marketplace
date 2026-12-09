@@ -1334,6 +1334,30 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/b3703fa6-97d3-41b3-97d2-259ff19f8e17/hands-on-read-the-audit-log-and-check-upgrade-skew-lab.zip",
       "name": "hands-on-read-the-audit-log-and-check-upgrade-skew-lab.zip",
       "at": "2026-12-09T03:53:43.945Z"
+    },
+    "385c18032b2c1cf16970c5785c184cbba36a6e4eda78a762d0f0d8f7d560e43e": {
+      "kind": "video",
+      "assetId": "409fe470-2f5b-47bd-9c8b-11b7e8129145",
+      "name": "meet-shopstack-the-insecure-app-you-will-secure.mp4",
+      "at": "2026-12-09T05:18:47.835Z"
+    },
+    "87f4c110c5cd3d0898bf0096c61662286dd562853cda48696079a4fb448c9f63": {
+      "kind": "video",
+      "assetId": "46944ad9-679f-41b8-ab67-10c45df21d25",
+      "name": "ai-as-a-security-teammate-what-it-can-and-cant-do.mp4",
+      "at": "2026-12-09T05:19:40.793Z"
+    },
+    "4ef9c84a4f4f0696466911991b5522f5c220ec8a2933274fa632d715be8ec543": {
+      "kind": "video",
+      "assetId": "a7445ddc-2738-40da-9bc6-da87d29352f3",
+      "name": "stride-on-shopstack-with-ai-drafting-and-humans-deciding.mp4",
+      "at": "2026-12-09T05:20:16.135Z"
+    },
+    "c29c7c3867de7379c796ea7fb7dda1ed2fec1b0da44036bf7358d84a980b2192": {
+      "kind": "video",
+      "assetId": "5d8fe5b2-165d-4137-b261-20d92cd8e508",
+      "name": "ai-assisted-secure-code-review-proved-by-tests.mp4",
+      "at": "2026-12-09T05:21:16.740Z"
     }
   },
   "courseId": "2c46ad54-474e-428c-978e-7b095fe0118c",
@@ -1422,7 +1446,11 @@
     "67a2f199-fa11-42e3-8344-51c46cca6ad1": "0d49e31f3b6f20852ec858f0a934586e74bfa0fbef0bd1704bedf769249b31a3",
     "57d289fb-58a1-4f25-b2ed-b4e80dff3328": "484c11f2ad56d5bbc6c7e4e6dc022b80577b92a16dd417bf0f8e4de5ee208f59",
     "cf3e8213-fa4f-481a-b8a6-3af8d83a0e3f": "5b99da1f9b1cfa77c59dda2d646be7370e0b6453daefc8f2596d0b4d1efb89c3",
-    "ad666efe-7b18-48aa-aa8b-321e51746006": "08e65bdfbf79974fbefdd3bc64f10ceea3a4fe8d6efe15141d6c0862dd057b4e"
+    "ad666efe-7b18-48aa-aa8b-321e51746006": "08e65bdfbf79974fbefdd3bc64f10ceea3a4fe8d6efe15141d6c0862dd057b4e",
+    "409fe470-2f5b-47bd-9c8b-11b7e8129145": "dacc3f5a83d56a13482d284fef1b7a2af6cb4ac1c9630e7bef24fe68e23707d7",
+    "46944ad9-679f-41b8-ab67-10c45df21d25": "ddb1d7d93f4d6ba0840343aac7b49d587e5314164eb13284b4f1c5ae7fa733f5",
+    "a7445ddc-2738-40da-9bc6-da87d29352f3": "7b1baa0b630b3d06851f287b2f20dfb7478ec1b9bef3285410ca668b643a1b78",
+    "5d8fe5b2-165d-4137-b261-20d92cd8e508": "230899a687565ce97d6d30b5cd25c8bb5085277fa987663bb8f33e33f3ece539"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
