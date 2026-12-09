@@ -10805,7 +10805,8 @@
       "name": "n8n-vocabulary-workflows-triggers-nodes-and-executions.mp4",
       "at": "2026-12-09T04:03:24.698Z",
       "courses": [
-        "n8n-automation"
+        "n8n-automation",
+        "free-ai-automation"
       ],
       "status": "ready"
     },
@@ -10828,6 +10829,40 @@
         "n8n-automation",
         "ai-for-devops-aws",
         "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "0aab6082de6d756c0b0efa202b270ec34f2f8720e41c1bf4964a73389f16a258": {
+      "kind": "video",
+      "assetId": "51370205-664b-424a-8987-4101a04b8977",
+      "name": "run-the-lab-on-an-aws-vm-with-terraform.mp4",
+      "at": "2026-12-09T04:56:43.782Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "26e5a2602bc404525922a20fccd4a03978b7d11c63e34f3e67ab6f93720661c5": {
+      "kind": "video",
+      "assetId": "f3cb6691-2a3d-4603-b2d1-4a7e7ec52ba6",
+      "name": "send-deployment-notifications-from-your-ci-pipeline.mp4",
+      "at": "2026-12-09T04:57:21.396Z",
+      "courses": [
+        "n8n-automation",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "cicd-gitops-masterclass"
+      ],
+      "status": "ready"
+    },
+    "bd9aa13f0e2db384d9dd6629b67753ba1d53b2b52b2cce113c0d1522d85a806b": {
+      "kind": "video",
+      "assetId": "414956a1-bc55-4f3e-aacb-d0fb406b42fd",
+      "name": "providers-and-version-constraints.mp4",
+      "at": "2026-12-09T05:02:49.959Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-aws-beginners"
       ],
       "status": "ready"
     }

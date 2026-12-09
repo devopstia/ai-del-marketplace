@@ -124,7 +124,8 @@
     "29-terraform-aws/58-tfa-build-modules-environments": "4d0dbbc5-6bf2-485f-b186-8b51a683f322",
     "29-terraform-aws/59-tfa-pipeline": "759e6e80-75e9-4db8-8f86-746bf66653b0",
     "29-terraform-aws/60-tfa-operate": "6da78adc-594e-4e2f-8b02-ee542f27ba77",
-    "29-terraform-aws/61-tfa-course-wrap-up-final-assessment-learn": "640f5bf2-8a48-4ceb-85cf-d8b5c99e3670"
+    "29-terraform-aws/61-tfa-course-wrap-up-final-assessment-learn": "640f5bf2-8a48-4ceb-85cf-d8b5c99e3670",
+    "29-terraform-aws/45b-tfa-prompt-management-as-code": "2296aca6-538e-460d-94c6-78a9398696a3"
   },
   "quizzes": {
     "27-terraform-shared/01-tf-click-ops-to-code": "b9f45f33-a7ce-4246-ac3b-e1afd700a0e5",
@@ -503,6 +504,12 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/b42d899f-2b5b-450f-94df-bca660e900e5/the-dependency-lock-file-lab.zip",
       "name": "the-dependency-lock-file-lab.zip",
       "at": "2026-12-02T03:19:44.885Z"
+    },
+    "bd9aa13f0e2db384d9dd6629b67753ba1d53b2b52b2cce113c0d1522d85a806b": {
+      "kind": "video",
+      "assetId": "414956a1-bc55-4f3e-aacb-d0fb406b42fd",
+      "name": "providers-and-version-constraints.mp4",
+      "at": "2026-12-09T05:02:49.951Z"
     }
   },
   "courseId": "133e7748-a408-4985-99f9-e4c2e1e39464",
@@ -520,10 +527,11 @@
     "99968414-a228-452c-b807-7dc464c950c9": "27ca7223e27e1fb46573088363c4be00825e34e3b31e18259564a91e403f8f9a",
     "84982754-1ba6-43ae-946f-d8fb82c83592": "779fcfb6dd5e912b6b20708d7e759cc1d3f3d6b23eb25200de181e3d4749cbc1",
     "092276b5-36f1-4ce1-95ec-f6f5e01916c2": "94e6c7c2aca104893db3603bb88a98e4947874a3da055b14273ff5743b0c7632",
-    "b33b4922-46a6-4ce7-81d0-bac768d433c3": "4d59b1dde17233bbc1f725c31c0c200a3a6b7e18441e3b4d66ce5f5f99ffcc48",
+    "b33b4922-46a6-4ce7-81d0-bac768d433c3": "a0547894a4bcd47572e5411f4806f5b1e0ceb7475a56fd3c7ab56023dc453114",
     "a843652d-c0c6-4fe7-84fc-83e1c56bcf0a": "9cfba9edcc94ff1f8f8f3f69e9b77cefea556f861e635349e9fe6cacb4445923",
     "0e7bb7fb-f822-4465-9f7b-a2871c2f3c76": "07f4be9d0322efb279f149aeda3311eaa8fa21ffdf4cc381cd4c0c8fa2ebcbee",
-    "6e0df79a-014c-46bf-a095-858cb1ddf6bc": "bd107d306bd0d6ad6238c70807978a0a9672a88cfd4b812a422f320dd575433d"
+    "6e0df79a-014c-46bf-a095-858cb1ddf6bc": "bd107d306bd0d6ad6238c70807978a0a9672a88cfd4b812a422f320dd575433d",
+    "414956a1-bc55-4f3e-aacb-d0fb406b42fd": "b6d1c45c63dbe2ccef3d60eeac9760b4a4bb63f5b96f0d9686e8eb29ba45b737"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",

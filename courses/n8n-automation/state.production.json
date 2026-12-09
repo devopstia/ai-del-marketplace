@@ -582,6 +582,18 @@
       "assetId": "2bb9929a-adce-4efd-a76c-d115792fc224",
       "name": "add-ai-summaries-to-your-workflows-safely.mp4",
       "at": "2026-12-09T04:05:08.909Z"
+    },
+    "0aab6082de6d756c0b0efa202b270ec34f2f8720e41c1bf4964a73389f16a258": {
+      "kind": "video",
+      "assetId": "51370205-664b-424a-8987-4101a04b8977",
+      "name": "run-the-lab-on-an-aws-vm-with-terraform.mp4",
+      "at": "2026-12-09T04:56:43.769Z"
+    },
+    "26e5a2602bc404525922a20fccd4a03978b7d11c63e34f3e67ab6f93720661c5": {
+      "kind": "video",
+      "assetId": "f3cb6691-2a3d-4603-b2d1-4a7e7ec52ba6",
+      "name": "send-deployment-notifications-from-your-ci-pipeline.mp4",
+      "at": "2026-12-09T04:57:21.382Z"
     }
   },
   "courseId": "bd30f93e-293d-42b4-89b8-121f1826531c",
@@ -631,7 +643,9 @@
     "ea58bc3a-0d6c-48b5-903d-e54d7fb1eafa": "7ca4c3d501ba4b88081f1f73a78b324b2296c779f93d7a71abacba29049a1231",
     "e843e2b4-726d-4328-aa79-8aad82cbddea": "748ed577a2d041358203931ec0f340e6779f69588bfb0a18687c47a443e27dce",
     "7f1e7633-f49c-4d73-93e6-9292d9450236": "0257d2d9befb52f3ac938a2a041922294c5a31c35472ece0627582385adee977",
-    "2bb9929a-adce-4efd-a76c-d115792fc224": "0691e99285508ad42da4583833d5138a0bccba8548f1b215e163b1313dbecdfa"
+    "2bb9929a-adce-4efd-a76c-d115792fc224": "0691e99285508ad42da4583833d5138a0bccba8548f1b215e163b1313dbecdfa",
+    "51370205-664b-424a-8987-4101a04b8977": "fd5a12e15c4a6d9cddb52e7287fd050d0ab0b8ba1c41cf6280e074642078b4f2",
+    "f3cb6691-2a3d-4603-b2d1-4a7e7ec52ba6": "7211622770103977e56f210fc071270ff92672bf0f7595543a4fee0c6345ca8a"
   },
   "resources": {
     "00-n0-n8n-course-intro#slides": "e05388d29ca14a2b260ab1f76f166704cc01e557da1b0a30f1388f6bb302df65",
