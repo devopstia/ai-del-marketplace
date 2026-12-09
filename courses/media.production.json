@@ -12051,6 +12051,43 @@
         "devsecops-azure"
       ],
       "status": "ready"
+    },
+    "e186202af4c5c7e9db1cc7b4d09b9780aea12353d61302c1250a33cb51d28b39": {
+      "kind": "video",
+      "assetId": "78f8d4ea-a590-4691-82da-4eadde294647",
+      "name": "hcl-blocks-arguments-and-resources.mp4",
+      "at": "2026-12-09T19:26:50.029Z",
+      "courses": [
+        "terraform-aws-beginners",
+        "terraform-azure-beginners",
+        "terraform-aws",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "e91b87e66c8bed12e77707c8a9cc667ff2fcd1d80cfb75214e0d21597276d88e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/5c97bb9a-4668-4e3d-ad22-bfa89fefec75/hcl-blocks-arguments-and-resources-slides.pdf",
+      "name": "hcl-blocks-arguments-and-resources-slides.pdf",
+      "at": "2026-12-09T19:27:06.565Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-aws",
+        "terraform-azure",
+        "terraform-aws-beginners"
+      ]
+    },
+    "d707b39b4541f3e19275a3ee1472081892aa0814bc57ab570081b68803594858": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/76804a23-7a05-406f-8668-5502cfc07733/resources/06c0cf98-a400-4e4e-a3c2-29dcd7cc29bd/set-up-your-lab-docker-vs-code-kind-and-your-ai-assistant-slides.pdf",
+      "name": "set-up-your-lab-docker-vs-code-kind-and-your-ai-assistant-slides.pdf",
+      "at": "2026-12-09T19:29:01.120Z",
+      "courses": [
+        "devsecops-aws-beginners",
+        "devsecops-azure-beginners",
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
     }
   }
 }

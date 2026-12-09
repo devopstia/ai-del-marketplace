@@ -59,6 +59,12 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/0d1c64a5-25be-4bb5-bf9c-deb4693b8394/continue-learning-ai-powered-terraform-on-azure-from-beginner-to-advanced-slides.pdf",
       "name": "continue-learning-ai-powered-terraform-on-azure-from-beginner-to-advanced-slides.pdf",
       "at": "2026-12-08T20:58:44.992Z"
+    },
+    "e91b87e66c8bed12e77707c8a9cc667ff2fcd1d80cfb75214e0d21597276d88e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/5c97bb9a-4668-4e3d-ad22-bfa89fefec75/hcl-blocks-arguments-and-resources-slides.pdf",
+      "name": "hcl-blocks-arguments-and-resources-slides.pdf",
+      "at": "2026-12-09T19:27:06.560Z"
     }
   },
   "courseId": "d2a38f72-96aa-4c95-8efe-77b253662769",
@@ -75,7 +81,8 @@
     "092276b5-36f1-4ce1-95ec-f6f5e01916c2": "94e6c7c2aca104893db3603bb88a98e4947874a3da055b14273ff5743b0c7632",
     "b33b4922-46a6-4ce7-81d0-bac768d433c3": "a0547894a4bcd47572e5411f4806f5b1e0ceb7475a56fd3c7ab56023dc453114",
     "ad959544-51e2-43eb-8144-9622278d894e": "c2b94aa3d80a492e5eeaabdcfa8debf8b6120a2de566363a04a9a3e11c0b7ba9",
-    "7d1e1483-3c36-48a2-857a-7704a783d33a": "f960bec78538f70624ce3b671dd1fbb68ace2df2b55d3a90183cbb6bfdf864f2"
+    "7d1e1483-3c36-48a2-857a-7704a783d33a": "f960bec78538f70624ce3b671dd1fbb68ace2df2b55d3a90183cbb6bfdf864f2",
+    "78f8d4ea-a590-4691-82da-4eadde294647": "7602074e5bbd0d97c4ed383d0e192fee30911315b1087d3666e7e0083b47fe16"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
@@ -84,7 +91,7 @@
     "27-terraform-shared/02-tf-what-is-iac#labs": "405aeb8eceb2c93cb618b9b117d713ec59c7c8855c5e8c2ed30bfbe680435e18",
     "27-terraform-shared/03-tf-iac-tools-compared#slides": "ac9bbb5c814b4ffecfdd82bd3ddd5f4a7ee5ef9622906dbf8c42f542a277943f",
     "27-terraform-shared/03-tf-iac-tools-compared#labs": "f553a4b55d3fa55e6f4b6a0dd009b702615cbcbf5f705d97c079134585e1cfc8",
-    "27-terraform-shared/06-tf-hcl#slides": "75a74a7c2257820932faa23238e3c85048128e3f8c1c02b79482f59dbff7df5e",
+    "27-terraform-shared/06-tf-hcl#slides": "e91b87e66c8bed12e77707c8a9cc667ff2fcd1d80cfb75214e0d21597276d88e",
     "27-terraform-shared/06-tf-hcl#labs": "c3a13543449a243aa75059d92e33b7a6e202a7dd8ce4146e1d1b0155a1abc86e",
     "27-terraform-shared/08-tf-comments-code-style#slides": "b0da96bb372f2d1d42db8d803d7bff884287cd9d939cf27894be4e37004a5223",
     "27-terraform-shared/08-tf-comments-code-style#labs": "56fbe9dfc1cac12c9793cf3a312755a509978c51e234247771c34f89e5100fab",
