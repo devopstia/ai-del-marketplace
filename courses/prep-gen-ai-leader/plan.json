@@ -1,0 +1,295 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "Prepare for the Google Cloud Generative AI Leader Exam",
+    "subtitle": "Every exam domain taught in plain words with Google Cloud demonstrations, practice sets and four timed mock exams. For managers and business roles, no coding needed.",
+    "description": "Every exam domain taught in plain words with Google Cloud demonstrations, practice sets and four timed mock exams. For managers and business roles, no coding needed.\n\n## Why this course\n- **28 lessons in a learning order**, every step shown on screen and every term explained.\n- **Free tools wherever possible:** anything paid is labelled, with its cost, before you need it.\n- **Quizzes with every answer explained**, slides for every lesson and hands-on projects.\n- **A clear next step:** the last lesson points to Prepare for the AWS Certified AI Practitioner exam.\n\n## Who it's for\nManagers, consultants and business analysts preparing for the Google Cloud Generative AI Leader certification. No coding or cloud experience needed. Independent course, not affiliated with Google.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "certification-prep",
+    "cover": "blueprint-google-gen-ai-leader",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Know the exam: format, domains and weights, registration and retakes, from the official guide",
+      "Explain generative AI fundamentals: models, prompts, data and limits",
+      "Describe Google Cloud's generative AI offerings, including Gemini Enterprise Agent Platform",
+      "Choose techniques to improve model output: prompting, grounding, retrieval and tuning",
+      "Plan business adoption: use cases, value, responsible AI and governance",
+      "Pass four timed mock exams weighted like the real exam"
+    ],
+    "requirements": [
+      "No coding or cloud experience needed",
+      "A computer with a web browser",
+      "The exam itself is booked and paid separately with Google ($99 plus tax)"
+    ],
+    "priceCents": 1999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Inside the official exam",
+      "lessons": [
+        {
+          "folder": "107-prep-gen-ai-leader/00-gal-cert-and-audience",
+          "title": "The certification and who it is for, on the official page",
+          "summary": "Purpose, target candidate and prerequisites, walked through on Google's page.",
+          "short": "The certification",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/01-gal-domains",
+          "title": "The exam guide: four domains and their weights",
+          "summary": "Fundamentals ~30%, offerings ~35%, techniques ~20%, business strategy ~15%.",
+          "short": "Domains",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/02-gal-format-registration",
+          "title": "Format, registration, retakes and renewal",
+          "summary": "50–60 questions, 90 minutes, online or test centre, valid 3 years.",
+          "short": "Format",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/03-gal-course-map",
+          "title": "How this course maps to every objective",
+          "summary": "The objective map, and a study plan for 2 or 4 weeks.",
+          "short": "Course map",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Fundamentals of generative AI (~30%)",
+      "lessons": [
+        {
+          "folder": "107-prep-gen-ai-leader/04-gal-gen-ai-basics",
+          "title": "Generative AI, machine learning and foundation models",
+          "summary": "The terms the exam uses, animated.",
+          "short": "Basics",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/05-gal-model-types",
+          "title": "Model types and modalities",
+          "summary": "Text, image, code and multimodal models, and when to use each.",
+          "short": "Model types",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/06-gal-data",
+          "title": "Data: quality, privacy and grounding",
+          "summary": "Why data decides results.",
+          "short": "Data",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/07-gal-limits",
+          "title": "Limits: hallucinations, bias and knowledge cut-off",
+          "summary": "What goes wrong and how leaders reduce it.",
+          "short": "Limits",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/08-gal-practice-1",
+          "title": "Practice set: fundamentals",
+          "summary": "Exam-style questions with every option explained.",
+          "short": "Practice 1",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Google Cloud's generative AI offerings (~35%)",
+      "lessons": [
+        {
+          "folder": "107-prep-gen-ai-leader/09-gal-landscape",
+          "title": "The Google Cloud AI landscape, mapped",
+          "summary": "Which product for which need, with the 2026 names.",
+          "short": "Landscape",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/10-gal-gemini-workspace",
+          "title": "Gemini in Workspace and the Gemini app",
+          "summary": "What business users get, demonstrated.",
+          "short": "Gemini",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/11-gal-agent-platform",
+          "title": "Gemini Enterprise Agent Platform (formerly Vertex AI)",
+          "summary": "Models, Agent Studio and Agent Search, demonstrated.",
+          "short": "Agent Platform",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/12-gal-agents",
+          "title": "Agents for the enterprise",
+          "summary": "Customer and employee agents, and what they need to work.",
+          "short": "Agents",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/13-gal-infrastructure-security",
+          "title": "Infrastructure, security and responsible AI tools",
+          "summary": "What Google provides and what you still own.",
+          "short": "Security",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/14-gal-practice-2",
+          "title": "Practice set: offerings",
+          "summary": "Exam-style questions with every option explained.",
+          "short": "Practice 2",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Techniques to improve model output (~20%)",
+      "lessons": [
+        {
+          "folder": "107-prep-gen-ai-leader/15-gal-prompting",
+          "title": "Prompt engineering for leaders",
+          "summary": "Instructions, examples and formats that change results.",
+          "short": "Prompting",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/16-gal-grounding-rag",
+          "title": "Grounding and retrieval",
+          "summary": "Answers from company data, animated.",
+          "short": "Grounding",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/17-gal-tuning-eval",
+          "title": "Tuning and evaluation",
+          "summary": "When to tune, and how to measure improvement.",
+          "short": "Tuning",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/18-gal-practice-3",
+          "title": "Practice set: techniques",
+          "summary": "Exam-style questions with every option explained.",
+          "short": "Practice 3",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Business strategy for generative AI (~15%)",
+      "lessons": [
+        {
+          "folder": "107-prep-gen-ai-leader/19-gal-use-cases",
+          "title": "Choosing use cases that pay off",
+          "summary": "Value, feasibility and risk on one page.",
+          "short": "Use cases",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/20-gal-adoption",
+          "title": "Adoption, change and measuring value",
+          "summary": "People, process and the numbers to track.",
+          "short": "Adoption",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/21-gal-responsible-ai",
+          "title": "Responsible AI and governance",
+          "summary": "Google's principles, policies and human oversight.",
+          "short": "Responsible AI",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/22-gal-practice-4",
+          "title": "Practice set: business strategy",
+          "summary": "Exam-style questions with every option explained.",
+          "short": "Practice 4",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Final preparation",
+      "lessons": [
+        {
+          "folder": "107-prep-gen-ai-leader/90-gal-mock-1",
+          "title": "Mock exam 1: timed, full length",
+          "summary": "Original questions weighted like the real exam, with per-domain results.",
+          "short": "Mock exam 1",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/91-gal-mock-2",
+          "title": "Mock exam 2: timed, full length",
+          "summary": "Original questions weighted like the real exam, with per-domain results.",
+          "short": "Mock exam 2",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/92-gal-mock-3",
+          "title": "Mock exam 3: timed, full length",
+          "summary": "Original questions weighted like the real exam, with per-domain results.",
+          "short": "Mock exam 3",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/93-gal-mock-4",
+          "title": "Mock exam 4: timed, full length",
+          "summary": "Original questions weighted like the real exam, with per-domain results.",
+          "short": "Mock exam 4",
+          "planned": true
+        },
+        {
+          "folder": "107-prep-gen-ai-leader/99-gal-readiness-review",
+          "title": "Readiness review: weak areas, last-week plan and exam-day checklist",
+          "summary": "After the four mock exams, then where to go next: the AWS AI Practitioner prep course.",
+          "short": "Readiness review",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 1999
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "prep-aif-c01",
+      "reason": "Another certification: AWS Certified AI Practitioner",
+      "label": "next"
+    },
+    {
+      "course": "free-how-ai-works",
+      "reason": "Free: how the AI behind these tools works",
+      "label": "next"
+    },
+    {
+      "course": "free-agents-mcp",
+      "reason": "Free: how AI agents think, act and use tools",
+      "label": "next"
+    }
+  ]
+}

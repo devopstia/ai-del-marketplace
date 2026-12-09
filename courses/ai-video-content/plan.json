@@ -1,0 +1,260 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "AI Video and Content Creation: Make Videos, Images and Voiceovers with AI",
+    "subtitle": "Plan, script and produce social posts, voiceovers and short videos with free AI tools: Google Vids, Canva, CapCut, ElevenLabs and Descript. No experience needed.",
+    "description": "Plan, script and produce social posts, voiceovers and short videos with free AI tools: Google Vids, Canva, CapCut, ElevenLabs and Descript. No experience needed.\n\n## Why this course\n- **23 lessons in a learning order**, every step shown on screen and every term explained.\n- **Free tools wherever possible:** anything paid is labelled, with its cost, before you need it.\n- **Quizzes with every answer explained**, slides for every lesson and hands-on projects.\n- **A clear next step:** the last lesson points to How AI Works, then Introduction to AI for DevOps.\n\n## Who it's for\nCreators, marketers, small businesses and job seekers who want professional content without a studio. No experience needed; every tool has a free plan.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-ai-video-content",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Plan content and write scripts and storyboards with an AI assistant",
+      "Create social posts, thumbnails and a brand kit with Canva's AI tools",
+      "Record natural voiceovers with ElevenLabs and clean your own voice in Descript",
+      "Make a short explainer in Google Vids and edit it in CapCut",
+      "Publish a 60-second product video to YouTube and TikTok and read the results",
+      "Use AI content responsibly: consent, copyright and labelling"
+    ],
+    "requirements": [
+      "No experience needed",
+      "A computer (a phone works for most lessons)",
+      "Free accounts on the tools used; age 18+ for some AI features"
+    ],
+    "priceCents": 3999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Plan with AI",
+      "lessons": [
+        {
+          "folder": "105-ai-video-content/00-avc-welcome",
+          "title": "Welcome: the video you will make, and every tool on the way",
+          "summary": "Animated: from an idea to a published 60-second product video.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "105-ai-video-content/01-avc-tools-map",
+          "title": "The free tools and what each does",
+          "summary": "Vids, Canva, CapCut, ElevenLabs and Descript: free limits, watermarks and ages.",
+          "short": "Tools map",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "105-ai-video-content/02-avc-idea-audience",
+          "title": "Idea and audience with an AI assistant",
+          "summary": "Who it's for, what they want, and the one message.",
+          "short": "Idea",
+          "planned": true
+        },
+        {
+          "folder": "105-ai-video-content/03-avc-script",
+          "title": "Write the script with AI",
+          "summary": "Hook, message and call to action, edited in your own voice.",
+          "short": "Script",
+          "planned": true
+        },
+        {
+          "folder": "105-ai-video-content/04-avc-storyboard",
+          "title": "Storyboard the video",
+          "summary": "Shot by shot, with images to match.",
+          "short": "Storyboard",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Images",
+      "lessons": [
+        {
+          "folder": "105-ai-video-content/05-avc-canva-ai",
+          "title": "Canva's AI tools: a tour",
+          "summary": "Every click in the free plan, and what is paid.",
+          "short": "Canva AI",
+          "planned": true
+        },
+        {
+          "folder": "105-ai-video-content/06-avc-social-posts",
+          "title": "Social posts that look professional",
+          "summary": "Posts for Instagram, Facebook and LinkedIn from one design.",
+          "short": "Social posts",
+          "planned": true
+        },
+        {
+          "folder": "105-ai-video-content/07-avc-thumbnails",
+          "title": "Thumbnails people click",
+          "summary": "Readable text, faces and contrast.",
+          "short": "Thumbnails",
+          "planned": true
+        },
+        {
+          "folder": "105-ai-video-content/08-avc-brand-kit",
+          "title": "A simple brand kit",
+          "summary": "Colours, fonts and a logo used the same way everywhere.",
+          "short": "Brand kit",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Voice",
+      "lessons": [
+        {
+          "folder": "105-ai-video-content/09-avc-elevenlabs",
+          "title": "Natural voiceovers with ElevenLabs",
+          "summary": "Choose a voice, pace the script, export; free plan terms explained.",
+          "short": "ElevenLabs",
+          "planned": true
+        },
+        {
+          "folder": "105-ai-video-content/10-avc-your-voice",
+          "title": "Record your own voice and clean it in Descript",
+          "summary": "A phone recording made clear, with filler words removed.",
+          "short": "Your voice",
+          "planned": true
+        },
+        {
+          "folder": "105-ai-video-content/11-avc-captions",
+          "title": "Captions in minutes",
+          "summary": "Automatic captions, corrected and styled.",
+          "short": "Captions",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Video",
+      "lessons": [
+        {
+          "folder": "105-ai-video-content/12-avc-google-vids",
+          "title": "A short explainer in Google Vids",
+          "summary": "From prompt to draft video; personal account limits explained.",
+          "short": "Google Vids",
+          "planned": true
+        },
+        {
+          "folder": "105-ai-video-content/13-avc-capcut-basics",
+          "title": "CapCut basics: clips, cuts and music",
+          "summary": "Every click to assemble the video.",
+          "short": "CapCut basics",
+          "planned": true
+        },
+        {
+          "folder": "105-ai-video-content/14-avc-capcut-ai",
+          "title": "CapCut's AI tools: auto-captions, cut-outs and effects",
+          "summary": "Useful AI features, and which are paid.",
+          "short": "CapCut AI",
+          "planned": true
+        },
+        {
+          "folder": "105-ai-video-content/15-avc-formats",
+          "title": "Vertical, square and wide: one video, three formats",
+          "summary": "Re-frame for TikTok, Instagram and YouTube.",
+          "short": "Formats",
+          "planned": true
+        },
+        {
+          "folder": "105-ai-video-content/16-avc-b-roll",
+          "title": "Stock and AI-made footage, used well",
+          "summary": "Where to find footage you may use, and when AI clips help.",
+          "short": "B-roll",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project and publishing",
+      "lessons": [
+        {
+          "folder": "105-ai-video-content/17-avc-project-produce",
+          "title": "Project: produce the 60-second product video",
+          "summary": "Script, voice, footage and edit, together.",
+          "short": "Produce",
+          "planned": true
+        },
+        {
+          "folder": "105-ai-video-content/18-avc-publish",
+          "title": "Publish to YouTube and TikTok",
+          "summary": "Titles, descriptions, captions and the AI-content label.",
+          "short": "Publish",
+          "planned": true
+        },
+        {
+          "folder": "105-ai-video-content/19-avc-results",
+          "title": "Read the results and improve",
+          "summary": "Views, watch time and what to change next.",
+          "short": "Results",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Use it responsibly",
+      "lessons": [
+        {
+          "folder": "105-ai-video-content/20-avc-consent-deepfakes",
+          "title": "Consent, likeness and deepfakes",
+          "summary": "Never someone's face or voice without permission.",
+          "short": "Consent",
+          "planned": true
+        },
+        {
+          "folder": "105-ai-video-content/21-avc-copyright-labels",
+          "title": "Copyright, licences and labelling AI content",
+          "summary": "Who owns AI output, music rights and platform labels.",
+          "short": "Copyright",
+          "planned": true
+        },
+        {
+          "folder": "105-ai-video-content/99-avc-continue-learning",
+          "title": "Continue learning: how the AI behind these tools works",
+          "summary": "A recap, then the next step: How AI Works (free) and Introduction to AI for DevOps.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 3999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 3999
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "free-how-ai-works",
+      "reason": "Free: how the AI behind these tools works",
+      "label": "next"
+    },
+    {
+      "course": "intro-ai-for-devops",
+      "reason": "Next step: AI for DevOps, from the start",
+      "label": "next"
+    },
+    {
+      "course": "free-agents-mcp",
+      "reason": "Free: how AI agents think, act and use tools",
+      "label": "next"
+    }
+  ]
+}

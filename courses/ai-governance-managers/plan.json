@@ -1,0 +1,266 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "AI Governance for Managers: The EU AI Act, Risk and Responsible AI",
+    "subtitle": "What every manager must know before the team ships AI: the EU AI Act, NIST AI RMF and ISO 42001 in plain words, plus an AI register, risk assessment and policies.",
+    "description": "What every manager must know before the team ships AI: the EU AI Act, NIST AI RMF and ISO 42001 in plain words, plus an AI register, risk assessment and policies.\n\n## Why this course\n- **24 lessons in a learning order**, every step shown on screen and every term explained.\n- **Free tools wherever possible:** anything paid is labelled, with its cost, before you need it.\n- **Quizzes with every answer explained**, slides for every lesson and hands-on projects.\n- **A clear next step:** the last lesson points to How AI Works and AI in Production (free).\n\n## Who it's for\nManagers, team leads and compliance staff responsible for AI use in their organisation. No technical knowledge needed.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-ai-governance-managers",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain why AI governance matters, with real failures and who is accountable",
+      "Apply the EU AI Act's risk levels, roles and updated timeline to your organisation",
+      "Use NIST AI RMF, ISO/IEC 42001 and the African Union AI strategy where they fit",
+      "Build an AI register and a repeatable risk assessment",
+      "Write acceptable-use and AI purchasing policies that people follow",
+      "Run governance: monitoring, incidents, training and board reporting"
+    ],
+    "requirements": [
+      "No technical knowledge needed",
+      "Word or Google Docs and a spreadsheet for the templates"
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Why governance",
+      "lessons": [
+        {
+          "folder": "106-ai-governance/00-gov-welcome",
+          "title": "Welcome: before your team ships its next AI feature",
+          "summary": "Animated: an AI feature's journey from idea to incident, and where governance stops it.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "106-ai-governance/01-gov-real-failures",
+          "title": "Real AI failures and what they cost",
+          "summary": "Public cases: bias, leaks, wrong answers and who paid.",
+          "short": "Real failures",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "106-ai-governance/02-gov-who-is-accountable",
+          "title": "Who is accountable",
+          "summary": "Board, managers, builders and buyers: who owns which decision.",
+          "short": "Accountability",
+          "planned": true
+        },
+        {
+          "folder": "106-ai-governance/03-gov-what-good-looks-like",
+          "title": "What good governance looks like",
+          "summary": "Light enough to use, strong enough to matter.",
+          "short": "Good governance",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "The EU AI Act",
+      "lessons": [
+        {
+          "folder": "106-ai-governance/04-gov-scope",
+          "title": "Does it apply to you?",
+          "summary": "Organisations outside the EU, providers and deployers explained.",
+          "short": "Scope",
+          "planned": true
+        },
+        {
+          "folder": "106-ai-governance/05-gov-risk-levels",
+          "title": "The four risk levels, animated",
+          "summary": "Banned, high risk, limited and minimal, with examples.",
+          "short": "Risk levels",
+          "planned": true
+        },
+        {
+          "folder": "106-ai-governance/06-gov-banned-uses",
+          "title": "Banned uses",
+          "summary": "What is prohibited and how to make sure you never do it.",
+          "short": "Banned uses",
+          "planned": true
+        },
+        {
+          "folder": "106-ai-governance/07-gov-high-risk",
+          "title": "High-risk duties",
+          "summary": "Risk management, data, documentation, human oversight and accuracy.",
+          "short": "High risk",
+          "planned": true
+        },
+        {
+          "folder": "106-ai-governance/08-gov-transparency",
+          "title": "Transparency: chatbots and AI-generated content",
+          "summary": "Telling people they talk to AI, and labelling generated content.",
+          "short": "Transparency",
+          "planned": true
+        },
+        {
+          "folder": "106-ai-governance/09-gov-general-purpose",
+          "title": "General-purpose AI models",
+          "summary": "What model providers must do, and what that means for buyers.",
+          "short": "General-purpose AI",
+          "planned": true
+        },
+        {
+          "folder": "106-ai-governance/10-gov-timeline",
+          "title": "The timeline after the 2026 changes",
+          "summary": "Which rules apply when, as amended by the Digital Omnibus.",
+          "short": "Timeline",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Other frameworks",
+      "lessons": [
+        {
+          "folder": "106-ai-governance/11-gov-nist-ai-rmf",
+          "title": "NIST AI Risk Management Framework",
+          "summary": "Govern, map, measure, manage, in plain words.",
+          "short": "NIST AI RMF",
+          "planned": true
+        },
+        {
+          "folder": "106-ai-governance/12-gov-iso-42001",
+          "title": "ISO/IEC 42001: an AI management system",
+          "summary": "What certification involves and who needs it.",
+          "short": "ISO 42001",
+          "planned": true
+        },
+        {
+          "folder": "106-ai-governance/13-gov-africa-and-more",
+          "title": "The African Union strategy and national rules",
+          "summary": "The continental AI strategy and how to track local laws.",
+          "short": "Africa and more",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Your AI register and risk assessment",
+      "lessons": [
+        {
+          "folder": "106-ai-governance/14-gov-inventory",
+          "title": "Find every AI system you use",
+          "summary": "Including the AI hidden inside tools you already pay for.",
+          "short": "Inventory",
+          "planned": true
+        },
+        {
+          "folder": "106-ai-governance/15-gov-ai-register",
+          "title": "Build the AI register",
+          "summary": "Owner, purpose, data, risk level and review date, in a template.",
+          "short": "AI register",
+          "planned": true
+        },
+        {
+          "folder": "106-ai-governance/16-gov-risk-assessment",
+          "title": "A risk assessment you can repeat",
+          "summary": "Score, decide and record, with a worked example.",
+          "short": "Risk assessment",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Policies that work",
+      "lessons": [
+        {
+          "folder": "106-ai-governance/17-gov-acceptable-use",
+          "title": "An acceptable-use policy people follow",
+          "summary": "What staff may and may not do with AI tools.",
+          "short": "Acceptable use",
+          "planned": true
+        },
+        {
+          "folder": "106-ai-governance/18-gov-buying-ai",
+          "title": "Buying AI tools safely",
+          "summary": "Questions for vendors, contracts and data terms.",
+          "short": "Buying AI",
+          "planned": true
+        },
+        {
+          "folder": "106-ai-governance/19-gov-human-oversight",
+          "title": "Human oversight in practice",
+          "summary": "Who checks what, and when a person must decide.",
+          "short": "Oversight",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Run it",
+      "lessons": [
+        {
+          "folder": "106-ai-governance/20-gov-monitoring",
+          "title": "Monitoring AI after launch",
+          "summary": "Signals that something is going wrong.",
+          "short": "Monitoring",
+          "planned": true
+        },
+        {
+          "folder": "106-ai-governance/21-gov-incidents",
+          "title": "AI incidents: respond and report",
+          "summary": "A simple playbook and when regulators must be told.",
+          "short": "Incidents",
+          "planned": true
+        },
+        {
+          "folder": "106-ai-governance/22-gov-training-board",
+          "title": "Staff training and reporting to the board",
+          "summary": "AI literacy for everyone, and a one-page board report.",
+          "short": "Training and board",
+          "planned": true
+        },
+        {
+          "folder": "106-ai-governance/99-gov-continue-learning",
+          "title": "Continue learning: understand the technology you govern",
+          "summary": "A recap, then the next step: How AI Works and AI in Production (free).",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "free-how-ai-works",
+      "reason": "Free: how the AI behind these tools works",
+      "label": "next"
+    },
+    {
+      "course": "free-ai-in-production",
+      "reason": "Free: what it takes to run AI in production",
+      "label": "next"
+    },
+    {
+      "course": "prep-aif-c01",
+      "reason": "Another certification: AWS Certified AI Practitioner",
+      "label": "next"
+    }
+  ]
+}

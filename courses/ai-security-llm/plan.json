@@ -1,0 +1,373 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "AI Security: Protect LLM Apps and AI Agents",
+    "subtitle": "Defend real LLM apps and agents against prompt injection, data leaks and excessive agency: OWASP Top 10 for LLMs (2026), guardrails and red-team tests in CI.",
+    "description": "Defend real LLM apps and agents against prompt injection, data leaks and excessive agency: OWASP Top 10 for LLMs (2026), guardrails and red-team tests in CI.\n\n## Why this course\n- **37 lessons in a learning order**, every step shown on screen and every term explained.\n- **Free tools wherever possible:** anything paid is labelled, with its cost, before you need it.\n- **Quizzes with every answer explained**, slides for every lesson and hands-on projects.\n- **A clear next step:** the last lesson points to AI for DevOps on AWS or Azure.\n\n## Who it's for\nDevelopers, DevSecOps and security engineers who build or protect applications that use large language models or AI agents. Technical beginner to advanced: you should be comfortable with a terminal, Docker and reading Python.",
+    "level": "intermediate",
+    "language": "en",
+    "categorySlug": "security",
+    "cover": "blueprint-ai-security-llm",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Threat model an LLM app and an AI agent with the OWASP Top 10 for LLMs (2026), the OWASP Agentic Top 10 and MITRE ATLAS",
+      "Stop direct and indirect prompt injection with layered defences you can test",
+      "Prevent data leakage: hidden context exposure, secrets in prompts and RAG access by user",
+      "Limit what agents can do with scoped identities, tool permissions and human approval",
+      "Add guardrails with NeMo Guardrails and input/output classifiers, and know their limits",
+      "Red-team your own app with garak, promptfoo and PyRIT, and run the tests in CI"
+    ],
+    "requirements": [
+      "Comfortable with a terminal, Docker and reading Python",
+      "A computer that runs Docker (16 GB memory recommended)",
+      "Free tools only: every scanner and framework used is open source"
+    ],
+    "priceCents": 4999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Welcome and your lab",
+      "lessons": [
+        {
+          "folder": "101-ai-security/00-sec-welcome",
+          "title": "Welcome: the attacks you will stop and the app you will secure",
+          "summary": "Animated: a support assistant and its agent under attack, and the defences you will build around them.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "101-ai-security/01-sec-lab-setup",
+          "title": "Set up the course lab: the support assistant and its agent",
+          "summary": "Every command: clone, start with Docker Compose, open the app, run the first security test.",
+          "short": "Lab setup",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "101-ai-security/02-sec-rules-of-engagement",
+          "title": "Rules of engagement: test only what you own",
+          "summary": "Defensive only, isolated lab, synthetic data, and why that matters legally and ethically.",
+          "short": "Rules",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "How LLM apps get attacked",
+      "lessons": [
+        {
+          "folder": "101-ai-security/03-sec-attack-surface",
+          "title": "The attack surface of an LLM app, animated",
+          "summary": "Where untrusted text enters: users, documents, web pages, tools and memory.",
+          "short": "Attack surface",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/04-sec-owasp-llm-2026",
+          "title": "OWASP Top 10 for LLM Applications (2026)",
+          "summary": "Each risk with a real example, and what changed from the 2025 list.",
+          "short": "OWASP LLM Top 10",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/05-sec-owasp-agentic",
+          "title": "OWASP Agentic Top 10: risks unique to agents",
+          "summary": "Goal hijacking, tool misuse, memory poisoning and identity abuse, explained with the lab agent.",
+          "short": "Agentic Top 10",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/06-sec-mitre-atlas",
+          "title": "MITRE ATLAS: how real attackers work",
+          "summary": "Tactics and techniques against AI systems, and how to use ATLAS in a threat model.",
+          "short": "MITRE ATLAS",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/07-sec-threat-model",
+          "title": "Threat model the course app",
+          "summary": "A data-flow diagram, trust boundaries and a ranked list of threats you will fix.",
+          "short": "Threat model",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Prompt injection",
+      "lessons": [
+        {
+          "folder": "101-ai-security/08-sec-direct-injection",
+          "title": "Direct prompt injection: watch it happen",
+          "summary": "Attack your own assistant, see why instructions and data mix, and measure success.",
+          "short": "Direct injection",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/09-sec-indirect-injection",
+          "title": "Indirect injection through documents and web pages",
+          "summary": "A poisoned PDF and web page take over the assistant; trace the path.",
+          "short": "Indirect injection",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/10-sec-injection-defences",
+          "title": "Defences that hold: separation, least privilege, output checks",
+          "summary": "Layer the defences and re-run the attacks; what each layer stops.",
+          "short": "Defences",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/11-sec-injection-tests",
+          "title": "Turn the attacks into repeatable tests",
+          "summary": "Save every attack as a test so a fix can't silently break.",
+          "short": "Injection tests",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Data leakage",
+      "lessons": [
+        {
+          "folder": "101-ai-security/12-sec-hidden-context",
+          "title": "Hidden context exposure: system prompts and secrets",
+          "summary": "Why the system prompt is not a secret store, and moving secrets out.",
+          "short": "Hidden context",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/13-sec-rag-access",
+          "title": "RAG access control: each user sees only their documents",
+          "summary": "Filter retrieval by user and prove another user's data never appears.",
+          "short": "RAG access",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/14-sec-output-filtering",
+          "title": "Output filtering: personal data and sensitive answers",
+          "summary": "Detect and mask personal data in answers and logs.",
+          "short": "Output filtering",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/15-sec-poisoned-knowledge",
+          "title": "Poisoned knowledge bases and supply chain",
+          "summary": "Tampered documents, models and packages: verify what goes in.",
+          "short": "Poisoned data",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Securing AI agents",
+      "lessons": [
+        {
+          "folder": "101-ai-security/16-sec-excessive-agency",
+          "title": "Excessive agency: when an agent can do too much",
+          "summary": "The lab agent deletes, emails and pays when it shouldn't; find why.",
+          "short": "Excessive agency",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/17-sec-scoped-identities",
+          "title": "Scoped identities and tool permissions",
+          "summary": "Give each tool the smallest permission and a separate identity.",
+          "short": "Scoped identities",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/18-sec-human-approval",
+          "title": "Human approval for risky actions",
+          "summary": "Add an approval step for money, deletion and outside messages.",
+          "short": "Human approval",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/19-sec-mcp-security",
+          "title": "Securing tool servers and MCP connections",
+          "summary": "Trusted servers only, pinned versions, and what a malicious tool can do.",
+          "short": "Tool servers",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/20-sec-agent-limits",
+          "title": "Rate, cost and loop limits for agents",
+          "summary": "Stop runaway loops and surprise bills with hard limits.",
+          "short": "Agent limits",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Guardrails",
+      "lessons": [
+        {
+          "folder": "101-ai-security/21-sec-guardrails-explained",
+          "title": "What guardrails can and can't stop",
+          "summary": "Input checks, output checks and policies, and the attacks that get around them.",
+          "short": "Guardrails explained",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/22-sec-nemo-guardrails",
+          "title": "NeMo Guardrails in the course app",
+          "summary": "Install, write rails for topics and jailbreaks, and test them.",
+          "short": "NeMo Guardrails",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/23-sec-classifiers",
+          "title": "Prompt and content classifiers",
+          "summary": "Add a prompt-attack classifier and a content classifier; licences and EU limits explained.",
+          "short": "Classifiers",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/24-sec-guardrail-tests",
+          "title": "Test your guardrails like any other code",
+          "summary": "False positives, false negatives and a test suite that keeps both low.",
+          "short": "Guardrail tests",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Red teaming your own app",
+      "lessons": [
+        {
+          "folder": "101-ai-security/25-sec-red-team-plan",
+          "title": "Plan a red-team exercise",
+          "summary": "Scope, goals, success criteria and how to report findings.",
+          "short": "Red-team plan",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/26-sec-garak",
+          "title": "garak: scan your model and app",
+          "summary": "Run garak probes against the lab and read the report.",
+          "short": "garak",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/27-sec-promptfoo",
+          "title": "promptfoo: red-team and regression tests",
+          "summary": "Generate attacks, write assertions and compare before and after a fix.",
+          "short": "promptfoo",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/28-sec-pyrit",
+          "title": "PyRIT: multi-turn attack scenarios",
+          "summary": "Automate a multi-step attack conversation and score the results.",
+          "short": "PyRIT",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/29-sec-ci-gate",
+          "title": "Red-team tests in the CI pipeline",
+          "summary": "A GitHub Actions gate that fails the build when an attack succeeds.",
+          "short": "CI gate",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Operate it securely",
+      "lessons": [
+        {
+          "folder": "101-ai-security/30-sec-logging",
+          "title": "Security logging for LLM apps",
+          "summary": "What to log, what never to log, and tracing an attack end to end.",
+          "short": "Logging",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/31-sec-monitoring",
+          "title": "Monitoring and alerts for attacks and abuse",
+          "summary": "Dashboards and alerts for injection attempts, leaks and cost spikes.",
+          "short": "Monitoring",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/32-sec-incident-response",
+          "title": "Incident response for an AI app",
+          "summary": "A playbook: contain, investigate, fix, and tell the people affected.",
+          "short": "Incident response",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/33-sec-nist-ai-rmf",
+          "title": "Mapping your controls to NIST AI RMF",
+          "summary": "Show auditors and managers what you have in place.",
+          "short": "NIST AI RMF",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Capstone",
+      "lessons": [
+        {
+          "folder": "101-ai-security/34-sec-scorecard",
+          "title": "Capstone: the AI security scorecard",
+          "summary": "Re-run every attack, fill the scorecard and fix what's left.",
+          "short": "Scorecard",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/35-sec-security-review",
+          "title": "Present a security review",
+          "summary": "Write the one-page review a team lead or auditor expects.",
+          "short": "Security review",
+          "planned": true
+        },
+        {
+          "folder": "101-ai-security/99-sec-continue-learning",
+          "title": "Continue learning: from securing AI to building it",
+          "summary": "A recap, then the next step: AI for DevOps on AWS or Azure.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 4999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 4999
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Next step: build real AI systems on AWS",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "Next step: build real AI systems on Azure",
+      "label": "next"
+    },
+    {
+      "course": "free-ai-in-production",
+      "reason": "Free: what it takes to run AI in production",
+      "label": "next"
+    }
+  ]
+}

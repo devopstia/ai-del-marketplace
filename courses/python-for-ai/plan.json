@@ -1,0 +1,309 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "Python for AI from Zero: Your First AI Scripts, APIs and Data",
+    "subtitle": "Learn Python from your very first line in a free browser notebook, then use it to read files, analyse data and call an AI model. No experience needed.",
+    "description": "Learn Python from your very first line in a free browser notebook, then use it to read files, analyse data and call an AI model. No experience needed.\n\n## Why this course\n- **30 lessons in a learning order**, every step shown on screen and every term explained.\n- **Free tools wherever possible:** anything paid is labelled, with its cost, before you need it.\n- **Quizzes with every answer explained**, slides for every lesson and hands-on projects.\n- **A clear next step:** the last lesson points to Introduction to AI for DevOps, then AI for DevOps on AWS or Azure.\n\n## Who it's for\nCareer changers and complete beginners heading into AI or DevOps. You have never written code; a computer with a browser and a free Google account are enough (18+ for Colab's AI features).",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-python-for-ai",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Write and run Python in Google Colab, with nothing to install",
+      "Use variables, lists, dictionaries, loops and functions with confidence",
+      "Read CSV and text files and analyse them with pandas",
+      "Call an AI model from Python with a free Gemini API key kept secret",
+      "Build three small real projects: a document summariser, a feedback sorter and a chat assistant",
+      "Set up Python and VS Code on your own computer"
+    ],
+    "requirements": [
+      "No coding experience needed",
+      "A computer with a web browser",
+      "A free Google account (18+ for Colab's AI features)"
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Your first lines of Python",
+      "lessons": [
+        {
+          "folder": "102-python-for-ai/00-pya-welcome",
+          "title": "Welcome: from zero to your first AI script",
+          "summary": "Animated: the script you will write, reading your files and asking an AI model about them.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "102-python-for-ai/01-pya-what-python-is",
+          "title": "What Python is and why AI uses it",
+          "summary": "Programs, instructions and why Python became the language of AI, with no jargon.",
+          "short": "What Python is",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "102-python-for-ai/02-pya-colab-first-cell",
+          "title": "Google Colab: your first cell",
+          "summary": "Every click: open Colab, create a notebook, run print, save to Drive.",
+          "short": "First cell",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/03-pya-ai-tutor",
+          "title": "Use AI as your tutor, the right way",
+          "summary": "Ask Gemini in Colab to explain an error, without letting it do your learning.",
+          "short": "AI tutor",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Python basics",
+      "lessons": [
+        {
+          "folder": "102-python-for-ai/04-pya-values-variables",
+          "title": "Values and variables",
+          "summary": "Text, numbers and true/false, stored and reused.",
+          "short": "Variables",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/05-pya-text",
+          "title": "Working with text",
+          "summary": "Joining, splitting, searching and formatting text.",
+          "short": "Text",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/06-pya-lists",
+          "title": "Lists: many values in order",
+          "summary": "Add, remove, sort and pick items from a list.",
+          "short": "Lists",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/07-pya-dictionaries",
+          "title": "Dictionaries: values with names",
+          "summary": "Keys and values, the shape AI APIs answer in.",
+          "short": "Dictionaries",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/08-pya-decisions",
+          "title": "Decisions with if",
+          "summary": "Make the program choose, with real examples.",
+          "short": "If",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/09-pya-loops",
+          "title": "Loops: repeat without repeating yourself",
+          "summary": "for and while loops over lists and files.",
+          "short": "Loops",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/10-pya-functions",
+          "title": "Functions: name a job and reuse it",
+          "summary": "Write, call and test your own functions.",
+          "short": "Functions",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/11-pya-errors",
+          "title": "Reading errors without fear",
+          "summary": "The five errors beginners meet most and how to fix each.",
+          "short": "Errors",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Files and data",
+      "lessons": [
+        {
+          "folder": "102-python-for-ai/12-pya-files",
+          "title": "Read and write files",
+          "summary": "Text and CSV files from Drive, read line by line.",
+          "short": "Files",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/13-pya-pandas",
+          "title": "pandas: tables in Python",
+          "summary": "Load a CSV, look at it, pick columns and rows.",
+          "short": "pandas",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/14-pya-clean-data",
+          "title": "Clean messy data",
+          "summary": "Missing values, wrong types and duplicates.",
+          "short": "Clean data",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/15-pya-summaries",
+          "title": "Summaries and groups",
+          "summary": "Totals, averages and counts by group.",
+          "short": "Summaries",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/16-pya-first-chart",
+          "title": "Your first chart",
+          "summary": "Bar and line charts that answer a question.",
+          "short": "First chart",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Calling an AI model",
+      "lessons": [
+        {
+          "folder": "102-python-for-ai/17-pya-how-apis-work",
+          "title": "How AI APIs work, animated",
+          "summary": "Your program sends a message, the model answers: requests, keys and limits.",
+          "short": "APIs",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/18-pya-api-key",
+          "title": "Get a free Gemini API key and keep it secret",
+          "summary": "Every click in Google AI Studio, then Colab secrets so the key never appears in code.",
+          "short": "API key",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/19-pya-first-ai-call",
+          "title": "Your first AI call from Python",
+          "summary": "Send a prompt, read the answer, handle an error.",
+          "short": "First AI call",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/20-pya-prompts-in-code",
+          "title": "Prompts in code: templates and variables",
+          "summary": "Reuse one prompt for many inputs.",
+          "short": "Prompts in code",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/21-pya-json-answers",
+          "title": "Get structured answers (JSON)",
+          "summary": "Ask for JSON and turn it into a dictionary you can use.",
+          "short": "JSON answers",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/22-pya-costs-privacy",
+          "title": "Limits, costs and privacy",
+          "summary": "Free-tier limits, why free prompts may be used to improve products, and what never to send.",
+          "short": "Costs and privacy",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Small real projects",
+      "lessons": [
+        {
+          "folder": "102-python-for-ai/23-pya-summariser",
+          "title": "Project 1: summarise a folder of documents",
+          "summary": "Read every file, summarise each, save a report.",
+          "short": "Summariser",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/24-pya-feedback-sorter",
+          "title": "Project 2: sort customer feedback",
+          "summary": "Classify comments by topic and mood into a table and a chart.",
+          "short": "Feedback sorter",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/25-pya-chat-assistant",
+          "title": "Project 3: a chat assistant that remembers",
+          "summary": "A loop that keeps the conversation and answers questions.",
+          "short": "Chat assistant",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/26-pya-check-ai-output",
+          "title": "Check what the AI gives back",
+          "summary": "Test the answers against known examples before trusting them.",
+          "short": "Check output",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Your next steps",
+      "lessons": [
+        {
+          "folder": "102-python-for-ai/27-pya-local-setup",
+          "title": "Python and VS Code on your own computer",
+          "summary": "Install Python and VS Code on Windows or Mac and run your notebook there.",
+          "short": "Local setup",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/28-pya-share-code",
+          "title": "Save and share your code",
+          "summary": "Download, organise and share your projects.",
+          "short": "Share code",
+          "planned": true
+        },
+        {
+          "folder": "102-python-for-ai/99-pya-continue-learning",
+          "title": "Continue learning: where Python takes you",
+          "summary": "A recap, then the next step: Introduction to AI for DevOps.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "intro-ai-for-devops",
+      "reason": "Next step: AI for DevOps, from the start",
+      "label": "next"
+    },
+    {
+      "course": "free-how-ai-works",
+      "reason": "Free: how the AI behind these tools works",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-aws",
+      "reason": "Next step: build real AI systems on AWS",
+      "label": "next"
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "Build Apps with AI for Beginners: Vibe Coding from Idea to Launch",
+    "subtitle": "Describe an app in plain English and let AI build it: plan, build, fix and publish a real booking app with free tools, no coding experience needed.",
+    "description": "Describe an app in plain English and let AI build it: plan, build, fix and publish a real booking app with free tools, no coding experience needed.\n\n## Why this course\n- **24 lessons in a learning order**, every step shown on screen and every term explained.\n- **Free tools wherever possible:** anything paid is labelled, with its cost, before you need it.\n- **Quizzes with every answer explained**, slides for every lesson and hands-on projects.\n- **A clear next step:** the last lesson points to Introduction to AI for DevOps.\n\n## Who it's for\nEntrepreneurs, students and non-developers with an app idea. You have never written code. A computer, a browser and a free Google account are enough.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-build-apps-ai-beginners",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Explain what an AI app builder makes for you: screens, data and sign-in",
+      "Turn an idea into a one-page description the AI can follow",
+      "Build a working app in Google AI Studio from a description",
+      "Change it and fix bugs by describing them, and go back to a working version",
+      "Keep your users' data and your keys safe",
+      "Publish the app, collect feedback and know when to bring in a developer"
+    ],
+    "requirements": [
+      "No coding experience needed",
+      "A computer with a web browser",
+      "A free Google account"
+    ],
+    "priceCents": 3999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "How AI builds apps",
+      "lessons": [
+        {
+          "folder": "103-build-apps-ai/00-bap-welcome",
+          "title": "Welcome: the app you will build and publish",
+          "summary": "Animated: from one sentence to a published salon booking app.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "103-build-apps-ai/01-bap-what-builders-do",
+          "title": "What an AI app builder actually does",
+          "summary": "Screens, data, sign-in and hosting, animated, in plain words.",
+          "short": "What builders do",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "103-build-apps-ai/02-bap-tools-compared",
+          "title": "The free builders compared",
+          "summary": "Google AI Studio Build, Lovable, Bolt and v0: free limits and what each is good at.",
+          "short": "Tools compared",
+          "planned": true
+        },
+        {
+          "folder": "103-build-apps-ai/03-bap-costs-limits",
+          "title": "Free limits and real costs",
+          "summary": "Daily credits, publishing limits, and when a paid plan makes sense.",
+          "short": "Costs",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Plan your app",
+      "lessons": [
+        {
+          "folder": "103-build-apps-ai/04-bap-idea",
+          "title": "From idea to a clear problem",
+          "summary": "Who it's for, what they need to do, and what to leave out.",
+          "short": "Idea",
+          "planned": true
+        },
+        {
+          "folder": "103-build-apps-ai/05-bap-screens",
+          "title": "Sketch the screens",
+          "summary": "The screens of the booking app on paper and with AI.",
+          "short": "Screens",
+          "planned": true
+        },
+        {
+          "folder": "103-build-apps-ai/06-bap-spec-prompt",
+          "title": "Write the one-page description",
+          "summary": "A description the AI can build from, with an example to copy.",
+          "short": "Description",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Build version 1",
+      "lessons": [
+        {
+          "folder": "103-build-apps-ai/07-bap-ai-studio-build",
+          "title": "Google AI Studio Build: your first app",
+          "summary": "Every click: paste the description, watch it build, try it.",
+          "short": "First build",
+          "planned": true
+        },
+        {
+          "folder": "103-build-apps-ai/08-bap-read-result",
+          "title": "Look inside what it built",
+          "summary": "Find the screens, the data and the code without needing to understand every line.",
+          "short": "Look inside",
+          "planned": true
+        },
+        {
+          "folder": "103-build-apps-ai/09-bap-make-it-yours",
+          "title": "Make it yours: words, colours and images",
+          "summary": "Change the look with plain-English requests.",
+          "short": "Make it yours",
+          "planned": true
+        },
+        {
+          "folder": "103-build-apps-ai/10-bap-data",
+          "title": "Store bookings: the app's data",
+          "summary": "Add a place to keep bookings and check it works.",
+          "short": "Data",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Change and fix it",
+      "lessons": [
+        {
+          "folder": "103-build-apps-ai/11-bap-change-requests",
+          "title": "Ask for changes that work the first time",
+          "summary": "Small, specific requests and how to check each one.",
+          "short": "Change requests",
+          "planned": true
+        },
+        {
+          "folder": "103-build-apps-ai/12-bap-fix-bugs",
+          "title": "Fix bugs by describing them",
+          "summary": "Reproduce, describe and test a fix.",
+          "short": "Fix bugs",
+          "planned": true
+        },
+        {
+          "folder": "103-build-apps-ai/13-bap-versions",
+          "title": "Go back to a working version",
+          "summary": "Save points and undoing a change that broke something.",
+          "short": "Versions",
+          "planned": true
+        },
+        {
+          "folder": "103-build-apps-ai/14-bap-test-like-a-user",
+          "title": "Test it like a real user",
+          "summary": "A simple checklist on a phone and a computer.",
+          "short": "Test",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Safe for your users",
+      "lessons": [
+        {
+          "folder": "103-build-apps-ai/15-bap-secrets",
+          "title": "Never paste secrets into a builder",
+          "summary": "API keys and passwords: where they go instead.",
+          "short": "Secrets",
+          "planned": true
+        },
+        {
+          "folder": "103-build-apps-ai/16-bap-sign-in",
+          "title": "Sign-in and who sees what",
+          "summary": "Make sure each customer sees only their own bookings.",
+          "short": "Sign-in",
+          "planned": true
+        },
+        {
+          "folder": "103-build-apps-ai/17-bap-privacy",
+          "title": "Privacy basics for a small app",
+          "summary": "What data to collect, a privacy notice, and deleting data on request.",
+          "short": "Privacy",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Launch",
+      "lessons": [
+        {
+          "folder": "103-build-apps-ai/18-bap-publish",
+          "title": "Publish your app",
+          "summary": "Every click to publish and share the link.",
+          "short": "Publish",
+          "planned": true
+        },
+        {
+          "folder": "103-build-apps-ai/19-bap-domain",
+          "title": "Your own web address (optional)",
+          "summary": "What a domain costs and how it connects.",
+          "short": "Domain",
+          "planned": true
+        },
+        {
+          "folder": "103-build-apps-ai/20-bap-feedback",
+          "title": "Get feedback and improve",
+          "summary": "Ask five real users, then plan version 2.",
+          "short": "Feedback",
+          "planned": true
+        },
+        {
+          "folder": "103-build-apps-ai/21-bap-other-builders",
+          "title": "Build the same app in Lovable or Bolt",
+          "summary": "The same description in another builder, and what changes.",
+          "short": "Other builders",
+          "planned": true
+        },
+        {
+          "folder": "103-build-apps-ai/22-bap-when-developer",
+          "title": "When to bring in a developer",
+          "summary": "Signs you've outgrown the builder, and how to hand over.",
+          "short": "Developer",
+          "planned": true
+        },
+        {
+          "folder": "103-build-apps-ai/99-bap-continue-learning",
+          "title": "Continue learning: from building apps to building with AI",
+          "summary": "A recap, then the next step: Introduction to AI for DevOps.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 3999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 3999
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "intro-ai-for-devops",
+      "reason": "Next step: AI for DevOps, from the start",
+      "label": "next"
+    },
+    {
+      "course": "free-how-ai-works",
+      "reason": "Free: how the AI behind these tools works",
+      "label": "next"
+    },
+    {
+      "course": "free-agents-mcp",
+      "reason": "Free: how AI agents think, act and use tools",
+      "label": "next"
+    }
+  ]
+}

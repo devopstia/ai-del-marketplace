@@ -1,0 +1,246 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "Build AI Agents for Your Business with Microsoft Copilot Studio",
+    "subtitle": "Build, connect and publish AI agents with Microsoft Copilot Studio: answers from your documents, actions with Power Automate, Teams and website publishing, governance.",
+    "description": "Build, connect and publish AI agents with Microsoft Copilot Studio: answers from your documents, actions with Power Automate, Teams and website publishing, governance.\n\n## Why this course\n- **21 lessons in a learning order**, every step shown on screen and every term explained.\n- **Free tools wherever possible:** anything paid is labelled, with its cost, before you need it.\n- **Quizzes with every answer explained**, slides for every lesson and hands-on projects.\n- **A clear next step:** the last lesson points to AI for DevOps on Azure.\n\n## Who it's for\nBusiness users and IT admins in organisations that use Microsoft 365. You need a Microsoft work or school account; personal accounts can't use Copilot Studio, and publishing needs a licence or pay-as-you-go.",
+    "level": "intermediate",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-copilot-studio-agents",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Choose between Copilot Studio and Copilot Studio lite, and know the costs",
+      "Build an agent that answers from your documents and website",
+      "Design conversations with topics, questions and hand-off to a person",
+      "Add actions with Power Automate flows and connectors",
+      "Publish to Teams and a website, test and read analytics",
+      "Govern agents: data policies, credits, security and who can build"
+    ],
+    "requirements": [
+      "A Microsoft work or school account (personal accounts are not accepted)",
+      "A Copilot Studio licence, trial or pay-as-you-go to publish (about $0.01 per Copilot Credit)",
+      "Comfortable with Microsoft 365; no coding needed"
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Get started",
+      "lessons": [
+        {
+          "folder": "108-copilot-studio/00-cps-welcome",
+          "title": "Welcome: the HR helper agent you will build",
+          "summary": "Animated: a question arrives, the agent checks policies, creates a ticket and replies in Teams.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "108-copilot-studio/01-cps-what-you-need",
+          "title": "What you need: accounts, licences and costs",
+          "summary": "Work account, trial limits, pay-as-you-go credits, said up front.",
+          "short": "What you need",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "108-copilot-studio/02-cps-tour",
+          "title": "Copilot Studio tour",
+          "summary": "Every area of the studio, and Copilot Studio lite (formerly Agent Builder).",
+          "short": "Tour",
+          "planned": true
+        },
+        {
+          "folder": "108-copilot-studio/03-cps-how-agents-work",
+          "title": "How a Copilot Studio agent works, animated",
+          "summary": "Instructions, knowledge, topics and actions.",
+          "short": "How agents work",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Your first agent",
+      "lessons": [
+        {
+          "folder": "108-copilot-studio/04-cps-create-agent",
+          "title": "Create the HR helper agent",
+          "summary": "Every click from a description to a working agent.",
+          "short": "Create agent",
+          "planned": true
+        },
+        {
+          "folder": "108-copilot-studio/05-cps-knowledge",
+          "title": "Answers from your documents and website",
+          "summary": "Add SharePoint files and a website, and check the sources.",
+          "short": "Knowledge",
+          "planned": true
+        },
+        {
+          "folder": "108-copilot-studio/06-cps-instructions",
+          "title": "Instructions that keep it on task",
+          "summary": "Tone, scope and what to refuse.",
+          "short": "Instructions",
+          "planned": true
+        },
+        {
+          "folder": "108-copilot-studio/07-cps-test",
+          "title": "Test and improve answers",
+          "summary": "The test pane, wrong answers and fixing them.",
+          "short": "Test",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Conversations",
+      "lessons": [
+        {
+          "folder": "108-copilot-studio/08-cps-topics",
+          "title": "Topics: guided conversations",
+          "summary": "Trigger phrases, questions and messages.",
+          "short": "Topics",
+          "planned": true
+        },
+        {
+          "folder": "108-copilot-studio/09-cps-variables",
+          "title": "Variables and conditions",
+          "summary": "Remember answers and branch the conversation.",
+          "short": "Variables",
+          "planned": true
+        },
+        {
+          "folder": "108-copilot-studio/10-cps-handoff",
+          "title": "Hand-off to a person",
+          "summary": "Escalate to a human when the agent can't help.",
+          "short": "Hand-off",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Actions",
+      "lessons": [
+        {
+          "folder": "108-copilot-studio/11-cps-power-automate",
+          "title": "Power Automate flows as agent actions",
+          "summary": "Create a ticket from a conversation.",
+          "short": "Power Automate",
+          "planned": true
+        },
+        {
+          "folder": "108-copilot-studio/12-cps-connectors",
+          "title": "Connectors to your business apps",
+          "summary": "Standard and premium connectors, and what they cost.",
+          "short": "Connectors",
+          "planned": true
+        },
+        {
+          "folder": "108-copilot-studio/13-cps-autonomous",
+          "title": "Autonomous agents and triggers",
+          "summary": "Agents that act on events, with limits and approvals.",
+          "short": "Autonomous agents",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Publish and measure",
+      "lessons": [
+        {
+          "folder": "108-copilot-studio/14-cps-teams",
+          "title": "Publish to Microsoft Teams",
+          "summary": "Every click to make the agent available to colleagues.",
+          "short": "Teams",
+          "planned": true
+        },
+        {
+          "folder": "108-copilot-studio/15-cps-website",
+          "title": "Publish on a website",
+          "summary": "Embed the agent and control who can use it.",
+          "short": "Website",
+          "planned": true
+        },
+        {
+          "folder": "108-copilot-studio/16-cps-analytics",
+          "title": "Analytics: what people ask and where it fails",
+          "summary": "Read the reports and improve the agent.",
+          "short": "Analytics",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Govern it",
+      "lessons": [
+        {
+          "folder": "108-copilot-studio/17-cps-data-policies",
+          "title": "Data policies and environments",
+          "summary": "Keep data where it belongs with environments and policies.",
+          "short": "Data policies",
+          "planned": true
+        },
+        {
+          "folder": "108-copilot-studio/18-cps-costs",
+          "title": "Credits and costs",
+          "summary": "Estimate monthly cost and set limits.",
+          "short": "Costs",
+          "planned": true
+        },
+        {
+          "folder": "108-copilot-studio/19-cps-security",
+          "title": "Security and who can build",
+          "summary": "Authentication, sharing and an approval process for new agents.",
+          "short": "Security",
+          "planned": true
+        },
+        {
+          "folder": "108-copilot-studio/99-cps-continue-learning",
+          "title": "Continue learning: how agents work under the hood",
+          "summary": "A recap, then the next step: AI Agents & MCP Explained (free) and AI for DevOps on Azure.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "free-agents-mcp",
+      "reason": "Free: how AI agents think, act and use tools",
+      "label": "next"
+    },
+    {
+      "course": "ai-for-devops-azure",
+      "reason": "Next step: build real AI systems on Azure",
+      "label": "next"
+    },
+    {
+      "course": "free-how-ai-works",
+      "reason": "Free: how the AI behind these tools works",
+      "label": "next"
+    }
+  ]
+}

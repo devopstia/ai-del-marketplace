@@ -1,0 +1,246 @@
+{
+  "environment": "staging",
+  "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+  "provider": "DevOps Easy Learning",
+  "instructorName": "DevOps Easy Learning",
+  "sourceDir": "/mnt/c/Users/tiaje/Dropbox/AI-VIDEOS/ai-devops/videos",
+  "course": {
+    "title": "Data Analysis with AI: Excel, Google Sheets and Python, No Experience Needed",
+    "subtitle": "Clean data, ask questions in plain English and build clear charts and reports with free AI tools in Google Sheets, Excel and Colab. No experience needed.",
+    "description": "Clean data, ask questions in plain English and build clear charts and reports with free AI tools in Google Sheets, Excel and Colab. No experience needed.\n\n## Why this course\n- **21 lessons in a learning order**, every step shown on screen and every term explained.\n- **Free tools wherever possible:** anything paid is labelled, with its cost, before you need it.\n- **Quizzes with every answer explained**, slides for every lesson and hands-on projects.\n- **A clear next step:** the last lesson points to Introduction to AI for DevOps.\n\n## Who it's for\nOffice workers, analysts and students who work with spreadsheets and want answers faster. No experience needed; every exercise uses free tools.",
+    "level": "beginner",
+    "language": "en",
+    "categorySlug": "ai-foundations",
+    "cover": "blueprint-data-analysis-ai",
+    "quizzes": "from-captions",
+    "objectives": [
+      "Organise and clean data in Google Sheets and Excel",
+      "Use AI to explain formulas, build pivot tables and choose charts",
+      "Ask questions about a data file in plain English and check every answer",
+      "Run a Python analysis in Colab without writing code yourself",
+      "Protect personal data when using AI tools",
+      "Produce a monthly sales report with charts and a summary"
+    ],
+    "requirements": [
+      "No experience needed",
+      "A computer with a web browser",
+      "A free Google account and a free Microsoft account"
+    ],
+    "priceCents": 2999,
+    "comingSoon": true
+  },
+  "sections": [
+    {
+      "title": "Data basics",
+      "lessons": [
+        {
+          "folder": "104-data-analysis-ai/00-daa-welcome",
+          "title": "Welcome: from a messy file to a clear report",
+          "summary": "Animated: the sales report you will build, step by step.",
+          "short": "Welcome",
+          "planned": true,
+          "role": "intro",
+          "preview": true
+        },
+        {
+          "folder": "104-data-analysis-ai/01-daa-what-data-is",
+          "title": "Rows, columns and tables in plain words",
+          "summary": "How data is organised, and why tidy data makes AI answers better.",
+          "short": "Data basics",
+          "planned": true,
+          "preview": true
+        },
+        {
+          "folder": "104-data-analysis-ai/02-daa-csv-files",
+          "title": "CSV files and moving data between tools",
+          "summary": "Open, save and import CSV in Sheets and Excel.",
+          "short": "CSV files",
+          "planned": true
+        },
+        {
+          "folder": "104-data-analysis-ai/03-daa-clean-data",
+          "title": "Clean data: spaces, duplicates and dates",
+          "summary": "Fix the problems every real file has.",
+          "short": "Clean data",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Spreadsheets with AI help",
+      "lessons": [
+        {
+          "folder": "104-data-analysis-ai/04-daa-formulas-explained",
+          "title": "Formulas explained by AI",
+          "summary": "SUM, AVERAGE, IF and lookups, with an assistant explaining each one.",
+          "short": "Formulas",
+          "planned": true
+        },
+        {
+          "folder": "104-data-analysis-ai/05-daa-write-formulas",
+          "title": "Ask AI to write a formula, then check it",
+          "summary": "Describe what you need, test the formula on known rows.",
+          "short": "Write formulas",
+          "planned": true
+        },
+        {
+          "folder": "104-data-analysis-ai/06-daa-pivot-tables",
+          "title": "Pivot tables made simple",
+          "summary": "Totals by month and product in a few clicks.",
+          "short": "Pivot tables",
+          "planned": true
+        },
+        {
+          "folder": "104-data-analysis-ai/07-daa-charts",
+          "title": "Choose the right chart",
+          "summary": "Bars, lines and when a table is better.",
+          "short": "Charts",
+          "planned": true
+        },
+        {
+          "folder": "104-data-analysis-ai/08-daa-excel-copilot",
+          "title": "Copilot in Excel: what the paid plan adds (optional)",
+          "summary": "Shown once, labelled paid; every exercise works without it.",
+          "short": "Copilot in Excel",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Ask AI about your data",
+      "lessons": [
+        {
+          "folder": "104-data-analysis-ai/09-daa-upload-ask",
+          "title": "Upload a file and ask in plain English",
+          "summary": "A free assistant answers questions about your CSV.",
+          "short": "Ask your data",
+          "planned": true
+        },
+        {
+          "folder": "104-data-analysis-ai/10-daa-check-answers",
+          "title": "Check every answer",
+          "summary": "Spot wrong totals and invented numbers with simple checks.",
+          "short": "Check answers",
+          "planned": true
+        },
+        {
+          "folder": "104-data-analysis-ai/11-daa-compare-assistants",
+          "title": "ChatGPT, Claude and Gemini on the same file",
+          "summary": "The same questions, three free assistants, and their limits.",
+          "short": "Compare",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Python without coding",
+      "lessons": [
+        {
+          "folder": "104-data-analysis-ai/12-daa-colab-agent",
+          "title": "Colab's Data Science Agent",
+          "summary": "Describe the analysis, watch it write and run the code.",
+          "short": "Data Science Agent",
+          "planned": true
+        },
+        {
+          "folder": "104-data-analysis-ai/13-daa-read-the-code",
+          "title": "Read what the agent wrote",
+          "summary": "Follow each step so you can trust and adjust it.",
+          "short": "Read the code",
+          "planned": true
+        },
+        {
+          "folder": "104-data-analysis-ai/14-daa-bigger-files",
+          "title": "Bigger files than a spreadsheet can handle",
+          "summary": "When Python beats Excel, with a 100,000-row example.",
+          "short": "Bigger files",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Trust and privacy",
+      "lessons": [
+        {
+          "folder": "104-data-analysis-ai/15-daa-personal-data",
+          "title": "Personal data: what never to upload",
+          "summary": "Names, emails and IDs: remove or mask them first.",
+          "short": "Personal data",
+          "planned": true
+        },
+        {
+          "folder": "104-data-analysis-ai/16-daa-bias-mistakes",
+          "title": "Misleading charts and wrong conclusions",
+          "summary": "Averages that hide the story, and how to say what the data does not show.",
+          "short": "Mistakes",
+          "planned": true
+        }
+      ]
+    },
+    {
+      "title": "Project",
+      "lessons": [
+        {
+          "folder": "104-data-analysis-ai/17-daa-project-data",
+          "title": "Project: prepare the shop's sales data",
+          "summary": "Clean and combine three months of sales.",
+          "short": "Prepare data",
+          "planned": true
+        },
+        {
+          "folder": "104-data-analysis-ai/18-daa-project-analysis",
+          "title": "Project: find what sells and when",
+          "summary": "Pivot tables, AI questions and a check of every number.",
+          "short": "Analyse",
+          "planned": true
+        },
+        {
+          "folder": "104-data-analysis-ai/19-daa-project-report",
+          "title": "Project: the monthly report",
+          "summary": "Charts and a one-page summary a manager can read in two minutes.",
+          "short": "Report",
+          "planned": true
+        },
+        {
+          "folder": "104-data-analysis-ai/99-daa-continue-learning",
+          "title": "Continue learning: what to learn next",
+          "summary": "A recap, then the next step: Introduction to AI for DevOps.",
+          "short": "Continue learning",
+          "planned": true
+        }
+      ]
+    }
+  ],
+  "environments": {
+    "staging": {
+      "apiUrl": "https://staging.ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    },
+    "production": {
+      "apiUrl": "https://ai-devopseasylearning.com/api",
+      "priceCents": 2999
+    }
+  },
+  "intro": {
+    "folderPattern": "(^|/)00-",
+    "section": 0,
+    "promo": false
+  },
+  "related": [
+    {
+      "course": "intro-ai-for-devops",
+      "reason": "Next step: AI for DevOps, from the start",
+      "label": "next"
+    },
+    {
+      "course": "free-how-ai-works",
+      "reason": "Free: how the AI behind these tools works",
+      "label": "next"
+    },
+    {
+      "course": "free-rag-explained",
+      "reason": "Free: how AI answers from your own documents",
+      "label": "next"
+    }
+  ]
+}
