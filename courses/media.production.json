@@ -12180,6 +12180,16 @@
       "courses": [
         "devsecops-aws-beginners"
       ]
+    },
+    "c2e74cf2c9c0236fb49798a42ad117d763834bb4e3a2a3218e106690c3640566": {
+      "kind": "video",
+      "assetId": "bb0862a0-7084-4cfa-980b-358601a873f6",
+      "name": "continue-learning-ai-powered-terraform-on-aws-from-beginner-to-advanced.mp4",
+      "at": "2026-12-09T20:26:55.366Z",
+      "courses": [
+        "terraform-aws-beginners"
+      ],
+      "status": "ready"
     }
   }
 }

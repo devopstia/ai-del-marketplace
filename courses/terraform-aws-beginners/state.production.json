@@ -64,6 +64,12 @@
       "assetId": "78f8d4ea-a590-4691-82da-4eadde294647",
       "name": "hcl-blocks-arguments-and-resources.mp4",
       "at": "2026-12-09T19:26:50.020Z"
+    },
+    "c2e74cf2c9c0236fb49798a42ad117d763834bb4e3a2a3218e106690c3640566": {
+      "kind": "video",
+      "assetId": "bb0862a0-7084-4cfa-980b-358601a873f6",
+      "name": "continue-learning-ai-powered-terraform-on-aws-from-beginner-to-advanced.mp4",
+      "at": "2026-12-09T20:26:55.358Z"
     }
   },
   "courseId": "89f962b6-cb30-44bb-8fc9-123b5006e021",
@@ -81,7 +87,8 @@
     "9fbba9fc-8f37-48a1-87e9-751c53494023": "ada8a907d6009c546e98402e4e9b714234c70b826b014335ee4bfe395fb5ec12",
     "414956a1-bc55-4f3e-aacb-d0fb406b42fd": "b6d1c45c63dbe2ccef3d60eeac9760b4a4bb63f5b96f0d9686e8eb29ba45b737",
     "7d1e1483-3c36-48a2-857a-7704a783d33a": "f960bec78538f70624ce3b671dd1fbb68ace2df2b55d3a90183cbb6bfdf864f2",
-    "78f8d4ea-a590-4691-82da-4eadde294647": "7602074e5bbd0d97c4ed383d0e192fee30911315b1087d3666e7e0083b47fe16"
+    "78f8d4ea-a590-4691-82da-4eadde294647": "7602074e5bbd0d97c4ed383d0e192fee30911315b1087d3666e7e0083b47fe16",
+    "bb0862a0-7084-4cfa-980b-358601a873f6": "ada8a907d6009c546e98402e4e9b714234c70b826b014335ee4bfe395fb5ec12"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
