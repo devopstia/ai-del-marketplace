@@ -10757,6 +10757,37 @@
         "prep-ai-901",
         "ai-devops-azure-beginners"
       ]
+    },
+    "d04aa4a8b1f16c38c641688d8a0efa7af3e1f17cb564f66f4f9b129d1505bdbb": {
+      "kind": "video",
+      "assetId": "ad666efe-7b18-48aa-aa8b-321e51746006",
+      "name": "hands-on-read-the-audit-log-and-check-upgrade-skew.mp4",
+      "at": "2026-12-09T03:53:42.129Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "2f2188db5b69ac898036341122b9ead8a2f912e950efb752883c4391ce71faae": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/0b4f1614-3228-44c5-84ad-f6c3b08d7467/hands-on-read-the-audit-log-and-check-upgrade-skew-slides.pdf",
+      "name": "hands-on-read-the-audit-log-and-check-upgrade-skew-slides.pdf",
+      "at": "2026-12-09T03:53:43.668Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
+    },
+    "38eeab5831d0d8fd8275c1ef720b123df18ef1f469bbdd9f2e87ff0a77b74e44": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/b3703fa6-97d3-41b3-97d2-259ff19f8e17/hands-on-read-the-audit-log-and-check-upgrade-skew-lab.zip",
+      "name": "hands-on-read-the-audit-log-and-check-upgrade-skew-lab.zip",
+      "at": "2026-12-09T03:53:43.951Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ]
     }
   }
 }

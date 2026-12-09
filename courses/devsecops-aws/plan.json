@@ -806,8 +806,7 @@
           "folder": "40-devsecops-shared/81d-dso-demo-audit-log",
           "title": "Hands-on: read the audit log and check upgrade skew",
           "summary": "Hands-on demo: the complete step on screen in a real tool, COMMANDS.md, a lab ZIP you can repeat, slides PDF and a quiz.",
-          "short": "read the audit log and check upgrade skew",
-          "planned": true
+          "short": "read the audit log and check upgrade skew"
         }
       ]
     },

@@ -340,7 +340,8 @@
     "40-devsecops-shared/85d-dso-demo-front-door-dns": "da2bd4bf-6257-443b-a7ba-ec5dfaea5aa7",
     "40-devsecops-shared/18e-dso-demo-five-scanners": "ee741ae7-2091-480d-9d99-647adaad6557",
     "40-devsecops-shared/18f-dso-demo-gate-exception": "87645a9c-c62c-445b-96a2-fe5b2baa9c06",
-    "40-devsecops-shared/09d-dso-demo-defence-in-depth": "70d6b4f9-3448-4270-8b8e-43806196a2c9"
+    "40-devsecops-shared/09d-dso-demo-defence-in-depth": "70d6b4f9-3448-4270-8b8e-43806196a2c9",
+    "40-devsecops-shared/81d-dso-demo-audit-log": "b735c458-15ff-432a-979a-c24bfe0558ae"
   },
   "articles": {},
   "files": {
@@ -1315,6 +1316,24 @@
       "assetId": "af0060de-0c10-4a58-9aa4-ca4bd7ac2157",
       "name": "aws-private-ca-vs-cert-manager-with-openbao.mp4",
       "at": "2026-12-09T02:53:59.487Z"
+    },
+    "d04aa4a8b1f16c38c641688d8a0efa7af3e1f17cb564f66f4f9b129d1505bdbb": {
+      "kind": "video",
+      "assetId": "ad666efe-7b18-48aa-aa8b-321e51746006",
+      "name": "hands-on-read-the-audit-log-and-check-upgrade-skew.mp4",
+      "at": "2026-12-09T03:53:42.105Z"
+    },
+    "2f2188db5b69ac898036341122b9ead8a2f912e950efb752883c4391ce71faae": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/0b4f1614-3228-44c5-84ad-f6c3b08d7467/hands-on-read-the-audit-log-and-check-upgrade-skew-slides.pdf",
+      "name": "hands-on-read-the-audit-log-and-check-upgrade-skew-slides.pdf",
+      "at": "2026-12-09T03:53:43.661Z"
+    },
+    "38eeab5831d0d8fd8275c1ef720b123df18ef1f469bbdd9f2e87ff0a77b74e44": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/2c46ad54-474e-428c-978e-7b095fe0118c/resources/b3703fa6-97d3-41b3-97d2-259ff19f8e17/hands-on-read-the-audit-log-and-check-upgrade-skew-lab.zip",
+      "name": "hands-on-read-the-audit-log-and-check-upgrade-skew-lab.zip",
+      "at": "2026-12-09T03:53:43.945Z"
     }
   },
   "courseId": "2c46ad54-474e-428c-978e-7b095fe0118c",
@@ -1402,7 +1421,8 @@
     "6c342c9f-0534-40fc-b149-8f60908e8d2c": "185c7d496a2848a4ca24f4ad96282f3500f0b41b843a520e8388e9cb44f40464",
     "67a2f199-fa11-42e3-8344-51c46cca6ad1": "0d49e31f3b6f20852ec858f0a934586e74bfa0fbef0bd1704bedf769249b31a3",
     "57d289fb-58a1-4f25-b2ed-b4e80dff3328": "484c11f2ad56d5bbc6c7e4e6dc022b80577b92a16dd417bf0f8e4de5ee208f59",
-    "cf3e8213-fa4f-481a-b8a6-3af8d83a0e3f": "5b99da1f9b1cfa77c59dda2d646be7370e0b6453daefc8f2596d0b4d1efb89c3"
+    "cf3e8213-fa4f-481a-b8a6-3af8d83a0e3f": "5b99da1f9b1cfa77c59dda2d646be7370e0b6453daefc8f2596d0b4d1efb89c3",
+    "ad666efe-7b18-48aa-aa8b-321e51746006": "08e65bdfbf79974fbefdd3bc64f10ceea3a4fe8d6efe15141d6c0862dd057b4e"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
@@ -1499,7 +1519,9 @@
     "40-devsecops-shared/18f-dso-demo-gate-exception#slides": "4603a0446657bbca1a076991869bebd9295e5f54c5077475ce511a6172f5bd1d",
     "40-devsecops-shared/18f-dso-demo-gate-exception#labs": "0cc2d07a4100be01b5da25986f9538b1909e0c2fd3c7ee29a40a16514f0344c0",
     "40-devsecops-shared/09d-dso-demo-defence-in-depth#slides": "f9839df467e91b5ac93ae58ee858543ead1976036dccf92986a8081f13ac35a8",
-    "40-devsecops-shared/09d-dso-demo-defence-in-depth#labs": "0d47bb1120a32b74d8c1853e208e62f65674fa5bffac1425975e90e510960dd8"
+    "40-devsecops-shared/09d-dso-demo-defence-in-depth#labs": "0d47bb1120a32b74d8c1853e208e62f65674fa5bffac1425975e90e510960dd8",
+    "40-devsecops-shared/81d-dso-demo-audit-log#slides": "2f2188db5b69ac898036341122b9ead8a2f912e950efb752883c4391ce71faae",
+    "40-devsecops-shared/81d-dso-demo-audit-log#labs": "38eeab5831d0d8fd8275c1ef720b123df18ef1f469bbdd9f2e87ff0a77b74e44"
   },
   "quizFiles": {
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
@@ -1572,6 +1594,7 @@
     "40-devsecops-shared/85d-dso-demo-front-door-dns": "ed87b1cc1c8fa74ea2a7fe286ceef63994f4363fa19737b409c4c61aec3bf66e",
     "40-devsecops-shared/18e-dso-demo-five-scanners": "7f9d3a834685571f3b863de7065bb3fa78153b581856fa953c8495a4e0664c29",
     "40-devsecops-shared/18f-dso-demo-gate-exception": "e0a81c6d349bca271c54bfb2851eb6af173a5c1b568f737552d98f6793d49835",
-    "40-devsecops-shared/09d-dso-demo-defence-in-depth": "e05ea545a8c4b61f9b22db6a0fc4fe80f94cce30a7a53f48addefd02e9c35916"
+    "40-devsecops-shared/09d-dso-demo-defence-in-depth": "e05ea545a8c4b61f9b22db6a0fc4fe80f94cce30a7a53f48addefd02e9c35916",
+    "40-devsecops-shared/81d-dso-demo-audit-log": "10b31663d7c475c91a24324941aef7f0771c1d22ed9958ce86b9948208382b78"
   }
 }
