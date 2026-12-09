@@ -487,13 +487,14 @@
     "f51083c0-77b1-4226-9a3a-b79c2a5ba0a3": "356c31cba183a1910ce918976173008456548fe5f093601ff71c98cf24455d9c",
     "6c342c9f-0534-40fc-b149-8f60908e8d2c": "185c7d496a2848a4ca24f4ad96282f3500f0b41b843a520e8388e9cb44f40464",
     "67a2f199-fa11-42e3-8344-51c46cca6ad1": "0d49e31f3b6f20852ec858f0a934586e74bfa0fbef0bd1704bedf769249b31a3",
-    "57d289fb-58a1-4f25-b2ed-b4e80dff3328": "484c11f2ad56d5bbc6c7e4e6dc022b80577b92a16dd417bf0f8e4de5ee208f59"
+    "57d289fb-58a1-4f25-b2ed-b4e80dff3328": "484c11f2ad56d5bbc6c7e4e6dc022b80577b92a16dd417bf0f8e4de5ee208f59",
+    "cf3e8213-fa4f-481a-b8a6-3af8d83a0e3f": "5b99da1f9b1cfa77c59dda2d646be7370e0b6453daefc8f2596d0b4d1efb89c3"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
     "16-cloud-labs/09-k8s-doctor-live#labs": "cab23c9699e1e06adf7ae566240894de8caba658c9d49595cde9d66cca9ba265",
     "16-cloud-labs/03-azure-foundry-model-live#slides": "82595dbc226820a053fe73aff899e9cb8e509c3b998d69cff83488a3968e7334",
-    "16-cloud-labs/03-azure-foundry-model-live#labs": "133da56ff9c3d19996341053cfefbc0012b656112c21e519ad186449c26f2b98",
+    "16-cloud-labs/03-azure-foundry-model-live#labs": "6854ea20bd1f9d96e1290c72a490de1bc0e7cfade44d7e9088cfde3d6afc96a5",
     "18-automation-n8n/23-n23-n8n-ai-pr-review-live#slides": "cd958abf4036a7a5c296f6f21d489399efbeb0370489f5aa0510af4d4ac7fb5c",
     "18-automation-n8n/23-n23-n8n-ai-pr-review-live#labs": "dbf3fcdbef1da693d20c5fe8337ecdf155695a480448f9aea5e32f6d70d32f63",
     "18-automation-n8n/20-n20-n8n-ai-incident-triage-live#slides": "903937302ce4ed54bbbaa2c3f96b80c6a2124070fadcd22b7d9c8350098d8227",

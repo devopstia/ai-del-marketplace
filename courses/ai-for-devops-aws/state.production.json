@@ -747,6 +747,18 @@
       "assetId": "cf3e8213-fa4f-481a-b8a6-3af8d83a0e3f",
       "name": "ai-incident-triage-ranked-hypotheses-a-human-confirms.mp4",
       "at": "2026-12-09T02:58:20.505Z"
+    },
+    "682306ced2a1690c330567a1a84b2ad13e9857ebb14bc14a8a9f45ce01ed107e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/860a4415-7934-4766-8ef7-bf8b42430b02/publish-an-ai-assistants-help-site-on-amazon-s3-lab.zip",
+      "name": "publish-an-ai-assistants-help-site-on-amazon-s3-lab.zip",
+      "at": "2026-12-09T03:19:39.623Z"
+    },
+    "1d39545d4bb554bf97a59ae6c6f62f9ddb862ad7fb75f95db86d7f8ad2e0a029": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/637450af-9f01-415f-b117-55d968c9e097/prompt-versions-pin-compare-promote-and-roll-back-lab.zip",
+      "name": "prompt-versions-pin-compare-promote-and-roll-back-lab.zip",
+      "at": "2026-12-09T03:20:21.621Z"
     }
   },
   "courseId": "b2375ce8-a6ef-480f-8ff2-8972362afb6e",
@@ -839,7 +851,8 @@
     "34a90826-6b1d-4c86-be1b-253a2efd3b2a": "9512f43ce89bc866c4b776bfc88d8f01948bbc3b25e394751b196d392c12f45b",
     "1a3b26cd-6305-4ed7-b1c2-f78693f274a5": "644077f45c7d20adf0136c5c0a03f0ffa7e1202eeaff531d77a9ec4c762967e1",
     "cf3e8213-fa4f-481a-b8a6-3af8d83a0e3f": "5b99da1f9b1cfa77c59dda2d646be7370e0b6453daefc8f2596d0b4d1efb89c3",
-    "35c7024c-ecda-406c-b553-f41278e1686e": "4b952aef741b1c9c52d9dbee931c699d2a9cfd34123432f0f4bb0d0a086160a1"
+    "35c7024c-ecda-406c-b553-f41278e1686e": "4b952aef741b1c9c52d9dbee931c699d2a9cfd34123432f0f4bb0d0a086160a1",
+    "934628c4-d121-484c-bbb6-044bc80100ce": "44867a3bf6df9e715eb980945feee54f0c9b8473bbc9e11c486b17618817dae2"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -866,7 +879,7 @@
     "04-by-hand-vs-ai/01-devops-with-ai#slides": "85a096562d3f3acb97a0b3d79aea2c4d7901c58e56a9bea9254fedb6f0ca3d34",
     "04-by-hand-vs-ai/01-devops-with-ai#labs": "8bf70102374379247b610c5a09b157c23c9b052764e5a7e1f91229e982b31922",
     "16-cloud-labs/02-s3-help-site-live#slides": "8b67d241825706273b945d5b649b51c4699c5f952a6f853dd1d1116e2f669435",
-    "16-cloud-labs/02-s3-help-site-live#labs": "aa57d9c522c75f93593ad6988caae57244932df6feae49fdc81a2f8668e57d63",
+    "16-cloud-labs/02-s3-help-site-live#labs": "682306ced2a1690c330567a1a84b2ad13e9857ebb14bc14a8a9f45ce01ed107e",
     "02-ai-foundations/06-tm6-rag-words-preparing#slides": "00cdcbd30ca68a9395fc3e22b1296fc901aff5e43c00d5639c4cb14b008f0fc4",
     "02-ai-foundations/07-tm7-embeddings-vectors#slides": "03d5204823a145071b66cfc47a370bb73792b1d18234d42c804885ef204dc35e",
     "02-ai-foundations/08-tm8-rag-search-answer#slides": "c0060c665d6ff40d1ed610d0edf87332006336001a3f22cd2c84e75a4e88623d",
@@ -921,7 +934,7 @@
     "26-llmops/05-llmops-05-project1b-production-ready#slides": "183afd8ff30ab96fc87c43c1c00d9a78c9a749398b3c126e4c960aa262ff50d9",
     "26-llmops/05-llmops-05-project1b-production-ready#labs": "326fac90a6bcc39a311fa43d4eb0dce45dce5ed56e6dc4525a95d3582257f05c",
     "26-llmops/06-llmops-06-prompt-versions#slides": "ea977d59ddea23b0aa245dd5b064aa64064df5f25252cac06249ffdf21a82bce",
-    "26-llmops/06-llmops-06-prompt-versions#labs": "844bdeb552d3cb7b5b8a5aa7ac1bf12e89981249d57093d85b7cd75cfa11ccc2",
+    "26-llmops/06-llmops-06-prompt-versions#labs": "1d39545d4bb554bf97a59ae6c6f62f9ddb862ad7fb75f95db86d7f8ad2e0a029",
     "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "725846fae60b8a436c7842a62acb15b7e731af4c9071d82a037fcef385b80eac",
     "26-llmops/07-llmops-07-evaluation-promptfoo#labs": "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986",
     "26-llmops/08-llmops-08-eval-gate-github-actions#slides": "1432339f1d67916ee637b3a3fa4d9cd2367688370933b3c13b66fb2e109fee1a",

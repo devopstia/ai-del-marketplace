@@ -73,6 +73,12 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d054d3bc-fbc5-40f0-86c4-042f987876f5/resources/6c69a9cf-fb63-429c-a51d-09393f90e348/welcome-what-youll-be-able-to-do-slides.pdf",
       "name": "welcome-what-youll-be-able-to-do-slides.pdf",
       "at": "2026-12-09T02:48:15.668Z"
+    },
+    "2a11fa26d658cf30373d1ea24dcebc1facfee9172e67a05b12e9b4653e86e93d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d054d3bc-fbc5-40f0-86c4-042f987876f5/resources/0f5704b6-15f1-47e9-a19b-d0c605319386/deploy-your-first-model-in-microsoft-foundry-lab.zip",
+      "name": "deploy-your-first-model-in-microsoft-foundry-lab.zip",
+      "at": "2026-12-09T03:18:47.604Z"
     }
   },
   "courseId": "d054d3bc-fbc5-40f0-86c4-042f987876f5",
@@ -122,7 +128,7 @@
     "16-cloud-labs/01-cloud-cli-setup-live#slides": "e0648f0af003ca367b2dff5a622331e709526b6aeef6abee882532a8626e8c32",
     "16-cloud-labs/01-cloud-cli-setup-live#labs": "b5af6d6adcfe151fd3b837c94197cfb6ea7b74520ab27fe659037b2b8c98a547",
     "16-cloud-labs/03-azure-foundry-model-live#slides": "82595dbc226820a053fe73aff899e9cb8e509c3b998d69cff83488a3968e7334",
-    "16-cloud-labs/03-azure-foundry-model-live#labs": "133da56ff9c3d19996341053cfefbc0012b656112c21e519ad186449c26f2b98",
+    "16-cloud-labs/03-azure-foundry-model-live#labs": "6854ea20bd1f9d96e1290c72a490de1bc0e7cfade44d7e9088cfde3d6afc96a5",
     "100-beginner-courses/ai-devops-azure/99-continue-learning#slides": "f1430959608108bfff0713570eabc1ee3a10aa3f2df2d392b31e4e4e262736da",
     "100-beginner-courses/ai-devops-azure/00-welcome#slides": "3aa8e46642c8533aa8f33db4a7e9748b2f50a987bf2c02efb26d4aa2cf1a8032"
   },

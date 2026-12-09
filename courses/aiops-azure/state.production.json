@@ -244,7 +244,9 @@
     "34a90826-6b1d-4c86-be1b-253a2efd3b2a": "9512f43ce89bc866c4b776bfc88d8f01948bbc3b25e394751b196d392c12f45b",
     "1a3b26cd-6305-4ed7-b1c2-f78693f274a5": "644077f45c7d20adf0136c5c0a03f0ffa7e1202eeaff531d77a9ec4c762967e1",
     "57d289fb-58a1-4f25-b2ed-b4e80dff3328": "484c11f2ad56d5bbc6c7e4e6dc022b80577b92a16dd417bf0f8e4de5ee208f59",
-    "6c342c9f-0534-40fc-b149-8f60908e8d2c": "185c7d496a2848a4ca24f4ad96282f3500f0b41b843a520e8388e9cb44f40464"
+    "6c342c9f-0534-40fc-b149-8f60908e8d2c": "185c7d496a2848a4ca24f4ad96282f3500f0b41b843a520e8388e9cb44f40464",
+    "934628c4-d121-484c-bbb6-044bc80100ce": "44867a3bf6df9e715eb980945feee54f0c9b8473bbc9e11c486b17618817dae2",
+    "cf3e8213-fa4f-481a-b8a6-3af8d83a0e3f": "5b99da1f9b1cfa77c59dda2d646be7370e0b6453daefc8f2596d0b4d1efb89c3"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -259,9 +261,9 @@
     "26-llmops/05-llmops-05-project1b-production-ready#slides": "183afd8ff30ab96fc87c43c1c00d9a78c9a749398b3c126e4c960aa262ff50d9",
     "26-llmops/05-llmops-05-project1b-production-ready#labs": "326fac90a6bcc39a311fa43d4eb0dce45dce5ed56e6dc4525a95d3582257f05c",
     "26-llmops/06-llmops-06-prompt-versions#slides": "ea977d59ddea23b0aa245dd5b064aa64064df5f25252cac06249ffdf21a82bce",
-    "26-llmops/06-llmops-06-prompt-versions#labs": "844bdeb552d3cb7b5b8a5aa7ac1bf12e89981249d57093d85b7cd75cfa11ccc2",
+    "26-llmops/06-llmops-06-prompt-versions#labs": "1d39545d4bb554bf97a59ae6c6f62f9ddb862ad7fb75f95db86d7f8ad2e0a029",
     "16-cloud-labs/03-azure-foundry-model-live#slides": "82595dbc226820a053fe73aff899e9cb8e509c3b998d69cff83488a3968e7334",
-    "16-cloud-labs/03-azure-foundry-model-live#labs": "133da56ff9c3d19996341053cfefbc0012b656112c21e519ad186449c26f2b98",
+    "16-cloud-labs/03-azure-foundry-model-live#labs": "6854ea20bd1f9d96e1290c72a490de1bc0e7cfade44d7e9088cfde3d6afc96a5",
     "07-building-rag/20-r7-one-architecture-three-implementations#slides": "2ae8f4b4d8b19a88601d8595bf59a6a374616992b3ebf0db2e43756f258714e2",
     "08-ai-production/21-r8-managed-or-self-hosted#slides": "e38d41a6ea21418d2b7a914ac0013be6ce15c1ff65abcb3c3cde45511e670f31",
     "02-ai-foundations/12-tm12-operating-securing#slides": "4f2de30a6b640a739ed1336f69d6fa0610d85e530adc49bbbae4f30d0f3e4993",

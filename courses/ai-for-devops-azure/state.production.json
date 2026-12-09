@@ -273,6 +273,12 @@
       "assetId": "35c7024c-ecda-406c-b553-f41278e1686e",
       "name": "inside-mcp-tools-resources-prompts-and-transports.mp4",
       "at": "2026-12-09T02:43:39.215Z"
+    },
+    "6854ea20bd1f9d96e1290c72a490de1bc0e7cfade44d7e9088cfde3d6afc96a5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b9cb84d1-52e8-4188-a797-9488d0154b67/resources/60518918-9912-468a-9c9d-971e82e8ce65/deploy-your-first-model-in-microsoft-foundry-lab.zip",
+      "name": "deploy-your-first-model-in-microsoft-foundry-lab.zip",
+      "at": "2026-12-09T03:21:03.156Z"
     }
   },
   "courseId": "b9cb84d1-52e8-4188-a797-9488d0154b67",
@@ -362,7 +368,8 @@
     "b41cc0ae-406c-4a0b-a317-fe1b20434241": "a6fddc7d63ab405cd552a1294c5849d6e409418d9b93d508acd0c435012defc8",
     "34a90826-6b1d-4c86-be1b-253a2efd3b2a": "9512f43ce89bc866c4b776bfc88d8f01948bbc3b25e394751b196d392c12f45b",
     "1a3b26cd-6305-4ed7-b1c2-f78693f274a5": "644077f45c7d20adf0136c5c0a03f0ffa7e1202eeaff531d77a9ec4c762967e1",
-    "cf3e8213-fa4f-481a-b8a6-3af8d83a0e3f": "5b99da1f9b1cfa77c59dda2d646be7370e0b6453daefc8f2596d0b4d1efb89c3"
+    "cf3e8213-fa4f-481a-b8a6-3af8d83a0e3f": "5b99da1f9b1cfa77c59dda2d646be7370e0b6453daefc8f2596d0b4d1efb89c3",
+    "934628c4-d121-484c-bbb6-044bc80100ce": "44867a3bf6df9e715eb980945feee54f0c9b8473bbc9e11c486b17618817dae2"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -383,7 +390,7 @@
     "17-cloud-ai/03-choosing-ai-service#slides": "0f9c47dc31969bf8eaec479bba5f994a86c088b21cfffbf124f8f31bf07d7f2b",
     "17-cloud-ai/11-azure-ai-foundry-explained#slides": "732c6e79512625ff2abd2d150e997e3229e9dd7859e9e40db98cdd4a9f591f22",
     "16-cloud-labs/03-azure-foundry-model-live#slides": "82595dbc226820a053fe73aff899e9cb8e509c3b998d69cff83488a3968e7334",
-    "16-cloud-labs/03-azure-foundry-model-live#labs": "133da56ff9c3d19996341053cfefbc0012b656112c21e519ad186449c26f2b98",
+    "16-cloud-labs/03-azure-foundry-model-live#labs": "6854ea20bd1f9d96e1290c72a490de1bc0e7cfade44d7e9088cfde3d6afc96a5",
     "01-before-ai/02-devops-before-ai#slides": "6ae51ba70ddffcc72dc7bdd5835af763619c6198c1d82f9bba47d3f661786078",
     "01-before-ai/02-devops-before-ai#labs": "d21e23ce71a4aa5c54142f4c264a84d999c1801e9970b5421893e84d748c263e",
     "04-by-hand-vs-ai/01-devops-with-ai#slides": "85a096562d3f3acb97a0b3d79aea2c4d7901c58e56a9bea9254fedb6f0ca3d34",
@@ -443,7 +450,7 @@
     "26-llmops/05-llmops-05-project1b-production-ready#slides": "183afd8ff30ab96fc87c43c1c00d9a78c9a749398b3c126e4c960aa262ff50d9",
     "26-llmops/05-llmops-05-project1b-production-ready#labs": "326fac90a6bcc39a311fa43d4eb0dce45dce5ed56e6dc4525a95d3582257f05c",
     "26-llmops/06-llmops-06-prompt-versions#slides": "ea977d59ddea23b0aa245dd5b064aa64064df5f25252cac06249ffdf21a82bce",
-    "26-llmops/06-llmops-06-prompt-versions#labs": "844bdeb552d3cb7b5b8a5aa7ac1bf12e89981249d57093d85b7cd75cfa11ccc2",
+    "26-llmops/06-llmops-06-prompt-versions#labs": "1d39545d4bb554bf97a59ae6c6f62f9ddb862ad7fb75f95db86d7f8ad2e0a029",
     "25-ai-devops-azure/00-intro-ai-for-devops-azure#slides": "988ccfe34caa606002816ed59bb6615531423f41465da5c17442549356f960f9",
     "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "725846fae60b8a436c7842a62acb15b7e731af4c9071d82a037fcef385b80eac",
     "26-llmops/07-llmops-07-evaluation-promptfoo#labs": "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986",

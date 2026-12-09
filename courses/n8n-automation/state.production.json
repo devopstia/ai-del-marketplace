@@ -552,6 +552,12 @@
       "assetId": "9eb3f974-6ff5-42be-8b47-01e689c229de",
       "name": "course-trailer.mp4",
       "at": "2026-12-09T03:03:50.222Z"
+    },
+    "0811277336f5076bd06c3ab8d71fa46827e09e2e2fd5dc2847fa56e130a620a0": {
+      "kind": "video",
+      "assetId": "934628c4-d121-484c-bbb6-044bc80100ce",
+      "name": "intelligent-alerting-grouping-suppression-and-urgency-scoring.mp4",
+      "at": "2026-12-09T03:17:57.129Z"
     }
   },
   "courseId": "bd30f93e-293d-42b4-89b8-121f1826531c",
@@ -596,7 +602,8 @@
     "cf3e8213-fa4f-481a-b8a6-3af8d83a0e3f": "5b99da1f9b1cfa77c59dda2d646be7370e0b6453daefc8f2596d0b4d1efb89c3",
     "d74178f8-48eb-4a49-985d-c3dfe4436c70": "fe2662ed38caa2ff7856f30e2e6fe50c224680e0f4541eb8d1d9c0ec51af36f3",
     "6be96410-5071-423b-ac85-bc1ed49cb122": "ae39dc14a9806206cee5eb547c69b76c0a465736c0aef1db65fe227e35aac427",
-    "67a2f199-fa11-42e3-8344-51c46cca6ad1": "0d49e31f3b6f20852ec858f0a934586e74bfa0fbef0bd1704bedf769249b31a3"
+    "67a2f199-fa11-42e3-8344-51c46cca6ad1": "0d49e31f3b6f20852ec858f0a934586e74bfa0fbef0bd1704bedf769249b31a3",
+    "934628c4-d121-484c-bbb6-044bc80100ce": "44867a3bf6df9e715eb980945feee54f0c9b8473bbc9e11c486b17618817dae2"
   },
   "resources": {
     "00-n0-n8n-course-intro#slides": "e05388d29ca14a2b260ab1f76f166704cc01e557da1b0a30f1388f6bb302df65",
