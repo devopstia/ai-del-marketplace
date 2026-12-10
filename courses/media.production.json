@@ -12757,6 +12757,43 @@
         "observability-sre-masterclass"
       ],
       "status": "ready"
+    },
+    "67971f081448107904ab41d5713b689d6e0408421b81baad14ee0a6f863d85ef": {
+      "kind": "video",
+      "assetId": "c64a40b2-2170-4242-b9af-3a836efaf8d9",
+      "name": "variable-validation-and-sensitive-values.mp4",
+      "at": "2026-12-10T20:15:42.301Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-azure",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "5e56ca6faf892998c2d1070a46b41a21cf5069151cb1370fcff3363a25331e3d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/bef9c5a2-e7cd-43a7-81ea-58ac2e6a021b/variable-validation-and-sensitive-values-slides.pdf",
+      "name": "variable-validation-and-sensitive-values-slides.pdf",
+      "at": "2026-12-10T20:15:43.536Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-azure",
+        "terraform-aws"
+      ]
+    },
+    "acecfabb74d791e032f27fd890c96cea326de37d3fb578020c37dd398061b1b3": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/1d5c0500-2378-4738-a139-56f5406c891f/variable-validation-and-sensitive-values-lab.zip",
+      "name": "variable-validation-and-sensitive-values-lab.zip",
+      "at": "2026-12-10T20:15:43.825Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-azure",
+        "terraform-aws"
+      ]
     }
   }
 }

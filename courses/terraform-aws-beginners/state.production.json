@@ -46,7 +46,8 @@
     "100-beginner-courses/terraform-aws/99-continue-learning": "16b9adf7-0505-4e96-bdee-a111659d19dd",
     "27-terraform-shared/17-tf-outputs": "abcc44f6-ca01-4344-bca9-954e983f3cb2",
     "27-terraform-shared/15-tf-collections": "87c50441-3478-4068-9be1-b258aab63213",
-    "27-terraform-shared/16-tf-structures": "79fe6a4d-cd3d-417b-8604-8ead9b9102a6"
+    "27-terraform-shared/16-tf-structures": "79fe6a4d-cd3d-417b-8604-8ead9b9102a6",
+    "27-terraform-shared/18-tf-variable-validation-sensitive-values": "6a0d5132-32ac-410c-8fad-d5d19b22cbcf"
   },
   "articles": {},
   "files": {
@@ -94,7 +95,8 @@
     "bb0862a0-7084-4cfa-980b-358601a873f6": "ada8a907d6009c546e98402e4e9b714234c70b826b014335ee4bfe395fb5ec12",
     "96bd9e66-17d7-4fb5-a515-af8a883e960b": "f47936db194d52bd75ee2f698e102ddffd4c5435abca1b2ae4781896ca1429a4",
     "58a0baac-74c6-4c29-ad63-17ae96d818c2": "e75bc6030d339a5aa8a6b149838d3abd6826373dcece7a218992c0de9c073fad",
-    "b38b357e-9ce7-462f-8f87-67cd6371bc4c": "86d13e675f169bdd6b3120de44ab449738f38d28935b7ae419ba2873af109d3b"
+    "b38b357e-9ce7-462f-8f87-67cd6371bc4c": "86d13e675f169bdd6b3120de44ab449738f38d28935b7ae419ba2873af109d3b",
+    "c64a40b2-2170-4242-b9af-3a836efaf8d9": "5d285e7cc06ed755bd2fc616d677668321c2e9e1da8737864f685a33147ea242"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
@@ -123,7 +125,9 @@
     "27-terraform-shared/15-tf-collections#slides": "5268192ae4aacf85c53758061f0e3bf62102003b52b741cc3466c9cd25b317e1",
     "27-terraform-shared/15-tf-collections#labs": "c9608b4fe287f06915d1a4fcc48ca0b4c61dc6de63721edbb66c467d258464f9",
     "27-terraform-shared/16-tf-structures#slides": "6af31b596a91c87f71dc15b89e685fb9963ae7e5d4ebbdfa9d0a52c6a6f3a738",
-    "27-terraform-shared/16-tf-structures#labs": "e128ce7984b624be6e4e2097d4f079b75aed4e295a73468492715baeeba6b199"
+    "27-terraform-shared/16-tf-structures#labs": "e128ce7984b624be6e4e2097d4f079b75aed4e295a73468492715baeeba6b199",
+    "27-terraform-shared/18-tf-variable-validation-sensitive-values#slides": "5e56ca6faf892998c2d1070a46b41a21cf5069151cb1370fcff3363a25331e3d",
+    "27-terraform-shared/18-tf-variable-validation-sensitive-values#labs": "acecfabb74d791e032f27fd890c96cea326de37d3fb578020c37dd398061b1b3"
   },
   "quizFiles": {
     "27-terraform-shared/01-tf-click-ops-to-code": "8c894d8b9cbd511531bf852959d12e091722034c361e781de09f6226a66c4b71",
@@ -139,6 +143,7 @@
     "100-beginner-courses/terraform-aws/99-continue-learning": "b25bd926f9e3997cd1d8352294cb6058d89ec491dc5870681bb452f16a6077d8",
     "27-terraform-shared/17-tf-outputs": "99a24fc3ba45768c86d32cd0512782c6f63db36e38b58f1f81f0c7bc05b0d295",
     "27-terraform-shared/15-tf-collections": "849972201346b22d72dcba4e40bd2ee70f68197efbc9ca52756d1e2799f3e913",
-    "27-terraform-shared/16-tf-structures": "761891050d07d0076f2693eb2d15a8601b83118849dde35af61a54bf921ea9d7"
+    "27-terraform-shared/16-tf-structures": "761891050d07d0076f2693eb2d15a8601b83118849dde35af61a54bf921ea9d7",
+    "27-terraform-shared/18-tf-variable-validation-sensitive-values": "437bdb009de30dc7f80dcb78148df525d6f13de70c7f4116e0b5936ba271c3b4"
   }
 }

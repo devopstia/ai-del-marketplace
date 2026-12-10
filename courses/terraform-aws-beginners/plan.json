@@ -178,7 +178,7 @@
           "folder": "27-terraform-shared/18-tf-variable-validation-sensitive-values",
           "title": "Variable validation and sensitive values",
           "summary": "Write validation blocks with clear error messages, validate with regex, contains and length and mark inputs sensitive.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "29-terraform-aws/08-tfa-variables-practice-cloud",
