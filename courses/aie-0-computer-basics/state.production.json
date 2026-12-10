@@ -116,16 +116,23 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/334dbff3-bce9-4dc8-9260-cf0d2734ce5b/resources/383e5f82-67b3-4b9f-a54b-e4f7f200fc98/downloads-and-files-where-they-go-and-how-to-open-a-pdf-slides.pdf",
       "name": "downloads-and-files-where-they-go-and-how-to-open-a-pdf-slides.pdf",
       "at": "2026-11-28T13:08:36.357Z"
+    },
+    "d6f90165ef7d08b9a81cf31d7d5c69c9923a59db139639874e5b5991278a3b60": {
+      "kind": "video",
+      "assetId": "938e5bd3-dac8-407a-82a1-72bdc6b8d659",
+      "name": "copy-paste-and-screenshots-on-a-computer-and-a-phone.mp4",
+      "at": "2026-12-10T15:08:10.909Z"
     }
   },
   "courseId": "334dbff3-bce9-4dc8-9260-cf0d2734ce5b",
   "captions": {
     "06bbf05f-686a-46c3-8d24-5de10e5f2cca": "3980d15b1b5f5113b76bc81348077fe146d4d800cd2fc170b6fe87248bab3360",
-    "6ffa0542-48bd-4014-aa25-adcb7f9afb32": "76a0a05767ff02ad58d3e2fdb56204a74b451e1cf1334cf043ccc65f7030f630",
-    "834bc345-c2c1-48ec-8b78-2c2874daf007": "d3b3044325babd5b451baa6884e7b0aaabff0c81177baa681ab316e9fe33ae9d",
+    "6ffa0542-48bd-4014-aa25-adcb7f9afb32": "a259c69d1f41c58de4062d96633c71b11bcff96774d495980cc792c49e79bef5",
+    "834bc345-c2c1-48ec-8b78-2c2874daf007": "1197a3cea36560b60542ad5a11180f141ab8544c36015cab596a6ff7c13f1747",
     "e9f432d5-9b63-4637-9315-285ebd7cedf9": "1e209b8d4b05072ccb4b777ef03dded78bbf9689b84a8af8150ddbe906e071f3",
     "a0214105-0ef6-4ee5-bbaa-f6b43f9d563b": "1d2b729d798dbea0ce0be1350f14cb3191d6a8447723b63b5c1331832eb8be6c",
-    "dcca9d02-f855-4150-86e1-4408ec744981": "822059dbfaecdd3499929eb2374d4d29d62d4dfbd2d94b8bd461f9ead1390904"
+    "dcca9d02-f855-4150-86e1-4408ec744981": "b7b87f106c26141d8952f15c86ca7c0da3557cd5b7f23305eaab04a604b9b383",
+    "938e5bd3-dac8-407a-82a1-72bdc6b8d659": "1d2b729d798dbea0ce0be1350f14cb3191d6a8447723b63b5c1331832eb8be6c"
   },
   "resources": {
     "31-aie-0-computer-basics/01-your-screen-mouse-keyboard#slides": "07505a9198054d75d51985d6fb7f5e8a956cb5d42834458f4a800c84d2755ea3",

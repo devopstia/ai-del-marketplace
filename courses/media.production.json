@@ -12462,6 +12462,16 @@
         "free-rag-explained"
       ],
       "status": "ready"
+    },
+    "d6f90165ef7d08b9a81cf31d7d5c69c9923a59db139639874e5b5991278a3b60": {
+      "kind": "video",
+      "assetId": "938e5bd3-dac8-407a-82a1-72bdc6b8d659",
+      "name": "copy-paste-and-screenshots-on-a-computer-and-a-phone.mp4",
+      "at": "2026-12-10T15:08:10.916Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ],
+      "status": "ready"
     }
   }
 }
