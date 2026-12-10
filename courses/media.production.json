@@ -12522,6 +12522,16 @@
         "devsecops-azure"
       ],
       "status": "ready"
+    },
+    "fa536e4ec6037c2571bd7e85e251b0026af3869a7509c43aaa10276f1c122183": {
+      "kind": "video",
+      "assetId": "bcfc9421-790d-4a8e-8680-3312318cdda2",
+      "name": "what-to-enable-when-and-what-it-costs.mp4",
+      "at": "2026-12-10T17:15:47.613Z",
+      "courses": [
+        "devsecops-azure"
+      ],
+      "status": "ready"
     }
   }
 }

@@ -454,6 +454,12 @@
       "assetId": "f0d04a3f-8c78-488c-8215-e5d67e80925f",
       "name": "ransomware-resilience-checklist.mp4",
       "at": "2026-12-10T16:43:58.021Z"
+    },
+    "fa536e4ec6037c2571bd7e85e251b0026af3869a7509c43aaa10276f1c122183": {
+      "kind": "video",
+      "assetId": "bcfc9421-790d-4a8e-8680-3312318cdda2",
+      "name": "what-to-enable-when-and-what-it-costs.mp4",
+      "at": "2026-12-10T17:15:47.607Z"
     }
   },
   "courseId": "fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1",
@@ -579,7 +585,8 @@
     "3aca6539-3f2d-4ca3-b173-5c6784f915ed": "c01eb4bc2a589213a74c9a3a44b3aaaa219a003a85760e93cc873d1e206d7ffe",
     "72c2aa29-69cb-4b4b-b69b-ece5bff165fb": "b8f53ea38878e0120323740303b29e15a3a76a1587aec1075510c36d2ded42c3",
     "4389a659-1043-4ef1-ac6f-a0f70995b829": "04c69f5cc63d6dac64ee1dfbb2c44ad341f612bd25299982c5da4f150ed8d099",
-    "f0d04a3f-8c78-488c-8215-e5d67e80925f": "987e5bc538f0277bf13589608f4f06b542fb2e069227d3925628f86ebbc856ad"
+    "f0d04a3f-8c78-488c-8215-e5d67e80925f": "987e5bc538f0277bf13589608f4f06b542fb2e069227d3925628f86ebbc856ad",
+    "bcfc9421-790d-4a8e-8680-3312318cdda2": "4c0916dbd477a5064d8dc220ca7cbd4af0bc3a127854726cff7d1546f920ee59"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
