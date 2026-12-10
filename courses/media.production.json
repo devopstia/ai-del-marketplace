@@ -12888,6 +12888,18 @@
         "prep-aip-c01"
       ],
       "status": "ready"
+    },
+    "53d00b2db3091968fa0abbc8f4f38c321d7a1a484c4866f16af93cf4089d4708": {
+      "kind": "video",
+      "assetId": "370ba2dc-1447-4cb9-8617-fd170e3ab6d0",
+      "name": "where-rag-data-lives-object-storage-and-vector-databases.mp4",
+      "at": "2026-12-10T20:49:40.689Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "free-rag-explained"
+      ],
+      "status": "ready"
     }
   }
 }
