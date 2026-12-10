@@ -12794,6 +12794,25 @@
         "terraform-azure",
         "terraform-aws"
       ]
+    },
+    "49239cf6822f4a9da2a23c18b7cdf3970dcb5406e125a5d5e37685bb92e0d513": {
+      "kind": "video",
+      "assetId": "76325308-3cdc-48f3-9f88-5906b2f60467",
+      "name": "continue-learning-ai-powered-devops-automation-with-n8n.mp4",
+      "at": "2026-12-10T20:19:25.197Z",
+      "courses": [
+        "free-ai-automation"
+      ],
+      "status": "ready"
+    },
+    "cf78c7e9bc8c2303beae950b27706502cbbee2e1c55f49f119f64335a875ee30": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/44871dcd-145d-4f03-a47f-e600aa4dacc2/resources/c5d1e374-4d1c-4b0f-a180-37bfaadf9c80/continue-learning-ai-powered-devops-automation-with-n8n-slides.pdf",
+      "name": "continue-learning-ai-powered-devops-automation-with-n8n-slides.pdf",
+      "at": "2026-12-10T20:19:25.754Z",
+      "courses": [
+        "free-ai-automation"
+      ]
     }
   }
 }

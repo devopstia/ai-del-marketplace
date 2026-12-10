@@ -84,7 +84,7 @@
           "title": "Continue learning: AI-Powered DevOps Automation with n8n",
           "summary": "A quick recap, then the next step. AI-Powered DevOps Automation with n8n goes deeper with more in-depth explanations, hands-on demonstrations, practical labs and real-world projects: real workflows for deployments, alerts and incidents, with AI summaries and triage a human confirms.",
           "short": "Continue learning",
-          "planned": true
+          "planned": false
         }
       ]
     }
