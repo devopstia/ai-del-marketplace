@@ -22,7 +22,8 @@
     "05-agents-rag-ideas/20-s1-skill-based-agents": "e847e4cc-ec79-4b91-8e29-62d7bcd90129",
     "91-free-ai-automation/01-fau-workflows-vs-agents": "1ef8111b-c111-4277-8ce4-9441f559d73f",
     "91-free-ai-automation/99-fau-continue-learning": "bb003fbf-ddee-48e4-a7a6-38a7672251d2",
-    "91-free-ai-automation/05-fau-ai-steps": "ff56cec9-33af-4d10-9725-5a090543ff38"
+    "91-free-ai-automation/05-fau-ai-steps": "ff56cec9-33af-4d10-9725-5a090543ff38",
+    "91-free-ai-automation/00-fau-welcome": "f678b2cb-86ba-4d44-b2d3-8a6671a42fc7"
   },
   "articles": {},
   "files": {
@@ -79,6 +80,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/44871dcd-145d-4f03-a47f-e600aa4dacc2/resources/c45ca0a8-2650-466c-8776-d5456cac35d7/where-ai-fits-in-an-automation-summarise-classify-suggest-slides.pdf",
       "name": "where-ai-fits-in-an-automation-summarise-classify-suggest-slides.pdf",
       "at": "2026-12-10T20:35:29.050Z"
+    },
+    "99303b487a02167f6b9fa1e9de7fc6503a05db14e625066ec4caca51b0136c88": {
+      "kind": "video",
+      "assetId": "dd923872-5bb6-4759-aab8-e3325346c1ea",
+      "name": "welcome-what-you-will-understand-by-the-end.mp4",
+      "at": "2026-12-10T20:56:28.519Z"
+    },
+    "3c140f74ce9a00bc388c5c6a063f877a0906095abb8eef23a2eed5a8c3b99fc2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/44871dcd-145d-4f03-a47f-e600aa4dacc2/resources/a227e3b1-28c2-493b-a519-274bd301249d/welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "name": "welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "at": "2026-12-10T20:56:29.276Z"
     }
   },
   "courseId": "44871dcd-145d-4f03-a47f-e600aa4dacc2",
@@ -92,7 +105,8 @@
     "e843e2b4-726d-4328-aa79-8aad82cbddea": "748ed577a2d041358203931ec0f340e6779f69588bfb0a18687c47a443e27dce",
     "04237527-89b5-4b0d-b9fc-4bd8f6115d6a": "56fa81526a2c6e85bebae76efe3aa2571cbf867e096530ce50849ef5a025a32a",
     "76325308-3cdc-48f3-9f88-5906b2f60467": "45bbc1ae0678f6d45347a0ed5c9dc807ea16cce463a2bb581bbc70a91eae89b8",
-    "f32f1bf3-8a12-4203-ac10-f3b7040ce89c": "d9767edc9445df24cfa34903862cea9989b899db201407e2177b7b3b426a9f79"
+    "f32f1bf3-8a12-4203-ac10-f3b7040ce89c": "d9767edc9445df24cfa34903862cea9989b899db201407e2177b7b3b426a9f79",
+    "dd923872-5bb6-4759-aab8-e3325346c1ea": "f638fc194b85fb09a8b2746c3d051e766fd0fdf2cebdd74dad0e6f5b541bd27a"
   },
   "resources": {
     "18-automation-n8n/05-nt1-n8n-words#slides": "8eab41adbc9b2f15a96589de73b086ac14bac637af067e5c275b02818624ff45",
@@ -103,7 +117,8 @@
     "05-agents-rag-ideas/20-s1-skill-based-agents#slides": "b4d99cf367a08b452e3b17c5d7e6997cceb5410eccf88c52b23d0c05e7c7602b",
     "91-free-ai-automation/01-fau-workflows-vs-agents#slides": "ce5108d456ae2fb80c5e05514e4c6f45133537a3e483a80e8a64171171cb05d6",
     "91-free-ai-automation/99-fau-continue-learning#slides": "cf78c7e9bc8c2303beae950b27706502cbbee2e1c55f49f119f64335a875ee30",
-    "91-free-ai-automation/05-fau-ai-steps#slides": "caf0055444459aba9098d32c8276b76c3b9d4b21853518200aac4aa79e17fed2"
+    "91-free-ai-automation/05-fau-ai-steps#slides": "caf0055444459aba9098d32c8276b76c3b9d4b21853518200aac4aa79e17fed2",
+    "91-free-ai-automation/00-fau-welcome#slides": "3c140f74ce9a00bc388c5c6a063f877a0906095abb8eef23a2eed5a8c3b99fc2"
   },
   "quizFiles": {
     "18-automation-n8n/05-nt1-n8n-words": "64272a1b216561938d5371fb94afd68f1be27bd9e7d4b427ff0b0086e6372281",
@@ -113,6 +128,7 @@
     "05-agents-rag-ideas/20-s1-skill-based-agents": "04f1dcb0f1aa88b5b9b24b4257aeada1432020ba03d0a5c6e1a4b7c6964b37a5",
     "91-free-ai-automation/01-fau-workflows-vs-agents": "b4da21a450b4e9d07e5b67c9a5e78ae0ff8d0e7b1507b674d62d3276374fc0e0",
     "91-free-ai-automation/99-fau-continue-learning": "478acfa794001108764c6918e4c4dc5c758c03ea7dcc41aad3a752ea5e68c4a1",
-    "91-free-ai-automation/05-fau-ai-steps": "1188f187a0001bd0f0a834f4c01d6b273cb652c0284a1c59d0baa23d22257ae6"
+    "91-free-ai-automation/05-fau-ai-steps": "1188f187a0001bd0f0a834f4c01d6b273cb652c0284a1c59d0baa23d22257ae6",
+    "91-free-ai-automation/00-fau-welcome": "18fb5ab7edfef40854a213b08fb705d2bf335a14b64dfe2cc830dbbc2ae5d36d"
   }
 }

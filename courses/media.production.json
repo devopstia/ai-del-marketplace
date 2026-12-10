@@ -12900,6 +12900,25 @@
         "free-rag-explained"
       ],
       "status": "ready"
+    },
+    "99303b487a02167f6b9fa1e9de7fc6503a05db14e625066ec4caca51b0136c88": {
+      "kind": "video",
+      "assetId": "dd923872-5bb6-4759-aab8-e3325346c1ea",
+      "name": "welcome-what-you-will-understand-by-the-end.mp4",
+      "at": "2026-12-10T20:56:28.524Z",
+      "courses": [
+        "free-ai-automation"
+      ],
+      "status": "ready"
+    },
+    "3c140f74ce9a00bc388c5c6a063f877a0906095abb8eef23a2eed5a8c3b99fc2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/44871dcd-145d-4f03-a47f-e600aa4dacc2/resources/a227e3b1-28c2-493b-a519-274bd301249d/welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "name": "welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "at": "2026-12-10T20:56:29.281Z",
+      "courses": [
+        "free-ai-automation"
+      ]
     }
   }
 }

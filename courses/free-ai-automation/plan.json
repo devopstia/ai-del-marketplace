@@ -36,7 +36,7 @@
           "title": "Welcome: what you will understand by the end",
           "summary": "A short, animated tour of the course: fixed workflows, AI steps inside them, and agents that decide, how lessons and quizzes work, and where it leads.",
           "short": "Welcome",
-          "planned": true,
+          "planned": false,
           "role": "intro",
           "preview": true
         },
