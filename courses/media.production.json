@@ -12626,6 +12626,34 @@
         "terraform-azure",
         "terraform-aws"
       ]
+    },
+    "4c28970c3174c2714fa65e35c1e79da1b75bd53aad49eca9ccd21c15d064fe23": {
+      "kind": "video",
+      "assetId": "7bcc72d9-afa1-4c4d-a0a3-556a6775c86c",
+      "name": "how-ai-apis-work-animated.mp4",
+      "at": "2026-12-10T18:44:58.262Z",
+      "courses": [
+        "python-for-ai"
+      ],
+      "status": "ready"
+    },
+    "93bb195de22bb8fc6902a2503b914ab6e1df45f30e454a63b91408bd550583fa": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/36611917-d5be-4a67-9442-c21bfdc7a8ea/resources/bf3b292c-6f64-463c-9b9a-15caa2581798/how-ai-apis-work-animated-slides.pdf",
+      "name": "how-ai-apis-work-animated-slides.pdf",
+      "at": "2026-12-10T18:44:59.970Z",
+      "courses": [
+        "python-for-ai"
+      ]
+    },
+    "7c76d2423aad229aa0b8e426bd95e60ff310ad8b71f28ee23be3d410fd703601": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/36611917-d5be-4a67-9442-c21bfdc7a8ea/resources/f8892381-de74-476a-b8c8-97549a22abc0/how-ai-apis-work-animated-lab.zip",
+      "name": "how-ai-apis-work-animated-lab.zip",
+      "at": "2026-12-10T18:45:00.741Z",
+      "courses": [
+        "python-for-ai"
+      ]
     }
   }
 }

@@ -39,8 +39,39 @@
     "102-python-for-ai/28-pya-share-code": "002662f3-922f-40af-a585-0c8f005464ff",
     "102-python-for-ai/99-pya-continue-learning": "4879c5bc-5626-4a9c-99c6-defec2657a19"
   },
-  "quizzes": {},
+  "quizzes": {
+    "102-python-for-ai/17-pya-how-apis-work": "358bf7cc-2365-4349-ac4a-b8da3520ac92"
+  },
   "articles": {},
-  "files": {},
-  "courseId": "36611917-d5be-4a67-9442-c21bfdc7a8ea"
+  "files": {
+    "4c28970c3174c2714fa65e35c1e79da1b75bd53aad49eca9ccd21c15d064fe23": {
+      "kind": "video",
+      "assetId": "7bcc72d9-afa1-4c4d-a0a3-556a6775c86c",
+      "name": "how-ai-apis-work-animated.mp4",
+      "at": "2026-12-10T18:44:58.257Z"
+    },
+    "93bb195de22bb8fc6902a2503b914ab6e1df45f30e454a63b91408bd550583fa": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/36611917-d5be-4a67-9442-c21bfdc7a8ea/resources/bf3b292c-6f64-463c-9b9a-15caa2581798/how-ai-apis-work-animated-slides.pdf",
+      "name": "how-ai-apis-work-animated-slides.pdf",
+      "at": "2026-12-10T18:44:59.965Z"
+    },
+    "7c76d2423aad229aa0b8e426bd95e60ff310ad8b71f28ee23be3d410fd703601": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/36611917-d5be-4a67-9442-c21bfdc7a8ea/resources/f8892381-de74-476a-b8c8-97549a22abc0/how-ai-apis-work-animated-lab.zip",
+      "name": "how-ai-apis-work-animated-lab.zip",
+      "at": "2026-12-10T18:45:00.736Z"
+    }
+  },
+  "courseId": "36611917-d5be-4a67-9442-c21bfdc7a8ea",
+  "captions": {
+    "7bcc72d9-afa1-4c4d-a0a3-556a6775c86c": "6a0537aa5dd5e54b87b9be12fc5f7245d71d61690013c9bcaf928424cb6a7bf7"
+  },
+  "resources": {
+    "102-python-for-ai/17-pya-how-apis-work#slides": "93bb195de22bb8fc6902a2503b914ab6e1df45f30e454a63b91408bd550583fa",
+    "102-python-for-ai/17-pya-how-apis-work#labs": "7c76d2423aad229aa0b8e426bd95e60ff310ad8b71f28ee23be3d410fd703601"
+  },
+  "quizFiles": {
+    "102-python-for-ai/17-pya-how-apis-work": "ff96c5892e7e86450973224927b473eebe80a7d5af3d09f31120cb8edcbd103b"
+  }
 }

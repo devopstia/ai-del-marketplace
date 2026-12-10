@@ -175,7 +175,7 @@
           "title": "How AI APIs work, animated",
           "summary": "Your program sends a message, the model answers: requests, keys and limits.",
           "short": "APIs",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "102-python-for-ai/18-pya-api-key",
