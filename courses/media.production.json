@@ -12492,6 +12492,26 @@
         "aie-0-computer-basics"
       ],
       "status": "ready"
+    },
+    "a283c6090d66edb881e85c2920ac549692fd08c3a43769f1cf4b5d241958a0a7": {
+      "kind": "video",
+      "assetId": "db8d8811-47d3-43ea-8bfe-8f0802a60981",
+      "name": "security-updates-cves-and-why-update-now-matters.mp4",
+      "at": "2026-12-10T16:27:30.028Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "e1b690cf8258586437b3eea453c6ec6cf3e7c60ba3798caf77965f0de5306b18": {
+      "kind": "video",
+      "assetId": "c5d29ceb-4a2c-4b24-824b-5676e6a46cb6",
+      "name": "where-your-words-go-when-you-chat-with-ai-data-storage-and-who-can-see-it.mp4",
+      "at": "2026-12-10T16:28:15.827Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
     }
   }
 }
