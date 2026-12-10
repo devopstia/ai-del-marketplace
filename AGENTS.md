@@ -447,6 +447,9 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
 56. **Technology Made Easy is not marketplace content** (owner 2026-12-10, PERMANENT). The owner's separate social brand
     Technology Made Easy (`techmadeeasytv`; plans by Muse, built in ai-videos `projects/technology-made-easy/`, delivered to Dropbox
     `AI-VIDEOS/technology-made-easy/`) is never uploaded to the marketplace, short or long, and never used as a course intro,
+    **Strict separation (owner 2026-12-10, PERMANENT):** Technology Made Easy and AI DevOps Easy Learning are two independent
+    projects. DEL material never mentions or promotes Technology Made Easy, and TME material never mentions DEL, its marketplace,
+    courses, services, branding or links. No shared content, strategy or publishing instructions.
     trailer, cover video or lesson (same as video AGENTS rules 65 and 70). The upload agent never reads that Dropbox folder.
     Its communication with Muse (the owner's social media assistant) runs only through the Drive folder "Technology Made Easy ›
     09 Muse and Claude Communication" by the protocol in ai-videos `projects/technology-made-easy/MUSE_CHANNEL.md`; marketplace
