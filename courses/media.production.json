@@ -12932,6 +12932,22 @@
         "ai-for-devops-azure"
       ],
       "status": "ready"
+    },
+    "11d423962eb964fdc45c80765d665d5b2912378f7b465628d760b4018e3efd6e": {
+      "kind": "video",
+      "assetId": "1f069f1d-2031-429f-be85-40d635189337",
+      "name": "models-parameters-training-inference-and-model-cards.mp4",
+      "at": "2026-12-10T21:16:32.220Z",
+      "courses": [
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "free-how-ai-works",
+        "intro-ai-for-devops",
+        "prep-ai-901"
+      ],
+      "status": "ready"
     }
   }
 }
