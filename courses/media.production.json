@@ -12512,6 +12512,16 @@
         "devsecops-foundations"
       ],
       "status": "ready"
+    },
+    "cf1d2467a83e6c33ca00d560ba0c17a9af65c9829b79e76b3ced0ae65f8fb72b": {
+      "kind": "video",
+      "assetId": "f0d04a3f-8c78-488c-8215-e5d67e80925f",
+      "name": "ransomware-resilience-checklist.mp4",
+      "at": "2026-12-10T16:43:58.027Z",
+      "courses": [
+        "devsecops-azure"
+      ],
+      "status": "ready"
     }
   }
 }
