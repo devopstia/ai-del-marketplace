@@ -837,6 +837,12 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/6f9c8cec-48f2-4051-a5f7-086a04035dff/llm-evaluation-explained-golden-sets-llm-as-judge-and-hallucination-tests-slides.pdf",
       "name": "llm-evaluation-explained-golden-sets-llm-as-judge-and-hallucination-tests-slides.pdf",
       "at": "2026-12-09T19:42:20.583Z"
+    },
+    "565da3c07bd664f99073d2067801db85ff4784927d98cedc41cbed37eb48bb6f": {
+      "kind": "video",
+      "assetId": "13456ad2-6e1d-4307-ad5b-99848c00226a",
+      "name": "run-a-production-style-rag-chatbot-with-docker-compose.mp4",
+      "at": "2026-12-10T20:06:55.137Z"
     }
   },
   "courseId": "b2375ce8-a6ef-480f-8ff2-8972362afb6e",
@@ -943,7 +949,8 @@
     "636943bc-5d46-4a27-b827-b93d1d100ff8": "bda24039dd4a0fe1ffaff3487303a2fbcbc406546328eed8109e840432531a4b",
     "2b651197-6dc0-4619-bd04-5af8c2df8913": "1d0fdd089446f17b0e66e4196c428aa9803b0834a1724ec905baf86f8af47061",
     "bfe8ddfb-d86a-469c-b559-9cf8ccb13363": "6dd9462bcc39956b0f6eff659be295e8a72da1f69ddcec184541bd2dcef43dee",
-    "b6a29ae0-d24f-4238-82a3-6fb88d4e0e8b": "cdd96b8eed1e9630cf2915ad3d9b4a7235684855fc3e6db00874083ead969231"
+    "b6a29ae0-d24f-4238-82a3-6fb88d4e0e8b": "cdd96b8eed1e9630cf2915ad3d9b4a7235684855fc3e6db00874083ead969231",
+    "13456ad2-6e1d-4307-ad5b-99848c00226a": "37f4a6c93c721d06233a09d658d9255db587a9ad223c01396c260b2aae2e410a"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",

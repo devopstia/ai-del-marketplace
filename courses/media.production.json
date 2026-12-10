@@ -12744,6 +12744,19 @@
         "aie-1-first-conversation"
       ],
       "status": "ready"
+    },
+    "565da3c07bd664f99073d2067801db85ff4784927d98cedc41cbed37eb48bb6f": {
+      "kind": "video",
+      "assetId": "13456ad2-6e1d-4307-ad5b-99848c00226a",
+      "name": "run-a-production-style-rag-chatbot-with-docker-compose.mp4",
+      "at": "2026-12-10T20:06:55.142Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "docker-masterclass",
+        "observability-sre-masterclass"
+      ],
+      "status": "ready"
     }
   }
 }
