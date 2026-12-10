@@ -12482,6 +12482,16 @@
         "aie-0-computer-basics"
       ],
       "status": "ready"
+    },
+    "1e78b7ce97b27298169032fcd255ebc0d71829fb3c975393a3bd5744e18b3111": {
+      "kind": "video",
+      "assetId": "c9b02a06-9441-40c2-b143-59418aaeef77",
+      "name": "using-a-web-browser-addresses-tabs-back-and-search.mp4",
+      "at": "2026-12-10T15:38:39.715Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ],
+      "status": "ready"
     }
   }
 }

@@ -128,6 +128,12 @@
       "assetId": "d7c91a9d-3abf-41cb-a734-34b206af5af6",
       "name": "downloads-and-files-where-they-go-and-how-to-open-a-pdf.mp4",
       "at": "2026-12-10T15:32:30.055Z"
+    },
+    "1e78b7ce97b27298169032fcd255ebc0d71829fb3c975393a3bd5744e18b3111": {
+      "kind": "video",
+      "assetId": "c9b02a06-9441-40c2-b143-59418aaeef77",
+      "name": "using-a-web-browser-addresses-tabs-back-and-search.mp4",
+      "at": "2026-12-10T15:38:39.709Z"
     }
   },
   "courseId": "334dbff3-bce9-4dc8-9260-cf0d2734ce5b",
@@ -139,7 +145,8 @@
     "a0214105-0ef6-4ee5-bbaa-f6b43f9d563b": "1d2b729d798dbea0ce0be1350f14cb3191d6a8447723b63b5c1331832eb8be6c",
     "dcca9d02-f855-4150-86e1-4408ec744981": "b7b87f106c26141d8952f15c86ca7c0da3557cd5b7f23305eaab04a604b9b383",
     "938e5bd3-dac8-407a-82a1-72bdc6b8d659": "1d2b729d798dbea0ce0be1350f14cb3191d6a8447723b63b5c1331832eb8be6c",
-    "d7c91a9d-3abf-41cb-a734-34b206af5af6": "b7b87f106c26141d8952f15c86ca7c0da3557cd5b7f23305eaab04a604b9b383"
+    "d7c91a9d-3abf-41cb-a734-34b206af5af6": "b7b87f106c26141d8952f15c86ca7c0da3557cd5b7f23305eaab04a604b9b383",
+    "c9b02a06-9441-40c2-b143-59418aaeef77": "a259c69d1f41c58de4062d96633c71b11bcff96774d495980cc792c49e79bef5"
   },
   "resources": {
     "31-aie-0-computer-basics/01-your-screen-mouse-keyboard#slides": "07505a9198054d75d51985d6fb7f5e8a956cb5d42834458f4a800c84d2755ea3",
