@@ -102,6 +102,12 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b091e92a-eda4-4bd5-ad46-36e57974205b/resources/479f5149-af42-440f-9b11-20d6c1839f95/multi-agent-systems-when-several-agents-work-together-slides.pdf",
       "name": "multi-agent-systems-when-several-agents-work-together-slides.pdf",
       "at": "2026-12-08T05:52:29.876Z"
+    },
+    "e1f207a79396b1276e3ab8d871a5d2f7c6bdabfd76bf48fd053cdfa3ac5dc302": {
+      "kind": "video",
+      "assetId": "a5bb051c-b07b-411d-9337-b4f67589d5c7",
+      "name": "inside-an-ai-agent-what-happens-when-you-give-it-a-task.mp4",
+      "at": "2026-12-10T17:30:26.703Z"
     }
   },
   "courseId": "b091e92a-eda4-4bd5-ad46-36e57974205b",
@@ -121,7 +127,8 @@
     "403c7ffd-8b3e-4079-a4c6-e4515b16b045": "e4608a97a89476724376e12e606c72813ea9b56f8941a61e03f14cbfe1bb4717",
     "b9bdd209-5265-4880-b33d-6475232c5cb3": "c7fe3cb6787ca21c4721a79efd3f41ff5e4f5e6acca1198a1d49660dcd6038e3",
     "57d289fb-58a1-4f25-b2ed-b4e80dff3328": "484c11f2ad56d5bbc6c7e4e6dc022b80577b92a16dd417bf0f8e4de5ee208f59",
-    "35c7024c-ecda-406c-b553-f41278e1686e": "4b952aef741b1c9c52d9dbee931c699d2a9cfd34123432f0f4bb0d0a086160a1"
+    "35c7024c-ecda-406c-b553-f41278e1686e": "4b952aef741b1c9c52d9dbee931c699d2a9cfd34123432f0f4bb0d0a086160a1",
+    "a5bb051c-b07b-411d-9337-b4f67589d5c7": "b055feeab05be39d433990a1fa7bde39850e87614a52c04917d454df5d291e76"
   },
   "resources": {
     "02-ai-foundations/10-tm10-agent-words#slides": "8d59395c83d17bc058992db030e6d7fcfc62071ffb1f2aae4cd965970af7f2cc",

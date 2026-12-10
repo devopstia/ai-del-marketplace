@@ -12532,6 +12532,16 @@
         "devsecops-azure"
       ],
       "status": "ready"
+    },
+    "e1f207a79396b1276e3ab8d871a5d2f7c6bdabfd76bf48fd053cdfa3ac5dc302": {
+      "kind": "video",
+      "assetId": "a5bb051c-b07b-411d-9337-b4f67589d5c7",
+      "name": "inside-an-ai-agent-what-happens-when-you-give-it-a-task.mp4",
+      "at": "2026-12-10T17:30:26.709Z",
+      "courses": [
+        "free-agents-mcp"
+      ],
+      "status": "ready"
     }
   }
 }
