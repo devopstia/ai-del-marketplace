@@ -12654,6 +12654,46 @@
       "courses": [
         "python-for-ai"
       ]
+    },
+    "96602aa2a60db51e223d148bac9bb406b550fdad4f9656297685a168464fd005": {
+      "kind": "video",
+      "assetId": "a7c6385c-4430-4703-a84c-83cab2eedcbb",
+      "name": "what-python-is-and-why-ai-uses-it.mp4",
+      "at": "2026-12-10T19:01:04.619Z",
+      "courses": [
+        "python-for-ai"
+      ],
+      "status": "ready"
+    },
+    "8ae692321cc4d36565dd804dd9b78cee3ea552db6d776836ad29742d67c4d0fb": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/36611917-d5be-4a67-9442-c21bfdc7a8ea/resources/8866b623-6ba3-4cee-ab45-4aae83129678/what-python-is-and-why-ai-uses-it-slides.pdf",
+      "name": "what-python-is-and-why-ai-uses-it-slides.pdf",
+      "at": "2026-12-10T19:01:05.669Z",
+      "courses": [
+        "python-for-ai"
+      ]
+    },
+    "01e248b9a11209d124d852092e6102826237edca0ca0166f3184b9f0c40412a5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/36611917-d5be-4a67-9442-c21bfdc7a8ea/resources/4e783e62-e7a0-4d59-88df-86ebc567fb37/what-python-is-and-why-ai-uses-it-lab.zip",
+      "name": "what-python-is-and-why-ai-uses-it-lab.zip",
+      "at": "2026-12-10T19:01:05.949Z",
+      "courses": [
+        "python-for-ai"
+      ]
+    },
+    "bde064f0de50303fe24a60bf5c83e841a0542b59e55204be90ffff4a5441db91": {
+      "kind": "video",
+      "assetId": "18ab83f8-8363-49ab-9d90-d44682627ffe",
+      "name": "aiops-what-it-is-what-it-isnt-and-where-it-pays-off.mp4",
+      "at": "2026-12-10T19:01:56.265Z",
+      "courses": [
+        "aiops-azure",
+        "aiops-aws",
+        "free-ai-in-production"
+      ],
+      "status": "ready"
     }
   }
 }

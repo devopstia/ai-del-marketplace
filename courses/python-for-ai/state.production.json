@@ -40,7 +40,8 @@
     "102-python-for-ai/99-pya-continue-learning": "4879c5bc-5626-4a9c-99c6-defec2657a19"
   },
   "quizzes": {
-    "102-python-for-ai/17-pya-how-apis-work": "358bf7cc-2365-4349-ac4a-b8da3520ac92"
+    "102-python-for-ai/17-pya-how-apis-work": "358bf7cc-2365-4349-ac4a-b8da3520ac92",
+    "102-python-for-ai/01-pya-what-python-is": "e4abab3d-e62c-4f9c-a575-0da070c8ead0"
   },
   "articles": {},
   "files": {
@@ -61,17 +62,39 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/36611917-d5be-4a67-9442-c21bfdc7a8ea/resources/f8892381-de74-476a-b8c8-97549a22abc0/how-ai-apis-work-animated-lab.zip",
       "name": "how-ai-apis-work-animated-lab.zip",
       "at": "2026-12-10T18:45:00.736Z"
+    },
+    "96602aa2a60db51e223d148bac9bb406b550fdad4f9656297685a168464fd005": {
+      "kind": "video",
+      "assetId": "a7c6385c-4430-4703-a84c-83cab2eedcbb",
+      "name": "what-python-is-and-why-ai-uses-it.mp4",
+      "at": "2026-12-10T19:01:04.613Z"
+    },
+    "8ae692321cc4d36565dd804dd9b78cee3ea552db6d776836ad29742d67c4d0fb": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/36611917-d5be-4a67-9442-c21bfdc7a8ea/resources/8866b623-6ba3-4cee-ab45-4aae83129678/what-python-is-and-why-ai-uses-it-slides.pdf",
+      "name": "what-python-is-and-why-ai-uses-it-slides.pdf",
+      "at": "2026-12-10T19:01:05.666Z"
+    },
+    "01e248b9a11209d124d852092e6102826237edca0ca0166f3184b9f0c40412a5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/36611917-d5be-4a67-9442-c21bfdc7a8ea/resources/4e783e62-e7a0-4d59-88df-86ebc567fb37/what-python-is-and-why-ai-uses-it-lab.zip",
+      "name": "what-python-is-and-why-ai-uses-it-lab.zip",
+      "at": "2026-12-10T19:01:05.945Z"
     }
   },
   "courseId": "36611917-d5be-4a67-9442-c21bfdc7a8ea",
   "captions": {
-    "7bcc72d9-afa1-4c4d-a0a3-556a6775c86c": "6a0537aa5dd5e54b87b9be12fc5f7245d71d61690013c9bcaf928424cb6a7bf7"
+    "7bcc72d9-afa1-4c4d-a0a3-556a6775c86c": "6a0537aa5dd5e54b87b9be12fc5f7245d71d61690013c9bcaf928424cb6a7bf7",
+    "a7c6385c-4430-4703-a84c-83cab2eedcbb": "a17b1495dcab23740c3ec779e765b7eef6790e8419f70ad83e7aef9fd85bc7f7"
   },
   "resources": {
     "102-python-for-ai/17-pya-how-apis-work#slides": "93bb195de22bb8fc6902a2503b914ab6e1df45f30e454a63b91408bd550583fa",
-    "102-python-for-ai/17-pya-how-apis-work#labs": "7c76d2423aad229aa0b8e426bd95e60ff310ad8b71f28ee23be3d410fd703601"
+    "102-python-for-ai/17-pya-how-apis-work#labs": "7c76d2423aad229aa0b8e426bd95e60ff310ad8b71f28ee23be3d410fd703601",
+    "102-python-for-ai/01-pya-what-python-is#slides": "8ae692321cc4d36565dd804dd9b78cee3ea552db6d776836ad29742d67c4d0fb",
+    "102-python-for-ai/01-pya-what-python-is#labs": "01e248b9a11209d124d852092e6102826237edca0ca0166f3184b9f0c40412a5"
   },
   "quizFiles": {
-    "102-python-for-ai/17-pya-how-apis-work": "ff96c5892e7e86450973224927b473eebe80a7d5af3d09f31120cb8edcbd103b"
+    "102-python-for-ai/17-pya-how-apis-work": "ff96c5892e7e86450973224927b473eebe80a7d5af3d09f31120cb8edcbd103b",
+    "102-python-for-ai/01-pya-what-python-is": "e2a1e1978b3192a0316e66839c03d963e6871690f84aac211c0f73e0b541f279"
   }
 }

@@ -47,7 +47,7 @@
           "title": "What Python is and why AI uses it",
           "summary": "Programs, instructions and why Python became the language of AI, with no jargon.",
           "short": "What Python is",
-          "planned": true,
+          "planned": false,
           "preview": true
         },
         {

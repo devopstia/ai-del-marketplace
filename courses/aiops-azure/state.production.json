@@ -191,6 +191,12 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/93ca953d-8fb4-443a-8bfb-bc71d0d10743/resources/2d397cc0-2759-4e0f-8100-60231c691c9a/azure-machine-learning-for-devops-engineers-pipelines-registry-monitoring-slides.pdf",
       "name": "azure-machine-learning-for-devops-engineers-pipelines-registry-monitoring-slides.pdf",
       "at": "2026-12-08T12:55:20.809Z"
+    },
+    "bde064f0de50303fe24a60bf5c83e841a0542b59e55204be90ffff4a5441db91": {
+      "kind": "video",
+      "assetId": "18ab83f8-8363-49ab-9d90-d44682627ffe",
+      "name": "aiops-what-it-is-what-it-isnt-and-where-it-pays-off.mp4",
+      "at": "2026-12-10T19:01:56.258Z"
     }
   },
   "courseId": "93ca953d-8fb4-443a-8bfb-bc71d0d10743",
@@ -260,7 +266,8 @@
     "e7df8f9d-fdf6-437c-832b-5c1e69c9139e": "c3fb762835bfd8f8d6af5855eb35e1a5e1ca4d5d9176e2f908ad4271655e89d2",
     "4c1a8f7f-33ae-4609-9c1b-f821f6667bc1": "9a00724fdf49ca517c520c7b1ae9620b6faf18137c1177da4bb0d05510608dd3",
     "a07df404-ec0d-4ead-bbd0-fa921dbdf3fe": "2a336d0c1ea80f58198d648c5ddfc3703710c5b757c6f4e390440cf96ddf56c5",
-    "b6a29ae0-d24f-4238-82a3-6fb88d4e0e8b": "cdd96b8eed1e9630cf2915ad3d9b4a7235684855fc3e6db00874083ead969231"
+    "b6a29ae0-d24f-4238-82a3-6fb88d4e0e8b": "cdd96b8eed1e9630cf2915ad3d9b4a7235684855fc3e6db00874083ead969231",
+    "18ab83f8-8363-49ab-9d90-d44682627ffe": "f67e8d5166e1f3eb45ad0eb9f544e17d023639a556806aa3471a2d7a7edfb324"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
