@@ -12552,6 +12552,80 @@
         "free-how-ai-works"
       ],
       "status": "ready"
+    },
+    "90ca20ea5371369a4163f65ea2648a1e3e72d2afc78e5efc19fb2d2646a7c630": {
+      "kind": "video",
+      "assetId": "58a0baac-74c6-4c29-ad63-17ae96d818c2",
+      "name": "collections-list-set-and-tuple.mp4",
+      "at": "2026-12-10T18:33:30.524Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-azure",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "5268192ae4aacf85c53758061f0e3bf62102003b52b741cc3466c9cd25b317e1": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/4325afdd-5849-47d7-a9e4-242f21bbad71/collections-list-set-and-tuple-slides.pdf",
+      "name": "collections-list-set-and-tuple-slides.pdf",
+      "at": "2026-12-10T18:33:31.733Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-azure",
+        "terraform-aws"
+      ]
+    },
+    "c9608b4fe287f06915d1a4fcc48ca0b4c61dc6de63721edbb66c467d258464f9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/2b508cee-18d3-472b-8819-b8ec051c6405/collections-list-set-and-tuple-lab.zip",
+      "name": "collections-list-set-and-tuple-lab.zip",
+      "at": "2026-12-10T18:33:31.983Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-azure",
+        "terraform-aws"
+      ]
+    },
+    "d59a958067c5c2a106d60d3c0668003ca86c82705a8ca016831ffda1877974cb": {
+      "kind": "video",
+      "assetId": "b38b357e-9ce7-462f-8f87-67cd6371bc4c",
+      "name": "structures-map-object-any-and-optional-attributes.mp4",
+      "at": "2026-12-10T18:33:46.516Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-azure",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "6af31b596a91c87f71dc15b89e685fb9963ae7e5d4ebbdfa9d0a52c6a6f3a738": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/26c848eb-d5d0-4f33-942c-af805e3c2261/structures-map-object-any-and-optional-attributes-slides.pdf",
+      "name": "structures-map-object-any-and-optional-attributes-slides.pdf",
+      "at": "2026-12-10T18:33:47.527Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-azure",
+        "terraform-aws"
+      ]
+    },
+    "e128ce7984b624be6e4e2097d4f079b75aed4e295a73468492715baeeba6b199": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/2fbd6a2d-ba2f-4d41-b18b-07bd7ed76793/structures-map-object-any-and-optional-attributes-lab.zip",
+      "name": "structures-map-object-any-and-optional-attributes-lab.zip",
+      "at": "2026-12-10T18:33:47.787Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-azure",
+        "terraform-aws"
+      ]
     }
   }
 }

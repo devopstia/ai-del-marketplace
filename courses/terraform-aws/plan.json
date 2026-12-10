@@ -210,13 +210,13 @@
           "folder": "27-terraform-shared/15-tf-collections",
           "title": "Collections: list, set and tuple",
           "summary": "Use list, set and tuple variables, explain order and duplicates and pick the right collection.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "27-terraform-shared/16-tf-structures",
           "title": "Structures: map, object, any and optional attributes",
           "summary": "Use map, object and map(object) types, make object attributes optional with defaults and explain why any should be rare.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "27-terraform-shared/17-tf-outputs",
