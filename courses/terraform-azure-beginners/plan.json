@@ -44,7 +44,7 @@
           "folder": "30-terraform-azure/01-tfz-training-account-safely",
           "title": "Your training account, safely: budgets, MFA and the cleanup habit",
           "summary": "Turn on MFA and avoid long-lived admin keys, create a budget alert below the training budget and find and delete leftover resources.",
-          "planned": true,
+          "planned": false,
           "preview": true
         }
       ]

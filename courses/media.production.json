@@ -12813,6 +12813,37 @@
       "courses": [
         "free-ai-automation"
       ]
+    },
+    "3a96aedec67970bf81131cd4846a4d360a4d1615f72340883e9887c332f59dfa": {
+      "kind": "video",
+      "assetId": "c7c95d84-0d7e-4420-bbd3-c7ec3e5e1414",
+      "name": "your-training-account-safely-budgets-mfa-and-the-cleanup-habit.mp4",
+      "at": "2026-12-10T20:30:56.569Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "fac30a47eef4017c44c02ec643ebe7a1ec1f8757ea3518b90f37a27fdfde0826": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/3585b9f1-1ea6-4d31-be9e-5e3a80f6afe1/your-training-account-safely-budgets-mfa-and-the-cleanup-habit-slides.pdf",
+      "name": "your-training-account-safely-budgets-mfa-and-the-cleanup-habit-slides.pdf",
+      "at": "2026-12-10T20:30:57.610Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure"
+      ]
+    },
+    "a9bded0946a50802572f078cd55fed0f38dee907a35975e332a0ec1f008db1db": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/2907e11d-08a7-4bed-abca-dc2a5fb5b6bd/your-training-account-safely-budgets-mfa-and-the-cleanup-habit-lab.zip",
+      "name": "your-training-account-safely-budgets-mfa-and-the-cleanup-habit-lab.zip",
+      "at": "2026-12-10T20:30:57.874Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure"
+      ]
     }
   }
 }
