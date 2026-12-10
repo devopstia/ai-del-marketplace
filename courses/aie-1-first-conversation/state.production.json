@@ -183,6 +183,12 @@
       "assetId": "daadfda5-b129-4ee8-b12c-00a9cd002ba6",
       "name": "the-ai-words-youll-hear-in-plain-language.mp4",
       "at": "2026-12-08T19:51:22.696Z"
+    },
+    "2405f44cb4dbe44b664cf418df680d99a4b5056ce3685dae3468f70231302324": {
+      "kind": "video",
+      "assetId": "ce26aec9-5ef8-423e-930d-f009d29f54a5",
+      "name": "when-ai-is-confidently-wrong-check-before-you-trust.mp4",
+      "at": "2026-12-10T19:33:53.748Z"
     }
   },
   "courseId": "7a760ba0-46d8-4049-9d80-47ab715c37d5",
@@ -197,7 +203,8 @@
     "dce5731e-dce4-457f-9a5b-03a267991e25": "8cc0d356096c424caa676820752c532cf23dea612dc45bf5c6147d16261cae6a",
     "79722c97-5a8e-4a7f-9772-5ad323515323": "ce1c8eb1dcf498d98d3f86095cc8761fd755a96b79c5e55388e94e7f3557a1d6",
     "f160b90d-943e-4532-8a61-b9de4777d99b": "c25b13fca59b36b0fdbe2283446562b6b5c29127d82cda419016b1222257a387",
-    "daadfda5-b129-4ee8-b12c-00a9cd002ba6": "fa95825c4b05648ca38bc22962c67a83ab6ae9334cb10a43daf79e66ce7700f5"
+    "daadfda5-b129-4ee8-b12c-00a9cd002ba6": "fa95825c4b05648ca38bc22962c67a83ab6ae9334cb10a43daf79e66ce7700f5",
+    "ce26aec9-5ef8-423e-930d-f009d29f54a5": "c25b13fca59b36b0fdbe2283446562b6b5c29127d82cda419016b1222257a387"
   },
   "resources": {
     "32-aie-1-first-conversation/01-ai-in-your-day#slides": "4d227b924b5c8466b9f17e06fb793931ba0060070f3eee04b2b72a52e20d84d0",

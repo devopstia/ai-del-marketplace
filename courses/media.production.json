@@ -12734,6 +12734,16 @@
         "llmops-beginners"
       ],
       "status": "ready"
+    },
+    "2405f44cb4dbe44b664cf418df680d99a4b5056ce3685dae3468f70231302324": {
+      "kind": "video",
+      "assetId": "ce26aec9-5ef8-423e-930d-f009d29f54a5",
+      "name": "when-ai-is-confidently-wrong-check-before-you-trust.mp4",
+      "at": "2026-12-10T19:33:53.753Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "ready"
     }
   }
 }
