@@ -12851,9 +12851,30 @@
       "name": "three-skill-agents-fix-502s-crash-loops-and-full-disks.mp4",
       "at": "2026-12-10T20:32:17.978Z",
       "courses": [
-        "docker-masterclass"
+        "docker-masterclass",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
       ],
       "status": "ready"
+    },
+    "c5576792dfb3dd416f129858007e5c0de8038ffbe75f82a2402553536054f914": {
+      "kind": "video",
+      "assetId": "f32f1bf3-8a12-4203-ac10-f3b7040ce89c",
+      "name": "where-ai-fits-in-an-automation-summarise-classify-suggest.mp4",
+      "at": "2026-12-10T20:35:28.156Z",
+      "courses": [
+        "free-ai-automation"
+      ],
+      "status": "ready"
+    },
+    "caf0055444459aba9098d32c8276b76c3b9d4b21853518200aac4aa79e17fed2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/44871dcd-145d-4f03-a47f-e600aa4dacc2/resources/c45ca0a8-2650-466c-8776-d5456cac35d7/where-ai-fits-in-an-automation-summarise-classify-suggest-slides.pdf",
+      "name": "where-ai-fits-in-an-automation-summarise-classify-suggest-slides.pdf",
+      "at": "2026-12-10T20:35:29.055Z",
+      "courses": [
+        "free-ai-automation"
+      ]
     }
   }
 }

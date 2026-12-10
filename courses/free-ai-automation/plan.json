@@ -69,7 +69,7 @@
           "title": "Where AI fits in an automation: summarise, classify, suggest",
           "summary": "Adding an AI step safely, and where a human approves before anything changes.",
           "short": "AI steps",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "02-ai-foundations/10-tm10-agent-words",
