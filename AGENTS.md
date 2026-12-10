@@ -475,3 +475,13 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
 `docs/MANUAL_ENROLLMENT.md` · `docs/ROLES_AND_STUDIOS.md` · `docs/ACCESS_AND_REFUNDS.md` · `docs/AUTH.md` · **`docs/HANDOFF.md`** ·
 `docs/FINAL_REVIEW_2026-11-26.md` (latest audit + release) · `docs/AWS_COSTS.md` · `docs/STORAGE.md` · `docs/PAYMENTS.md` ·
 `docs/VIDEO_DELIVERY.md` · `docs/AI_LEARNING.md` · `docs/SEO.md` · `docs/TRUST.md` · `docs/CAREER_PATHS.md` · `docs/SUPPORT_SESSIONS_AND_AGENTS.md` · `docs/COURSE_STANDARD.md` · `docs/COURSE_PLATFORM_REFERENCE.md` · `docs/CERTIFICATES.md` · `docs/RECEIPTS.md` · `docs/SOCIAL_SHARING.md` · `docs/COMING_SOON.md` · `docs/IMPROVEMENTS.md` · `courses/` (HANDOVER, COURSE_STATUS, CONTENT_REQUESTS, QA_CHECKLIST, LESSONS_LEARNED). Local email inbox: http://127.0.0.1:8025.
+
+57. **Current-rules gate before any launch or release, reused lessons included** (owner 2026-12-10, PERMANENT, MANDATORY).
+    After the owner found early quiz reveals and mispronounced "AI" in AI Automation Explained on its launch day (old shared
+    lessons tm10 and s1, made before the quiz-reveal and pronunciation gates, were reused in a new course): no lesson is
+    released (planned → false) and no course is launched until EVERY lesson in it, including lessons reused from older
+    sources, has a QA PASS under the CURRENT gates: quiz-reveal (correct option neutral until after the pause, time to read,
+    then reveal + why), pronunciation (AI = "A-I", acronyms letter by letter, Whisper + listen) and the rest of the current
+    checklist. "New videos only" scopes never exempt a lesson in a live or launching course. Before a launch the upload agent
+    itself pulls frames from inside every quiz question window and checks the transcript of every lesson; a lesson that fails
+    blocks the launch until its targeted fix (rule 53) is uploaded. Live courses found failing get their fixes prioritised.
