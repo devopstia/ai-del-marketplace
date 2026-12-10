@@ -12844,6 +12844,16 @@
         "terraform-azure-beginners",
         "terraform-azure"
       ]
+    },
+    "9b20ecb64e7b902ebe2b4b71b3493aa8b26eb095f07c0cd085f4c32c76ad5d9a": {
+      "kind": "video",
+      "assetId": "d5c06661-7892-4353-99cd-62087a348f30",
+      "name": "three-skill-agents-fix-502s-crash-loops-and-full-disks.mp4",
+      "at": "2026-12-10T20:32:17.978Z",
+      "courses": [
+        "docker-masterclass"
+      ],
+      "status": "ready"
     }
   }
 }

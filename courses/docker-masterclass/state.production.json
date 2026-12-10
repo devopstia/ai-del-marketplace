@@ -137,6 +137,12 @@
       "assetId": "34a90826-6b1d-4c86-be1b-253a2efd3b2a",
       "name": "project-1-run-an-llm-chatbot-locally-with-ollama-then-switch-to-the-cloud-by-con.mp4",
       "at": "2026-12-09T02:22:24.818Z"
+    },
+    "9b20ecb64e7b902ebe2b4b71b3493aa8b26eb095f07c0cd085f4c32c76ad5d9a": {
+      "kind": "video",
+      "assetId": "d5c06661-7892-4353-99cd-62087a348f30",
+      "name": "three-skill-agents-fix-502s-crash-loops-and-full-disks.mp4",
+      "at": "2026-12-10T20:32:17.974Z"
     }
   },
   "courseId": "7d529a5e-6ee4-435f-9485-c7c545f2391a",
@@ -148,7 +154,8 @@
     "a1dfef14-4fda-4836-ade9-d69e37c83ba4": "f42b103d27b90b8350fa5f950e2ce98484d4b208b9e4c7849fde51116e1ae850",
     "34a90826-6b1d-4c86-be1b-253a2efd3b2a": "9512f43ce89bc866c4b776bfc88d8f01948bbc3b25e394751b196d392c12f45b",
     "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d",
-    "13456ad2-6e1d-4307-ad5b-99848c00226a": "37f4a6c93c721d06233a09d658d9255db587a9ad223c01396c260b2aae2e410a"
+    "13456ad2-6e1d-4307-ad5b-99848c00226a": "37f4a6c93c721d06233a09d658d9255db587a9ad223c01396c260b2aae2e410a",
+    "d5c06661-7892-4353-99cd-62087a348f30": "b68713feb4cfcc809f5b5392b3e25443adc579aba9f53c70244d94312690a9cf"
   },
   "resources": {
     "16-cloud-labs/01-cloud-cli-setup-live#slides": "bf032d97220aa144293c0658ab110e11a10f884040a87ea31fdb684d7a999aac",
