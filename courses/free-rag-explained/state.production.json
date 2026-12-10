@@ -79,6 +79,12 @@
       "assetId": "460769b5-1be3-4796-b9b9-ebba144544c0",
       "name": "continue-learning-ai-for-devops-on-aws-or-azure.mp4",
       "at": "2026-12-10T14:46:47.958Z"
+    },
+    "a9d6c0c29b54147968a82f13bac74b252d29cb1226362574cb86df3a7735700d": {
+      "kind": "video",
+      "assetId": "b3dde7f1-024a-4b96-b9a0-a511500ac28b",
+      "name": "rag-search-keyword-vector-hybrid-and-reranking.mp4",
+      "at": "2026-12-10T20:40:04.659Z"
     }
   },
   "courseId": "04c8a927-3766-4462-96ad-a67bbe14c30d",
@@ -96,7 +102,8 @@
     "fd899459-2caa-4a4c-84f1-32773e2345ae": "f0a553526f1c5f2d784658a1d739f90df2927164b0498b11d4fa2af4821f0e86",
     "fda29956-c40d-4cba-8d22-570982f3a259": "b7902241151a80d0daf79a5cd2f7baa8ec72ae300ebd8eab51c4a328909c2dbb",
     "c5af35ac-7fee-4c62-b45f-ef7900b4f173": "8b234dcb1f466949af9f851a39010ddcea8ff0b69d0bb8bebd186ac8720cfe81",
-    "460769b5-1be3-4796-b9b9-ebba144544c0": "f0a553526f1c5f2d784658a1d739f90df2927164b0498b11d4fa2af4821f0e86"
+    "460769b5-1be3-4796-b9b9-ebba144544c0": "f0a553526f1c5f2d784658a1d739f90df2927164b0498b11d4fa2af4821f0e86",
+    "b3dde7f1-024a-4b96-b9a0-a511500ac28b": "41d26fec561cf2b144dc63239466dcbfdf4388fb8ab9d0f584728a349aa414ba"
   },
   "resources": {
     "02-ai-foundations/05-tm5-answer-quality#slides": "dc174e86fd53665693fdbd6af4ac9b297be3ca855aa50f001a57ceddae77624e",

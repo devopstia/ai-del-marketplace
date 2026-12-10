@@ -12875,6 +12875,19 @@
       "courses": [
         "free-ai-automation"
       ]
+    },
+    "a9d6c0c29b54147968a82f13bac74b252d29cb1226362574cb86df3a7735700d": {
+      "kind": "video",
+      "assetId": "b3dde7f1-024a-4b96-b9a0-a511500ac28b",
+      "name": "rag-search-keyword-vector-hybrid-and-reranking.mp4",
+      "at": "2026-12-10T20:40:04.666Z",
+      "courses": [
+        "free-rag-explained",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "prep-aip-c01"
+      ],
+      "status": "ready"
     }
   }
 }
