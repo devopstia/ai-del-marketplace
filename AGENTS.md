@@ -444,6 +444,10 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     Review copies may still go to the owner's `DEL review` folder for information, never as a gate. Still the owner's word:
     launches, prices, deletions, new courses, items the owner explicitly put on hold, and rule 48 simplification/
     restructuring plans.
+56. **Technology Made Easy is not marketplace content** (owner 2026-12-10, PERMANENT). The owner's separate social brand
+    Technology Made Easy (`techmadeeasytv`; plans by Muse, built in ai-videos `projects/technology-made-easy/`, delivered to Dropbox
+    `AI-VIDEOS/social/technology-made-easy/`) is never uploaded to the marketplace, short or long, and never used as a course intro,
+    trailer, cover video or lesson (same as video AGENTS rules 65 and 70). The upload agent never reads that Dropbox folder.
 ## Known pitfalls
 - **Worktrees live in one folder** (owner 2026-12-08): `/home/tia/work/worktrees/marketplace/<name>` (e.g. `del-release` = main,
   `del-pricing-polish` = the owner's local stack), Insurance Hub in `/home/tia/work/worktrees/insurance-hub/`, the video review copy in
