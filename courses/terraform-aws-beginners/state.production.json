@@ -43,7 +43,8 @@
     "27-terraform-shared/10-tf-dependency-lock-file": "6861b2d6-d983-416b-8355-a3b6f7051b08",
     "27-terraform-shared/12-tf-input-variables-types-tfvars-files": "29eb5fe8-5216-4933-9f27-ad8502096b58",
     "27-terraform-shared/14-tf-string-number-bool-variables": "dfeddf81-d85e-44ac-bac4-a7b77459f6f4",
-    "100-beginner-courses/terraform-aws/99-continue-learning": "16b9adf7-0505-4e96-bdee-a111659d19dd"
+    "100-beginner-courses/terraform-aws/99-continue-learning": "16b9adf7-0505-4e96-bdee-a111659d19dd",
+    "27-terraform-shared/17-tf-outputs": "abcc44f6-ca01-4344-bca9-954e983f3cb2"
   },
   "articles": {},
   "files": {
@@ -88,7 +89,8 @@
     "414956a1-bc55-4f3e-aacb-d0fb406b42fd": "b6d1c45c63dbe2ccef3d60eeac9760b4a4bb63f5b96f0d9686e8eb29ba45b737",
     "7d1e1483-3c36-48a2-857a-7704a783d33a": "f960bec78538f70624ce3b671dd1fbb68ace2df2b55d3a90183cbb6bfdf864f2",
     "78f8d4ea-a590-4691-82da-4eadde294647": "7602074e5bbd0d97c4ed383d0e192fee30911315b1087d3666e7e0083b47fe16",
-    "bb0862a0-7084-4cfa-980b-358601a873f6": "ada8a907d6009c546e98402e4e9b714234c70b826b014335ee4bfe395fb5ec12"
+    "bb0862a0-7084-4cfa-980b-358601a873f6": "ada8a907d6009c546e98402e4e9b714234c70b826b014335ee4bfe395fb5ec12",
+    "96bd9e66-17d7-4fb5-a515-af8a883e960b": "f47936db194d52bd75ee2f698e102ddffd4c5435abca1b2ae4781896ca1429a4"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
@@ -111,7 +113,9 @@
     "27-terraform-shared/12-tf-input-variables-types-tfvars-files#labs": "5ed94d336d250b4b919c6eda066b8022220b7136d9d0f7b14c7265c708bdbfb2",
     "27-terraform-shared/14-tf-string-number-bool-variables#slides": "71fed8b2c551a164be5b3b933bdb186adcfdc0368b35a174899ccdb15293d702",
     "27-terraform-shared/14-tf-string-number-bool-variables#labs": "e4c8e69b655431856a8ac318588343a96a9a053332d051156bca18222a737e88",
-    "100-beginner-courses/terraform-aws/99-continue-learning#slides": "e4c6654b36380d421cd4c4517c71c043168f2df48cd776220c11a02904d6d70a"
+    "100-beginner-courses/terraform-aws/99-continue-learning#slides": "e4c6654b36380d421cd4c4517c71c043168f2df48cd776220c11a02904d6d70a",
+    "27-terraform-shared/17-tf-outputs#slides": "d89a78fcbedbcf9de81b1adac1344cabcc28d1207e3c097320561a1209239d68",
+    "27-terraform-shared/17-tf-outputs#labs": "6b9087541716a60dd45f663775db6d8b50e9b23440198a48928a7fde893d7485"
   },
   "quizFiles": {
     "27-terraform-shared/01-tf-click-ops-to-code": "8c894d8b9cbd511531bf852959d12e091722034c361e781de09f6226a66c4b71",
@@ -124,6 +128,7 @@
     "27-terraform-shared/10-tf-dependency-lock-file": "234e49ff08cef7947a4d7eb593b7d8328d2155d94a18de88aa9326fee0f62a97",
     "27-terraform-shared/12-tf-input-variables-types-tfvars-files": "4fdfb1666dd2c0fa5fe32e5b8c2f5187839e03086c5f4e069dc68f1ed92904c2",
     "27-terraform-shared/14-tf-string-number-bool-variables": "971e575a4d8fd267b553a547c95a50919b67ce02c8585f0ae659af5b247d138e",
-    "100-beginner-courses/terraform-aws/99-continue-learning": "b25bd926f9e3997cd1d8352294cb6058d89ec491dc5870681bb452f16a6077d8"
+    "100-beginner-courses/terraform-aws/99-continue-learning": "b25bd926f9e3997cd1d8352294cb6058d89ec491dc5870681bb452f16a6077d8",
+    "27-terraform-shared/17-tf-outputs": "99a24fc3ba45768c86d32cd0512782c6f63db36e38b58f1f81f0c7bc05b0d295"
   }
 }

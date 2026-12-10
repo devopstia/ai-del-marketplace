@@ -12385,6 +12385,83 @@
         "n8n-automation"
       ],
       "status": "processing"
+    },
+    "769de5d8d7be7c7ab027d101d8fb7aaeb0463f9f6bd66805f8ba5428744a2a43": {
+      "kind": "video",
+      "assetId": "96bd9e66-17d7-4fb5-a515-af8a883e960b",
+      "name": "outputs-share-results.mp4",
+      "at": "2026-12-10T14:43:39.174Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "d89a78fcbedbcf9de81b1adac1344cabcc28d1207e3c097320561a1209239d68": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/0d2e8520-7bca-418e-8f2a-5773bd74768a/outputs-share-results-slides.pdf",
+      "name": "outputs-share-results-slides.pdf",
+      "at": "2026-12-10T14:43:40.106Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
+      ]
+    },
+    "6b9087541716a60dd45f663775db6d8b50e9b23440198a48928a7fde893d7485": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/50b2a833-bf64-4a69-adbc-91dbbb7df10a/outputs-share-results-lab.zip",
+      "name": "outputs-share-results-lab.zip",
+      "at": "2026-12-10T14:43:40.399Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-azure-beginners"
+      ]
+    },
+    "d16ee08050f2a5c667f83ceaf817239874bd9218ab6090b490d518dc8cf2bfda": {
+      "kind": "video",
+      "assetId": "ffe8e0c4-9ff3-495d-a093-5802059ea167",
+      "name": "search-engine-chat-assistant-or-ai-search-the-difference.mp4",
+      "at": "2026-12-10T14:44:38.017Z",
+      "courses": [
+        "free-perplexity"
+      ],
+      "status": "ready"
+    },
+    "1ff17ab76af8eebc4a6db64c2ba21cc7eb9e5f0377c02b5cdc0b42e9eb4c8945": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4e880a27-1afb-4a96-8f7c-f43389a6033e/resources/0ec24646-d0f9-470a-b3ea-f1e00ba39a78/search-engine-chat-assistant-or-ai-search-the-difference-slides.pdf",
+      "name": "search-engine-chat-assistant-or-ai-search-the-difference-slides.pdf",
+      "at": "2026-12-10T14:44:39.015Z",
+      "courses": [
+        "free-perplexity"
+      ]
+    },
+    "9a584e87a4ae44163f938d687f400cffd2e7a9d8d12eddb7f4d63dc4953dc108": {
+      "kind": "video",
+      "assetId": "4389a659-1043-4ef1-ac6f-a0f70995b829",
+      "name": "key-vault-secrets-keys-and-certificates.mp4",
+      "at": "2026-12-10T14:45:30.581Z",
+      "courses": [
+        "devsecops-azure",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "f73d5e1a57e209d766270531b3a8c13f23f1a7234638395de952036e8fc6a16d": {
+      "kind": "video",
+      "assetId": "460769b5-1be3-4796-b9b9-ebba144544c0",
+      "name": "continue-learning-ai-for-devops-on-aws-or-azure.mp4",
+      "at": "2026-12-10T14:46:47.960Z",
+      "courses": [
+        "free-rag-explained"
+      ],
+      "status": "ready"
     }
   }
 }

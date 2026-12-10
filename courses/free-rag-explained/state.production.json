@@ -73,6 +73,12 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/04c8a927-3766-4462-96ad-a67bbe14c30d/resources/422ca4b1-d635-48e3-8716-4b427b644160/continue-learning-ai-for-devops-on-aws-or-azure-slides.pdf",
       "name": "continue-learning-ai-for-devops-on-aws-or-azure-slides.pdf",
       "at": "2026-12-08T05:51:05.585Z"
+    },
+    "f73d5e1a57e209d766270531b3a8c13f23f1a7234638395de952036e8fc6a16d": {
+      "kind": "video",
+      "assetId": "460769b5-1be3-4796-b9b9-ebba144544c0",
+      "name": "continue-learning-ai-for-devops-on-aws-or-azure.mp4",
+      "at": "2026-12-10T14:46:47.958Z"
     }
   },
   "courseId": "04c8a927-3766-4462-96ad-a67bbe14c30d",
@@ -89,7 +95,8 @@
     "fc8864ad-9940-412b-b28c-9939100829cf": "dc3b299c541aa07f42a1e90eae98dabbaea56af237530ed8aa8838fd38f356af",
     "fd899459-2caa-4a4c-84f1-32773e2345ae": "f0a553526f1c5f2d784658a1d739f90df2927164b0498b11d4fa2af4821f0e86",
     "fda29956-c40d-4cba-8d22-570982f3a259": "b7902241151a80d0daf79a5cd2f7baa8ec72ae300ebd8eab51c4a328909c2dbb",
-    "c5af35ac-7fee-4c62-b45f-ef7900b4f173": "8b234dcb1f466949af9f851a39010ddcea8ff0b69d0bb8bebd186ac8720cfe81"
+    "c5af35ac-7fee-4c62-b45f-ef7900b4f173": "8b234dcb1f466949af9f851a39010ddcea8ff0b69d0bb8bebd186ac8720cfe81",
+    "460769b5-1be3-4796-b9b9-ebba144544c0": "f0a553526f1c5f2d784658a1d739f90df2927164b0498b11d4fa2af4821f0e86"
   },
   "resources": {
     "02-ai-foundations/05-tm5-answer-quality#slides": "dc174e86fd53665693fdbd6af4ac9b297be3ca855aa50f001a57ceddae77624e",

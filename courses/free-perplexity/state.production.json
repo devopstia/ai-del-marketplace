@@ -14,8 +14,32 @@
     "94-free-perplexity/07-fpx-comet-browser": "e93a5f1b-d1f4-4ccd-9169-029fbf87ffdd",
     "94-free-perplexity/99-fpx-continue-learning": "b5be0de3-bc39-47f4-b019-53381d08e8a4"
   },
-  "quizzes": {},
+  "quizzes": {
+    "94-free-perplexity/01-fpx-search-vs-chat": "a2f1851b-ecf8-4872-818e-8cebb68ba171"
+  },
   "articles": {},
-  "files": {},
-  "courseId": "4e880a27-1afb-4a96-8f7c-f43389a6033e"
+  "files": {
+    "d16ee08050f2a5c667f83ceaf817239874bd9218ab6090b490d518dc8cf2bfda": {
+      "kind": "video",
+      "assetId": "ffe8e0c4-9ff3-495d-a093-5802059ea167",
+      "name": "search-engine-chat-assistant-or-ai-search-the-difference.mp4",
+      "at": "2026-12-10T14:44:38.012Z"
+    },
+    "1ff17ab76af8eebc4a6db64c2ba21cc7eb9e5f0377c02b5cdc0b42e9eb4c8945": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4e880a27-1afb-4a96-8f7c-f43389a6033e/resources/0ec24646-d0f9-470a-b3ea-f1e00ba39a78/search-engine-chat-assistant-or-ai-search-the-difference-slides.pdf",
+      "name": "search-engine-chat-assistant-or-ai-search-the-difference-slides.pdf",
+      "at": "2026-12-10T14:44:39.010Z"
+    }
+  },
+  "courseId": "4e880a27-1afb-4a96-8f7c-f43389a6033e",
+  "captions": {
+    "ffe8e0c4-9ff3-495d-a093-5802059ea167": "0c93966b781e9e43e51b22ade5dd7fa37e93702fb43ea8f3e6124fe6da859cbd"
+  },
+  "resources": {
+    "94-free-perplexity/01-fpx-search-vs-chat#slides": "1ff17ab76af8eebc4a6db64c2ba21cc7eb9e5f0377c02b5cdc0b42e9eb4c8945"
+  },
+  "quizFiles": {
+    "94-free-perplexity/01-fpx-search-vs-chat": "0bb7ceec7c5464a44f13da22e90698a192eed94a97c0c25d01bbb851fcc8a414"
+  }
 }

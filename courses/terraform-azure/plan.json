@@ -222,7 +222,7 @@
           "folder": "27-terraform-shared/17-tf-outputs",
           "title": "Outputs: share results",
           "summary": "Declare outputs, read them with terraform output (-raw, -json) and mark an output sensitive.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "27-terraform-shared/18-tf-variable-validation-sensitive-values",

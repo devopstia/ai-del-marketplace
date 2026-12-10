@@ -142,7 +142,8 @@
     "29-terraform-aws/03-tfa-providers-version-constraints": "0915856c-56ee-428e-b3ca-0cad39eed7ce",
     "27-terraform-shared/12-tf-input-variables-types-tfvars-files": "3ea60ff0-2b17-4916-a415-a918d5121d2e",
     "27-terraform-shared/14-tf-string-number-bool-variables": "ef4f96db-ecfc-4896-aecf-3149ebd89d03",
-    "27-terraform-shared/11-tf-interpolation-format-function": "aad46861-4f5c-4264-87b6-eed2e33e086b"
+    "27-terraform-shared/11-tf-interpolation-format-function": "aad46861-4f5c-4264-87b6-eed2e33e086b",
+    "27-terraform-shared/17-tf-outputs": "e866926d-7bb0-49d4-9a76-568a7357bc4a"
   },
   "articles": {},
   "files": {
@@ -529,6 +530,24 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/5c814461-5996-40ce-8b8d-f3c901c4515d/interpolation-and-the-format-function-lab.zip",
       "name": "interpolation-and-the-format-function-lab.zip",
       "at": "2026-12-09T11:02:34.408Z"
+    },
+    "769de5d8d7be7c7ab027d101d8fb7aaeb0463f9f6bd66805f8ba5428744a2a43": {
+      "kind": "video",
+      "assetId": "96bd9e66-17d7-4fb5-a515-af8a883e960b",
+      "name": "outputs-share-results.mp4",
+      "at": "2026-12-10T14:43:39.167Z"
+    },
+    "d89a78fcbedbcf9de81b1adac1344cabcc28d1207e3c097320561a1209239d68": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/0d2e8520-7bca-418e-8f2a-5773bd74768a/outputs-share-results-slides.pdf",
+      "name": "outputs-share-results-slides.pdf",
+      "at": "2026-12-10T14:43:40.102Z"
+    },
+    "6b9087541716a60dd45f663775db6d8b50e9b23440198a48928a7fde893d7485": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/50b2a833-bf64-4a69-adbc-91dbbb7df10a/outputs-share-results-lab.zip",
+      "name": "outputs-share-results-lab.zip",
+      "at": "2026-12-10T14:43:40.393Z"
     }
   },
   "courseId": "133e7748-a408-4985-99f9-e4c2e1e39464",
@@ -553,7 +572,8 @@
     "414956a1-bc55-4f3e-aacb-d0fb406b42fd": "b6d1c45c63dbe2ccef3d60eeac9760b4a4bb63f5b96f0d9686e8eb29ba45b737",
     "7d1e1483-3c36-48a2-857a-7704a783d33a": "f960bec78538f70624ce3b671dd1fbb68ace2df2b55d3a90183cbb6bfdf864f2",
     "2f30ccde-b6b0-4324-a20f-c74b03090f61": "7c7842eba0503e2a3348f563eb8ecb57ed2768f83ba8eaa7c99f89cdc40f9684",
-    "78f8d4ea-a590-4691-82da-4eadde294647": "7602074e5bbd0d97c4ed383d0e192fee30911315b1087d3666e7e0083b47fe16"
+    "78f8d4ea-a590-4691-82da-4eadde294647": "7602074e5bbd0d97c4ed383d0e192fee30911315b1087d3666e7e0083b47fe16",
+    "96bd9e66-17d7-4fb5-a515-af8a883e960b": "f47936db194d52bd75ee2f698e102ddffd4c5435abca1b2ae4781896ca1429a4"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
@@ -585,7 +605,9 @@
     "27-terraform-shared/14-tf-string-number-bool-variables#slides": "71fed8b2c551a164be5b3b933bdb186adcfdc0368b35a174899ccdb15293d702",
     "27-terraform-shared/14-tf-string-number-bool-variables#labs": "e4c8e69b655431856a8ac318588343a96a9a053332d051156bca18222a737e88",
     "27-terraform-shared/11-tf-interpolation-format-function#slides": "5f40e77b700345689ddbf097cddf88d6d49b825ae3f83cd302a466246569c516",
-    "27-terraform-shared/11-tf-interpolation-format-function#labs": "749b8ceb396cbb40c8172f2f327dfde449fe242f34a91186c67736795bd12805"
+    "27-terraform-shared/11-tf-interpolation-format-function#labs": "749b8ceb396cbb40c8172f2f327dfde449fe242f34a91186c67736795bd12805",
+    "27-terraform-shared/17-tf-outputs#slides": "d89a78fcbedbcf9de81b1adac1344cabcc28d1207e3c097320561a1209239d68",
+    "27-terraform-shared/17-tf-outputs#labs": "6b9087541716a60dd45f663775db6d8b50e9b23440198a48928a7fde893d7485"
   },
   "quizFiles": {
     "27-terraform-shared/01-tf-click-ops-to-code": "8c894d8b9cbd511531bf852959d12e091722034c361e781de09f6226a66c4b71",
@@ -602,6 +624,7 @@
     "29-terraform-aws/03-tfa-providers-version-constraints": "3b1d13da17708c53c6ce48b6e5232e4ce929a3708cc54767866697d2a79f325a",
     "27-terraform-shared/12-tf-input-variables-types-tfvars-files": "4fdfb1666dd2c0fa5fe32e5b8c2f5187839e03086c5f4e069dc68f1ed92904c2",
     "27-terraform-shared/14-tf-string-number-bool-variables": "971e575a4d8fd267b553a547c95a50919b67ce02c8585f0ae659af5b247d138e",
-    "27-terraform-shared/11-tf-interpolation-format-function": "2bf717ddd134ac5db8f09ae289369d30d5da65df2e8c317b01717d9868fb3cd3"
+    "27-terraform-shared/11-tf-interpolation-format-function": "2bf717ddd134ac5db8f09ae289369d30d5da65df2e8c317b01717d9868fb3cd3",
+    "27-terraform-shared/17-tf-outputs": "99a24fc3ba45768c86d32cd0512782c6f63db36e38b58f1f81f0c7bc05b0d295"
   }
 }

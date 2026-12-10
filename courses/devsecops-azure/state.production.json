@@ -442,6 +442,12 @@
       "assetId": "43d7d910-3b3f-4dad-9864-1856010fe664",
       "name": "what-to-enable-when-and-what-it-costs.mp4",
       "at": "2026-12-09T07:59:31.791Z"
+    },
+    "9a584e87a4ae44163f938d687f400cffd2e7a9d8d12eddb7f4d63dc4953dc108": {
+      "kind": "video",
+      "assetId": "4389a659-1043-4ef1-ac6f-a0f70995b829",
+      "name": "key-vault-secrets-keys-and-certificates.mp4",
+      "at": "2026-12-10T14:45:30.574Z"
     }
   },
   "courseId": "fe5d55e9-e7d8-4db2-96ae-cad7b39a56c1",
@@ -565,7 +571,8 @@
     "1f596683-e758-473d-b6d3-96ef19d7fbf6": "c9c173aa096c4726441b27c78ec65e2809e5d540d5f54af318b4c5a09418b32d",
     "2f42b391-f1e4-4081-a4aa-0a3bcf804041": "4d04f372dfe9a8232e1b89a0fe885830c7f1deba5426868d26f16f66a79d60fd",
     "3aca6539-3f2d-4ca3-b173-5c6784f915ed": "c01eb4bc2a589213a74c9a3a44b3aaaa219a003a85760e93cc873d1e206d7ffe",
-    "72c2aa29-69cb-4b4b-b69b-ece5bff165fb": "b8f53ea38878e0120323740303b29e15a3a76a1587aec1075510c36d2ded42c3"
+    "72c2aa29-69cb-4b4b-b69b-ece5bff165fb": "b8f53ea38878e0120323740303b29e15a3a76a1587aec1075510c36d2ded42c3",
+    "4389a659-1043-4ef1-ac6f-a0f70995b829": "04c69f5cc63d6dac64ee1dfbb2c44ad341f612bd25299982c5da4f150ed8d099"
   },
   "resources": {
     "16-cloud-labs/09-k8s-doctor-live#slides": "4d89198e72f22c16b5fa599048181a6315fd62a5f64b96b309d7d53bfc01a2c6",
