@@ -448,6 +448,9 @@ S3/MinIO · Stripe · Mux. Local: `./scripts/make-env.sh && docker compose up -d
     Technology Made Easy (`techmadeeasytv`; plans by Muse, built in ai-videos `projects/technology-made-easy/`, delivered to Dropbox
     `AI-VIDEOS/technology-made-easy/`) is never uploaded to the marketplace, short or long, and never used as a course intro,
     trailer, cover video or lesson (same as video AGENTS rules 65 and 70). The upload agent never reads that Dropbox folder.
+    Its communication with Muse (the owner's social media assistant) runs only through the Drive folder "Technology Made Easy ›
+    09 Muse and Claude Communication" by the protocol in ai-videos `projects/technology-made-easy/MUSE_CHANNEL.md`; marketplace
+    agents do not write there.
 ## Known pitfalls
 - **Worktrees live in one folder** (owner 2026-12-08): `/home/tia/work/worktrees/marketplace/<name>` (e.g. `del-release` = main,
   `del-pricing-polish` = the owner's local stack), Insurance Hub in `/home/tia/work/worktrees/insurance-hub/`, the video review copy in
