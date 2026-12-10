@@ -19,7 +19,8 @@
     "18-automation-n8n/08-nt2-automation-chatops-words": "85ff7906-7667-4ab5-8b0c-b3fa186c3769",
     "18-automation-n8n/01-n1-n8n-mattermost-explained": "42cc4f58-95a3-4c63-b83d-b32fb7ecf18d",
     "02-ai-foundations/10-tm10-agent-words": "7de3b64b-6a52-44cc-b689-d56a9a436a8b",
-    "05-agents-rag-ideas/20-s1-skill-based-agents": "e847e4cc-ec79-4b91-8e29-62d7bcd90129"
+    "05-agents-rag-ideas/20-s1-skill-based-agents": "e847e4cc-ec79-4b91-8e29-62d7bcd90129",
+    "91-free-ai-automation/01-fau-workflows-vs-agents": "1ef8111b-c111-4277-8ce4-9441f559d73f"
   },
   "articles": {},
   "files": {
@@ -40,6 +41,18 @@
       "assetId": "8c82f44f-7612-4a03-b21d-5e2376f17a99",
       "name": "how-n8n-and-mattermost-work-together-for-devops.mp4",
       "at": "2026-12-09T02:50:31.136Z"
+    },
+    "b68fc52c0ed2a4e3f66a138796c97ea460854756467f9f70787fd7b6ee79887c": {
+      "kind": "video",
+      "assetId": "04237527-89b5-4b0d-b9fc-4bd8f6115d6a",
+      "name": "ai-workflows-vs-ai-agents-fixed-steps-or-an-ai-that-decides.mp4",
+      "at": "2026-12-10T19:14:14.512Z"
+    },
+    "ce5108d456ae2fb80c5e05514e4c6f45133537a3e483a80e8a64171171cb05d6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/44871dcd-145d-4f03-a47f-e600aa4dacc2/resources/88a64902-d1b5-48f2-9b70-5ce5c7f3eec2/ai-workflows-vs-ai-agents-fixed-steps-or-an-ai-that-decides-slides.pdf",
+      "name": "ai-workflows-vs-ai-agents-fixed-steps-or-an-ai-that-decides-slides.pdf",
+      "at": "2026-12-10T19:14:15.509Z"
     }
   },
   "courseId": "44871dcd-145d-4f03-a47f-e600aa4dacc2",
@@ -50,7 +63,8 @@
     "37d92889-5ef4-4500-b120-f7db262fcd3d": "8c6bf7418f855db35e0c0dc0b4b9d7d6057a6f73cfcf325eed845aec0d59324d",
     "a6cc2b7b-a49b-43ac-b42c-61320af0455c": "928e8bb4640932590746cea9e104308755d0bd7d7bad018ab90002d655f1ee78",
     "8c82f44f-7612-4a03-b21d-5e2376f17a99": "5b3daa6acd1b911be45e9de9120a267ea9f6c778193b54481c908831b9dffc3d",
-    "e843e2b4-726d-4328-aa79-8aad82cbddea": "748ed577a2d041358203931ec0f340e6779f69588bfb0a18687c47a443e27dce"
+    "e843e2b4-726d-4328-aa79-8aad82cbddea": "748ed577a2d041358203931ec0f340e6779f69588bfb0a18687c47a443e27dce",
+    "04237527-89b5-4b0d-b9fc-4bd8f6115d6a": "56fa81526a2c6e85bebae76efe3aa2571cbf867e096530ce50849ef5a025a32a"
   },
   "resources": {
     "18-automation-n8n/05-nt1-n8n-words#slides": "8eab41adbc9b2f15a96589de73b086ac14bac637af067e5c275b02818624ff45",
@@ -58,13 +72,15 @@
     "18-automation-n8n/01-n1-n8n-mattermost-explained#slides": "a427dae1d6ddf632f0d7f74f886079599b97313bbff64d9b5b3cc38b35ea13de",
     "18-automation-n8n/01-n1-n8n-mattermost-explained#labs": "b648c562fe50ee561c812d0bc74fd1028d5ce0f6080f4b8cd3285341455efbc1",
     "02-ai-foundations/10-tm10-agent-words#slides": "8d59395c83d17bc058992db030e6d7fcfc62071ffb1f2aae4cd965970af7f2cc",
-    "05-agents-rag-ideas/20-s1-skill-based-agents#slides": "b4d99cf367a08b452e3b17c5d7e6997cceb5410eccf88c52b23d0c05e7c7602b"
+    "05-agents-rag-ideas/20-s1-skill-based-agents#slides": "b4d99cf367a08b452e3b17c5d7e6997cceb5410eccf88c52b23d0c05e7c7602b",
+    "91-free-ai-automation/01-fau-workflows-vs-agents#slides": "ce5108d456ae2fb80c5e05514e4c6f45133537a3e483a80e8a64171171cb05d6"
   },
   "quizFiles": {
     "18-automation-n8n/05-nt1-n8n-words": "64272a1b216561938d5371fb94afd68f1be27bd9e7d4b427ff0b0086e6372281",
     "18-automation-n8n/08-nt2-automation-chatops-words": "07d9c3878bff92fc0d775a45d00f178af254768d12e7e06960e056065ab3c44b",
     "18-automation-n8n/01-n1-n8n-mattermost-explained": "9439ce2384c0656abdceafa2132bd99665439324d73205dfe1efa8dfabf3d318",
     "02-ai-foundations/10-tm10-agent-words": "1783ff9859d4c1842cdb45c8d897009b57f385b0303270b0228e430573aef778",
-    "05-agents-rag-ideas/20-s1-skill-based-agents": "04f1dcb0f1aa88b5b9b24b4257aeada1432020ba03d0a5c6e1a4b7c6964b37a5"
+    "05-agents-rag-ideas/20-s1-skill-based-agents": "04f1dcb0f1aa88b5b9b24b4257aeada1432020ba03d0a5c6e1a4b7c6964b37a5",
+    "91-free-ai-automation/01-fau-workflows-vs-agents": "b4da21a450b4e9d07e5b67c9a5e78ae0ff8d0e7b1507b674d62d3276374fc0e0"
   }
 }

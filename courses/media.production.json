@@ -12694,6 +12694,25 @@
         "free-ai-in-production"
       ],
       "status": "ready"
+    },
+    "b68fc52c0ed2a4e3f66a138796c97ea460854756467f9f70787fd7b6ee79887c": {
+      "kind": "video",
+      "assetId": "04237527-89b5-4b0d-b9fc-4bd8f6115d6a",
+      "name": "ai-workflows-vs-ai-agents-fixed-steps-or-an-ai-that-decides.mp4",
+      "at": "2026-12-10T19:14:14.517Z",
+      "courses": [
+        "free-ai-automation"
+      ],
+      "status": "ready"
+    },
+    "ce5108d456ae2fb80c5e05514e4c6f45133537a3e483a80e8a64171171cb05d6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/44871dcd-145d-4f03-a47f-e600aa4dacc2/resources/88a64902-d1b5-48f2-9b70-5ce5c7f3eec2/ai-workflows-vs-ai-agents-fixed-steps-or-an-ai-that-decides-slides.pdf",
+      "name": "ai-workflows-vs-ai-agents-fixed-steps-or-an-ai-that-decides-slides.pdf",
+      "at": "2026-12-10T19:14:15.514Z",
+      "courses": [
+        "free-ai-automation"
+      ]
     }
   }
 }

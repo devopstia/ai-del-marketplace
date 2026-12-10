@@ -45,7 +45,7 @@
           "title": "AI workflows vs AI agents: fixed steps or an AI that decides",
           "summary": "The same task done both ways, and how to choose.",
           "short": "Workflows vs agents",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "18-automation-n8n/05-nt1-n8n-words",
