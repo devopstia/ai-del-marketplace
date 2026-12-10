@@ -122,6 +122,12 @@
       "assetId": "938e5bd3-dac8-407a-82a1-72bdc6b8d659",
       "name": "copy-paste-and-screenshots-on-a-computer-and-a-phone.mp4",
       "at": "2026-12-10T15:08:10.909Z"
+    },
+    "532125ca2987d61d87993d2be8f9488dc500b87672d3a4b9c58d89f44c866d01": {
+      "kind": "video",
+      "assetId": "d7c91a9d-3abf-41cb-a734-34b206af5af6",
+      "name": "downloads-and-files-where-they-go-and-how-to-open-a-pdf.mp4",
+      "at": "2026-12-10T15:32:30.055Z"
     }
   },
   "courseId": "334dbff3-bce9-4dc8-9260-cf0d2734ce5b",
@@ -132,7 +138,8 @@
     "e9f432d5-9b63-4637-9315-285ebd7cedf9": "1e209b8d4b05072ccb4b777ef03dded78bbf9689b84a8af8150ddbe906e071f3",
     "a0214105-0ef6-4ee5-bbaa-f6b43f9d563b": "1d2b729d798dbea0ce0be1350f14cb3191d6a8447723b63b5c1331832eb8be6c",
     "dcca9d02-f855-4150-86e1-4408ec744981": "b7b87f106c26141d8952f15c86ca7c0da3557cd5b7f23305eaab04a604b9b383",
-    "938e5bd3-dac8-407a-82a1-72bdc6b8d659": "1d2b729d798dbea0ce0be1350f14cb3191d6a8447723b63b5c1331832eb8be6c"
+    "938e5bd3-dac8-407a-82a1-72bdc6b8d659": "1d2b729d798dbea0ce0be1350f14cb3191d6a8447723b63b5c1331832eb8be6c",
+    "d7c91a9d-3abf-41cb-a734-34b206af5af6": "b7b87f106c26141d8952f15c86ca7c0da3557cd5b7f23305eaab04a604b9b383"
   },
   "resources": {
     "31-aie-0-computer-basics/01-your-screen-mouse-keyboard#slides": "07505a9198054d75d51985d6fb7f5e8a956cb5d42834458f4a800c84d2755ea3",

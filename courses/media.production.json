@@ -12472,6 +12472,16 @@
         "aie-0-computer-basics"
       ],
       "status": "ready"
+    },
+    "532125ca2987d61d87993d2be8f9488dc500b87672d3a4b9c58d89f44c866d01": {
+      "kind": "video",
+      "assetId": "d7c91a9d-3abf-41cb-a734-34b206af5af6",
+      "name": "downloads-and-files-where-they-go-and-how-to-open-a-pdf.mp4",
+      "at": "2026-12-10T15:32:30.061Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ],
+      "status": "ready"
     }
   }
 }
