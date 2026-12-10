@@ -673,6 +673,12 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/4538634d-65f6-4b4a-9670-4aa6b97dc83e/set-up-the-lab-docker-ollama-langfuse-prometheus-and-grafana-lab.zip",
       "name": "set-up-the-lab-docker-ollama-langfuse-prometheus-and-grafana-lab.zip",
       "at": "2026-12-09T19:33:58.407Z"
+    },
+    "e667593b013036064f1e78e3dd659240336fbbe30ef3cb2e616682a1d608421a": {
+      "kind": "video",
+      "assetId": "4ab73bde-7425-4a2d-a516-a01375daa072",
+      "name": "serving-models-kserve-managed-endpoints-and-when-to-use-which.mp4",
+      "at": "2026-12-10T19:23:53.074Z"
     }
   },
   "courseId": "467611f7-2202-4cc3-a8a5-af697b9acd4f",
@@ -746,7 +752,8 @@
     "4c1a8f7f-33ae-4609-9c1b-f821f6667bc1": "9a00724fdf49ca517c520c7b1ae9620b6faf18137c1177da4bb0d05510608dd3",
     "a07df404-ec0d-4ead-bbd0-fa921dbdf3fe": "2a336d0c1ea80f58198d648c5ddfc3703710c5b757c6f4e390440cf96ddf56c5",
     "b6a29ae0-d24f-4238-82a3-6fb88d4e0e8b": "cdd96b8eed1e9630cf2915ad3d9b4a7235684855fc3e6db00874083ead969231",
-    "18ab83f8-8363-49ab-9d90-d44682627ffe": "f67e8d5166e1f3eb45ad0eb9f544e17d023639a556806aa3471a2d7a7edfb324"
+    "18ab83f8-8363-49ab-9d90-d44682627ffe": "f67e8d5166e1f3eb45ad0eb9f544e17d023639a556806aa3471a2d7a7edfb324",
+    "4ab73bde-7425-4a2d-a516-a01375daa072": "4d1d08c12d0dcbabe88a26c533c6dbf8b4cfbe049677e634de96957c9c0aab42"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",

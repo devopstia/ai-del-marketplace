@@ -12713,6 +12713,27 @@
       "courses": [
         "free-ai-automation"
       ]
+    },
+    "e667593b013036064f1e78e3dd659240336fbbe30ef3cb2e616682a1d608421a": {
+      "kind": "video",
+      "assetId": "4ab73bde-7425-4a2d-a516-a01375daa072",
+      "name": "serving-models-kserve-managed-endpoints-and-when-to-use-which.mp4",
+      "at": "2026-12-10T19:23:53.080Z",
+      "courses": [
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "76c5a83e284b44081ee0ce99dae3efecafec66fcfa7797602c2a9c60d1a0cf16": {
+      "kind": "video",
+      "assetId": "5823c567-272e-4afa-a7ca-fa7e03778ddf",
+      "name": "continue-learning-ai-powered-llmops-agentops-and-aiops-on-aws-run-ai-systems-in-.mp4",
+      "at": "2026-12-10T19:25:02.385Z",
+      "courses": [
+        "llmops-beginners"
+      ],
+      "status": "ready"
     }
   }
 }

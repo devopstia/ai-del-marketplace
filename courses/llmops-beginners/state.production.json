@@ -68,6 +68,12 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/f4dbf7ae-086f-466b-a5d7-a1ccf0d97b93/continue-learning-ai-powered-llmops-agentops-and-aiops-on-aws-run-ai-systems-in--slides.pdf",
       "name": "continue-learning-ai-powered-llmops-agentops-and-aiops-on-aws-run-ai-systems-in--slides.pdf",
       "at": "2026-12-08T20:59:05.781Z"
+    },
+    "76c5a83e284b44081ee0ce99dae3efecafec66fcfa7797602c2a9c60d1a0cf16": {
+      "kind": "video",
+      "assetId": "5823c567-272e-4afa-a7ca-fa7e03778ddf",
+      "name": "continue-learning-ai-powered-llmops-agentops-and-aiops-on-aws-run-ai-systems-in-.mp4",
+      "at": "2026-12-10T19:25:02.379Z"
     }
   },
   "courseId": "a86c91da-0e51-4cbe-b1d4-d4178160a610",
@@ -97,7 +103,8 @@
     "2b651197-6dc0-4619-bd04-5af8c2df8913": "1d0fdd089446f17b0e66e4196c428aa9803b0834a1724ec905baf86f8af47061",
     "e7df8f9d-fdf6-437c-832b-5c1e69c9139e": "c3fb762835bfd8f8d6af5855eb35e1a5e1ca4d5d9176e2f908ad4271655e89d2",
     "a07df404-ec0d-4ead-bbd0-fa921dbdf3fe": "2a336d0c1ea80f58198d648c5ddfc3703710c5b757c6f4e390440cf96ddf56c5",
-    "b6a29ae0-d24f-4238-82a3-6fb88d4e0e8b": "cdd96b8eed1e9630cf2915ad3d9b4a7235684855fc3e6db00874083ead969231"
+    "b6a29ae0-d24f-4238-82a3-6fb88d4e0e8b": "cdd96b8eed1e9630cf2915ad3d9b4a7235684855fc3e6db00874083ead969231",
+    "5823c567-272e-4afa-a7ca-fa7e03778ddf": "7556e113f7c053886d3b40b777b2903cee69eb1b8cfb23bb01fd206bd80ecb86"
   },
   "resources": {
     "43-aiops-shared/04-aio-working-safely#slides": "f0e0d91ec621210b04ff4410704611cd50975712342127c28042944b8d2bbb3c",
