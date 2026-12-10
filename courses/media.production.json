@@ -12542,6 +12542,16 @@
         "free-agents-mcp"
       ],
       "status": "ready"
+    },
+    "2e0bfeb592c46209d704ab77bc1855480476e51b356fafb7add6fc7099cecef1": {
+      "kind": "video",
+      "assetId": "2b1438b8-8b11-4bff-a0d1-0c7eb4be39ab",
+      "name": "how-models-are-trained-and-fine-tuned.mp4",
+      "at": "2026-12-10T18:18:03.033Z",
+      "courses": [
+        "free-how-ai-works"
+      ],
+      "status": "ready"
     }
   }
 }
