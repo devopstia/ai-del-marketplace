@@ -12919,6 +12919,19 @@
       "courses": [
         "free-ai-automation"
       ]
+    },
+    "a427c203a80e204b14cb13eae3c4ca307f40b73c4911d9b26494f61f9473709c": {
+      "kind": "video",
+      "assetId": "81be2ded-44e6-4967-9bb8-1ae80084b7a3",
+      "name": "devops-mlops-llmops-rag-and-agentic-ai-sorted.mp4",
+      "at": "2026-12-10T21:01:57.128Z",
+      "courses": [
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
     }
   }
 }
