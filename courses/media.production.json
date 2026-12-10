@@ -12948,6 +12948,23 @@
         "prep-ai-901"
       ],
       "status": "ready"
+    },
+    "d0bbd216776e4808c311f5e29ea52ae644e8fd4d8121cab097527b719f14075f": {
+      "kind": "video",
+      "assetId": "12e987d5-c634-4707-baa3-c56ba15d2b79",
+      "name": "prompts-tokens-context-windows-and-temperature.mp4",
+      "at": "2026-12-10T21:37:52.723Z",
+      "courses": [
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "free-how-ai-works",
+        "free-prompt-starter",
+        "intro-ai-for-devops",
+        "prep-ai-901"
+      ],
+      "status": "ready"
     }
   }
 }
