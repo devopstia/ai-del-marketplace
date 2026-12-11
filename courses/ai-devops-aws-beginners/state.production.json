@@ -139,6 +139,30 @@
       "assetId": "12e987d5-c634-4707-baa3-c56ba15d2b79",
       "name": "prompts-tokens-context-windows-and-temperature.mp4",
       "at": "2026-12-10T21:37:52.718Z"
+    },
+    "7bb91c268c0f2fe803373d7bcc8bcd59a490792debe2c735814f011a62e8f4eb": {
+      "kind": "video",
+      "assetId": "b8d1294f-a980-4a26-90e5-19fc643f2eae",
+      "name": "devops-mlops-llmops-rag-and-agentic-ai-sorted.mp4",
+      "at": "2026-12-11T03:33:02.530Z"
+    },
+    "b17b2be9c2870112bd21d19db5aada4d3ee2f8aac1d33ce0fe728e9e3c9f4c0f": {
+      "kind": "video",
+      "assetId": "6ae5ea11-8e68-482c-ab6d-e30098815f87",
+      "name": "models-parameters-training-inference-and-model-cards.mp4",
+      "at": "2026-12-11T03:33:11.257Z"
+    },
+    "a18f415b2846129a66ad7176a3109d33296160ce5c41170cc505ec823225924b": {
+      "kind": "video",
+      "assetId": "c05525bb-0ba7-4054-a9aa-a56967014c26",
+      "name": "hallucinations-grounding-and-judging-ai-answers.mp4",
+      "at": "2026-12-11T03:33:20.244Z"
+    },
+    "3b48f53ba89eb1f09ca7ec27d93b217bf11e5e57b5c39481a71005a33f371c95": {
+      "kind": "video",
+      "assetId": "13a804e4-f82d-468e-ad1c-3ab298d86c4f",
+      "name": "running-models-gpus-vram-quantisation-and-licences.mp4",
+      "at": "2026-12-11T03:33:29.112Z"
     }
   },
   "courseId": "e6ffc281-86a0-490e-b1af-f513629ff721",
@@ -173,7 +197,11 @@
     "59ed616e-72b3-47bd-9775-738551b6a714": "468d12df54138e993d66cff49cf274f37b21d744459c81f2733bad8cb623f797",
     "81be2ded-44e6-4967-9bb8-1ae80084b7a3": "30ec6727f47edba7f8c46105f3b317d12cf4839e8d4833983df985c9d15808db",
     "1f069f1d-2031-429f-be85-40d635189337": "8c512ce6bb824c1f9460a83edb79900896c858c7e38713e4dd3a8fea445b3949",
-    "12e987d5-c634-4707-baa3-c56ba15d2b79": "f3f6c16afabf72c0232b69ae53892913782c9cd0294028c44c76c75c4c6cc648"
+    "12e987d5-c634-4707-baa3-c56ba15d2b79": "f3f6c16afabf72c0232b69ae53892913782c9cd0294028c44c76c75c4c6cc648",
+    "b8d1294f-a980-4a26-90e5-19fc643f2eae": "2787390312ac63b124661be3d4cfa1aeeb7faea4fd1ff75eadcb254fc1536400",
+    "6ae5ea11-8e68-482c-ab6d-e30098815f87": "2d0ac81ef67c16da307a9ead05663217c2956311257a1560bdd5187cbb4f32a9",
+    "c05525bb-0ba7-4054-a9aa-a56967014c26": "2eaf32edd44f0e9ee9e4fffaa3d56faf7c514fb781b0a465aa09604940211011",
+    "13a804e4-f82d-468e-ad1c-3ab298d86c4f": "a42ab93a24d0cacf2bf9577170e98f3210989312bff24893f552a5ace5a44015"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",

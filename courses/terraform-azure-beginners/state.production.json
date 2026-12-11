@@ -49,7 +49,8 @@
     "27-terraform-shared/15-tf-collections": "3d11a305-e179-4b7a-b75c-f94478253f53",
     "27-terraform-shared/16-tf-structures": "0fb25ba1-2ffe-4aa6-b8fb-38f290419075",
     "27-terraform-shared/18-tf-variable-validation-sensitive-values": "c4b4b952-0e60-417e-80d7-6a8adf729145",
-    "30-terraform-azure/01-tfz-training-account-safely": "0084f4fe-77f9-43ff-8250-b6b6dd727e10"
+    "30-terraform-azure/01-tfz-training-account-safely": "0084f4fe-77f9-43ff-8250-b6b6dd727e10",
+    "30-terraform-azure/08-tfz-variables-practice-cloud": "5f8e8368-5f60-482e-865f-68fa10a85b40"
   },
   "articles": {},
   "files": {
@@ -142,6 +143,24 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/2907e11d-08a7-4bed-abca-dc2a5fb5b6bd/your-training-account-safely-budgets-mfa-and-the-cleanup-habit-lab.zip",
       "name": "your-training-account-safely-budgets-mfa-and-the-cleanup-habit-lab.zip",
       "at": "2026-12-10T20:30:57.869Z"
+    },
+    "dc5bb766385be033fd0e737f0a34d489599e8e30889efd008f0c15aae758fbbe": {
+      "kind": "video",
+      "assetId": "5be54dcf-d15d-4981-a284-6e0bdc0e37a6",
+      "name": "variables-in-practice-on-the-cloud.mp4",
+      "at": "2026-12-11T04:09:30.077Z"
+    },
+    "fe230b943c204ee52a39642ade5340dd0a4e76e737f120040f381678bc84cfaf": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/6efb85d5-5cda-4e21-a5a9-3bb8788b0f4f/variables-in-practice-on-the-cloud-slides.pdf",
+      "name": "variables-in-practice-on-the-cloud-slides.pdf",
+      "at": "2026-12-11T04:09:31.329Z"
+    },
+    "f9fdb116b72a0d42253f63935cab42591a568a3d3f792b29b8a339aeb5bab3fb": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/e986723d-2d8a-4a33-8c50-fdf9bc68c6b4/variables-in-practice-on-the-cloud-lab.zip",
+      "name": "variables-in-practice-on-the-cloud-lab.zip",
+      "at": "2026-12-11T04:09:31.585Z"
     }
   },
   "courseId": "d2a38f72-96aa-4c95-8efe-77b253662769",
@@ -164,7 +183,8 @@
     "58a0baac-74c6-4c29-ad63-17ae96d818c2": "e75bc6030d339a5aa8a6b149838d3abd6826373dcece7a218992c0de9c073fad",
     "b38b357e-9ce7-462f-8f87-67cd6371bc4c": "86d13e675f169bdd6b3120de44ab449738f38d28935b7ae419ba2873af109d3b",
     "c64a40b2-2170-4242-b9af-3a836efaf8d9": "5d285e7cc06ed755bd2fc616d677668321c2e9e1da8737864f685a33147ea242",
-    "c7c95d84-0d7e-4420-bbd3-c7ec3e5e1414": "e2cbc649f31a509d49e4b690450a2f6b10782ad0c532db841582f9e3c60ba1ed"
+    "c7c95d84-0d7e-4420-bbd3-c7ec3e5e1414": "e2cbc649f31a509d49e4b690450a2f6b10782ad0c532db841582f9e3c60ba1ed",
+    "5be54dcf-d15d-4981-a284-6e0bdc0e37a6": "baef194e18740826c7ea65117ba9924abe493e6636d4f2f5648ca1c777370bda"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
@@ -199,7 +219,9 @@
     "27-terraform-shared/18-tf-variable-validation-sensitive-values#slides": "5e56ca6faf892998c2d1070a46b41a21cf5069151cb1370fcff3363a25331e3d",
     "27-terraform-shared/18-tf-variable-validation-sensitive-values#labs": "acecfabb74d791e032f27fd890c96cea326de37d3fb578020c37dd398061b1b3",
     "30-terraform-azure/01-tfz-training-account-safely#slides": "fac30a47eef4017c44c02ec643ebe7a1ec1f8757ea3518b90f37a27fdfde0826",
-    "30-terraform-azure/01-tfz-training-account-safely#labs": "a9bded0946a50802572f078cd55fed0f38dee907a35975e332a0ec1f008db1db"
+    "30-terraform-azure/01-tfz-training-account-safely#labs": "a9bded0946a50802572f078cd55fed0f38dee907a35975e332a0ec1f008db1db",
+    "30-terraform-azure/08-tfz-variables-practice-cloud#slides": "fe230b943c204ee52a39642ade5340dd0a4e76e737f120040f381678bc84cfaf",
+    "30-terraform-azure/08-tfz-variables-practice-cloud#labs": "f9fdb116b72a0d42253f63935cab42591a568a3d3f792b29b8a339aeb5bab3fb"
   },
   "quizFiles": {
     "27-terraform-shared/01-tf-click-ops-to-code": "8c894d8b9cbd511531bf852959d12e091722034c361e781de09f6226a66c4b71",
@@ -218,6 +240,7 @@
     "27-terraform-shared/15-tf-collections": "849972201346b22d72dcba4e40bd2ee70f68197efbc9ca52756d1e2799f3e913",
     "27-terraform-shared/16-tf-structures": "761891050d07d0076f2693eb2d15a8601b83118849dde35af61a54bf921ea9d7",
     "27-terraform-shared/18-tf-variable-validation-sensitive-values": "437bdb009de30dc7f80dcb78148df525d6f13de70c7f4116e0b5936ba271c3b4",
-    "30-terraform-azure/01-tfz-training-account-safely": "c26b44ac9c4aaed88b3239165a41513170128938b9046ddd4f8718ab51ea409f"
+    "30-terraform-azure/01-tfz-training-account-safely": "c26b44ac9c4aaed88b3239165a41513170128938b9046ddd4f8718ab51ea409f",
+    "30-terraform-azure/08-tfz-variables-practice-cloud": "7ef0d298ca1e9415658e59a725b280abb8ba9e9497bb88a1ccc8499146896dd2"
   }
 }

@@ -102,6 +102,12 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/361a84a9-24a0-4e5f-8a41-dcd1dc448473/resources/27ce0e8c-4bc9-462b-99a5-37d7670703c8/welcome-what-youll-be-able-to-do-slides.pdf",
       "name": "welcome-what-youll-be-able-to-do-slides.pdf",
       "at": "2026-12-09T20:58:27.974Z"
+    },
+    "c6f44b577683d98cd987fa53a14c1c42bab2fa861d434a43b897c2f2ee946a15": {
+      "kind": "video",
+      "assetId": "2bcaf4f0-43cf-4fd4-8187-440275055a86",
+      "name": "conditional-access-mfa-and-privileged-access-for-people.mp4",
+      "at": "2026-12-11T03:56:42.248Z"
     }
   },
   "courseId": "361a84a9-24a0-4e5f-8a41-dcd1dc448473",
@@ -160,7 +166,8 @@
     "ec9bf7b6-06a5-489d-9212-e7f09f041b3e": "de5ccf1f1e14f70a3aed1a6fc52727bf45e67bb647f8bc3f8280b68066b2955b",
     "3aca6539-3f2d-4ca3-b173-5c6784f915ed": "c01eb4bc2a589213a74c9a3a44b3aaaa219a003a85760e93cc873d1e206d7ffe",
     "72c2aa29-69cb-4b4b-b69b-ece5bff165fb": "b8f53ea38878e0120323740303b29e15a3a76a1587aec1075510c36d2ded42c3",
-    "4389a659-1043-4ef1-ac6f-a0f70995b829": "04c69f5cc63d6dac64ee1dfbb2c44ad341f612bd25299982c5da4f150ed8d099"
+    "4389a659-1043-4ef1-ac6f-a0f70995b829": "04c69f5cc63d6dac64ee1dfbb2c44ad341f612bd25299982c5da4f150ed8d099",
+    "2bcaf4f0-43cf-4fd4-8187-440275055a86": "0ab8b39f55d4b67e73b5fa761c87b4199adfe4ce1583557a71f9726b1cb0ca98"
   },
   "resources": {
     "40-devsecops-shared/01-dso-meet-shopstack#slides": "1f82f99a12a7489a916d0c7cf89041ffd861e9221f0bca398c2b540165f8ebec",

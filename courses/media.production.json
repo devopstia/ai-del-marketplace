@@ -12962,9 +12962,362 @@
         "free-how-ai-works",
         "free-prompt-starter",
         "intro-ai-for-devops",
+        "prep-ai-901",
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "c47e3af817f4bf06ba5bdd10a114bb41483d929368d91021e3d0cd0197aa7c78": {
+      "kind": "video",
+      "assetId": "9f607d75-c03b-4a05-a2bf-9c3fcaa57bce",
+      "name": "welcome-what-you-will-understand-by-the-end.mp4",
+      "at": "2026-12-11T03:31:06.584Z",
+      "courses": [
+        "free-ai-automation"
+      ],
+      "status": "ready"
+    },
+    "91c1930763098a04cb33b285fb8f84d323fb2b90c92f31b0dfae34ab0da734e8": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/44871dcd-145d-4f03-a47f-e600aa4dacc2/resources/22b7bf63-825f-46f7-9f22-fbace2138b33/welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "name": "welcome-what-you-will-understand-by-the-end-slides.pdf",
+      "at": "2026-12-11T03:31:07.341Z",
+      "courses": [
+        "free-ai-automation"
+      ]
+    },
+    "37cab31894f16872304b3142d0335d49b146cc3f4493ea69d8c89c39e080fd4f": {
+      "kind": "video",
+      "assetId": "0ba9622f-b31c-485f-9887-4aadf2f5ae71",
+      "name": "ai-workflows-vs-ai-agents-fixed-steps-or-an-ai-that-decides.mp4",
+      "at": "2026-12-11T03:31:20.301Z",
+      "courses": [
+        "free-ai-automation"
+      ],
+      "status": "ready"
+    },
+    "010872aaa23cb178a27d7659bd45d43e295cb6daf60d636b1fb7b30e99cf5adb": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/44871dcd-145d-4f03-a47f-e600aa4dacc2/resources/458a90f8-d844-4b09-9e75-2d6456508716/ai-workflows-vs-ai-agents-fixed-steps-or-an-ai-that-decides-slides.pdf",
+      "name": "ai-workflows-vs-ai-agents-fixed-steps-or-an-ai-that-decides-slides.pdf",
+      "at": "2026-12-11T03:31:21.147Z",
+      "courses": [
+        "free-ai-automation"
+      ]
+    },
+    "4b5d17f98cbe5c9e9c8f179e2aba8e32fa2f0273386341465fd384c20f23aa15": {
+      "kind": "video",
+      "assetId": "f9fee3fa-c627-4433-959d-97adbf6c7e99",
+      "name": "n8n-vocabulary-workflows-triggers-nodes-and-executions.mp4",
+      "at": "2026-12-11T03:31:38.259Z",
+      "courses": [
+        "free-ai-automation"
+      ],
+      "status": "ready"
+    },
+    "cd55753df99307c608af3019faf554b2abe046c263551df3bb15c8b139d39be4": {
+      "kind": "video",
+      "assetId": "c5142ed9-9dde-4bcd-b354-d72a25a46962",
+      "name": "automation-and-chatops-vocabulary.mp4",
+      "at": "2026-12-11T03:31:55.689Z",
+      "courses": [
+        "free-ai-automation"
+      ],
+      "status": "ready"
+    },
+    "a6d0d2ab5b355d40e5de6e58c6d50a4c09a2600e9dad7091d8a4137287aec663": {
+      "kind": "video",
+      "assetId": "234f7fc7-9369-4682-b089-b0a7628d2331",
+      "name": "how-n8n-and-mattermost-work-together-for-devops.mp4",
+      "at": "2026-12-11T03:32:08.394Z",
+      "courses": [
+        "free-ai-automation"
+      ],
+      "status": "ready"
+    },
+    "41bdbdb68092330c2d3b1d3bb498d35549d7c04f1ab46d0b3b9f4b9eb6173c05": {
+      "kind": "video",
+      "assetId": "d93c0a4d-18bf-4646-8cdf-50fbbe0d8d3d",
+      "name": "where-ai-fits-in-an-automation-summarise-classify-suggest.mp4",
+      "at": "2026-12-11T03:32:20.629Z",
+      "courses": [
+        "free-ai-automation"
+      ],
+      "status": "ready"
+    },
+    "00a8a9f2a6b6f30c993ff893a170a009f47f4868043541ac6b87e63de6e3bbbf": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/44871dcd-145d-4f03-a47f-e600aa4dacc2/resources/0eef9ed4-456b-46e5-b2a8-6eef98c8e7e8/where-ai-fits-in-an-automation-summarise-classify-suggest-slides.pdf",
+      "name": "where-ai-fits-in-an-automation-summarise-classify-suggest-slides.pdf",
+      "at": "2026-12-11T03:32:21.581Z",
+      "courses": [
+        "free-ai-automation"
+      ]
+    },
+    "c5faf4eb0d4f8268e071296218fd6120d84c0eedc0ba5f2007c0226495380fe1": {
+      "kind": "video",
+      "assetId": "9e0942d4-1703-491d-abcd-88569cc20832",
+      "name": "ai-agents-tools-the-agent-loop-memory-and-guardrails.mp4",
+      "at": "2026-12-11T03:32:30.651Z",
+      "courses": [
+        "free-ai-automation",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "intro-ai-for-devops",
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "9638bdb956d3d4232578d77802c4badba865c18e8603efbd317544599dfe9a47": {
+      "kind": "video",
+      "assetId": "1b21ce43-d3ff-4a3c-b657-edb135926bb7",
+      "name": "skill-based-agents-one-job-clear-limits.mp4",
+      "at": "2026-12-11T03:32:39.882Z",
+      "courses": [
+        "free-ai-automation",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "7bb91c268c0f2fe803373d7bcc8bcd59a490792debe2c735814f011a62e8f4eb": {
+      "kind": "video",
+      "assetId": "b8d1294f-a980-4a26-90e5-19fc643f2eae",
+      "name": "devops-mlops-llmops-rag-and-agentic-ai-sorted.mp4",
+      "at": "2026-12-11T03:33:02.534Z",
+      "courses": [
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "b17b2be9c2870112bd21d19db5aada4d3ee2f8aac1d33ce0fe728e9e3c9f4c0f": {
+      "kind": "video",
+      "assetId": "6ae5ea11-8e68-482c-ab6d-e30098815f87",
+      "name": "models-parameters-training-inference-and-model-cards.mp4",
+      "at": "2026-12-11T03:33:11.260Z",
+      "courses": [
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "free-how-ai-works",
+        "intro-ai-for-devops",
         "prep-ai-901"
       ],
       "status": "ready"
+    },
+    "a18f415b2846129a66ad7176a3109d33296160ce5c41170cc505ec823225924b": {
+      "kind": "video",
+      "assetId": "c05525bb-0ba7-4054-a9aa-a56967014c26",
+      "name": "hallucinations-grounding-and-judging-ai-answers.mp4",
+      "at": "2026-12-11T03:33:20.247Z",
+      "courses": [
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "free-how-ai-works",
+        "intro-ai-for-devops",
+        "prep-aif-c01",
+        "free-rag-explained"
+      ],
+      "status": "ready"
+    },
+    "3b48f53ba89eb1f09ca7ec27d93b217bf11e5e57b5c39481a71005a33f371c95": {
+      "kind": "video",
+      "assetId": "13a804e4-f82d-468e-ad1c-3ab298d86c4f",
+      "name": "running-models-gpus-vram-quantisation-and-licences.mp4",
+      "at": "2026-12-11T03:33:29.115Z",
+      "courses": [
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "52a621f5ed0516de93d29db71e06c88d70ba188134d7a93a848d31861858e066": {
+      "kind": "video",
+      "assetId": "1cdd4338-feb6-44e2-a79c-cea2e9a6f98e",
+      "name": "preparing-knowledge-for-rag-parsing-chunks-and-indexing.mp4",
+      "at": "2026-12-11T03:34:23.525Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "free-rag-explained"
+      ],
+      "status": "ready"
+    },
+    "b26fd4aab19b3d3fe626dbdd35a2b101cf1d09f27aa44155118e072fe865a1aa": {
+      "kind": "video",
+      "assetId": "b551ea66-cadb-47fc-94bc-f20aea880292",
+      "name": "rag-search-keyword-vector-hybrid-and-reranking.mp4",
+      "at": "2026-12-11T03:34:33.718Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "free-rag-explained",
+        "prep-aip-c01"
+      ],
+      "status": "ready"
+    },
+    "94a2985df7c3fdf9cc0a168203c65eee30f8f36ae9ce74fde07e974c9c34a982": {
+      "kind": "video",
+      "assetId": "2c563db6-6865-41d6-9c84-5714d1e012e3",
+      "name": "where-rag-data-lives-object-storage-and-vector-databases.mp4",
+      "at": "2026-12-11T03:34:41.806Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "free-rag-explained"
+      ],
+      "status": "ready"
+    },
+    "923e8e0edb7385be56f8a52098440a8602caaa8bd0ed51fe7c5e76fd391eb5ad": {
+      "kind": "video",
+      "assetId": "78a7c2b3-7216-4d9c-855f-eb041dbbd316",
+      "name": "one-rag-architecture-three-implementations.mp4",
+      "at": "2026-12-11T03:34:50.647Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "free-rag-explained",
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "aff2fd0f415e504b897bf495d50b27cf7913cb1db013554bd84cea948226d3ed": {
+      "kind": "video",
+      "assetId": "dbab097f-b1ae-4f5d-82da-1a5680d492b2",
+      "name": "run-a-production-style-rag-chatbot-with-docker-compose.mp4",
+      "at": "2026-12-11T03:35:09.005Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "docker-masterclass",
+        "observability-sre-masterclass"
+      ],
+      "status": "ready"
+    },
+    "2a8086e6cb2a52e1ecf2cd8a00c72fdfff159642f0a77d06be26d49ff5944c0f": {
+      "kind": "video",
+      "assetId": "c146b003-42c1-41bf-85f9-a0c52499b0fa",
+      "name": "llm-observability-with-langfuse-and-opentelemetry-trace-every-answer.mp4",
+      "at": "2026-12-11T03:35:52.104Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "observability-sre-masterclass",
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "a87b7df7e3f3c7cb76fb3d761d3587197286684aadd322861a7f1aebf50e9748": {
+      "kind": "video",
+      "assetId": "1fcfb86e-28fc-418e-bb07-cb537795889b",
+      "name": "who-builds-a-rag-system-and-who-runs-it.mp4",
+      "at": "2026-12-11T03:36:00.225Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "free-rag-explained",
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ],
+      "status": "ready"
+    },
+    "b2a34f38252a9d3227894e520e58a14a860e7142528ed744afba07ad8d23f1d0": {
+      "kind": "video",
+      "assetId": "33fd82b7-2fa4-4ed5-84b2-6914595ed198",
+      "name": "managed-ai-or-self-hosted-bedrock-foundry-or-ollama.mp4",
+      "at": "2026-12-11T03:36:07.030Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "prep-aif-c01",
+        "aiops-aws",
+        "aiops-azure",
+        "free-ai-in-production"
+      ],
+      "status": "ready"
+    },
+    "c23f9c9ddd4d60a97867722c62c32245a05a03607f65cc17894418bf5705ffff": {
+      "kind": "video",
+      "assetId": "5894d406-ff0e-49b7-b97a-f4fb9cdf3a72",
+      "name": "operating-and-securing-ai-in-production.mp4",
+      "at": "2026-12-11T03:36:17.058Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure",
+        "devsecops-azure",
+        "devsecops-aws",
+        "free-ai-in-production"
+      ],
+      "status": "ready"
+    },
+    "f6bbc9eca585d0e50bbc13ffdd681da74fdf3c608abaad836f2e174149e54d23": {
+      "kind": "video",
+      "assetId": "705eb43c-b42a-4024-9b35-acfa6b5c8f3a",
+      "name": "build-a-rag-system-on-azure-with-terraform.mp4",
+      "at": "2026-12-11T03:37:05.414Z",
+      "courses": [
+        "ai-for-devops-azure",
+        "cloud-engineering-azure",
+        "prep-ai-103"
+      ],
+      "status": "ready"
+    },
+    "c6f44b577683d98cd987fa53a14c1c42bab2fa861d434a43b897c2f2ee946a15": {
+      "kind": "video",
+      "assetId": "2bcaf4f0-43cf-4fd4-8187-440275055a86",
+      "name": "conditional-access-mfa-and-privileged-access-for-people.mp4",
+      "at": "2026-12-11T03:56:42.251Z",
+      "courses": [
+        "devsecops-azure-beginners",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "dc5bb766385be033fd0e737f0a34d489599e8e30889efd008f0c15aae758fbbe": {
+      "kind": "video",
+      "assetId": "5be54dcf-d15d-4981-a284-6e0bdc0e37a6",
+      "name": "variables-in-practice-on-the-cloud.mp4",
+      "at": "2026-12-11T04:09:30.080Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "fe230b943c204ee52a39642ade5340dd0a4e76e737f120040f381678bc84cfaf": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/6efb85d5-5cda-4e21-a5a9-3bb8788b0f4f/variables-in-practice-on-the-cloud-slides.pdf",
+      "name": "variables-in-practice-on-the-cloud-slides.pdf",
+      "at": "2026-12-11T04:09:31.332Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure"
+      ]
+    },
+    "f9fdb116b72a0d42253f63935cab42591a568a3d3f792b29b8a339aeb5bab3fb": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/e986723d-2d8a-4a33-8c50-fdf9bc68c6b4/variables-in-practice-on-the-cloud-lab.zip",
+      "name": "variables-in-practice-on-the-cloud-lab.zip",
+      "at": "2026-12-11T04:09:31.589Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure"
+      ]
     }
   }
 }

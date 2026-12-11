@@ -184,7 +184,7 @@
           "folder": "30-terraform-azure/08-tfz-variables-practice-cloud",
           "title": "Variables in practice on the cloud",
           "summary": "Drive a real resource from variables and tfvars per environment, use a map of objects to create differently sized machines and keep secrets out of tfvars in Git.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "100-beginner-courses/terraform-azure/99-continue-learning",
