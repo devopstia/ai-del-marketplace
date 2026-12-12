@@ -13661,6 +13661,25 @@
       "courses": [
         "agents-cli-free"
       ]
+    },
+    "209cefe67ba22dacf5282a320279b1def38f5fe843af2338f5eb24b605ec5b90": {
+      "kind": "video",
+      "assetId": "f03c4e4d-d67b-4a04-8905-203c1735f4f2",
+      "name": "open-models-what-muse-glimmer-and-muse-spark-open-mean-for-you.mp4",
+      "at": "2026-12-12T17:32:03.297Z",
+      "courses": [
+        "free-meta-muse"
+      ],
+      "status": "ready"
+    },
+    "a0f4d6fa4bb26f18115a8fdf8cf529282b83d51c5a5d0601bd207dc76c88ea4f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/9893d8ae-0fcf-4810-bf65-4daf7cc67a36/open-models-what-muse-glimmer-and-muse-spark-open-mean-for-you-slides.pdf",
+      "name": "open-models-what-muse-glimmer-and-muse-spark-open-mean-for-you-slides.pdf",
+      "at": "2026-12-12T17:32:04.506Z",
+      "courses": [
+        "free-meta-muse"
+      ]
     }
   }
 }
