@@ -55,16 +55,29 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/fba9c860-6a72-4d94-8e46-5643a1b8b293/understanding-ai-cli-tools-which-one-and-what-it-costs-slides.pdf",
       "name": "understanding-ai-cli-tools-which-one-and-what-it-costs-slides.pdf",
       "at": "2026-12-12T16:47:30.562Z"
+    },
+    "abdc1b505cad8908888b108b7467a0a4f495e7807ae2be277de253c2317c0721": {
+      "kind": "video",
+      "assetId": "01b79404-7c7f-4409-af5f-025c8c509325",
+      "name": "master-agents-and-sub-agents-explained.mp4",
+      "at": "2026-12-12T17:06:26.558Z"
+    },
+    "f5d192c20ade591c83a4d03d399b2cfb80df444653a28757c6beeb2d912a47c2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/bc0f86b5-0b84-4d1c-b5a1-b92d2eb63c82/master-agents-and-sub-agents-explained-slides.pdf",
+      "name": "master-agents-and-sub-agents-explained-slides.pdf",
+      "at": "2026-12-12T17:06:27.698Z"
     }
   },
   "courseId": "9bc5d226-01e0-40d6-b551-f4a91f34ad49",
   "captions": {
     "d0390156-68ad-4f0f-9fff-1425b240f439": "51df1ecb854bd9de8019f6b4a47deaacf29596e484da0e4726d6456a05a0d75d",
     "ccc92e3d-457c-4032-8d23-e4ab68623988": "bb117b73f7043290f6629e539fc438de8abdc74da51c22e7784398ab5bb0cf35",
-    "b19092bf-8876-473a-8be1-bc3b53da687b": "bb117b73f7043290f6629e539fc438de8abdc74da51c22e7784398ab5bb0cf35"
+    "b19092bf-8876-473a-8be1-bc3b53da687b": "bb117b73f7043290f6629e539fc438de8abdc74da51c22e7784398ab5bb0cf35",
+    "01b79404-7c7f-4409-af5f-025c8c509325": "51df1ecb854bd9de8019f6b4a47deaacf29596e484da0e4726d6456a05a0d75d"
   },
   "resources": {
-    "50-agents-cli-free/06-acf-master-and-sub-agents#slides": "d0c4c40c925e396535963a12a9293173d57945e5d03f216309c5089d60286d8d",
+    "50-agents-cli-free/06-acf-master-and-sub-agents#slides": "f5d192c20ade591c83a4d03d399b2cfb80df444653a28757c6beeb2d912a47c2",
     "50-agents-cli-free/02-acf-understanding-cli-tools#slides": "bafd7cc93653769cf4daa74d87305722d0aca22b78fc6b6324873a5632ad5ffa"
   },
   "quizFiles": {

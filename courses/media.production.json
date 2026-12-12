@@ -13569,6 +13569,25 @@
       "courses": [
         "agents-cli-free"
       ]
+    },
+    "abdc1b505cad8908888b108b7467a0a4f495e7807ae2be277de253c2317c0721": {
+      "kind": "video",
+      "assetId": "01b79404-7c7f-4409-af5f-025c8c509325",
+      "name": "master-agents-and-sub-agents-explained.mp4",
+      "at": "2026-12-12T17:06:26.567Z",
+      "courses": [
+        "agents-cli-free"
+      ],
+      "status": "ready"
+    },
+    "f5d192c20ade591c83a4d03d399b2cfb80df444653a28757c6beeb2d912a47c2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/bc0f86b5-0b84-4d1c-b5a1-b92d2eb63c82/master-agents-and-sub-agents-explained-slides.pdf",
+      "name": "master-agents-and-sub-agents-explained-slides.pdf",
+      "at": "2026-12-12T17:06:27.704Z",
+      "courses": [
+        "agents-cli-free"
+      ]
     }
   }
 }
