@@ -79,7 +79,7 @@
           "folder": "27-terraform-shared/04-tf-vs-code-terraform-extensions",
           "title": "VS Code and the Terraform extensions",
           "summary": "Install the HashiCorp Terraform extension, turn on format-on-save and use completion and hover docs.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "27-terraform-shared/05-tf-install-terraform-right-way",
@@ -91,7 +91,7 @@
           "folder": "30-terraform-azure/02-tfz-cloud-cli-credentials",
           "title": "Your cloud CLI and credentials",
           "summary": "Install the cloud CLI, sign in without long-lived admin keys and check which identity Terraform will use.",
-          "planned": true
+          "planned": false
         }
       ]
     },
@@ -107,7 +107,7 @@
           "folder": "27-terraform-shared/07-tf-core-workflow",
           "title": "The core workflow: init, fmt, validate, plan, apply, destroy",
           "summary": "Run the six core commands in order, read a plan's create/change/destroy summary and destroy safely.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "27-terraform-shared/08-tf-comments-code-style",
@@ -149,7 +149,7 @@
           "folder": "27-terraform-shared/13-tf-locals",
           "title": "Locals: name an expression once",
           "summary": "Define locals, use them to avoid repetition and choose between a variable and a local.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "27-terraform-shared/14-tf-string-number-bool-variables",

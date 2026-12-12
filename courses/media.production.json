@@ -13318,6 +13318,222 @@
         "terraform-azure-beginners",
         "terraform-azure"
       ]
+    },
+    "c1bc9e97f5368140604da766c2c110fa316e25d26466c5f6be67cdc4bf4dc3e6": {
+      "kind": "video",
+      "assetId": "755462c0-467d-49b0-a2d8-914e3c77d6b8",
+      "name": "your-training-account-safely-budgets-mfa-and-the-cleanup-habit.mp4",
+      "at": "2026-12-12T15:20:07.728Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "de74f0edad79de9e3a1317d507552151ca418b69afbb56284823eeff3203729b": {
+      "kind": "video",
+      "assetId": "ec726276-a716-475e-b8af-5f30a5735a35",
+      "name": "your-first-resources-on-the-cloud.mp4",
+      "at": "2026-12-12T15:21:22.197Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "fd1508b6ab308393c6dc6a30baba3d87a0e0f92bd594adbf87ac021dbcf5eaf8": {
+      "kind": "video",
+      "assetId": "7a3e5bf9-148a-4684-b85f-98b43826174c",
+      "name": "collections-list-set-and-tuple.mp4",
+      "at": "2026-12-12T15:21:50.907Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "04d4bdde6146b27d831fd1fbb9f8a39e700e7b7da73c24e690f84719f55716b0": {
+      "kind": "video",
+      "assetId": "11c73a75-39cf-472b-ad83-2cf9ffa0883b",
+      "name": "structures-map-object-any-and-optional-attributes.mp4",
+      "at": "2026-12-12T15:22:29.096Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "941ca74a76ed976fbdbbcce1a4891d5812b18f69ff65fd1ed57beabe2c43e697": {
+      "kind": "video",
+      "assetId": "1f227737-571e-4b7e-8c24-0897f8e30053",
+      "name": "outputs-share-results.mp4",
+      "at": "2026-12-12T15:22:45.142Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "9e80c58e8f5a603e8e09d3dc27f1affa6af34b3ee04adcffebfdc1eb5a41a9d8": {
+      "kind": "video",
+      "assetId": "af72f34b-5228-4932-8af7-0dfd10d63018",
+      "name": "variable-validation-and-sensitive-values.mp4",
+      "at": "2026-12-12T15:23:01.061Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "803a6e7cfff7e4de24b38a0b6f01446578e91121014115bb8048090ff6f96cd6": {
+      "kind": "video",
+      "assetId": "7abddc61-9319-4604-a876-ed6639cf2580",
+      "name": "vs-code-and-the-terraform-extensions.mp4",
+      "at": "2026-12-12T15:23:22.887Z",
+      "courses": [
+        "terraform-azure",
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "619b23cd26886e1a1daaef5127a84b9975f6944cf7968be83088eccf3c35bab7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/020fb3ef-7848-4b8e-8b14-cdadbbfb1c6b/resources/5606ca4d-c965-4f39-9a81-5cac743dd363/vs-code-and-the-terraform-extensions-slides.pdf",
+      "name": "vs-code-and-the-terraform-extensions-slides.pdf",
+      "at": "2026-12-12T15:23:24.024Z",
+      "courses": [
+        "terraform-azure",
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ]
+    },
+    "d798dedba9734bcf62346da66a518629024ee69e04587944bbd83417ef4607a2": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/020fb3ef-7848-4b8e-8b14-cdadbbfb1c6b/resources/799838c8-3a49-44c5-8827-1b21d322b2a8/vs-code-and-the-terraform-extensions-lab.zip",
+      "name": "vs-code-and-the-terraform-extensions-lab.zip",
+      "at": "2026-12-12T15:23:24.518Z",
+      "courses": [
+        "terraform-azure",
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ]
+    },
+    "5489a3f31221ad468a1763e28a88ab28dfa753bdc0929fd6d9a441fcd11536c0": {
+      "kind": "video",
+      "assetId": "f372780c-e6cf-4208-be42-350a6d9bed34",
+      "name": "your-cloud-cli-and-credentials.mp4",
+      "at": "2026-12-12T15:23:47.827Z",
+      "courses": [
+        "terraform-azure",
+        "terraform-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "5febc26de7965929c878d3beb81912a4d6324e2bbd9165bd42038a94a731b480": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/020fb3ef-7848-4b8e-8b14-cdadbbfb1c6b/resources/6dcdd8c1-5287-4793-a371-0c2f5db0b865/your-cloud-cli-and-credentials-slides.pdf",
+      "name": "your-cloud-cli-and-credentials-slides.pdf",
+      "at": "2026-12-12T15:23:48.949Z",
+      "courses": [
+        "terraform-azure",
+        "terraform-azure-beginners"
+      ]
+    },
+    "b734005929260857485d2e75873d3c16b26e04971a2be600bde58f4c2fd81528": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/020fb3ef-7848-4b8e-8b14-cdadbbfb1c6b/resources/816b549b-f72b-4b49-ba86-be46722b8729/your-cloud-cli-and-credentials-lab.zip",
+      "name": "your-cloud-cli-and-credentials-lab.zip",
+      "at": "2026-12-12T15:23:49.221Z",
+      "courses": [
+        "terraform-azure",
+        "terraform-azure-beginners"
+      ]
+    },
+    "3a0df832129e13f08632055b6f62828665cd458adc19e1f069319cd61cf469ef": {
+      "kind": "video",
+      "assetId": "694c9836-c9be-4d2a-a2cf-86d3c7a428c9",
+      "name": "the-core-workflow-init-fmt-validate-plan-apply-destroy.mp4",
+      "at": "2026-12-12T15:24:17.524Z",
+      "courses": [
+        "terraform-azure",
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "3d973efbac8cb584ef64f1bd2fd095ab281eee047333be6499d66e7941c2d80f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/020fb3ef-7848-4b8e-8b14-cdadbbfb1c6b/resources/a5d79fc9-a989-4c15-b581-30a1a56c8890/the-core-workflow-init-fmt-validate-plan-apply-destroy-slides.pdf",
+      "name": "the-core-workflow-init-fmt-validate-plan-apply-destroy-slides.pdf",
+      "at": "2026-12-12T15:24:18.948Z",
+      "courses": [
+        "terraform-azure",
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ]
+    },
+    "d71d569943e0a276091afe5bd56fbcdd7cd907cf3a5be051c52fe21b85912535": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/020fb3ef-7848-4b8e-8b14-cdadbbfb1c6b/resources/57567edb-7456-4543-9bb5-b6e8841a9493/the-core-workflow-init-fmt-validate-plan-apply-destroy-lab.zip",
+      "name": "the-core-workflow-init-fmt-validate-plan-apply-destroy-lab.zip",
+      "at": "2026-12-12T15:24:19.405Z",
+      "courses": [
+        "terraform-azure",
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ]
+    },
+    "c19b6c9f773cd278e8a70fafffa1743fa9c31efd61a91c0400d481e4f1f10a13": {
+      "kind": "video",
+      "assetId": "555b9da1-28d3-4a3a-bd6c-6361ad9f0420",
+      "name": "locals-name-an-expression-once.mp4",
+      "at": "2026-12-12T15:24:39.447Z",
+      "courses": [
+        "terraform-azure",
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "c1f8a8bb1121c559c270802c61db4ea5a5bc65d1091acbf2d63d00a927c8f584": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/020fb3ef-7848-4b8e-8b14-cdadbbfb1c6b/resources/7919a4d6-56cd-410a-a218-c5ceb053723c/locals-name-an-expression-once-slides.pdf",
+      "name": "locals-name-an-expression-once-slides.pdf",
+      "at": "2026-12-12T15:24:40.569Z",
+      "courses": [
+        "terraform-azure",
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ]
+    },
+    "6b2cdb1134d0310369c5f647fb2e445bb5205fffc8594cffa6a56fbdd4ecc82c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/020fb3ef-7848-4b8e-8b14-cdadbbfb1c6b/resources/67c775c2-451b-43ad-a5b9-263303439224/locals-name-an-expression-once-lab.zip",
+      "name": "locals-name-an-expression-once-lab.zip",
+      "at": "2026-12-12T15:24:41.054Z",
+      "courses": [
+        "terraform-azure",
+        "terraform-azure-beginners",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ]
     }
   }
 }
