@@ -13607,6 +13607,41 @@
       "courses": [
         "terraform-azure-beginners"
       ]
+    },
+    "88afaf573abad5dd185ebe2b6c2a4c390387991c739552699ec981a1c11b4c79": {
+      "kind": "video",
+      "assetId": "3bce1626-15c6-45ea-99bc-31a61ff1893e",
+      "name": "skill-based-agents-one-job-clear-limits.mp4",
+      "at": "2026-12-12T17:14:08.932Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure",
+        "free-agents-mcp",
+        "free-ai-automation",
+        "free-ai-md-files"
+      ],
+      "status": "ready"
+    },
+    "4aa96970f3504b9db94143c394731930f5ff75890dc2437d8f7cffc5d5b4ca38": {
+      "kind": "video",
+      "assetId": "4940e71d-32e2-4e1d-a425-5cedbdaf1be8",
+      "name": "how-a-personal-agent-works.mp4",
+      "at": "2026-12-12T17:19:39.836Z",
+      "courses": [
+        "free-meta-muse"
+      ],
+      "status": "ready"
+    },
+    "dc4e35d21c9e151770eadbd69377c74e0a8fb419532aa5fe4cf59cad58ef2ee5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/0488171f-de06-4409-9721-d1c3012937e5/how-a-personal-agent-works-slides.pdf",
+      "name": "how-a-personal-agent-works-slides.pdf",
+      "at": "2026-12-12T17:19:42.092Z",
+      "courses": [
+        "free-meta-muse"
+      ]
     }
   }
 }

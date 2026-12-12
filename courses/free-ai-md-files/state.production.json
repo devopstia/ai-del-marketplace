@@ -29,7 +29,8 @@
     "ec5d4ad8-b853-4b9c-8b98-c9006286b066": "677e3318f3e41482ded0fa6f71d3d0ae3e1b0b97f57cb6d556728a5f39d0311a",
     "a6cc2b7b-a49b-43ac-b42c-61320af0455c": "928e8bb4640932590746cea9e104308755d0bd7d7bad018ab90002d655f1ee78",
     "1b406f4a-d4c7-4c90-8ea4-2a5aea3eaec4": "f84238f78bff6f500e1d84f4b4dac248bd122246d0416188f2bc77bf601ad68b",
-    "537a9d5f-317e-4a28-9588-584100aac2c7": "ee1260a9364132cd58ffa944ddfb7cd7ee978b3d39f103af9220ed260809317f"
+    "537a9d5f-317e-4a28-9588-584100aac2c7": "ee1260a9364132cd58ffa944ddfb7cd7ee978b3d39f103af9220ed260809317f",
+    "3bce1626-15c6-45ea-99bc-31a61ff1893e": "dbee5ea33e40d47c68de660eb1c8b2c690eea1977c427ee652e30d0c51f99d29"
   },
   "resources": {
     "21-claude-code/01-cc1-claude-md-in-depth#slides": "f0780312ac823a619e1512fc2f14626a5fba9acda6631efbb12a97140dc8f3a1",
@@ -38,7 +39,7 @@
   },
   "quizFiles": {
     "21-claude-code/01-cc1-claude-md-in-depth": "0d140b0c8f6bc7ebf6882fa8410f3b98bf4377ee4f525f9eeaf4516d33ddd810",
-    "05-agents-rag-ideas/20-s1-skill-based-agents": "04f1dcb0f1aa88b5b9b24b4257aeada1432020ba03d0a5c6e1a4b7c6964b37a5",
+    "05-agents-rag-ideas/20-s1-skill-based-agents": "97ff3b4f8b6ef866b0383db542af3e6cf09e76a565c85efd32c0633396583cb8",
     "43-aiops-shared/28-aio-agent-state-memory": "f35bf9d6feb2f153601df8e26355e65f86f2ff9f646485aaf4386642ead2a166"
   }
 }

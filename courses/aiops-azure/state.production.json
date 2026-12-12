@@ -274,7 +274,8 @@
     "c146b003-42c1-41bf-85f9-a0c52499b0fa": "77821afbd1ebe13943dadffe223c2720aed32b8d18c888acea32fae3e028a618",
     "33fd82b7-2fa4-4ed5-84b2-6914595ed198": "e6dca6113ae956cad5cdf5fcf0ebbaa875c7cd3763c5d4e216cd9a5492c33fba",
     "5894d406-ff0e-49b7-b97a-f4fb9cdf3a72": "5fe586f93be710db347a80f67140fd350a96725231137183a3da896009cd9dee",
-    "1b21ce43-d3ff-4a3c-b657-edb135926bb7": "3f36cfb7f1a327b9982512f4fe5c75495c68e59b65b5c0f73558d919e3015dfe"
+    "1b21ce43-d3ff-4a3c-b657-edb135926bb7": "3f36cfb7f1a327b9982512f4fe5c75495c68e59b65b5c0f73558d919e3015dfe",
+    "3bce1626-15c6-45ea-99bc-31a61ff1893e": "dbee5ea33e40d47c68de660eb1c8b2c690eea1977c427ee652e30d0c51f99d29"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -361,7 +362,7 @@
     "07-building-rag/20-r7-one-architecture-three-implementations": "72efaaefe9f822dd0cb4ee018ff4e67b370220b13d3af5266b1dbbfedd888c68",
     "08-ai-production/21-r8-managed-or-self-hosted": "987696f5dc3f755f573b838ba8e27d9ba82a9c6f9ba88a12e2ad3cd99dcdbc6d",
     "02-ai-foundations/12-tm12-operating-securing": "2aceada9e6d3d163d3d3ed805480b0c826134615c8d82f186c601808f5829a45",
-    "05-agents-rag-ideas/20-s1-skill-based-agents": "04f1dcb0f1aa88b5b9b24b4257aeada1432020ba03d0a5c6e1a4b7c6964b37a5",
+    "05-agents-rag-ideas/20-s1-skill-based-agents": "97ff3b4f8b6ef866b0383db542af3e6cf09e76a565c85efd32c0633396583cb8",
     "20-mcp/01-m1-what-is-mcp": "c903b9c394c6d91b37183ac865d5a55306bbf56218e54169b9830b6632d6c77b",
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
     "18-automation-n8n/21-n21-n8n-intelligent-alerting-live": "4ac4d7c79b2c986bf597f745558d23a77c3d596ee8996c656c5f41b6fbb6589f",

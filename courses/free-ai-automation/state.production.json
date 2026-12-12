@@ -181,7 +181,8 @@
     "d93c0a4d-18bf-4646-8cdf-50fbbe0d8d3d": "d76cf8c9326f5c00b104b862215bcecd3094301f86cb4e2d4cd6e628ea86dcd1",
     "9e0942d4-1703-491d-abcd-88569cc20832": "42a52754ad93d120e2a9e9dd07a606a9329b782ea63eb647560bda39cb7a7995",
     "1b21ce43-d3ff-4a3c-b657-edb135926bb7": "3f36cfb7f1a327b9982512f4fe5c75495c68e59b65b5c0f73558d919e3015dfe",
-    "e6dfee6e-39d9-4fea-ba8b-611eb40f5ea8": "f156749c0e9a6af1de0744815134d202cde33e157f881d3571b5918d10b08291"
+    "e6dfee6e-39d9-4fea-ba8b-611eb40f5ea8": "f156749c0e9a6af1de0744815134d202cde33e157f881d3571b5918d10b08291",
+    "3bce1626-15c6-45ea-99bc-31a61ff1893e": "dbee5ea33e40d47c68de660eb1c8b2c690eea1977c427ee652e30d0c51f99d29"
   },
   "resources": {
     "18-automation-n8n/05-nt1-n8n-words#slides": "8eab41adbc9b2f15a96589de73b086ac14bac637af067e5c275b02818624ff45",
@@ -200,7 +201,7 @@
     "18-automation-n8n/08-nt2-automation-chatops-words": "07d9c3878bff92fc0d775a45d00f178af254768d12e7e06960e056065ab3c44b",
     "18-automation-n8n/01-n1-n8n-mattermost-explained": "9439ce2384c0656abdceafa2132bd99665439324d73205dfe1efa8dfabf3d318",
     "02-ai-foundations/10-tm10-agent-words": "1783ff9859d4c1842cdb45c8d897009b57f385b0303270b0228e430573aef778",
-    "05-agents-rag-ideas/20-s1-skill-based-agents": "04f1dcb0f1aa88b5b9b24b4257aeada1432020ba03d0a5c6e1a4b7c6964b37a5",
+    "05-agents-rag-ideas/20-s1-skill-based-agents": "97ff3b4f8b6ef866b0383db542af3e6cf09e76a565c85efd32c0633396583cb8",
     "91-free-ai-automation/01-fau-workflows-vs-agents": "7ca7edec505e872cae4ab019a19cd2634a81f6d89feb0cf3ec7b762c6335e8aa",
     "91-free-ai-automation/99-fau-continue-learning": "478acfa794001108764c6918e4c4dc5c758c03ea7dcc41aad3a752ea5e68c4a1",
     "91-free-ai-automation/05-fau-ai-steps": "0d38a1574786cdc538a8669b8ea5373095a1e035df530989b91cd3fcf6cebc74",
