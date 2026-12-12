@@ -201,6 +201,18 @@
       "assetId": "af72f34b-5228-4932-8af7-0dfd10d63018",
       "name": "variable-validation-and-sensitive-values.mp4",
       "at": "2026-12-12T15:23:01.058Z"
+    },
+    "6e2d0cca0af27dbd6243e32d06839a3e556a56f272dd24faa6a29bd560e1abe6": {
+      "kind": "video",
+      "assetId": "abd24f99-4b6b-4a84-82af-9c4ef6cabdeb",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-12T17:10:34.011Z"
+    },
+    "ec38bf36cad6e358db7ac15f6f9e1b99aad37b0812a4cf8ec14cf1bfba170c70": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/14b5b9f6-5bd3-47e5-beec-c9d7eb9dfb07/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-12T17:10:34.889Z"
     }
   },
   "courseId": "d2a38f72-96aa-4c95-8efe-77b253662769",
@@ -234,7 +246,8 @@
     "7abddc61-9319-4604-a876-ed6639cf2580": "f69965e9db0c1f3825d7f67554f46e51b798f75e3b95dd4a13a2979a88988e38",
     "f372780c-e6cf-4208-be42-350a6d9bed34": "92b215d8497a764188f8e2c4f4238fa5b98fc755249be4b90b97caa0e236dfea",
     "694c9836-c9be-4d2a-a2cf-86d3c7a428c9": "d220f836a58689f9a2eada1b0b1cae3d40fb48402931afe77bd850ec41f871d3",
-    "555b9da1-28d3-4a3a-bd6c-6361ad9f0420": "1a40bb598545922281400637e13cab6b1f2ed17ab70fe6deb38c3b3655bfd908"
+    "555b9da1-28d3-4a3a-bd6c-6361ad9f0420": "1a40bb598545922281400637e13cab6b1f2ed17ab70fe6deb38c3b3655bfd908",
+    "abd24f99-4b6b-4a84-82af-9c4ef6cabdeb": "c18bbd6b61f1c11b7d5ebdd0de95c8bb64c355bc2134017f679ee7abc9eda3aa"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
@@ -279,7 +292,8 @@
     "27-terraform-shared/07-tf-core-workflow#slides": "3d973efbac8cb584ef64f1bd2fd095ab281eee047333be6499d66e7941c2d80f",
     "27-terraform-shared/07-tf-core-workflow#labs": "d71d569943e0a276091afe5bd56fbcdd7cd907cf3a5be051c52fe21b85912535",
     "27-terraform-shared/13-tf-locals#slides": "c1f8a8bb1121c559c270802c61db4ea5a5bc65d1091acbf2d63d00a927c8f584",
-    "27-terraform-shared/13-tf-locals#labs": "6b2cdb1134d0310369c5f647fb2e445bb5205fffc8594cffa6a56fbdd4ecc82c"
+    "27-terraform-shared/13-tf-locals#labs": "6b2cdb1134d0310369c5f647fb2e445bb5205fffc8594cffa6a56fbdd4ecc82c",
+    "100-beginner-courses/terraform-azure/00-welcome#slides": "ec38bf36cad6e358db7ac15f6f9e1b99aad37b0812a4cf8ec14cf1bfba170c70"
   },
   "quizFiles": {
     "27-terraform-shared/01-tf-click-ops-to-code": "8c894d8b9cbd511531bf852959d12e091722034c361e781de09f6226a66c4b71",

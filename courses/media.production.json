@@ -13588,6 +13588,25 @@
       "courses": [
         "agents-cli-free"
       ]
+    },
+    "6e2d0cca0af27dbd6243e32d06839a3e556a56f272dd24faa6a29bd560e1abe6": {
+      "kind": "video",
+      "assetId": "abd24f99-4b6b-4a84-82af-9c4ef6cabdeb",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-12T17:10:34.020Z",
+      "courses": [
+        "terraform-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "ec38bf36cad6e358db7ac15f6f9e1b99aad37b0812a4cf8ec14cf1bfba170c70": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/14b5b9f6-5bd3-47e5-beec-c9d7eb9dfb07/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-12T17:10:34.900Z",
+      "courses": [
+        "terraform-azure-beginners"
+      ]
     }
   }
 }
