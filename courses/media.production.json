@@ -13642,6 +13642,25 @@
       "courses": [
         "free-meta-muse"
       ]
+    },
+    "e95e6a6b3ba1e368b96385145d0a765915ab4dd3099149bd9a843677237ddc85": {
+      "kind": "video",
+      "assetId": "2de4ae2e-b1a7-4f32-9d70-ade57dbfb2d7",
+      "name": "your-next-steps-in-ai-agent-engineering.mp4",
+      "at": "2026-12-12T17:25:45.664Z",
+      "courses": [
+        "agents-cli-free"
+      ],
+      "status": "ready"
+    },
+    "6136f38b8997d63ea020e0f56e262ada898553f5a51db9024b47f03197016ada": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/b47f117b-dea0-4ba8-869d-3274f6e13e35/your-next-steps-in-ai-agent-engineering-slides.pdf",
+      "name": "your-next-steps-in-ai-agent-engineering-slides.pdf",
+      "at": "2026-12-12T17:25:46.702Z",
+      "courses": [
+        "agents-cli-free"
+      ]
     }
   }
 }

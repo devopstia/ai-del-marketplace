@@ -16,7 +16,8 @@
   },
   "quizzes": {
     "50-agents-cli-free/06-acf-master-and-sub-agents": "6ed59236-8dde-4391-85c3-2f2b23d76898",
-    "50-agents-cli-free/02-acf-understanding-cli-tools": "eeff7aa5-ec02-4f4b-a020-30152c105148"
+    "50-agents-cli-free/02-acf-understanding-cli-tools": "eeff7aa5-ec02-4f4b-a020-30152c105148",
+    "50-agents-cli-free/08-acf-next-steps": "9948a4a0-0d50-406b-8c42-eb8ef57a6c68"
   },
   "articles": {},
   "files": {
@@ -67,6 +68,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/bc0f86b5-0b84-4d1c-b5a1-b92d2eb63c82/master-agents-and-sub-agents-explained-slides.pdf",
       "name": "master-agents-and-sub-agents-explained-slides.pdf",
       "at": "2026-12-12T17:06:27.698Z"
+    },
+    "e95e6a6b3ba1e368b96385145d0a765915ab4dd3099149bd9a843677237ddc85": {
+      "kind": "video",
+      "assetId": "2de4ae2e-b1a7-4f32-9d70-ade57dbfb2d7",
+      "name": "your-next-steps-in-ai-agent-engineering.mp4",
+      "at": "2026-12-12T17:25:45.655Z"
+    },
+    "6136f38b8997d63ea020e0f56e262ada898553f5a51db9024b47f03197016ada": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/b47f117b-dea0-4ba8-869d-3274f6e13e35/your-next-steps-in-ai-agent-engineering-slides.pdf",
+      "name": "your-next-steps-in-ai-agent-engineering-slides.pdf",
+      "at": "2026-12-12T17:25:46.694Z"
     }
   },
   "courseId": "9bc5d226-01e0-40d6-b551-f4a91f34ad49",
@@ -74,14 +87,17 @@
     "d0390156-68ad-4f0f-9fff-1425b240f439": "51df1ecb854bd9de8019f6b4a47deaacf29596e484da0e4726d6456a05a0d75d",
     "ccc92e3d-457c-4032-8d23-e4ab68623988": "bb117b73f7043290f6629e539fc438de8abdc74da51c22e7784398ab5bb0cf35",
     "b19092bf-8876-473a-8be1-bc3b53da687b": "bb117b73f7043290f6629e539fc438de8abdc74da51c22e7784398ab5bb0cf35",
-    "01b79404-7c7f-4409-af5f-025c8c509325": "51df1ecb854bd9de8019f6b4a47deaacf29596e484da0e4726d6456a05a0d75d"
+    "01b79404-7c7f-4409-af5f-025c8c509325": "51df1ecb854bd9de8019f6b4a47deaacf29596e484da0e4726d6456a05a0d75d",
+    "2de4ae2e-b1a7-4f32-9d70-ade57dbfb2d7": "393511915618e95b11c06924170f733d6e39c6d9a382bb4384a7837437b1dfc0"
   },
   "resources": {
     "50-agents-cli-free/06-acf-master-and-sub-agents#slides": "f5d192c20ade591c83a4d03d399b2cfb80df444653a28757c6beeb2d912a47c2",
-    "50-agents-cli-free/02-acf-understanding-cli-tools#slides": "bafd7cc93653769cf4daa74d87305722d0aca22b78fc6b6324873a5632ad5ffa"
+    "50-agents-cli-free/02-acf-understanding-cli-tools#slides": "bafd7cc93653769cf4daa74d87305722d0aca22b78fc6b6324873a5632ad5ffa",
+    "50-agents-cli-free/08-acf-next-steps#slides": "6136f38b8997d63ea020e0f56e262ada898553f5a51db9024b47f03197016ada"
   },
   "quizFiles": {
     "50-agents-cli-free/06-acf-master-and-sub-agents": "5be38f8819983d79204eae0608693a97cd23d379e880d4a0a14be7acdf8698d9",
-    "50-agents-cli-free/02-acf-understanding-cli-tools": "d4e7cbd4755ee34fd750812c85b0c2e1da36a55ccb6e74d1c627f87df850f85e"
+    "50-agents-cli-free/02-acf-understanding-cli-tools": "d4e7cbd4755ee34fd750812c85b0c2e1da36a55ccb6e74d1c627f87df850f85e",
+    "50-agents-cli-free/08-acf-next-steps": "949529edc525293b00e184a858970f2fa410010b47a9e3c20c46d7fe3d034a8c"
   }
 }
