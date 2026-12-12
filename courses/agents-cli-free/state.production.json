@@ -43,16 +43,29 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/1222271e-830e-4045-8818-fc5427db5e49/understanding-ai-cli-tools-which-one-and-what-it-costs-slides.pdf",
       "name": "understanding-ai-cli-tools-which-one-and-what-it-costs-slides.pdf",
       "at": "2026-12-09T22:03:45.303Z"
+    },
+    "d5484d4315d813d772fab6dc4ac26fb2b7b0d0a5d2923d85336039322d611f7b": {
+      "kind": "video",
+      "assetId": "b19092bf-8876-473a-8be1-bc3b53da687b",
+      "name": "understanding-ai-cli-tools-which-one-and-what-it-costs.mp4",
+      "at": "2026-12-12T16:47:29.559Z"
+    },
+    "bafd7cc93653769cf4daa74d87305722d0aca22b78fc6b6324873a5632ad5ffa": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/fba9c860-6a72-4d94-8e46-5643a1b8b293/understanding-ai-cli-tools-which-one-and-what-it-costs-slides.pdf",
+      "name": "understanding-ai-cli-tools-which-one-and-what-it-costs-slides.pdf",
+      "at": "2026-12-12T16:47:30.562Z"
     }
   },
   "courseId": "9bc5d226-01e0-40d6-b551-f4a91f34ad49",
   "captions": {
     "d0390156-68ad-4f0f-9fff-1425b240f439": "51df1ecb854bd9de8019f6b4a47deaacf29596e484da0e4726d6456a05a0d75d",
-    "ccc92e3d-457c-4032-8d23-e4ab68623988": "bb117b73f7043290f6629e539fc438de8abdc74da51c22e7784398ab5bb0cf35"
+    "ccc92e3d-457c-4032-8d23-e4ab68623988": "bb117b73f7043290f6629e539fc438de8abdc74da51c22e7784398ab5bb0cf35",
+    "b19092bf-8876-473a-8be1-bc3b53da687b": "bb117b73f7043290f6629e539fc438de8abdc74da51c22e7784398ab5bb0cf35"
   },
   "resources": {
     "50-agents-cli-free/06-acf-master-and-sub-agents#slides": "d0c4c40c925e396535963a12a9293173d57945e5d03f216309c5089d60286d8d",
-    "50-agents-cli-free/02-acf-understanding-cli-tools#slides": "4c214c8dd1bc8eefdc6ea22232f9c2d5e7e45449c50c2bca508e44f32809de16"
+    "50-agents-cli-free/02-acf-understanding-cli-tools#slides": "bafd7cc93653769cf4daa74d87305722d0aca22b78fc6b6324873a5632ad5ffa"
   },
   "quizFiles": {
     "50-agents-cli-free/06-acf-master-and-sub-agents": "5be38f8819983d79204eae0608693a97cd23d379e880d4a0a14be7acdf8698d9",

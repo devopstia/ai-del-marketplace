@@ -13550,6 +13550,25 @@
         "prep-aif-c01"
       ],
       "status": "ready"
+    },
+    "d5484d4315d813d772fab6dc4ac26fb2b7b0d0a5d2923d85336039322d611f7b": {
+      "kind": "video",
+      "assetId": "b19092bf-8876-473a-8be1-bc3b53da687b",
+      "name": "understanding-ai-cli-tools-which-one-and-what-it-costs.mp4",
+      "at": "2026-12-12T16:47:29.564Z",
+      "courses": [
+        "agents-cli-free"
+      ],
+      "status": "ready"
+    },
+    "bafd7cc93653769cf4daa74d87305722d0aca22b78fc6b6324873a5632ad5ffa": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/fba9c860-6a72-4d94-8e46-5643a1b8b293/understanding-ai-cli-tools-which-one-and-what-it-costs-slides.pdf",
+      "name": "understanding-ai-cli-tools-which-one-and-what-it-costs-slides.pdf",
+      "at": "2026-12-12T16:47:30.566Z",
+      "courses": [
+        "agents-cli-free"
+      ]
     }
   }
 }
