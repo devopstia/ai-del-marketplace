@@ -13078,7 +13078,8 @@
         "ai-for-devops-aws",
         "ai-for-devops-azure",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "free-agents-mcp"
       ],
       "status": "ready"
     },
@@ -13534,6 +13535,21 @@
         "terraform-aws-beginners",
         "terraform-aws"
       ]
+    },
+    "41310d83a099ed9d88bfd1260f647f4d94aefc26e187fe0bf78c529084031dc1": {
+      "kind": "video",
+      "assetId": "e6dfee6e-39d9-4fea-ba8b-611eb40f5ea8",
+      "name": "ai-agents-tools-the-agent-loop-memory-and-guardrails.mp4",
+      "at": "2026-12-12T15:56:50.810Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "free-agents-mcp",
+        "free-ai-automation",
+        "intro-ai-for-devops",
+        "prep-aif-c01"
+      ],
+      "status": "ready"
     }
   }
 }
