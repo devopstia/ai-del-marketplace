@@ -19,7 +19,8 @@
   "quizzes": {
     "98-free-meta-muse/01-fmu-two-things": "1e198fdf-2ba7-4189-84ff-c0d47821f61a",
     "98-free-meta-muse/04-fmu-how-agents-work": "a133ac30-0468-4693-8cf2-d1614b69de6c",
-    "98-free-meta-muse/07-fmu-open-models": "09da1572-f039-4cdb-8026-7a3b76b5f9a7"
+    "98-free-meta-muse/07-fmu-open-models": "09da1572-f039-4cdb-8026-7a3b76b5f9a7",
+    "98-free-meta-muse/03-fmu-first-conversation": "f914a11a-679c-45c6-8f22-ee47c965519b"
   },
   "articles": {},
   "files": {
@@ -82,6 +83,18 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/9893d8ae-0fcf-4810-bf65-4daf7cc67a36/open-models-what-muse-glimmer-and-muse-spark-open-mean-for-you-slides.pdf",
       "name": "open-models-what-muse-glimmer-and-muse-spark-open-mean-for-you-slides.pdf",
       "at": "2026-12-12T17:32:04.502Z"
+    },
+    "0f92aa8123211e57f10c6a09fa2cd391dc8ed2772703077d374935697e20d375": {
+      "kind": "video",
+      "assetId": "c1af6774-e594-4abc-aebb-5b69e3d5c5b0",
+      "name": "your-first-conversation-with-muse.mp4",
+      "at": "2026-12-12T17:55:09.202Z"
+    },
+    "281aaaf0ca54c7e98958c363ca42e4571e5726ff902a1af5d743928a47a49b6e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/5fdd7690-791d-4aaa-ac55-4b14c3efa2d1/your-first-conversation-with-muse-slides.pdf",
+      "name": "your-first-conversation-with-muse-slides.pdf",
+      "at": "2026-12-12T17:55:10.259Z"
     }
   },
   "courseId": "674c9b0d-bb83-4106-aff0-55b4cb9ffdcc",
@@ -90,16 +103,19 @@
     "48865c08-2434-4946-bb1f-3e8458f2ccff": "cdca8598f54e9ffced01e483dcbdea4ca8290724669570b60acda86bd18a3f41",
     "9e3448b1-31ee-4f74-b065-6d2270e35c1c": "d8b21b1519a50e86b4bf1e76d2a6c6591e0648a914388a1347b599cedafeccbf",
     "4940e71d-32e2-4e1d-a425-5cedbdaf1be8": "cdca8598f54e9ffced01e483dcbdea4ca8290724669570b60acda86bd18a3f41",
-    "f03c4e4d-d67b-4a04-8905-203c1735f4f2": "d8b21b1519a50e86b4bf1e76d2a6c6591e0648a914388a1347b599cedafeccbf"
+    "f03c4e4d-d67b-4a04-8905-203c1735f4f2": "d8b21b1519a50e86b4bf1e76d2a6c6591e0648a914388a1347b599cedafeccbf",
+    "c1af6774-e594-4abc-aebb-5b69e3d5c5b0": "b0ad4ca0cc640921cc7e91ca3fb2e5a9c70a226ffc0ffe986a9dfc242e3ed3d1"
   },
   "resources": {
     "98-free-meta-muse/01-fmu-two-things#slides": "63701feb2fde6d880f375c7473b5dc933ff82c991a9c455bfe7405543677aa87",
     "98-free-meta-muse/04-fmu-how-agents-work#slides": "dc4e35d21c9e151770eadbd69377c74e0a8fb419532aa5fe4cf59cad58ef2ee5",
-    "98-free-meta-muse/07-fmu-open-models#slides": "a0f4d6fa4bb26f18115a8fdf8cf529282b83d51c5a5d0601bd207dc76c88ea4f"
+    "98-free-meta-muse/07-fmu-open-models#slides": "a0f4d6fa4bb26f18115a8fdf8cf529282b83d51c5a5d0601bd207dc76c88ea4f",
+    "98-free-meta-muse/03-fmu-first-conversation#slides": "281aaaf0ca54c7e98958c363ca42e4571e5726ff902a1af5d743928a47a49b6e"
   },
   "quizFiles": {
     "98-free-meta-muse/01-fmu-two-things": "00b79c043cc1c0c61fbf4c9ce8d962e610bc87b469fdeb1bace7fa2e67659315",
     "98-free-meta-muse/04-fmu-how-agents-work": "08f8360787c4108f1c289ab50e72c765916723f97a75d351e67bc2ae3a9fd4dd",
-    "98-free-meta-muse/07-fmu-open-models": "1caa7f44d00ac093efa96822730c2eb12dfafef6968984a9097b6acc185718c0"
+    "98-free-meta-muse/07-fmu-open-models": "1caa7f44d00ac093efa96822730c2eb12dfafef6968984a9097b6acc185718c0",
+    "98-free-meta-muse/03-fmu-first-conversation": "62c48f94b1884ddc5ea7166edf22dab0e87c53c5aa526f253704d355c057f632"
   }
 }

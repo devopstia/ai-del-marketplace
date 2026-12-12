@@ -60,7 +60,7 @@
           "title": "Your first conversation with Muse",
           "summary": "Every click in the Muse app and on muse.ai: ask, follow up, fix a weak answer, check a fact.",
           "short": "First chat",
-          "planned": true
+          "planned": false
         }
       ]
     },

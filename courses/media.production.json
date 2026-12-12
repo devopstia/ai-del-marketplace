@@ -13021,7 +13021,8 @@
       "name": "automation-and-chatops-vocabulary.mp4",
       "at": "2026-12-11T03:31:55.689Z",
       "courses": [
-        "free-ai-automation"
+        "free-ai-automation",
+        "n8n-automation"
       ],
       "status": "ready"
     },
@@ -13677,6 +13678,47 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/9893d8ae-0fcf-4810-bf65-4daf7cc67a36/open-models-what-muse-glimmer-and-muse-spark-open-mean-for-you-slides.pdf",
       "name": "open-models-what-muse-glimmer-and-muse-spark-open-mean-for-you-slides.pdf",
       "at": "2026-12-12T17:32:04.506Z",
+      "courses": [
+        "free-meta-muse"
+      ]
+    },
+    "5505a8c8e5194cff687f2a2a6ac28e2b52a19afde011f1f63128947e56528fbe": {
+      "kind": "video",
+      "assetId": "6dac5bf0-a61b-47db-8dc8-7eb4ed4b55e5",
+      "name": "n8n-vocabulary-workflows-triggers-nodes-and-executions.mp4",
+      "at": "2026-12-12T17:52:42.618Z",
+      "courses": [
+        "free-ai-automation",
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "0f73a3d8e45b19dc266a87fa417131af492ae177e7cb48d1a2f5faf52f43998f": {
+      "kind": "video",
+      "assetId": "c921fdd8-12bd-4e12-bde3-d80207ecadf0",
+      "name": "how-n8n-and-mattermost-work-together-for-devops.mp4",
+      "at": "2026-12-12T17:52:56.196Z",
+      "courses": [
+        "free-ai-automation",
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "0f92aa8123211e57f10c6a09fa2cd391dc8ed2772703077d374935697e20d375": {
+      "kind": "video",
+      "assetId": "c1af6774-e594-4abc-aebb-5b69e3d5c5b0",
+      "name": "your-first-conversation-with-muse.mp4",
+      "at": "2026-12-12T17:55:09.207Z",
+      "courses": [
+        "free-meta-muse"
+      ],
+      "status": "ready"
+    },
+    "281aaaf0ca54c7e98958c363ca42e4571e5726ff902a1af5d743928a47a49b6e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/5fdd7690-791d-4aaa-ac55-4b14c3efa2d1/your-first-conversation-with-muse-slides.pdf",
+      "name": "your-first-conversation-with-muse-slides.pdf",
+      "at": "2026-12-12T17:55:10.263Z",
       "courses": [
         "free-meta-muse"
       ]
