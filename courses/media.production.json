@@ -13722,6 +13722,16 @@
       "courses": [
         "free-meta-muse"
       ]
+    },
+    "fc448df815f37498a40ded282d3f44bc530d9e8303068ddd7b4ee434d062ec16": {
+      "kind": "video",
+      "assetId": "95912b2d-c736-473f-bb63-3dc654fe641e",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-12T17:57:27.076Z",
+      "courses": [
+        "terraform-azure-beginners"
+      ],
+      "status": "processing"
     }
   }
 }

@@ -213,6 +213,12 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/14b5b9f6-5bd3-47e5-beec-c9d7eb9dfb07/welcome-what-youll-be-able-to-do-slides.pdf",
       "name": "welcome-what-youll-be-able-to-do-slides.pdf",
       "at": "2026-12-12T17:10:34.889Z"
+    },
+    "fc448df815f37498a40ded282d3f44bc530d9e8303068ddd7b4ee434d062ec16": {
+      "kind": "video",
+      "assetId": "95912b2d-c736-473f-bb63-3dc654fe641e",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-12T17:57:27.071Z"
     }
   },
   "courseId": "d2a38f72-96aa-4c95-8efe-77b253662769",
@@ -318,5 +324,6 @@
     "30-terraform-azure/02-tfz-cloud-cli-credentials": "254f4b427e8de9aafd746e03acfd5f5d57d64632236ad2781a29aaae9b8c1a30",
     "27-terraform-shared/07-tf-core-workflow": "097a9a1c2173b965887e3d93425b09ea1d15d60925304c3c4af321fa122b8937",
     "27-terraform-shared/13-tf-locals": "86b8af4855739aa2b3cc638342a6b7242a71e9b1a42ac21877afe2c4e0c7325a"
-  }
+  },
+  "assessments": {}
 }
