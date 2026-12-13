@@ -170,6 +170,24 @@
       "assetId": "c921fdd8-12bd-4e12-bde3-d80207ecadf0",
       "name": "how-n8n-and-mattermost-work-together-for-devops.mp4",
       "at": "2026-12-12T17:52:56.192Z"
+    },
+    "4b62b5a6f05d1c7bbbf18e73c9cf0a039c81707335f9f076b47966e455612f01": {
+      "kind": "video",
+      "assetId": "ea4ffe90-bbf8-4f46-8193-9d1e0e8127d9",
+      "name": "n8n-vocabulary-workflows-triggers-nodes-and-executions.mp4",
+      "at": "2026-12-13T02:27:22.611Z"
+    },
+    "5d0c1410b859e7795ca25084903569b7640bbbf137817a535c36cd55530f1ff1": {
+      "kind": "video",
+      "assetId": "183ad975-0a96-45a7-94f7-98e342bb6f52",
+      "name": "automation-and-chatops-vocabulary.mp4",
+      "at": "2026-12-13T02:27:45.239Z"
+    },
+    "6ad876d24d525c56182212d67862a0fdb92bab24aeb369eadb1bf95e672cb085": {
+      "kind": "video",
+      "assetId": "814fe8eb-e2e8-41e0-9429-4702892c4845",
+      "name": "how-n8n-and-mattermost-work-together-for-devops.mp4",
+      "at": "2026-12-13T02:28:01.451Z"
     }
   },
   "courseId": "44871dcd-145d-4f03-a47f-e600aa4dacc2",
@@ -196,7 +214,10 @@
     "e6dfee6e-39d9-4fea-ba8b-611eb40f5ea8": "f156749c0e9a6af1de0744815134d202cde33e157f881d3571b5918d10b08291",
     "3bce1626-15c6-45ea-99bc-31a61ff1893e": "dbee5ea33e40d47c68de660eb1c8b2c690eea1977c427ee652e30d0c51f99d29",
     "6dac5bf0-a61b-47db-8dc8-7eb4ed4b55e5": "b9d79a6411cb1338f7df84bb854a0ddd259432b3167a3706cbee17bcc913a87a",
-    "c921fdd8-12bd-4e12-bde3-d80207ecadf0": "af1d1c318b96f6f630bc7a4665c4f6c802a1c711790346d20443c54979e9741b"
+    "c921fdd8-12bd-4e12-bde3-d80207ecadf0": "af1d1c318b96f6f630bc7a4665c4f6c802a1c711790346d20443c54979e9741b",
+    "ea4ffe90-bbf8-4f46-8193-9d1e0e8127d9": "83bbcbfddbef35876f6bd6177f870772c2a23dec43fd74033b122914e212003b",
+    "183ad975-0a96-45a7-94f7-98e342bb6f52": "4f692a01166b96383c664bd22dcee936e687daadaa6d6a605a8eefb67fbd6221",
+    "814fe8eb-e2e8-41e0-9429-4702892c4845": "af1d1c318b96f6f630bc7a4665c4f6c802a1c711790346d20443c54979e9741b"
   },
   "resources": {
     "18-automation-n8n/05-nt1-n8n-words#slides": "8eab41adbc9b2f15a96589de73b086ac14bac637af067e5c275b02818624ff45",

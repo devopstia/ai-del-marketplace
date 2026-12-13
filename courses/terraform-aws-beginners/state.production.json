@@ -50,7 +50,8 @@
     "27-terraform-shared/18-tf-variable-validation-sensitive-values": "6a0d5132-32ac-410c-8fad-d5d19b22cbcf",
     "27-terraform-shared/04-tf-vs-code-terraform-extensions": "b31b77a9-491a-4a76-a2b8-1b3770f6a677",
     "27-terraform-shared/07-tf-core-workflow": "cc91193b-6b2b-4660-9503-fefc809873b6",
-    "27-terraform-shared/13-tf-locals": "e14ed1d4-efbc-4f8a-9745-584b48b21be6"
+    "27-terraform-shared/13-tf-locals": "e14ed1d4-efbc-4f8a-9745-584b48b21be6",
+    "29-terraform-aws/01-tfa-training-account-safely": "3c17ebe2-6cf3-4c2d-8419-3334c0f4ddf2"
   },
   "articles": {},
   "files": {
@@ -77,6 +78,24 @@
       "assetId": "bb0862a0-7084-4cfa-980b-358601a873f6",
       "name": "continue-learning-ai-powered-terraform-on-aws-from-beginner-to-advanced.mp4",
       "at": "2026-12-09T20:26:55.358Z"
+    },
+    "ac5342fbb4d67fe2fd77d7136426f3bf47524bf65f4ac61bed2c7c63f5c5f1e7": {
+      "kind": "video",
+      "assetId": "4c20aaa4-ffda-4f4b-906d-a1087a9c504c",
+      "name": "your-training-account-safely-budgets-mfa-and-the-cleanup-habit.mp4",
+      "at": "2026-12-13T02:31:51.095Z"
+    },
+    "09f7a9c67bd9c5ad7f1cdf1c9b0e48d2898690ff5c689e8cccbd898d1d1e2ab0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/89f962b6-cb30-44bb-8fc9-123b5006e021/resources/65e283a7-098e-4304-97fc-fc837383ed75/your-training-account-safely-budgets-mfa-and-the-cleanup-habit-slides.pdf",
+      "name": "your-training-account-safely-budgets-mfa-and-the-cleanup-habit-slides.pdf",
+      "at": "2026-12-13T02:31:52.020Z"
+    },
+    "29ab563a1c47c816093371486ce45dff2fdd6c9d0a4bbcf185ea02391f66c7d6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/89f962b6-cb30-44bb-8fc9-123b5006e021/resources/6c5ee02f-ea7e-4925-9425-75547696f4d3/your-training-account-safely-budgets-mfa-and-the-cleanup-habit-lab.zip",
+      "name": "your-training-account-safely-budgets-mfa-and-the-cleanup-habit-lab.zip",
+      "at": "2026-12-13T02:31:52.289Z"
     }
   },
   "courseId": "89f962b6-cb30-44bb-8fc9-123b5006e021",
@@ -106,7 +125,8 @@
     "7a3e5bf9-148a-4684-b85f-98b43826174c": "dc5cbf7b5934d1d7021012ef69410ad3194bdedac272bb443fc34caeb9f46391",
     "11c73a75-39cf-472b-ad83-2cf9ffa0883b": "a84e91449170e10200aba72bb3e2ef212769685c3ab5fd8663a22ab8250fc34c",
     "1f227737-571e-4b7e-8c24-0897f8e30053": "82cf59bc545209cd13dfe3cd931a1e19cfafb3891815f86d7c00a28e119730fa",
-    "af72f34b-5228-4932-8af7-0dfd10d63018": "412f9cd83ecf93d0185fa981bbc29a117cc2930f22489d6c6473a2ad77436908"
+    "af72f34b-5228-4932-8af7-0dfd10d63018": "412f9cd83ecf93d0185fa981bbc29a117cc2930f22489d6c6473a2ad77436908",
+    "4c20aaa4-ffda-4f4b-906d-a1087a9c504c": "8311c09ccc9765063261d62de8e139eb88b1b6dcf0156dc2e312d4eb2a6a52b1"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
@@ -143,7 +163,9 @@
     "27-terraform-shared/07-tf-core-workflow#slides": "3d973efbac8cb584ef64f1bd2fd095ab281eee047333be6499d66e7941c2d80f",
     "27-terraform-shared/07-tf-core-workflow#labs": "d71d569943e0a276091afe5bd56fbcdd7cd907cf3a5be051c52fe21b85912535",
     "27-terraform-shared/13-tf-locals#slides": "c1f8a8bb1121c559c270802c61db4ea5a5bc65d1091acbf2d63d00a927c8f584",
-    "27-terraform-shared/13-tf-locals#labs": "6b2cdb1134d0310369c5f647fb2e445bb5205fffc8594cffa6a56fbdd4ecc82c"
+    "27-terraform-shared/13-tf-locals#labs": "6b2cdb1134d0310369c5f647fb2e445bb5205fffc8594cffa6a56fbdd4ecc82c",
+    "29-terraform-aws/01-tfa-training-account-safely#slides": "09f7a9c67bd9c5ad7f1cdf1c9b0e48d2898690ff5c689e8cccbd898d1d1e2ab0",
+    "29-terraform-aws/01-tfa-training-account-safely#labs": "29ab563a1c47c816093371486ce45dff2fdd6c9d0a4bbcf185ea02391f66c7d6"
   },
   "quizFiles": {
     "27-terraform-shared/01-tf-click-ops-to-code": "8c894d8b9cbd511531bf852959d12e091722034c361e781de09f6226a66c4b71",
@@ -163,6 +185,7 @@
     "27-terraform-shared/18-tf-variable-validation-sensitive-values": "437bdb009de30dc7f80dcb78148df525d6f13de70c7f4116e0b5936ba271c3b4",
     "27-terraform-shared/04-tf-vs-code-terraform-extensions": "5ce40418c7daae25f31d96a4e7ce579d1d01fef97a5e0f8b65cc032ca4920555",
     "27-terraform-shared/07-tf-core-workflow": "097a9a1c2173b965887e3d93425b09ea1d15d60925304c3c4af321fa122b8937",
-    "27-terraform-shared/13-tf-locals": "86b8af4855739aa2b3cc638342a6b7242a71e9b1a42ac21877afe2c4e0c7325a"
+    "27-terraform-shared/13-tf-locals": "86b8af4855739aa2b3cc638342a6b7242a71e9b1a42ac21877afe2c4e0c7325a",
+    "29-terraform-aws/01-tfa-training-account-safely": "6505cd6beb49206a429287872718aa621b9fc07643c340c7f6aa1c5b75e279f6"
   }
 }

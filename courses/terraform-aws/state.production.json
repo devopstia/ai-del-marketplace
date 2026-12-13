@@ -146,7 +146,8 @@
     "27-terraform-shared/17-tf-outputs": "e866926d-7bb0-49d4-9a76-568a7357bc4a",
     "27-terraform-shared/15-tf-collections": "4318b264-a48f-4dc4-a651-a1ff793bb390",
     "27-terraform-shared/16-tf-structures": "bcb23de5-c132-454f-ada3-63889ff615a2",
-    "27-terraform-shared/18-tf-variable-validation-sensitive-values": "db8362a6-49d5-410c-a5a3-72541741ab38"
+    "27-terraform-shared/18-tf-variable-validation-sensitive-values": "db8362a6-49d5-410c-a5a3-72541741ab38",
+    "29-terraform-aws/01-tfa-training-account-safely": "52f7add1-429f-473a-a8ff-e561fc45cacf"
   },
   "articles": {},
   "files": {
@@ -586,7 +587,8 @@
     "7a3e5bf9-148a-4684-b85f-98b43826174c": "dc5cbf7b5934d1d7021012ef69410ad3194bdedac272bb443fc34caeb9f46391",
     "11c73a75-39cf-472b-ad83-2cf9ffa0883b": "a84e91449170e10200aba72bb3e2ef212769685c3ab5fd8663a22ab8250fc34c",
     "1f227737-571e-4b7e-8c24-0897f8e30053": "82cf59bc545209cd13dfe3cd931a1e19cfafb3891815f86d7c00a28e119730fa",
-    "af72f34b-5228-4932-8af7-0dfd10d63018": "412f9cd83ecf93d0185fa981bbc29a117cc2930f22489d6c6473a2ad77436908"
+    "af72f34b-5228-4932-8af7-0dfd10d63018": "412f9cd83ecf93d0185fa981bbc29a117cc2930f22489d6c6473a2ad77436908",
+    "4c20aaa4-ffda-4f4b-906d-a1087a9c504c": "8311c09ccc9765063261d62de8e139eb88b1b6dcf0156dc2e312d4eb2a6a52b1"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
@@ -626,7 +628,9 @@
     "27-terraform-shared/16-tf-structures#slides": "6af31b596a91c87f71dc15b89e685fb9963ae7e5d4ebbdfa9d0a52c6a6f3a738",
     "27-terraform-shared/16-tf-structures#labs": "e128ce7984b624be6e4e2097d4f079b75aed4e295a73468492715baeeba6b199",
     "27-terraform-shared/18-tf-variable-validation-sensitive-values#slides": "5e56ca6faf892998c2d1070a46b41a21cf5069151cb1370fcff3363a25331e3d",
-    "27-terraform-shared/18-tf-variable-validation-sensitive-values#labs": "acecfabb74d791e032f27fd890c96cea326de37d3fb578020c37dd398061b1b3"
+    "27-terraform-shared/18-tf-variable-validation-sensitive-values#labs": "acecfabb74d791e032f27fd890c96cea326de37d3fb578020c37dd398061b1b3",
+    "29-terraform-aws/01-tfa-training-account-safely#slides": "09f7a9c67bd9c5ad7f1cdf1c9b0e48d2898690ff5c689e8cccbd898d1d1e2ab0",
+    "29-terraform-aws/01-tfa-training-account-safely#labs": "29ab563a1c47c816093371486ce45dff2fdd6c9d0a4bbcf185ea02391f66c7d6"
   },
   "quizFiles": {
     "27-terraform-shared/01-tf-click-ops-to-code": "8c894d8b9cbd511531bf852959d12e091722034c361e781de09f6226a66c4b71",
@@ -647,6 +651,7 @@
     "27-terraform-shared/17-tf-outputs": "99a24fc3ba45768c86d32cd0512782c6f63db36e38b58f1f81f0c7bc05b0d295",
     "27-terraform-shared/15-tf-collections": "3dbe4269c991ca47be9b1c7c1a70ec02286b46d8f6daca09b760c10240509e4e",
     "27-terraform-shared/16-tf-structures": "e8e16cffaffe76772ec6316112ea84875f6def9576f89f3692de935dbf10757f",
-    "27-terraform-shared/18-tf-variable-validation-sensitive-values": "437bdb009de30dc7f80dcb78148df525d6f13de70c7f4116e0b5936ba271c3b4"
+    "27-terraform-shared/18-tf-variable-validation-sensitive-values": "437bdb009de30dc7f80dcb78148df525d6f13de70c7f4116e0b5936ba271c3b4",
+    "29-terraform-aws/01-tfa-training-account-safely": "6505cd6beb49206a429287872718aa621b9fc07643c340c7f6aa1c5b75e279f6"
   }
 }

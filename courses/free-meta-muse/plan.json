@@ -37,7 +37,7 @@
           "title": "Welcome: what you'll be able to do",
           "summary": "A short tour of the course: the agent, the models, staying in control.",
           "short": "Welcome",
-          "planned": true,
+          "planned": false,
           "role": "intro",
           "preview": true
         },
@@ -53,7 +53,7 @@
           "title": "Meet the models: Wonder, Spark, Ember and Glimmer",
           "summary": "Big and small, fast and deep, closed and open, with one everyday task through each.",
           "short": "The models",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "98-free-meta-muse/03-fmu-first-conversation",
@@ -78,14 +78,14 @@
           "title": "Watch the Muse agent do a real task",
           "summary": "A safe everyday task that stops for your approval before sending. Watch-only where Muse isn't available yet.",
           "short": "Agent demo",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "98-free-meta-muse/06-fmu-stay-in-control",
           "title": "Staying in control: permissions, approvals and your data",
           "summary": "What never to hand over, where your data goes, and how to stop and remove access.",
           "short": "Control",
-          "planned": true
+          "planned": false
         }
       ]
     },
@@ -103,14 +103,14 @@
           "title": "Muse, ChatGPT, Gemini or Claude: choosing the right assistant",
           "summary": "The same three tasks side by side, with the check date on screen.",
           "short": "Choosing",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "98-free-meta-muse/99-fmu-continue-learning",
           "title": "Continue learning: from agents you use to agents you build",
           "summary": "A recap, then the next step: Use AI Safely, Talk to AI and How AI Works (all free); AI Agents & MCP Explained for the curious.",
           "short": "Continue learning",
-          "planned": true
+          "planned": false
         }
       ]
     }
@@ -128,7 +128,8 @@
   "intro": {
     "folderPattern": "(^|/)00-",
     "section": 0,
-    "promo": false
+    "promo": true,
+    "promoFolder": "98-free-meta-muse/promo-trailer"
   },
   "related": [
     {

@@ -20,7 +20,12 @@
     "98-free-meta-muse/01-fmu-two-things": "1e198fdf-2ba7-4189-84ff-c0d47821f61a",
     "98-free-meta-muse/04-fmu-how-agents-work": "a133ac30-0468-4693-8cf2-d1614b69de6c",
     "98-free-meta-muse/07-fmu-open-models": "09da1572-f039-4cdb-8026-7a3b76b5f9a7",
-    "98-free-meta-muse/03-fmu-first-conversation": "f914a11a-679c-45c6-8f22-ee47c965519b"
+    "98-free-meta-muse/03-fmu-first-conversation": "f914a11a-679c-45c6-8f22-ee47c965519b",
+    "98-free-meta-muse/02-fmu-the-models": "d6d59826-be90-4316-a3b0-eb7a92c8245f",
+    "98-free-meta-muse/05-fmu-agent-demo": "c916bca4-52ba-41e4-bae1-0b936393ad3c",
+    "98-free-meta-muse/06-fmu-stay-in-control": "956a0512-d5a7-46d3-a63d-80ed177902e5",
+    "98-free-meta-muse/08-fmu-choose-assistant": "9987e4e4-e936-48d8-ac10-91aa70a6180e",
+    "98-free-meta-muse/99-fmu-continue-learning": "74071de7-3ea7-4c53-9316-23c18449b22f"
   },
   "articles": {},
   "files": {
@@ -95,6 +100,96 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/5fdd7690-791d-4aaa-ac55-4b14c3efa2d1/your-first-conversation-with-muse-slides.pdf",
       "name": "your-first-conversation-with-muse-slides.pdf",
       "at": "2026-12-12T17:55:10.259Z"
+    },
+    "87106891225935211fbc4e1df3dcb491739ce7918b340668e07182ffcb125183": {
+      "kind": "video",
+      "assetId": "b7e3c7cb-5847-4af8-8467-187bb322a4a7",
+      "name": "one-name-two-things-the-muse-agent-and-the-muse-models.mp4",
+      "at": "2026-12-13T02:28:37.748Z"
+    },
+    "9af2be97fb157feebfb69bf6273b50818a5d904e046035314329650f1b129076": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/5877726e-a45a-44e0-a45a-bf245a4649f7/one-name-two-things-the-muse-agent-and-the-muse-models-slides.pdf",
+      "name": "one-name-two-things-the-muse-agent-and-the-muse-models-slides.pdf",
+      "at": "2026-12-13T02:28:38.785Z"
+    },
+    "1146726089738b472afe2d87f1b7763435bcd1d8b126766828d9d9984f942c44": {
+      "kind": "video",
+      "assetId": "25a069b9-c97b-4288-b9b7-12db0b9c6ee5",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-13T02:30:32.727Z"
+    },
+    "59ea834a8c317eae34e5dad0769596c7e9e915c49eadc7ecdcbb20da6dc940c0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/a33f3db1-61ab-4c43-bf22-7eeabea8f3e0/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-13T02:30:33.951Z"
+    },
+    "260508150cdc2e26f86eb2b5fe49017b2d9322216416c33c92d74a081abbeb5c": {
+      "kind": "video",
+      "assetId": "a7998165-6bdf-4cac-a3d4-49ce02bdefce",
+      "name": "meet-the-models-wonder-spark-ember-and-glimmer.mp4",
+      "at": "2026-12-13T02:30:46.800Z"
+    },
+    "42d6be9d8f59dc952ab84a87189c06f1b88d436a67550f269513fc883e3818e9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/935e0999-6a0f-44d6-a7e3-c0b3369cc1c7/meet-the-models-wonder-spark-ember-and-glimmer-slides.pdf",
+      "name": "meet-the-models-wonder-spark-ember-and-glimmer-slides.pdf",
+      "at": "2026-12-13T02:30:47.862Z"
+    },
+    "a33847c8f1d1a6b8190c11583309fae3e67f0b49f0c3798c439f675d770c648b": {
+      "kind": "video",
+      "assetId": "6cedaf06-2d67-42d5-bb26-85db6ab35b46",
+      "name": "watch-the-muse-agent-do-a-real-task.mp4",
+      "at": "2026-12-13T02:30:58.887Z"
+    },
+    "ff0f5e88c34ac36a93159664d5b444720671518e2b075d37e04a4816ac0535fd": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/52e8e41b-f3a4-4124-bfa9-c973b3145b06/watch-the-muse-agent-do-a-real-task-slides.pdf",
+      "name": "watch-the-muse-agent-do-a-real-task-slides.pdf",
+      "at": "2026-12-13T02:30:59.831Z"
+    },
+    "14d20bdf3c0d320b2e03761dfbcd5ec3d72d9cae00ae48319363719b6261665b": {
+      "kind": "video",
+      "assetId": "372edc99-5798-45d4-80e3-fcb262b20739",
+      "name": "staying-in-control-permissions-approvals-and-your-data.mp4",
+      "at": "2026-12-13T02:31:10.578Z"
+    },
+    "d1570fd3903ee2332cf948517e53dbaf7d64444fef360565b32f2d03bfe91c86": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/207fec06-39b0-4ee0-98d2-4842144da9ff/staying-in-control-permissions-approvals-and-your-data-slides.pdf",
+      "name": "staying-in-control-permissions-approvals-and-your-data-slides.pdf",
+      "at": "2026-12-13T02:31:11.579Z"
+    },
+    "f556852bc61078b742a87b46092d439368e07605905831fa32438408484f6a1a": {
+      "kind": "video",
+      "assetId": "566a1644-6cfb-4fba-84c7-58892fe8c80a",
+      "name": "muse-chatgpt-gemini-or-claude-choosing-the-right-assistant.mp4",
+      "at": "2026-12-13T02:31:22.716Z"
+    },
+    "569acb9892bf7cc20ccc4dddd63c37927e50a16b1a4cccadde653ca1277c3f0a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/9d969749-90b4-44c2-8e6c-fd29bf5bf628/muse-chatgpt-gemini-or-claude-choosing-the-right-assistant-slides.pdf",
+      "name": "muse-chatgpt-gemini-or-claude-choosing-the-right-assistant-slides.pdf",
+      "at": "2026-12-13T02:31:23.632Z"
+    },
+    "bd1075962dda97a731e02d258d20ef521abf7486a13543e372728200fb7e6c7b": {
+      "kind": "video",
+      "assetId": "b4f5dd10-ec48-4b3f-ab10-a29f87383a61",
+      "name": "continue-learning-from-agents-you-use-to-agents-you-build.mp4",
+      "at": "2026-12-13T02:31:26.684Z"
+    },
+    "265632a2a0be0eed20dbb9d95a43d2c7752fa956f3a5f0c1e8d90ab54989e860": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/674c9b0d-bb83-4106-aff0-55b4cb9ffdcc/resources/be7d6991-5bbd-493e-8251-d8df9319c292/continue-learning-from-agents-you-use-to-agents-you-build-slides.pdf",
+      "name": "continue-learning-from-agents-you-use-to-agents-you-build-slides.pdf",
+      "at": "2026-12-13T02:31:27.265Z"
+    },
+    "6bd5ad44e6f053e05577bf4eba7e3c6e9d2f074acd4d0b613134c64a426b89c3": {
+      "kind": "video",
+      "assetId": "9f7548e2-1f68-48e3-b5b0-d28c3d7ee4b2",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-13T02:31:31.966Z"
     }
   },
   "courseId": "674c9b0d-bb83-4106-aff0-55b4cb9ffdcc",
@@ -104,18 +199,37 @@
     "9e3448b1-31ee-4f74-b065-6d2270e35c1c": "d8b21b1519a50e86b4bf1e76d2a6c6591e0648a914388a1347b599cedafeccbf",
     "4940e71d-32e2-4e1d-a425-5cedbdaf1be8": "cdca8598f54e9ffced01e483dcbdea4ca8290724669570b60acda86bd18a3f41",
     "f03c4e4d-d67b-4a04-8905-203c1735f4f2": "d8b21b1519a50e86b4bf1e76d2a6c6591e0648a914388a1347b599cedafeccbf",
-    "c1af6774-e594-4abc-aebb-5b69e3d5c5b0": "b0ad4ca0cc640921cc7e91ca3fb2e5a9c70a226ffc0ffe986a9dfc242e3ed3d1"
+    "c1af6774-e594-4abc-aebb-5b69e3d5c5b0": "b0ad4ca0cc640921cc7e91ca3fb2e5a9c70a226ffc0ffe986a9dfc242e3ed3d1",
+    "b7e3c7cb-5847-4af8-8467-187bb322a4a7": "5bbd0780d92233b260957c66aa94b96f03ef82733cb43352f88e8b52d41bad93",
+    "25a069b9-c97b-4288-b9b7-12db0b9c6ee5": "46a5b5d4a3e7d6f5aabdd9508828ac2149e4fda1323f075fe4913e1fce2a22dc",
+    "a7998165-6bdf-4cac-a3d4-49ce02bdefce": "3bd93cbba21001f2b8b42d2f6a7868c005f7b215b1d9af5c1c1fb6f0f999b9e7",
+    "6cedaf06-2d67-42d5-bb26-85db6ab35b46": "b378fa892ac0139203c0c1b988dc7c55f3175055b31e26fe20636dff4ebb0686",
+    "372edc99-5798-45d4-80e3-fcb262b20739": "1e4e4c0a1a837ee2eafa9ffcdd40c2bbd237e07a2a67e23884c6acc6622e8651",
+    "566a1644-6cfb-4fba-84c7-58892fe8c80a": "df349f31263344a5199729b337b8183ed51c5ed6770687bd531741d658bb71c9",
+    "b4f5dd10-ec48-4b3f-ab10-a29f87383a61": "1d795c9823a98004d0b40ad38d6991d1620c3713228bd31ef17b7240e9826326"
   },
   "resources": {
-    "98-free-meta-muse/01-fmu-two-things#slides": "63701feb2fde6d880f375c7473b5dc933ff82c991a9c455bfe7405543677aa87",
+    "98-free-meta-muse/01-fmu-two-things#slides": "9af2be97fb157feebfb69bf6273b50818a5d904e046035314329650f1b129076",
     "98-free-meta-muse/04-fmu-how-agents-work#slides": "dc4e35d21c9e151770eadbd69377c74e0a8fb419532aa5fe4cf59cad58ef2ee5",
     "98-free-meta-muse/07-fmu-open-models#slides": "a0f4d6fa4bb26f18115a8fdf8cf529282b83d51c5a5d0601bd207dc76c88ea4f",
-    "98-free-meta-muse/03-fmu-first-conversation#slides": "281aaaf0ca54c7e98958c363ca42e4571e5726ff902a1af5d743928a47a49b6e"
+    "98-free-meta-muse/03-fmu-first-conversation#slides": "281aaaf0ca54c7e98958c363ca42e4571e5726ff902a1af5d743928a47a49b6e",
+    "98-free-meta-muse/00-fmu-welcome#slides": "59ea834a8c317eae34e5dad0769596c7e9e915c49eadc7ecdcbb20da6dc940c0",
+    "98-free-meta-muse/02-fmu-the-models#slides": "42d6be9d8f59dc952ab84a87189c06f1b88d436a67550f269513fc883e3818e9",
+    "98-free-meta-muse/05-fmu-agent-demo#slides": "ff0f5e88c34ac36a93159664d5b444720671518e2b075d37e04a4816ac0535fd",
+    "98-free-meta-muse/06-fmu-stay-in-control#slides": "d1570fd3903ee2332cf948517e53dbaf7d64444fef360565b32f2d03bfe91c86",
+    "98-free-meta-muse/08-fmu-choose-assistant#slides": "569acb9892bf7cc20ccc4dddd63c37927e50a16b1a4cccadde653ca1277c3f0a",
+    "98-free-meta-muse/99-fmu-continue-learning#slides": "265632a2a0be0eed20dbb9d95a43d2c7752fa956f3a5f0c1e8d90ab54989e860"
   },
   "quizFiles": {
-    "98-free-meta-muse/01-fmu-two-things": "00b79c043cc1c0c61fbf4c9ce8d962e610bc87b469fdeb1bace7fa2e67659315",
+    "98-free-meta-muse/01-fmu-two-things": "37c1edd975d4a80acc7d62584213a9c83d9c7705f9abac7e9a7f7746f1865903",
     "98-free-meta-muse/04-fmu-how-agents-work": "08f8360787c4108f1c289ab50e72c765916723f97a75d351e67bc2ae3a9fd4dd",
     "98-free-meta-muse/07-fmu-open-models": "1caa7f44d00ac093efa96822730c2eb12dfafef6968984a9097b6acc185718c0",
-    "98-free-meta-muse/03-fmu-first-conversation": "62c48f94b1884ddc5ea7166edf22dab0e87c53c5aa526f253704d355c057f632"
-  }
+    "98-free-meta-muse/03-fmu-first-conversation": "62c48f94b1884ddc5ea7166edf22dab0e87c53c5aa526f253704d355c057f632",
+    "98-free-meta-muse/02-fmu-the-models": "0e51beaa11be4a4c518865938dd1d0e90634ba5280347140fc402ea24885ddcd",
+    "98-free-meta-muse/05-fmu-agent-demo": "5ad89adcccd71ae9e6d81a8d6612be43cd93d60915dbb67741ea7a6cf388effa",
+    "98-free-meta-muse/06-fmu-stay-in-control": "57c05cc2f42f823cbcaec0b8fa70d217873b20624c8688820146409a5c726abe",
+    "98-free-meta-muse/08-fmu-choose-assistant": "81e43dad27d0cc66996a83b7ecd9282c783e238439dc53cf366cf6b3a776396c",
+    "98-free-meta-muse/99-fmu-continue-learning": "c607cdf8e5b3fe386762a6eda39c0e9a0e53726b15a099aa9697ce6250d2de8d"
+  },
+  "assessments": {}
 }
