@@ -219,6 +219,48 @@
       "assetId": "95912b2d-c736-473f-bb63-3dc654fe641e",
       "name": "course-trailer.mp4",
       "at": "2026-12-12T17:57:27.071Z"
+    },
+    "0fc56a47c52372091ca59e98a9fc9f8c3ad1ab27fd52663da9b26dce0072604e": {
+      "kind": "video",
+      "assetId": "e0eeb44b-2f94-41a8-917e-5125f1fa389e",
+      "name": "from-click-ops-to-code-how-infrastructure-used-to-be-managed.mp4",
+      "at": "2026-12-13T03:26:04.692Z"
+    },
+    "2ecb35b4854fe57f31d641d1adf36a726e752ed6b5660f805cfa4c7df23c3286": {
+      "kind": "video",
+      "assetId": "080ad5bb-d865-4c5a-bf63-4b648f707321",
+      "name": "what-infrastructure-as-code-is-and-why-it-pays-off.mp4",
+      "at": "2026-12-13T03:26:20.703Z"
+    },
+    "c9665abec870929fb8d1ba52d3aa2bf46b4ab2df1b0d02c26417d3616c4e1325": {
+      "kind": "video",
+      "assetId": "0a694902-2f52-45e2-9c47-e46a41f9ed6f",
+      "name": "comments-and-code-style.mp4",
+      "at": "2026-12-13T03:26:35.714Z"
+    },
+    "d6beadd2d04732ec7255f7a04fb7de6d04e5c3cda80bb069cd030b28990581ff": {
+      "kind": "video",
+      "assetId": "b66498d3-f9d3-4997-ae5c-7eef67fe1fb4",
+      "name": "terraform-files-and-project-layout.mp4",
+      "at": "2026-12-13T03:26:52.828Z"
+    },
+    "825666671ea87d7b511aaaf8de5da030998aede9b40c8f3fabaa9e4fca2983a7": {
+      "kind": "video",
+      "assetId": "418c18a6-b610-42fc-a307-d400e6f22654",
+      "name": "the-dependency-lock-file.mp4",
+      "at": "2026-12-13T03:27:08.428Z"
+    },
+    "69f0154238efdde80947fb46b21096e9c52904403cc4075a138c06ee3886576c": {
+      "kind": "video",
+      "assetId": "548460ea-5243-4d17-a55b-3ace5da0c1d6",
+      "name": "input-variables-types-and-tfvars-files.mp4",
+      "at": "2026-12-13T03:27:22.319Z"
+    },
+    "db3f9695d83ec763de45af34926f5ed93910378a8d7af137086a2060afa85ecd": {
+      "kind": "video",
+      "assetId": "628895ec-6840-4d86-b241-7a7fd317850e",
+      "name": "string-number-and-bool-variables.mp4",
+      "at": "2026-12-13T03:27:31.795Z"
     }
   },
   "courseId": "d2a38f72-96aa-4c95-8efe-77b253662769",
@@ -253,7 +295,14 @@
     "f372780c-e6cf-4208-be42-350a6d9bed34": "92b215d8497a764188f8e2c4f4238fa5b98fc755249be4b90b97caa0e236dfea",
     "694c9836-c9be-4d2a-a2cf-86d3c7a428c9": "d220f836a58689f9a2eada1b0b1cae3d40fb48402931afe77bd850ec41f871d3",
     "555b9da1-28d3-4a3a-bd6c-6361ad9f0420": "1a40bb598545922281400637e13cab6b1f2ed17ab70fe6deb38c3b3655bfd908",
-    "abd24f99-4b6b-4a84-82af-9c4ef6cabdeb": "c18bbd6b61f1c11b7d5ebdd0de95c8bb64c355bc2134017f679ee7abc9eda3aa"
+    "abd24f99-4b6b-4a84-82af-9c4ef6cabdeb": "c18bbd6b61f1c11b7d5ebdd0de95c8bb64c355bc2134017f679ee7abc9eda3aa",
+    "e0eeb44b-2f94-41a8-917e-5125f1fa389e": "b6433df4a55bf52fd7011b7b92fdd7f12f71cc1173ef8e00c0c51ef7892412d3",
+    "080ad5bb-d865-4c5a-bf63-4b648f707321": "d98ddd14bfe72cf4eaf90d554891179075a3787e5bb257c3ffe393fe27f58aaa",
+    "0a694902-2f52-45e2-9c47-e46a41f9ed6f": "b9bdd9c786f871f3e3be46c5f504c67a478215470334570c9901f18c4a41f7ed",
+    "b66498d3-f9d3-4997-ae5c-7eef67fe1fb4": "a9bc844bd74ed85d1077ef11d7b1b7233f8105548d917090f0b26fdabbbabdb1",
+    "418c18a6-b610-42fc-a307-d400e6f22654": "c02506de51804d08eb1f99611bd840d77c025313d820304d6a5535b4c560cfe6",
+    "548460ea-5243-4d17-a55b-3ace5da0c1d6": "8e850da35e98e4c11746c3b0de6d3b9a2597d6ce2c907bbd766391c08d0d6027",
+    "628895ec-6840-4d86-b241-7a7fd317850e": "e9570f4c085eddab8cf296a5fedef68bcd5258e39c5dc3bd4a07bd88818dd84a"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
@@ -306,12 +355,12 @@
     "27-terraform-shared/02-tf-what-is-iac": "d359e6b2ec05a6f2bc8d531b4f8e0594da74ba6b21bc4c1b8da39466bdc7eeed",
     "27-terraform-shared/03-tf-iac-tools-compared": "94a637c6ab841b79ea63f6adca4ba7a4eaaad5b880be3a875861b9a418fba5f5",
     "27-terraform-shared/06-tf-hcl": "350b3b2204f87b1164c8027f147f6966d6a857493d28faf9dfa5e013f45d808a",
-    "27-terraform-shared/08-tf-comments-code-style": "e9bed83e20f96387a3a3e8f25b03047ce0e81193e84a1512b01474c9eef03166",
-    "27-terraform-shared/09-tf-terraform-files-project-layout": "7d34146a07adfbcabd9f2e8690e66ab60704865ac68ae380734eb21c117123fe",
+    "27-terraform-shared/08-tf-comments-code-style": "d5a39bcce5471169a6cb80862cd53d81bf3fb482d1655fb8820e883164474352",
+    "27-terraform-shared/09-tf-terraform-files-project-layout": "20c6a9f91e3598e9318ba17183b8ab266a3a44f9265ab5c2f67fbcd87f62361b",
     "30-terraform-azure/03-tfz-providers-version-constraints": "0b4a0264ec2b072446c92471db34323231f6717c3260942629de360f1cf714f0",
-    "27-terraform-shared/10-tf-dependency-lock-file": "234e49ff08cef7947a4d7eb593b7d8328d2155d94a18de88aa9326fee0f62a97",
+    "27-terraform-shared/10-tf-dependency-lock-file": "c0d5204322064b435a3f30207c287c34400c8eb4b873f4691c20f0aba9ea18b2",
     "30-terraform-azure/04-tfz-first-resources-cloud": "8f583cc77c55c4556b0f4f9ffe31fc7d32bfbc7d76c073cbe1d684a70e7240f4",
-    "27-terraform-shared/12-tf-input-variables-types-tfvars-files": "4fdfb1666dd2c0fa5fe32e5b8c2f5187839e03086c5f4e069dc68f1ed92904c2",
+    "27-terraform-shared/12-tf-input-variables-types-tfvars-files": "ad98c93da96429861c785025a3ae1de851c0aec4c2bc9a6aeba1c9d364f56c5f",
     "27-terraform-shared/14-tf-string-number-bool-variables": "971e575a4d8fd267b553a547c95a50919b67ce02c8585f0ae659af5b247d138e",
     "100-beginner-courses/terraform-azure/99-continue-learning": "12f18ecda0537a3a4d9efc595e2f4300fc47aa62cf41960cec060e5ac485eabc",
     "27-terraform-shared/17-tf-outputs": "99a24fc3ba45768c86d32cd0512782c6f63db36e38b58f1f81f0c7bc05b0d295",

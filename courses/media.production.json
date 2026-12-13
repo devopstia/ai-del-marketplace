@@ -13939,6 +13939,99 @@
         "terraform-aws-beginners",
         "terraform-aws"
       ]
+    },
+    "0fc56a47c52372091ca59e98a9fc9f8c3ad1ab27fd52663da9b26dce0072604e": {
+      "kind": "video",
+      "assetId": "e0eeb44b-2f94-41a8-917e-5125f1fa389e",
+      "name": "from-click-ops-to-code-how-infrastructure-used-to-be-managed.mp4",
+      "at": "2026-12-13T03:26:04.698Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "2ecb35b4854fe57f31d641d1adf36a726e752ed6b5660f805cfa4c7df23c3286": {
+      "kind": "video",
+      "assetId": "080ad5bb-d865-4c5a-bf63-4b648f707321",
+      "name": "what-infrastructure-as-code-is-and-why-it-pays-off.mp4",
+      "at": "2026-12-13T03:26:20.708Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-aws",
+        "cloud-engineering-azure",
+        "cloud-engineering-aws"
+      ],
+      "status": "ready"
+    },
+    "c9665abec870929fb8d1ba52d3aa2bf46b4ab2df1b0d02c26417d3616c4e1325": {
+      "kind": "video",
+      "assetId": "0a694902-2f52-45e2-9c47-e46a41f9ed6f",
+      "name": "comments-and-code-style.mp4",
+      "at": "2026-12-13T03:26:35.720Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "d6beadd2d04732ec7255f7a04fb7de6d04e5c3cda80bb069cd030b28990581ff": {
+      "kind": "video",
+      "assetId": "b66498d3-f9d3-4997-ae5c-7eef67fe1fb4",
+      "name": "terraform-files-and-project-layout.mp4",
+      "at": "2026-12-13T03:26:52.833Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "825666671ea87d7b511aaaf8de5da030998aede9b40c8f3fabaa9e4fca2983a7": {
+      "kind": "video",
+      "assetId": "418c18a6-b610-42fc-a307-d400e6f22654",
+      "name": "the-dependency-lock-file.mp4",
+      "at": "2026-12-13T03:27:08.432Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "69f0154238efdde80947fb46b21096e9c52904403cc4075a138c06ee3886576c": {
+      "kind": "video",
+      "assetId": "548460ea-5243-4d17-a55b-3ace5da0c1d6",
+      "name": "input-variables-types-and-tfvars-files.mp4",
+      "at": "2026-12-13T03:27:22.323Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "db3f9695d83ec763de45af34926f5ed93910378a8d7af137086a2060afa85ecd": {
+      "kind": "video",
+      "assetId": "628895ec-6840-4d86-b241-7a7fd317850e",
+      "name": "string-number-and-bool-variables.mp4",
+      "at": "2026-12-13T03:27:31.798Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ],
+      "status": "ready"
     }
   }
 }
