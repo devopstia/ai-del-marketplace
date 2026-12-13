@@ -14032,6 +14032,17 @@
         "terraform-aws"
       ],
       "status": "ready"
+    },
+    "8986e165296cd318c06f2480146f098073c6c1fe3ec141ba8a372e15906db540": {
+      "kind": "video",
+      "assetId": "c8b4f983-937f-4aaf-8fbb-a7e7e2c1d0a2",
+      "name": "providers-and-version-constraints.mp4",
+      "at": "2026-12-13T03:40:22.833Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure"
+      ],
+      "status": "ready"
     }
   }
 }
