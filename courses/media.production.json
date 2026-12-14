@@ -3793,7 +3793,9 @@
       "at": "2026-11-29T20:05:01.246Z",
       "courses": [
         "terraform-aws",
-        "terraform-azure"
+        "terraform-azure",
+        "terraform-azure-beginners",
+        "terraform-aws-beginners"
       ]
     },
     "10b35cffc22007b88d73575814aacc1edda10b1c6aa3ac687f47415fcb603eb9": {
@@ -14041,6 +14043,352 @@
       "courses": [
         "terraform-azure-beginners",
         "terraform-azure"
+      ],
+      "status": "ready"
+    },
+    "37501c9ed6d4aa717d653fce3d53335597c398eb846239a38e88afbff89a3f48": {
+      "kind": "video",
+      "assetId": "500b3a09-4409-4231-8236-bf3e92ea7f21",
+      "name": "the-aws-ai-services-map.mp4",
+      "at": "2026-12-14T18:11:21.208Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "prep-aif-c01",
+        "ai-devops-aws-beginners"
+      ],
+      "status": "ready"
+    },
+    "8a3ebe0e35417af328a39042bed2c7d0ed5bac7a3a16b9cc0b4283eb264c89d9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/b0a667a8-609f-4401-9897-fec75dc97e10/the-aws-ai-services-map-slides.pdf",
+      "name": "the-aws-ai-services-map-slides.pdf",
+      "at": "2026-12-14T18:11:22.707Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "prep-aif-c01",
+        "ai-devops-aws-beginners"
+      ]
+    },
+    "de12598e9b9a0adb00ea5e12da14aa1c8b8cfc13544a11cc2d4ed1af070fe37e": {
+      "kind": "video",
+      "assetId": "5ab3365c-727c-4176-8bc6-930d355c0db9",
+      "name": "choosing-the-right-ai-service-on-aws-or-azure.mp4",
+      "at": "2026-12-14T18:11:39.207Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "prep-aif-c01",
+        "ai-devops-aws-beginners",
+        "ai-devops-azure-beginners",
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "7d4ec18d7d40a89084dd8a508b11027388ef8aef0ca81cbfcee712d743f6e44b": {
+      "kind": "video",
+      "assetId": "68ea5e05-8b83-4300-bf1d-d8c2ec6616b4",
+      "name": "amazon-bedrock-explained.mp4",
+      "at": "2026-12-14T18:12:06.050Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "prep-aif-c01",
+        "ai-devops-aws-beginners",
+        "cloud-engineering-aws"
+      ],
+      "status": "ready"
+    },
+    "858595a299824f13d7a4bebd10b6d78a83a2a7b5ea0766792e0595b2784a629f": {
+      "kind": "video",
+      "assetId": "62346f1d-d06f-4d20-82d5-ae3beebd8e0c",
+      "name": "set-up-the-aws-and-azure-cli-for-the-labs.mp4",
+      "at": "2026-12-14T18:13:07.961Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "kubernetes-masterclass",
+        "ai-devops-aws-beginners",
+        "cloud-engineering-aws",
+        "ai-devops-azure-beginners",
+        "bash-python-automation-masterclass",
+        "cloud-engineering-azure",
+        "docker-masterclass",
+        "observability-sre-masterclass"
+      ],
+      "status": "ready"
+    },
+    "4f025132174506369dc7e09f7ea007a90af4c868bc51f0e7c0d1ce489c4dac81": {
+      "kind": "video",
+      "assetId": "449817ec-c166-4da8-9429-41c707ae9877",
+      "name": "the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock.mp4",
+      "at": "2026-12-14T18:13:43.729Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "5fa39d26c66b1892b95118c98e4e107aacbface10b75dfc041ef0141875a6c1c": {
+      "kind": "video",
+      "assetId": "65b2f600-0b83-476d-9ba3-d91893beb341",
+      "name": "build-a-rag-system-on-aws-with-bedrock-knowledge-bases.mp4",
+      "at": "2026-12-14T18:14:46.214Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "prep-aif-c01",
+        "cloud-engineering-aws",
+        "prep-aip-c01"
+      ],
+      "status": "ready"
+    },
+    "ba370ecd15a421e0785e36afe64bccb5e4fe7ec6b67b23c9766621165a6b988c": {
+      "kind": "video",
+      "assetId": "d0e8bb8e-2089-49b8-ac9a-f9d5961c8e42",
+      "name": "ai-chatbot-versus-ai-agent-side-by-side.mp4",
+      "at": "2026-12-14T18:15:44.646Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "prep-aif-c01",
+        "free-agents-mcp",
+        "intro-ai-for-devops"
+      ],
+      "status": "ready"
+    },
+    "5c09a0e098cb671c28030edc831dfed0e71951bdc3859517391f7db55e65c113": {
+      "kind": "video",
+      "assetId": "2f24af97-77ad-4a78-81c7-039c351dbd5f",
+      "name": "an-ai-agent-that-fixes-kubernetes-workloads.mp4",
+      "at": "2026-12-14T18:16:22.765Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure",
+        "devsecops-aws",
+        "devsecops-azure",
+        "kubernetes-masterclass"
+      ],
+      "status": "ready"
+    },
+    "a1b456220c29d3e78e9651b4754e64ea780c05aeaf116b4e0bb82c2de1b9664b": {
+      "kind": "video",
+      "assetId": "eda36334-e3e3-47ed-ba6b-a14abc30c4cf",
+      "name": "where-ai-fits-in-a-cicd-pipeline.mp4",
+      "at": "2026-12-14T18:16:46.111Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "cicd-gitops-masterclass"
+      ],
+      "status": "ready"
+    },
+    "28eb0dd4ae90ca8b88ae6562d5faf017d2ce1c00a512a598cb5b5f0eada5b3e6": {
+      "kind": "video",
+      "assetId": "54798a63-5984-442a-9f99-b1ca9eab7847",
+      "name": "deployment-notifications-from-ci-with-n8n.mp4",
+      "at": "2026-12-14T18:17:35.857Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "cicd-gitops-masterclass",
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "53b7639c47882c62c79aafc80e21584668a6b3bcc2bcdb182a858c425946553b": {
+      "kind": "video",
+      "assetId": "293c0072-501f-408c-a484-62199e8a1b90",
+      "name": "send-github-pull-request-updates-to-your-team-chat.mp4",
+      "at": "2026-12-14T18:18:11.435Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "102d4fa29e623c2f23b5417ca62db81aac1e533fdb4e40510e725e7cb679d3b0": {
+      "kind": "video",
+      "assetId": "1c95576c-c905-4cca-bc32-4feee8dfecef",
+      "name": "incident-management-with-n8n-severity-escalation-resolution.mp4",
+      "at": "2026-12-14T18:19:00.498Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "observability-sre-masterclass",
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "156659923daddab6f2531534393a94a6444a9d6b1937ed42bdff71a9227e14e1": {
+      "kind": "video",
+      "assetId": "61b57cdb-b5ee-4105-9345-bbeaf5068e10",
+      "name": "intelligent-alerting-grouping-suppression-and-urgency-scoring.mp4",
+      "at": "2026-12-14T18:19:51.549Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure",
+        "observability-sre-masterclass",
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "ad5a5b6e3195d4dfc9ea9f97024c2185879f7a7424fdb4b5652bc7ecd271d94b": {
+      "kind": "video",
+      "assetId": "af96db4f-bf02-4c9a-bebe-65235fbd3e93",
+      "name": "ai-incident-triage-ranked-hypotheses-a-human-confirms.mp4",
+      "at": "2026-12-14T18:20:56.290Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure",
+        "devsecops-aws",
+        "devsecops-azure",
+        "observability-sre-masterclass",
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "e5eb98089eac9273800f23b2ce5b8cf1c7403f015a9dfe171bee4b1f601b2702": {
+      "kind": "video",
+      "assetId": "70dea6f2-0662-49cb-be0a-7fc120dc9bb1",
+      "name": "build-an-ai-ops-agent-in-n8n-with-tools-memory-and-guardrails.mp4",
+      "at": "2026-12-14T18:21:52.133Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "e65d64b686815214da51295de6e6e7c32d9bfba812d82f146c8ac921504d8c89": {
+      "kind": "video",
+      "assetId": "629751a8-6bf7-4dba-9e35-9237960b57e5",
+      "name": "what-mcp-is-and-why-every-platform-adopted-it.mp4",
+      "at": "2026-12-14T18:22:25.459Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure",
+        "devsecops-aws",
+        "devsecops-azure",
+        "prep-aif-c01",
+        "free-agents-mcp",
+        "intro-ai-for-devops",
+        "cicd-gitops-masterclass"
+      ],
+      "status": "ready"
+    },
+    "757bc721d1889b8706caf7cc310226930140d129306aa175c4b9ee2cb000826b": {
+      "kind": "video",
+      "assetId": "8e6827cc-e40f-48b8-8e1d-a9b66b653c20",
+      "name": "prompting-rag-fine-tuning-or-pre-training-what-each-costs.mp4",
+      "at": "2026-12-14T18:31:41.448Z",
+      "courses": [
+        "free-rag-explained",
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "081a90893617649c2baae5b49c869df3dd981d409ce46f18552202d7c3c72832": {
+      "kind": "video",
+      "assetId": "992b8585-3367-431d-8d52-6a731aef8e51",
+      "name": "install-terraform-the-right-way-versions-tfenv-and-docker.mp4",
+      "at": "2026-12-14T19:30:01.026Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "23afcaceeadb4d2353ee51c1dda6ed05a1088f3b9aefbdfae2724fc82b396390": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/671b3283-e55e-4f2e-bdae-59202cce76d0/install-terraform-the-right-way-versions-tfenv-and-docker-slides.pdf",
+      "name": "install-terraform-the-right-way-versions-tfenv-and-docker-slides.pdf",
+      "at": "2026-12-14T19:30:03.375Z",
+      "courses": [
+        "terraform-azure-beginners",
+        "terraform-azure",
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ]
+    },
+    "183480038ebc162d994f28e03f6747c6acb12b5152a90ff188584aef799fbe3f": {
+      "kind": "video",
+      "assetId": "e0dc4716-1695-44f9-9907-415672a4eb47",
+      "name": "your-first-resources-on-the-cloud.mp4",
+      "at": "2026-12-14T19:32:03.901Z",
+      "courses": [
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "6c60bad036fb48a34cd160778bfb92d41d8da9e4a3601d43afe8a08b85d28bb6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/89f962b6-cb30-44bb-8fc9-123b5006e021/resources/a9a3b554-5f7b-499a-b21e-9cb6cf17cb6a/your-first-resources-on-the-cloud-slides.pdf",
+      "name": "your-first-resources-on-the-cloud-slides.pdf",
+      "at": "2026-12-14T19:32:06.120Z",
+      "courses": [
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ]
+    },
+    "4c069616435f87224992fddfaad32cecaaf9004f87943b3d0dc9dc025bab35d0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/89f962b6-cb30-44bb-8fc9-123b5006e021/resources/3f15d864-2d39-4871-bc31-37875a4b1389/your-first-resources-on-the-cloud-lab.zip",
+      "name": "your-first-resources-on-the-cloud-lab.zip",
+      "at": "2026-12-14T19:32:06.435Z",
+      "courses": [
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ]
+    },
+    "053cdc6573a7b019b137a21a65925fbf9369124e8b4086e6823c80642543454c": {
+      "kind": "video",
+      "assetId": "478a3ecb-6311-41eb-915c-34dffffe7de7",
+      "name": "variables-in-practice-on-the-cloud.mp4",
+      "at": "2026-12-14T19:32:41.067Z",
+      "courses": [
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "56e8a70d3f37bcfa0ba74d49a51beb4eeb66c64ddbe0268f6e232e1574006f10": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/89f962b6-cb30-44bb-8fc9-123b5006e021/resources/fd0922cc-3eb8-4c7b-be20-81a05b85f008/variables-in-practice-on-the-cloud-slides.pdf",
+      "name": "variables-in-practice-on-the-cloud-slides.pdf",
+      "at": "2026-12-14T19:32:42.695Z",
+      "courses": [
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ]
+    },
+    "42905378f1d605bbd2e8d14c1de3aa0ea6542c74ecfbfaa8a6823440646578ca": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/89f962b6-cb30-44bb-8fc9-123b5006e021/resources/87a12764-2659-4e09-a363-17daa22d92f4/variables-in-practice-on-the-cloud-lab.zip",
+      "name": "variables-in-practice-on-the-cloud-lab.zip",
+      "at": "2026-12-14T19:32:43.004Z",
+      "courses": [
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ]
+    },
+    "e7637ff169818d64470cd7d26bcb56b270217ee8f9fa485aede6031fd0050dbf": {
+      "kind": "video",
+      "assetId": "842d3cfb-44ee-4d3c-b094-9a69bb0b0bb9",
+      "name": "alert-on-kubernetes-problems-without-the-noise.mp4",
+      "at": "2026-12-14T19:35:06.789Z",
+      "courses": [
+        "n8n-automation"
       ],
       "status": "ready"
     }

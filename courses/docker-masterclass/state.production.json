@@ -156,7 +156,8 @@
     "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d",
     "13456ad2-6e1d-4307-ad5b-99848c00226a": "37f4a6c93c721d06233a09d658d9255db587a9ad223c01396c260b2aae2e410a",
     "d5c06661-7892-4353-99cd-62087a348f30": "b68713feb4cfcc809f5b5392b3e25443adc579aba9f53c70244d94312690a9cf",
-    "dbab097f-b1ae-4f5d-82da-1a5680d492b2": "f3963f8042636115e135d8c47eb80fefedc8cdaa85e3f7c673cdd728efe9dc1e"
+    "dbab097f-b1ae-4f5d-82da-1a5680d492b2": "f3963f8042636115e135d8c47eb80fefedc8cdaa85e3f7c673cdd728efe9dc1e",
+    "62346f1d-d06f-4d20-82d5-ae3beebd8e0c": "255b66d2883ff604b1b3fb0b3c579c420cfda9673ff75df23dc8d84d4d542556"
   },
   "resources": {
     "16-cloud-labs/01-cloud-cli-setup-live#slides": "bf032d97220aa144293c0658ab110e11a10f884040a87ea31fdb684d7a999aac",
@@ -171,7 +172,7 @@
     "40-devsecops-shared/44-dso-hadolint#labs": "29c7ad0d36f9878775e18c5be9b3f08a1fc371e6a087af89ab44fa09084be978"
   },
   "quizFiles": {
-    "16-cloud-labs/01-cloud-cli-setup-live": "b0c0f8391c403f0ab64544243a78cca2a7176a5587961ee8fca2cddaac7d6f32",
+    "16-cloud-labs/01-cloud-cli-setup-live": "e149796f791c5ab5bc131c1d8b2fc81e9e72185192e533251e5d7986f75ee829",
     "26-llmops/04-llmops-04-project1-ollama-app": "ab06e924b8e1c14d1f726f721549b700d59b357c4bae2f83759ed675219daaa8",
     "16-cloud-labs/06-rag-stack-live": "fea21d74e0d7bbd35311ee222e9497dd0dd805ff71af13d2c4b1a4ea3e6986cf",
     "16-cloud-labs/10-s2-docker-skill-agents-live": "501bd8f1800738f46e5503ceefefdda303bbfd058c792417898030a36e773b46",

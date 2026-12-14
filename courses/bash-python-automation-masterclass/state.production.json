@@ -139,7 +139,8 @@
     "78b46ccb-6516-42f1-ab25-27f90221da9b": "df64e2bc9387671cbd2a6b05040e92d0a5bb967f5c2e806fef59503153818fe3",
     "537a9d5f-317e-4a28-9588-584100aac2c7": "ee1260a9364132cd58ffa944ddfb7cd7ee978b3d39f103af9220ed260809317f",
     "f930e783-7d10-4ca4-a3ea-d780b5dff445": "8f31416155f61c0bb6675cc1f4cca19c7211f054ac94d744357a0911ff2c3edd",
-    "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d"
+    "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d",
+    "62346f1d-d06f-4d20-82d5-ae3beebd8e0c": "255b66d2883ff604b1b3fb0b3c579c420cfda9673ff75df23dc8d84d4d542556"
   },
   "resources": {
     "22-vscode/03-vsc-03-interface-tour#slides": "351314018cf0c718acde6b81b30256d57c0d9b2db39586fd535b00f712eaa35c",
@@ -152,7 +153,7 @@
   },
   "quizFiles": {
     "22-vscode/03-vsc-03-interface-tour": "5068fc922521ddbfe182d5629bb90f2f2ac01cbf77e1a4af042f5d875d8e2d51",
-    "16-cloud-labs/01-cloud-cli-setup-live": "b0c0f8391c403f0ab64544243a78cca2a7176a5587961ee8fca2cddaac7d6f32",
+    "16-cloud-labs/01-cloud-cli-setup-live": "e149796f791c5ab5bc131c1d8b2fc81e9e72185192e533251e5d7986f75ee829",
     "21-claude-code/01-cc1-claude-md-in-depth": "0d140b0c8f6bc7ebf6882fa8410f3b98bf4377ee4f525f9eeaf4516d33ddd810",
     "21-claude-code/03-cc2-claude-folder-live": "51f9dc24d9fc83a32dd44616075ed6ba3d37b8a67deb270d66a88dd8bd022396"
   }

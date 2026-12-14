@@ -308,7 +308,8 @@
     "418c18a6-b610-42fc-a307-d400e6f22654": "c02506de51804d08eb1f99611bd840d77c025313d820304d6a5535b4c560cfe6",
     "548460ea-5243-4d17-a55b-3ace5da0c1d6": "8e850da35e98e4c11746c3b0de6d3b9a2597d6ce2c907bbd766391c08d0d6027",
     "628895ec-6840-4d86-b241-7a7fd317850e": "e9570f4c085eddab8cf296a5fedef68bcd5258e39c5dc3bd4a07bd88818dd84a",
-    "c8b4f983-937f-4aaf-8fbb-a7e7e2c1d0a2": "91228db985b20849cf4782585272117efd554653237515827f79fb48eb7873e4"
+    "c8b4f983-937f-4aaf-8fbb-a7e7e2c1d0a2": "91228db985b20849cf4782585272117efd554653237515827f79fb48eb7873e4",
+    "992b8585-3367-431d-8d52-6a731aef8e51": "8156e1fd1021ebc6e6a9e45354f918a46b0eb119c2dcbe73af9ab686410562cf"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
@@ -319,7 +320,7 @@
     "27-terraform-shared/03-tf-iac-tools-compared#labs": "f553a4b55d3fa55e6f4b6a0dd009b702615cbcbf5f705d97c079134585e1cfc8",
     "27-terraform-shared/04-tf-vs-code-terraform-extensions#slides": "619b23cd26886e1a1daaef5127a84b9975f6944cf7968be83088eccf3c35bab7",
     "27-terraform-shared/04-tf-vs-code-terraform-extensions#labs": "d798dedba9734bcf62346da66a518629024ee69e04587944bbd83417ef4607a2",
-    "27-terraform-shared/05-tf-install-terraform-right-way#slides": "65fe3ab1502f3e09fdf25cc976057c11c7057d62073e75767c8bf15a078022a0",
+    "27-terraform-shared/05-tf-install-terraform-right-way#slides": "23afcaceeadb4d2353ee51c1dda6ed05a1088f3b9aefbdfae2724fc82b396390",
     "27-terraform-shared/05-tf-install-terraform-right-way#labs": "e815a52fadefe875880ff69c862bb864b053ce50e335aa880d17da84cdcb1652",
     "27-terraform-shared/07-tf-core-workflow#slides": "3d973efbac8cb584ef64f1bd2fd095ab281eee047333be6499d66e7941c2d80f",
     "27-terraform-shared/07-tf-core-workflow#labs": "d71d569943e0a276091afe5bd56fbcdd7cd907cf3a5be051c52fe21b85912535",
@@ -361,14 +362,14 @@
   "quizFiles": {
     "27-terraform-shared/01-tf-click-ops-to-code": "8c894d8b9cbd511531bf852959d12e091722034c361e781de09f6226a66c4b71",
     "27-terraform-shared/02-tf-what-is-iac": "d359e6b2ec05a6f2bc8d531b4f8e0594da74ba6b21bc4c1b8da39466bdc7eeed",
-    "27-terraform-shared/03-tf-iac-tools-compared": "94a637c6ab841b79ea63f6adca4ba7a4eaaad5b880be3a875861b9a418fba5f5",
+    "27-terraform-shared/03-tf-iac-tools-compared": "8c0511fd1f07511fd0b83739a374238ee6aa786403cf42cb78570b0604da099a",
     "27-terraform-shared/04-tf-vs-code-terraform-extensions": "5ce40418c7daae25f31d96a4e7ce579d1d01fef97a5e0f8b65cc032ca4920555",
-    "27-terraform-shared/05-tf-install-terraform-right-way": "7c0f77f69c5c3b40f981f7ce8cb59797de463ea095c50c335d0461d14ee6513c",
-    "27-terraform-shared/07-tf-core-workflow": "097a9a1c2173b965887e3d93425b09ea1d15d60925304c3c4af321fa122b8937",
+    "27-terraform-shared/05-tf-install-terraform-right-way": "8e17a26a7bd5c9d276d048a23e9bcf1e3efd621b5ff88dedc4be1bc9df2c2213",
+    "27-terraform-shared/07-tf-core-workflow": "cc3c084cdf9f7a719cab8d3b83864126bee711589e4d43f12c95766135bac547",
     "27-terraform-shared/09-tf-terraform-files-project-layout": "20c6a9f91e3598e9318ba17183b8ab266a3a44f9265ab5c2f67fbcd87f62361b",
     "27-terraform-shared/10-tf-dependency-lock-file": "c0d5204322064b435a3f30207c287c34400c8eb4b873f4691c20f0aba9ea18b2",
     "27-terraform-shared/13-tf-locals": "86b8af4855739aa2b3cc638342a6b7242a71e9b1a42ac21877afe2c4e0c7325a",
-    "27-terraform-shared/06-tf-hcl": "350b3b2204f87b1164c8027f147f6966d6a857493d28faf9dfa5e013f45d808a",
+    "27-terraform-shared/06-tf-hcl": "b041adcdab7c54386771376502f98d114e18c686248c925cc9a5b0802dfe3d4b",
     "27-terraform-shared/08-tf-comments-code-style": "d5a39bcce5471169a6cb80862cd53d81bf3fb482d1655fb8820e883164474352",
     "27-terraform-shared/12-tf-input-variables-types-tfvars-files": "ad98c93da96429861c785025a3ae1de851c0aec4c2bc9a6aeba1c9d364f56c5f",
     "27-terraform-shared/14-tf-string-number-bool-variables": "971e575a4d8fd267b553a547c95a50919b67ce02c8585f0ae659af5b247d138e",

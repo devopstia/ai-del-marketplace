@@ -51,7 +51,10 @@
     "27-terraform-shared/04-tf-vs-code-terraform-extensions": "b31b77a9-491a-4a76-a2b8-1b3770f6a677",
     "27-terraform-shared/07-tf-core-workflow": "cc91193b-6b2b-4660-9503-fefc809873b6",
     "27-terraform-shared/13-tf-locals": "e14ed1d4-efbc-4f8a-9745-584b48b21be6",
-    "29-terraform-aws/01-tfa-training-account-safely": "3c17ebe2-6cf3-4c2d-8419-3334c0f4ddf2"
+    "29-terraform-aws/01-tfa-training-account-safely": "3c17ebe2-6cf3-4c2d-8419-3334c0f4ddf2",
+    "27-terraform-shared/05-tf-install-terraform-right-way": "ee575f27-8eb7-413e-b555-1243b641c7d2",
+    "29-terraform-aws/04-tfa-first-resources-cloud": "4d9b4172-2972-4f8a-9a82-15650569b644",
+    "29-terraform-aws/08-tfa-variables-practice-cloud": "074d2d39-7c56-4e7d-af1a-b2edfaf820d8"
   },
   "articles": {},
   "files": {
@@ -96,6 +99,42 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/89f962b6-cb30-44bb-8fc9-123b5006e021/resources/6c5ee02f-ea7e-4925-9425-75547696f4d3/your-training-account-safely-budgets-mfa-and-the-cleanup-habit-lab.zip",
       "name": "your-training-account-safely-budgets-mfa-and-the-cleanup-habit-lab.zip",
       "at": "2026-12-13T02:31:52.289Z"
+    },
+    "183480038ebc162d994f28e03f6747c6acb12b5152a90ff188584aef799fbe3f": {
+      "kind": "video",
+      "assetId": "e0dc4716-1695-44f9-9907-415672a4eb47",
+      "name": "your-first-resources-on-the-cloud.mp4",
+      "at": "2026-12-14T19:32:03.889Z"
+    },
+    "6c60bad036fb48a34cd160778bfb92d41d8da9e4a3601d43afe8a08b85d28bb6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/89f962b6-cb30-44bb-8fc9-123b5006e021/resources/a9a3b554-5f7b-499a-b21e-9cb6cf17cb6a/your-first-resources-on-the-cloud-slides.pdf",
+      "name": "your-first-resources-on-the-cloud-slides.pdf",
+      "at": "2026-12-14T19:32:06.106Z"
+    },
+    "4c069616435f87224992fddfaad32cecaaf9004f87943b3d0dc9dc025bab35d0": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/89f962b6-cb30-44bb-8fc9-123b5006e021/resources/3f15d864-2d39-4871-bc31-37875a4b1389/your-first-resources-on-the-cloud-lab.zip",
+      "name": "your-first-resources-on-the-cloud-lab.zip",
+      "at": "2026-12-14T19:32:06.428Z"
+    },
+    "053cdc6573a7b019b137a21a65925fbf9369124e8b4086e6823c80642543454c": {
+      "kind": "video",
+      "assetId": "478a3ecb-6311-41eb-915c-34dffffe7de7",
+      "name": "variables-in-practice-on-the-cloud.mp4",
+      "at": "2026-12-14T19:32:41.060Z"
+    },
+    "56e8a70d3f37bcfa0ba74d49a51beb4eeb66c64ddbe0268f6e232e1574006f10": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/89f962b6-cb30-44bb-8fc9-123b5006e021/resources/fd0922cc-3eb8-4c7b-be20-81a05b85f008/variables-in-practice-on-the-cloud-slides.pdf",
+      "name": "variables-in-practice-on-the-cloud-slides.pdf",
+      "at": "2026-12-14T19:32:42.689Z"
+    },
+    "42905378f1d605bbd2e8d14c1de3aa0ea6542c74ecfbfaa8a6823440646578ca": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/89f962b6-cb30-44bb-8fc9-123b5006e021/resources/87a12764-2659-4e09-a363-17daa22d92f4/variables-in-practice-on-the-cloud-lab.zip",
+      "name": "variables-in-practice-on-the-cloud-lab.zip",
+      "at": "2026-12-14T19:32:42.995Z"
     }
   },
   "courseId": "89f962b6-cb30-44bb-8fc9-123b5006e021",
@@ -133,7 +172,10 @@
     "b66498d3-f9d3-4997-ae5c-7eef67fe1fb4": "a9bc844bd74ed85d1077ef11d7b1b7233f8105548d917090f0b26fdabbbabdb1",
     "418c18a6-b610-42fc-a307-d400e6f22654": "c02506de51804d08eb1f99611bd840d77c025313d820304d6a5535b4c560cfe6",
     "548460ea-5243-4d17-a55b-3ace5da0c1d6": "8e850da35e98e4c11746c3b0de6d3b9a2597d6ce2c907bbd766391c08d0d6027",
-    "628895ec-6840-4d86-b241-7a7fd317850e": "e9570f4c085eddab8cf296a5fedef68bcd5258e39c5dc3bd4a07bd88818dd84a"
+    "628895ec-6840-4d86-b241-7a7fd317850e": "e9570f4c085eddab8cf296a5fedef68bcd5258e39c5dc3bd4a07bd88818dd84a",
+    "992b8585-3367-431d-8d52-6a731aef8e51": "8156e1fd1021ebc6e6a9e45354f918a46b0eb119c2dcbe73af9ab686410562cf",
+    "e0dc4716-1695-44f9-9907-415672a4eb47": "3a0ee6b9e6d4b52591e305905097367ae9dce60bbcbc923a56b3ee6a5684c003",
+    "478a3ecb-6311-41eb-915c-34dffffe7de7": "26a7ad9e7245eea21fa61b10bca7c1021ee9581fdd85ae19669f1be21144561e"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
@@ -172,13 +214,19 @@
     "27-terraform-shared/13-tf-locals#slides": "c1f8a8bb1121c559c270802c61db4ea5a5bc65d1091acbf2d63d00a927c8f584",
     "27-terraform-shared/13-tf-locals#labs": "6b2cdb1134d0310369c5f647fb2e445bb5205fffc8594cffa6a56fbdd4ecc82c",
     "29-terraform-aws/01-tfa-training-account-safely#slides": "09f7a9c67bd9c5ad7f1cdf1c9b0e48d2898690ff5c689e8cccbd898d1d1e2ab0",
-    "29-terraform-aws/01-tfa-training-account-safely#labs": "29ab563a1c47c816093371486ce45dff2fdd6c9d0a4bbcf185ea02391f66c7d6"
+    "29-terraform-aws/01-tfa-training-account-safely#labs": "29ab563a1c47c816093371486ce45dff2fdd6c9d0a4bbcf185ea02391f66c7d6",
+    "27-terraform-shared/05-tf-install-terraform-right-way#slides": "23afcaceeadb4d2353ee51c1dda6ed05a1088f3b9aefbdfae2724fc82b396390",
+    "27-terraform-shared/05-tf-install-terraform-right-way#labs": "e815a52fadefe875880ff69c862bb864b053ce50e335aa880d17da84cdcb1652",
+    "29-terraform-aws/04-tfa-first-resources-cloud#slides": "6c60bad036fb48a34cd160778bfb92d41d8da9e4a3601d43afe8a08b85d28bb6",
+    "29-terraform-aws/04-tfa-first-resources-cloud#labs": "4c069616435f87224992fddfaad32cecaaf9004f87943b3d0dc9dc025bab35d0",
+    "29-terraform-aws/08-tfa-variables-practice-cloud#slides": "56e8a70d3f37bcfa0ba74d49a51beb4eeb66c64ddbe0268f6e232e1574006f10",
+    "29-terraform-aws/08-tfa-variables-practice-cloud#labs": "42905378f1d605bbd2e8d14c1de3aa0ea6542c74ecfbfaa8a6823440646578ca"
   },
   "quizFiles": {
     "27-terraform-shared/01-tf-click-ops-to-code": "8c894d8b9cbd511531bf852959d12e091722034c361e781de09f6226a66c4b71",
     "27-terraform-shared/02-tf-what-is-iac": "d359e6b2ec05a6f2bc8d531b4f8e0594da74ba6b21bc4c1b8da39466bdc7eeed",
-    "27-terraform-shared/03-tf-iac-tools-compared": "94a637c6ab841b79ea63f6adca4ba7a4eaaad5b880be3a875861b9a418fba5f5",
-    "27-terraform-shared/06-tf-hcl": "350b3b2204f87b1164c8027f147f6966d6a857493d28faf9dfa5e013f45d808a",
+    "27-terraform-shared/03-tf-iac-tools-compared": "8c0511fd1f07511fd0b83739a374238ee6aa786403cf42cb78570b0604da099a",
+    "27-terraform-shared/06-tf-hcl": "b041adcdab7c54386771376502f98d114e18c686248c925cc9a5b0802dfe3d4b",
     "27-terraform-shared/08-tf-comments-code-style": "d5a39bcce5471169a6cb80862cd53d81bf3fb482d1655fb8820e883164474352",
     "27-terraform-shared/09-tf-terraform-files-project-layout": "20c6a9f91e3598e9318ba17183b8ab266a3a44f9265ab5c2f67fbcd87f62361b",
     "29-terraform-aws/03-tfa-providers-version-constraints": "3b1d13da17708c53c6ce48b6e5232e4ce929a3708cc54767866697d2a79f325a",
@@ -191,8 +239,11 @@
     "27-terraform-shared/16-tf-structures": "e8e16cffaffe76772ec6316112ea84875f6def9576f89f3692de935dbf10757f",
     "27-terraform-shared/18-tf-variable-validation-sensitive-values": "437bdb009de30dc7f80dcb78148df525d6f13de70c7f4116e0b5936ba271c3b4",
     "27-terraform-shared/04-tf-vs-code-terraform-extensions": "5ce40418c7daae25f31d96a4e7ce579d1d01fef97a5e0f8b65cc032ca4920555",
-    "27-terraform-shared/07-tf-core-workflow": "097a9a1c2173b965887e3d93425b09ea1d15d60925304c3c4af321fa122b8937",
+    "27-terraform-shared/07-tf-core-workflow": "cc3c084cdf9f7a719cab8d3b83864126bee711589e4d43f12c95766135bac547",
     "27-terraform-shared/13-tf-locals": "86b8af4855739aa2b3cc638342a6b7242a71e9b1a42ac21877afe2c4e0c7325a",
-    "29-terraform-aws/01-tfa-training-account-safely": "6505cd6beb49206a429287872718aa621b9fc07643c340c7f6aa1c5b75e279f6"
+    "29-terraform-aws/01-tfa-training-account-safely": "6505cd6beb49206a429287872718aa621b9fc07643c340c7f6aa1c5b75e279f6",
+    "27-terraform-shared/05-tf-install-terraform-right-way": "8e17a26a7bd5c9d276d048a23e9bcf1e3efd621b5ff88dedc4be1bc9df2c2213",
+    "29-terraform-aws/04-tfa-first-resources-cloud": "1ca5855a799a218dc90a0afbf758ef125b6c1e9a5d4b3fa351206f9629bef6e7",
+    "29-terraform-aws/08-tfa-variables-practice-cloud": "c6ac931366bda1b3c7be0f2c66ff50e941a15de386276cb35f1c8557f253e8c1"
   }
 }

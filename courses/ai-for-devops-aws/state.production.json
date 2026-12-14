@@ -915,6 +915,108 @@
       "assetId": "3bce1626-15c6-45ea-99bc-31a61ff1893e",
       "name": "skill-based-agents-one-job-clear-limits.mp4",
       "at": "2026-12-12T17:14:08.915Z"
+    },
+    "37501c9ed6d4aa717d653fce3d53335597c398eb846239a38e88afbff89a3f48": {
+      "kind": "video",
+      "assetId": "500b3a09-4409-4231-8236-bf3e92ea7f21",
+      "name": "the-aws-ai-services-map.mp4",
+      "at": "2026-12-14T18:11:21.199Z"
+    },
+    "8a3ebe0e35417af328a39042bed2c7d0ed5bac7a3a16b9cc0b4283eb264c89d9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/b2375ce8-a6ef-480f-8ff2-8972362afb6e/resources/b0a667a8-609f-4401-9897-fec75dc97e10/the-aws-ai-services-map-slides.pdf",
+      "name": "the-aws-ai-services-map-slides.pdf",
+      "at": "2026-12-14T18:11:22.687Z"
+    },
+    "de12598e9b9a0adb00ea5e12da14aa1c8b8cfc13544a11cc2d4ed1af070fe37e": {
+      "kind": "video",
+      "assetId": "5ab3365c-727c-4176-8bc6-930d355c0db9",
+      "name": "choosing-the-right-ai-service-on-aws-or-azure.mp4",
+      "at": "2026-12-14T18:11:39.199Z"
+    },
+    "7d4ec18d7d40a89084dd8a508b11027388ef8aef0ca81cbfcee712d743f6e44b": {
+      "kind": "video",
+      "assetId": "68ea5e05-8b83-4300-bf1d-d8c2ec6616b4",
+      "name": "amazon-bedrock-explained.mp4",
+      "at": "2026-12-14T18:12:06.041Z"
+    },
+    "858595a299824f13d7a4bebd10b6d78a83a2a7b5ea0766792e0595b2784a629f": {
+      "kind": "video",
+      "assetId": "62346f1d-d06f-4d20-82d5-ae3beebd8e0c",
+      "name": "set-up-the-aws-and-azure-cli-for-the-labs.mp4",
+      "at": "2026-12-14T18:13:07.949Z"
+    },
+    "4f025132174506369dc7e09f7ea007a90af4c868bc51f0e7c0d1ce489c4dac81": {
+      "kind": "video",
+      "assetId": "449817ec-c166-4da8-9429-41c707ae9877",
+      "name": "the-same-outage-fixed-with-an-ai-helper-on-amazon-bedrock.mp4",
+      "at": "2026-12-14T18:13:43.721Z"
+    },
+    "5fa39d26c66b1892b95118c98e4e107aacbface10b75dfc041ef0141875a6c1c": {
+      "kind": "video",
+      "assetId": "65b2f600-0b83-476d-9ba3-d91893beb341",
+      "name": "build-a-rag-system-on-aws-with-bedrock-knowledge-bases.mp4",
+      "at": "2026-12-14T18:14:46.206Z"
+    },
+    "ba370ecd15a421e0785e36afe64bccb5e4fe7ec6b67b23c9766621165a6b988c": {
+      "kind": "video",
+      "assetId": "d0e8bb8e-2089-49b8-ac9a-f9d5961c8e42",
+      "name": "ai-chatbot-versus-ai-agent-side-by-side.mp4",
+      "at": "2026-12-14T18:15:44.639Z"
+    },
+    "5c09a0e098cb671c28030edc831dfed0e71951bdc3859517391f7db55e65c113": {
+      "kind": "video",
+      "assetId": "2f24af97-77ad-4a78-81c7-039c351dbd5f",
+      "name": "an-ai-agent-that-fixes-kubernetes-workloads.mp4",
+      "at": "2026-12-14T18:16:22.753Z"
+    },
+    "a1b456220c29d3e78e9651b4754e64ea780c05aeaf116b4e0bb82c2de1b9664b": {
+      "kind": "video",
+      "assetId": "eda36334-e3e3-47ed-ba6b-a14abc30c4cf",
+      "name": "where-ai-fits-in-a-cicd-pipeline.mp4",
+      "at": "2026-12-14T18:16:46.101Z"
+    },
+    "28eb0dd4ae90ca8b88ae6562d5faf017d2ce1c00a512a598cb5b5f0eada5b3e6": {
+      "kind": "video",
+      "assetId": "54798a63-5984-442a-9f99-b1ca9eab7847",
+      "name": "deployment-notifications-from-ci-with-n8n.mp4",
+      "at": "2026-12-14T18:17:35.849Z"
+    },
+    "53b7639c47882c62c79aafc80e21584668a6b3bcc2bcdb182a858c425946553b": {
+      "kind": "video",
+      "assetId": "293c0072-501f-408c-a484-62199e8a1b90",
+      "name": "send-github-pull-request-updates-to-your-team-chat.mp4",
+      "at": "2026-12-14T18:18:11.427Z"
+    },
+    "102d4fa29e623c2f23b5417ca62db81aac1e533fdb4e40510e725e7cb679d3b0": {
+      "kind": "video",
+      "assetId": "1c95576c-c905-4cca-bc32-4feee8dfecef",
+      "name": "incident-management-with-n8n-severity-escalation-resolution.mp4",
+      "at": "2026-12-14T18:19:00.490Z"
+    },
+    "156659923daddab6f2531534393a94a6444a9d6b1937ed42bdff71a9227e14e1": {
+      "kind": "video",
+      "assetId": "61b57cdb-b5ee-4105-9345-bbeaf5068e10",
+      "name": "intelligent-alerting-grouping-suppression-and-urgency-scoring.mp4",
+      "at": "2026-12-14T18:19:51.540Z"
+    },
+    "ad5a5b6e3195d4dfc9ea9f97024c2185879f7a7424fdb4b5652bc7ecd271d94b": {
+      "kind": "video",
+      "assetId": "af96db4f-bf02-4c9a-bebe-65235fbd3e93",
+      "name": "ai-incident-triage-ranked-hypotheses-a-human-confirms.mp4",
+      "at": "2026-12-14T18:20:56.281Z"
+    },
+    "e5eb98089eac9273800f23b2ce5b8cf1c7403f015a9dfe171bee4b1f601b2702": {
+      "kind": "video",
+      "assetId": "70dea6f2-0662-49cb-be0a-7fc120dc9bb1",
+      "name": "build-an-ai-ops-agent-in-n8n-with-tools-memory-and-guardrails.mp4",
+      "at": "2026-12-14T18:21:52.123Z"
+    },
+    "e65d64b686815214da51295de6e6e7c32d9bfba812d82f146c8ac921504d8c89": {
+      "kind": "video",
+      "assetId": "629751a8-6bf7-4dba-9e35-9237960b57e5",
+      "name": "what-mcp-is-and-why-every-platform-adopted-it.mp4",
+      "at": "2026-12-14T18:22:25.448Z"
     }
   },
   "courseId": "b2375ce8-a6ef-480f-8ff2-8972362afb6e",
@@ -1045,7 +1147,23 @@
     "33fd82b7-2fa4-4ed5-84b2-6914595ed198": "e6dca6113ae956cad5cdf5fcf0ebbaa875c7cd3763c5d4e216cd9a5492c33fba",
     "5894d406-ff0e-49b7-b97a-f4fb9cdf3a72": "5fe586f93be710db347a80f67140fd350a96725231137183a3da896009cd9dee",
     "e6dfee6e-39d9-4fea-ba8b-611eb40f5ea8": "f156749c0e9a6af1de0744815134d202cde33e157f881d3571b5918d10b08291",
-    "3bce1626-15c6-45ea-99bc-31a61ff1893e": "dbee5ea33e40d47c68de660eb1c8b2c690eea1977c427ee652e30d0c51f99d29"
+    "3bce1626-15c6-45ea-99bc-31a61ff1893e": "dbee5ea33e40d47c68de660eb1c8b2c690eea1977c427ee652e30d0c51f99d29",
+    "500b3a09-4409-4231-8236-bf3e92ea7f21": "c60eec6cb1232243e47fc6812ad45eea4049bbf0978239d66558c72798e71074",
+    "5ab3365c-727c-4176-8bc6-930d355c0db9": "2756748a5c1b444be575127002e141bb44186bdfbda869398aa9bd9fedd1424e",
+    "68ea5e05-8b83-4300-bf1d-d8c2ec6616b4": "489dbd5241d446c070f9545a48c301ff6e6ffb6744d39a4febd7c0c3574c51f2",
+    "62346f1d-d06f-4d20-82d5-ae3beebd8e0c": "255b66d2883ff604b1b3fb0b3c579c420cfda9673ff75df23dc8d84d4d542556",
+    "449817ec-c166-4da8-9429-41c707ae9877": "08fddd914f4fc24d0e761b0ba0f84b1460c6395cba43f905dafe1bd39e2445f7",
+    "65b2f600-0b83-476d-9ba3-d91893beb341": "084f8d05a5ed9cccbead68a129af369e31f4e40aea15e7a7a2aefe9ff824becd",
+    "d0e8bb8e-2089-49b8-ac9a-f9d5961c8e42": "c753d4dea3956ded03cc65c44a585799cafba2bb3675da3e5ecec427f998a19c",
+    "2f24af97-77ad-4a78-81c7-039c351dbd5f": "14d6b0aa16b38d9b2cb6e4c7176d1c8ddedde746cfdafd5e43049b68650851e8",
+    "eda36334-e3e3-47ed-ba6b-a14abc30c4cf": "ea5d4b14fba4a1429da60c413d38b05d94aa51d2bbfad4a3bc2318ee6f885ada",
+    "54798a63-5984-442a-9f99-b1ca9eab7847": "2d3199a938477708872c6b9c7f63ca23c03f444b0dea4af7ecfef549af8d58e9",
+    "293c0072-501f-408c-a484-62199e8a1b90": "83d932c3c0025408430a922a2848b0d15b148c36de2ae029dc409e8f2cd38943",
+    "1c95576c-c905-4cca-bc32-4feee8dfecef": "ec8de5dcef0accefad1135ac40bef897b5a5b8773ab7513c45a64bc5a0310e34",
+    "61b57cdb-b5ee-4105-9345-bbeaf5068e10": "22340c82ff4285a33bbe5544468528e1ab60e176ff8668f86dfe85cf8993d0bf",
+    "af96db4f-bf02-4c9a-bebe-65235fbd3e93": "991e08ad0558051ed607a1949fad710a0c6246470fd5862b20aeda049c566647",
+    "70dea6f2-0662-49cb-be0a-7fc120dc9bb1": "92d697c66adfcccad2eb389f8d66dbafb933c95acfed12c0b6b948c2ff286da9",
+    "629751a8-6bf7-4dba-9e35-9237960b57e5": "b334c5138a621229337b47c9f269bccb0b4e26234906d7ea9b3b8917ddacacf5"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -1062,7 +1180,7 @@
     "21-claude-code/02-cc1-claude-md-live#labs": "0c50725558b3ee38fe843c15d566e9a6a5fcd66eb89f772b43201cd873a3952a",
     "21-claude-code/03-cc2-claude-folder-live#slides": "9a4e6435370ddd31548563bfa0dbdc769953ecf91e464f8ecd78f028e6f9308d",
     "21-claude-code/03-cc2-claude-folder-live#labs": "af3f61053582393e0ff75343bc66275d5732968e4de558582dd97ad0171104cc",
-    "17-cloud-ai/01-aws-ai-services-map#slides": "32a484a0c63793bbb4742431e2f6c0905ddda96bb6db4be028947dd6459cece2",
+    "17-cloud-ai/01-aws-ai-services-map#slides": "8a3ebe0e35417af328a39042bed2c7d0ed5bac7a3a16b9cc0b4283eb264c89d9",
     "17-cloud-ai/03-choosing-ai-service#slides": "0f9c47dc31969bf8eaec479bba5f994a86c088b21cfffbf124f8f31bf07d7f2b",
     "17-cloud-ai/04-amazon-bedrock-explained#slides": "6fba676ae5eab915078115193dae54130141dc91b4c1b25d2e003a5aeda6f96f",
     "16-cloud-labs/04-bedrock-chatbot-live#slides": "18493ecd25a73915a5f4e9e9400679543b2167a5a647e92e183dd450175c1466",
@@ -1150,9 +1268,9 @@
     "21-claude-code/01-cc1-claude-md-in-depth": "0d140b0c8f6bc7ebf6882fa8410f3b98bf4377ee4f525f9eeaf4516d33ddd810",
     "21-claude-code/02-cc1-claude-md-live": "35702f42cf8efec4bab63beb3bf82f065fc3eded52b31c20fcf74e26b583ea96",
     "21-claude-code/03-cc2-claude-folder-live": "51f9dc24d9fc83a32dd44616075ed6ba3d37b8a67deb270d66a88dd8bd022396",
-    "17-cloud-ai/01-aws-ai-services-map": "2445c614e5cd4656895ecb55629d8376027bba269398e6bbf28ab31b1edbfed5",
+    "17-cloud-ai/01-aws-ai-services-map": "f6077fed9a7aafe5575c705fa0f1c87bd08446997b9cccdf180709825c32245e",
     "17-cloud-ai/03-choosing-ai-service": "90f0eed183d0b1e8c1d2e47ae68e987bb2133452e9c1346f5387bab9fb86b662",
-    "17-cloud-ai/04-amazon-bedrock-explained": "43eb2badf53597b8966b8de8da92e388cda1003bccb146998b1e0db59b714a21",
+    "17-cloud-ai/04-amazon-bedrock-explained": "bb69c95b7e555d0d8f1acd4c37ce349d0fab2f118c16391904a85c6198018574",
     "16-cloud-labs/04-bedrock-chatbot-live": "86f09b782e80a161f419cc6b61de32234f6b758af558a242915c322a1ef1f3f6",
     "01-before-ai/02-devops-before-ai": "279c57f0df51f6c44a651f1f0d3dd4b9a1c38a84f7aba37478eca9eccc6210e7",
     "04-by-hand-vs-ai/01-devops-with-ai": "b8561726d25e4171fb524542ff882659b55d7d1eb6119f5bd509f2b3bc3eb37d",
@@ -1209,7 +1327,7 @@
     "26-llmops/07-llmops-07-evaluation-promptfoo": "cc1162c940aa20e25d44c4ec99f4bb5dc04b960ed17b279abbabd5c0f85634f7",
     "26-llmops/08-llmops-08-eval-gate-github-actions": "582af131dc2b622e773b28104c79860470649bdf95b2fc05aa6132fac198075f",
     "26-llmops/10-llmops-10-observability-langfuse-otel": "ae6376a747009a842235cb59055f01bfed5237469f4b4b2959d4fb213b3f40db",
-    "16-cloud-labs/01-cloud-cli-setup-live": "b0c0f8391c403f0ab64544243a78cca2a7176a5587961ee8fca2cddaac7d6f32"
+    "16-cloud-labs/01-cloud-cli-setup-live": "e149796f791c5ab5bc131c1d8b2fc81e9e72185192e533251e5d7986f75ee829"
   },
   "assessments": {
     "module-1": "78d3a5f9-6311-4091-a98a-8d6f4ff59b08",

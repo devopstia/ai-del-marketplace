@@ -180,7 +180,10 @@
     "894b5bf4-0cc5-43c2-ae80-59d9f40e75a3": "bb06fc2319a7b8a63fa0f5bf5c28a51cacd94ce8602d88129f81f52e9043ad7d",
     "7d1e1483-3c36-48a2-857a-7704a783d33a": "f960bec78538f70624ce3b671dd1fbb68ace2df2b55d3a90183cbb6bfdf864f2",
     "3fdd9bcf-349b-45b5-9f15-16ca43c240aa": "8e30f047c5a4d6b725bd8e64862c493255f4744e0e60a515e0d720351dfc4c9b",
-    "080ad5bb-d865-4c5a-bf63-4b648f707321": "d98ddd14bfe72cf4eaf90d554891179075a3787e5bb257c3ffe393fe27f58aaa"
+    "080ad5bb-d865-4c5a-bf63-4b648f707321": "d98ddd14bfe72cf4eaf90d554891179075a3787e5bb257c3ffe393fe27f58aaa",
+    "62346f1d-d06f-4d20-82d5-ae3beebd8e0c": "255b66d2883ff604b1b3fb0b3c579c420cfda9673ff75df23dc8d84d4d542556",
+    "68ea5e05-8b83-4300-bf1d-d8c2ec6616b4": "489dbd5241d446c070f9545a48c301ff6e6ffb6744d39a4febd7c0c3574c51f2",
+    "65b2f600-0b83-476d-9ba3-d91893beb341": "084f8d05a5ed9cccbead68a129af369e31f4e40aea15e7a7a2aefe9ff824becd"
   },
   "resources": {
     "16-cloud-labs/01-cloud-cli-setup-live#slides": "bf032d97220aa144293c0658ab110e11a10f884040a87ea31fdb684d7a999aac",
@@ -198,10 +201,10 @@
     "41-devsecops-aws/12-dsa-sm-vs-ps#slides": "046a0306f947936cfab27fdf834f47bca2905fc96305d14ea0b66dc48dec0079"
   },
   "quizFiles": {
-    "16-cloud-labs/01-cloud-cli-setup-live": "b0c0f8391c403f0ab64544243a78cca2a7176a5587961ee8fca2cddaac7d6f32",
+    "16-cloud-labs/01-cloud-cli-setup-live": "e149796f791c5ab5bc131c1d8b2fc81e9e72185192e533251e5d7986f75ee829",
     "27-terraform-shared/02-tf-what-is-iac": "d359e6b2ec05a6f2bc8d531b4f8e0594da74ba6b21bc4c1b8da39466bdc7eeed",
-    "27-terraform-shared/03-tf-iac-tools-compared": "94a637c6ab841b79ea63f6adca4ba7a4eaaad5b880be3a875861b9a418fba5f5",
-    "17-cloud-ai/04-amazon-bedrock-explained": "43eb2badf53597b8966b8de8da92e388cda1003bccb146998b1e0db59b714a21",
+    "27-terraform-shared/03-tf-iac-tools-compared": "8c0511fd1f07511fd0b83739a374238ee6aa786403cf42cb78570b0604da099a",
+    "17-cloud-ai/04-amazon-bedrock-explained": "bb69c95b7e555d0d8f1acd4c37ce349d0fab2f118c16391904a85c6198018574",
     "16-cloud-labs/04-bedrock-chatbot-live": "86f09b782e80a161f419cc6b61de32234f6b758af558a242915c322a1ef1f3f6",
     "16-cloud-labs/08-aws-rag-live": "cd9af6772a607ca0b8e4777e129a0e5ddab193cdcd26c7b16e6655af1e56b534",
     "40-devsecops-shared/67-dso-tls-mtls": "f4b69e04faaa376c44215555312e27423443767fab795cfb34a83fe317faadab",

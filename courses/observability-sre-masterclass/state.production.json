@@ -161,7 +161,11 @@
     "4c1a8f7f-33ae-4609-9c1b-f821f6667bc1": "9a00724fdf49ca517c520c7b1ae9620b6faf18137c1177da4bb0d05510608dd3",
     "13456ad2-6e1d-4307-ad5b-99848c00226a": "37f4a6c93c721d06233a09d658d9255db587a9ad223c01396c260b2aae2e410a",
     "c146b003-42c1-41bf-85f9-a0c52499b0fa": "77821afbd1ebe13943dadffe223c2720aed32b8d18c888acea32fae3e028a618",
-    "dbab097f-b1ae-4f5d-82da-1a5680d492b2": "f3963f8042636115e135d8c47eb80fefedc8cdaa85e3f7c673cdd728efe9dc1e"
+    "dbab097f-b1ae-4f5d-82da-1a5680d492b2": "f3963f8042636115e135d8c47eb80fefedc8cdaa85e3f7c673cdd728efe9dc1e",
+    "1c95576c-c905-4cca-bc32-4feee8dfecef": "ec8de5dcef0accefad1135ac40bef897b5a5b8773ab7513c45a64bc5a0310e34",
+    "62346f1d-d06f-4d20-82d5-ae3beebd8e0c": "255b66d2883ff604b1b3fb0b3c579c420cfda9673ff75df23dc8d84d4d542556",
+    "61b57cdb-b5ee-4105-9345-bbeaf5068e10": "22340c82ff4285a33bbe5544468528e1ab60e176ff8668f86dfe85cf8993d0bf",
+    "af96db4f-bf02-4c9a-bebe-65235fbd3e93": "991e08ad0558051ed607a1949fad710a0c6246470fd5862b20aeda049c566647"
   },
   "resources": {
     "18-automation-n8n/12-n12-n8n-incident-management-live#slides": "2569f238798f0f3ff705ddd714b051afb19be43e678fd71bec30f5267ce48f44",
@@ -182,7 +186,7 @@
   },
   "quizFiles": {
     "18-automation-n8n/12-n12-n8n-incident-management-live": "ef207f3db0e17b88097cd3644d4235016f45da76039129b01fe55edde04f4dfd",
-    "16-cloud-labs/01-cloud-cli-setup-live": "b0c0f8391c403f0ab64544243a78cca2a7176a5587961ee8fca2cddaac7d6f32",
+    "16-cloud-labs/01-cloud-cli-setup-live": "e149796f791c5ab5bc131c1d8b2fc81e9e72185192e533251e5d7986f75ee829",
     "18-automation-n8n/21-n21-n8n-intelligent-alerting-live": "4ac4d7c79b2c986bf597f745558d23a77c3d596ee8996c656c5f41b6fbb6589f",
     "18-automation-n8n/20-n20-n8n-ai-incident-triage-live": "7c68de6e9c9969cd7b0eb72171dd3307715b8cb6ff8cb63e4bda329d4855acb2",
     "26-llmops/10-llmops-10-observability-langfuse-otel": "ae6376a747009a842235cb59055f01bfed5237469f4b4b2959d4fb213b3f40db",

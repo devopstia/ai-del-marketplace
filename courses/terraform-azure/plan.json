@@ -107,7 +107,7 @@
           "folder": "27-terraform-shared/05-tf-install-terraform-right-way",
           "title": "Install Terraform the right way: versions, tfenv and Docker",
           "summary": "Install a pinned Terraform version on Windows, macOS or Linux, switch versions with tfenv and run Terraform in Docker.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "30-terraform-azure/02-tfz-cloud-cli-credentials",

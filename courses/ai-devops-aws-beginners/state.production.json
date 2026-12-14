@@ -201,7 +201,11 @@
     "b8d1294f-a980-4a26-90e5-19fc643f2eae": "2787390312ac63b124661be3d4cfa1aeeb7faea4fd1ff75eadcb254fc1536400",
     "6ae5ea11-8e68-482c-ab6d-e30098815f87": "2d0ac81ef67c16da307a9ead05663217c2956311257a1560bdd5187cbb4f32a9",
     "c05525bb-0ba7-4054-a9aa-a56967014c26": "2eaf32edd44f0e9ee9e4fffaa3d56faf7c514fb781b0a465aa09604940211011",
-    "13a804e4-f82d-468e-ad1c-3ab298d86c4f": "a42ab93a24d0cacf2bf9577170e98f3210989312bff24893f552a5ace5a44015"
+    "13a804e4-f82d-468e-ad1c-3ab298d86c4f": "a42ab93a24d0cacf2bf9577170e98f3210989312bff24893f552a5ace5a44015",
+    "500b3a09-4409-4231-8236-bf3e92ea7f21": "c60eec6cb1232243e47fc6812ad45eea4049bbf0978239d66558c72798e71074",
+    "5ab3365c-727c-4176-8bc6-930d355c0db9": "2756748a5c1b444be575127002e141bb44186bdfbda869398aa9bd9fedd1424e",
+    "68ea5e05-8b83-4300-bf1d-d8c2ec6616b4": "489dbd5241d446c070f9545a48c301ff6e6ffb6744d39a4febd7c0c3574c51f2",
+    "62346f1d-d06f-4d20-82d5-ae3beebd8e0c": "255b66d2883ff604b1b3fb0b3c579c420cfda9673ff75df23dc8d84d4d542556"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -218,7 +222,7 @@
     "21-claude-code/02-cc1-claude-md-live#labs": "0c50725558b3ee38fe843c15d566e9a6a5fcd66eb89f772b43201cd873a3952a",
     "21-claude-code/03-cc2-claude-folder-live#slides": "9a4e6435370ddd31548563bfa0dbdc769953ecf91e464f8ecd78f028e6f9308d",
     "21-claude-code/03-cc2-claude-folder-live#labs": "af3f61053582393e0ff75343bc66275d5732968e4de558582dd97ad0171104cc",
-    "17-cloud-ai/01-aws-ai-services-map#slides": "32a484a0c63793bbb4742431e2f6c0905ddda96bb6db4be028947dd6459cece2",
+    "17-cloud-ai/01-aws-ai-services-map#slides": "8a3ebe0e35417af328a39042bed2c7d0ed5bac7a3a16b9cc0b4283eb264c89d9",
     "17-cloud-ai/03-choosing-ai-service#slides": "0f9c47dc31969bf8eaec479bba5f994a86c088b21cfffbf124f8f31bf07d7f2b",
     "17-cloud-ai/04-amazon-bedrock-explained#slides": "6fba676ae5eab915078115193dae54130141dc91b4c1b25d2e003a5aeda6f96f",
     "16-cloud-labs/01-cloud-cli-setup-live#slides": "bf032d97220aa144293c0658ab110e11a10f884040a87ea31fdb684d7a999aac",
@@ -241,10 +245,10 @@
     "21-claude-code/01-cc1-claude-md-in-depth": "0d140b0c8f6bc7ebf6882fa8410f3b98bf4377ee4f525f9eeaf4516d33ddd810",
     "21-claude-code/02-cc1-claude-md-live": "35702f42cf8efec4bab63beb3bf82f065fc3eded52b31c20fcf74e26b583ea96",
     "21-claude-code/03-cc2-claude-folder-live": "51f9dc24d9fc83a32dd44616075ed6ba3d37b8a67deb270d66a88dd8bd022396",
-    "17-cloud-ai/01-aws-ai-services-map": "2445c614e5cd4656895ecb55629d8376027bba269398e6bbf28ab31b1edbfed5",
+    "17-cloud-ai/01-aws-ai-services-map": "f6077fed9a7aafe5575c705fa0f1c87bd08446997b9cccdf180709825c32245e",
     "17-cloud-ai/03-choosing-ai-service": "90f0eed183d0b1e8c1d2e47ae68e987bb2133452e9c1346f5387bab9fb86b662",
-    "17-cloud-ai/04-amazon-bedrock-explained": "43eb2badf53597b8966b8de8da92e388cda1003bccb146998b1e0db59b714a21",
-    "16-cloud-labs/01-cloud-cli-setup-live": "b0c0f8391c403f0ab64544243a78cca2a7176a5587961ee8fca2cddaac7d6f32",
+    "17-cloud-ai/04-amazon-bedrock-explained": "bb69c95b7e555d0d8f1acd4c37ce349d0fab2f118c16391904a85c6198018574",
+    "16-cloud-labs/01-cloud-cli-setup-live": "e149796f791c5ab5bc131c1d8b2fc81e9e72185192e533251e5d7986f75ee829",
     "16-cloud-labs/04-bedrock-chatbot-live": "86f09b782e80a161f419cc6b61de32234f6b758af558a242915c322a1ef1f3f6",
     "100-beginner-courses/ai-devops-aws/00-welcome": "4e1709238f03398338e9d04d958fadb5e3c12b5f27b40a55d5d4aa36ff4b0f64",
     "100-beginner-courses/ai-devops-aws/99-continue-learning": "e053e73d34941db283e39b7faf0816055da78db91c0f7e92eed8284accfba92f"

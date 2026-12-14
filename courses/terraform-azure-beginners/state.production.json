@@ -54,7 +54,8 @@
     "27-terraform-shared/04-tf-vs-code-terraform-extensions": "ff3aa179-d01f-43de-bf36-246070875d64",
     "30-terraform-azure/02-tfz-cloud-cli-credentials": "a3750865-4ff0-4dc2-9ac5-3f5bd3fd6c52",
     "27-terraform-shared/07-tf-core-workflow": "e4bbfda2-e5fe-4c90-b34b-ca276166df61",
-    "27-terraform-shared/13-tf-locals": "898ea686-0979-4b71-a41d-293a48eeaeb4"
+    "27-terraform-shared/13-tf-locals": "898ea686-0979-4b71-a41d-293a48eeaeb4",
+    "27-terraform-shared/05-tf-install-terraform-right-way": "9c7d7d75-09e3-4532-8432-bf53dd9ca6df"
   },
   "articles": {},
   "files": {
@@ -267,6 +268,18 @@
       "assetId": "c8b4f983-937f-4aaf-8fbb-a7e7e2c1d0a2",
       "name": "providers-and-version-constraints.mp4",
       "at": "2026-12-13T03:40:22.828Z"
+    },
+    "081a90893617649c2baae5b49c869df3dd981d409ce46f18552202d7c3c72832": {
+      "kind": "video",
+      "assetId": "992b8585-3367-431d-8d52-6a731aef8e51",
+      "name": "install-terraform-the-right-way-versions-tfenv-and-docker.mp4",
+      "at": "2026-12-14T19:30:01.021Z"
+    },
+    "23afcaceeadb4d2353ee51c1dda6ed05a1088f3b9aefbdfae2724fc82b396390": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d2a38f72-96aa-4c95-8efe-77b253662769/resources/671b3283-e55e-4f2e-bdae-59202cce76d0/install-terraform-the-right-way-versions-tfenv-and-docker-slides.pdf",
+      "name": "install-terraform-the-right-way-versions-tfenv-and-docker-slides.pdf",
+      "at": "2026-12-14T19:30:03.366Z"
     }
   },
   "courseId": "d2a38f72-96aa-4c95-8efe-77b253662769",
@@ -309,7 +322,8 @@
     "418c18a6-b610-42fc-a307-d400e6f22654": "c02506de51804d08eb1f99611bd840d77c025313d820304d6a5535b4c560cfe6",
     "548460ea-5243-4d17-a55b-3ace5da0c1d6": "8e850da35e98e4c11746c3b0de6d3b9a2597d6ce2c907bbd766391c08d0d6027",
     "628895ec-6840-4d86-b241-7a7fd317850e": "e9570f4c085eddab8cf296a5fedef68bcd5258e39c5dc3bd4a07bd88818dd84a",
-    "c8b4f983-937f-4aaf-8fbb-a7e7e2c1d0a2": "91228db985b20849cf4782585272117efd554653237515827f79fb48eb7873e4"
+    "c8b4f983-937f-4aaf-8fbb-a7e7e2c1d0a2": "91228db985b20849cf4782585272117efd554653237515827f79fb48eb7873e4",
+    "992b8585-3367-431d-8d52-6a731aef8e51": "8156e1fd1021ebc6e6a9e45354f918a46b0eb119c2dcbe73af9ab686410562cf"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",
@@ -355,13 +369,15 @@
     "27-terraform-shared/07-tf-core-workflow#labs": "d71d569943e0a276091afe5bd56fbcdd7cd907cf3a5be051c52fe21b85912535",
     "27-terraform-shared/13-tf-locals#slides": "c1f8a8bb1121c559c270802c61db4ea5a5bc65d1091acbf2d63d00a927c8f584",
     "27-terraform-shared/13-tf-locals#labs": "6b2cdb1134d0310369c5f647fb2e445bb5205fffc8594cffa6a56fbdd4ecc82c",
-    "100-beginner-courses/terraform-azure/00-welcome#slides": "ec38bf36cad6e358db7ac15f6f9e1b99aad37b0812a4cf8ec14cf1bfba170c70"
+    "100-beginner-courses/terraform-azure/00-welcome#slides": "ec38bf36cad6e358db7ac15f6f9e1b99aad37b0812a4cf8ec14cf1bfba170c70",
+    "27-terraform-shared/05-tf-install-terraform-right-way#slides": "23afcaceeadb4d2353ee51c1dda6ed05a1088f3b9aefbdfae2724fc82b396390",
+    "27-terraform-shared/05-tf-install-terraform-right-way#labs": "e815a52fadefe875880ff69c862bb864b053ce50e335aa880d17da84cdcb1652"
   },
   "quizFiles": {
     "27-terraform-shared/01-tf-click-ops-to-code": "8c894d8b9cbd511531bf852959d12e091722034c361e781de09f6226a66c4b71",
     "27-terraform-shared/02-tf-what-is-iac": "d359e6b2ec05a6f2bc8d531b4f8e0594da74ba6b21bc4c1b8da39466bdc7eeed",
-    "27-terraform-shared/03-tf-iac-tools-compared": "94a637c6ab841b79ea63f6adca4ba7a4eaaad5b880be3a875861b9a418fba5f5",
-    "27-terraform-shared/06-tf-hcl": "350b3b2204f87b1164c8027f147f6966d6a857493d28faf9dfa5e013f45d808a",
+    "27-terraform-shared/03-tf-iac-tools-compared": "8c0511fd1f07511fd0b83739a374238ee6aa786403cf42cb78570b0604da099a",
+    "27-terraform-shared/06-tf-hcl": "b041adcdab7c54386771376502f98d114e18c686248c925cc9a5b0802dfe3d4b",
     "27-terraform-shared/08-tf-comments-code-style": "d5a39bcce5471169a6cb80862cd53d81bf3fb482d1655fb8820e883164474352",
     "27-terraform-shared/09-tf-terraform-files-project-layout": "20c6a9f91e3598e9318ba17183b8ab266a3a44f9265ab5c2f67fbcd87f62361b",
     "30-terraform-azure/03-tfz-providers-version-constraints": "282930b7ebe6b34f591ff15c1cd47c0bc3157df1cb2178d8f143a66b3088ecff",
@@ -378,8 +394,9 @@
     "30-terraform-azure/08-tfz-variables-practice-cloud": "7ef0d298ca1e9415658e59a725b280abb8ba9e9497bb88a1ccc8499146896dd2",
     "27-terraform-shared/04-tf-vs-code-terraform-extensions": "5ce40418c7daae25f31d96a4e7ce579d1d01fef97a5e0f8b65cc032ca4920555",
     "30-terraform-azure/02-tfz-cloud-cli-credentials": "254f4b427e8de9aafd746e03acfd5f5d57d64632236ad2781a29aaae9b8c1a30",
-    "27-terraform-shared/07-tf-core-workflow": "097a9a1c2173b965887e3d93425b09ea1d15d60925304c3c4af321fa122b8937",
-    "27-terraform-shared/13-tf-locals": "86b8af4855739aa2b3cc638342a6b7242a71e9b1a42ac21877afe2c4e0c7325a"
+    "27-terraform-shared/07-tf-core-workflow": "cc3c084cdf9f7a719cab8d3b83864126bee711589e4d43f12c95766135bac547",
+    "27-terraform-shared/13-tf-locals": "86b8af4855739aa2b3cc638342a6b7242a71e9b1a42ac21877afe2c4e0c7325a",
+    "27-terraform-shared/05-tf-install-terraform-right-way": "8e17a26a7bd5c9d276d048a23e9bcf1e3efd621b5ff88dedc4be1bc9df2c2213"
   },
   "assessments": {}
 }

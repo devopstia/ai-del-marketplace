@@ -85,6 +85,12 @@
       "assetId": "b3dde7f1-024a-4b96-b9a0-a511500ac28b",
       "name": "rag-search-keyword-vector-hybrid-and-reranking.mp4",
       "at": "2026-12-10T20:40:04.659Z"
+    },
+    "757bc721d1889b8706caf7cc310226930140d129306aa175c4b9ee2cb000826b": {
+      "kind": "video",
+      "assetId": "8e6827cc-e40f-48b8-8e1d-a9b66b653c20",
+      "name": "prompting-rag-fine-tuning-or-pre-training-what-each-costs.mp4",
+      "at": "2026-12-14T18:31:41.442Z"
     }
   },
   "courseId": "04c8a927-3766-4462-96ad-a67bbe14c30d",
@@ -110,7 +116,8 @@
     "b551ea66-cadb-47fc-94bc-f20aea880292": "169aa63f81d9f00a340ae11e0ab22e79499c16729af6a566503d998fa116be14",
     "2c563db6-6865-41d6-9c84-5714d1e012e3": "35642084c05319a1bf55f12472f66a329ef705e835ebced5e5b4f808f6483987",
     "78a7c2b3-7216-4d9c-855f-eb041dbbd316": "d822be6bd21f0887ef3d1f5c5373016f3f2d344ffcf6ad5b97fda85eefe81233",
-    "1fcfb86e-28fc-418e-bb07-cb537795889b": "51d74d54de0c3d6634b2663947301cafa3c5eb328ef04289658fed43bb16e0b2"
+    "1fcfb86e-28fc-418e-bb07-cb537795889b": "51d74d54de0c3d6634b2663947301cafa3c5eb328ef04289658fed43bb16e0b2",
+    "8e6827cc-e40f-48b8-8e1d-a9b66b653c20": "674b7a437ab479caadf6428f8eec05c6e2e35c907c3a6bfa90ae3db637a99182"
   },
   "resources": {
     "02-ai-foundations/05-tm5-answer-quality#slides": "dc174e86fd53665693fdbd6af4ac9b297be3ca855aa50f001a57ceddae77624e",
@@ -132,7 +139,7 @@
     "02-ai-foundations/08-tm8-rag-search-answer": "9a698c1a6a154d1033a4bb07bba4d2dce991c203b1087913ee52d112fcdd8802",
     "02-ai-foundations/09-tm9-where-data-lives": "9591680962cd20a44c8f7699219df42093311a4a817696f274f652c3c11f9e27",
     "07-building-rag/20-r7-one-architecture-three-implementations": "72efaaefe9f822dd0cb4ee018ff4e67b370220b13d3af5266b1dbbfedd888c68",
-    "46-prep-aif-c01/14-paif-customization-costs": "cf6eb3f2663bf7ca23083aedbdb4485c73661669b12c1493095a8f70e36e9e73",
+    "46-prep-aif-c01/14-paif-customization-costs": "d5fd63c5f653372573fa4df9f436467aaf5438cf1b0f04e1e8ae4b57d825511c",
     "08-ai-production/20-r6-who-builds-who-runs": "019f1be0970e24e70180be5e6ae1965de8a77e63f67058d46908b185faf90688",
     "88-free-rag/00-far-welcome": "897c01199bcb3e6421368fec8b4933cb0e0711b83454ef8fc30f9d5dc193598e",
     "88-free-rag/01-far-what-is-rag": "d4015fa4e878a020f674775ebb5c57abbab2408ce3b6e3be14ad71a4912e8ad3",

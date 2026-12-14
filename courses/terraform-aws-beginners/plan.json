@@ -85,7 +85,7 @@
           "folder": "27-terraform-shared/05-tf-install-terraform-right-way",
           "title": "Install Terraform the right way: versions, tfenv and Docker",
           "summary": "Install a pinned Terraform version on Windows, macOS or Linux, switch versions with tfenv and run Terraform in Docker.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "29-terraform-aws/02-tfa-cloud-cli-credentials",
@@ -133,7 +133,7 @@
           "folder": "29-terraform-aws/04-tfa-first-resources-cloud",
           "title": "Your first resources on the cloud",
           "summary": "Create, change and destroy a first real resource, find it in the console and read the plan for a change versus a replacement.",
-          "planned": true
+          "planned": false
         }
       ]
     },
@@ -184,7 +184,7 @@
           "folder": "29-terraform-aws/08-tfa-variables-practice-cloud",
           "title": "Variables in practice on the cloud",
           "summary": "Drive a real resource from variables and tfvars per environment, use a map of objects to create differently sized machines and keep secrets out of tfvars in Git.",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "100-beginner-courses/terraform-aws/99-continue-learning",
