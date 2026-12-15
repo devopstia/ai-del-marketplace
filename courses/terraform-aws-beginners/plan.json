@@ -36,7 +36,7 @@
           "title": "Welcome: what you'll be able to do",
           "summary": "What this beginner course covers, who it is for, and the first real result you will have by the end.",
           "short": "Welcome",
-          "planned": true,
+          "planned": false,
           "role": "intro",
           "preview": true
         },
@@ -91,7 +91,7 @@
           "folder": "29-terraform-aws/02-tfa-cloud-cli-credentials",
           "title": "Your cloud CLI and credentials",
           "summary": "Install the cloud CLI, sign in without long-lived admin keys and check which identity Terraform will use.",
-          "planned": true
+          "planned": false
         }
       ]
     },
@@ -208,7 +208,8 @@
   "intro": {
     "folderPattern": "(^|/)00-",
     "section": 0,
-    "promo": false
+    "promo": true,
+    "promoFolder": "100-beginner-courses/terraform-aws/promo-trailer"
   },
   "related": [
     {

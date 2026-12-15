@@ -113,7 +113,7 @@
           "folder": "29-terraform-aws/02-tfa-cloud-cli-credentials",
           "title": "Your cloud CLI and credentials",
           "summary": "Install the cloud CLI, sign in without long-lived admin keys and check which identity Terraform will use.",
-          "planned": true
+          "planned": false
         }
       ]
     },
