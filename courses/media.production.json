@@ -14829,6 +14829,16 @@
         "vscode-masterclass"
       ],
       "status": "ready"
+    },
+    "aee6f50a388a1e0a0bf719c337848341efe44cdf0fd387a32b9660ee1abbdfac": {
+      "kind": "video",
+      "assetId": "e94317c6-3151-41d8-960b-0d0c3c7550d7",
+      "name": "advanced-patterns-signed-webhooks-idempotency-and-more.mp4",
+      "at": "2026-12-16T02:04:28.042Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
     }
   }
 }

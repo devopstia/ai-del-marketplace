@@ -642,6 +642,12 @@
       "assetId": "9606e5eb-5e88-4611-a29a-20e037e10a07",
       "name": "review-pull-requests-with-ai-a-human-still-decides.mp4",
       "at": "2026-12-16T01:26:24.525Z"
+    },
+    "aee6f50a388a1e0a0bf719c337848341efe44cdf0fd387a32b9660ee1abbdfac": {
+      "kind": "video",
+      "assetId": "e94317c6-3151-41d8-960b-0d0c3c7550d7",
+      "name": "advanced-patterns-signed-webhooks-idempotency-and-more.mp4",
+      "at": "2026-12-16T02:04:28.032Z"
     }
   },
   "courseId": "bd30f93e-293d-42b4-89b8-121f1826531c",
@@ -715,7 +721,8 @@
     "fa11a3b7-fd22-4320-8523-a8c22bf14a3f": "eeb8fa18abb63f5a45113dc6040aa868b2b3c3edc7d383e9dd4342941fe21dab",
     "7dc73916-5ab8-47ae-8385-3394944afe1d": "8cf726104897b795dd9e2eb114d1093ee523e0edf9a78a93821e1f4baa4f3aa8",
     "04dcd4e9-ed27-4a61-8943-ba50bea81e1d": "b218ff04d0f22b85c9a59adc01de4e074ce798cb624054eef81b3eb37c14ada6",
-    "9606e5eb-5e88-4611-a29a-20e037e10a07": "ca5d7229b550ab6afd921770355b312c4f269df4f731adcb8c90746a1257daba"
+    "9606e5eb-5e88-4611-a29a-20e037e10a07": "ca5d7229b550ab6afd921770355b312c4f269df4f731adcb8c90746a1257daba",
+    "e94317c6-3151-41d8-960b-0d0c3c7550d7": "9cf639d1f01fb07825a07113132515803024c2d653908b1723cab5687002d03f"
   },
   "resources": {
     "00-n0-n8n-course-intro#slides": "e05388d29ca14a2b260ab1f76f166704cc01e557da1b0a30f1388f6bb302df65",
@@ -778,7 +785,7 @@
     "12-n12-n8n-incident-management-live": "ef207f3db0e17b88097cd3644d4235016f45da76039129b01fe55edde04f4dfd",
     "21-n21-n8n-intelligent-alerting-live": "4ac4d7c79b2c986bf597f745558d23a77c3d596ee8996c656c5f41b6fbb6589f",
     "13-n13-n8n-scheduled-reports-live": "b3d78432335331023091cfe84e1ae9aaa325ccb88bbd8387a80f31406bf34e5f",
-    "15-n15-n8n-advanced-design-live": "7d23cb95b68930949e2841170b47885d502f342c840411768761a746b4541abf",
+    "15-n15-n8n-advanced-design-live": "6c245aebca7971b94a846f274c8ba846cc72af3ace03e0f062d35ce0b58da563",
     "16-n16-n8n-production-live": "a70b1aac24e4f1b12ea1ab2f6d790a0ff537435c286189568f7aa8619bbb657e",
     "17-n17-n8n-ai-assisted-live": "002b057d03db574083f38bb41f5107e8537fe154a6a3c06b59a1a6e8e652b312",
     "20-n20-n8n-ai-incident-triage-live": "7c68de6e9c9969cd7b0eb72171dd3307715b8cb6ff8cb63e4bda329d4855acb2",
