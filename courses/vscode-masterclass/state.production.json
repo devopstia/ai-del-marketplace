@@ -135,6 +135,12 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/c6d45976-d59a-436c-8a05-8b7802c4551c/resources/371cf827-7e66-4f40-9873-c84039fd931d/welcome-what-youll-learn-in-the-vs-code-masterclass-slides.pdf",
       "name": "welcome-what-youll-learn-in-the-vs-code-masterclass-slides.pdf",
       "at": "2026-12-09T02:25:10.560Z"
+    },
+    "118d1a59bc9adf68fdfea8f931c5ad23a676512fa9f5dd41aef05f041b7dcca4": {
+      "kind": "video",
+      "assetId": "0bbfecd9-510e-4e56-97c6-dc28b8e4652b",
+      "name": "why-vs-code-is-the-devops-engineers-editor.mp4",
+      "at": "2026-12-16T01:50:45.151Z"
     }
   },
   "courseId": "c6d45976-d59a-436c-8a05-8b7802c4551c",
@@ -152,7 +158,8 @@
     "3cc1c5c1-7084-4060-a2e5-7425fc1ec6ba": "a60204a03645e4abb071a46e341c807cd857ea294341de4976cf418527c74ce7",
     "537a9d5f-317e-4a28-9588-584100aac2c7": "ee1260a9364132cd58ffa944ddfb7cd7ee978b3d39f103af9220ed260809317f",
     "2c9ce7c3-55ae-4597-846a-975ac17e10f0": "58bb4225d1a9d8f01fedce7e7e9c40073e2f3fc63a26e5dbb0c34699f7be8753",
-    "f930e783-7d10-4ca4-a3ea-d780b5dff445": "8f31416155f61c0bb6675cc1f4cca19c7211f054ac94d744357a0911ff2c3edd"
+    "f930e783-7d10-4ca4-a3ea-d780b5dff445": "8f31416155f61c0bb6675cc1f4cca19c7211f054ac94d744357a0911ff2c3edd",
+    "0bbfecd9-510e-4e56-97c6-dc28b8e4652b": "c74794d51fe420b35934c47f9dfc0949f86cb0797d59c40d85d14789a23af8a8"
   },
   "resources": {
     "22-vscode/01-vsc-01-why-vscode#slides": "473cea0ed934b858e14ddc01eff0fe1140266f9ccf37b28445a9b593b51c1966",

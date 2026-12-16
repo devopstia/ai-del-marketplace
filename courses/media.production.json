@@ -14819,6 +14819,16 @@
         "terraform-aws-beginners"
       ],
       "status": "processing"
+    },
+    "118d1a59bc9adf68fdfea8f931c5ad23a676512fa9f5dd41aef05f041b7dcca4": {
+      "kind": "video",
+      "assetId": "0bbfecd9-510e-4e56-97c6-dc28b8e4652b",
+      "name": "why-vs-code-is-the-devops-engineers-editor.mp4",
+      "at": "2026-12-16T01:50:45.159Z",
+      "courses": [
+        "vscode-masterclass"
+      ],
+      "status": "ready"
     }
   }
 }
