@@ -14839,6 +14839,16 @@
         "n8n-automation"
       ],
       "status": "ready"
+    },
+    "a0e35e2015f6336ffa815daf5222bd94aed43ab75c868097c86d0beabd1637e6": {
+      "kind": "video",
+      "assetId": "67b861f4-7fb7-4f1c-ad34-b9762ec5e187",
+      "name": "run-n8n-in-production-postgres-workers-backups-upgrades.mp4",
+      "at": "2026-12-16T02:19:42.864Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
     }
   }
 }
