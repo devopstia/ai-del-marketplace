@@ -156,7 +156,10 @@
     "636943bc-5d46-4a27-b827-b93d1d100ff8": "bda24039dd4a0fe1ffaff3487303a2fbcbc406546328eed8109e840432531a4b",
     "eda36334-e3e3-47ed-ba6b-a14abc30c4cf": "ea5d4b14fba4a1429da60c413d38b05d94aa51d2bbfad4a3bc2318ee6f885ada",
     "54798a63-5984-442a-9f99-b1ca9eab7847": "2d3199a938477708872c6b9c7f63ca23c03f444b0dea4af7ecfef549af8d58e9",
-    "629751a8-6bf7-4dba-9e35-9237960b57e5": "b334c5138a621229337b47c9f269bccb0b4e26234906d7ea9b3b8917ddacacf5"
+    "629751a8-6bf7-4dba-9e35-9237960b57e5": "b334c5138a621229337b47c9f269bccb0b4e26234906d7ea9b3b8917ddacacf5",
+    "04dcd4e9-ed27-4a61-8943-ba50bea81e1d": "b218ff04d0f22b85c9a59adc01de4e074ce798cb624054eef81b3eb37c14ada6",
+    "9606e5eb-5e88-4611-a29a-20e037e10a07": "ca5d7229b550ab6afd921770355b312c4f269df4f731adcb8c90746a1257daba",
+    "cde80c9f-4d7c-4be4-8451-dbfe85ca9fbe": "bab54462b7dd25601d5ad41dd90d0ace6941af8c48165da4cf197022172ff5fc"
   },
   "resources": {
     "19-ai-cicd/01-ci1-ai-in-cicd#slides": "2f6bd3b54e9fbb8c95c6346cb78e7b0c2a6f5a9b0ceb4f7cf6ffc6359d4f1e4d",
@@ -175,9 +178,9 @@
   "quizFiles": {
     "19-ai-cicd/01-ci1-ai-in-cicd": "bdde1e5efb80e547fbcd29e55c3e9289bba6caceb1b3e95152d438398412d7e3",
     "18-automation-n8n/06-n6-n8n-deploy-notifications-live": "4f627fbad3930b56a91cd51d0bcb9889a5056f48c8e632ce711ac73add51423e",
-    "18-automation-n8n/22-n22-n8n-ai-cicd-live": "0c8b1cf89696519ecb0e39415a5d015e8c9a3905e9282501a0950119303b6506",
-    "18-automation-n8n/23-n23-n8n-ai-pr-review-live": "32a3bb7322b60e660db461d57eeac74101fc3da6caf85aae78e172c2c90a7cf1",
-    "26-llmops/08-llmops-08-eval-gate-github-actions": "582af131dc2b622e773b28104c79860470649bdf95b2fc05aa6132fac198075f",
+    "18-automation-n8n/22-n22-n8n-ai-cicd-live": "72a6f4a6780cdcaf55de4709cf725e839915382700b75cb17e3541fd3d0120b2",
+    "18-automation-n8n/23-n23-n8n-ai-pr-review-live": "3f8139522a2ddf3483cf4bb568209ff5c6875c323319e6fd60a0a5f3cfef280d",
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "a83d34a9cbc749a9150afb1979c5ee8e1d1e1919113dd84eb5c5b254de8a1045",
     "20-mcp/01-m1-what-is-mcp": "c903b9c394c6d91b37183ac865d5a55306bbf56218e54169b9830b6632d6c77b",
     "40-devsecops-shared/118-dso-jenkins": "f5e66eabed68b67ffc6bde4926bfc62b708b76d06f8a1a5d13f9d8f64359bdce",
     "40-devsecops-shared/113-dso-pipeline-threats": "d57d79c8db8987ff90245cb162535ba5a012c5fa94a5678f9dbfc05ddeb62982"

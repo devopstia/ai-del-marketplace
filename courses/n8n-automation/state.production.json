@@ -612,6 +612,36 @@
       "assetId": "842d3cfb-44ee-4d3c-b094-9a69bb0b0bb9",
       "name": "alert-on-kubernetes-problems-without-the-noise.mp4",
       "at": "2026-12-14T19:35:06.779Z"
+    },
+    "2235b90868097dd6695616feed32c466822778a0bf83a3a31e2d9ad03c1818ed": {
+      "kind": "video",
+      "assetId": "7b346ff2-20dc-4ee6-a365-95e94fba4948",
+      "name": "tour-n8n-and-build-your-first-workflows.mp4",
+      "at": "2026-12-16T01:23:38.154Z"
+    },
+    "535297198a3846b171ef45958192d2a4ffd39810943b0873b895cda4e7b49e9d": {
+      "kind": "video",
+      "assetId": "fa11a3b7-fd22-4320-8523-a8c22bf14a3f",
+      "name": "bring-aws-alarms-and-s3-events-into-your-team-chat.mp4",
+      "at": "2026-12-16T01:24:31.655Z"
+    },
+    "7cd6a9982a541830a10c2c91e0b7709933c0170862e06afaffc03d850b2ca5d4": {
+      "kind": "video",
+      "assetId": "7dc73916-5ab8-47ae-8385-3394944afe1d",
+      "name": "schedule-a-morning-report-for-your-team.mp4",
+      "at": "2026-12-16T01:25:09.283Z"
+    },
+    "c175b64448d51d924d7769931bb495721edba6ebf28db99390fa0ba1ee03efe8": {
+      "kind": "video",
+      "assetId": "04dcd4e9-ed27-4a61-8943-ba50bea81e1d",
+      "name": "ai-in-cicd-explain-a-failed-pipeline-and-suggest-the-fix.mp4",
+      "at": "2026-12-16T01:25:52.012Z"
+    },
+    "a0d7ff77b4884578c9aa273c8c7e341caf06044212dfbe3f6d4ac813742e476f": {
+      "kind": "video",
+      "assetId": "9606e5eb-5e88-4611-a29a-20e037e10a07",
+      "name": "review-pull-requests-with-ai-a-human-still-decides.mp4",
+      "at": "2026-12-16T01:26:24.525Z"
     }
   },
   "courseId": "bd30f93e-293d-42b4-89b8-121f1826531c",
@@ -680,7 +710,12 @@
     "1c95576c-c905-4cca-bc32-4feee8dfecef": "ec8de5dcef0accefad1135ac40bef897b5a5b8773ab7513c45a64bc5a0310e34",
     "61b57cdb-b5ee-4105-9345-bbeaf5068e10": "22340c82ff4285a33bbe5544468528e1ab60e176ff8668f86dfe85cf8993d0bf",
     "af96db4f-bf02-4c9a-bebe-65235fbd3e93": "991e08ad0558051ed607a1949fad710a0c6246470fd5862b20aeda049c566647",
-    "70dea6f2-0662-49cb-be0a-7fc120dc9bb1": "92d697c66adfcccad2eb389f8d66dbafb933c95acfed12c0b6b948c2ff286da9"
+    "70dea6f2-0662-49cb-be0a-7fc120dc9bb1": "92d697c66adfcccad2eb389f8d66dbafb933c95acfed12c0b6b948c2ff286da9",
+    "7b346ff2-20dc-4ee6-a365-95e94fba4948": "6080a887a7e3603d1640c90c6b02f8bf5f9289daad9ba186cf9ae7c31dfe7d55",
+    "fa11a3b7-fd22-4320-8523-a8c22bf14a3f": "eeb8fa18abb63f5a45113dc6040aa868b2b3c3edc7d383e9dd4342941fe21dab",
+    "7dc73916-5ab8-47ae-8385-3394944afe1d": "8cf726104897b795dd9e2eb114d1093ee523e0edf9a78a93821e1f4baa4f3aa8",
+    "04dcd4e9-ed27-4a61-8943-ba50bea81e1d": "b218ff04d0f22b85c9a59adc01de4e074ce798cb624054eef81b3eb37c14ada6",
+    "9606e5eb-5e88-4611-a29a-20e037e10a07": "ca5d7229b550ab6afd921770355b312c4f269df4f731adcb8c90746a1257daba"
   },
   "resources": {
     "00-n0-n8n-course-intro#slides": "e05388d29ca14a2b260ab1f76f166704cc01e557da1b0a30f1388f6bb302df65",
@@ -739,7 +774,7 @@
     "07-n5-n8n-errors-retries-debugging-live": "234d1a127ed9ebe597991da273f8e1d2c2887313e21b7799e0def7a29b989df8",
     "08-nt2-automation-chatops-words": "07d9c3878bff92fc0d775a45d00f178af254768d12e7e06960e056065ab3c44b",
     "10-n10-n8n-kubernetes-alerts-live": "e67d9cafb8b8b3c45189543d2a116e218ef7d6c7394f2672b190e06311150a60",
-    "11-n11-n8n-aws-automation-live": "650fb5af1f259b38ac8011abb50fd247c78fb259e01e860abe74a7984776838c",
+    "11-n11-n8n-aws-automation-live": "840b7ff146409104ec234270407b9b67f1ef63da2f1be5f74e8cf37c0b6b87ae",
     "12-n12-n8n-incident-management-live": "ef207f3db0e17b88097cd3644d4235016f45da76039129b01fe55edde04f4dfd",
     "21-n21-n8n-intelligent-alerting-live": "4ac4d7c79b2c986bf597f745558d23a77c3d596ee8996c656c5f41b6fbb6589f",
     "13-n13-n8n-scheduled-reports-live": "b3d78432335331023091cfe84e1ae9aaa325ccb88bbd8387a80f31406bf34e5f",
@@ -748,8 +783,8 @@
     "17-n17-n8n-ai-assisted-live": "002b057d03db574083f38bb41f5107e8537fe154a6a3c06b59a1a6e8e652b312",
     "20-n20-n8n-ai-incident-triage-live": "7c68de6e9c9969cd7b0eb72171dd3307715b8cb6ff8cb63e4bda329d4855acb2",
     "19-n19-n8n-ai-agent-live": "e193117981882e072bcd370d8512485b96c6c75af4aacf5d76a7e5a8255fdf48",
-    "22-n22-n8n-ai-cicd-live": "0c8b1cf89696519ecb0e39415a5d015e8c9a3905e9282501a0950119303b6506",
-    "23-n23-n8n-ai-pr-review-live": "32a3bb7322b60e660db461d57eeac74101fc3da6caf85aae78e172c2c90a7cf1",
+    "22-n22-n8n-ai-cicd-live": "72a6f4a6780cdcaf55de4709cf725e839915382700b75cb17e3541fd3d0120b2",
+    "23-n23-n8n-ai-pr-review-live": "3f8139522a2ddf3483cf4bb568209ff5c6875c323319e6fd60a0a5f3cfef280d",
     "assessment:module-1": "da12c1fdb2f577175a711e115e505a0fabe12a65988868971469a24b398a4205",
     "assessment:module-2": "1ea8f0521be633f525b8e891387959e380bc76a6d3ac5f65e6d0bd6ae46dd282",
     "assessment:scenario-broken-workflow": "874d89b33cc5ce3952976dc95bd1f1338881e9ede7e90bf355375b3946993e2e",

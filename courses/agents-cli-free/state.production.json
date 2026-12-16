@@ -17,7 +17,11 @@
   "quizzes": {
     "50-agents-cli-free/06-acf-master-and-sub-agents": "6ed59236-8dde-4391-85c3-2f2b23d76898",
     "50-agents-cli-free/02-acf-understanding-cli-tools": "eeff7aa5-ec02-4f4b-a020-30152c105148",
-    "50-agents-cli-free/08-acf-next-steps": "9948a4a0-0d50-406b-8c42-eb8ef57a6c68"
+    "50-agents-cli-free/08-acf-next-steps": "9948a4a0-0d50-406b-8c42-eb8ef57a6c68",
+    "51-agents-cli/01-acl-chat-vs-agents": "7fb7f7e0-19d9-4758-bd98-f07f9c5df29f",
+    "50-agents-cli-free/03-acf-terminal-git-basics": "0ea89d10-1c25-4e9a-8b42-69f63c24c69f",
+    "50-agents-cli-free/05-acf-instructions-memory-skills": "d6633bc7-633c-464f-9813-64a3669b6b2b",
+    "50-agents-cli-free/07-acf-website-with-agent": "fecaf09d-a97b-464f-aacc-23983d616029"
   },
   "articles": {},
   "files": {
@@ -80,6 +84,60 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/b47f117b-dea0-4ba8-869d-3274f6e13e35/your-next-steps-in-ai-agent-engineering-slides.pdf",
       "name": "your-next-steps-in-ai-agent-engineering-slides.pdf",
       "at": "2026-12-12T17:25:46.694Z"
+    },
+    "e97fe432ef18e2e62943908cdd169ba989a811969a8a65061889daa94c6b7f3a": {
+      "kind": "video",
+      "assetId": "dc332b46-5192-4253-a125-8fe51f47a933",
+      "name": "just-enough-terminal-and-git-for-ai-agents.mp4",
+      "at": "2026-12-16T01:34:29.276Z"
+    },
+    "b667b68efbd9731c361ca6b8fadce57668b345d0a1d1802e44ccb51d5abffd0f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/24df1c8e-cfa2-4d2e-b62f-beb0fc9776e8/just-enough-terminal-and-git-for-ai-agents-slides.pdf",
+      "name": "just-enough-terminal-and-git-for-ai-agents-slides.pdf",
+      "at": "2026-12-16T01:34:30.377Z"
+    },
+    "a1aeee80860655c8dd3465d13cf4cf3cf10b734f9620385dfca2c0294814718d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/78adf10a-4696-4d5c-9e73-0be7abd3f68c/just-enough-terminal-and-git-for-ai-agents-lab.zip",
+      "name": "just-enough-terminal-and-git-for-ai-agents-lab.zip",
+      "at": "2026-12-16T01:34:30.661Z"
+    },
+    "0050c48d7fbbcd5eea47a3316c963a9d7479a0f0a9d4dada79cf34e268dbfd54": {
+      "kind": "video",
+      "assetId": "3bac8daf-35d2-4eb2-8fa1-e06bed7e1b3a",
+      "name": "instructions-memory-and-skills-make-the-agent-remember-your-project.mp4",
+      "at": "2026-12-16T01:34:51.382Z"
+    },
+    "724232b044db22d15efe8da770f8321f09b4b57b19333d3efb30d9ff8eb9bdd6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/1dc8aaee-0f5a-4557-98e5-f802a16693b8/instructions-memory-and-skills-make-the-agent-remember-your-project-slides.pdf",
+      "name": "instructions-memory-and-skills-make-the-agent-remember-your-project-slides.pdf",
+      "at": "2026-12-16T01:34:53.186Z"
+    },
+    "4660a4fc5f82a67357abac1ac96edd325ae490f9b2c9d2605419ed82c55581e6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/ecee430b-177f-4408-b607-7e27b97ef8bb/instructions-memory-and-skills-make-the-agent-remember-your-project-lab.zip",
+      "name": "instructions-memory-and-skills-make-the-agent-remember-your-project-lab.zip",
+      "at": "2026-12-16T01:34:53.461Z"
+    },
+    "104ba43897512a2ab56d9016da4b02a7f9d597563d6523fb771d9e4ebc0ad4ef": {
+      "kind": "video",
+      "assetId": "2af5f820-86c9-47b1-ae51-cf6773f389a3",
+      "name": "build-and-check-a-simple-website-with-an-ai-agent.mp4",
+      "at": "2026-12-16T01:35:17.769Z"
+    },
+    "670b8101550edca8cad4db5cb78495167483989a060e395efe102dbd37976449": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/abb8b82e-cd48-4ed9-8874-44959ddc6502/build-and-check-a-simple-website-with-an-ai-agent-slides.pdf",
+      "name": "build-and-check-a-simple-website-with-an-ai-agent-slides.pdf",
+      "at": "2026-12-16T01:35:19.456Z"
+    },
+    "6a5a1fb0497ac70578fddd88eaa4349acda219a4e5519cbe296b4f067ca3873e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/da3ac047-ebe1-49a1-bf64-8807041fcb05/build-and-check-a-simple-website-with-an-ai-agent-lab.zip",
+      "name": "build-and-check-a-simple-website-with-an-ai-agent-lab.zip",
+      "at": "2026-12-16T01:35:19.739Z"
     }
   },
   "courseId": "9bc5d226-01e0-40d6-b551-f4a91f34ad49",
@@ -88,16 +146,32 @@
     "ccc92e3d-457c-4032-8d23-e4ab68623988": "bb117b73f7043290f6629e539fc438de8abdc74da51c22e7784398ab5bb0cf35",
     "b19092bf-8876-473a-8be1-bc3b53da687b": "bb117b73f7043290f6629e539fc438de8abdc74da51c22e7784398ab5bb0cf35",
     "01b79404-7c7f-4409-af5f-025c8c509325": "51df1ecb854bd9de8019f6b4a47deaacf29596e484da0e4726d6456a05a0d75d",
-    "2de4ae2e-b1a7-4f32-9d70-ade57dbfb2d7": "393511915618e95b11c06924170f733d6e39c6d9a382bb4384a7837437b1dfc0"
+    "2de4ae2e-b1a7-4f32-9d70-ade57dbfb2d7": "393511915618e95b11c06924170f733d6e39c6d9a382bb4384a7837437b1dfc0",
+    "867863b4-2df6-40c9-ae52-ab5f31e1bf75": "a597d5bd5fa460a05fd4888c715ed8e4ec9c60ef22941fdac96d63bb36146fe0",
+    "dc332b46-5192-4253-a125-8fe51f47a933": "46d621c8ec65c57e53cb4d029615de5301bf0921f03e1784bf050d9164266c27",
+    "3bac8daf-35d2-4eb2-8fa1-e06bed7e1b3a": "e74b4668c404faf3cac1cfd016b1c869f4f6ad862bcd2003b4923f91bed5749f",
+    "2af5f820-86c9-47b1-ae51-cf6773f389a3": "6771c4fdb69f4f431043faef2f00804ec2a3666a65741017ecf11fd218957434"
   },
   "resources": {
     "50-agents-cli-free/06-acf-master-and-sub-agents#slides": "f5d192c20ade591c83a4d03d399b2cfb80df444653a28757c6beeb2d912a47c2",
     "50-agents-cli-free/02-acf-understanding-cli-tools#slides": "bafd7cc93653769cf4daa74d87305722d0aca22b78fc6b6324873a5632ad5ffa",
-    "50-agents-cli-free/08-acf-next-steps#slides": "6136f38b8997d63ea020e0f56e262ada898553f5a51db9024b47f03197016ada"
+    "50-agents-cli-free/08-acf-next-steps#slides": "6136f38b8997d63ea020e0f56e262ada898553f5a51db9024b47f03197016ada",
+    "51-agents-cli/01-acl-chat-vs-agents#slides": "1497a8fd10f75df2d5fefbfc0762b4fd7a4e08c1e9676960f1f0af03e9d504f3",
+    "51-agents-cli/01-acl-chat-vs-agents#labs": "5e0aa10891b0546f6cbd4b85c4737fd74dca7c2b9dfd63fc9dee082035459e44",
+    "50-agents-cli-free/03-acf-terminal-git-basics#slides": "b667b68efbd9731c361ca6b8fadce57668b345d0a1d1802e44ccb51d5abffd0f",
+    "50-agents-cli-free/03-acf-terminal-git-basics#labs": "a1aeee80860655c8dd3465d13cf4cf3cf10b734f9620385dfca2c0294814718d",
+    "50-agents-cli-free/05-acf-instructions-memory-skills#slides": "724232b044db22d15efe8da770f8321f09b4b57b19333d3efb30d9ff8eb9bdd6",
+    "50-agents-cli-free/05-acf-instructions-memory-skills#labs": "4660a4fc5f82a67357abac1ac96edd325ae490f9b2c9d2605419ed82c55581e6",
+    "50-agents-cli-free/07-acf-website-with-agent#slides": "670b8101550edca8cad4db5cb78495167483989a060e395efe102dbd37976449",
+    "50-agents-cli-free/07-acf-website-with-agent#labs": "6a5a1fb0497ac70578fddd88eaa4349acda219a4e5519cbe296b4f067ca3873e"
   },
   "quizFiles": {
     "50-agents-cli-free/06-acf-master-and-sub-agents": "5be38f8819983d79204eae0608693a97cd23d379e880d4a0a14be7acdf8698d9",
     "50-agents-cli-free/02-acf-understanding-cli-tools": "d4e7cbd4755ee34fd750812c85b0c2e1da36a55ccb6e74d1c627f87df850f85e",
-    "50-agents-cli-free/08-acf-next-steps": "949529edc525293b00e184a858970f2fa410010b47a9e3c20c46d7fe3d034a8c"
+    "50-agents-cli-free/08-acf-next-steps": "949529edc525293b00e184a858970f2fa410010b47a9e3c20c46d7fe3d034a8c",
+    "51-agents-cli/01-acl-chat-vs-agents": "69489a0bb3f85c567502d59048639c22a72953b12a7846b57ac193b8e03d5107",
+    "50-agents-cli-free/03-acf-terminal-git-basics": "cdff9af8e9412bb42183f81f0284fcd38970c60f4cf3a73485c1558b90f3602b",
+    "50-agents-cli-free/05-acf-instructions-memory-skills": "92f5a42acad8196ce2d1bb4534ea6d3eb347b7164b0806f8b54eee0aeb0dea62",
+    "50-agents-cli-free/07-acf-website-with-agent": "f307d8c9242de1153c5acb43f4b0a74fbd7adf179f6bc379e170fc51280e5d23"
   }
 }

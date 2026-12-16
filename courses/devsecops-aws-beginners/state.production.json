@@ -234,7 +234,8 @@
     "08c200f0-2cea-4210-ac95-82a24a841067": "fdbfb09fb1fe290e832f6012488a7007f0f76f0f7b62b9e0b7ebf45f83ad016b",
     "2f42b391-f1e4-4081-a4aa-0a3bcf804041": "4d04f372dfe9a8232e1b89a0fe885830c7f1deba5426868d26f16f66a79d60fd",
     "3aca6539-3f2d-4ca3-b173-5c6784f915ed": "c01eb4bc2a589213a74c9a3a44b3aaaa219a003a85760e93cc873d1e206d7ffe",
-    "72c2aa29-69cb-4b4b-b69b-ece5bff165fb": "b8f53ea38878e0120323740303b29e15a3a76a1587aec1075510c36d2ded42c3"
+    "72c2aa29-69cb-4b4b-b69b-ece5bff165fb": "b8f53ea38878e0120323740303b29e15a3a76a1587aec1075510c36d2ded42c3",
+    "6f36c994-2b8d-4316-97f2-7451a7b403e8": "6b5a47721510c5444be347350c39fe99aa41ed3ed5e537e369ae429fa00039c3"
   },
   "resources": {
     "40-devsecops-shared/01-dso-meet-shopstack#slides": "1f82f99a12a7489a916d0c7cf89041ffd861e9221f0bca398c2b540165f8ebec",
@@ -287,7 +288,7 @@
   "quizFiles": {
     "40-devsecops-shared/01-dso-meet-shopstack": "ad4b4d73701b69bf61c265587d4dc552b2ccebd552582c335023d40e4bb64afd",
     "40-devsecops-shared/02-dso-lab-setup": "d910b29331e95d3c3cdb681ecbc737e20286bf6130ed99d037bbcf01c1518e56",
-    "40-devsecops-shared/03-dso-scoreboard": "35c200a808edeeac770cf83f886ba538d4b3d46c1960f0082ef07f400ef5af0a",
+    "40-devsecops-shared/03-dso-scoreboard": "999df9f9761f6c65828d70c598d5c2cabfd2f310ef10f012ea8f5f34455cf537",
     "40-devsecops-shared/04-dso-working-safely": "29581124fd0119ad78c1816d15cba0c2dbfe93f455b6877cf1501c2871a19a69",
     "40-devsecops-shared/05-dso-devops-vs-devsecops": "1bb6f4f68e5e48cfc48b593048469bfb9b5de02fb4ea64b4972d530e0b232c0f",
     "40-devsecops-shared/06-dso-secure-sdlc": "2be68a999cbaf42cb3d89a9885e31969566375309cc5c738d2d33545da433ec0",
@@ -303,17 +304,17 @@
     "40-devsecops-shared/16-dso-sbom-vex": "cf4539a1449260319125b8a65770af71c123d9fcb71bcb70c0e80c03e3e46a25",
     "40-devsecops-shared/17-dso-frameworks": "9dd87645e2f343a145c0c46978b36e20cbf47646c5dee2872e1dcbdc73856c30",
     "40-devsecops-shared/18-dso-gates-exceptions": "134b3bbfb06ffa690084da45f1462c28e7409df6962b33556f922c8e5a9a4f7c",
-    "40-devsecops-shared/18d-dso-demo-cve-to-priority": "b967094d3d7f73983b80f683b74b9f5e80687937b3de2123080c5f8f701abec3",
-    "40-devsecops-shared/20-dso-injection": "26859c2f314f2afdb49b298839384b4ac608e9a26e9eb881bd00375df1bf044e",
+    "40-devsecops-shared/18d-dso-demo-cve-to-priority": "ff2032a74513bf8d7d20bf288442e9bf2d5684667a3adcf0a2837688fa8ada3d",
+    "40-devsecops-shared/20-dso-injection": "91d8e6a845ce012c811e2e4a049fb92588fa938bd64f0049ff10c978ad0e151c",
     "40-devsecops-shared/21-dso-access-control": "ec27eb4ba840f4d51fdc14ac68ccebf36faa80cf364192da7e00f463760d3767",
     "40-devsecops-shared/22-dso-auth-sessions": "13e3be03dbed6f3d55e3f73c2a3208fc2fa494e8fa542f5258788d2d5202dee3",
     "40-devsecops-shared/24-dso-ai-secure-code-review": "a824c163e79c2706289a41e093232335db27f83bb3016e332fefc4fd5bb4dd35",
     "100-beginner-courses/devsecops-aws/99-continue-learning": "800e14d95a006908f26cee6eb6c0d7d7eded24275f6fc31a8451aa0e19bc1911",
-    "40-devsecops-shared/18e-dso-demo-five-scanners": "7f9d3a834685571f3b863de7065bb3fa78153b581856fa953c8495a4e0664c29",
-    "40-devsecops-shared/18f-dso-demo-gate-exception": "e0a81c6d349bca271c54bfb2851eb6af173a5c1b568f737552d98f6793d49835",
-    "40-devsecops-shared/09d-dso-demo-defence-in-depth": "e05ea545a8c4b61f9b22db6a0fc4fe80f94cce30a7a53f48addefd02e9c35916",
+    "40-devsecops-shared/18e-dso-demo-five-scanners": "d57855cc7c17ea6ddceb91a1af230152bdb8ace4751d16fd56bb68e16ebb6ed5",
+    "40-devsecops-shared/18f-dso-demo-gate-exception": "811b63d023282af91c7f51cf129feaa3c169e2e6235e97dbcc1141d1f9551eb1",
+    "40-devsecops-shared/09d-dso-demo-defence-in-depth": "085c74234a9015d9aae76e330c9e632f24ed6e91c65f564bd7e058e3ff31b1fb",
     "100-beginner-courses/devsecops-aws/00-welcome": "ddcf6337c4772a3199e43b2922e9450f08d2334118a589462cfa322c2dcc69b3",
-    "40-devsecops-shared/23-dso-misconfiguration-headers": "31af2868af7884a8345df396debf0083af2c47ba4ee6715f0f2dc1f457b3102a",
-    "40-devsecops-shared/19-dso-owasp-top10-tour": "95d6c101a426a32e8c6d86bb57f265af9b870e981dbf973d3dfecb82b08245df"
+    "40-devsecops-shared/23-dso-misconfiguration-headers": "a4658675b66c46231c0d57bc8af93c29c98878c42e9c39dd7f78a9b15db36da7",
+    "40-devsecops-shared/19-dso-owasp-top10-tour": "6733dde9132cc774c2188217c73ae50f440810f59d6b3ac4de4e43df4af59ea9"
   }
 }

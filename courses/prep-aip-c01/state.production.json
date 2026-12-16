@@ -95,7 +95,9 @@
     "d9600392-70cd-4ea3-8c27-0e9d956550f0": "83c9ef61eb4aeda60e94822a6e3fb80f8712f3d63eeae9ecbb6b128367e1ab3b",
     "b3dde7f1-024a-4b96-b9a0-a511500ac28b": "41d26fec561cf2b144dc63239466dcbfdf4388fb8ab9d0f584728a349aa414ba",
     "b551ea66-cadb-47fc-94bc-f20aea880292": "169aa63f81d9f00a340ae11e0ab22e79499c16729af6a566503d998fa116be14",
-    "65b2f600-0b83-476d-9ba3-d91893beb341": "084f8d05a5ed9cccbead68a129af369e31f4e40aea15e7a7a2aefe9ff824becd"
+    "65b2f600-0b83-476d-9ba3-d91893beb341": "084f8d05a5ed9cccbead68a129af369e31f4e40aea15e7a7a2aefe9ff824becd",
+    "c31562be-6cb5-4f0c-9a4b-656a5b4cce9d": "c732c7a514b65370d616d2171176b43bb1060e1ab8c58f27622297cc8e3f6bca",
+    "d103499b-b25e-4380-ac81-ed612092aa05": "b9053ee7484626f02aadf84a71a37579da6679c39028d84c05975c8881fff366"
   },
   "resources": {
     "16-cloud-labs/08-aws-rag-live#slides": "488102177dcbdf0c7e07acb38ccc82589efe56d544dda6c60bed945fba403c43",
@@ -115,10 +117,10 @@
   "quizFiles": {
     "16-cloud-labs/08-aws-rag-live": "cd9af6772a607ca0b8e4777e129a0e5ddab193cdcd26c7b16e6655af1e56b534",
     "02-ai-foundations/08-tm8-rag-search-answer": "9a698c1a6a154d1033a4bb07bba4d2dce991c203b1087913ee52d112fcdd8802",
-    "26-llmops/06-llmops-06-prompt-versions": "a08ffd42b6079f4c1da06bfe8de8d3ecdc94cc84042612c39e2d30eecbce082e",
-    "20-mcp/03-m3-first-mcp-server-live": "5a730c17e7d7bd485b73e91c74dd839e0f87e2e4e1f04c7beeff6e8c6d938214",
+    "26-llmops/06-llmops-06-prompt-versions": "f43de5f8748cc5929be6134559f9def1f38f54c60ab73b7763be706ddd819f93",
+    "20-mcp/03-m3-first-mcp-server-live": "2c423fb60f454e4a38291ccf88407577097cf647b0ee0e18d73d61a2f2799958",
     "26-llmops/07-llmops-07-evaluation-promptfoo": "71d3e6ec13e3e1e7861faa09cd6bfe2f98e4db96e5b2b5ee47e95ba3a519a0e0",
-    "26-llmops/15-llmops-15-cost-reliability-litellm": "a2c6a322e63811d83d0980022c5f0cb5de9d7e3312600f1a160697d87099f6a1",
+    "26-llmops/15-llmops-15-cost-reliability-litellm": "5649bc370591aae449c5dca447d2b7aea6549451605baba97c21d5cd5092dfd2",
     "26-llmops/11-llmops-11-bedrock-cloudwatch": "e8f3728d5e5975a5c2128c4df792f2c71ca6f042a91ded6269e1cab37f80c712"
   }
 }

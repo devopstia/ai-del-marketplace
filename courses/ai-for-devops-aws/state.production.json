@@ -1017,6 +1017,48 @@
       "assetId": "629751a8-6bf7-4dba-9e35-9237960b57e5",
       "name": "what-mcp-is-and-why-every-platform-adopted-it.mp4",
       "at": "2026-12-14T18:22:25.448Z"
+    },
+    "35a05cacc51eca4c230462ecdf31199ab04565ba3a4f84a2de2c4216f4080b52": {
+      "kind": "video",
+      "assetId": "01ed5fae-e4de-4a94-9691-38b87e6aae3e",
+      "name": "run-a-production-style-rag-chatbot-with-docker-compose.mp4",
+      "at": "2026-12-16T01:27:28.839Z"
+    },
+    "c8834a7e41462b04a2ab269b0aeb1d5e28720271ad207a48ffbaf63a92c4f149": {
+      "kind": "video",
+      "assetId": "d103499b-b25e-4380-ac81-ed612092aa05",
+      "name": "build-your-first-mcp-server-and-connect-real-agents.mp4",
+      "at": "2026-12-16T01:28:33.961Z"
+    },
+    "2e99513db03cbe923520e46c3ee446ba505399fc249c19dd93af9d9b4993539b": {
+      "kind": "video",
+      "assetId": "98babd0c-1d45-4a89-bc1a-d119a3091894",
+      "name": "project-1b-from-demo-to-production-ready-with-an-evaluation-gate.mp4",
+      "at": "2026-12-16T01:29:02.424Z"
+    },
+    "8651f10c92dc60edc9849ef9a8f23ee8cd015497b9df08976c08c8ba93e6678f": {
+      "kind": "video",
+      "assetId": "c31562be-6cb5-4f0c-9a4b-656a5b4cce9d",
+      "name": "prompt-versions-pin-compare-promote-and-roll-back.mp4",
+      "at": "2026-12-16T01:29:14.793Z"
+    },
+    "27d8a39c6cae3a5e915f179ddcf843ccc7781af41ed6a75311e59fc50920380f": {
+      "kind": "video",
+      "assetId": "9f77abbb-ee23-4307-9c11-5d4bb07a0675",
+      "name": "llm-evaluation-explained-golden-sets-llm-as-judge-and-hallucination-tests.mp4",
+      "at": "2026-12-16T01:29:37.855Z"
+    },
+    "a78ebc7dbcc59ddb84b50654eba9ad8c661a2d87a23b8468ebac7ff588bfd067": {
+      "kind": "video",
+      "assetId": "cde80c9f-4d7c-4be4-8451-dbfe85ca9fbe",
+      "name": "an-evaluation-gate-in-github-actions-that-blocks-a-bad-prompt.mp4",
+      "at": "2026-12-16T01:29:56.752Z"
+    },
+    "0525f89444429b20fdcfe3be27412b2af6ae48d1a6ba20cacb6e0b4a373eb81a": {
+      "kind": "video",
+      "assetId": "bdb8f260-b752-4919-927b-598d7c4d62d0",
+      "name": "llm-observability-with-langfuse-and-opentelemetry-trace-every-answer.mp4",
+      "at": "2026-12-16T01:30:17.540Z"
     }
   },
   "courseId": "b2375ce8-a6ef-480f-8ff2-8972362afb6e",
@@ -1163,7 +1205,16 @@
     "61b57cdb-b5ee-4105-9345-bbeaf5068e10": "22340c82ff4285a33bbe5544468528e1ab60e176ff8668f86dfe85cf8993d0bf",
     "af96db4f-bf02-4c9a-bebe-65235fbd3e93": "991e08ad0558051ed607a1949fad710a0c6246470fd5862b20aeda049c566647",
     "70dea6f2-0662-49cb-be0a-7fc120dc9bb1": "92d697c66adfcccad2eb389f8d66dbafb933c95acfed12c0b6b948c2ff286da9",
-    "629751a8-6bf7-4dba-9e35-9237960b57e5": "b334c5138a621229337b47c9f269bccb0b4e26234906d7ea9b3b8917ddacacf5"
+    "629751a8-6bf7-4dba-9e35-9237960b57e5": "b334c5138a621229337b47c9f269bccb0b4e26234906d7ea9b3b8917ddacacf5",
+    "01ed5fae-e4de-4a94-9691-38b87e6aae3e": "f3963f8042636115e135d8c47eb80fefedc8cdaa85e3f7c673cdd728efe9dc1e",
+    "04dcd4e9-ed27-4a61-8943-ba50bea81e1d": "b218ff04d0f22b85c9a59adc01de4e074ce798cb624054eef81b3eb37c14ada6",
+    "9606e5eb-5e88-4611-a29a-20e037e10a07": "ca5d7229b550ab6afd921770355b312c4f269df4f731adcb8c90746a1257daba",
+    "d103499b-b25e-4380-ac81-ed612092aa05": "b9053ee7484626f02aadf84a71a37579da6679c39028d84c05975c8881fff366",
+    "98babd0c-1d45-4a89-bc1a-d119a3091894": "be5cc0dc627e2ca9383b1a591ac1e82670d3ac3f0f32cfefd2e8e198c07acce1",
+    "c31562be-6cb5-4f0c-9a4b-656a5b4cce9d": "c732c7a514b65370d616d2171176b43bb1060e1ab8c58f27622297cc8e3f6bca",
+    "9f77abbb-ee23-4307-9c11-5d4bb07a0675": "c446f5a578975c127948c8848c9f03634c20056d2c0a0bfd0f557712a2663a40",
+    "cde80c9f-4d7c-4be4-8451-dbfe85ca9fbe": "bab54462b7dd25601d5ad41dd90d0ace6941af8c48165da4cf197022172ff5fc",
+    "bdb8f260-b752-4919-927b-598d7c4d62d0": "e5fd98cf87c3833cc410e951fd9e4fee22e7e480e7bbbb1d53bcb6f5189763bb"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -1296,11 +1347,11 @@
     "18-automation-n8n/17-n17-n8n-ai-assisted-live": "002b057d03db574083f38bb41f5107e8537fe154a6a3c06b59a1a6e8e652b312",
     "18-automation-n8n/20-n20-n8n-ai-incident-triage-live": "7c68de6e9c9969cd7b0eb72171dd3307715b8cb6ff8cb63e4bda329d4855acb2",
     "18-automation-n8n/19-n19-n8n-ai-agent-live": "e193117981882e072bcd370d8512485b96c6c75af4aacf5d76a7e5a8255fdf48",
-    "18-automation-n8n/22-n22-n8n-ai-cicd-live": "0c8b1cf89696519ecb0e39415a5d015e8c9a3905e9282501a0950119303b6506",
-    "18-automation-n8n/23-n23-n8n-ai-pr-review-live": "32a3bb7322b60e660db461d57eeac74101fc3da6caf85aae78e172c2c90a7cf1",
+    "18-automation-n8n/22-n22-n8n-ai-cicd-live": "72a6f4a6780cdcaf55de4709cf725e839915382700b75cb17e3541fd3d0120b2",
+    "18-automation-n8n/23-n23-n8n-ai-pr-review-live": "3f8139522a2ddf3483cf4bb568209ff5c6875c323319e6fd60a0a5f3cfef280d",
     "20-mcp/01-m1-what-is-mcp": "c903b9c394c6d91b37183ac865d5a55306bbf56218e54169b9830b6632d6c77b",
     "20-mcp/02-m2-inside-mcp": "2c17954b5da18554a602c031f58802efd5216200a024efc262d10eb685b8c76f",
-    "20-mcp/03-m3-first-mcp-server-live": "5a730c17e7d7bd485b73e91c74dd839e0f87e2e4e1f04c7beeff6e8c6d938214",
+    "20-mcp/03-m3-first-mcp-server-live": "2c423fb60f454e4a38291ccf88407577097cf647b0ee0e18d73d61a2f2799958",
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
     "08-ai-production/19-r1-llmops-day-to-day": "c4e1a7a31ab96744c627e27f8d6ea27b12ce8268e73cf2abb2655a77d5fb577e",
     "08-ai-production/20-r6-who-builds-who-runs": "019f1be0970e24e70180be5e6ae1965de8a77e63f67058d46908b185faf90688",
@@ -1321,11 +1372,11 @@
     "assessment:module-13": "c1a0f66dfc084af3eb267ae928ef2c238b7b5aaa91467b548bc9eb9f26f3d82d",
     "assessment:final": "162fb1fa98f33b6b3e921ed95ca652e14730d11f7f3bb1d1b53284ef6ef11e44",
     "26-llmops/02-llmops-02-lifecycle": "3d07f2b3088c20507bdf42a68a9aeae686f5fcb9a2e664e51c5990241a43138f",
-    "26-llmops/04-llmops-04-project1-ollama-app": "ab06e924b8e1c14d1f726f721549b700d59b357c4bae2f83759ed675219daaa8",
-    "26-llmops/05-llmops-05-project1b-production-ready": "74869bb34cd979aeb9288ffc507a3ca890a4d54900220f5cbecb01da15582bbd",
-    "26-llmops/06-llmops-06-prompt-versions": "a08ffd42b6079f4c1da06bfe8de8d3ecdc94cc84042612c39e2d30eecbce082e",
-    "26-llmops/07-llmops-07-evaluation-promptfoo": "cc1162c940aa20e25d44c4ec99f4bb5dc04b960ed17b279abbabd5c0f85634f7",
-    "26-llmops/08-llmops-08-eval-gate-github-actions": "582af131dc2b622e773b28104c79860470649bdf95b2fc05aa6132fac198075f",
+    "26-llmops/04-llmops-04-project1-ollama-app": "ecea9bdcaacc94c5569f6cccdedb20aae2481a3cd338160b759334298e1e7308",
+    "26-llmops/05-llmops-05-project1b-production-ready": "40327999ea1d27aeddb19a45170321d79907a2db1ea189f557b1e57dbf117cee",
+    "26-llmops/06-llmops-06-prompt-versions": "f43de5f8748cc5929be6134559f9def1f38f54c60ab73b7763be706ddd819f93",
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "4ddb4b04b0e3afa5418fd6e69d1015f97d34bf264fbde6026f35cb9005477901",
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "a83d34a9cbc749a9150afb1979c5ee8e1d1e1919113dd84eb5c5b254de8a1045",
     "26-llmops/10-llmops-10-observability-langfuse-otel": "ae6376a747009a842235cb59055f01bfed5237469f4b4b2959d4fb213b3f40db",
     "16-cloud-labs/01-cloud-cli-setup-live": "e149796f791c5ab5bc131c1d8b2fc81e9e72185192e533251e5d7986f75ee829"
   },

@@ -70,7 +70,7 @@
           "summary": "Same as free F01 (one recording, two courses). Hands-on: same question to a chat and to an agent.",
           "short": "AI chatbots vs AI agents, side by side",
           "preview": true,
-          "planned": true
+          "planned": false
         },
         {
           "folder": "51-agents-cli/02-acl-tokens-context",

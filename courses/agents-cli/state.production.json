@@ -58,10 +58,30 @@
   "quizzes": {
     "21-claude-code/01-cc1-claude-md-in-depth": "10e17d93-c5a4-45f4-8110-85d307e03824",
     "21-claude-code/03-cc2-claude-folder-live": "2ac18369-bc52-400d-bd2c-49d02e1933c2",
-    "20-mcp/03-m3-first-mcp-server-live": "b11da101-1d1f-4a22-9bce-8ab5c255d1a1"
+    "20-mcp/03-m3-first-mcp-server-live": "b11da101-1d1f-4a22-9bce-8ab5c255d1a1",
+    "51-agents-cli/01-acl-chat-vs-agents": "871141ad-3c7e-42f7-9cf4-36b85cabc10e"
   },
   "articles": {},
-  "files": {},
+  "files": {
+    "7fecdfc456656235b7e766c964d035b7760c0f0738c14d29d3732bca5381e90d": {
+      "kind": "video",
+      "assetId": "867863b4-2df6-40c9-ae52-ab5f31e1bf75",
+      "name": "ai-chatbots-vs-ai-agents-side-by-side.mp4",
+      "at": "2026-12-16T01:33:59.318Z"
+    },
+    "1497a8fd10f75df2d5fefbfc0762b4fd7a4e08c1e9676960f1f0af03e9d504f3": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d11b5bf5-bf70-4a97-8ae6-b6cbebc51fb0/resources/205841fb-6276-488b-8133-238e8c10f62c/ai-chatbots-vs-ai-agents-side-by-side-slides.pdf",
+      "name": "ai-chatbots-vs-ai-agents-side-by-side-slides.pdf",
+      "at": "2026-12-16T01:34:00.992Z"
+    },
+    "5e0aa10891b0546f6cbd4b85c4737fd74dca7c2b9dfd63fc9dee082035459e44": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d11b5bf5-bf70-4a97-8ae6-b6cbebc51fb0/resources/f82b023d-a202-4b5b-a9f9-e78feb9364b0/ai-chatbots-vs-ai-agents-side-by-side-lab.zip",
+      "name": "ai-chatbots-vs-ai-agents-side-by-side-lab.zip",
+      "at": "2026-12-16T01:34:01.277Z"
+    }
+  },
   "courseId": "d11b5bf5-bf70-4a97-8ae6-b6cbebc51fb0",
   "captions": {
     "ec5d4ad8-b853-4b9c-8b98-c9006286b066": "677e3318f3e41482ded0fa6f71d3d0ae3e1b0b97f57cb6d556728a5f39d0311a",
@@ -69,18 +89,23 @@
     "9af0f2a8-077a-4f49-9c0f-dce318384572": "b88f9b8fa4fef26b696ed34786fc9e7b5d8f07eb33e5af4e61250f6b401522f6",
     "537a9d5f-317e-4a28-9588-584100aac2c7": "ee1260a9364132cd58ffa944ddfb7cd7ee978b3d39f103af9220ed260809317f",
     "f930e783-7d10-4ca4-a3ea-d780b5dff445": "8f31416155f61c0bb6675cc1f4cca19c7211f054ac94d744357a0911ff2c3edd",
-    "d9600392-70cd-4ea3-8c27-0e9d956550f0": "83c9ef61eb4aeda60e94822a6e3fb80f8712f3d63eeae9ecbb6b128367e1ab3b"
+    "d9600392-70cd-4ea3-8c27-0e9d956550f0": "83c9ef61eb4aeda60e94822a6e3fb80f8712f3d63eeae9ecbb6b128367e1ab3b",
+    "867863b4-2df6-40c9-ae52-ab5f31e1bf75": "a597d5bd5fa460a05fd4888c715ed8e4ec9c60ef22941fdac96d63bb36146fe0",
+    "d103499b-b25e-4380-ac81-ed612092aa05": "b9053ee7484626f02aadf84a71a37579da6679c39028d84c05975c8881fff366"
   },
   "resources": {
     "21-claude-code/01-cc1-claude-md-in-depth#slides": "f0780312ac823a619e1512fc2f14626a5fba9acda6631efbb12a97140dc8f3a1",
     "21-claude-code/03-cc2-claude-folder-live#slides": "9a4e6435370ddd31548563bfa0dbdc769953ecf91e464f8ecd78f028e6f9308d",
     "21-claude-code/03-cc2-claude-folder-live#labs": "af3f61053582393e0ff75343bc66275d5732968e4de558582dd97ad0171104cc",
     "20-mcp/03-m3-first-mcp-server-live#slides": "17589d2bba1a12439e16c6227ecac98896d5120fe589a3f18d3ebc8c45cb580b",
-    "20-mcp/03-m3-first-mcp-server-live#labs": "49c340ce2f7f0183320280785bfb91e9221af4f5873a338f69a8d215b908c961"
+    "20-mcp/03-m3-first-mcp-server-live#labs": "49c340ce2f7f0183320280785bfb91e9221af4f5873a338f69a8d215b908c961",
+    "51-agents-cli/01-acl-chat-vs-agents#slides": "1497a8fd10f75df2d5fefbfc0762b4fd7a4e08c1e9676960f1f0af03e9d504f3",
+    "51-agents-cli/01-acl-chat-vs-agents#labs": "5e0aa10891b0546f6cbd4b85c4737fd74dca7c2b9dfd63fc9dee082035459e44"
   },
   "quizFiles": {
     "21-claude-code/01-cc1-claude-md-in-depth": "0d140b0c8f6bc7ebf6882fa8410f3b98bf4377ee4f525f9eeaf4516d33ddd810",
     "21-claude-code/03-cc2-claude-folder-live": "51f9dc24d9fc83a32dd44616075ed6ba3d37b8a67deb270d66a88dd8bd022396",
-    "20-mcp/03-m3-first-mcp-server-live": "5a730c17e7d7bd485b73e91c74dd839e0f87e2e4e1f04c7beeff6e8c6d938214"
+    "20-mcp/03-m3-first-mcp-server-live": "2c423fb60f454e4a38291ccf88407577097cf647b0ee0e18d73d61a2f2799958",
+    "51-agents-cli/01-acl-chat-vs-agents": "69489a0bb3f85c567502d59048639c22a72953b12a7846b57ac193b8e03d5107"
   }
 }

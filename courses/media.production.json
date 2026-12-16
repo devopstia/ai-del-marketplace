@@ -14391,6 +14391,434 @@
         "n8n-automation"
       ],
       "status": "ready"
+    },
+    "2235b90868097dd6695616feed32c466822778a0bf83a3a31e2d9ad03c1818ed": {
+      "kind": "video",
+      "assetId": "7b346ff2-20dc-4ee6-a365-95e94fba4948",
+      "name": "tour-n8n-and-build-your-first-workflows.mp4",
+      "at": "2026-12-16T01:23:38.161Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "535297198a3846b171ef45958192d2a4ffd39810943b0873b895cda4e7b49e9d": {
+      "kind": "video",
+      "assetId": "fa11a3b7-fd22-4320-8523-a8c22bf14a3f",
+      "name": "bring-aws-alarms-and-s3-events-into-your-team-chat.mp4",
+      "at": "2026-12-16T01:24:31.661Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "7cd6a9982a541830a10c2c91e0b7709933c0170862e06afaffc03d850b2ca5d4": {
+      "kind": "video",
+      "assetId": "7dc73916-5ab8-47ae-8385-3394944afe1d",
+      "name": "schedule-a-morning-report-for-your-team.mp4",
+      "at": "2026-12-16T01:25:09.291Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "c175b64448d51d924d7769931bb495721edba6ebf28db99390fa0ba1ee03efe8": {
+      "kind": "video",
+      "assetId": "04dcd4e9-ed27-4a61-8943-ba50bea81e1d",
+      "name": "ai-in-cicd-explain-a-failed-pipeline-and-suggest-the-fix.mp4",
+      "at": "2026-12-16T01:25:52.017Z",
+      "courses": [
+        "n8n-automation",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "cicd-gitops-masterclass"
+      ],
+      "status": "ready"
+    },
+    "a0d7ff77b4884578c9aa273c8c7e341caf06044212dfbe3f6d4ac813742e476f": {
+      "kind": "video",
+      "assetId": "9606e5eb-5e88-4611-a29a-20e037e10a07",
+      "name": "review-pull-requests-with-ai-a-human-still-decides.mp4",
+      "at": "2026-12-16T01:26:24.532Z",
+      "courses": [
+        "n8n-automation",
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "cicd-gitops-masterclass",
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "35a05cacc51eca4c230462ecdf31199ab04565ba3a4f84a2de2c4216f4080b52": {
+      "kind": "video",
+      "assetId": "01ed5fae-e4de-4a94-9691-38b87e6aae3e",
+      "name": "run-a-production-style-rag-chatbot-with-docker-compose.mp4",
+      "at": "2026-12-16T01:27:28.847Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "docker-masterclass",
+        "observability-sre-masterclass"
+      ],
+      "status": "ready"
+    },
+    "c8834a7e41462b04a2ab269b0aeb1d5e28720271ad207a48ffbaf63a92c4f149": {
+      "kind": "video",
+      "assetId": "d103499b-b25e-4380-ac81-ed612092aa05",
+      "name": "build-your-first-mcp-server-and-connect-real-agents.mp4",
+      "at": "2026-12-16T01:28:33.969Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "agents-cli",
+        "prep-aip-c01"
+      ],
+      "status": "ready"
+    },
+    "2e99513db03cbe923520e46c3ee446ba505399fc249c19dd93af9d9b4993539b": {
+      "kind": "video",
+      "assetId": "98babd0c-1d45-4a89-bc1a-d119a3091894",
+      "name": "project-1b-from-demo-to-production-ready-with-an-evaluation-gate.mp4",
+      "at": "2026-12-16T01:29:02.431Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners"
+      ],
+      "status": "ready"
+    },
+    "8651f10c92dc60edc9849ef9a8f23ee8cd015497b9df08976c08c8ba93e6678f": {
+      "kind": "video",
+      "assetId": "c31562be-6cb5-4f0c-9a4b-656a5b4cce9d",
+      "name": "prompt-versions-pin-compare-promote-and-roll-back.mp4",
+      "at": "2026-12-16T01:29:14.797Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "aiops-aws",
+        "aiops-azure",
+        "llmops-beginners",
+        "prep-ai-103",
+        "prep-aip-c01"
+      ],
+      "status": "ready"
+    },
+    "27d8a39c6cae3a5e915f179ddcf843ccc7781af41ed6a75311e59fc50920380f": {
+      "kind": "video",
+      "assetId": "9f77abbb-ee23-4307-9c11-5d4bb07a0675",
+      "name": "llm-evaluation-explained-golden-sets-llm-as-judge-and-hallucination-tests.mp4",
+      "at": "2026-12-16T01:29:37.859Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure"
+      ],
+      "status": "ready"
+    },
+    "a78ebc7dbcc59ddb84b50654eba9ad8c661a2d87a23b8468ebac7ff588bfd067": {
+      "kind": "video",
+      "assetId": "cde80c9f-4d7c-4be4-8451-dbfe85ca9fbe",
+      "name": "an-evaluation-gate-in-github-actions-that-blocks-a-bad-prompt.mp4",
+      "at": "2026-12-16T01:29:56.758Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "cicd-gitops-masterclass"
+      ],
+      "status": "ready"
+    },
+    "0525f89444429b20fdcfe3be27412b2af6ae48d1a6ba20cacb6e0b4a373eb81a": {
+      "kind": "video",
+      "assetId": "bdb8f260-b752-4919-927b-598d7c4d62d0",
+      "name": "llm-observability-with-langfuse-and-opentelemetry-trace-every-answer.mp4",
+      "at": "2026-12-16T01:30:17.544Z",
+      "courses": [
+        "ai-for-devops-aws",
+        "ai-for-devops-azure",
+        "observability-sre-masterclass",
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "212994ad7d3c9090833775bf6e40a921e135c749b5b0f27c58bb123c0d5df765": {
+      "kind": "video",
+      "assetId": "1fd73f6d-13c2-4269-bcfd-3ae93f7d3d45",
+      "name": "the-azure-ai-services-map.mp4",
+      "at": "2026-12-16T01:30:56.587Z",
+      "courses": [
+        "ai-for-devops-azure",
+        "ai-devops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "b2c0cfcdf3a628deae50fcb8977bd97e3b517fb9736c014edcba3c6374426581": {
+      "kind": "video",
+      "assetId": "298eeaf7-e664-48b5-8697-30e68ae97e80",
+      "name": "deploy-a-full-stack-ai-chat-app-on-microsoft-foundry.mp4",
+      "at": "2026-12-16T01:31:26.220Z",
+      "courses": [
+        "ai-for-devops-azure",
+        "prep-ai-103"
+      ],
+      "status": "ready"
+    },
+    "c7f265100fbc41087d04b50e8215fe9f5670d7f15b09c2f118cafd2e42c9c943": {
+      "kind": "video",
+      "assetId": "853e1d47-7359-4374-9d80-8f63758e2715",
+      "name": "build-a-rag-system-on-azure-with-terraform.mp4",
+      "at": "2026-12-16T01:31:53.082Z",
+      "courses": [
+        "ai-for-devops-azure",
+        "cloud-engineering-azure",
+        "prep-ai-103"
+      ],
+      "status": "ready"
+    },
+    "7fecdfc456656235b7e766c964d035b7760c0f0738c14d29d3732bca5381e90d": {
+      "kind": "video",
+      "assetId": "867863b4-2df6-40c9-ae52-ab5f31e1bf75",
+      "name": "ai-chatbots-vs-ai-agents-side-by-side.mp4",
+      "at": "2026-12-16T01:33:59.328Z",
+      "courses": [
+        "agents-cli",
+        "agents-cli-free"
+      ],
+      "status": "ready"
+    },
+    "1497a8fd10f75df2d5fefbfc0762b4fd7a4e08c1e9676960f1f0af03e9d504f3": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d11b5bf5-bf70-4a97-8ae6-b6cbebc51fb0/resources/205841fb-6276-488b-8133-238e8c10f62c/ai-chatbots-vs-ai-agents-side-by-side-slides.pdf",
+      "name": "ai-chatbots-vs-ai-agents-side-by-side-slides.pdf",
+      "at": "2026-12-16T01:34:00.998Z",
+      "courses": [
+        "agents-cli",
+        "agents-cli-free"
+      ]
+    },
+    "5e0aa10891b0546f6cbd4b85c4737fd74dca7c2b9dfd63fc9dee082035459e44": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/d11b5bf5-bf70-4a97-8ae6-b6cbebc51fb0/resources/f82b023d-a202-4b5b-a9f9-e78feb9364b0/ai-chatbots-vs-ai-agents-side-by-side-lab.zip",
+      "name": "ai-chatbots-vs-ai-agents-side-by-side-lab.zip",
+      "at": "2026-12-16T01:34:01.283Z",
+      "courses": [
+        "agents-cli",
+        "agents-cli-free"
+      ]
+    },
+    "e97fe432ef18e2e62943908cdd169ba989a811969a8a65061889daa94c6b7f3a": {
+      "kind": "video",
+      "assetId": "dc332b46-5192-4253-a125-8fe51f47a933",
+      "name": "just-enough-terminal-and-git-for-ai-agents.mp4",
+      "at": "2026-12-16T01:34:29.286Z",
+      "courses": [
+        "agents-cli-free"
+      ],
+      "status": "ready"
+    },
+    "b667b68efbd9731c361ca6b8fadce57668b345d0a1d1802e44ccb51d5abffd0f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/24df1c8e-cfa2-4d2e-b62f-beb0fc9776e8/just-enough-terminal-and-git-for-ai-agents-slides.pdf",
+      "name": "just-enough-terminal-and-git-for-ai-agents-slides.pdf",
+      "at": "2026-12-16T01:34:30.383Z",
+      "courses": [
+        "agents-cli-free"
+      ]
+    },
+    "a1aeee80860655c8dd3465d13cf4cf3cf10b734f9620385dfca2c0294814718d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/78adf10a-4696-4d5c-9e73-0be7abd3f68c/just-enough-terminal-and-git-for-ai-agents-lab.zip",
+      "name": "just-enough-terminal-and-git-for-ai-agents-lab.zip",
+      "at": "2026-12-16T01:34:30.671Z",
+      "courses": [
+        "agents-cli-free"
+      ]
+    },
+    "0050c48d7fbbcd5eea47a3316c963a9d7479a0f0a9d4dada79cf34e268dbfd54": {
+      "kind": "video",
+      "assetId": "3bac8daf-35d2-4eb2-8fa1-e06bed7e1b3a",
+      "name": "instructions-memory-and-skills-make-the-agent-remember-your-project.mp4",
+      "at": "2026-12-16T01:34:51.390Z",
+      "courses": [
+        "agents-cli-free"
+      ],
+      "status": "ready"
+    },
+    "724232b044db22d15efe8da770f8321f09b4b57b19333d3efb30d9ff8eb9bdd6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/1dc8aaee-0f5a-4557-98e5-f802a16693b8/instructions-memory-and-skills-make-the-agent-remember-your-project-slides.pdf",
+      "name": "instructions-memory-and-skills-make-the-agent-remember-your-project-slides.pdf",
+      "at": "2026-12-16T01:34:53.192Z",
+      "courses": [
+        "agents-cli-free"
+      ]
+    },
+    "4660a4fc5f82a67357abac1ac96edd325ae490f9b2c9d2605419ed82c55581e6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/ecee430b-177f-4408-b607-7e27b97ef8bb/instructions-memory-and-skills-make-the-agent-remember-your-project-lab.zip",
+      "name": "instructions-memory-and-skills-make-the-agent-remember-your-project-lab.zip",
+      "at": "2026-12-16T01:34:53.466Z",
+      "courses": [
+        "agents-cli-free"
+      ]
+    },
+    "104ba43897512a2ab56d9016da4b02a7f9d597563d6523fb771d9e4ebc0ad4ef": {
+      "kind": "video",
+      "assetId": "2af5f820-86c9-47b1-ae51-cf6773f389a3",
+      "name": "build-and-check-a-simple-website-with-an-ai-agent.mp4",
+      "at": "2026-12-16T01:35:17.774Z",
+      "courses": [
+        "agents-cli-free"
+      ],
+      "status": "ready"
+    },
+    "670b8101550edca8cad4db5cb78495167483989a060e395efe102dbd37976449": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/abb8b82e-cd48-4ed9-8874-44959ddc6502/build-and-check-a-simple-website-with-an-ai-agent-slides.pdf",
+      "name": "build-and-check-a-simple-website-with-an-ai-agent-slides.pdf",
+      "at": "2026-12-16T01:35:19.468Z",
+      "courses": [
+        "agents-cli-free"
+      ]
+    },
+    "6a5a1fb0497ac70578fddd88eaa4349acda219a4e5519cbe296b4f067ca3873e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/da3ac047-ebe1-49a1-bf64-8807041fcb05/build-and-check-a-simple-website-with-an-ai-agent-lab.zip",
+      "name": "build-and-check-a-simple-website-with-an-ai-agent-lab.zip",
+      "at": "2026-12-16T01:35:19.744Z",
+      "courses": [
+        "agents-cli-free"
+      ]
+    },
+    "6f5fc8ad7ed69ada24f6f1daf6845ec7f5f0d80e62bfdb85feb763d795a894e1": {
+      "kind": "video",
+      "assetId": "6f36c994-2b8d-4316-97f2-7451a7b403e8",
+      "name": "the-security-debt-scoreboard-every-scanner-one-number.mp4",
+      "at": "2026-12-16T01:39:00.133Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-aws-beginners",
+        "devsecops-azure",
+        "devsecops-azure-beginners"
+      ],
+      "status": "ready"
+    },
+    "70a5b7415f32929a9a959df7b5e709d51fd9d04a977196ca7d60c1710a2045f5": {
+      "kind": "video",
+      "assetId": "8c75bb1d-a15e-422c-97c0-0f040ba95fc6",
+      "name": "hands-on-hashes-and-signatures-with-openssl.mp4",
+      "at": "2026-12-16T01:39:54.733Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "0442fea889c45899b0507519381f9d77faa4d2e0bbd3e0226bee3c979d7cd07a": {
+      "kind": "video",
+      "assetId": "01b93e5c-ccc8-4e98-a36e-19d16285b5c3",
+      "name": "pki-root-and-intermediate-cas-chains-csrs-and-sans.mp4",
+      "at": "2026-12-16T01:40:09.185Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "4926380778e0173003cd439ec26108f8a8d1b147a9e6590334603f6e1588424c": {
+      "kind": "video",
+      "assetId": "8e32f58b-2097-449e-9fc0-e0c4e20020d3",
+      "name": "hands-on-harden-the-front-door-and-read-real-dns-records.mp4",
+      "at": "2026-12-16T01:40:37.678Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "b65310e7914f625321cc25d19a3d93870f31dc4193043d8adfdd1405950784ad": {
+      "kind": "video",
+      "assetId": "a3d14aa6-1243-4c4d-b963-dc6b1609c60a",
+      "name": "runtime-threats-and-detection.mp4",
+      "at": "2026-12-16T01:40:55.216Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "242f8afa9b39ad82df4ffa3ffc3046f68b761f37eb96c00a591173c5a813819a": {
+      "kind": "video",
+      "assetId": "083353e1-5548-4e2b-9049-5417d780242a",
+      "name": "blameless-postmortem-and-turning-lessons-into-controls.mp4",
+      "at": "2026-12-16T01:41:09.758Z",
+      "courses": [
+        "devsecops-aws",
+        "devsecops-azure"
+      ],
+      "status": "ready"
+    },
+    "ae60b1123063ac781376276372fdf3afdece523a8b169f025e16eafdc48f5e8b": {
+      "kind": "video",
+      "assetId": "17df031e-9e8f-4f59-b088-20af45103379",
+      "name": "your-cloud-cli-and-credentials.mp4",
+      "at": "2026-12-16T01:48:15.374Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-aws-beginners"
+      ],
+      "status": "ready"
+    },
+    "f3c6f82a88763ec2a4c24a957512c2de71ebaee14dde91cfe491bb0288f321f9": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/851b5b22-26b6-4532-a1e2-f75f24e4c03c/your-cloud-cli-and-credentials-slides.pdf",
+      "name": "your-cloud-cli-and-credentials-slides.pdf",
+      "at": "2026-12-16T01:48:17.337Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-aws-beginners"
+      ]
+    },
+    "61557914df0797ac2be884e45e2ce4d5bb29066cfad7500a3d1f872460db6c0b": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/133e7748-a408-4985-99f9-e4c2e1e39464/resources/4777c5af-de83-47ff-b8cc-8e296b149a0c/your-cloud-cli-and-credentials-lab.zip",
+      "name": "your-cloud-cli-and-credentials-lab.zip",
+      "at": "2026-12-16T01:48:17.619Z",
+      "courses": [
+        "terraform-aws",
+        "terraform-aws-beginners"
+      ]
+    },
+    "6c3c72449b39345e06a4877fb9f82b30c32db98547846915c23db6beb76b5667": {
+      "kind": "video",
+      "assetId": "f4a1a49c-2db5-4da8-adde-2646ac16b7eb",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-16T01:48:48.783Z",
+      "courses": [
+        "terraform-aws-beginners"
+      ],
+      "status": "ready"
+    },
+    "0f4c5fc19b92f5067208e9a3193714af50231c7ffbce8780a52695186c07f95d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/89f962b6-cb30-44bb-8fc9-123b5006e021/resources/c84beaf0-6aaa-41b6-987c-c5c256dd60f1/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-16T01:48:49.615Z",
+      "courses": [
+        "terraform-aws-beginners"
+      ]
+    },
+    "6412616de2358a3d010e4fd05f04f73320fdb3b2eac0b23c37ae42f0a5168874": {
+      "kind": "video",
+      "assetId": "d96844c8-dbda-4ac2-b449-0b171523a75b",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-16T01:49:19.372Z",
+      "courses": [
+        "terraform-aws-beginners"
+      ],
+      "status": "processing"
     }
   }
 }

@@ -66,7 +66,7 @@
           "summary": "Explain the difference: an agent reads your project, runs tools and changes files, with you approving. Hands-on: same question to a chat and to an agent on a tiny repo.",
           "short": "AI chatbots vs AI agents, side by side",
           "preview": true,
-          "planned": true
+          "planned": false
         },
         {
           "folder": "50-agents-cli-free/02-acf-understanding-cli-tools",
@@ -79,7 +79,7 @@
           "title": "Just enough terminal and Git for AI agents",
           "summary": "Open a terminal, move around, clone a repo, see a diff and undo a change. Hands-on: clone the starter repo; git status/diff/restore.",
           "short": "Just enough terminal and Git for AI agents",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "50-agents-cli-free/04-acf-first-cli-agent",
@@ -99,7 +99,7 @@
           "title": "Instructions, memory and skills: make the agent remember your project",
           "summary": "Write a short AGENTS.md (Copilot CLI reads it, plus .github/copilot-instructions.md), close the session, start a fresh one and resume from your notes. Hands-on: fresh session continues the task from HANDOVER.md.",
           "short": "Instructions, memory and skills",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "50-agents-cli-free/06-acf-master-and-sub-agents",
@@ -112,7 +112,7 @@
           "title": "Build and check a simple website with an AI agent",
           "summary": "Plan, build and verify a one-page site locally in the browser, then review what changed. Hands-on: a small status page built from a written plan; checked in the browser.",
           "short": "Build and check a simple website with an AI agent",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "50-agents-cli-free/08-acf-next-steps",

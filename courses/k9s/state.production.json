@@ -465,7 +465,7 @@
     "28-k9s/04-k9s-04-filter-namespaces-contexts": "66442a8ea03fe4856bcefa66c6f0decbadc517bf9f46eff22f1e9c2ccb0ee5e2",
     "28-k9s/05-k9s-05-inspect-and-manage": "8d1c1083ab0b31015690195bebd37bcf3da3915f30e855bbfdbea63c055dc72e",
     "28-k9s/06-k9s-06-logs-shell-portforward": "ba76f2adca199256f1bee39ba6c2d0bc67e351bd9f1a1528c1316ee0ee33dc9d",
-    "28-k9s/07-k9s-07-troubleshooting": "90a4887ca28628b3c8051a0ec13b62b981b103ed5a86b7aa6e929b2506ff4d7f",
+    "28-k9s/07-k9s-07-troubleshooting": "6c70512a96fbcbbda6db4fb5eccaf073062a62d1340ec64e3dd2201a67067f79",
     "28-k9s/08-k9s-08-monitoring": "98b2ec41973ae766bac73e87203c31a586d537ba2bc4d32b6d15bea738da49aa",
     "28-k9s/00-k9s-00-course-intro": "d3ab754c6ec046f80e5b16ef79a617d1a40cc95218679703a1101b4a7d87cad4",
     "28-k9s/09-k9s-09-config-aliases-plugins": "1d108bd11cabdc17f0bddf7b08dcdc0fe753ed52b6d7c0b6aa42bbe45e89f322",

@@ -116,7 +116,8 @@
     "c05525bb-0ba7-4054-a9aa-a56967014c26": "2eaf32edd44f0e9ee9e4fffaa3d56faf7c514fb781b0a465aa09604940211011",
     "13a804e4-f82d-468e-ad1c-3ab298d86c4f": "a42ab93a24d0cacf2bf9577170e98f3210989312bff24893f552a5ace5a44015",
     "5ab3365c-727c-4176-8bc6-930d355c0db9": "2756748a5c1b444be575127002e141bb44186bdfbda869398aa9bd9fedd1424e",
-    "62346f1d-d06f-4d20-82d5-ae3beebd8e0c": "255b66d2883ff604b1b3fb0b3c579c420cfda9673ff75df23dc8d84d4d542556"
+    "62346f1d-d06f-4d20-82d5-ae3beebd8e0c": "255b66d2883ff604b1b3fb0b3c579c420cfda9673ff75df23dc8d84d4d542556",
+    "1fd73f6d-13c2-4269-bcfd-3ae93f7d3d45": "7884cab0fb621e0419fcb40771ad444dd691ffbffb40f7a30f1978b82e2aeff8"
   },
   "resources": {
     "01-before-ai/01-computers-before-ai#slides": "8cd84586d25b9beac7b59240b3d551306f61bf8f1137a8950d0eaf9956007b36",
@@ -156,7 +157,7 @@
     "21-claude-code/01-cc1-claude-md-in-depth": "0d140b0c8f6bc7ebf6882fa8410f3b98bf4377ee4f525f9eeaf4516d33ddd810",
     "21-claude-code/02-cc1-claude-md-live": "35702f42cf8efec4bab63beb3bf82f065fc3eded52b31c20fcf74e26b583ea96",
     "21-claude-code/03-cc2-claude-folder-live": "51f9dc24d9fc83a32dd44616075ed6ba3d37b8a67deb270d66a88dd8bd022396",
-    "17-cloud-ai/02-azure-ai-services-map": "70fa782f7e3a7cf674b20ed13e3f9c76b6a04a93217157d62c3e1c54b5bcedb6",
+    "17-cloud-ai/02-azure-ai-services-map": "0f783a0ae8e35b642ecbecffeec4cff8f01447f8cf1ece7485b204c08188424c",
     "17-cloud-ai/03-choosing-ai-service": "90f0eed183d0b1e8c1d2e47ae68e987bb2133452e9c1346f5387bab9fb86b662",
     "17-cloud-ai/11-azure-ai-foundry-explained": "1698bac340ce00ab4f1597e84813b1f084debe0ed55ea6ce4b97e5c5096920bd",
     "16-cloud-labs/01-cloud-cli-setup-live": "e149796f791c5ab5bc131c1d8b2fc81e9e72185192e533251e5d7986f75ee829",

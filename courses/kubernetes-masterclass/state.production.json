@@ -189,10 +189,10 @@
     "28-k9s/02-k9s-02-interface": "e4b41378b66b6e3d5bd57feb1768543762322ecd36416fa246407023b6b90efa",
     "28-k9s/03-k9s-03-navigation": "3197f935c7b246103c48db9968051f735093c2dc30a8cb1591925c35b1dc39ce",
     "16-cloud-labs/01-cloud-cli-setup-live": "e149796f791c5ab5bc131c1d8b2fc81e9e72185192e533251e5d7986f75ee829",
-    "26-llmops/04-llmops-04-project1-ollama-app": "ab06e924b8e1c14d1f726f721549b700d59b357c4bae2f83759ed675219daaa8",
+    "26-llmops/04-llmops-04-project1-ollama-app": "ecea9bdcaacc94c5569f6cccdedb20aae2481a3cd338160b759334298e1e7308",
     "21-claude-code/03-cc2-claude-folder-live": "51f9dc24d9fc83a32dd44616075ed6ba3d37b8a67deb270d66a88dd8bd022396",
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
     "05-agents-rag-ideas/21-r10-kagent-explained": "50859399691100f531b7bc7b1c87272343ba861c300bb27363841d1ac2b9ea88",
-    "28-k9s/07-k9s-07-troubleshooting": "90a4887ca28628b3c8051a0ec13b62b981b103ed5a86b7aa6e929b2506ff4d7f"
+    "28-k9s/07-k9s-07-troubleshooting": "6c70512a96fbcbbda6db4fb5eccaf073062a62d1340ec64e3dd2201a67067f79"
   }
 }
