@@ -14849,6 +14849,46 @@
         "n8n-automation"
       ],
       "status": "ready"
+    },
+    "ed156cf26cb6d2d8fb8ccdf2f71d70d88ffdb6ee5084b3b21c75625f042ce1bb": {
+      "kind": "video",
+      "assetId": "d53201b7-5512-4726-8691-76a4a1f319cb",
+      "name": "learning-types-data-types-and-inference-options.mp4",
+      "at": "2026-12-16T02:26:49.155Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "905ae6afff67937e637f22a2b7ae82216448840066057c6dc8cf7add5fbd87ff": {
+      "kind": "video",
+      "assetId": "df7c5d28-4a74-4b98-8494-c65b54de0df6",
+      "name": "choosing-an-ml-technique-and-when-not-to-use-ai.mp4",
+      "at": "2026-12-16T02:27:08.243Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "f2b44b2a1c6e40324fed3bc37058fb9cac4c86b93f8705c8713924ff5b3b0e87": {
+      "kind": "video",
+      "assetId": "43368381-31ac-421d-a04c-6be11dda6e72",
+      "name": "model-metrics-and-business-metrics-accuracy-precision-recall-f1.mp4",
+      "at": "2026-12-16T02:27:33.100Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
+    },
+    "e940e5dfde6af771c8f6a43d76a595c5e5cafacf9c4b2ff3571e7c4874740eb9": {
+      "kind": "video",
+      "assetId": "8b957411-862a-4a79-a810-ede7c196411d",
+      "name": "readiness-review-weak-domains-last-week-plan-and-exam-day-checklist.mp4",
+      "at": "2026-12-16T02:28:30.481Z",
+      "courses": [
+        "prep-aif-c01"
+      ],
+      "status": "ready"
     }
   }
 }

@@ -739,6 +739,30 @@
       "assetId": "2be40cd3-87d6-4c6c-827d-8af9adccd29a",
       "name": "the-certification-and-who-it-is-for-on-the-official-certification-page.mp4",
       "at": "2026-12-09T22:11:50.815Z"
+    },
+    "ed156cf26cb6d2d8fb8ccdf2f71d70d88ffdb6ee5084b3b21c75625f042ce1bb": {
+      "kind": "video",
+      "assetId": "d53201b7-5512-4726-8691-76a4a1f319cb",
+      "name": "learning-types-data-types-and-inference-options.mp4",
+      "at": "2026-12-16T02:26:49.150Z"
+    },
+    "905ae6afff67937e637f22a2b7ae82216448840066057c6dc8cf7add5fbd87ff": {
+      "kind": "video",
+      "assetId": "df7c5d28-4a74-4b98-8494-c65b54de0df6",
+      "name": "choosing-an-ml-technique-and-when-not-to-use-ai.mp4",
+      "at": "2026-12-16T02:27:08.237Z"
+    },
+    "f2b44b2a1c6e40324fed3bc37058fb9cac4c86b93f8705c8713924ff5b3b0e87": {
+      "kind": "video",
+      "assetId": "43368381-31ac-421d-a04c-6be11dda6e72",
+      "name": "model-metrics-and-business-metrics-accuracy-precision-recall-f1.mp4",
+      "at": "2026-12-16T02:27:33.088Z"
+    },
+    "e940e5dfde6af771c8f6a43d76a595c5e5cafacf9c4b2ff3571e7c4874740eb9": {
+      "kind": "video",
+      "assetId": "8b957411-862a-4a79-a810-ede7c196411d",
+      "name": "readiness-review-weak-domains-last-week-plan-and-exam-day-checklist.mp4",
+      "at": "2026-12-16T02:28:30.474Z"
     }
   },
   "courseId": "22949dd4-2f14-406c-89af-ecab785cc42d",
@@ -827,7 +851,11 @@
     "5ab3365c-727c-4176-8bc6-930d355c0db9": "2756748a5c1b444be575127002e141bb44186bdfbda869398aa9bd9fedd1424e",
     "65b2f600-0b83-476d-9ba3-d91893beb341": "084f8d05a5ed9cccbead68a129af369e31f4e40aea15e7a7a2aefe9ff824becd",
     "8e6827cc-e40f-48b8-8e1d-a9b66b653c20": "674b7a437ab479caadf6428f8eec05c6e2e35c907c3a6bfa90ae3db637a99182",
-    "d0e8bb8e-2089-49b8-ac9a-f9d5961c8e42": "c753d4dea3956ded03cc65c44a585799cafba2bb3675da3e5ecec427f998a19c"
+    "d0e8bb8e-2089-49b8-ac9a-f9d5961c8e42": "c753d4dea3956ded03cc65c44a585799cafba2bb3675da3e5ecec427f998a19c",
+    "d53201b7-5512-4726-8691-76a4a1f319cb": "e2eaa191dc6f7d41052d13f6ff28eaf0bef3bbd91a7401ae8a1fa272f3799e67",
+    "df7c5d28-4a74-4b98-8494-c65b54de0df6": "9bdfb556737c0bfdf97396beae83be0552eca5d0c693cff16d5c0a399b0e871a",
+    "43368381-31ac-421d-a04c-6be11dda6e72": "5455ce7e939a29463520e01b05bac5ffb8496c16bf1a399f84b4bedaeb9f8c59",
+    "8b957411-862a-4a79-a810-ede7c196411d": "a1ca9693d5b3754a2d48ff5444d7095ab034690ef45574168357e42f945d481e"
   },
   "resources": {
     "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
@@ -909,7 +937,7 @@
     "46-prep-aif-c01/02-paif-format-registration-resources": "b2402f58d422aad53070bb33395837b69795290f9bcd69759a25d826fa138545",
     "46-prep-aif-c01/03-paif-course-map": "a5ee97802de3c725b81cea06e3529f53466bbd4a5eff627ed8864e0ae1aa7f84",
     "46-prep-aif-c01/04-paif-learning-data-inference": "c89667af353bccc1a7d7c11c738d76e8cb7b0359ac0c229edb21b26727fab7d4",
-    "46-prep-aif-c01/05-paif-ml-techniques-use-cases": "4a89d5bb0c54671f1a501c9c9fca0f77859e01301d788384835de52a1eb4a493",
+    "46-prep-aif-c01/05-paif-ml-techniques-use-cases": "e852558022d641944c050c3ae8215fe348389911dbdcdc7b16af8ffb9d0cae60",
     "46-prep-aif-c01/06-paif-ml-pipeline-mlops": "520400c86effa762199bc6d3fba745544f648b35a55bb77b1bfced4e7c940418",
     "46-prep-aif-c01/08-paif-genai-concepts": "b0988d411a219a78382d64cf50ae9a093a7bc4609738e23ef787082b82c3d9c3",
     "46-prep-aif-c01/09-paif-fm-lifecycle-tokens": "8399ac2315d05d4986ad087d76874832d0b56bbfa70678f40c9f79ddcb8c4a16",
