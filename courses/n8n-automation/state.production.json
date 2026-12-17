@@ -654,6 +654,12 @@
       "assetId": "67b861f4-7fb7-4f1c-ad34-b9762ec5e187",
       "name": "run-n8n-in-production-postgres-workers-backups-upgrades.mp4",
       "at": "2026-12-16T02:19:42.860Z"
+    },
+    "5d25ac3425b5efe0872bd3148d4f2c6daa0e5adacb53af22ba7f05a534a71bf1": {
+      "kind": "video",
+      "assetId": "2272caea-c728-4552-a451-6371e0cf7565",
+      "name": "bring-aws-alarms-and-s3-events-into-your-team-chat.mp4",
+      "at": "2026-12-17T11:41:14.317Z"
     }
   },
   "courseId": "bd30f93e-293d-42b4-89b8-121f1826531c",
@@ -729,7 +735,8 @@
     "04dcd4e9-ed27-4a61-8943-ba50bea81e1d": "b218ff04d0f22b85c9a59adc01de4e074ce798cb624054eef81b3eb37c14ada6",
     "9606e5eb-5e88-4611-a29a-20e037e10a07": "ca5d7229b550ab6afd921770355b312c4f269df4f731adcb8c90746a1257daba",
     "e94317c6-3151-41d8-960b-0d0c3c7550d7": "9cf639d1f01fb07825a07113132515803024c2d653908b1723cab5687002d03f",
-    "67b861f4-7fb7-4f1c-ad34-b9762ec5e187": "fe7c56396734c577ab2e022a8145d98e7f5f85d21038ebb7294a511fc9ee70b9"
+    "67b861f4-7fb7-4f1c-ad34-b9762ec5e187": "fe7c56396734c577ab2e022a8145d98e7f5f85d21038ebb7294a511fc9ee70b9",
+    "2272caea-c728-4552-a451-6371e0cf7565": "eeb8fa18abb63f5a45113dc6040aa868b2b3c3edc7d383e9dd4342941fe21dab"
   },
   "resources": {
     "00-n0-n8n-course-intro#slides": "e05388d29ca14a2b260ab1f76f166704cc01e557da1b0a30f1388f6bb302df65",

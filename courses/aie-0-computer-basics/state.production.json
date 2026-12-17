@@ -134,6 +134,36 @@
       "assetId": "c9b02a06-9441-40c2-b143-59418aaeef77",
       "name": "using-a-web-browser-addresses-tabs-back-and-search.mp4",
       "at": "2026-12-10T15:38:39.709Z"
+    },
+    "6f8b36a5ebe58fb1ed52f2142816d8150a06552a806da0c073a0171a9e80bc0a": {
+      "kind": "video",
+      "assetId": "fd5c3581-d947-4531-9728-538b59557bf0",
+      "name": "your-screen-mouse-keyboard-and-touch-screen-the-few-things-you-need.mp4",
+      "at": "2026-12-17T11:46:32.230Z"
+    },
+    "ccb4863879803245ff3a2167c0036eb1ceb720f7912d2c204234606656941d85": {
+      "kind": "video",
+      "assetId": "30c0fe23-3962-49be-b4a8-00991d31106a",
+      "name": "using-a-web-browser-addresses-tabs-back-and-search.mp4",
+      "at": "2026-12-17T11:46:55.167Z"
+    },
+    "fb05fe7fdf6a324514be32831b6e2c720b90198fc20ee15b8efb885a483bb6a3": {
+      "kind": "video",
+      "assetId": "65f8c7c9-52d8-4860-88eb-1bd5326c07c3",
+      "name": "accounts-and-safe-passwords-and-the-code-on-your-phone.mp4",
+      "at": "2026-12-17T11:47:18.375Z"
+    },
+    "73bb3e066ab44d4491d0fc9fabc3da0a3d849cb90d89c5bf798fd9c0508f2065": {
+      "kind": "video",
+      "assetId": "e271b3f8-f1b9-4bf5-ba1e-6e82487b2251",
+      "name": "copy-paste-and-screenshots-on-a-computer-and-a-phone.mp4",
+      "at": "2026-12-17T11:47:37.170Z"
+    },
+    "4a848ead866c8ea36c19e64b9a933ca70ec8d696c01946fa43c117589a35a483": {
+      "kind": "video",
+      "assetId": "77c6e317-6099-4967-b86a-be2ecec44bae",
+      "name": "downloads-and-files-where-they-go-and-how-to-open-a-pdf.mp4",
+      "at": "2026-12-17T11:47:57.237Z"
     }
   },
   "courseId": "334dbff3-bce9-4dc8-9260-cf0d2734ce5b",
@@ -146,7 +176,12 @@
     "dcca9d02-f855-4150-86e1-4408ec744981": "b7b87f106c26141d8952f15c86ca7c0da3557cd5b7f23305eaab04a604b9b383",
     "938e5bd3-dac8-407a-82a1-72bdc6b8d659": "1d2b729d798dbea0ce0be1350f14cb3191d6a8447723b63b5c1331832eb8be6c",
     "d7c91a9d-3abf-41cb-a734-34b206af5af6": "b7b87f106c26141d8952f15c86ca7c0da3557cd5b7f23305eaab04a604b9b383",
-    "c9b02a06-9441-40c2-b143-59418aaeef77": "a259c69d1f41c58de4062d96633c71b11bcff96774d495980cc792c49e79bef5"
+    "c9b02a06-9441-40c2-b143-59418aaeef77": "a259c69d1f41c58de4062d96633c71b11bcff96774d495980cc792c49e79bef5",
+    "fd5c3581-d947-4531-9728-538b59557bf0": "d9ed11eeb146194945e2a21edab290f06a207ddbf6b2b160e17a59ea80264897",
+    "30c0fe23-3962-49be-b4a8-00991d31106a": "615f9fe70a150c4de9474a9ff4b2ff53037ff2bdc3d7cc0ac896f30a92a08f4d",
+    "65f8c7c9-52d8-4860-88eb-1bd5326c07c3": "8de21dcfa80d80dd3676bda06a26f1bdbabdceee11995dd3f6b89b381b43ee3b",
+    "e271b3f8-f1b9-4bf5-ba1e-6e82487b2251": "3c2e58554aa560812928cea31246ac56f083559925e06d4c47339441adac64e7",
+    "77c6e317-6099-4967-b86a-be2ecec44bae": "0af3a3bd43ba9a11c24230dc6603136bd4b917c5f9809502ffe9c28cec0ce894"
   },
   "resources": {
     "31-aie-0-computer-basics/01-your-screen-mouse-keyboard#slides": "07505a9198054d75d51985d6fb7f5e8a956cb5d42834458f4a800c84d2755ea3",
@@ -164,7 +199,7 @@
     "31-aie-0-computer-basics/01-your-screen-mouse-keyboard": "ee145ee7516873ed8fdf29e07582e041e96cdae7a31d3dded472403d019f8b62",
     "31-aie-0-computer-basics/02-using-a-web-browser": "ee8ea4a4c71c78127a57ae4dd0ac6e286554972603ff31609d2cbca3b37ab180",
     "31-aie-0-computer-basics/03-phone-or-computer": "52ef5b2e42d0eb6b1bd6423c5387afc751c8592f792ec68a7caf828077f6eba1",
-    "31-aie-0-computer-basics/04-accounts-safe-passwords": "4f5917cdea44039a38ae2cc6fed9d1115ff99e47a754b6d2024f7c95361cf2e3",
+    "31-aie-0-computer-basics/04-accounts-safe-passwords": "16cc59cbb8c36a8f9fb32bf515d91f1d5bdf3a6727f74849976b531113d189f1",
     "31-aie-0-computer-basics/05-copy-paste-screenshots": "cad730c78c5cf456df133cb31c2e0782026da672e6aada5f15b055976e1c871a",
     "31-aie-0-computer-basics/06-downloads-and-files": "1a3cd9659ab69958c2c1787c9d1d60a8772e117855f202280adf5a63763d60d7"
   }

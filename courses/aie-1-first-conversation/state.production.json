@@ -189,6 +189,36 @@
       "assetId": "ce26aec9-5ef8-423e-930d-f009d29f54a5",
       "name": "when-ai-is-confidently-wrong-check-before-you-trust.mp4",
       "at": "2026-12-10T19:33:53.748Z"
+    },
+    "f9f508e6eac4b955df2cab88fd40d1dcefa5c1c243adf4558190e0cefaf1a7ad": {
+      "kind": "video",
+      "assetId": "5b138a8c-de0e-4b77-976d-a63e5c43e2fc",
+      "name": "ai-is-already-in-your-day-phone-maps-spam-filters-recommendations.mp4",
+      "at": "2026-12-17T11:44:23.959Z"
+    },
+    "3550bfef7eb09d5d6868d5f1b562f082e89b6e449a0488052bc8e0a5ec660754": {
+      "kind": "video",
+      "assetId": "6afb1c98-994f-4597-9653-dd2e0ffc666e",
+      "name": "how-computers-worked-before-ai.mp4",
+      "at": "2026-12-17T11:44:44.200Z"
+    },
+    "858abe8c0955c1c62a4570a015911afd4515af6c380d2ffffa5d970a62547be6": {
+      "kind": "video",
+      "assetId": "0325b92d-041b-48fc-a860-2de1075035b4",
+      "name": "how-a-machine-learns-the-child-who-learns-dog.mp4",
+      "at": "2026-12-17T11:45:05.933Z"
+    },
+    "c90869516ad9ffff88607d0d4a0b2443b249ae9ecf9b80f9dfda151925fbd6d9": {
+      "kind": "video",
+      "assetId": "5c8ba63b-b9f3-4c98-bee8-7840bcdbb9da",
+      "name": "the-ai-words-youll-hear-in-plain-language.mp4",
+      "at": "2026-12-17T11:45:28.660Z"
+    },
+    "5c205a44ad544abc46c2dc1478ad3afa16b01f0a76178d22ff6316d5a031cea7": {
+      "kind": "video",
+      "assetId": "f8f557ee-8653-42c6-aefb-11529f6ae0ce",
+      "name": "your-first-conversation-with-an-ai-assistant-ask-follow-up-start-a-new-chat.mp4",
+      "at": "2026-12-17T11:46:00.977Z"
     }
   },
   "courseId": "7a760ba0-46d8-4049-9d80-47ab715c37d5",
@@ -204,7 +234,12 @@
     "79722c97-5a8e-4a7f-9772-5ad323515323": "ce1c8eb1dcf498d98d3f86095cc8761fd755a96b79c5e55388e94e7f3557a1d6",
     "f160b90d-943e-4532-8a61-b9de4777d99b": "c25b13fca59b36b0fdbe2283446562b6b5c29127d82cda419016b1222257a387",
     "daadfda5-b129-4ee8-b12c-00a9cd002ba6": "fa95825c4b05648ca38bc22962c67a83ab6ae9334cb10a43daf79e66ce7700f5",
-    "ce26aec9-5ef8-423e-930d-f009d29f54a5": "c25b13fca59b36b0fdbe2283446562b6b5c29127d82cda419016b1222257a387"
+    "ce26aec9-5ef8-423e-930d-f009d29f54a5": "c25b13fca59b36b0fdbe2283446562b6b5c29127d82cda419016b1222257a387",
+    "5b138a8c-de0e-4b77-976d-a63e5c43e2fc": "cae7e2897eb18ba7fc0130a6bfef8c7b561d81ca0670fffdb32250690d0c5150",
+    "6afb1c98-994f-4597-9653-dd2e0ffc666e": "0081e7c15e06b8e1b1fb114b51bd36d1b959dbd9d66ee5b244bbdce2e00185bb",
+    "0325b92d-041b-48fc-a860-2de1075035b4": "f485a0de80c78556a4fbe9ef24474798cedbe6d4f823ac08f4b06d4cd33bfd24",
+    "5c8ba63b-b9f3-4c98-bee8-7840bcdbb9da": "93e667ffd162c74fcb85ac153f376db2901dc22432687505f9ba45c220be3562",
+    "f8f557ee-8653-42c6-aefb-11529f6ae0ce": "92d4e71909245eaaa1bc99020f6f584c98e677577b132f0e1d2688fc9f41471e"
   },
   "resources": {
     "32-aie-1-first-conversation/01-ai-in-your-day#slides": "4d227b924b5c8466b9f17e06fb793931ba0060070f3eee04b2b72a52e20d84d0",
@@ -223,14 +258,14 @@
     "32-aie-1-first-conversation/08-confidently-wrong#slides": "573e13c287ce1450f290183c8a808e89b8e9cf9da1f5e4263dddc9a829a406b2"
   },
   "quizFiles": {
-    "32-aie-1-first-conversation/01-ai-in-your-day": "14753ed3b5ebe33a97f311c3d3a684bb4a1163011962c2915c8021bc87982cdf",
+    "32-aie-1-first-conversation/01-ai-in-your-day": "07b11f0680c9461fb162682e983ba8d245239bba1a61443c8d9ba05bb28c3dd8",
     "32-aie-1-first-conversation/04-short-history": "c20668f8769b15bba7a4e64215eeb6167aa7a90a089e201cd839419a4d408a89",
     "32-aie-1-first-conversation/02-before-ai": "d0138e897a7566a407b8d9b88e5166343b181b5e320ae28635804a137631cd4a",
     "32-aie-1-first-conversation/03-how-a-machine-learns": "ab8f07ee699b21353d394c38c6daa92a35bf40390fee2b7578bf70de7347417a",
     "32-aie-1-first-conversation/05-ai-words": "25488f45f3448a794b48c48eba066fb424fb054dd81c066576c462428fe90b6b",
     "32-aie-1-first-conversation/09-assistant-or-agent": "0f038f28dae7b952c2e3e544b1f6214dcfdbb07bf6f05942fa4d4b96bef4ab2d",
     "32-aie-1-first-conversation/07-what-ai-doesnt-know": "0db36709e24c875830b322eec46aab94d39a2d5eae20689c5efd5dbe9b190c86",
-    "32-aie-1-first-conversation/06-first-conversation": "0d566b5a49730b0d990b41234e894c13bdbce9ba38733a23e5b49634d70d2032",
+    "32-aie-1-first-conversation/06-first-conversation": "c728c94d4981de830875cc4d74356f967989b006918ec98ee7be7ca6e4e91caf",
     "32-aie-1-first-conversation/08-confidently-wrong": "ed2a412abd09f892d810390508019e81c2cb4263054ab48ea7329ef575971933"
   },
   "assessments": {}

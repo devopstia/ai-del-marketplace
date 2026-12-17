@@ -154,6 +154,12 @@
       "assetId": "d96844c8-dbda-4ac2-b449-0b171523a75b",
       "name": "course-trailer.mp4",
       "at": "2026-12-16T01:49:19.367Z"
+    },
+    "e28cd9820cb37a5161e4039ba6f912032a9f9e2ffe30dc999f4aca34c26b280d": {
+      "kind": "video",
+      "assetId": "7c31e755-4a2f-45e0-b97e-0aff7af4b31b",
+      "name": "providers-and-version-constraints.mp4",
+      "at": "2026-12-17T11:42:53.883Z"
     }
   },
   "courseId": "89f962b6-cb30-44bb-8fc9-123b5006e021",
@@ -196,7 +202,8 @@
     "e0dc4716-1695-44f9-9907-415672a4eb47": "3a0ee6b9e6d4b52591e305905097367ae9dce60bbcbc923a56b3ee6a5684c003",
     "478a3ecb-6311-41eb-915c-34dffffe7de7": "26a7ad9e7245eea21fa61b10bca7c1021ee9581fdd85ae19669f1be21144561e",
     "f4a1a49c-2db5-4da8-adde-2646ac16b7eb": "e2e655f0cbe6d4a704ccd0a13850f9cc75145dd8bc990f9a049d9f38172a21a3",
-    "17df031e-9e8f-4f59-b088-20af45103379": "59cb2cf87ec20b1998a5d5d8321f9a0db087bc1ac58c2134f32e5827ebc1d7c4"
+    "17df031e-9e8f-4f59-b088-20af45103379": "59cb2cf87ec20b1998a5d5d8321f9a0db087bc1ac58c2134f32e5827ebc1d7c4",
+    "7c31e755-4a2f-45e0-b97e-0aff7af4b31b": "b6d1c45c63dbe2ccef3d60eeac9760b4a4bb63f5b96f0d9686e8eb29ba45b737"
   },
   "resources": {
     "27-terraform-shared/01-tf-click-ops-to-code#slides": "06655dadde370a7747fd6e6bfadf70bbb3751a056212be0bd3cda20d3c2eb4e2",

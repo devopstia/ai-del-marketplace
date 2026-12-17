@@ -432,6 +432,36 @@
       "assetId": "c5d29ceb-4a2c-4b24-824b-5676e6a46cb6",
       "name": "where-your-words-go-when-you-chat-with-ai-data-storage-and-who-can-see-it.mp4",
       "at": "2026-12-10T16:28:15.820Z"
+    },
+    "b4d9ca31b021db5478cada2fbaa14fc895b3aa7f90f44a0d955b004859b895a6": {
+      "kind": "video",
+      "assetId": "a5c45a95-83c0-4ce1-8e95-86e1cd4b1532",
+      "name": "where-your-words-go-when-you-chat-with-ai-data-storage-and-who-can-see-it.mp4",
+      "at": "2026-12-17T11:49:52.316Z"
+    },
+    "b0ad69ccb9d649f4c01e346560b16609d47077984b6953e9059e125c947feb71": {
+      "kind": "video",
+      "assetId": "d8bc0391-6c3d-4313-9c27-d435f7674680",
+      "name": "prompt-injection-in-plain-words-hidden-instructions-in-a-page-or-an-email.mp4",
+      "at": "2026-12-17T11:50:21.720Z"
+    },
+    "8dac801f011aebd7d14b9e8f084595931e902b25eab9199bc7f6895690e8643e": {
+      "kind": "video",
+      "assetId": "dceedd55-f1d6-4cfa-ad73-03a535425eb7",
+      "name": "ask-ai-about-a-suspicious-message-safely-what-it-can-tell-you-and-how-you-verify.mp4",
+      "at": "2026-12-17T11:50:47.839Z"
+    },
+    "7200b5c38525cc3e5d391025c340f3c3bed9281e397c6c8f6ca6ddfaf0cee9a8": {
+      "kind": "video",
+      "assetId": "e0d030b4-3717-4b4f-a480-23db53d68cbb",
+      "name": "ai-at-work-approved-tools-company-rules-and-shadow-ai.mp4",
+      "at": "2026-12-17T11:51:21.893Z"
+    },
+    "d1264446ce34c39cf20bf4ae2e5471fe2043f7297f345346f142df7adb5f8b40": {
+      "kind": "video",
+      "assetId": "41bf6e08-1cc3-4a75-b642-d575b08bc989",
+      "name": "ai-that-writes-code-why-it-can-be-insecure-and-how-teams-check-it.mp4",
+      "at": "2026-12-17T11:51:52.159Z"
     }
   },
   "courseId": "b47b2aea-9aa8-462f-843e-b71a640eaa4c",
@@ -462,7 +492,12 @@
     "1feda581-5507-4554-81c4-7e8a7a28f575": "e92d92242de20ad82bc837c0ce779be2d248b12ff283ea54c7d952aa88152a82",
     "5c1aeb91-7ead-4132-b911-86845b738fc2": "bc2d2d89d5b2c9b484c3f07cca8e244f3372a712ee96152344779ad6157779ee",
     "db8d8811-47d3-43ea-8bfe-8f0802a60981": "fc15359b582bd94d69f08be6fbb408b760e38541af5efa2dcb50baae8c737a28",
-    "c5d29ceb-4a2c-4b24-824b-5676e6a46cb6": "f4ea81272956d8e03860699af687a0ece4433e86b8573563e93eb71a33774f5b"
+    "c5d29ceb-4a2c-4b24-824b-5676e6a46cb6": "f4ea81272956d8e03860699af687a0ece4433e86b8573563e93eb71a33774f5b",
+    "a5c45a95-83c0-4ce1-8e95-86e1cd4b1532": "a10613863a7eb08daf5855a6ce66c81f22c2ccc10ee745a4adaaa1a973bdf4e1",
+    "d8bc0391-6c3d-4313-9c27-d435f7674680": "a6b2bdc6b025f79e7e16dd041ffd2352a2d22f5a01f17f877c501e4ab0b97908",
+    "dceedd55-f1d6-4cfa-ad73-03a535425eb7": "c4074d472a5492be3190ec027738ff444d09f0f91a508fb64fd69dc7887ac260",
+    "e0d030b4-3717-4b4f-a480-23db53d68cbb": "646ed9964fb1714c2250cca600e8b0f407979bcd94e1492194a5de620985bb6f",
+    "41bf6e08-1cc3-4a75-b642-d575b08bc989": "e07c09755959a64f701fe029df896dc95919fa0eb75f78d7031c2a1afdf24e7a"
   },
   "resources": {
     "39-devsecops-foundations/01-dsf-what-security-means#slides": "a88a6cf29d58b6bd3cc71962e90b2e5a3b1ae8bbbe02d5d91d2d679445f84b75",
@@ -510,12 +545,12 @@
     "39-devsecops-foundations/09-dsf-vulnerabilities-updates": "97c6a248acf668a9fe884b786613814753bd2b906da456f3845fe45a8cbf2761",
     "39-devsecops-foundations/11-dsf-ai-security-safe-use": "2220db11d789428b64d20b33a7c77cdbdcf0fc2fd4ee60c8bd4c2a232b0dc51a",
     "39-devsecops-foundations/12-dsf-checklist-next-steps": "5c995a06e3a30491d1fccf4e83288e2e44c614e30bd8b7fbf22f0261d4916141",
-    "39-devsecops-foundations/13-dsf-ai-data-flow": "8e91cd54ae1013802e6e9fd24f7b7973ef26e9b4c5b4dbf491facf5bafea1865",
-    "39-devsecops-foundations/14-dsf-prompt-injection-basics": "9f9766eaf8069a18e45b9b67d3ba8599e02c62b935b8f2e077a9a1764c38dca2",
-    "39-devsecops-foundations/15-dsf-ai-check-message": "6f2db54d6f165ed8d88acddc8a8427da286bf051a8dc75423ec10db91bca2018",
-    "39-devsecops-foundations/16-dsf-ai-at-work": "0df0d0e62055704d768d850d429cb5d5b09230a6c8484c13f141a507dc98477e",
+    "39-devsecops-foundations/13-dsf-ai-data-flow": "a65897bc617d17e6c8edb82c7c43fc8d0579d4fda27159e4eabc36b143048585",
+    "39-devsecops-foundations/14-dsf-prompt-injection-basics": "a446bc0494230a4146797b023877aaebc6a4ca7a08a060db53b98c370f28e43b",
+    "39-devsecops-foundations/15-dsf-ai-check-message": "15a7facd407364337970ce3a8c1380150679d7edc2cee461f31a228008dc9cd0",
+    "39-devsecops-foundations/16-dsf-ai-at-work": "87ff0340f81aeb44b6952c43c20b61f6f5931aea537fe1635a5f12d9861e86b4",
     "39-devsecops-foundations/17-dsf-ai-agents-permissions": "7770bed8e90c6f86a7eb57b5ad82d71035cdd9cf2e3695079421c7164e383b6d",
-    "39-devsecops-foundations/18-dsf-ai-written-code": "698ae0284951416a9b914e8a618bf6f070e9688c4db46c628f088180491713bb"
+    "39-devsecops-foundations/18-dsf-ai-written-code": "3d659b5eaad94c8292eb36e3ef2943d0cccdeca54bfdcb647c4cc8ba879a290f"
   },
   "assessments": {}
 }

@@ -179,6 +179,36 @@
       "assetId": "f4ce4491-f078-4065-87a4-0988327b81fa",
       "name": "which-free-assistant-the-big-ones-compared-simply.mp4",
       "at": "2026-12-09T17:34:51.098Z"
+    },
+    "cd8a97570cb887f6d5dbb385efa269af59c876202b2a4d3b26ece57e5cc7338c": {
+      "kind": "video",
+      "assetId": "4f3d5ac9-632b-4cb7-82ad-5f3970de008f",
+      "name": "show-an-example-give-it-a-role.mp4",
+      "at": "2026-12-17T11:52:19.656Z"
+    },
+    "4ed51e80e5476fe2a191e8a014348f76b968f98f1e65128b27b4df8bf7f062e3": {
+      "kind": "video",
+      "assetId": "4ac7f388-ed22-4c41-bafa-e97298d52b29",
+      "name": "make-the-answer-better-ask-again-or-let-it-ask-you-questions.mp4",
+      "at": "2026-12-17T11:52:40.164Z"
+    },
+    "34308da2c06da2bd04ed33c445004a45e11db1af49877a78b6a89cb856f818c8": {
+      "kind": "video",
+      "assetId": "7959d6f6-eef2-409f-9dd9-eff6229cab86",
+      "name": "summarise-explain-and-translate.mp4",
+      "at": "2026-12-17T11:53:02.119Z"
+    },
+    "6d2d5d3e5021940839d3080813af1d20f19807eb57c8768976c6a26adf5114dd": {
+      "kind": "video",
+      "assetId": "9e81a38b-1dfa-49d5-9dbf-09fac8e87baa",
+      "name": "plan-your-week-your-meals-and-your-budget.mp4",
+      "at": "2026-12-17T11:53:20.264Z"
+    },
+    "7115490c505ce6d70a70efa84ef7eb98d35fd2284ca8f2899ceca3e90e48ae4c": {
+      "kind": "video",
+      "assetId": "7533db6c-5bf0-45af-ae68-c2a9c1cfbcc6",
+      "name": "which-free-assistant-the-big-ones-compared-simply.mp4",
+      "at": "2026-12-17T11:53:44.474Z"
     }
   },
   "courseId": "b6f25dd7-dfb8-4e65-a1ec-9620a6e00f30",
@@ -194,7 +224,12 @@
     "4733cb66-f8f5-441f-a0bf-608503c41980": "8475365a92b1090900413251f80d5911eb17a4ebc5aa3fc7d1fef4f24fa55e21",
     "f6c70410-b89c-4ed8-83a5-b17c4a445d55": "8c44da0eba2b09c0833ef4e71eeca2f7f9983375ab51ac7602bbf1a65fb45fe3",
     "d6e15868-100e-400a-948a-dee84e08be0c": "aa68e9b7576029369714ad4e9a87855f63753bd2a0ac1753b16d5b8c6d17bd6a",
-    "f4ce4491-f078-4065-87a4-0988327b81fa": "aa68e9b7576029369714ad4e9a87855f63753bd2a0ac1753b16d5b8c6d17bd6a"
+    "f4ce4491-f078-4065-87a4-0988327b81fa": "aa68e9b7576029369714ad4e9a87855f63753bd2a0ac1753b16d5b8c6d17bd6a",
+    "4f3d5ac9-632b-4cb7-82ad-5f3970de008f": "8f63c8cb4ae8792cf357b770ff93cb9bcfd5b40b3844402867f306a8c4f18654",
+    "4ac7f388-ed22-4c41-bafa-e97298d52b29": "b2c45cd1d5199b5632deeeaf33c07c51a3925946b382925243cd95d7cc343364",
+    "7959d6f6-eef2-409f-9dd9-eff6229cab86": "3bbd6673ccff20dbb212228702e6e451565a2edc5022624524c15e53f23c83ed",
+    "9e81a38b-1dfa-49d5-9dbf-09fac8e87baa": "cf7734432e5f696026ee04d8cd4be4097606d784d5df6164382abd39d05fef35",
+    "7533db6c-5bf0-45af-ae68-c2a9c1cfbcc6": "14adf31a8ff540e56a4292e92bbc7cf9441b19b4ccdaf756eb0f770c8b2a9a94"
   },
   "resources": {
     "34-aie-3-everyday-requests/02-two-people-same-ai#slides": "76f8fdea9340da9c92c9cceff413cd9854de47858e11d18ee1ba9755b2a8df37",
@@ -216,7 +251,7 @@
     "34-aie-3-everyday-requests/03-four-part-request": "3b1636e3f6093c300bc16aa615c9a913f701ef336faca34608f5fcc9000a579b",
     "34-aie-3-everyday-requests/04-example-and-role": "7cc199f270d8edf05fb1985e9c75ed793a19c4433e7fe4be0f85aaa321e35a16",
     "34-aie-3-everyday-requests/08-summarise-translate": "96ad648c468fefeb11bc6b469ca0a3177a7e634da653d70e85113b9e9eec65bb",
-    "34-aie-3-everyday-requests/09-plan-your-week": "67bf0382b48968a150e65d5de1d6e40e282ec76a4b1a04d001471ca4c7f387e7",
+    "34-aie-3-everyday-requests/09-plan-your-week": "4d6ac0e77edb5ec61dec1a9bd278acedb0994dfb30161893415a18ed7314fd52",
     "34-aie-3-everyday-requests/01-better-question": "17781b405087bcfd392a6c4b86489d2c80033adaf28af4fd51e8f5a90b00f5a8",
     "34-aie-3-everyday-requests/05-improve-the-answer": "7691c24d15aed3d138d6ea6af58817bac390d431a7c7617874854d78c0c1c840",
     "34-aie-3-everyday-requests/06-photos-and-documents": "41b43527851707049bd50596b2edcf7b3f6e0ae8467d1e63d21b00c3b352fa6c",

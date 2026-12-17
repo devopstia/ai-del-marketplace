@@ -58,7 +58,7 @@
           "title": "The production-readiness scorecard: one page, every gap",
           "summary": "Run the scorecard and read the baseline. make scorecard: evals, tracing, cost, guardrails, agent limits, alerts; baseline saved.",
           "short": "The production-readiness scorecard",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "43-aiops-shared/04-aio-working-safely",
@@ -137,7 +137,7 @@
           "title": "Model versions, upgrades and fallbacks without surprises",
           "summary": "Pin model versions, plan an upgrade and add a fallback. Model upgrade run through the eval set before switching; fallback on timeout.",
           "short": "Model versions, upgrades and fallbacks without",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "43-aiops-shared/07-aio-config-secrets",
@@ -155,35 +155,35 @@
           "title": "LLM evaluation explained: golden sets, LLM-as-judge and hallucination tests",
           "summary": "Build an evaluation suite. promptfoo suite over AssistOps answers.",
           "short": "LLM evaluation explained",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "26-llmops/08-llmops-08-eval-gate-github-actions",
           "title": "An evaluation gate in GitHub Actions that blocks a bad prompt",
           "summary": "Block regressions in CI. Pull request fails on a weaker prompt.",
           "short": "An evaluation gate in GitHub Actions",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "26-llmops/09-llmops-09-rag-evaluation-ragas",
           "title": "Evaluate a RAG app: retrieval and faithfulness with Ragas",
           "summary": "Measure retrieval and faithfulness. Ragas scores before and after a chunking fix.",
           "short": "Evaluate a RAG app",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "43-aiops-shared/08-aio-judge-calibration",
           "title": "Calibrate LLM-as-judge with human review",
           "summary": "Check a judge against human labels and fix its prompt. Judge vs 30 human labels; agreement from 70% to 90%.",
           "short": "Calibrate LLM-as-judge with human review",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "43-aiops-shared/09-aio-online-evals",
           "title": "Online evaluation and user feedback in production",
           "summary": "Sample live traffic for scoring and collect feedback. Langfuse scores on 5% of traces; thumbs-down triage.",
           "short": "Online evaluation and user feedback in",
-          "planned": true
+          "planned": false
         }
       ]
     },
@@ -201,14 +201,14 @@
           "title": "Amazon Bedrock model access, quotas and inference profiles",
           "summary": "Choose models and capacity correctly. Quota check, throttling handled.",
           "short": "Amazon Bedrock model access, quotas and",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "44-aiops-aws/01a-aia-quota-alarm-drill",
           "title": "A Bedrock quota alarm and a throttling drill",
           "summary": "Create a CloudWatch alarm at 80% of the quota in the console, run a throttling drill (fails without retries, succeeds with them), clean up, then the same alarm with Terraform (optional) and destroy.",
           "short": "Quota alarm drill",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "44-aiops-aws/02-aia-prompt-management",

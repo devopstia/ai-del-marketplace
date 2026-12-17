@@ -405,6 +405,18 @@
       "assetId": "4049f81e-e643-4cae-bef6-aa52a2bd8e93",
       "name": "readiness-review-weak-areas-last-week-plan-and-exam-day-checklist.mp4",
       "at": "2026-12-08T21:19:15.880Z"
+    },
+    "afece88cd5687fa9a88151851f39bbcaa3f194693e123d2bd8c048f556adc247": {
+      "kind": "video",
+      "assetId": "ea5d8e0d-013c-4d6f-89ed-d7fe11d3ecdc",
+      "name": "microsofts-six-responsible-ai-principles-with-examples.mp4",
+      "at": "2026-12-17T11:43:38.893Z"
+    },
+    "97b0801dd60e3ded3b5aa988dce4e39d6c377282b5bdab0bfaf315e3e0e51821": {
+      "kind": "video",
+      "assetId": "1e613736-1ec3-4121-b58b-9a1c1624fc10",
+      "name": "ai-workloads-on-azure-generative-and-agentic-ai-text-speech-vision-and-extractio.mp4",
+      "at": "2026-12-17T11:43:51.346Z"
     }
   },
   "courseId": "b4324e6f-a4e7-4fcd-b764-9ab0e85cc6f6",
@@ -444,7 +456,9 @@
     "1f069f1d-2031-429f-be85-40d635189337": "8c512ce6bb824c1f9460a83edb79900896c858c7e38713e4dd3a8fea445b3949",
     "12e987d5-c634-4707-baa3-c56ba15d2b79": "f3f6c16afabf72c0232b69ae53892913782c9cd0294028c44c76c75c4c6cc648",
     "6ae5ea11-8e68-482c-ab6d-e30098815f87": "2d0ac81ef67c16da307a9ead05663217c2956311257a1560bdd5187cbb4f32a9",
-    "5ab3365c-727c-4176-8bc6-930d355c0db9": "2756748a5c1b444be575127002e141bb44186bdfbda869398aa9bd9fedd1424e"
+    "5ab3365c-727c-4176-8bc6-930d355c0db9": "2756748a5c1b444be575127002e141bb44186bdfbda869398aa9bd9fedd1424e",
+    "ea5d8e0d-013c-4d6f-89ed-d7fe11d3ecdc": "bbb32a07f5df0077f08bcb0c4a0dba7d2b0b1844b500c6dc9c7fe83196954011",
+    "1e613736-1ec3-4121-b58b-9a1c1624fc10": "e8d7fe77e6dcf471145c86faaba2b86332bf9726d5e04d0cfcfa2cfe8141b60a"
   },
   "resources": {
     "02-ai-foundations/01-tm1-big-words#slides": "ff3a118bf985684dd9d7acae38b3ba9b7f294052e9dd710d1313d48957b4f32b",
@@ -497,8 +511,8 @@
     "47-prep-ai-901/00-p901-cert-and-audience": "537a09693ac8d6eaab100f48b8195c48370e2a1ce07969d91e26c98f3ec4b8a7",
     "47-prep-ai-901/03-p901-course-map": "2a2975cb6d536574da1050dafe676eb1370a258a1044b409cca080980d81a6ad",
     "47-prep-ai-901/01-p901-objectives-domains": "f1342b863384fb405a045b238130cbc6f3eb83492014129198eadfb7a41177f3",
-    "47-prep-ai-901/04-p901-responsible-ai-principles": "749fcaffed31a411917f209618b45d9db1e0cf25b82dae57d515787a7c559109",
-    "47-prep-ai-901/05-p901-ai-workloads": "ad6867af37b4198fbb987decf586b73e37e4ffcf2a057e1cc192cfd294b8c6de",
+    "47-prep-ai-901/04-p901-responsible-ai-principles": "80dc9a0421a603502d0469e565f099dde77f0f22defbd7f4e1aac68120787c42",
+    "47-prep-ai-901/05-p901-ai-workloads": "3536dcbcf3bb970e0ee0602a8a13cfb8f82e51371725530a2a3e505fbe5749fc",
     "47-prep-ai-901/06-p901-vision-extraction-concepts": "889cd5e656f92ad621660b001b8f7906f78ab388bc6bdaff0ea02e33d7cd86c5",
     "47-prep-ai-901/07-p901-system-user-prompts": "9b5f5902b7318e9455a96516463a8a481236b5bdc53ceb3c5b106bbb5cd0c46f",
     "47-prep-ai-901/15-p901-readiness-review": "6175b0c7d86605ddd3b7fe5f2f466fed70f12f705a74d83c750e2851c17ecad3",

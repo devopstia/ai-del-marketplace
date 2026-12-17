@@ -3007,7 +3007,8 @@
         "ai-for-devops-azure",
         "ai-for-devops-aws",
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "llmops-beginners"
       ]
     },
     "3dea9fb1046c8859869b9c1b6c33fa1feb4cbbea16487670208fe8c42cccb632": {
@@ -3160,7 +3161,8 @@
         "ai-for-devops-azure",
         "aiops-aws",
         "aiops-azure",
-        "cicd-gitops-masterclass"
+        "cicd-gitops-masterclass",
+        "llmops-beginners"
       ]
     },
     "ae732ca6c1dcd7ce6a690b1652c209a84c11b71dc2aa60b5965e059da91402f9": {
@@ -3173,7 +3175,8 @@
         "ai-for-devops-azure",
         "aiops-aws",
         "aiops-azure",
-        "cicd-gitops-masterclass"
+        "cicd-gitops-masterclass",
+        "llmops-beginners"
       ]
     },
     "343065bd28b3215317297e0e306cb5430ad0d87f87f5d037ebaf1481297f4056": {
@@ -4024,7 +4027,8 @@
       "at": "2026-11-29T20:07:15.966Z",
       "courses": [
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "llmops-beginners"
       ],
       "status": "ready"
     },
@@ -4035,7 +4039,8 @@
       "at": "2026-11-29T20:07:17.115Z",
       "courses": [
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "llmops-beginners"
       ]
     },
     "fcb94cec492a294014d1e04c7a954013b16ce328a7d557489878cae8fd5063be": {
@@ -4045,7 +4050,8 @@
       "at": "2026-11-29T20:07:17.388Z",
       "courses": [
         "aiops-aws",
-        "aiops-azure"
+        "aiops-azure",
+        "llmops-beginners"
       ]
     },
     "2a80d36201ae9f6fb3e02ca771f1b4564272c49a3e25429200e5e9ae75ad1118": {
@@ -12161,7 +12167,11 @@
       "at": "2026-12-09T19:42:20.589Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "llmops-beginners",
+        "aiops-aws",
+        "aiops-azure",
+        "prep-aip-c01"
       ]
     },
     "a87c7e507993cf9476a9816799b361e61b8eff1b48654e3ecdc9b3a8c1bdce6d": {
@@ -14513,7 +14523,11 @@
       "at": "2026-12-16T01:29:37.859Z",
       "courses": [
         "ai-for-devops-aws",
-        "ai-for-devops-azure"
+        "ai-for-devops-azure",
+        "llmops-beginners",
+        "aiops-aws",
+        "aiops-azure",
+        "prep-aip-c01"
       ],
       "status": "ready"
     },
@@ -14525,7 +14539,10 @@
       "courses": [
         "ai-for-devops-aws",
         "ai-for-devops-azure",
-        "cicd-gitops-masterclass"
+        "cicd-gitops-masterclass",
+        "llmops-beginners",
+        "aiops-aws",
+        "aiops-azure"
       ],
       "status": "ready"
     },
@@ -14889,6 +14906,509 @@
         "prep-aif-c01"
       ],
       "status": "ready"
+    },
+    "5d25ac3425b5efe0872bd3148d4f2c6daa0e5adacb53af22ba7f05a534a71bf1": {
+      "kind": "video",
+      "assetId": "2272caea-c728-4552-a451-6371e0cf7565",
+      "name": "bring-aws-alarms-and-s3-events-into-your-team-chat.mp4",
+      "at": "2026-12-17T11:41:14.321Z",
+      "courses": [
+        "n8n-automation"
+      ],
+      "status": "ready"
+    },
+    "e28cd9820cb37a5161e4039ba6f912032a9f9e2ffe30dc999f4aca34c26b280d": {
+      "kind": "video",
+      "assetId": "7c31e755-4a2f-45e0-b97e-0aff7af4b31b",
+      "name": "providers-and-version-constraints.mp4",
+      "at": "2026-12-17T11:42:53.888Z",
+      "courses": [
+        "terraform-aws-beginners",
+        "terraform-aws"
+      ],
+      "status": "ready"
+    },
+    "afece88cd5687fa9a88151851f39bbcaa3f194693e123d2bd8c048f556adc247": {
+      "kind": "video",
+      "assetId": "ea5d8e0d-013c-4d6f-89ed-d7fe11d3ecdc",
+      "name": "microsofts-six-responsible-ai-principles-with-examples.mp4",
+      "at": "2026-12-17T11:43:38.897Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "97b0801dd60e3ded3b5aa988dce4e39d6c377282b5bdab0bfaf315e3e0e51821": {
+      "kind": "video",
+      "assetId": "1e613736-1ec3-4121-b58b-9a1c1624fc10",
+      "name": "ai-workloads-on-azure-generative-and-agentic-ai-text-speech-vision-and-extractio.mp4",
+      "at": "2026-12-17T11:43:51.349Z",
+      "courses": [
+        "prep-ai-901"
+      ],
+      "status": "ready"
+    },
+    "f9f508e6eac4b955df2cab88fd40d1dcefa5c1c243adf4558190e0cefaf1a7ad": {
+      "kind": "video",
+      "assetId": "5b138a8c-de0e-4b77-976d-a63e5c43e2fc",
+      "name": "ai-is-already-in-your-day-phone-maps-spam-filters-recommendations.mp4",
+      "at": "2026-12-17T11:44:23.963Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "ready"
+    },
+    "3550bfef7eb09d5d6868d5f1b562f082e89b6e449a0488052bc8e0a5ec660754": {
+      "kind": "video",
+      "assetId": "6afb1c98-994f-4597-9653-dd2e0ffc666e",
+      "name": "how-computers-worked-before-ai.mp4",
+      "at": "2026-12-17T11:44:44.204Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "ready"
+    },
+    "858abe8c0955c1c62a4570a015911afd4515af6c380d2ffffa5d970a62547be6": {
+      "kind": "video",
+      "assetId": "0325b92d-041b-48fc-a860-2de1075035b4",
+      "name": "how-a-machine-learns-the-child-who-learns-dog.mp4",
+      "at": "2026-12-17T11:45:05.936Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "ready"
+    },
+    "c90869516ad9ffff88607d0d4a0b2443b249ae9ecf9b80f9dfda151925fbd6d9": {
+      "kind": "video",
+      "assetId": "5c8ba63b-b9f3-4c98-bee8-7840bcdbb9da",
+      "name": "the-ai-words-youll-hear-in-plain-language.mp4",
+      "at": "2026-12-17T11:45:28.663Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "ready"
+    },
+    "5c205a44ad544abc46c2dc1478ad3afa16b01f0a76178d22ff6316d5a031cea7": {
+      "kind": "video",
+      "assetId": "f8f557ee-8653-42c6-aefb-11529f6ae0ce",
+      "name": "your-first-conversation-with-an-ai-assistant-ask-follow-up-start-a-new-chat.mp4",
+      "at": "2026-12-17T11:46:00.980Z",
+      "courses": [
+        "aie-1-first-conversation"
+      ],
+      "status": "ready"
+    },
+    "6f8b36a5ebe58fb1ed52f2142816d8150a06552a806da0c073a0171a9e80bc0a": {
+      "kind": "video",
+      "assetId": "fd5c3581-d947-4531-9728-538b59557bf0",
+      "name": "your-screen-mouse-keyboard-and-touch-screen-the-few-things-you-need.mp4",
+      "at": "2026-12-17T11:46:32.233Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ],
+      "status": "ready"
+    },
+    "ccb4863879803245ff3a2167c0036eb1ceb720f7912d2c204234606656941d85": {
+      "kind": "video",
+      "assetId": "30c0fe23-3962-49be-b4a8-00991d31106a",
+      "name": "using-a-web-browser-addresses-tabs-back-and-search.mp4",
+      "at": "2026-12-17T11:46:55.170Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ],
+      "status": "ready"
+    },
+    "fb05fe7fdf6a324514be32831b6e2c720b90198fc20ee15b8efb885a483bb6a3": {
+      "kind": "video",
+      "assetId": "65f8c7c9-52d8-4860-88eb-1bd5326c07c3",
+      "name": "accounts-and-safe-passwords-and-the-code-on-your-phone.mp4",
+      "at": "2026-12-17T11:47:18.379Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ],
+      "status": "ready"
+    },
+    "73bb3e066ab44d4491d0fc9fabc3da0a3d849cb90d89c5bf798fd9c0508f2065": {
+      "kind": "video",
+      "assetId": "e271b3f8-f1b9-4bf5-ba1e-6e82487b2251",
+      "name": "copy-paste-and-screenshots-on-a-computer-and-a-phone.mp4",
+      "at": "2026-12-17T11:47:37.173Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ],
+      "status": "ready"
+    },
+    "4a848ead866c8ea36c19e64b9a933ca70ec8d696c01946fa43c117589a35a483": {
+      "kind": "video",
+      "assetId": "77c6e317-6099-4967-b86a-be2ecec44bae",
+      "name": "downloads-and-files-where-they-go-and-how-to-open-a-pdf.mp4",
+      "at": "2026-12-17T11:47:57.240Z",
+      "courses": [
+        "aie-0-computer-basics"
+      ],
+      "status": "ready"
+    },
+    "957f924ae601f59fda84133caa5f84567ad953bec60aaa2f0eb1ac8846863eae": {
+      "kind": "video",
+      "assetId": "b9f9bd6d-7bb8-4e13-b7d5-125176ff76cc",
+      "name": "the-k9s-screen-command-mode-help-status-colours-and-essential-keys.mp4",
+      "at": "2026-12-17T11:48:12.283Z",
+      "courses": [
+        "k9s",
+        "kubernetes-masterclass",
+        "kubernetes-beginners"
+      ],
+      "status": "ready"
+    },
+    "90248ec34f9fa3afaaf478abfbad9527d0a0a8601e86743460c674eb065f2160": {
+      "kind": "video",
+      "assetId": "aadb099e-e720-4a89-83a2-25908026c48d",
+      "name": "jump-to-any-resource-in-a-few-keys.mp4",
+      "at": "2026-12-17T11:48:22.018Z",
+      "courses": [
+        "k9s",
+        "kubernetes-masterclass",
+        "kubernetes-beginners"
+      ],
+      "status": "ready"
+    },
+    "a098c1d42df3200b2d2c604b762cb52cb73df46525770df486b3abae24090be0": {
+      "kind": "video",
+      "assetId": "e4554f97-bc23-471a-9292-30f7e66a7e50",
+      "name": "search-filter-and-sort-namespaces-and-contexts.mp4",
+      "at": "2026-12-17T11:48:34.879Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "bce97af08fea3c7892fac935bbec7f13208c8a5f736345faf84dd6c8a562c49c": {
+      "kind": "video",
+      "assetId": "a47d8663-323c-4cc0-bda5-edf586742bfc",
+      "name": "describe-yaml-edit-scale-restart-and-delete-safely.mp4",
+      "at": "2026-12-17T11:48:43.501Z",
+      "courses": [
+        "k9s"
+      ],
+      "status": "ready"
+    },
+    "b4d9ca31b021db5478cada2fbaa14fc895b3aa7f90f44a0d955b004859b895a6": {
+      "kind": "video",
+      "assetId": "a5c45a95-83c0-4ce1-8e95-86e1cd4b1532",
+      "name": "where-your-words-go-when-you-chat-with-ai-data-storage-and-who-can-see-it.mp4",
+      "at": "2026-12-17T11:49:52.319Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "b0ad69ccb9d649f4c01e346560b16609d47077984b6953e9059e125c947feb71": {
+      "kind": "video",
+      "assetId": "d8bc0391-6c3d-4313-9c27-d435f7674680",
+      "name": "prompt-injection-in-plain-words-hidden-instructions-in-a-page-or-an-email.mp4",
+      "at": "2026-12-17T11:50:21.723Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "8dac801f011aebd7d14b9e8f084595931e902b25eab9199bc7f6895690e8643e": {
+      "kind": "video",
+      "assetId": "dceedd55-f1d6-4cfa-ad73-03a535425eb7",
+      "name": "ask-ai-about-a-suspicious-message-safely-what-it-can-tell-you-and-how-you-verify.mp4",
+      "at": "2026-12-17T11:50:47.842Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "7200b5c38525cc3e5d391025c340f3c3bed9281e397c6c8f6ca6ddfaf0cee9a8": {
+      "kind": "video",
+      "assetId": "e0d030b4-3717-4b4f-a480-23db53d68cbb",
+      "name": "ai-at-work-approved-tools-company-rules-and-shadow-ai.mp4",
+      "at": "2026-12-17T11:51:21.896Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "d1264446ce34c39cf20bf4ae2e5471fe2043f7297f345346f142df7adb5f8b40": {
+      "kind": "video",
+      "assetId": "41bf6e08-1cc3-4a75-b642-d575b08bc989",
+      "name": "ai-that-writes-code-why-it-can-be-insecure-and-how-teams-check-it.mp4",
+      "at": "2026-12-17T11:51:52.162Z",
+      "courses": [
+        "devsecops-foundations"
+      ],
+      "status": "ready"
+    },
+    "cd8a97570cb887f6d5dbb385efa269af59c876202b2a4d3b26ece57e5cc7338c": {
+      "kind": "video",
+      "assetId": "4f3d5ac9-632b-4cb7-82ad-5f3970de008f",
+      "name": "show-an-example-give-it-a-role.mp4",
+      "at": "2026-12-17T11:52:19.661Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ],
+      "status": "ready"
+    },
+    "4ed51e80e5476fe2a191e8a014348f76b968f98f1e65128b27b4df8bf7f062e3": {
+      "kind": "video",
+      "assetId": "4ac7f388-ed22-4c41-bafa-e97298d52b29",
+      "name": "make-the-answer-better-ask-again-or-let-it-ask-you-questions.mp4",
+      "at": "2026-12-17T11:52:40.167Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ],
+      "status": "ready"
+    },
+    "34308da2c06da2bd04ed33c445004a45e11db1af49877a78b6a89cb856f818c8": {
+      "kind": "video",
+      "assetId": "7959d6f6-eef2-409f-9dd9-eff6229cab86",
+      "name": "summarise-explain-and-translate.mp4",
+      "at": "2026-12-17T11:53:02.122Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ],
+      "status": "ready"
+    },
+    "6d2d5d3e5021940839d3080813af1d20f19807eb57c8768976c6a26adf5114dd": {
+      "kind": "video",
+      "assetId": "9e81a38b-1dfa-49d5-9dbf-09fac8e87baa",
+      "name": "plan-your-week-your-meals-and-your-budget.mp4",
+      "at": "2026-12-17T11:53:20.267Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ],
+      "status": "ready"
+    },
+    "7115490c505ce6d70a70efa84ef7eb98d35fd2284ca8f2899ceca3e90e48ae4c": {
+      "kind": "video",
+      "assetId": "7533db6c-5bf0-45af-ae68-c2a9c1cfbcc6",
+      "name": "which-free-assistant-the-big-ones-compared-simply.mp4",
+      "at": "2026-12-17T11:53:44.476Z",
+      "courses": [
+        "aie-3-everyday-requests"
+      ],
+      "status": "ready"
+    },
+    "1d064264ffb6204bbd491cd65f7c98300adeb9b39cf49a7261c3ab02cdebdfb0": {
+      "kind": "video",
+      "assetId": "44e46a78-d7ed-4230-9f43-bb126be4dcbe",
+      "name": "what-never-to-type-into-an-ai-id-numbers-passwords-bank-and-health-details.mp4",
+      "at": "2026-12-17T11:54:11.499Z",
+      "courses": [
+        "aie-2-safety"
+      ],
+      "status": "ready"
+    },
+    "21116950ebc9bd82ea2869792ff28dd73ba1d3c5a80684a0f355effe5246a348": {
+      "kind": "video",
+      "assetId": "1291ce8d-8ec8-4e36-b946-8f4ce5f834a6",
+      "name": "checking-an-answer-when-youre-not-an-expert.mp4",
+      "at": "2026-12-17T11:54:30.310Z",
+      "courses": [
+        "aie-2-safety"
+      ],
+      "status": "ready"
+    },
+    "93ae8b9df1c5348a3d2551eadfff19016f038d7cf523ae405165bbb2f681e963": {
+      "kind": "video",
+      "assetId": "b965537e-abf6-41b7-ac34-806a3f4f90f6",
+      "name": "fake-voices-and-videos-how-to-spot-them-and-a-family-code-word.mp4",
+      "at": "2026-12-17T11:54:47.745Z",
+      "courses": [
+        "aie-2-safety"
+      ],
+      "status": "ready"
+    },
+    "f80062e28b6270c5c7240b0a94a19b037464a33a7f59a77a23479ed6a8238e14": {
+      "kind": "video",
+      "assetId": "a79b4109-71a1-47fc-9db6-842fac1dda37",
+      "name": "the-production-readiness-scorecard-one-page-every-gap.mp4",
+      "at": "2026-12-17T11:55:24.010Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "3128839e50389f42e861f70f7aa5265ccb6d6a0ba0a23e727c043529f7a55b6c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/21149e68-f273-48f2-b083-1322c4671dc7/the-production-readiness-scorecard-one-page-every-gap-slides.pdf",
+      "name": "the-production-readiness-scorecard-one-page-every-gap-slides.pdf",
+      "at": "2026-12-17T11:55:25.078Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "de3147089a15f5513cfdb030bccffb336348d00023ca1cfa3d5416357ef68948": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/d36ae915-37d0-450d-8243-2e00cec4566b/the-production-readiness-scorecard-one-page-every-gap-lab.zip",
+      "name": "the-production-readiness-scorecard-one-page-every-gap-lab.zip",
+      "at": "2026-12-17T11:55:25.339Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "f2b70c320dfa2c7fe84721342a32301a68bd173622b6349972e87eac55a68acd": {
+      "kind": "video",
+      "assetId": "2f2b209b-bb82-4d1d-92a1-461778a21427",
+      "name": "model-versions-upgrades-and-fallbacks-without-surprises.mp4",
+      "at": "2026-12-17T11:55:57.575Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "6ee05baee1a850fc78aec7d6391f5cfb6ddefeacf0ac27d7da0b1003113f14ee": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/3493fe0d-9396-4945-8716-e944659985b8/model-versions-upgrades-and-fallbacks-without-surprises-slides.pdf",
+      "name": "model-versions-upgrades-and-fallbacks-without-surprises-slides.pdf",
+      "at": "2026-12-17T11:55:58.960Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "bb822b4bd373fbf4217c46da5bab54c8cb29e3212419571dae22ed641648d24d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/08041918-03e3-4f8c-b3f5-24a565196cb6/model-versions-upgrades-and-fallbacks-without-surprises-lab.zip",
+      "name": "model-versions-upgrades-and-fallbacks-without-surprises-lab.zip",
+      "at": "2026-12-17T11:55:59.235Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "b325d0a5d0c080a89726e3c4fa863a0b5d282cc5131aa37f1fff7d61c4ee182f": {
+      "kind": "video",
+      "assetId": "bb1fed84-67c7-4909-bb46-a51dd515e2b7",
+      "name": "calibrate-llm-as-judge-with-human-review.mp4",
+      "at": "2026-12-17T11:56:24.428Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "27f6ea3a9044ae24b38bccb9be52efe38a2df95f8d9450b1d9667aa568e5097a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/ee973735-7813-41b1-bfde-a7462e4f19f6/calibrate-llm-as-judge-with-human-review-slides.pdf",
+      "name": "calibrate-llm-as-judge-with-human-review-slides.pdf",
+      "at": "2026-12-17T11:56:25.604Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "e611c0499a5b64db18777af51e467d6f0db0b7a5037e6caefd7916be24c4b713": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/e4edecac-4077-43c8-b334-fe7396624a55/calibrate-llm-as-judge-with-human-review-lab.zip",
+      "name": "calibrate-llm-as-judge-with-human-review-lab.zip",
+      "at": "2026-12-17T11:56:25.866Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "d0bf8a29140f261772c95f6ff5ade9052927b6c714410422105c395c6615520a": {
+      "kind": "video",
+      "assetId": "56e84642-0274-45c4-b3d9-3d5f0b32f98f",
+      "name": "online-evaluation-and-user-feedback-in-production.mp4",
+      "at": "2026-12-17T11:56:47.767Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws",
+        "aiops-azure"
+      ],
+      "status": "ready"
+    },
+    "dc32b936631e1c988e8890fe62629cd35f48821c161dd88283d67c43f050e90d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/2e6f48ef-ebb1-48e5-bb23-0c13a966b3f4/online-evaluation-and-user-feedback-in-production-slides.pdf",
+      "name": "online-evaluation-and-user-feedback-in-production-slides.pdf",
+      "at": "2026-12-17T11:56:49.011Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "04b59287d4e49deade074c886bd24d4433862e017ac15866966cfb31d4d3f33e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/c8c9cf3b-6ab1-49e1-9989-f6499a5065fe/online-evaluation-and-user-feedback-in-production-lab.zip",
+      "name": "online-evaluation-and-user-feedback-in-production-lab.zip",
+      "at": "2026-12-17T11:56:49.291Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws",
+        "aiops-azure"
+      ]
+    },
+    "7767ae9fb19ccbd8894483e7a7de5c40f593a2ecc399cacaa25418e5981b274e": {
+      "kind": "video",
+      "assetId": "0745d8d7-e680-4c9c-8a40-7e6e9f33b9e5",
+      "name": "amazon-bedrock-model-access-quotas-and-inference-profiles.mp4",
+      "at": "2026-12-17T11:57:17.433Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws"
+      ],
+      "status": "ready"
+    },
+    "557f13f44d768f84d527843a8eb7d343fc9c6ff256cc486477dc83e6a90aebb7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/49d0a0c3-7ded-4c5c-bbcd-b4f5c8c1dd25/amazon-bedrock-model-access-quotas-and-inference-profiles-slides.pdf",
+      "name": "amazon-bedrock-model-access-quotas-and-inference-profiles-slides.pdf",
+      "at": "2026-12-17T11:57:18.989Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws"
+      ]
+    },
+    "86c1644beda9140567c1a2be63bb1e770094903f5e589f0b84949f9defa06ab6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/a0403662-68be-44e7-9023-f52c1ac1ba8e/amazon-bedrock-model-access-quotas-and-inference-profiles-lab.zip",
+      "name": "amazon-bedrock-model-access-quotas-and-inference-profiles-lab.zip",
+      "at": "2026-12-17T11:57:19.447Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws"
+      ]
+    },
+    "eff8f61769086c3bda406c3a376aed2f5c8e0f760edd15a9ffa23e630dcc0b59": {
+      "kind": "video",
+      "assetId": "ac244e34-e7fc-4fdb-be50-0a7f33836fba",
+      "name": "a-bedrock-quota-alarm-and-a-throttling-drill.mp4",
+      "at": "2026-12-17T11:58:07.348Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws"
+      ],
+      "status": "ready"
+    },
+    "fb94435677915dd36faac3daecf5ccbb9d132720c2dfb4abe7379f4512ca887c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/cfdf2eb1-4961-42a2-ae43-b6cc747205eb/a-bedrock-quota-alarm-and-a-throttling-drill-slides.pdf",
+      "name": "a-bedrock-quota-alarm-and-a-throttling-drill-slides.pdf",
+      "at": "2026-12-17T11:58:08.569Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws"
+      ]
     }
   }
 }

@@ -176,7 +176,11 @@
     "43-aiops-shared/30d-aio-demo-agent-registry": "f0bac062-51ab-4605-a6ed-eb60a5c3e9ca",
     "43-aiops-shared/07-aio-config-secrets": "a844d38c-d2cc-45eb-97ea-467891773e78",
     "43-aiops-shared/01-aio-meet-assistops": "11c20acc-4f2a-47b1-8081-eb59baf06816",
-    "43-aiops-shared/02-aio-lab-setup": "9ccd9872-61da-4e56-b811-c853387441e1"
+    "43-aiops-shared/02-aio-lab-setup": "9ccd9872-61da-4e56-b811-c853387441e1",
+    "43-aiops-shared/03-aio-ops-scorecard": "517e91a5-a3bf-4886-995d-43ec24cce2c3",
+    "43-aiops-shared/06-aio-model-versions": "a3492dbe-b440-4f03-afb8-54813edbd8d6",
+    "43-aiops-shared/08-aio-judge-calibration": "21a438f6-338d-4378-bcd9-78229efa84bf",
+    "43-aiops-shared/09-aio-online-evals": "f94d7ed1-b5aa-4803-91eb-880caff77adc"
   },
   "articles": {},
   "files": {
@@ -282,7 +286,13 @@
     "af96db4f-bf02-4c9a-bebe-65235fbd3e93": "991e08ad0558051ed607a1949fad710a0c6246470fd5862b20aeda049c566647",
     "98babd0c-1d45-4a89-bc1a-d119a3091894": "be5cc0dc627e2ca9383b1a591ac1e82670d3ac3f0f32cfefd2e8e198c07acce1",
     "c31562be-6cb5-4f0c-9a4b-656a5b4cce9d": "c732c7a514b65370d616d2171176b43bb1060e1ab8c58f27622297cc8e3f6bca",
-    "bdb8f260-b752-4919-927b-598d7c4d62d0": "e5fd98cf87c3833cc410e951fd9e4fee22e7e480e7bbbb1d53bcb6f5189763bb"
+    "bdb8f260-b752-4919-927b-598d7c4d62d0": "e5fd98cf87c3833cc410e951fd9e4fee22e7e480e7bbbb1d53bcb6f5189763bb",
+    "a79b4109-71a1-47fc-9db6-842fac1dda37": "109c974f6e7e45f780a1d1ad53cc539d54913068526e80a758d898f96acd6a8b",
+    "2f2b209b-bb82-4d1d-92a1-461778a21427": "51af8a332a2f990959990a0161269a00de3d2f7cb69341c57513ebc9ac3dfef0",
+    "9f77abbb-ee23-4307-9c11-5d4bb07a0675": "c446f5a578975c127948c8848c9f03634c20056d2c0a0bfd0f557712a2663a40",
+    "cde80c9f-4d7c-4be4-8451-dbfe85ca9fbe": "bab54462b7dd25601d5ad41dd90d0ace6941af8c48165da4cf197022172ff5fc",
+    "bb1fed84-67c7-4909-bb46-a51dd515e2b7": "5a076f90666327337a4280bd05817c50a890892c2c0062e2de60681b03868f21",
+    "56e84642-0274-45c4-b3d9-3d5f0b32f98f": "7167e79c35d9cad4a32bc43f8e3a2dd0557d97ad75ff85091864aa5752c1d3ee"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -311,7 +321,7 @@
     "18-automation-n8n/21-n21-n8n-intelligent-alerting-live#labs": "dadf1c9aba80b0797901c783ebf5c9868b4b5576fef1fd5684ef98eda4d69245",
     "18-automation-n8n/20-n20-n8n-ai-incident-triage-live#slides": "903937302ce4ed54bbbaa2c3f96b80c6a2124070fadcd22b7d9c8350098d8227",
     "18-automation-n8n/20-n20-n8n-ai-incident-triage-live#labs": "ba8a5b37879767e5445f59bf7b3c2d9e3a4f3765458761e202cdb1c516b80e4e",
-    "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "725846fae60b8a436c7842a62acb15b7e731af4c9071d82a037fcef385b80eac",
+    "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "d161842f5fad1a383cdae958eb689e9ec34633f2807f75e8a98aa5b00450c6fe",
     "26-llmops/07-llmops-07-evaluation-promptfoo#labs": "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986",
     "26-llmops/08-llmops-08-eval-gate-github-actions#slides": "1432339f1d67916ee637b3a3fa4d9cd2367688370933b3c13b66fb2e109fee1a",
     "26-llmops/08-llmops-08-eval-gate-github-actions#labs": "ae732ca6c1dcd7ce6a690b1652c209a84c11b71dc2aa60b5965e059da91402f9",
@@ -354,7 +364,15 @@
     "43-aiops-shared/01-aio-meet-assistops#slides": "b6f4567b4588ee610bfc70f61439fe0f6cecb943e5351746136e8e92a7ea4fe5",
     "43-aiops-shared/01-aio-meet-assistops#labs": "6053f0ba39555fdb32df0bbdeafbd37553cbfa22d849cebca769325ff876d796",
     "43-aiops-shared/02-aio-lab-setup#slides": "15dc710bb74565c7bfcda4901e5a4803264f94a93255f5dcde0e186c50145367",
-    "43-aiops-shared/02-aio-lab-setup#labs": "69290a417f9a38dc53857cac8653b2b3bfd49741ee9bfdac2080a09fad3facbc"
+    "43-aiops-shared/02-aio-lab-setup#labs": "69290a417f9a38dc53857cac8653b2b3bfd49741ee9bfdac2080a09fad3facbc",
+    "43-aiops-shared/03-aio-ops-scorecard#slides": "3128839e50389f42e861f70f7aa5265ccb6d6a0ba0a23e727c043529f7a55b6c",
+    "43-aiops-shared/03-aio-ops-scorecard#labs": "de3147089a15f5513cfdb030bccffb336348d00023ca1cfa3d5416357ef68948",
+    "43-aiops-shared/06-aio-model-versions#slides": "6ee05baee1a850fc78aec7d6391f5cfb6ddefeacf0ac27d7da0b1003113f14ee",
+    "43-aiops-shared/06-aio-model-versions#labs": "bb822b4bd373fbf4217c46da5bab54c8cb29e3212419571dae22ed641648d24d",
+    "43-aiops-shared/08-aio-judge-calibration#slides": "27f6ea3a9044ae24b38bccb9be52efe38a2df95f8d9450b1d9667aa568e5097a",
+    "43-aiops-shared/08-aio-judge-calibration#labs": "e611c0499a5b64db18777af51e467d6f0db0b7a5037e6caefd7916be24c4b713",
+    "43-aiops-shared/09-aio-online-evals#slides": "dc32b936631e1c988e8890fe62629cd35f48821c161dd88283d67c43f050e90d",
+    "43-aiops-shared/09-aio-online-evals#labs": "04b59287d4e49deade074c886bd24d4433862e017ac15866966cfb31d4d3f33e"
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -374,9 +392,9 @@
     "16-cloud-labs/09-k8s-doctor-live": "ba69ec6efea69a049d1730bbabebf79c35e98673d60d6affe67e078e1565e3d2",
     "18-automation-n8n/21-n21-n8n-intelligent-alerting-live": "4ac4d7c79b2c986bf597f745558d23a77c3d596ee8996c656c5f41b6fbb6589f",
     "18-automation-n8n/20-n20-n8n-ai-incident-triage-live": "7c68de6e9c9969cd7b0eb72171dd3307715b8cb6ff8cb63e4bda329d4855acb2",
-    "26-llmops/07-llmops-07-evaluation-promptfoo": "71d3e6ec13e3e1e7861faa09cd6bfe2f98e4db96e5b2b5ee47e95ba3a519a0e0",
-    "26-llmops/08-llmops-08-eval-gate-github-actions": "582af131dc2b622e773b28104c79860470649bdf95b2fc05aa6132fac198075f",
-    "26-llmops/09-llmops-09-rag-evaluation-ragas": "189e37fc8fcd9f994454359bfd0c8c26c1d46720bc6d707a1c6d2ce49495ae92",
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "4ddb4b04b0e3afa5418fd6e69d1015f97d34bf264fbde6026f35cb9005477901",
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "a83d34a9cbc749a9150afb1979c5ee8e1d1e1919113dd84eb5c5b254de8a1045",
+    "26-llmops/09-llmops-09-rag-evaluation-ragas": "238a747c5a0f8bbb0c17df28cce4154bedaa679c910fd10b9005040a7af801e1",
     "26-llmops/10-llmops-10-observability-langfuse-otel": "ae6376a747009a842235cb59055f01bfed5237469f4b4b2959d4fb213b3f40db",
     "26-llmops/15-llmops-15-cost-reliability-litellm": "5649bc370591aae449c5dca447d2b7aea6549451605baba97c21d5cd5092dfd2",
     "26-llmops/13-llmops-13-secure-llm-app": "881aaebb790833775d8fdcfabe30ca1021be5847bab318181132bb2da02cf884",
@@ -403,6 +421,10 @@
     "43-aiops-shared/30d-aio-demo-agent-registry": "65791e9eeef4e92fc1dad3c051ad237a7ab3072a9b99630df31115c389d23f1e",
     "43-aiops-shared/07-aio-config-secrets": "b39a510c083b35ff1f958456af6b2c3ba507d73cd2dbe562f71c2906750275bd",
     "43-aiops-shared/01-aio-meet-assistops": "7cd24bbf3582cf0e795abd1623739e800c4f878537403573ed4ebfe116027164",
-    "43-aiops-shared/02-aio-lab-setup": "ff101617bfa1acf5c7cd7dfd3b90328d9198ec7be5f53aa462476c92583e119d"
+    "43-aiops-shared/02-aio-lab-setup": "ff101617bfa1acf5c7cd7dfd3b90328d9198ec7be5f53aa462476c92583e119d",
+    "43-aiops-shared/03-aio-ops-scorecard": "70bd47468633f83bc6a654d35d7d689a8374d6e4e4a3aa6680ec831e0a8cc632",
+    "43-aiops-shared/06-aio-model-versions": "b918509a1b3f486dbf780bd3fb6fd74d1bdcd77635c1abaaf8152650ca388e46",
+    "43-aiops-shared/08-aio-judge-calibration": "041fb037bdff3933859817f398c2f2f4b663ae0ac80b4ee2694e55a1a8901ddb",
+    "43-aiops-shared/09-aio-online-evals": "6797777daadcacafcf63adfdbfc6f6dbed34d872735a21f240db0db62b653ba3"
   }
 }

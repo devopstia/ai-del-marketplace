@@ -149,6 +149,24 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/4677adab-b2c2-4acf-b642-80cea30c7c4e/resources/1b133169-bdc0-4f1d-97f9-d5e7f239273d/privacy-settings-in-the-free-assistants-step-by-step-slides.pdf",
       "name": "privacy-settings-in-the-free-assistants-step-by-step-slides.pdf",
       "at": "2026-12-02T13:22:54.620Z"
+    },
+    "1d064264ffb6204bbd491cd65f7c98300adeb9b39cf49a7261c3ab02cdebdfb0": {
+      "kind": "video",
+      "assetId": "44e46a78-d7ed-4230-9f43-bb126be4dcbe",
+      "name": "what-never-to-type-into-an-ai-id-numbers-passwords-bank-and-health-details.mp4",
+      "at": "2026-12-17T11:54:11.496Z"
+    },
+    "21116950ebc9bd82ea2869792ff28dd73ba1d3c5a80684a0f355effe5246a348": {
+      "kind": "video",
+      "assetId": "1291ce8d-8ec8-4e36-b946-8f4ce5f834a6",
+      "name": "checking-an-answer-when-youre-not-an-expert.mp4",
+      "at": "2026-12-17T11:54:30.305Z"
+    },
+    "93ae8b9df1c5348a3d2551eadfff19016f038d7cf523ae405165bbb2f681e963": {
+      "kind": "video",
+      "assetId": "b965537e-abf6-41b7-ac34-806a3f4f90f6",
+      "name": "fake-voices-and-videos-how-to-spot-them-and-a-family-code-word.mp4",
+      "at": "2026-12-17T11:54:47.742Z"
     }
   },
   "courseId": "4677adab-b2c2-4acf-b642-80cea30c7c4e",
@@ -161,7 +179,10 @@
     "e965539a-78a3-40bc-8beb-eb81b8213f9e": "f18f88063bec7ec6f1896c563fc442302db820c0e4f6fc94fb343c650b57167d",
     "4f1687dd-ef88-4f42-a8b7-b4585743a7b7": "a53958f1f3fdba9cc6ee90162dc3c224b24c4a815914fc0deac9598796f331be",
     "52539c38-af53-47aa-90f7-a3739f17226b": "0ece7b52a5c099c3b0d0f007a4ca9173100f5c2d590cb3612f80dc5d2f154dde",
-    "c98929d3-a713-4b0e-8cea-6767fa9d822d": "a68bc0588ae34811be0afcf74337effd3ec04c7be9fcbcc76106be34b74ec512"
+    "c98929d3-a713-4b0e-8cea-6767fa9d822d": "a68bc0588ae34811be0afcf74337effd3ec04c7be9fcbcc76106be34b74ec512",
+    "44e46a78-d7ed-4230-9f43-bb126be4dcbe": "9dfe3b501b5a91c019a283518a95bb14af1ac4d04162d83375ee999ccb3c3889",
+    "1291ce8d-8ec8-4e36-b946-8f4ce5f834a6": "0e39d2a4e1dcdb2010cced133d866083205f19116159fe223d27e092549d01d5",
+    "b965537e-abf6-41b7-ac34-806a3f4f90f6": "9d2d93d79261c13467784ca6ad8e6975d60dd43e7cb0a32254533b0f86242c19"
   },
   "resources": {
     "33-aie-2-safety/01-never-type-this#slides": "712804f36bc456811b696aa00af5059d8c8ce0f28cb94aef263ff4a47719d67c",
@@ -176,7 +197,7 @@
     "33-aie-2-safety/02-privacy-settings#slides": "a5dcfa449e333b33e8250c459391a9aa2f0d01d2a34f52c73141a682df5d4d26"
   },
   "quizFiles": {
-    "33-aie-2-safety/01-never-type-this": "0483d93d15ecfadb64961faeac04e30f5ce5b30c56a7730d775399c218933384",
+    "33-aie-2-safety/01-never-type-this": "4953de2c6abca93aacfce0ca84cd72d39479615992a879051cd8b62a88871aa4",
     "33-aie-2-safety/03-checking-answers": "f38a2d6c584662f62e9fa5b4f2784cf833aa7f3ba47075581c4a844d9daaa21c",
     "33-aie-2-safety/04-fake-voices-videos": "1e233547091ba8bdbeba708b68081771fef3f34270f6ef315a11b3c84f9d9bd3",
     "33-aie-2-safety/05-ai-scams": "b6c644217aaa0340dfa5418cca6010b583b8825e36d5b83c2fed35bbbfea1cc7",

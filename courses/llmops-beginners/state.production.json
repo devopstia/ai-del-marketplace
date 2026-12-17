@@ -53,7 +53,16 @@
     "100-beginner-courses/llmops/99-continue-learning": "4719713c-ce85-49e8-9518-fceb1da8606c",
     "43-aiops-shared/07-aio-config-secrets": "f4fd9827-6ad5-4e9e-a6b5-ff2585511b40",
     "43-aiops-shared/01-aio-meet-assistops": "6a9e364e-4b3a-4477-84b3-04962edb236b",
-    "43-aiops-shared/02-aio-lab-setup": "b60ca160-6d71-4e97-af1f-8f6dcb099811"
+    "43-aiops-shared/02-aio-lab-setup": "b60ca160-6d71-4e97-af1f-8f6dcb099811",
+    "43-aiops-shared/03-aio-ops-scorecard": "2c4840f2-fefe-4788-9b6e-71185b59a3f1",
+    "43-aiops-shared/06-aio-model-versions": "3945d8d3-7bb8-42c2-a675-76690aa6225a",
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "29e381f0-f73d-4766-af3e-949728034192",
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "0523b493-dbc4-4fc3-b87b-b31381eb0881",
+    "26-llmops/09-llmops-09-rag-evaluation-ragas": "289d56e3-30c3-4b7c-a42e-18629e465091",
+    "43-aiops-shared/08-aio-judge-calibration": "352aa9ff-0fff-47c0-b825-b4ca78aa7f02",
+    "43-aiops-shared/09-aio-online-evals": "59cedb04-7052-4439-aff4-9830dd51bb30",
+    "44-aiops-aws/01-aia-model-access-quotas": "07db1981-51b5-4768-83a9-bbef156c8b8f",
+    "44-aiops-aws/01a-aia-quota-alarm-drill": "2d7f4788-3f5a-4bab-95f7-22583575a6fc"
   },
   "articles": {},
   "files": {
@@ -74,6 +83,108 @@
       "assetId": "5823c567-272e-4afa-a7ca-fa7e03778ddf",
       "name": "continue-learning-ai-powered-llmops-agentops-and-aiops-on-aws-run-ai-systems-in-.mp4",
       "at": "2026-12-10T19:25:02.379Z"
+    },
+    "f80062e28b6270c5c7240b0a94a19b037464a33a7f59a77a23479ed6a8238e14": {
+      "kind": "video",
+      "assetId": "a79b4109-71a1-47fc-9db6-842fac1dda37",
+      "name": "the-production-readiness-scorecard-one-page-every-gap.mp4",
+      "at": "2026-12-17T11:55:24.005Z"
+    },
+    "3128839e50389f42e861f70f7aa5265ccb6d6a0ba0a23e727c043529f7a55b6c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/21149e68-f273-48f2-b083-1322c4671dc7/the-production-readiness-scorecard-one-page-every-gap-slides.pdf",
+      "name": "the-production-readiness-scorecard-one-page-every-gap-slides.pdf",
+      "at": "2026-12-17T11:55:25.075Z"
+    },
+    "de3147089a15f5513cfdb030bccffb336348d00023ca1cfa3d5416357ef68948": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/d36ae915-37d0-450d-8243-2e00cec4566b/the-production-readiness-scorecard-one-page-every-gap-lab.zip",
+      "name": "the-production-readiness-scorecard-one-page-every-gap-lab.zip",
+      "at": "2026-12-17T11:55:25.335Z"
+    },
+    "f2b70c320dfa2c7fe84721342a32301a68bd173622b6349972e87eac55a68acd": {
+      "kind": "video",
+      "assetId": "2f2b209b-bb82-4d1d-92a1-461778a21427",
+      "name": "model-versions-upgrades-and-fallbacks-without-surprises.mp4",
+      "at": "2026-12-17T11:55:57.573Z"
+    },
+    "6ee05baee1a850fc78aec7d6391f5cfb6ddefeacf0ac27d7da0b1003113f14ee": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/3493fe0d-9396-4945-8716-e944659985b8/model-versions-upgrades-and-fallbacks-without-surprises-slides.pdf",
+      "name": "model-versions-upgrades-and-fallbacks-without-surprises-slides.pdf",
+      "at": "2026-12-17T11:55:58.958Z"
+    },
+    "bb822b4bd373fbf4217c46da5bab54c8cb29e3212419571dae22ed641648d24d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/08041918-03e3-4f8c-b3f5-24a565196cb6/model-versions-upgrades-and-fallbacks-without-surprises-lab.zip",
+      "name": "model-versions-upgrades-and-fallbacks-without-surprises-lab.zip",
+      "at": "2026-12-17T11:55:59.232Z"
+    },
+    "b325d0a5d0c080a89726e3c4fa863a0b5d282cc5131aa37f1fff7d61c4ee182f": {
+      "kind": "video",
+      "assetId": "bb1fed84-67c7-4909-bb46-a51dd515e2b7",
+      "name": "calibrate-llm-as-judge-with-human-review.mp4",
+      "at": "2026-12-17T11:56:24.424Z"
+    },
+    "27f6ea3a9044ae24b38bccb9be52efe38a2df95f8d9450b1d9667aa568e5097a": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/ee973735-7813-41b1-bfde-a7462e4f19f6/calibrate-llm-as-judge-with-human-review-slides.pdf",
+      "name": "calibrate-llm-as-judge-with-human-review-slides.pdf",
+      "at": "2026-12-17T11:56:25.601Z"
+    },
+    "e611c0499a5b64db18777af51e467d6f0db0b7a5037e6caefd7916be24c4b713": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/e4edecac-4077-43c8-b334-fe7396624a55/calibrate-llm-as-judge-with-human-review-lab.zip",
+      "name": "calibrate-llm-as-judge-with-human-review-lab.zip",
+      "at": "2026-12-17T11:56:25.863Z"
+    },
+    "d0bf8a29140f261772c95f6ff5ade9052927b6c714410422105c395c6615520a": {
+      "kind": "video",
+      "assetId": "56e84642-0274-45c4-b3d9-3d5f0b32f98f",
+      "name": "online-evaluation-and-user-feedback-in-production.mp4",
+      "at": "2026-12-17T11:56:47.764Z"
+    },
+    "dc32b936631e1c988e8890fe62629cd35f48821c161dd88283d67c43f050e90d": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/2e6f48ef-ebb1-48e5-bb23-0c13a966b3f4/online-evaluation-and-user-feedback-in-production-slides.pdf",
+      "name": "online-evaluation-and-user-feedback-in-production-slides.pdf",
+      "at": "2026-12-17T11:56:49.006Z"
+    },
+    "04b59287d4e49deade074c886bd24d4433862e017ac15866966cfb31d4d3f33e": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/c8c9cf3b-6ab1-49e1-9989-f6499a5065fe/online-evaluation-and-user-feedback-in-production-lab.zip",
+      "name": "online-evaluation-and-user-feedback-in-production-lab.zip",
+      "at": "2026-12-17T11:56:49.289Z"
+    },
+    "7767ae9fb19ccbd8894483e7a7de5c40f593a2ecc399cacaa25418e5981b274e": {
+      "kind": "video",
+      "assetId": "0745d8d7-e680-4c9c-8a40-7e6e9f33b9e5",
+      "name": "amazon-bedrock-model-access-quotas-and-inference-profiles.mp4",
+      "at": "2026-12-17T11:57:17.430Z"
+    },
+    "557f13f44d768f84d527843a8eb7d343fc9c6ff256cc486477dc83e6a90aebb7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/49d0a0c3-7ded-4c5c-bbcd-b4f5c8c1dd25/amazon-bedrock-model-access-quotas-and-inference-profiles-slides.pdf",
+      "name": "amazon-bedrock-model-access-quotas-and-inference-profiles-slides.pdf",
+      "at": "2026-12-17T11:57:18.987Z"
+    },
+    "86c1644beda9140567c1a2be63bb1e770094903f5e589f0b84949f9defa06ab6": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/a0403662-68be-44e7-9023-f52c1ac1ba8e/amazon-bedrock-model-access-quotas-and-inference-profiles-lab.zip",
+      "name": "amazon-bedrock-model-access-quotas-and-inference-profiles-lab.zip",
+      "at": "2026-12-17T11:57:19.444Z"
+    },
+    "eff8f61769086c3bda406c3a376aed2f5c8e0f760edd15a9ffa23e630dcc0b59": {
+      "kind": "video",
+      "assetId": "ac244e34-e7fc-4fdb-be50-0a7f33836fba",
+      "name": "a-bedrock-quota-alarm-and-a-throttling-drill.mp4",
+      "at": "2026-12-17T11:58:07.346Z"
+    },
+    "fb94435677915dd36faac3daecf5ccbb9d132720c2dfb4abe7379f4512ca887c": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/cfdf2eb1-4961-42a2-ae43-b6cc747205eb/a-bedrock-quota-alarm-and-a-throttling-drill-slides.pdf",
+      "name": "a-bedrock-quota-alarm-and-a-throttling-drill-slides.pdf",
+      "at": "2026-12-17T11:58:08.566Z"
     }
   },
   "courseId": "a86c91da-0e51-4cbe-b1d4-d4178160a610",
@@ -107,7 +218,16 @@
     "5823c567-272e-4afa-a7ca-fa7e03778ddf": "7556e113f7c053886d3b40b777b2903cee69eb1b8cfb23bb01fd206bd80ecb86",
     "1fcfb86e-28fc-418e-bb07-cb537795889b": "51d74d54de0c3d6634b2663947301cafa3c5eb328ef04289658fed43bb16e0b2",
     "98babd0c-1d45-4a89-bc1a-d119a3091894": "be5cc0dc627e2ca9383b1a591ac1e82670d3ac3f0f32cfefd2e8e198c07acce1",
-    "c31562be-6cb5-4f0c-9a4b-656a5b4cce9d": "c732c7a514b65370d616d2171176b43bb1060e1ab8c58f27622297cc8e3f6bca"
+    "c31562be-6cb5-4f0c-9a4b-656a5b4cce9d": "c732c7a514b65370d616d2171176b43bb1060e1ab8c58f27622297cc8e3f6bca",
+    "a79b4109-71a1-47fc-9db6-842fac1dda37": "109c974f6e7e45f780a1d1ad53cc539d54913068526e80a758d898f96acd6a8b",
+    "2f2b209b-bb82-4d1d-92a1-461778a21427": "51af8a332a2f990959990a0161269a00de3d2f7cb69341c57513ebc9ac3dfef0",
+    "9f77abbb-ee23-4307-9c11-5d4bb07a0675": "c446f5a578975c127948c8848c9f03634c20056d2c0a0bfd0f557712a2663a40",
+    "cde80c9f-4d7c-4be4-8451-dbfe85ca9fbe": "bab54462b7dd25601d5ad41dd90d0ace6941af8c48165da4cf197022172ff5fc",
+    "84d048a5-7f94-4700-9a8b-cda597a7e57e": "e276b6b60b4d619c76e41bbf06bc0988f36dfd3f4b65fedd8ff50fac0088cb1c",
+    "bb1fed84-67c7-4909-bb46-a51dd515e2b7": "5a076f90666327337a4280bd05817c50a890892c2c0062e2de60681b03868f21",
+    "56e84642-0274-45c4-b3d9-3d5f0b32f98f": "7167e79c35d9cad4a32bc43f8e3a2dd0557d97ad75ff85091864aa5752c1d3ee",
+    "0745d8d7-e680-4c9c-8a40-7e6e9f33b9e5": "4afd4d04adbbf8bc17582b3a65489719ff547362485f1cbd7f2b54d4f14ce364",
+    "ac244e34-e7fc-4fdb-be50-0a7f33836fba": "1a24f03f4ba572502345bcdfa1c99ca3e734e0a4e57856376d6903d9f8e8027e"
   },
   "resources": {
     "43-aiops-shared/04-aio-working-safely#slides": "f0e0d91ec621210b04ff4410704611cd50975712342127c28042944b8d2bbb3c",
@@ -135,7 +255,25 @@
     "43-aiops-shared/01-aio-meet-assistops#slides": "b6f4567b4588ee610bfc70f61439fe0f6cecb943e5351746136e8e92a7ea4fe5",
     "43-aiops-shared/01-aio-meet-assistops#labs": "6053f0ba39555fdb32df0bbdeafbd37553cbfa22d849cebca769325ff876d796",
     "43-aiops-shared/02-aio-lab-setup#slides": "15dc710bb74565c7bfcda4901e5a4803264f94a93255f5dcde0e186c50145367",
-    "43-aiops-shared/02-aio-lab-setup#labs": "69290a417f9a38dc53857cac8653b2b3bfd49741ee9bfdac2080a09fad3facbc"
+    "43-aiops-shared/02-aio-lab-setup#labs": "69290a417f9a38dc53857cac8653b2b3bfd49741ee9bfdac2080a09fad3facbc",
+    "43-aiops-shared/03-aio-ops-scorecard#slides": "3128839e50389f42e861f70f7aa5265ccb6d6a0ba0a23e727c043529f7a55b6c",
+    "43-aiops-shared/03-aio-ops-scorecard#labs": "de3147089a15f5513cfdb030bccffb336348d00023ca1cfa3d5416357ef68948",
+    "43-aiops-shared/06-aio-model-versions#slides": "6ee05baee1a850fc78aec7d6391f5cfb6ddefeacf0ac27d7da0b1003113f14ee",
+    "43-aiops-shared/06-aio-model-versions#labs": "bb822b4bd373fbf4217c46da5bab54c8cb29e3212419571dae22ed641648d24d",
+    "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "d161842f5fad1a383cdae958eb689e9ec34633f2807f75e8a98aa5b00450c6fe",
+    "26-llmops/07-llmops-07-evaluation-promptfoo#labs": "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986",
+    "26-llmops/08-llmops-08-eval-gate-github-actions#slides": "1432339f1d67916ee637b3a3fa4d9cd2367688370933b3c13b66fb2e109fee1a",
+    "26-llmops/08-llmops-08-eval-gate-github-actions#labs": "ae732ca6c1dcd7ce6a690b1652c209a84c11b71dc2aa60b5965e059da91402f9",
+    "26-llmops/09-llmops-09-rag-evaluation-ragas#slides": "2aad23ed04ad61ce103ecb06b54e295684257dc6c4d6618f41fc3fee3ebc526d",
+    "26-llmops/09-llmops-09-rag-evaluation-ragas#labs": "fcb94cec492a294014d1e04c7a954013b16ce328a7d557489878cae8fd5063be",
+    "43-aiops-shared/08-aio-judge-calibration#slides": "27f6ea3a9044ae24b38bccb9be52efe38a2df95f8d9450b1d9667aa568e5097a",
+    "43-aiops-shared/08-aio-judge-calibration#labs": "e611c0499a5b64db18777af51e467d6f0db0b7a5037e6caefd7916be24c4b713",
+    "43-aiops-shared/09-aio-online-evals#slides": "dc32b936631e1c988e8890fe62629cd35f48821c161dd88283d67c43f050e90d",
+    "43-aiops-shared/09-aio-online-evals#labs": "04b59287d4e49deade074c886bd24d4433862e017ac15866966cfb31d4d3f33e",
+    "44-aiops-aws/01-aia-model-access-quotas#slides": "557f13f44d768f84d527843a8eb7d343fc9c6ff256cc486477dc83e6a90aebb7",
+    "44-aiops-aws/01-aia-model-access-quotas#labs": "86c1644beda9140567c1a2be63bb1e770094903f5e589f0b84949f9defa06ab6",
+    "44-aiops-aws/01a-aia-quota-alarm-drill#slides": "fb94435677915dd36faac3daecf5ccbb9d132720c2dfb4abe7379f4512ca887c",
+    "44-aiops-aws/01a-aia-quota-alarm-drill#labs": "86c1644beda9140567c1a2be63bb1e770094903f5e589f0b84949f9defa06ab6"
   },
   "quizFiles": {
     "43-aiops-shared/04-aio-working-safely": "664b8aeec57836b40822e1d5294246dfb056945fab1f8e75b45853d81792ea5d",
@@ -153,6 +291,15 @@
     "100-beginner-courses/llmops/99-continue-learning": "4679976c015e8f26c044fb417cf4cd072753cf144442f7205807f58a4f9ce66d",
     "43-aiops-shared/07-aio-config-secrets": "b39a510c083b35ff1f958456af6b2c3ba507d73cd2dbe562f71c2906750275bd",
     "43-aiops-shared/01-aio-meet-assistops": "7cd24bbf3582cf0e795abd1623739e800c4f878537403573ed4ebfe116027164",
-    "43-aiops-shared/02-aio-lab-setup": "ff101617bfa1acf5c7cd7dfd3b90328d9198ec7be5f53aa462476c92583e119d"
+    "43-aiops-shared/02-aio-lab-setup": "ff101617bfa1acf5c7cd7dfd3b90328d9198ec7be5f53aa462476c92583e119d",
+    "43-aiops-shared/03-aio-ops-scorecard": "70bd47468633f83bc6a654d35d7d689a8374d6e4e4a3aa6680ec831e0a8cc632",
+    "43-aiops-shared/06-aio-model-versions": "b918509a1b3f486dbf780bd3fb6fd74d1bdcd77635c1abaaf8152650ca388e46",
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "4ddb4b04b0e3afa5418fd6e69d1015f97d34bf264fbde6026f35cb9005477901",
+    "26-llmops/08-llmops-08-eval-gate-github-actions": "a83d34a9cbc749a9150afb1979c5ee8e1d1e1919113dd84eb5c5b254de8a1045",
+    "26-llmops/09-llmops-09-rag-evaluation-ragas": "238a747c5a0f8bbb0c17df28cce4154bedaa679c910fd10b9005040a7af801e1",
+    "43-aiops-shared/08-aio-judge-calibration": "041fb037bdff3933859817f398c2f2f4b663ae0ac80b4ee2694e55a1a8901ddb",
+    "43-aiops-shared/09-aio-online-evals": "6797777daadcacafcf63adfdbfc6f6dbed34d872735a21f240db0db62b653ba3",
+    "44-aiops-aws/01-aia-model-access-quotas": "354497502834b7c08466349bb74339d34c044ec3f7ee7e8f7dd2bd8726a4b46a",
+    "44-aiops-aws/01a-aia-quota-alarm-drill": "94f1bd8c3f1af95ba33170505f2185da780ed73f3ad89e9d2744123747f74760"
   }
 }

@@ -97,7 +97,8 @@
     "b551ea66-cadb-47fc-94bc-f20aea880292": "169aa63f81d9f00a340ae11e0ab22e79499c16729af6a566503d998fa116be14",
     "65b2f600-0b83-476d-9ba3-d91893beb341": "084f8d05a5ed9cccbead68a129af369e31f4e40aea15e7a7a2aefe9ff824becd",
     "c31562be-6cb5-4f0c-9a4b-656a5b4cce9d": "c732c7a514b65370d616d2171176b43bb1060e1ab8c58f27622297cc8e3f6bca",
-    "d103499b-b25e-4380-ac81-ed612092aa05": "b9053ee7484626f02aadf84a71a37579da6679c39028d84c05975c8881fff366"
+    "d103499b-b25e-4380-ac81-ed612092aa05": "b9053ee7484626f02aadf84a71a37579da6679c39028d84c05975c8881fff366",
+    "9f77abbb-ee23-4307-9c11-5d4bb07a0675": "c446f5a578975c127948c8848c9f03634c20056d2c0a0bfd0f557712a2663a40"
   },
   "resources": {
     "16-cloud-labs/08-aws-rag-live#slides": "488102177dcbdf0c7e07acb38ccc82589efe56d544dda6c60bed945fba403c43",
@@ -107,7 +108,7 @@
     "26-llmops/06-llmops-06-prompt-versions#labs": "1d39545d4bb554bf97a59ae6c6f62f9ddb862ad7fb75f95db86d7f8ad2e0a029",
     "20-mcp/03-m3-first-mcp-server-live#slides": "17589d2bba1a12439e16c6227ecac98896d5120fe589a3f18d3ebc8c45cb580b",
     "20-mcp/03-m3-first-mcp-server-live#labs": "49c340ce2f7f0183320280785bfb91e9221af4f5873a338f69a8d215b908c961",
-    "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "725846fae60b8a436c7842a62acb15b7e731af4c9071d82a037fcef385b80eac",
+    "26-llmops/07-llmops-07-evaluation-promptfoo#slides": "d161842f5fad1a383cdae958eb689e9ec34633f2807f75e8a98aa5b00450c6fe",
     "26-llmops/07-llmops-07-evaluation-promptfoo#labs": "73ed3cf10c11645bd9e5e1ad7785bb634c2ebcff863f01a3c6b3db1ac96fd986",
     "26-llmops/15-llmops-15-cost-reliability-litellm#slides": "c5a9a1b9f7b685e7a97db28d0f73045c5464a5d6bc84bc6c0ec00df6e7362867",
     "26-llmops/15-llmops-15-cost-reliability-litellm#labs": "901e2f62f089e5c1e494198840edb84c89f5c5e8f96d4ebba45ac6d37f4fd609",
@@ -119,7 +120,7 @@
     "02-ai-foundations/08-tm8-rag-search-answer": "9a698c1a6a154d1033a4bb07bba4d2dce991c203b1087913ee52d112fcdd8802",
     "26-llmops/06-llmops-06-prompt-versions": "f43de5f8748cc5929be6134559f9def1f38f54c60ab73b7763be706ddd819f93",
     "20-mcp/03-m3-first-mcp-server-live": "2c423fb60f454e4a38291ccf88407577097cf647b0ee0e18d73d61a2f2799958",
-    "26-llmops/07-llmops-07-evaluation-promptfoo": "71d3e6ec13e3e1e7861faa09cd6bfe2f98e4db96e5b2b5ee47e95ba3a519a0e0",
+    "26-llmops/07-llmops-07-evaluation-promptfoo": "4ddb4b04b0e3afa5418fd6e69d1015f97d34bf264fbde6026f35cb9005477901",
     "26-llmops/15-llmops-15-cost-reliability-litellm": "5649bc370591aae449c5dca447d2b7aea6549451605baba97c21d5cd5092dfd2",
     "26-llmops/11-llmops-11-bedrock-cloudwatch": "e8f3728d5e5975a5c2128c4df792f2c71ca6f042a91ded6269e1cab37f80c712"
   }

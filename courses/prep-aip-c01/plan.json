@@ -309,7 +309,7 @@
           "title": "LLM evaluation explained: golden sets, LLM-as-judge and hallucination tests",
           "summary": "Covers official objectives 5.1.1, 5.1.5.",
           "short": "LLM evaluation explained",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "48-prep-aip-c01/24-paip-evaluation-systems",
