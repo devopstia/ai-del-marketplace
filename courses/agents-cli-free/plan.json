@@ -87,7 +87,7 @@
           "summary": "Install a CLI agent that has a free option (Copilot CLI with Copilot Free, or Antigravity CLI, Google's free CLI agent, named but not demonstrated), sign in safely and complete a bounded task you review in a diff. Hands-on: fix a typo bug + add one test in the starter repo, approve each step.",
           "short": "Install your first AI CLI agent and finish a small task",
           "preview": true,
-          "planned": true
+          "planned": false
         }
       ]
     },

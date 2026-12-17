@@ -15409,6 +15409,34 @@
         "llmops-beginners",
         "aiops-aws"
       ]
+    },
+    "22550284e3f098b0153dab6b91ffbcbf17403fa8084264000d9e11b465f20fff": {
+      "kind": "video",
+      "assetId": "175dcfc5-7563-4919-bd37-150cbb5cb485",
+      "name": "install-your-first-ai-cli-agent-and-finish-a-small-task.mp4",
+      "at": "2026-12-17T15:01:20.899Z",
+      "courses": [
+        "agents-cli-free"
+      ],
+      "status": "ready"
+    },
+    "7391461a3ff7b07a13aad4a00436383d13630faafe73b8cd9615a19004cf91a5": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/05e8c08b-8009-426f-9ad7-38203a9f0ce8/install-your-first-ai-cli-agent-and-finish-a-small-task-slides.pdf",
+      "name": "install-your-first-ai-cli-agent-and-finish-a-small-task-slides.pdf",
+      "at": "2026-12-17T15:01:22.445Z",
+      "courses": [
+        "agents-cli-free"
+      ]
+    },
+    "76f9a074276814e207414a1d2638c5b149d5016714c9c56999f911f115ccc573": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/24c2b8b0-cd3d-4200-a164-100403dd0046/install-your-first-ai-cli-agent-and-finish-a-small-task-lab.zip",
+      "name": "install-your-first-ai-cli-agent-and-finish-a-small-task-lab.zip",
+      "at": "2026-12-17T15:01:22.692Z",
+      "courses": [
+        "agents-cli-free"
+      ]
     }
   }
 }
