@@ -175,6 +175,12 @@
       "assetId": "2237f7ec-a927-48fa-bca0-785d63dd38cd",
       "name": "course-trailer.mp4",
       "at": "2026-12-17T15:17:09.314Z"
+    },
+    "9d45f3f799204d874762c7d168d52c19946bb291498331d649a9c9a0f376f929": {
+      "kind": "video",
+      "assetId": "79a3ed73-e31b-45d0-bb92-1ae7c9d7ed29",
+      "name": "ai-chatbots-vs-ai-agents-side-by-side.mp4",
+      "at": "2026-12-17T16:01:20.041Z"
     }
   },
   "courseId": "9bc5d226-01e0-40d6-b551-f4a91f34ad49",
@@ -189,7 +195,8 @@
     "3bac8daf-35d2-4eb2-8fa1-e06bed7e1b3a": "e74b4668c404faf3cac1cfd016b1c869f4f6ad862bcd2003b4923f91bed5749f",
     "2af5f820-86c9-47b1-ae51-cf6773f389a3": "6771c4fdb69f4f431043faef2f00804ec2a3666a65741017ecf11fd218957434",
     "175dcfc5-7563-4919-bd37-150cbb5cb485": "e6d114d1bda5e9ba99dcf7ebb82fc87e37369a1d828d7a008d555f3d3798b21f",
-    "bcf72818-c812-4842-b928-cfb6c1e4d154": "fc88a3d24c2c25737e92d86631cabe4818dde0419eeca3012537d79ce97bbf9b"
+    "bcf72818-c812-4842-b928-cfb6c1e4d154": "fc88a3d24c2c25737e92d86631cabe4818dde0419eeca3012537d79ce97bbf9b",
+    "79a3ed73-e31b-45d0-bb92-1ae7c9d7ed29": "a597d5bd5fa460a05fd4888c715ed8e4ec9c60ef22941fdac96d63bb36146fe0"
   },
   "resources": {
     "50-agents-cli-free/06-acf-master-and-sub-agents#slides": "f5d192c20ade591c83a4d03d399b2cfb80df444653a28757c6beeb2d912a47c2",

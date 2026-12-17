@@ -15466,6 +15466,17 @@
         "agents-cli-free"
       ],
       "status": "processing"
+    },
+    "9d45f3f799204d874762c7d168d52c19946bb291498331d649a9c9a0f376f929": {
+      "kind": "video",
+      "assetId": "79a3ed73-e31b-45d0-bb92-1ae7c9d7ed29",
+      "name": "ai-chatbots-vs-ai-agents-side-by-side.mp4",
+      "at": "2026-12-17T16:01:20.045Z",
+      "courses": [
+        "agents-cli-free",
+        "agents-cli"
+      ],
+      "status": "ready"
     }
   }
 }
