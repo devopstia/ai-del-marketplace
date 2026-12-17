@@ -7,7 +7,8 @@
   "intro": {
     "folderPattern": "(^|/)00-",
     "section": 0,
-    "promo": true
+    "promo": true,
+    "promoFolder": "50-agents-cli-free/promo-trailer"
   },
   "environments": {
     "staging": {
@@ -56,7 +57,7 @@
           "title": "Introduction to AI agents and CLI tools: what you'll be able to do",
           "summary": "See the path: chat → CLI agent → instructions → a small website built and checked by you. Hands-on: the final website from F07, previewed.",
           "short": "Introduction to AI agents and CLI tools",
-          "planned": true,
+          "planned": false,
           "role": "intro",
           "preview": true
         },

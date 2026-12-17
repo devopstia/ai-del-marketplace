@@ -157,6 +157,24 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/24c2b8b0-cd3d-4200-a164-100403dd0046/install-your-first-ai-cli-agent-and-finish-a-small-task-lab.zip",
       "name": "install-your-first-ai-cli-agent-and-finish-a-small-task-lab.zip",
       "at": "2026-12-17T15:01:22.688Z"
+    },
+    "925b6c7be30133e2ba09a331f24c45e46335beadca6f98c55f2caf3665f64c62": {
+      "kind": "video",
+      "assetId": "bcf72818-c812-4842-b928-cfb6c1e4d154",
+      "name": "introduction-to-ai-agents-and-cli-tools-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-17T15:16:57.411Z"
+    },
+    "f127317ad5f05c16f3fcfe7a5dc81c36a9823922a8ff0545524d75fa6b3e36d7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/509f47d5-257c-4fc3-b4ab-c09b8afff75e/introduction-to-ai-agents-and-cli-tools-what-youll-be-able-to-do-slides.pdf",
+      "name": "introduction-to-ai-agents-and-cli-tools-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-17T15:16:58.174Z"
+    },
+    "d0e1aa3b60896040bf7d0d1e15b6c9806c9771c309654c726c0d377ba095c721": {
+      "kind": "video",
+      "assetId": "2237f7ec-a927-48fa-bca0-785d63dd38cd",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-17T15:17:09.314Z"
     }
   },
   "courseId": "9bc5d226-01e0-40d6-b551-f4a91f34ad49",
@@ -170,7 +188,8 @@
     "dc332b46-5192-4253-a125-8fe51f47a933": "46d621c8ec65c57e53cb4d029615de5301bf0921f03e1784bf050d9164266c27",
     "3bac8daf-35d2-4eb2-8fa1-e06bed7e1b3a": "e74b4668c404faf3cac1cfd016b1c869f4f6ad862bcd2003b4923f91bed5749f",
     "2af5f820-86c9-47b1-ae51-cf6773f389a3": "6771c4fdb69f4f431043faef2f00804ec2a3666a65741017ecf11fd218957434",
-    "175dcfc5-7563-4919-bd37-150cbb5cb485": "e6d114d1bda5e9ba99dcf7ebb82fc87e37369a1d828d7a008d555f3d3798b21f"
+    "175dcfc5-7563-4919-bd37-150cbb5cb485": "e6d114d1bda5e9ba99dcf7ebb82fc87e37369a1d828d7a008d555f3d3798b21f",
+    "bcf72818-c812-4842-b928-cfb6c1e4d154": "fc88a3d24c2c25737e92d86631cabe4818dde0419eeca3012537d79ce97bbf9b"
   },
   "resources": {
     "50-agents-cli-free/06-acf-master-and-sub-agents#slides": "f5d192c20ade591c83a4d03d399b2cfb80df444653a28757c6beeb2d912a47c2",
@@ -185,7 +204,8 @@
     "50-agents-cli-free/07-acf-website-with-agent#slides": "670b8101550edca8cad4db5cb78495167483989a060e395efe102dbd37976449",
     "50-agents-cli-free/07-acf-website-with-agent#labs": "6a5a1fb0497ac70578fddd88eaa4349acda219a4e5519cbe296b4f067ca3873e",
     "50-agents-cli-free/04-acf-first-cli-agent#slides": "7391461a3ff7b07a13aad4a00436383d13630faafe73b8cd9615a19004cf91a5",
-    "50-agents-cli-free/04-acf-first-cli-agent#labs": "76f9a074276814e207414a1d2638c5b149d5016714c9c56999f911f115ccc573"
+    "50-agents-cli-free/04-acf-first-cli-agent#labs": "76f9a074276814e207414a1d2638c5b149d5016714c9c56999f911f115ccc573",
+    "50-agents-cli-free/00-acf-intro#slides": "f127317ad5f05c16f3fcfe7a5dc81c36a9823922a8ff0545524d75fa6b3e36d7"
   },
   "quizFiles": {
     "50-agents-cli-free/06-acf-master-and-sub-agents": "5be38f8819983d79204eae0608693a97cd23d379e880d4a0a14be7acdf8698d9",
@@ -196,5 +216,6 @@
     "50-agents-cli-free/05-acf-instructions-memory-skills": "92f5a42acad8196ce2d1bb4534ea6d3eb347b7164b0806f8b54eee0aeb0dea62",
     "50-agents-cli-free/07-acf-website-with-agent": "f307d8c9242de1153c5acb43f4b0a74fbd7adf179f6bc379e170fc51280e5d23",
     "50-agents-cli-free/04-acf-first-cli-agent": "3b52d682b369d8410dc9c03a34897269de0ce22fd17d1e910f097659698f6982"
-  }
+  },
+  "assessments": {}
 }

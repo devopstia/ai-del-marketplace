@@ -15437,6 +15437,35 @@
       "courses": [
         "agents-cli-free"
       ]
+    },
+    "925b6c7be30133e2ba09a331f24c45e46335beadca6f98c55f2caf3665f64c62": {
+      "kind": "video",
+      "assetId": "bcf72818-c812-4842-b928-cfb6c1e4d154",
+      "name": "introduction-to-ai-agents-and-cli-tools-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-17T15:16:57.414Z",
+      "courses": [
+        "agents-cli-free"
+      ],
+      "status": "ready"
+    },
+    "f127317ad5f05c16f3fcfe7a5dc81c36a9823922a8ff0545524d75fa6b3e36d7": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/9bc5d226-01e0-40d6-b551-f4a91f34ad49/resources/509f47d5-257c-4fc3-b4ab-c09b8afff75e/introduction-to-ai-agents-and-cli-tools-what-youll-be-able-to-do-slides.pdf",
+      "name": "introduction-to-ai-agents-and-cli-tools-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-17T15:16:58.177Z",
+      "courses": [
+        "agents-cli-free"
+      ]
+    },
+    "d0e1aa3b60896040bf7d0d1e15b6c9806c9771c309654c726c0d377ba095c721": {
+      "kind": "video",
+      "assetId": "2237f7ec-a927-48fa-bca0-785d63dd38cd",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-17T15:17:09.319Z",
+      "courses": [
+        "agents-cli-free"
+      ],
+      "status": "processing"
     }
   }
 }
