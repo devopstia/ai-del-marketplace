@@ -62,7 +62,8 @@
     "43-aiops-shared/08-aio-judge-calibration": "352aa9ff-0fff-47c0-b825-b4ca78aa7f02",
     "43-aiops-shared/09-aio-online-evals": "59cedb04-7052-4439-aff4-9830dd51bb30",
     "44-aiops-aws/01-aia-model-access-quotas": "07db1981-51b5-4768-83a9-bbef156c8b8f",
-    "44-aiops-aws/01a-aia-quota-alarm-drill": "2d7f4788-3f5a-4bab-95f7-22583575a6fc"
+    "44-aiops-aws/01a-aia-quota-alarm-drill": "2d7f4788-3f5a-4bab-95f7-22583575a6fc",
+    "44-aiops-aws/03-aia-managed-guardrails": "6489ae12-f7ca-404b-bc14-2757c605ca48"
   },
   "articles": {},
   "files": {
@@ -227,7 +228,8 @@
     "bb1fed84-67c7-4909-bb46-a51dd515e2b7": "5a076f90666327337a4280bd05817c50a890892c2c0062e2de60681b03868f21",
     "56e84642-0274-45c4-b3d9-3d5f0b32f98f": "7167e79c35d9cad4a32bc43f8e3a2dd0557d97ad75ff85091864aa5752c1d3ee",
     "0745d8d7-e680-4c9c-8a40-7e6e9f33b9e5": "4afd4d04adbbf8bc17582b3a65489719ff547362485f1cbd7f2b54d4f14ce364",
-    "ac244e34-e7fc-4fdb-be50-0a7f33836fba": "1a24f03f4ba572502345bcdfa1c99ca3e734e0a4e57856376d6903d9f8e8027e"
+    "ac244e34-e7fc-4fdb-be50-0a7f33836fba": "1a24f03f4ba572502345bcdfa1c99ca3e734e0a4e57856376d6903d9f8e8027e",
+    "6c264951-7e43-4b1b-bbf5-35f680be5142": "25520e65a787c803eaba4ee66391402b3b318efa22792d84e684a7e25865255e"
   },
   "resources": {
     "43-aiops-shared/04-aio-working-safely#slides": "f0e0d91ec621210b04ff4410704611cd50975712342127c28042944b8d2bbb3c",
@@ -273,7 +275,9 @@
     "44-aiops-aws/01-aia-model-access-quotas#slides": "557f13f44d768f84d527843a8eb7d343fc9c6ff256cc486477dc83e6a90aebb7",
     "44-aiops-aws/01-aia-model-access-quotas#labs": "86c1644beda9140567c1a2be63bb1e770094903f5e589f0b84949f9defa06ab6",
     "44-aiops-aws/01a-aia-quota-alarm-drill#slides": "fb94435677915dd36faac3daecf5ccbb9d132720c2dfb4abe7379f4512ca887c",
-    "44-aiops-aws/01a-aia-quota-alarm-drill#labs": "86c1644beda9140567c1a2be63bb1e770094903f5e589f0b84949f9defa06ab6"
+    "44-aiops-aws/01a-aia-quota-alarm-drill#labs": "86c1644beda9140567c1a2be63bb1e770094903f5e589f0b84949f9defa06ab6",
+    "44-aiops-aws/03-aia-managed-guardrails#slides": "53689b34e4bb50213d0d05add50416ffb6e968abf400d921fc85a251f5751fdb",
+    "44-aiops-aws/03-aia-managed-guardrails#labs": "ada5d29acb2f9a8db31f5448ad611a550131fd939bea9c366524f8dffa7004ab"
   },
   "quizFiles": {
     "43-aiops-shared/04-aio-working-safely": "664b8aeec57836b40822e1d5294246dfb056945fab1f8e75b45853d81792ea5d",
@@ -300,6 +304,7 @@
     "43-aiops-shared/08-aio-judge-calibration": "041fb037bdff3933859817f398c2f2f4b663ae0ac80b4ee2694e55a1a8901ddb",
     "43-aiops-shared/09-aio-online-evals": "6797777daadcacafcf63adfdbfc6f6dbed34d872735a21f240db0db62b653ba3",
     "44-aiops-aws/01-aia-model-access-quotas": "354497502834b7c08466349bb74339d34c044ec3f7ee7e8f7dd2bd8726a4b46a",
-    "44-aiops-aws/01a-aia-quota-alarm-drill": "94f1bd8c3f1af95ba33170505f2185da780ed73f3ad89e9d2744123747f74760"
+    "44-aiops-aws/01a-aia-quota-alarm-drill": "94f1bd8c3f1af95ba33170505f2185da780ed73f3ad89e9d2744123747f74760",
+    "44-aiops-aws/03-aia-managed-guardrails": "2e5dbd6b72a442ea1ff027d5d3f54ef4d584b3d779bbdd3016ee1b0afda3e488"
   }
 }

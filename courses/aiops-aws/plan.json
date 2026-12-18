@@ -266,7 +266,7 @@
           "title": "Bedrock Guardrails in front of AssistOps",
           "summary": "Add the cloud's managed guardrails. Unsafe input blocked, logged, tested.",
           "short": "Bedrock Guardrails in front of AssistOps",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "26-llmops/16-llmops-16-project2-bedrock",

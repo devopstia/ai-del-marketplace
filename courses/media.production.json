@@ -15477,6 +15477,40 @@
         "agents-cli"
       ],
       "status": "ready"
+    },
+    "d6cb410d2f6270e216475c742508cefd358e1f8bc7fe9ee25ca147c9a764655b": {
+      "kind": "video",
+      "assetId": "6c264951-7e43-4b1b-bbf5-35f680be5142",
+      "name": "bedrock-guardrails-in-front-of-assistops.mp4",
+      "at": "2026-12-18T01:09:53.567Z",
+      "courses": [
+        "aiops-aws",
+        "llmops-beginners",
+        "prep-aip-c01"
+      ],
+      "status": "ready"
+    },
+    "53689b34e4bb50213d0d05add50416ffb6e968abf400d921fc85a251f5751fdb": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/0e3e2917-dd39-4a17-b2ce-ddd85b8c8b03/bedrock-guardrails-in-front-of-assistops-slides.pdf",
+      "name": "bedrock-guardrails-in-front-of-assistops-slides.pdf",
+      "at": "2026-12-18T01:09:54.828Z",
+      "courses": [
+        "aiops-aws",
+        "llmops-beginners",
+        "prep-aip-c01"
+      ]
+    },
+    "ada5d29acb2f9a8db31f5448ad611a550131fd939bea9c366524f8dffa7004ab": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/467611f7-2202-4cc3-a8a5-af697b9acd4f/resources/122f8291-21a3-4be0-95d7-e20eb4935b71/bedrock-guardrails-in-front-of-assistops-lab.zip",
+      "name": "bedrock-guardrails-in-front-of-assistops-lab.zip",
+      "at": "2026-12-18T01:09:55.097Z",
+      "courses": [
+        "aiops-aws",
+        "llmops-beginners",
+        "prep-aip-c01"
+      ]
     }
   }
 }

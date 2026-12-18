@@ -230,7 +230,7 @@
           "title": "Bedrock Guardrails in front of AssistOps",
           "summary": "Covers official objectives 3.1.1, 3.1.2.",
           "short": "Bedrock Guardrails in front of AssistOps",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "48-prep-aip-c01/17-paip-safety-in-depth",
