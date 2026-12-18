@@ -233,9 +233,16 @@
         },
         {
           "folder": "26-llmops/16-llmops-16-project2-bedrock",
-          "title": "Project: LLMOps with Amazon Bedrock, end to end",
-          "summary": "Run AssistOps on the cloud model end to end. Evals, tracing, guardrails, cost on the cloud.",
-          "short": "Project LLMOps with Amazon Bedrock, end",
+          "title": "Project: Deploy a Bedrock chatbot to EC2, the LLMOps way",
+          "summary": "Build the chatbot on Amazon Bedrock and deploy it to an EC2 server, the LLMOps way.",
+          "short": "Project: Deploy a Bedrock chatbot to EC2",
+          "planned": true
+        },
+        {
+          "folder": "26-llmops/16b-llmops-16b-project2-observe-cleanup",
+          "title": "Project: Observe, cost and clean up a Bedrock app on EC2",
+          "summary": "Observe the deployed app, check what it costs, then clean up every cloud resource you created.",
+          "short": "Project: Observe, cost and clean up",
           "planned": true
         },
         {
