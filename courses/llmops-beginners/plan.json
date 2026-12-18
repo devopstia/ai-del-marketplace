@@ -36,7 +36,7 @@
           "title": "Welcome: what you'll be able to do",
           "summary": "What this beginner course covers, who it is for, and the first real result you will have by the end.",
           "short": "Welcome",
-          "planned": true,
+          "planned": false,
           "role": "intro",
           "preview": true
         },
@@ -215,7 +215,7 @@
           "title": "Prompt management and evaluations in Amazon Bedrock",
           "summary": "Version prompts and run managed evaluations. Two prompt versions evaluated in the console and by API.",
           "short": "Prompt management and evaluations in Amazon",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "26-llmops/11-llmops-11-bedrock-cloudwatch",
@@ -236,14 +236,14 @@
           "title": "Project: Deploy a Bedrock chatbot to EC2, the LLMOps way",
           "summary": "Build the chatbot on Amazon Bedrock and deploy it to an EC2 server, the LLMOps way.",
           "short": "Project: Deploy a Bedrock chatbot to EC2",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "26-llmops/16b-llmops-16b-project2-observe-cleanup",
           "title": "Project: Observe, cost and clean up a Bedrock app on EC2",
           "summary": "Observe the deployed app, check what it costs, then clean up every cloud resource you created.",
           "short": "Project: Observe, cost and clean up",
-          "planned": true
+          "planned": false
         },
         {
           "folder": "100-beginner-courses/llmops/99-continue-learning",
@@ -267,7 +267,8 @@
   "intro": {
     "folderPattern": "(^|/)00-",
     "section": 0,
-    "promo": false
+    "promo": true,
+    "promoFolder": "100-beginner-courses/llmops/promo-trailer"
   },
   "related": [
     {

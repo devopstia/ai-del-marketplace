@@ -35,7 +35,8 @@
     "44-aiops-aws/03-aia-managed-guardrails": "6ab78e98-2e0c-43e4-8d31-85d5d17a9b3e",
     "26-llmops/16-llmops-16-project2-bedrock": "d6516c27-6330-47e2-8751-45fe3abaf1eb",
     "100-beginner-courses/llmops/99-continue-learning": "7060a9fb-07e2-40b2-a7c0-a56a03143783",
-    "44-aiops-aws/01a-aia-quota-alarm-drill": "492abb15-a9b4-4cb2-aba8-bfa5263a91da"
+    "44-aiops-aws/01a-aia-quota-alarm-drill": "492abb15-a9b4-4cb2-aba8-bfa5263a91da",
+    "26-llmops/16b-llmops-16b-project2-observe-cleanup": "488c2079-1790-4ed0-ae4c-f68502fc4e93"
   },
   "quizzes": {
     "43-aiops-shared/04-aio-working-safely": "ebcf794b-873b-4aeb-9a3b-862a6802e643",
@@ -63,7 +64,10 @@
     "43-aiops-shared/09-aio-online-evals": "59cedb04-7052-4439-aff4-9830dd51bb30",
     "44-aiops-aws/01-aia-model-access-quotas": "07db1981-51b5-4768-83a9-bbef156c8b8f",
     "44-aiops-aws/01a-aia-quota-alarm-drill": "2d7f4788-3f5a-4bab-95f7-22583575a6fc",
-    "44-aiops-aws/03-aia-managed-guardrails": "6489ae12-f7ca-404b-bc14-2757c605ca48"
+    "44-aiops-aws/03-aia-managed-guardrails": "6489ae12-f7ca-404b-bc14-2757c605ca48",
+    "44-aiops-aws/02-aia-prompt-management": "a909a48f-b6cd-4c1e-848e-3199a347d0de",
+    "26-llmops/16-llmops-16-project2-bedrock": "ee6218fe-6274-4cd3-8149-cc1458850d14",
+    "26-llmops/16b-llmops-16b-project2-observe-cleanup": "a52a0048-e6ce-4d86-b5fb-95d2edfc4b79"
   },
   "articles": {},
   "files": {
@@ -186,6 +190,72 @@
       "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/cfdf2eb1-4961-42a2-ae43-b6cc747205eb/a-bedrock-quota-alarm-and-a-throttling-drill-slides.pdf",
       "name": "a-bedrock-quota-alarm-and-a-throttling-drill-slides.pdf",
       "at": "2026-12-17T11:58:08.566Z"
+    },
+    "72bbc9c647e13d57750a140939d3bbf617d52ce37124d5aa1ca306e94350c633": {
+      "kind": "video",
+      "assetId": "08326089-fea1-47d5-86cd-348f2488a82b",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-18T12:19:48.001Z"
+    },
+    "e9909cd3dd276907dc8458b858d0a60acd58a48e4919b376dc1bbb48e91f4b52": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/2d83d7ce-dd73-425d-8c96-c136e6cce1b2/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-18T12:19:48.878Z"
+    },
+    "0314c98f1ae7aa51b1cb44da965020f6fde899ab63a6f50347c14684094ce11c": {
+      "kind": "video",
+      "assetId": "2130333f-3e3e-4b7f-9e5d-784fb926a1e0",
+      "name": "prompt-management-and-evaluations-in-amazon-bedrock.mp4",
+      "at": "2026-12-18T12:20:56.225Z"
+    },
+    "98cdf799ccb620dd678a4f543d5cd7f69335cbf41e8134ff413affa966149dca": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/69d35e29-d0d0-4bd0-837e-ed09679508fe/prompt-management-and-evaluations-in-amazon-bedrock-slides.pdf",
+      "name": "prompt-management-and-evaluations-in-amazon-bedrock-slides.pdf",
+      "at": "2026-12-18T12:20:57.731Z"
+    },
+    "384f604135f606f6a14470ec2f9aa68825c69dd6e0c22d85986918eae42a3a3f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/ed7b63d4-5609-476a-a43e-c17c3444b31b/prompt-management-and-evaluations-in-amazon-bedrock-lab.zip",
+      "name": "prompt-management-and-evaluations-in-amazon-bedrock-lab.zip",
+      "at": "2026-12-18T12:20:57.987Z"
+    },
+    "c6c7db34151b1915202b3cab627095b29bb61a7157cd18684e6c6a34fb54f63c": {
+      "kind": "video",
+      "assetId": "a0aa8027-b0e6-42cd-9434-b92d1d5afc3f",
+      "name": "project-deploy-a-bedrock-chatbot-to-ec2-the-llmops-way.mp4",
+      "at": "2026-12-18T12:21:28.334Z"
+    },
+    "0467ade21f7e07de96cc0901bf22490a2a60c8738518dcc819c1f0f411888190": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/26e46702-1c02-4de7-adb1-4c69ad817904/project-deploy-a-bedrock-chatbot-to-ec2-the-llmops-way-slides.pdf",
+      "name": "project-deploy-a-bedrock-chatbot-to-ec2-the-llmops-way-slides.pdf",
+      "at": "2026-12-18T12:21:29.157Z"
+    },
+    "69ffb874724e48a5886ed408442bcb38adbf0519006275c2c1a2a4200743caef": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/63f97220-2c25-40cc-bcf9-e1d2bfd51cf0/project-deploy-a-bedrock-chatbot-to-ec2-the-llmops-way-lab.zip",
+      "name": "project-deploy-a-bedrock-chatbot-to-ec2-the-llmops-way-lab.zip",
+      "at": "2026-12-18T12:21:29.449Z"
+    },
+    "0bbe57ca9fa82972cdbb10d73bc3c33751481fea3177d4cd4b4bb01c4abdde5d": {
+      "kind": "video",
+      "assetId": "56eb8117-a0e9-4d18-b25e-df710afe4582",
+      "name": "project-observe-cost-and-clean-up-a-bedrock-app-on-ec2.mp4",
+      "at": "2026-12-18T12:21:53.336Z"
+    },
+    "2caf8b911a5ba7a613cc72c8aceb546688d8eae22c9c2bb1a90cd9b9926581db": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/b62adac9-1d3a-43f4-b720-6b807bb05c97/project-observe-cost-and-clean-up-a-bedrock-app-on-ec2-slides.pdf",
+      "name": "project-observe-cost-and-clean-up-a-bedrock-app-on-ec2-slides.pdf",
+      "at": "2026-12-18T12:21:54.333Z"
+    },
+    "0daa4b0788f8908f63ad3af8fc4d91c3c11f1a93ad1a6a046899cc718f48ad07": {
+      "kind": "video",
+      "assetId": "8e71796c-3d45-4c10-b358-d2f633da0f36",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-18T12:22:01.994Z"
     }
   },
   "courseId": "a86c91da-0e51-4cbe-b1d4-d4178160a610",
@@ -229,7 +299,11 @@
     "56e84642-0274-45c4-b3d9-3d5f0b32f98f": "7167e79c35d9cad4a32bc43f8e3a2dd0557d97ad75ff85091864aa5752c1d3ee",
     "0745d8d7-e680-4c9c-8a40-7e6e9f33b9e5": "4afd4d04adbbf8bc17582b3a65489719ff547362485f1cbd7f2b54d4f14ce364",
     "ac244e34-e7fc-4fdb-be50-0a7f33836fba": "1a24f03f4ba572502345bcdfa1c99ca3e734e0a4e57856376d6903d9f8e8027e",
-    "6c264951-7e43-4b1b-bbf5-35f680be5142": "25520e65a787c803eaba4ee66391402b3b318efa22792d84e684a7e25865255e"
+    "6c264951-7e43-4b1b-bbf5-35f680be5142": "25520e65a787c803eaba4ee66391402b3b318efa22792d84e684a7e25865255e",
+    "08326089-fea1-47d5-86cd-348f2488a82b": "1c0952385d27851f2a5316f700634734dae2f3898092c972d65c9836ba756866",
+    "2130333f-3e3e-4b7f-9e5d-784fb926a1e0": "faae2a0f54341935f0ca2fcf9d6d86368527edbb6b1845ee97de4cabe04d7f0c",
+    "a0aa8027-b0e6-42cd-9434-b92d1d5afc3f": "2166e7dbfc31e77756a620fbdda66718f3c6a65224ba191154bad98f3fe70afa",
+    "56eb8117-a0e9-4d18-b25e-df710afe4582": "69550edffd6d0055ba9d32525b3ed9770358e9b0e552ae316fedb6a375de43d1"
   },
   "resources": {
     "43-aiops-shared/04-aio-working-safely#slides": "f0e0d91ec621210b04ff4410704611cd50975712342127c28042944b8d2bbb3c",
@@ -277,7 +351,14 @@
     "44-aiops-aws/01a-aia-quota-alarm-drill#slides": "fb94435677915dd36faac3daecf5ccbb9d132720c2dfb4abe7379f4512ca887c",
     "44-aiops-aws/01a-aia-quota-alarm-drill#labs": "86c1644beda9140567c1a2be63bb1e770094903f5e589f0b84949f9defa06ab6",
     "44-aiops-aws/03-aia-managed-guardrails#slides": "53689b34e4bb50213d0d05add50416ffb6e968abf400d921fc85a251f5751fdb",
-    "44-aiops-aws/03-aia-managed-guardrails#labs": "ada5d29acb2f9a8db31f5448ad611a550131fd939bea9c366524f8dffa7004ab"
+    "44-aiops-aws/03-aia-managed-guardrails#labs": "ada5d29acb2f9a8db31f5448ad611a550131fd939bea9c366524f8dffa7004ab",
+    "100-beginner-courses/llmops/00-welcome#slides": "e9909cd3dd276907dc8458b858d0a60acd58a48e4919b376dc1bbb48e91f4b52",
+    "44-aiops-aws/02-aia-prompt-management#slides": "98cdf799ccb620dd678a4f543d5cd7f69335cbf41e8134ff413affa966149dca",
+    "44-aiops-aws/02-aia-prompt-management#labs": "384f604135f606f6a14470ec2f9aa68825c69dd6e0c22d85986918eae42a3a3f",
+    "26-llmops/16-llmops-16-project2-bedrock#slides": "0467ade21f7e07de96cc0901bf22490a2a60c8738518dcc819c1f0f411888190",
+    "26-llmops/16-llmops-16-project2-bedrock#labs": "69ffb874724e48a5886ed408442bcb38adbf0519006275c2c1a2a4200743caef",
+    "26-llmops/16b-llmops-16b-project2-observe-cleanup#slides": "2caf8b911a5ba7a613cc72c8aceb546688d8eae22c9c2bb1a90cd9b9926581db",
+    "26-llmops/16b-llmops-16b-project2-observe-cleanup#labs": "69ffb874724e48a5886ed408442bcb38adbf0519006275c2c1a2a4200743caef"
   },
   "quizFiles": {
     "43-aiops-shared/04-aio-working-safely": "664b8aeec57836b40822e1d5294246dfb056945fab1f8e75b45853d81792ea5d",
@@ -305,6 +386,10 @@
     "43-aiops-shared/09-aio-online-evals": "6797777daadcacafcf63adfdbfc6f6dbed34d872735a21f240db0db62b653ba3",
     "44-aiops-aws/01-aia-model-access-quotas": "354497502834b7c08466349bb74339d34c044ec3f7ee7e8f7dd2bd8726a4b46a",
     "44-aiops-aws/01a-aia-quota-alarm-drill": "94f1bd8c3f1af95ba33170505f2185da780ed73f3ad89e9d2744123747f74760",
-    "44-aiops-aws/03-aia-managed-guardrails": "2e5dbd6b72a442ea1ff027d5d3f54ef4d584b3d779bbdd3016ee1b0afda3e488"
-  }
+    "44-aiops-aws/03-aia-managed-guardrails": "2e5dbd6b72a442ea1ff027d5d3f54ef4d584b3d779bbdd3016ee1b0afda3e488",
+    "44-aiops-aws/02-aia-prompt-management": "deb9ba72cf5f65292c365f79f631ed3e75a7ba263ca1b96d34f23e2b9cee08a1",
+    "26-llmops/16-llmops-16-project2-bedrock": "0e1dbf49873595c82a86cb49a01c88b09b0353af6408d8db07bfb8087de0e4af",
+    "26-llmops/16b-llmops-16b-project2-observe-cleanup": "4e174ec9829db93b96f8b49e8b33a8a007ed12413caab2e556c79b200fe5f592"
+  },
+  "assessments": {}
 }

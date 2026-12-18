@@ -15511,6 +15511,118 @@
         "llmops-beginners",
         "prep-aip-c01"
       ]
+    },
+    "72bbc9c647e13d57750a140939d3bbf617d52ce37124d5aa1ca306e94350c633": {
+      "kind": "video",
+      "assetId": "08326089-fea1-47d5-86cd-348f2488a82b",
+      "name": "welcome-what-youll-be-able-to-do.mp4",
+      "at": "2026-12-18T12:19:48.008Z",
+      "courses": [
+        "llmops-beginners"
+      ],
+      "status": "ready"
+    },
+    "e9909cd3dd276907dc8458b858d0a60acd58a48e4919b376dc1bbb48e91f4b52": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/2d83d7ce-dd73-425d-8c96-c136e6cce1b2/welcome-what-youll-be-able-to-do-slides.pdf",
+      "name": "welcome-what-youll-be-able-to-do-slides.pdf",
+      "at": "2026-12-18T12:19:48.884Z",
+      "courses": [
+        "llmops-beginners"
+      ]
+    },
+    "0314c98f1ae7aa51b1cb44da965020f6fde899ab63a6f50347c14684094ce11c": {
+      "kind": "video",
+      "assetId": "2130333f-3e3e-4b7f-9e5d-784fb926a1e0",
+      "name": "prompt-management-and-evaluations-in-amazon-bedrock.mp4",
+      "at": "2026-12-18T12:20:56.229Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws"
+      ],
+      "status": "ready"
+    },
+    "98cdf799ccb620dd678a4f543d5cd7f69335cbf41e8134ff413affa966149dca": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/69d35e29-d0d0-4bd0-837e-ed09679508fe/prompt-management-and-evaluations-in-amazon-bedrock-slides.pdf",
+      "name": "prompt-management-and-evaluations-in-amazon-bedrock-slides.pdf",
+      "at": "2026-12-18T12:20:57.736Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws"
+      ]
+    },
+    "384f604135f606f6a14470ec2f9aa68825c69dd6e0c22d85986918eae42a3a3f": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/ed7b63d4-5609-476a-a43e-c17c3444b31b/prompt-management-and-evaluations-in-amazon-bedrock-lab.zip",
+      "name": "prompt-management-and-evaluations-in-amazon-bedrock-lab.zip",
+      "at": "2026-12-18T12:20:57.994Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws"
+      ]
+    },
+    "c6c7db34151b1915202b3cab627095b29bb61a7157cd18684e6c6a34fb54f63c": {
+      "kind": "video",
+      "assetId": "a0aa8027-b0e6-42cd-9434-b92d1d5afc3f",
+      "name": "project-deploy-a-bedrock-chatbot-to-ec2-the-llmops-way.mp4",
+      "at": "2026-12-18T12:21:28.338Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws"
+      ],
+      "status": "ready"
+    },
+    "0467ade21f7e07de96cc0901bf22490a2a60c8738518dcc819c1f0f411888190": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/26e46702-1c02-4de7-adb1-4c69ad817904/project-deploy-a-bedrock-chatbot-to-ec2-the-llmops-way-slides.pdf",
+      "name": "project-deploy-a-bedrock-chatbot-to-ec2-the-llmops-way-slides.pdf",
+      "at": "2026-12-18T12:21:29.164Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws"
+      ]
+    },
+    "69ffb874724e48a5886ed408442bcb38adbf0519006275c2c1a2a4200743caef": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/63f97220-2c25-40cc-bcf9-e1d2bfd51cf0/project-deploy-a-bedrock-chatbot-to-ec2-the-llmops-way-lab.zip",
+      "name": "project-deploy-a-bedrock-chatbot-to-ec2-the-llmops-way-lab.zip",
+      "at": "2026-12-18T12:21:29.460Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws"
+      ]
+    },
+    "0bbe57ca9fa82972cdbb10d73bc3c33751481fea3177d4cd4b4bb01c4abdde5d": {
+      "kind": "video",
+      "assetId": "56eb8117-a0e9-4d18-b25e-df710afe4582",
+      "name": "project-observe-cost-and-clean-up-a-bedrock-app-on-ec2.mp4",
+      "at": "2026-12-18T12:21:53.346Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws"
+      ],
+      "status": "ready"
+    },
+    "2caf8b911a5ba7a613cc72c8aceb546688d8eae22c9c2bb1a90cd9b9926581db": {
+      "kind": "resource",
+      "storageKey": "instructors/0f48eeb4-08ef-4449-8f4d-0d4e8b4107fa/courses/a86c91da-0e51-4cbe-b1d4-d4178160a610/resources/b62adac9-1d3a-43f4-b720-6b807bb05c97/project-observe-cost-and-clean-up-a-bedrock-app-on-ec2-slides.pdf",
+      "name": "project-observe-cost-and-clean-up-a-bedrock-app-on-ec2-slides.pdf",
+      "at": "2026-12-18T12:21:54.338Z",
+      "courses": [
+        "llmops-beginners",
+        "aiops-aws"
+      ]
+    },
+    "0daa4b0788f8908f63ad3af8fc4d91c3c11f1a93ad1a6a046899cc718f48ad07": {
+      "kind": "video",
+      "assetId": "8e71796c-3d45-4c10-b358-d2f633da0f36",
+      "name": "course-trailer.mp4",
+      "at": "2026-12-18T12:22:01.996Z",
+      "courses": [
+        "llmops-beginners"
+      ],
+      "status": "processing"
     }
   }
 }

@@ -128,7 +128,8 @@
     "43-aiops-shared/41d-aio-demo-risk-register": "b612d235-438a-42d2-8d81-e3fd553610db",
     "43-aiops-shared/42d-aio-demo-frameworks-evidence": "850f3d76-e8eb-4091-b8ea-b1c1158e3ed4",
     "43-aiops-shared/43d-aio-demo-ops-review": "b1682f4c-6cc8-48a7-be0a-e4c17f356fb8",
-    "44-aiops-aws/01a-aia-quota-alarm-drill": "038a8c49-3c6b-4743-be52-26d0df65817d"
+    "44-aiops-aws/01a-aia-quota-alarm-drill": "038a8c49-3c6b-4743-be52-26d0df65817d",
+    "26-llmops/16b-llmops-16b-project2-observe-cleanup": "1cb8fbbf-4ae0-4894-b86b-65d89cc0a8b3"
   },
   "quizzes": {
     "26-llmops/01-llmops-01-five-disciplines": "57dd48b4-5e7c-43f6-b0ca-7daa14b243db",
@@ -185,7 +186,10 @@
     "43-aiops-shared/09-aio-online-evals": "07a4ce86-8cf3-4ea4-8e06-0031078644ab",
     "44-aiops-aws/01-aia-model-access-quotas": "384753d7-4a84-4fe9-8218-ea84ce2e51df",
     "44-aiops-aws/01a-aia-quota-alarm-drill": "ab27ceba-ec67-42c1-b524-8c2f35aa089d",
-    "44-aiops-aws/03-aia-managed-guardrails": "3a0fbafa-feac-46a8-b0a7-e5fe2baaaa94"
+    "44-aiops-aws/03-aia-managed-guardrails": "3a0fbafa-feac-46a8-b0a7-e5fe2baaaa94",
+    "44-aiops-aws/02-aia-prompt-management": "9c897aa5-5e0a-47b7-a57a-a0dc8581169a",
+    "26-llmops/16-llmops-16-project2-bedrock": "98f49a17-1b8e-4a66-bd87-9b0c1b7515ea",
+    "26-llmops/16b-llmops-16b-project2-observe-cleanup": "2a899a06-da7b-44fd-af8c-bee264166b5c"
   },
   "articles": {},
   "files": {
@@ -801,7 +805,10 @@
     "56e84642-0274-45c4-b3d9-3d5f0b32f98f": "7167e79c35d9cad4a32bc43f8e3a2dd0557d97ad75ff85091864aa5752c1d3ee",
     "0745d8d7-e680-4c9c-8a40-7e6e9f33b9e5": "4afd4d04adbbf8bc17582b3a65489719ff547362485f1cbd7f2b54d4f14ce364",
     "ac244e34-e7fc-4fdb-be50-0a7f33836fba": "1a24f03f4ba572502345bcdfa1c99ca3e734e0a4e57856376d6903d9f8e8027e",
-    "6c264951-7e43-4b1b-bbf5-35f680be5142": "25520e65a787c803eaba4ee66391402b3b318efa22792d84e684a7e25865255e"
+    "6c264951-7e43-4b1b-bbf5-35f680be5142": "25520e65a787c803eaba4ee66391402b3b318efa22792d84e684a7e25865255e",
+    "2130333f-3e3e-4b7f-9e5d-784fb926a1e0": "faae2a0f54341935f0ca2fcf9d6d86368527edbb6b1845ee97de4cabe04d7f0c",
+    "a0aa8027-b0e6-42cd-9434-b92d1d5afc3f": "2166e7dbfc31e77756a620fbdda66718f3c6a65224ba191154bad98f3fe70afa",
+    "56eb8117-a0e9-4d18-b25e-df710afe4582": "69550edffd6d0055ba9d32525b3ed9770358e9b0e552ae316fedb6a375de43d1"
   },
   "resources": {
     "26-llmops/01-llmops-01-five-disciplines#slides": "6c03bd05f4d2555980d9ccb6a40d696bcc6a1eb8110e9b04c4e0e3cf7136ea86",
@@ -889,7 +896,13 @@
     "44-aiops-aws/01a-aia-quota-alarm-drill#slides": "fb94435677915dd36faac3daecf5ccbb9d132720c2dfb4abe7379f4512ca887c",
     "44-aiops-aws/01a-aia-quota-alarm-drill#labs": "86c1644beda9140567c1a2be63bb1e770094903f5e589f0b84949f9defa06ab6",
     "44-aiops-aws/03-aia-managed-guardrails#slides": "53689b34e4bb50213d0d05add50416ffb6e968abf400d921fc85a251f5751fdb",
-    "44-aiops-aws/03-aia-managed-guardrails#labs": "ada5d29acb2f9a8db31f5448ad611a550131fd939bea9c366524f8dffa7004ab"
+    "44-aiops-aws/03-aia-managed-guardrails#labs": "ada5d29acb2f9a8db31f5448ad611a550131fd939bea9c366524f8dffa7004ab",
+    "44-aiops-aws/02-aia-prompt-management#slides": "98cdf799ccb620dd678a4f543d5cd7f69335cbf41e8134ff413affa966149dca",
+    "44-aiops-aws/02-aia-prompt-management#labs": "384f604135f606f6a14470ec2f9aa68825c69dd6e0c22d85986918eae42a3a3f",
+    "26-llmops/16-llmops-16-project2-bedrock#slides": "0467ade21f7e07de96cc0901bf22490a2a60c8738518dcc819c1f0f411888190",
+    "26-llmops/16-llmops-16-project2-bedrock#labs": "69ffb874724e48a5886ed408442bcb38adbf0519006275c2c1a2a4200743caef",
+    "26-llmops/16b-llmops-16b-project2-observe-cleanup#slides": "2caf8b911a5ba7a613cc72c8aceb546688d8eae22c9c2bb1a90cd9b9926581db",
+    "26-llmops/16b-llmops-16b-project2-observe-cleanup#labs": "69ffb874724e48a5886ed408442bcb38adbf0519006275c2c1a2a4200743caef"
   },
   "quizFiles": {
     "26-llmops/01-llmops-01-five-disciplines": "2603f0815397e4ea7f241c652fd7dc7f986711ae3fa37138569259031942dfee",
@@ -946,6 +959,9 @@
     "43-aiops-shared/09-aio-online-evals": "6797777daadcacafcf63adfdbfc6f6dbed34d872735a21f240db0db62b653ba3",
     "44-aiops-aws/01-aia-model-access-quotas": "354497502834b7c08466349bb74339d34c044ec3f7ee7e8f7dd2bd8726a4b46a",
     "44-aiops-aws/01a-aia-quota-alarm-drill": "94f1bd8c3f1af95ba33170505f2185da780ed73f3ad89e9d2744123747f74760",
-    "44-aiops-aws/03-aia-managed-guardrails": "2e5dbd6b72a442ea1ff027d5d3f54ef4d584b3d779bbdd3016ee1b0afda3e488"
+    "44-aiops-aws/03-aia-managed-guardrails": "2e5dbd6b72a442ea1ff027d5d3f54ef4d584b3d779bbdd3016ee1b0afda3e488",
+    "44-aiops-aws/02-aia-prompt-management": "deb9ba72cf5f65292c365f79f631ed3e75a7ba263ca1b96d34f23e2b9cee08a1",
+    "26-llmops/16-llmops-16-project2-bedrock": "0e1dbf49873595c82a86cb49a01c88b09b0353af6408d8db07bfb8087de0e4af",
+    "26-llmops/16b-llmops-16b-project2-observe-cleanup": "4e174ec9829db93b96f8b49e8b33a8a007ed12413caab2e556c79b200fe5f592"
   }
 }
